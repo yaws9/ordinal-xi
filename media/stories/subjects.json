@@ -1,0 +1,29 @@
+{
+  "_doc": "Story subjects. Player spells are club tenures (transfer dates); sources are kept for the fact-check agent. Colours are club identity colours (no crests or photos are ever drawn).",
+  "colors": {
+    "8dee6fc1aa3a07ce": ["#0B7A3B", "#FFFFFF"],
+    "bbc299fe9fafd944": ["#DA291C", "#FBE122"],
+    "e131552fc65bd85a": ["#FFFFFF", "#FEBE10"],
+    "db9819040c115be3": ["#FFFFFF", "#111111"],
+    "cbc34d42ae874bab": ["#FFDD00", "#1B2A6B"],
+    "cda1ea80c0f786c0": ["#A50044", "#004D98"],
+    "97ccbaf681fd10f6": ["#004170", "#DA291C"],
+    "f87b35954aa17621": ["#F7B5CD", "#231F20"],
+    "cdec96e18b6e5aa9": ["#FFED00", "#163962"],
+    "989431a324ff69a4": ["#A90432", "#FDB912"]
+  },
+  "players": {
+    "cristiano-ronaldo": {
+      "name": {"tr": "Cristiano Ronaldo", "en": "Cristiano Ronaldo"},
+      "spells": [
+        {"club": "8dee6fc1aa3a07ce", "from": "2002-08-01", "to": "2003-08-12", "note": "senior debut season 2002-03"},
+        {"club": "bbc299fe9fafd944", "from": "2003-08-12", "to": "2009-07-01"},
+        {"club": "e131552fc65bd85a", "from": "2009-07-01", "to": "2018-07-10"},
+        {"club": "db9819040c115be3", "from": "2018-07-10", "to": "2021-08-31"},
+        {"club": "bbc299fe9fafd944", "from": "2021-08-31", "to": "2023-01-01"},
+        {"club": "cbc34d42ae874bab", "from": "2023-01-01", "to": null}
+      ],
+      "sources": ["https://ca.soccerway.com/player/ronaldo-cristiano/WGOY4FSt/transfers", "https://www.goal.com/en-ng/news/how-old-is-cristiano-ronaldo-a-timeline-of-his-career-so-far/blt4a28e0f259837207"]
+    }
+  }
+}

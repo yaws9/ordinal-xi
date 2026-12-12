@@ -1,0 +1,30 @@
+{
+  "slug": "cristiano-ronaldo",
+  "kind": "player_career",
+  "title": {"tr": "Ronaldo geldi, kulüp ne oldu?", "en": "Ronaldo arrived. What happened to the club?"},
+  "hook_style": "question",
+  "scenes": [
+    {"id": "hook", "type": "text", "seconds": 3.6,
+     "big": {"tr": "Ronaldo geldi. Kulüp ne oldu?", "en": "Ronaldo arrived. What happened to the club?"},
+     "small": {"tr": "Altı kulüp, Elo verisiyle", "en": "Six clubs, measured in Elo"},
+     "text": {"tr": "Ronaldo bir kulübe geldiğinde o kulübün gücü ne oldu? Altı kulübe Elo ile bakalım.", "en": "When Ronaldo joined a club, what happened to its strength? Six clubs, measured in Elo."}},
+    {"id": "s1", "type": "spell", "spell": 1, "seconds": 5.6,
+     "text": {"tr": "Sporting. Ronaldo ayrıldığında kulübün Elo puanı {s1.elo_end} oldu.", "en": "Sporting. When he left, the club's Elo stood at {s1.elo_end}."}},
+    {"id": "s2", "type": "spell", "spell": 2, "seconds": 6.4,
+     "text": {"tr": "Manchester United. Geldiğinde kulüp zaten dünya bir numarasıydı ve ayrılırken hâlâ zirvedeydi.", "en": "Manchester United. He arrived at the world's number one club, and left it still on top."}},
+    {"id": "s3", "type": "spell", "spell": 3, "seconds": 6.8,
+     "text": {"tr": "Real Madrid. En büyük sıçrama burada: {s3.elo_delta_signed} puan. Dünya sırası {s3.rank_start}. sıradan {s3.rank_end}. sıraya.", "en": "Real Madrid. The biggest jump: {s3.elo_delta_signed} points. From {s3.rank_start_en} in the world to {s3.rank_end_en}."}},
+    {"id": "s4", "type": "spell", "spell": 4, "seconds": 6.2,
+     "text": {"tr": "Juventus. Zirve {s4.peak_year} yılında geldi; Ronaldo ayrıldığında kulüp {s4.elo_delta_signed} puan geriye düşmüştü.", "en": "Juventus. The peak came in {s4.peak_year}; by the time he left, the club was {s4.elo_delta_signed} points down."}},
+    {"id": "s5", "type": "spell", "spell": 5, "seconds": 5.6,
+     "text": {"tr": "Manchester United'a dönüş. Bu kez kulüp yerinde saydı: {s5.elo_delta_signed} puan.", "en": "Back to Manchester United. This time the club stood still: {s5.elo_delta_signed} points."}},
+    {"id": "s6", "type": "spell", "spell": 6, "seconds": 6.2,
+     "text": {"tr": "Al Nassr. Ronaldo geldiğinde dünya {s6.rank_start}. sırasındaydı; bugün {s6.rank_end}. sırada.", "en": "Al Nassr. Ranked {s6.rank_start_en} in the world when he arrived; {s6.rank_end_en} today."}},
+    {"id": "career", "type": "career", "seconds": 6.0,
+     "text": {"tr": "En güçlü dönem: {career_peak_club}, {career_peak} puan.", "en": "The strongest spell: {career_peak_club}, at {career_peak} points."}},
+    {"id": "cta", "type": "text", "seconds": 3.4,
+     "big": {"tr": "Sırada Messi var.", "en": "Messi is next."},
+     "small": {"tr": "Takip et · Ordinal XI", "en": "Follow · Ordinal XI"},
+     "text": {"tr": "Sırada Messi var. Onun kulüpleri ne oldu? Takip et.", "en": "Messi is next. What happened to his clubs? Follow so you don't miss it."}}
+  ]
+}

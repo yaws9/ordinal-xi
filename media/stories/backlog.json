@@ -1,0 +1,13 @@
+{
+  "_doc": "Candidate stories. The pipeline ranks them with optimize.choose(); the scout agent adds new ones. features feed the analytics loop.",
+  "items": [
+    {"slug": "cristiano-ronaldo", "kind": "player_career", "status": "pilot", "features": {"kind": "player_career", "subject_type": "global_star", "club": "multi", "hook_style": "question", "length_bucket": "45-60"}},
+    {"slug": "lionel-messi", "kind": "player_career", "status": "needs_spells", "features": {"kind": "player_career", "subject_type": "global_star", "club": "multi", "hook_style": "question", "length_bucket": "45-60"}},
+    {"slug": "fenerbahce-galatasaray", "kind": "rivalry", "status": "needs_renderer", "features": {"kind": "rivalry", "subject_type": "turkish_derby", "club": "fenerbahce-galatasaray", "hook_style": "versus", "length_bucket": "45-60"}},
+    {"slug": "manchester-united-after-ferguson", "kind": "club_era", "status": "needs_renderer", "features": {"kind": "club_era", "subject_type": "fallen_giant", "club": "manchester-united", "hook_style": "decline", "length_bucket": "45-60"}},
+    {"slug": "real-madrid-barcelona", "kind": "rivalry", "status": "needs_renderer", "features": {"kind": "rivalry", "subject_type": "global_derby", "club": "real-barca", "hook_style": "versus", "length_bucket": "45-60"}},
+    {"slug": "kylian-mbappe", "kind": "player_career", "status": "needs_spells", "features": {"kind": "player_career", "subject_type": "global_star", "club": "multi", "hook_style": "question", "length_bucket": "30-45"}},
+    {"slug": "erling-haaland", "kind": "player_career", "status": "needs_spells", "features": {"kind": "player_career", "subject_type": "global_star", "club": "multi", "hook_style": "question", "length_bucket": "30-45"}},
+    {"slug": "galatasaray-2000-uefa", "kind": "club_era", "status": "needs_renderer", "features": {"kind": "club_era", "subject_type": "turkish_glory", "club": "galatasaray", "hook_style": "nostalgia", "length_bucket": "45-60"}}
+  ]
+}
