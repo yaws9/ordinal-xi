@@ -9,6 +9,9 @@ scenes and captions, plus preview.wav to listen to the whole narration.
 import json, sys, time
 from pathlib import Path
 import torch, torchaudio as ta
+import perth
+if perth.PerthImplicitWatermarker is None:   # its import failed silently; surface the real cause
+    import importlib; importlib.import_module('perth.perth_net.perth_net_implicit.perth_watermarker')
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 
 slug, lang = sys.argv[1], sys.argv[2]
