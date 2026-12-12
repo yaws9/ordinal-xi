@@ -1,0 +1,15 @@
+# Static asset caching (Workers Static Assets). One Cache-Control rule per path:
+# Cloudflare joins headers from every matching rule. /api/* sets its own headers.
+# Files not listed here are revalidated on each visit (ETag), so deploys show at once.
+/fonts/*
+  Cache-Control: public, max-age=604800
+/brand/*
+  Cache-Control: public, max-age=604800
+/flags/*
+  Cache-Control: public, max-age=604800
+/matches/*
+  Cache-Control: public, max-age=86400
+/history/*
+  Cache-Control: public, max-age=86400
+/coach-data/*
+  Cache-Control: public, max-age=86400

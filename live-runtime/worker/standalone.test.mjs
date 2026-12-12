@@ -1,58 +1,42 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from './standalone.mjs';
-class Bucket{
- constructor(){this.items=new Map();this.seq=0;this.ops=0}
- async get(k){this.ops++;const o=this.items.get(k);return o?{etag:o.etag,json:async()=>JSON.parse(o.value)}:null}
- async put(k,value,options={}){this.ops++;const o=this.items.get(k),c=options.onlyIf;if(c?.etagMatches&&o?.etag!==c.etagMatches)return null;if(c?.etagDoesNotMatch==='*'&&o)return null;const next={value,etag:String(++this.seq)};this.items.set(k,next);return next}
-}
-const env=()=>({BUCKET:new Bucket(),API_FOOTBALL_KEY:'test',REFRESH_TOKEN:'s3cret'});
-test('visitor GET never triggers a provider call',async()=>{
- const e=env();let calls=0;const orig=globalThis.fetch;globalThis.fetch=async()=>{calls++;throw new Error('no')};
- try{const r=await worker.fetch(new Request('https://x.test/api/fixtures'),e);assert.equal(r.status,200);assert.equal(calls,0);}
- finally{globalThis.fetch=orig}
+import {refresh} from './live.mjs';
+import {Bucket,D1,provider} from './test-helpers.mjs';
+const env=(db=true)=>({BUCKET:new Bucket(),DB:db?new D1():undefined,API_FOOTBALL_KEY:'test',REFRESH_TOKEN:'s3cret'});
+async function noProvider(fn){const orig=globalThis.fetch;let calls=0;globalThis.fetch=async()=>{calls++;throw new Error('no')};try{await fn()}finally{globalThis.fetch=orig}return calls}
+const get=(e,p)=>worker.fetch(new Request('https://x.test'+p),e);
+test('visitor GETs never trigger a provider call',async()=>{
+ const e=env();
+ const calls=await noProvider(async()=>{
+  for(const p of ['/api/fixtures','/api/fixtures?window=week','/api/db/status','/api/db/leagues','/api/db/search?q=ars','/api/db/day/2026-12-12'])assert.equal((await get(e,p)).status,200,p);
+  assert.equal((await get(e,'/api/db/team/1')).status,404);assert.equal((await get(e,'/api/db/league/abc')).status,400);
+  assert.equal((await worker.fetch(new Request('https://x.test/api/db/status',{method:'POST'}),e)).status,405);
+ });
+ assert.equal(calls,0);
 });
 test('refresh POST requires the operator token',async()=>{
- const e=env();
- assert.equal((await worker.fetch(new Request('https://x.test/api/fixtures/refresh',{method:'POST'}),e)).status,401);
- assert.equal((await worker.fetch(new Request('https://x.test/api/fixtures/refresh',{method:'POST',headers:{Authorization:'Bearer wrong'}}),e)).status,401);
+ const e=env(),post=h=>worker.fetch(new Request('https://x.test/api/fixtures/refresh',{method:'POST',headers:h}),e);
+ assert.equal((await post({})).status,401);assert.equal((await post({Authorization:'Bearer wrong'})).status,401);
  assert.equal((await worker.fetch(new Request('https://x.test/api/fixtures/refresh',{method:'POST',headers:{Authorization:'Bearer s3cret'}}),{BUCKET:new Bucket()})).status,401);
 });
-test('cron tick is free while nextAttempt is in the future',async()=>{
- const e=env();const now=Date.parse('2026-12-12T12:00:00Z');
- await e.BUCKET.put('football/control.json',JSON.stringify({schemaVersion:3,day:'2026-12-12',requests:5,nextAttempt:now+3600000}));
- await e.BUCKET.put('football/live-elo.json','{}');
- let calls=0;const orig=globalThis.fetch;globalThis.fetch=async()=>{calls++;throw new Error('no')};
- const pending=[];
- try{await worker.scheduled({scheduledTime:now},e,{waitUntil:p=>pending.push(p)});await Promise.all(pending);assert.equal(calls,0);}
- finally{globalThis.fetch=orig}
+test('idle cron wakes are free',async()=>{
+ const e=env(false),now=Date.parse('2026-12-12T03:00:00Z'),api=provider([{id:1,date:'2026-12-12T20:00:00Z',league:39,home:1,away:2}]);
+ await refresh(e,now,u=>api.fetcher(u,now));// today's schedule
+ for(let i=1;i<=10;i++)await refresh(e,now+i*5*60000,u=>api.fetcher(u,now));// yesterday + 7 future dates
+ const before=api.calls.length;
+ const calls=await noProvider(async()=>{const pending=[];await worker.scheduled({scheduledTime:now+60*60000},e,{waitUntil:p=>pending.push(p)});await Promise.all(pending);});
+ assert.equal(calls,0);assert.equal(api.calls.length,before);
 });
-test('a busy match day refresh stays within the free subrequest budget',async()=>{
- const e=env();const now=Date.parse('2026-12-12T12:00:00Z');
- // 267 fixtures (the largest day seen), of which 20 are in predictable competitions.
- const fx=(id,league)=>({fixture:{id,date:'2026-12-12T18:00:00Z',status:{short:'NS',elapsed:null}},league:{id:league,name:'L',country:'C',season:2026},teams:{home:{id:id*2,name:'H'+id},away:{id:id*2+1,name:'A'+id}},goals:{home:null,away:null},score:{}});
- const day=[...Array.from({length:20},(_,i)=>fx(i+1,39)),...Array.from({length:247},(_,i)=>fx(1000+i,999))];
- const orig=globalThis.fetch;globalThis.fetch=async()=>Response.json({errors:[],response:day});
- const pending=[];const t=process.cpuUsage();
- try{await worker.scheduled({scheduledTime:now},e,{waitUntil:p=>pending.push(p)});await Promise.all(pending);}
- finally{globalThis.fetch=orig}
- const cpu=process.cpuUsage(t);console.log('R2 operations',e.BUCKET.ops,'cpu ms',((cpu.user+cpu.system)/1000).toFixed(1));
- // First tick fetches today + catch-up + one future date: 3 provider calls.
- assert.ok(e.BUCKET.ops<1000,'internal service subrequests');
-});
-test('pre-match prediction stays frozen when the fixture moves to another date',async()=>{
- const {refresh}=await import('./live.mjs');const clubs=(await import('./ratings.mjs')).default;
- const eng=clubs.rows.filter(r=>r[1]==='england');const e=env();
- const t0=Date.parse(clubs.date+'T00:00:00Z')+2*86400000;
- const d1=new Date(t0+86400000).toISOString().slice(0,10),d2=new Date(t0+2*86400000).toISOString().slice(0,10);
- const m=(date,st)=>({fixture:{id:77,date:date+'T18:00:00Z',status:{short:st,elapsed:null}},league:{id:39,name:'Premier League',country:'England',season:2026},teams:{home:{id:1,name:eng[0][0]},away:{id:2,name:eng[1][0]}},goals:{home:null,away:null},score:{}});
- // First sighting before kickoff on d1 creates the estimate.
- await refresh(e,t0,async u=>Response.json({errors:[],response:u.includes(d1)?[m(d1,'NS')]:[]}));
- const idx=JSON.parse(e.BUCKET.items.get('football/predictions-index.json').value);
- assert.ok(idx[77],'estimate frozen');
- // Postponed to d2 and later seen live: the original estimate is reused, never recomputed.
- const later=Date.parse(d2+'T18:30:00Z');
- await refresh(e,later,async u=>Response.json({errors:[],response:u.includes(d2)?[m(d2,'1H')]:[]}));
- const day=JSON.parse(e.BUCKET.items.get('football/days/'+d2+'.json').value);
- assert.deepEqual(day.fixtures[0].prediction,idx[77]);
+test('database API serves league, team, search and status from stored fixtures',async()=>{
+ const e=env(),now=Date.now(),day=new Date(now).toISOString().slice(0,10);
+ const api=provider([{id:1,date:day+'T00:01:00Z',league:203,country:'Turkey',home:10,away:11,homeName:'Galatasaray',awayName:'Fenerbahçe'}]);
+ await refresh(e,now,u=>api.fetcher(u,now));
+ await noProvider(async()=>{
+  const l=await (await get(e,'/api/db/league/203')).json();assert.equal(l.fixtures.length,1);assert.equal(l.league.country,'Turkey');
+  const t=await (await get(e,'/api/db/team/11')).json();assert.equal(t.team.name,'Fenerbahçe');
+  const s=await (await get(e,'/api/db/search?q=fener')).json();assert.equal(s.results[0].id,11);
+  const st=await (await get(e,'/api/db/status')).json();assert.equal(st.counts.fixtures,1);assert.equal(st.requestsToday,1);
+  const dir=await (await get(e,'/api/db/leagues')).json();assert.equal(dir.leagues[0].id,203);
+ });
 });

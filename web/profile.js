@@ -131,7 +131,7 @@ let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTim
  ({mergeProfileMatches}=await import('/profile-matches.mjs'));
  try{recentFixtures=(await get('/verified-results.json')).fixtures||[]}catch{}
  labels();
- $('year').replaceChildren(...meta[mode].slice().reverse().map(y=>new Option(y,y)));if(meta[mode].includes(q.get('year')))$('year').value=q.get('year');await selectYear();refreshTeamFeed();setInterval(()=>{if(!document.hidden)refreshTeamFeed()},60000)})().catch(()=>{text('teamName',t('Profile unavailable','Takım profili bulunamadı'));$('back').href='/';text('back','Ordinal XI')});
+ $('year').replaceChildren(...meta[mode].slice().reverse().map(y=>new Option(y,y)));if(meta[mode].includes(q.get('year')))$('year').value=q.get('year');await selectYear();refreshTeamFeed();setInterval(()=>{if(!document.hidden)refreshTeamFeed()},5*60000)})().catch(()=>{text('teamName',t('Profile unavailable','Takım profili bulunamadı'));$('back').href='/';text('back','Ordinal XI')});
 
 function renderStaff(){
  text('staffTitle',term('coaches'));text('staffNote',term('formula')+' '+term('coachImpactFormula'));
@@ -150,7 +150,7 @@ function renderStaff(){
 
 async function refreshTeamFeed(){
  try{
-  const response=await fetch('/api/fixtures/team/'+mode+'/'+id,{cache:'no-store'});
+  const response=await fetch('/api/fixtures/team/'+mode+'/'+id);
   if(!response.ok)throw Error('Feed unavailable');
   feedState=await response.json();recentFixtures=feedState.fixtures||recentFixtures;
   if(matches)renderMatches();

@@ -1,15 +1,23 @@
+import {relevant,CLUB_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
-import {nextRefresh} from './cadence.mjs';
 import {updateElo} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
-// Shared server feed. All provider credentials stay in the Worker environment.
-export const INTERVAL = 20 * 60 * 1000;
-const META = 'football/control.json';
-const PREDICTIONS = 'football/predictions-index.json';
-export const isoDay = n => new Date(n).toISOString().slice(0,10);
-const json = (data,status=200) => Response.json(data,{status,headers:{'Cache-Control':'no-store'}});
-async function read(bucket,key){const o=await bucket.get(key);return o ? {data:await o.json(),etag:o.etag} : {data:null,etag:null};}
-export function compact(m){return {id:m.fixture.id,date:m.fixture.date,status:m.fixture.status.short,elapsed:m.fixture.status.elapsed,league:{id:m.league.id,name:m.league.name,country:m.league.country,season:m.league.season},home:{id:m.teams.home.id,name:m.teams.home.name},away:{id:m.teams.away.id,name:m.teams.away.name},goals:m.goals,score:m.score};}
+import {plan,used,inPlay,LIMIT,DAY,MIN} from './planner.mjs';
+import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
+export {isoDay};
+// Provider credentials stay in the Worker environment. Visitors only read.
+export const INTERVAL=5*MIN;            // cron period; live polls are 5-20 minutes apart
+const META='football/control.json',PREDICTIONS='football/predictions-index.json',WEEK='football/week.json',LEAGUES='football/db/leagues.json';
+const API='https://v3.football.api-sports.io/';
+// D1 free plan: 100k rows written/day (indexes count). A new worldwide day costs ~12-15k,
+// so spare history work stops at 60k to leave room for today's live updates.
+export const WRITE_BUDGET=60000;
+const json=(data,status=200,cache='no-store')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
+async function read(bucket,key){const o=await bucket.get(key);return o?{data:await o.json(),etag:o.etag}:{data:null,etag:null};}
+export function compact(m){return {id:m.fixture.id,date:m.fixture.date,status:m.fixture.status.short,elapsed:m.fixture.status.elapsed,league:{id:m.league.id,name:m.league.name,country:m.league.country,season:m.league.season,logo:m.league.logo??null},home:{id:m.teams.home.id,name:m.teams.home.name,logo:m.teams.home.logo??null},away:{id:m.teams.away.id,name:m.teams.away.name,logo:m.teams.away.logo??null},goals:m.goals,score:m.score,round:m.league.round??null};}
+// R2 day files keep only what the existing features use (target competitions and the
+// leagues that receive pre-match estimates). The full worldwide record lives in D1.
+const kept=m=>relevant(m)||predictable(m);
 export function providerError(response,data){
  const errors=JSON.stringify(data?.errors||{}).toLowerCase();
  if(response.status===429||/rate.?limit|quota|request limit|requests limit/.test(errors))return 'provider_quota_exhausted';
@@ -17,130 +25,188 @@ export function providerError(response,data){
  if(/subscription|plan|access|season/.test(errors))return 'provider_plan_restricted';
  return 'provider_unavailable';
 }
-export async function refresh(env,now=Date.now(),fetcher=fetch,requestedDate=null){
- const b=env.BUCKET;
+const KNOWN=['provider_quota_exhausted','provider_auth_failed','provider_plan_restricted','provider_unavailable','lease_lost','database_unavailable'];
+async function call(fetcher,env,path){
+ const response=await fetcher(API+path,{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});
+ const data=await response.json();
+ if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response))throw new Error(providerError(response,data));
+ return data.response;
+}
+// Attach frozen pre-kickoff estimates (shared index survives date changes).
+function withPredictions(list,previous,frozen,now){
+ const old=new Map((previous||[]).map(m=>[m.id,m]));
+ return list.map(m=>{
+  const saved=old.get(m.id),prior=saved?.prediction||(predictable(m)?frozen.items[m.id]:null);
+  m.prediction=prior?.homeProviderId===m.home.id&&prior?.awayProviderId===m.away.id?prior:null;
+  if(!m.prediction){const e=prediction(m,now);if(e){m.prediction={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=m.prediction;frozen.changed=true;}}
+  return m;
+ });
+}
+async function rebuildWeek(b,now){
+ const days=await Promise.all(Array.from({length:8},(_,i)=>isoDay(now+i*DAY)).map(async date=>(await read(b,'football/days/'+date+'.json')).data||{date,updatedAt:null,fixtures:[]}));
+ await b.put(WEEK,JSON.stringify({builtAt:new Date(now).toISOString(),days}));
+}
+// One wake of the scheduler (or one operator refresh). Runs at most one provider job.
+export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}){
+ const b=env.BUCKET,db=env.DB||null;
  if(!b||!env.API_FOOTBALL_KEY)return {error:'feed_not_configured'};
- const old=await read(b,META), state=old.data||{}, day=isoDay(now);
- if(state.schemaVersion===3&&state.nextAttempt>now&&!await b.get('football/live-elo.json'))await updateElo(b);
- if(state.schemaVersion===3&&state.nextAttempt>now)return {cached:true,nextAttempt:state.nextAttempt,error:state.error||null};
- const count=state.day===day?(state.requests||0):0;
- if(count>=88)return {error:'daily_budget_reached',nextAttempt:Date.parse(day)+86400000};
- // Conditional R2 write is the global lock: concurrent visitors share one upstream request.
- const lease={...state,schemaVersion:3,day,requests:count+1,nextAttempt:now+INTERVAL,lastAttempt:now,error:null,warnings:[],eloError:null};
- const claim=await b.put(META,JSON.stringify(lease),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
+ const old=await read(b,META),state={...(old.data||{})},day=isoDay(now);
+ if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(state.error==='provider_quota_exhausted')state.error=null;}
+ if(state.quotaDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
+ const today=(await read(b,'football/days/'+day+'.json')).data;
+ const p=plan(state,now,today?.fixtures||[]);
+ let job=p.job;
+ if(!job&&manual&&LIMIT-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
+ // Spare requests: decide the concrete target before reserving quota.
+ if(job?.type==='spare'){
+  if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;
+  else{
+   // Alternate coach records and history so neither starves the other.
+   const history=state.backfill?.blocked?null:{type:'date',date:state.backfill?.cursor||isoDay(now-8*DAY),reason:'history'};
+   const team=state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')?null:await coachDue(db,CLUB_LEAGUES,now);
+   job=team?{type:'coach',team}:history;
+   if(job)state.spareTurn=job.type;
+  }
+ }
+ if(!job){
+  // Free work while idle: copy already-saved R2 days into the database once.
+  if(db&&!state.seeded){
+   for(let i=-1;i<=8;i++){const d=isoDay(now-i*DAY),snap=(await read(b,'football/days/'+d+'.json')).data;
+    if(snap?.fixtures?.length)await store(db,rows(snap.fixtures.map(m=>({fixture:{id:m.id,date:m.date,status:{short:m.status,elapsed:m.elapsed}},league:m.league,teams:{home:m.home,away:m.away},goals:m.goals,score:m.score})),now));}
+   state.seeded=true;state.nextAttempt=p.nextAttempt;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
+   return {cached:true,seeded:true,nextAttempt:p.nextAttempt};
+  }
+  if(state.nextAttempt!==p.nextAttempt&&Math.abs((state.nextAttempt||0)-p.nextAttempt)>MIN){
+   state.nextAttempt=p.nextAttempt;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
+  }
+  return {cached:true,nextAttempt:p.nextAttempt,error:state.error||null};
+ }
+ // Reserve the request durably before contacting the provider (global lock).
+ state.requests=used(state,now)+1;state.lastAttempt=now;state.warnings=[];
+ const claim=await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
  if(!claim)return {cached:true};
- const dates=[day];
- // Prioritize a selected recent date; never let arbitrary dates drain the quota.
- if(requestedDate&&requestedDate!==day&&Math.abs(Date.parse(requestedDate)-Date.parse(day))<=7*86400000&&count<60){
-  const requested=await read(b,'football/days/'+requestedDate+'.json');
-  if(!requested.data?.updatedAt||now-Date.parse(requested.data.updatedAt)>=3*3600000)dates.push(requestedDate);
- }
- // Revisit a recent day every three hours to catch postponed/late-corrected results.
- if(now-(state.backfillAt||0)>=3*3600000 && count<87){
-  const offset=(state.backfillOffset||0)%7+1;dates.push(isoDay(now-86400000),isoDay(now-offset*86400000));lease.backfillOffset=offset;
- }
- // Warm the next seven dates gradually, at most one extra request per refresh.
- // Stop optional work at 60 requests to reserve the rest for today's scores.
- if(count<60){
-  const future=state.future||{};
-  for(let offset=1;offset<=7;offset++){
-   const date=isoDay(now+offset*86400000);
-   if((!future[date]||now-future[date]>=24*3600000)&&!(state.futureDenied?.[date]>now)){dates.push(date);break;}
-  }
- }
- let completed=0,attempted=0;let leaseEtag=claim.etag;
+ const result={job:job.type+(job.date?':'+job.date:'')+(job.reason?':'+job.reason:''),updated:0,error:null};
  const frozen={items:(await read(b,PREDICTIONS)).data||{},changed:false};
+ let touchedWindow=false;
  try{
-  for(const date of [...new Set(dates)]){
-   if(lease.requests>=88&&attempted)break;
-   try{
-   if(attempted){lease.requests++;const reservation=await b.put(META,JSON.stringify(lease),{onlyIf:{etagMatches:leaseEtag}});if(!reservation)throw new Error('lease_lost');leaseEtag=reservation.etag;}
-   attempted++;
-   const response=await fetcher('https://v3.football.api-sports.io/fixtures?date='+date,{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});
-   const data=await response.json();
-   if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response)){
-    throw new Error(providerError(response,data));
-   }
-   const previous=await read(b,'football/days/'+date+'.json');
-   const oldFixtures=new Map((previous.data?.fixtures||[]).map(m=>[m.id,m]));
-   const fixtures=[];
-   for(const source of data.response){
-    const m=compact(source), saved=oldFixtures.get(m.id);
-    // Fixture-level records preserve pre-kickoff predictions if its date changes.
-    // Prior estimates are frozen before kickoff. One shared index (read once per
-    // refresh) replaces per-fixture objects to stay inside the Workers Free
-    // subrequest budget; it still survives a fixture moving to another date.
-    const prior=saved?.prediction||(predictable(m)?frozen.items[m.id]:null);
-    m.prediction=prior?.homeProviderId===m.home.id&&prior?.awayProviderId===m.away.id?prior:null;
-    if(!m.prediction){
-     const estimate=prediction(m,now);
-     if(estimate){m.prediction={...estimate,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=m.prediction;frozen.changed=true;}
+  if(job.type==='coach'){
+   const list=await call(fetcher,env,'coachs?team='+job.team);
+   let r;try{r=await storeCoaches(db,job.team,list,now)}catch(e){state.dbError={at:now,job:result.job,message:String(e?.message||e).slice(0,200)};state.dbBlockedDay=day;throw new Error('database_unavailable')}
+   state.dbWrites=(state.dbWrites||0)+r.written;
+   state.coachesChecked=(state.coachesChecked||0)+1;result.updated=r.coaches;
+  }else{
+   const source=await call(fetcher,env,job.type==='live'?'fixtures?live=all':'fixtures?date='+job.date);
+   // The database never blocks the score feed: a D1 failure (e.g. the free plan's
+   // daily write limit) is reported and the R2 feed below still updates.
+   if(db)try{
+    const data=rows(source,now),r=await store(db,data);
+    state.dbWrites=(state.dbWrites||0)+r.written;
+    const c=state.counts||{fixtures:0,teams:0,leagues:0};for(const k in r.added)c[k]=(c[k]||0)+r.added[k];state.counts=c;
+    if(job.type==='date')state.dbWrites+=await recordDay(db,job.date,data.fixtures.length,job.reason,now);
+    if(r.added.leagues||!(now-(state.leaguesBuiltAt||0)<DAY)){await b.put(LEAGUES,JSON.stringify({builtAt:new Date(now).toISOString(),leagues:await leagueDirectory(db)}));state.leaguesBuiltAt=now;}
+    state.dbError=null;
+   }catch(e){state.dbError={at:now,job:result.job,message:String(e?.message||e).slice(0,200)};state.dbBlockedDay=day;if(job.reason==='history')throw new Error('database_unavailable');}
+   const list=source.filter(m=>m?.fixture&&m.league&&m.teams).map(compact).filter(kept);
+   if(job.type==='live'){
+    state.liveAt=now;
+    if(today){
+     const fresh=new Map(list.map(m=>[m.id,m]));let changed=false;
+     const fixtures=today.fixtures.map(m=>{const f=fresh.get(m.id);if(!f)return m;changed=true;return {...m,status:f.status,elapsed:f.elapsed,goals:f.goals,score:f.score};});
+     // An expected in-play target match missing from the live list has finished,
+     // been postponed or not started: refresh today's schedule on the next wake.
+     const flagged=new Set(state.flagged||[]);
+     for(const m of today.fixtures)if(relevant(m)&&inPlay(m,now-10*MIN)&&!fresh.has(m.id)&&!flagged.has(m.id)){state.finishPending=true;flagged.add(m.id);}
+     state.flagged=[...flagged];
+     if(changed){const snap={...today,updatedAt:new Date(now).toISOString(),fixtures};await b.put('football/days/'+day+'.json',JSON.stringify(snap));await b.put('football/latest.json',JSON.stringify(snap));touchedWindow=true;}
     }
-    fixtures.push(m);
+    result.updated=list.length;
+   }else{
+    const date=job.date,inWindow=Math.abs(Date.parse(date)-Date.parse(day))<=7*DAY;
+    if(inWindow){
+     const previous=(await read(b,'football/days/'+date+'.json')).data;
+     const snapshot={date,updatedAt:new Date(now).toISOString(),fixtures:withPredictions(list,previous?.fixtures,frozen,now)};
+     await b.put('football/days/'+date+'.json',JSON.stringify(snapshot));touchedWindow=true;
+     if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));state.todayDay=day;state.todayAt=now;state.finishPending=false;if(state.flaggedDay!==day){state.flagged=[];state.flaggedDay=day;}}
+    }
+    if(job.reason==='yesterday')state.yesterdayDay=day;
+    if(job.reason==='future')state.future={...state.future,[date]:now};
+    if(job.reason==='history'){state.backfill={...state.backfill,cursor:isoDay(Date.parse(date)-DAY),days:(state.backfill?.days||0)+1,last:date};}
+    result.updated=source.length;
    }
-   const snapshot={date,updatedAt:new Date(now).toISOString(),fixtures};
-   await b.put('football/days/'+date+'.json',JSON.stringify(snapshot));
-   if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));lease.lastSuccess=now;}
-   if(date>day)lease.future={...lease.future,[date]:now};
-   if(date<day)lease.backfillAt=now;
-   completed++;
-   }catch(error){
-    const code=['provider_quota_exhausted','provider_auth_failed','provider_plan_restricted','provider_unavailable','lease_lost'].includes(error.message)?error.message:error.name==='TimeoutError'?'provider_timeout':'provider_unavailable';
-    lease.warnings.push({date,code});
-    if(date>day&&code==='provider_plan_restricted')lease.futureDenied={...lease.futureDenied,[date]:now+24*3600000};
-    if(date===day)lease.error=code;
-    if(['provider_quota_exhausted','provider_auth_failed','lease_lost'].includes(code)){lease.error=code;break;}
-   }
+   state.lastSuccess=now;
   }
-  const current=await read(b,'football/days/'+day+'.json');
-  lease.nextAttempt=lease.error==='provider_quota_exhausted'?Date.parse(day)+86400000:lease.error?now+INTERVAL:nextRefresh(current.data?.fixtures||[],now,lease.requests);
- }catch{lease.error=lease.error||'provider_unavailable';}
- if(frozen.changed){
-  // Keep the index small: estimates for fixtures more than 45 days old are no longer needed.
-  for(const [id,p] of Object.entries(frozen.items))if(now-Date.parse(p.capturedAt)>45*86400000)delete frozen.items[id];
-  try{await b.put(PREDICTIONS,JSON.stringify(frozen.items));}catch{lease.warnings.push({code:'prediction_index_write_failed'});}
+ }catch(error){
+  const code=KNOWN.includes(error.message)?error.message:error.name==='TimeoutError'?'provider_timeout':'provider_unavailable';
+  result.error=code;state.warnings=[{date:job.date||null,job:job.type,code}];
+  if(code==='provider_quota_exhausted'){state.quotaDay=day;state.error=code;}
+  else if(code==='provider_plan_restricted'&&job.reason==='history')state.backfill={...state.backfill,blocked:{date:job.date,code,at:now}};
+  else if(code==='provider_plan_restricted'&&job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+DAY};
+  else if(code==='provider_plan_restricted'&&job.type==='coach')state.coachBlockedUntil=now+7*DAY;
+  else if(job.type==='live'||job.date===day)state.error=code;
  }
- try{await updateElo(b);}catch{lease.eloError='elo_update_failed';}
- await b.put(META,JSON.stringify(lease),{onlyIf:{etagMatches:leaseEtag}});
- return {updated:completed,nextAttempt:lease.nextAttempt,error:lease.error,warnings:lease.warnings};
+ if(!result.error&&(job.type==='live'||job.date===day))state.error=null;
+ if(frozen.changed){
+  for(const [id,p] of Object.entries(frozen.items))if(now-Date.parse(p.capturedAt)>45*DAY)delete frozen.items[id];
+  try{await b.put(PREDICTIONS,JSON.stringify(frozen.items));}catch{state.warnings.push({code:'prediction_index_write_failed'});}
+ }
+ if(touchedWindow){
+  try{await rebuildWeek(b,now);}catch{state.warnings.push({code:'week_build_failed'});}
+  try{await updateElo(b);state.eloError=null;}catch{state.eloError='elo_update_failed';}
+ }
+ const after=(await read(b,'football/days/'+day+'.json')).data;
+ state.nextAttempt=state.quotaDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[]).nextAttempt;
+ await b.put(META,JSON.stringify(state),{onlyIf:{etagMatches:claim.etag}});
+ return {...result,nextAttempt:state.nextAttempt,requests:state.requests,warnings:state.warnings};
 }
 // Constant-time comparison for the operator refresh token.
 function sameSecret(a,b){if(typeof a!=='string'||typeof b!=='string'||!b)return false;let d=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)d|=(a.charCodeAt(i)||0)^(b.charCodeAt(i)||0);return d===0;}
+const validDay=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(Date.parse(d))&&isoDay(Date.parse(d))===d;
+// Browser cache lifetimes: live data briefly, settled history for longer.
+export function cacheFor(date,now=Date.now()){
+ const age=Date.parse(day0(now))-Date.parse(date);
+ return age>2*DAY?'public, max-age=3600':age>0?'public, max-age=600':'public, max-age=60';
+}
+const day0=now=>isoDay(now);
 // publicMode (standalone Cloudflare): visitors only read; the cron trigger or an
 // operator holding REFRESH_TOKEN is the sole caller that may spend provider quota.
-export async function liveRoute(request,env,{publicMode=false}={}){
+export async function liveRoute(request,env,{publicMode=true}={}){
  const url=new URL(request.url);
  const teamPath=url.pathname.match(/^\/api\/fixtures\/team\/(clubs|nations)\/([a-f0-9]{16})$/);
- if(teamPath){if(request.method!=='GET')return json({error:'method_not_allowed'},405);return json(await teamFeed(env,teamPath[1],teamPath[2]));}
- if(url.pathname==='/api/elo/live'){if(request.method!=='GET')return json({error:'method_not_allowed'},405);const snapshot=env.BUCKET?await read(env.BUCKET,'football/live-elo.json'):null;return json(snapshot?.data||{error:'not_generated'},snapshot?.data?200:503);}
+ if(teamPath){if(request.method!=='GET')return json({error:'method_not_allowed'},405);return json(await teamFeed(env,teamPath[1],teamPath[2]),200,'public, max-age=60');}
+ if(url.pathname==='/api/elo/live'){if(request.method!=='GET')return json({error:'method_not_allowed'},405);const snapshot=env.BUCKET?await read(env.BUCKET,'football/live-elo.json'):null;return json(snapshot?.data||{error:'not_generated'},snapshot?.data?200:503,'public, max-age=300');}
  if(url.pathname!=='/api/fixtures'&&url.pathname!=='/api/fixtures/refresh')return null;
  if(!['GET','POST'].includes(request.method))return json({error:'method_not_allowed'},405);
  if(url.pathname.endsWith('/refresh')&&request.method!=='POST')return json({error:'method_not_allowed'},405);
- // The Site remains owner-private; Sites dispatch authenticates visitors and unattended jobs.
- const requestedDate=url.searchParams.get('date');
- if(requestedDate&&(!/^\d{4}-\d{2}-\d{2}$/.test(requestedDate)||!Number.isFinite(Date.parse(requestedDate))||isoDay(Date.parse(requestedDate))!==requestedDate))return json({error:'invalid_date'},400);
  if(request.method==='POST'&&!url.pathname.endsWith('/refresh'))return json({error:'method_not_allowed'},405);
- let result={};
- if(!publicMode)result=await refresh(env,Date.now(),fetch,requestedDate);
- else if(request.method==='POST'){
+ const requestedDate=url.searchParams.get('date');
+ if(requestedDate&&!validDay(requestedDate))return json({error:'invalid_date'},400);
+ if(request.method==='POST'){
   const token=(request.headers.get('Authorization')||'').replace(/^Bearer\s+/i,'');
-  if(!sameSecret(token,env.REFRESH_TOKEN))return json({error:'unauthorized'},401);
-  result=await refresh(env,Date.now(),fetch,requestedDate);
+  if(!publicMode||!sameSecret(token,env.REFRESH_TOKEN))return json({error:'unauthorized'},401);
+  const result=await refresh(env,Date.now(),fetch,{manual:true});
   return json(result,result.error==='feed_not_configured'?503:200);
  }
- if(!env.BUCKET)return json(result,503);
+ if(!env.BUCKET)return json({error:'feed_not_configured'},503);
+ const control=(await read(env.BUCKET,META)).data||{},now=Date.now();
+ const meta={source:'API-Football',dateTimezone:'UTC',nextAttempt:control.nextAttempt||null,error:control.error||null,warnings:control.warnings||[],eloError:control.eloError||null,intervalSeconds:INTERVAL/1000};
  if(url.searchParams.get('window')==='week'){
-  const days=await Promise.all(Array.from({length:8},(_,i)=>isoDay(Date.now()+i*86400000)).map(async date=>{
-   const snap=await read(env.BUCKET,'football/days/'+date+'.json');
-   return snap.data||{date,updatedAt:null,fixtures:[]};
-  }));
-  const control=await read(env.BUCKET,META);
-  return json({days,fixtures:days.flatMap(d=>d.fixtures),missingDates:days.filter(d=>!d.updatedAt).map(d=>d.date),error:result.error||control.data?.error||null});
+  let week=(await read(env.BUCKET,WEEK)).data;
+  const first=isoDay(now);
+  if(!week||week.days?.[0]?.date!==first){await rebuildWeek(env.BUCKET,now);week=(await read(env.BUCKET,WEEK)).data;}
+  return json({...meta,days:week.days,fixtures:week.days.flatMap(d=>d.fixtures),missingDates:week.days.filter(d=>!d.updatedAt).map(d=>d.date)},200,'public, max-age=60');
  }
- const date=url.searchParams.get('date')||isoDay(Date.now());
- if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return json({error:'invalid_date'},400);
- const snap=await read(env.BUCKET,'football/days/'+date+'.json');
- const control=await read(env.BUCKET,META);
- const data=snap.data||{date,updatedAt:null,fixtures:[]};
- return json({...data,source:'API-Football',dateTimezone:'UTC',warnings:control.data?.warnings||[],eloError:control.data?.eloError||null,intervalSeconds:INTERVAL/1000,nextAttempt:control.data?.nextAttempt||null,stale:!data.updatedAt||(date===isoDay(Date.now())&&Date.now()-Date.parse(data.updatedAt)>INTERVAL*2),error:result.error||control.data?.error||null,eloStatus:'Results feed; historical Elo rebuild is separate.'});
+ const date=requestedDate||isoDay(now);
+ const saved=(await read(env.BUCKET,'football/days/'+date+'.json')).data;
+ let fixtures=saved?.fixtures||[],updatedAt=saved?.updatedAt||null;
+ if(env.DB){
+  // Worldwide record from D1; frozen estimates and live merges come from the R2 day file.
+  const world=await dayFixtures(env.DB,date),extra=new Map(fixtures.map(m=>[m.id,m]));
+  if(world.fixtures.length){
+   fixtures=world.fixtures.map(m=>{const r=extra.get(m.id);return r?{...m,status:r.status,elapsed:r.elapsed,goals:r.goals,score:{...m.score,...r.score},prediction:r.prediction||null}:{...m,prediction:null}});
+   const fetched=world.fetchedAt?new Date(world.fetchedAt).toISOString():null;
+   updatedAt=[updatedAt,fetched].filter(Boolean).sort().at(-1)||null;
+  }
+ }
+ const stale=!updatedAt||(date===isoDay(now)&&control.nextAttempt&&now>control.nextAttempt+20*MIN);
+ return json({...meta,date,updatedAt,fixtures,stale,eloStatus:'Results feed; historical Elo rebuild is separate.'},200,cacheFor(date,now));
 }

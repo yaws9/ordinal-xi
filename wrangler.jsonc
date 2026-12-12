@@ -19,10 +19,19 @@
   // Live feed state: day buckets, control record, provisional Elo, audits.
   "r2_buckets": [{ "binding": "BUCKET", "bucket_name": "ordinal-xi-live" }],
 
-  // Wake every 15 minutes. cadence.mjs decides whether the provider is called:
-  // 15 min with 4+ live target matches, 20 min with 1-3, hourly when quiet,
-  // and slower whenever the 88/day budget would not last until UTC midnight.
-  "triggers": { "crons": ["*/15 * * * *"] },
+  // World database: every fixture, team and league seen, plus coach records.
+  // Schema: migrations/ (applied by CI before each deploy).
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "ordinal-xi-db",
+    "database_id": "777b677e-8dd5-4a01-89ea-021769f02a64",
+    "migrations_dir": "migrations"
+  }],
+
+  // Wake every 5 minutes. planner.mjs decides whether the provider is called:
+  // live target matches share the remaining daily budget (5-20 min apart);
+  // quiet wakes cost one R2 read; leftover quota goes to coaches and history.
+  "triggers": { "crons": ["*/5 * * * *"] },
 
   "observability": { "enabled": true }
 

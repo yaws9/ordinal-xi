@@ -1,0 +1,39 @@
+// Read-only world database API. Every response is browser-cacheable; nothing here
+// can spend provider quota.
+import {league,team,search,dayFixtures} from './db.mjs';
+const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
+const id=v=>/^\d{1,9}$/.test(v||'')?Number(v):null;
+export async function dbRoute(request,env){
+ const url=new URL(request.url);
+ if(!url.pathname.startsWith('/api/db/'))return null;
+ if(request.method!=='GET')return json({error:'method_not_allowed'},405,'no-store');
+ if(!env.DB||!env.BUCKET)return json({error:'database_not_configured'},503,'no-store');
+ const [,,,kind,arg]=url.pathname.split('/');
+ if(kind==='status'){
+  const c=(await (await env.BUCKET.get('football/control.json'))?.json())||{};
+  return json({counts:c.counts||null,requestsToday:c.requests||0,dbWritesToday:c.dbWrites||0,nextAttempt:c.nextAttempt||null,lastSuccess:c.lastSuccess||null,
+   history:c.backfill||null,coachesChecked:c.coachesChecked||0,error:c.error||null,databaseError:c.dbError||null},200,'public, max-age=60');
+ }
+ if(kind==='leagues'){
+  const o=await env.BUCKET.get('football/db/leagues.json');
+  return o?json(await o.json(),200,'public, max-age=3600'):json({leagues:[]},200,'public, max-age=60');
+ }
+ if(kind==='league'){
+  const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
+  const season=id(url.searchParams.get('season'));
+  const data=await league(env.DB,lid,season);return data?json(data):json({error:'not_found'},404,'public, max-age=60');
+ }
+ if(kind==='team'){
+  const tid=id(arg);if(!tid)return json({error:'invalid_id'},400);
+  const data=await team(env.DB,tid,Date.now());return data?json(data,200,'public, max-age=120'):json({error:'not_found'},404,'public, max-age=60');
+ }
+ if(kind==='search'){
+  const q=(url.searchParams.get('q')||'').slice(0,60);
+  return json({results:await search(env.DB,q)},200,'public, max-age=600');
+ }
+ if(kind==='day'){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);
+  return json(await dayFixtures(env.DB,arg),200,'public, max-age=120');
+ }
+ return json({error:'not_found'},404);
+}

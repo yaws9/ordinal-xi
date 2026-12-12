@@ -75,3 +75,13 @@ Bundan sonra `main` dalına yapılan her push önce test edilir, sonra otomatik 
 - **Sıfırdan başlayan canlı veri:** Sites'taki R2 içeriği (fikstür defteri, denetim kayıtları) yeni hesaba taşınamaz. Canlı defter boş başlar. Taşıma 7 gün içinde yapılırsa son 7 günü geriye doğru tarayıp yeniden doldurur. Arşivin başlangıç tarihi 6 Aralık.
 - `AUTOMATIC_UPDATES.md`'deki açık maddeler hâlâ geçerli. Millî maç listesi sağlayıcı kataloğuyla karşılaştırılmalı. Kalıcı model ile tam eşitlik için checkpoint gerekiyor.
 - Haftalık tarihsel yeniden üretim, ham veri dosyaları (`games.parquet`, `results.csv` vb.) depoya veya buluta konduktan sonra GitHub Actions'a eklenecek.
+
+## Dünya veritabanı (D1) ve kota planı — Aralık 2026
+
+- **Veritabanı:** Cloudflare D1 `ordinal-xi-db` (`migrations/` şeması, CI her yayından önce uygular). API'nin gördüğü dünyadaki bütün maçlar, takımlar ve ligler saklanır; satırlar yalnızca değiştiklerinde yeniden yazılır. Hedef turnuvalardaki takımların hoca kayıtları (`coaches`, `coach_career`) haftalık sırayla güncellenir.
+- **Planlayıcı (`live-runtime/worker/planner.mjs`):** zamanlayıcı 5 dakikada bir uyanır, her uyanışta en fazla bir API isteği yapılır. Öncelik: bugünün fikstürü → canlı hedef maçlar (kalan bütçe kalan maç süresine yayılır, en sık 5 dk) → 3 saatte bir yeniden tarama, dünün düzeltmeleri, önümüzdeki 7 gün → yalnızca artan kota: hocalar ve geçmiş günler (dönüşümlü). Simülasyon: yoğun cumartesi 84 istek, gol ortalama 4,9 dk'da sitede.
+- **R2:** gün dosyaları artık yalnızca hedef ligleri tutar (küçük, hızlı); dünya geneli D1'de. Haftalık görünüm tek dosya (`football/week.json`).
+- **Yeni API:** `/api/db/status`, `/api/db/leagues`, `/api/db/league/:id?season=`, `/api/db/team/:id`, `/api/db/search?q=`, `/api/db/day/:tarih`. Hepsi salt okunur ve tarayıcı önbelleklidir.
+- **Yeni sayfalar:** `/world/` (lig rehberi ve arama), `/world/league/?id=`, `/world/team/?id=`. `/live/` artık her tarihi veritabanından gösterir.
+- **Ücretsiz plan sınırları:** D1 günde 100 bin satır yazımına izin verir (indeksler dahil). Yeni bir dünya günü yaklaşık 12-15 bin yazım tutar; geçmiş taraması 60 bin yazımda durur (günde yaklaşık 3-4 geçmiş gün). Veritabanı hata verirse skor akışı R2 üzerinden devam eder, hata `/api/db/status` içinde `databaseError` olarak görünür. Daha hızlı geçmiş için Workers Paid (ayda 5 $) yazım sınırını ayda 50 milyona çıkarır.
+- **Geçmiş sınırı:** API planı eski sezonlara izin vermezse tarama o tarihte durur ve `history.blocked` olarak raporlanır; kota boşa harcanmaz.

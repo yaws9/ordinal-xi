@@ -1,87 +1,116 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {refresh,INTERVAL,liveRoute} from './live.mjs';
-class Bucket{
- constructor(){this.items=new Map();this.seq=0}
- async get(k){const o=this.items.get(k);return o?{etag:o.etag,json:async()=>JSON.parse(o.value)}:null}
- async put(k,value,options={}){const o=this.items.get(k),c=options.onlyIf;if(c?.etagMatches&&o?.etag!==c.etagMatches)return null;if(c?.etagDoesNotMatch==='*'&&o)return null;const next={value,etag:String(++this.seq)};this.items.set(k,next);return next}
+import {refresh,liveRoute} from './live.mjs';
+import {Bucket,D1,provider} from './test-helpers.mjs';
+import {LIMIT,RESERVE} from './planner.mjs';
+const M=60000,H=3600000,DAY=86400000;
+const T=d=>Date.parse(d);
+// A busy Saturday in the target leagues (UTC kickoffs) plus worldwide noise.
+const ko={39:['12:30','15:00','15:00','15:00','15:00','15:00','17:30'],140:['13:00','15:15','17:30','20:00'],135:['11:30','14:00','17:00','19:45'],78:['14:30','14:30','14:30','14:30','14:30','17:30'],61:['16:00','18:00','20:05'],203:['10:30','13:00','16:00','19:00']};
+function saturday(date='2026-12-12',world=400){
+ const out=[];let id=1,team=1;
+ for(const [l,times] of Object.entries(ko))for(const t of times)out.push({id:id++,date:date+'T'+t+':00Z',league:Number(l),home:team++,away:team++});
+ for(let i=0;i<world;i++)out.push({id:10000+i,date:date+'T'+String(8+i%14).padStart(2,'0')+':00:00Z',league:1000+i%120,home:50000+2*i,away:50001+2*i});
+ return out;
 }
-const now=Date.parse('2026-12-05T12:00:00Z');
-const fixture={fixture:{id:1,date:'2026-12-05T12:00:00Z',status:{short:'1H',elapsed:15}},league:{id:2,name:'Champions League',country:'World',season:2026},teams:{home:{id:1,name:'A'},away:{id:2,name:'B'}},goals:{home:1,away:0},score:{}};
-const response=()=>Response.json({errors:[],response:[fixture]});
-test('concurrent visitors share one refresh, then cache across requests',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};let calls=0;const f=async()=>{calls++;return response()};
- await Promise.all(Array.from({length:12},()=>refresh(env,now,f)));assert.equal(calls,3); // today + one catch-up day + one future date
- await refresh(env,now+1000,f);assert.equal(calls,3);
- await refresh(env,now+INTERVAL,f);assert.equal(calls,5);
- assert.equal((await (await env.BUCKET.get('football/control.json')).json()).requests,5);
-});
-test('provider failures retain saved scores, throttle retries',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};await refresh(env,now,async()=>response());
- let n=0;const fail=async()=>{n++;return Response.json({errors:{requests:'quota'}},{status:429})};
- const result=await refresh(env,now+INTERVAL,fail);assert.equal(result.error,'provider_quota_exhausted');
- await refresh(env,now+INTERVAL*2,fail);assert.equal(n,1);
- assert.equal((await (await env.BUCKET.get('football/latest.json')).json()).fixtures[0].goals.home,1);
-});
-test('empty successful feed replaces finished old live records',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};await refresh(env,now,async()=>response());
- await refresh(env,now+INTERVAL,async()=>Response.json({errors:[],response:[]}));
- assert.deepEqual((await (await env.BUCKET.get('football/latest.json')).json()).fixtures,[]);
-});
-test('daily budget guards upstream and resets on UTC day boundary',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};await env.BUCKET.put('football/control.json',JSON.stringify({day:'2026-12-05',requests:88}));let calls=0;
- await refresh(env,now,async()=>{calls++;return response()});assert.equal(calls,0);
- await refresh(env,now+86400000,async()=>{calls++;return response()});assert.equal(calls,3);
-});
-test('missing secret fails closed and refresh needs POST',async()=>{
- assert.equal((await refresh({BUCKET:new Bucket()},now)).error,'feed_not_configured');
- const r=await liveRoute(new Request('https://example.test/api/fixtures/refresh'),{});assert.equal(r.status,405);
-});
-
-test('optional future warming cannot consume the live-score reserve',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};
- await env.BUCKET.put('football/control.json',JSON.stringify({day:'2026-12-05',requests:87,backfillAt:now}));
- let calls=0;await refresh(env,now,async()=>{calls++;return response()});
- assert.equal(calls,1);assert.equal((await (await env.BUCKET.get('football/control.json')).json()).requests,88);
-});
-test('invalid dates and wrong methods do not consume provider requests',async()=>{
- for(const [path,method,status] of [['/api/fixtures?date=2026-02-30','GET',400],['/api/fixtures','POST',405]]){
-  const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};
-  assert.equal((await liveRoute(new Request('https://example.test'+path,{method}),env)).status,status);
-  assert.equal(await env.BUCKET.get('football/control.json'),null);
+async function runDay(env,api,start,end,step=5*M){
+ const wakes=[];
+ for(let t=start;t<end;t+=step){
+  const before=api.calls.length,q=env.DB?.queries||0,ops=env.BUCKET.ops;
+  await refresh(env,t,u=>api.fetcher(u,t));
+  wakes.push({t,calls:api.calls.length-before,queries:(env.DB?.queries||0)-q,ops:env.BUCKET.ops-ops});
  }
+ return wakes;
+}
+test('busy Saturday: quota respected, every result final, goals seen within minutes',async()=>{
+ const sched=saturday(),api=provider(sched),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'};
+ const start=T('2026-12-12T00:00:00Z'),wakes=await runDay(env,api,start,start+DAY);
+ const requests=api.calls.length;
+ assert.ok(requests<=LIMIT-RESERVE,'requests '+requests);
+ assert.ok(wakes.every(w=>w.calls<=1),'one provider job per wake');
+ assert.ok(wakes.every(w=>w.queries<=20),'D1 queries per wake '+Math.max(...wakes.map(w=>w.queries)));
+ assert.ok(wakes.every(w=>w.ops<60),'R2 operations per wake '+Math.max(...wakes.map(w=>w.ops)));
+ // Every target result is final in R2 (site features) and every fixture worldwide in D1.
+ const r2=env.BUCKET.read('football/days/2026-12-12.json').fixtures;
+ assert.equal(r2.length,28);assert.ok(r2.every(m=>m.status==='FT'),r2.filter(m=>m.status!=='FT').map(m=>m.id+':'+m.status).join());
+ assert.equal(env.DB.db.prepare("SELECT COUNT(*) n FROM fixtures WHERE day='2026-12-12'").get().n,sched.length);
+ assert.equal(env.DB.db.prepare("SELECT COUNT(*) n FROM fixtures WHERE day='2026-12-12' AND league_id IN (39,140,135,78,61,203) AND status<>'FT'").get().n,0);
+ // Freshness: average wait between a live minute and the next provider poll.
+ const polls=wakes.filter(w=>w.calls).map(w=>w.t),live=t=>sched.some(f=>f.id<1000&&t>=T(f.date)&&t<T(f.date)+110*M);
+ let total=0,n=0;for(let t=start;t<start+DAY;t+=M)if(live(t)){total+=(polls.find(p=>p>=t)??start+DAY)-t;n++}
+ const avg=total/n/M;console.log('Saturday: requests',requests,'avg delay min',avg.toFixed(1),'live polls',api.calls.filter(u=>u.includes('live=all')).length);
+ assert.ok(avg<6,'average delay '+avg.toFixed(1));
 });
-
+test('quiet day: spare quota collects coaches, then history going backwards',async()=>{
+ const sched=[...saturday('2026-12-05',20),{id:9001,date:'2026-12-15T19:00:00Z',league:2,home:1,away:2}];
+ const api=provider(sched,{historyFrom:'2026-11-20'}),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'};
+ // Seed the target-league teams (as if seen last week), then run a day with one late match.
+ await runDay(env,api,T('2026-12-05T00:00:00Z'),T('2026-12-05T00:10:00Z'));
+ const quiet=[{id:9002,date:'2026-12-16T20:00:00Z',league:2,home:3,away:4}];sched.push(...quiet);
+ api.calls.length=0;const start=T('2026-12-16T00:00:00Z');await runDay(env,api,start,start+DAY);
+ const coach=api.calls.filter(u=>u.includes('coachs')).length,history=api.calls.filter(u=>/date=2026-12-0[0-8]|date=2026-11/.test(u)).length;
+ console.log('Quiet day: requests',api.calls.length,'coach',coach,'history',history);
+ assert.ok(api.calls.length<=LIMIT-RESERVE);assert.ok(coach>=20,'coach '+coach);assert.ok(history>=5,'history '+history);
+ const c=env.BUCKET.read('football/control.json');assert.ok(c.backfill.cursor<'2026-12-08');
+ assert.ok(env.DB.count('coaches')>=20);
+});
+test('history stops cleanly when the plan does not cover older seasons',async()=>{
+ const api=provider([{id:1,date:'2026-12-16T20:00:00Z',league:2,home:3,away:4}],{historyFrom:'2026-12-07'});
+ const env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'};
+ const start=T('2026-12-16T00:00:00Z');await runDay(env,api,start,start+DAY);
+ const c=env.BUCKET.read('football/control.json');
+ assert.equal(c.backfill.blocked.date,'2026-12-06');assert.equal(c.backfill.blocked.code,'provider_plan_restricted');
+ assert.equal(api.calls.filter(u=>u.includes('2026-12-06')).length,1,'blocked date tried once');
+});
+test('quota exhaustion stops all calls until the UTC reset',async()=>{
+ const env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'};let n=0;
+ const fail=async()=>{n++;return Response.json({errors:{requests:'You have reached the request limit for the day'}})};
+ const t=T('2026-12-12T10:00:00Z');
+ assert.equal((await refresh(env,t,fail)).error,'provider_quota_exhausted');
+ for(let i=1;i<20;i++)await refresh(env,t+i*5*M,fail);assert.equal(n,1);
+ const api=provider([{id:1,date:'2026-12-13T12:00:00Z',league:39,home:1,away:2}]);
+ const r=await refresh(env,T('2026-12-13T00:00:00Z'),u=>api.fetcher(u,T('2026-12-13T00:00:00Z')));assert.equal(r.error,null);
+});
+test('daily budget is never exceeded, even with manual refreshes',async()=>{
+ const env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'},api=provider(saturday());
+ const t=T('2026-12-12T16:00:00Z');for(let i=0;i<120;i++)await refresh(env,t+i*1000,u=>api.fetcher(u,t),{manual:true});
+ assert.equal(api.calls.length,LIMIT);
+});
+test('works without a database (R2 only) and keeps only target leagues in R2',async()=>{
+ const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'k'},api=provider(saturday());
+ await refresh(env,T('2026-12-12T09:00:00Z'),u=>api.fetcher(u,T('2026-12-12T09:00:00Z')));
+ assert.equal(env.BUCKET.read('football/days/2026-12-12.json').fixtures.length,28);
+});
+test('visitor reads: worldwide day from D1, week from one object, no provider calls',async()=>{
+ const env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'},api=provider(saturday());
+ const t=Date.now();const sched=saturday(new Date(t).toISOString().slice(0,10));const p=provider(sched);
+ await refresh(env,t,u=>p.fetcher(u,t));
+ const orig=globalThis.fetch;let calls=0;globalThis.fetch=async()=>{calls++;throw Error('no')};
+ try{
+  const day=await (await liveRoute(new Request('https://x.test/api/fixtures'),env)).json();
+  assert.equal(day.fixtures.length,sched.length);assert.ok(day.fixtures.every(m=>'prediction' in m));
+  const r=await liveRoute(new Request('https://x.test/api/fixtures?window=week'),env);
+  assert.match(r.headers.get('cache-control'),/max-age=60/);const w=await r.json();assert.equal(w.days.length,8);assert.equal(w.fixtures.length,28);
+  assert.equal((await liveRoute(new Request('https://x.test/api/fixtures?date=2026-02-30'),env)).status,400);
+  assert.equal((await liveRoute(new Request('https://x.test/api/fixtures',{method:'POST'}),env)).status,405);
+  assert.equal(calls,0);
+ }finally{globalThis.fetch=orig}
+});
 test('pre-kickoff estimates survive score updates and date changes',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'}, t=Date.parse('2026-12-08T12:00:00Z');
- const m=structuredClone(fixture);m.fixture.date='2026-12-08T20:00:00Z';m.fixture.status.short='NS';m.teams.home.name='Arsenal';m.teams.away.name='Chelsea';m.league.id=39;
- await refresh(env,t,async()=>Response.json({errors:[],response:[m]}));
- const saved=(await (await env.BUCKET.get('football/latest.json')).json()).fixtures[0].prediction;
- assert.ok(saved);m.fixture.status.short='FT';m.goals.home=3;m.fixture.date='2026-12-09T20:00:00Z';
- await refresh(env,t+86400000,async()=>Response.json({errors:[],response:[m]}));
- const next=(await (await env.BUCKET.get('football/latest.json')).json()).fixtures[0];
- assert.deepEqual(next.prediction,saved);assert.equal(next.goals.home,3);
+ const clubs=(await import('./ratings.mjs')).default,eng=clubs.rows.filter(r=>r[1]==='england');
+ const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'k'};
+ const t0=T(clubs.date+'T00:00:00Z')+2*DAY,d1=new Date(t0+DAY).toISOString().slice(0,10),d2=new Date(t0+2*DAY).toISOString().slice(0,10);
+ const sched=[{id:77,date:d1+'T18:00:00Z',league:39,home:1,away:2,homeName:eng[0][0],awayName:eng[1][0]}];
+ const api=provider(sched);
+ await runDay(env,api,t0,t0+6*H);
+ const idx=env.BUCKET.read('football/predictions-index.json');assert.ok(idx[77],'estimate frozen');
+ sched[0].date=d2+'T18:00:00Z';await runDay(env,api,T(d2+'T00:00:00Z'),T(d2+'T19:00:00Z'));
+ assert.deepEqual(env.BUCKET.read('football/days/'+d2+'.json').fixtures[0].prediction,idx[77]);
 });
-
-test('failed optional date does not report a successful current feed as failed',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};
- const result=await refresh(env,now,async url=>url.endsWith('2026-12-05')?response():Response.json({errors:{plan:'Subscription does not allow this season'}}));
- assert.equal(result.error,null);assert.equal(result.updated,1);assert.equal(result.warnings.length,2);
- const state=await (await env.BUCKET.get('football/control.json')).json();
- assert.equal(state.requests,3);assert.equal(state.lastSuccess,now);assert.equal(state.warnings[0].code,'provider_plan_restricted');
-});
-test('successful retry clears previous provider errors',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};
- await refresh(env,now,async()=>{throw new Error('offline')});
- const r=await refresh(env,now+INTERVAL,async()=>response());assert.equal(r.error,null);
-});
-test('selected recent missing date is fetched before optional discovery',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};const urls=[];
- await refresh(env,now,async url=>{urls.push(url);return response()},'2026-12-03');
- assert.ok(urls[1].endsWith('2026-12-03'));assert.ok(await env.BUCKET.get('football/days/2026-12-03.json'));
-});
-test('successful final quota response is retained; HTTP 200 quota errors are classified',async()=>{
- const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'test'};
- const r=await refresh(env,now,async()=>Response.json({errors:{requests:'You have reached the request limit for the day'}}));
- assert.equal(r.error,'provider_quota_exhausted');
+test('a failing database never stops the score feed',async()=>{
+ const db=new D1();db.prepare=()=>{throw new Error('D1_ERROR: too many rows written')};db.batch=async()=>{throw new Error('D1_ERROR: too many rows written')};
+ const env={BUCKET:new Bucket(),DB:db,API_FOOTBALL_KEY:'k'},api=provider(saturday());
+ const t=T('2026-12-12T16:00:00Z'),r=await refresh(env,t,u=>api.fetcher(u,t));
+ assert.equal(r.error,null);assert.equal(env.BUCKET.read('football/days/2026-12-12.json').fixtures.length,28);
+ const c=env.BUCKET.read('football/control.json');assert.match(c.dbError.message,/too many rows/);assert.equal(c.dbBlockedDay,'2026-12-12');
 });

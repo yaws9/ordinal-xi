@@ -3,21 +3,21 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(/fonts/ordinal-0.ttf) format('truetype');
+  src: url(/fonts/ordinal-0.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Cormorant Garamond';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(/fonts/ordinal-1.ttf) format('truetype');
+  src: url(/fonts/ordinal-1.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Cormorant Garamond';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(/fonts/ordinal-2.ttf) format('truetype');
+  src: url(/fonts/ordinal-2.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Noto Sans Arabic';
@@ -25,7 +25,7 @@
   font-weight: 400;
   font-stretch: normal;
   font-display: swap;
-  src: url(/fonts/ordinal-3.ttf) format('truetype');
+  src: url(/fonts/ordinal-3.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Noto Sans Arabic';
@@ -33,33 +33,33 @@
   font-weight: 600;
   font-stretch: normal;
   font-display: swap;
-  src: url(/fonts/ordinal-4.ttf) format('truetype');
+  src: url(/fonts/ordinal-4.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/fonts/ordinal-5.ttf) format('truetype');
+  src: url(/fonts/ordinal-5.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url(/fonts/ordinal-6.ttf) format('truetype');
+  src: url(/fonts/ordinal-6.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url(/fonts/ordinal-7.ttf) format('truetype');
+  src: url(/fonts/ordinal-7.woff2) format('woff2');
 }
 @font-face {
   font-family: 'Source Sans 3';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url(/fonts/ordinal-8.ttf) format('truetype');
+  src: url(/fonts/ordinal-8.woff2) format('woff2');
 }
