@@ -26,6 +26,26 @@ def brief(slug) -> dict:
     return {'slug': slug, 'kind': item['kind'], 'features': item['features'], 'facts': story['facts'],
             'placeholders': sorted(story['facts']), 'rules': 'Write {fact} placeholders for every number; no digits in text. One scene per spell plus hook, career, cta. TR and EN.'}
 
+def props(slug, lang) -> dict:
+    """Everything the Remotion composition needs, numbers already filled from facts."""
+    from media.video.story import club_color, LABELS
+    from media.stories.data import week_of
+    story, item = story_for(slug)
+    script = json.loads((HERE / f'stories/scripts/{slug}.json').read_text())
+    check(script, story['facts'])
+    f = lambda t: fill(t, story['facts'], lang)
+    spells = []
+    for s in story['spells']:
+        c = story['colors'][s['club']]
+        a, b = week_of(s['from']), week_of(s['to'])
+        spells.append({k: s[k] for k in ('club_name', 'country', 'year_from', 'year_to', 'ongoing', 'elo_start', 'elo_end', 'elo_delta', 'elo_peak', 'peak_year', 'rank_start', 'rank_end', 'won', 'drawn', 'lost')}
+                      | {'primary': c[0], 'secondary': c[1], 'line': '#%02X%02X%02X' % club_color(c),
+                         'series': s['series'], 'own': [p for p in s['series'] if a <= p[0] <= b]})
+    return {'slug': slug, 'lang': lang, 'title': f(script['title'][lang]), 'subject': story['facts']['player'][lang],
+            'labels': LABELS[lang], 'spells': spells,
+            'scenes': [{'id': sc['id'], 'type': sc['type'], 'spell': sc.get('spell'), 'seconds': sc['seconds'],
+                        'big': f(sc.get('big', {}).get(lang, '')), 'small': f(sc.get('small', {}).get(lang, '')), 'text': f(sc['text'][lang])} for sc in script['scenes']]}
+
 def cmd_next():
     items = [i for i in json.loads((HERE / 'stories/backlog.json').read_text())['items'] if i['status'] in ('ready', 'pilot', 'needs_spells')]
     p = HERE / 'runtime/posterior.json'
@@ -55,3 +75,7 @@ if __name__ == '__main__':
     elif cmd == 'check':
         story, _ = story_for(args[0]); check(json.loads((HERE / f'stories/scripts/{args[0]}.json').read_text()), story['facts']); print('ok')
     elif cmd == 'render': cmd_render(args[0])
+    elif cmd == 'props':
+        out = OUT / args[0]; out.mkdir(parents=True, exist_ok=True)
+        for lang in ('tr', 'en'): (out / f'props-{lang}.json').write_text(json.dumps(props(args[0], lang), ensure_ascii=False))
+        print(out)
