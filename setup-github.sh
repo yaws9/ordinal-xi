@@ -53,6 +53,8 @@ else
   while true; do
     need "Token'ı buraya yapıştırıp Enter'a bas (ekranda görünmez):"
     read -r -s CFT; echo
+    V=$(curl -s -H "Authorization: Bearer $CFT" "https://api.cloudflare.com/client/v4/user/tokens/verify")
+    echo "$V" | grep -q '"status":"active"' && break
     V=$(curl -s -H "Authorization: Bearer $CFT" "https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/tokens/verify")
     echo "$V" | grep -q '"status":"active"' && break
     echo "! Bu token doğrulanamadı, tekrar dene."
