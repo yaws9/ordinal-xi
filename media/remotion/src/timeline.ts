@@ -1,4 +1,5 @@
 import {FPS, TRANSITION} from './theme';
+export const VOICE_LEAD = 5; // frames between a scene's cut and its narration
 import type {StoryProps} from './types';
 // Scene start frames on the parent timeline (transitions overlap scenes).
 export function timeline(p: StoryProps) {
@@ -19,7 +20,9 @@ export const totalFrames = (p: StoryProps) => {
 export function words(p: StoryProps) {
   return timeline(p).flatMap(({scene, start, frames}) => {
     const w = scene.text.split(/\s+/).filter(Boolean);
-    const a = start + 4, b = start + frames - TRANSITION - 2;
+    // With narration, words follow the voice; otherwise they fill the scene.
+    const a = start + (scene.voice ? VOICE_LEAD : 4);
+    const b = scene.voice ? a + Math.round(scene.voice.seconds * FPS) : start + frames - TRANSITION - 2;
     const step = (b - a) / Math.max(1, w.length);
     return w.map((word, i) => ({word, from: Math.round(a + i * step), to: Math.round(a + (i + 1) * step), scene: scene.id}));
   });

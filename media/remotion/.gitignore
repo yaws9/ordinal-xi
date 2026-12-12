@@ -2,3 +2,4 @@ node_modules/
 out/
 public/props/*
 !public/props/sample.json
+public/voice/
