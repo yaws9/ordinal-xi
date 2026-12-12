@@ -40,8 +40,12 @@ def props(slug, lang) -> dict:
         a, b = week_of(s['from']), week_of(s['to'])
         spells.append({k: s[k] for k in ('club_name', 'country', 'year_from', 'year_to', 'ongoing', 'elo_start', 'elo_end', 'elo_delta', 'elo_peak', 'peak_year', 'rank_start', 'rank_end', 'won', 'drawn', 'lost')}
                       | {'primary': c[0], 'secondary': c[1], 'line': '#%02X%02X%02X' % club_color(c),
-                         'series': s['series'], 'own': [p for p in s['series'] if a <= p[0] <= b]})
+                         'series': s['series'], 'own': [p for p in s['series'] if a <= p[0] <= b],
+                         'coaches': sorted(sorted([c for c in s['coaches'] if c['matches'] >= 5], key=lambda c: -c['matches'])[:3], key=lambda c: c['from'])})
+    board = sorted([dict(c, club_name=s['club_name'], line=sp['line']) for s, sp in zip(story['spells'], spells) for c in s['coaches'] if c['matches'] >= 10], key=lambda c: -c['elo_delta'])
+    facts = story['facts']
     return {'slug': slug, 'lang': lang, 'title': f(script['title'][lang]), 'subject': story['facts']['player'][lang],
+            'coachBoard': board, 'peakCoach': {k: facts.get(k) for k in ('peak_coach', 'peak_coach_club', 'peak_coach_years', 'best_coach', 'best_coach_delta')},
             'labels': LABELS[lang], 'spells': spells,
             'scenes': [{'id': sc['id'], 'type': sc['type'], 'spell': sc.get('spell'), 'seconds': sc['seconds'],
                         'big': f(sc.get('big', {}).get(lang, '')), 'small': f(sc.get('small', {}).get(lang, '')), 'text': f(sc['text'][lang])} for sc in script['scenes']]}

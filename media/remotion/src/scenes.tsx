@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame, Sequence} from 'remotion';
 import {C, DISPLAY, SANS, SAFE} from './theme';
-import {Chart, Flash, Shake, clamp, ease, upper} from './components';
+import {Chart, Flash, Shake, clamp, ease, upper, surname, abbr} from './components';
 import type {Scene, StoryProps} from './types';
 
 const W = 1080 - SAFE.x * 2;
@@ -75,8 +75,22 @@ export const SpellScene: React.FC<{p: StoryProps; s: Scene}> = ({p, s}) => {
         <span style={{fontFamily: DISPLAY, fontSize: 92, color: sp.rank_end < sp.rank_start ? C.up : sp.rank_end > sp.rank_start ? C.down : C.ink,
           opacity: rankIn, scale: interpolate(f, [70, 76, 82], [0.3, 1.3, 1], clamp)}}>#{sp.rank_end}</span>
       </div>
-      <div style={{position: 'absolute', top: name.length > 14 ? 1010 : 950, left: SAFE.x}}>
-        <Chart series={sp.series} color={sp.line} progress={interpolate(f, [12, 80], [0, 1], {...clamp, easing: ease})} w={W} h={name.length > 14 ? 200 : 250}
+      <div style={{position: 'absolute', top: name.length > 14 ? 1015 : 955, left: SAFE.x, right: SAFE.x, display: 'flex', gap: 10, flexWrap: 'wrap'}}>
+        {sp.coaches.map((c, i) => {
+          const d = c.elo_delta;
+          return (
+            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 10, padding: '8px 16px', borderRadius: 12, background: 'rgba(255,255,255,0.08)', border: `2px solid ${sp.line}55`,
+              fontFamily: SANS, fontWeight: 800, fontSize: 28, color: C.ink, opacity: interpolate(f, [24 + i * 6, 30 + i * 6], [0, 1], clamp),
+              translate: `0 ${interpolate(f, [24 + i * 6, 32 + i * 6], [20, 0], {...clamp, easing: ease})}px`}}>
+              <span style={{color: C.muted, fontWeight: 600, fontSize: 22}}>{p.lang === 'tr' ? 'HOCA' : 'COACH'}</span>
+              {upper(surname(c.name), 'en')}
+              <span style={{color: d > 0 ? C.up : d < 0 ? C.down : C.muted}}>{d > 0 ? '+' : ''}{d}</span>
+            </div>
+          );
+        })}
+      </div>
+      <div style={{position: 'absolute', top: name.length > 14 ? 1090 : 1035, left: SAFE.x}}>
+        <Chart series={sp.series} color={sp.line} progress={interpolate(f, [12, 80], [0, 1], {...clamp, easing: ease})} w={W} h={name.length > 14 ? 140 : 185}
           segments={[{pts: sp.series, color: sp.line}]} />
       </div>
     </AbsoluteFill>
@@ -128,6 +142,49 @@ export const Outro: React.FC<{p: StoryProps; s: Scene}> = ({p, s}) => {
       </div>
       <div style={{marginTop: 40, padding: '20px 48px', borderRadius: 999, background: C.hot, color: '#0A0A0A', fontFamily: SANS, fontWeight: 800, fontSize: 48,
         scale: 1 + Math.sin(f / 4) * 0.04, opacity: interpolate(f, [12, 18], [0, 1], clamp)}}>{s.small}</div>
+    </AbsoluteFill>
+  );
+};
+
+// "Who was the coach at the peak?" - hero name, then a coach report card of Elo change.
+export const CoachScene: React.FC<{p: StoryProps; s: Scene}> = ({p}) => {
+  const f = useCurrentFrame();
+  const pc = p.peakCoach;
+  const board = [...p.coachBoard.slice(0, 4), ...p.coachBoard.slice(-2)];
+  const max = Math.max(...board.map(c => Math.abs(c.elo_delta)));
+  return (
+    <AbsoluteFill>
+      <div style={{position: 'absolute', top: 205, left: SAFE.x, fontFamily: SANS, fontWeight: 800, fontSize: 38, color: C.gold, letterSpacing: 4, opacity: interpolate(f, [0, 6], [0, 1], clamp)}}>
+        {p.lang === 'tr' ? 'ZİRVE HANGİ HOCAYLA?' : 'COACH AT THE PEAK?'}
+      </div>
+      <Shake at={6} amount={12}>
+        <div style={{position: 'absolute', top: 250, left: SAFE.x, right: SAFE.x, fontFamily: DISPLAY, fontSize: 190, lineHeight: 1, color: C.ink,
+          opacity: interpolate(f, [4, 8], [0, 1], clamp), scale: interpolate(f, [4, 14], [1.6, 1], {...clamp, easing: ease}), transformOrigin: 'left center', textShadow: `0 0 50px ${C.gold}66`}}>
+          {upper(surname(pc.peak_coach ?? ''), 'en')}
+        </div>
+      </Shake>
+      <div style={{position: 'absolute', top: 465, left: SAFE.x, fontFamily: SANS, fontWeight: 600, fontSize: 40, color: C.muted, opacity: interpolate(f, [12, 18], [0, 1], clamp)}}>
+        {pc.peak_coach_club} · {pc.peak_coach_years}
+      </div>
+      <div style={{position: 'absolute', top: 560, left: SAFE.x, fontFamily: SANS, fontWeight: 800, fontSize: 30, color: C.ink, letterSpacing: 3, opacity: interpolate(f, [20, 26], [0, 1], clamp)}}>
+        {p.lang === 'tr' ? 'HOCA KARNESİ · ELO DEĞİŞİMİ' : 'COACH REPORT · ELO CHANGE'}
+      </div>
+      <div style={{position: 'absolute', top: 615, left: SAFE.x, right: SAFE.x, display: 'flex', flexDirection: 'column', gap: 14}}>
+        {board.map((c, i) => {
+          const grow = interpolate(f, [26 + i * 5, 46 + i * 5], [0, 1], {...clamp, easing: ease});
+          const pos = c.elo_delta >= 0, wpx = (Math.abs(c.elo_delta) / max) * 380 * grow;
+          return (
+            <div key={i} style={{display: 'flex', alignItems: 'center', height: 64, opacity: interpolate(f, [24 + i * 5, 30 + i * 5], [0, 1], clamp)}}>
+              <div style={{width: 330, fontFamily: SANS, fontWeight: 800, fontSize: 30, color: C.ink, whiteSpace: 'nowrap', overflow: 'hidden'}}>
+                {upper(surname(c.name), 'en')} <span style={{color: C.muted, fontWeight: 600, fontSize: 22}}>{abbr(c.club_name ?? '')} ’{c.year_from.slice(2)}</span>
+              </div>
+              <div style={{width: 2, height: 64, background: 'rgba(255,255,255,0.25)'}} />
+              <div style={{height: 40, width: wpx, background: pos ? C.up : C.down, borderRadius: 6, boxShadow: `0 0 18px ${pos ? C.up : C.down}66`}} />
+              <div style={{marginLeft: 14, fontFamily: DISPLAY, fontSize: 44, color: pos ? C.up : C.down, opacity: grow}}>{pos ? '+' : ''}{c.elo_delta}</div>
+            </div>
+          );
+        })}
+      </div>
     </AbsoluteFill>
   );
 };

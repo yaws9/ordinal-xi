@@ -7,6 +7,11 @@ import {timeline, words} from './timeline';
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 export const ease = Easing.bezier(0.16, 1, 0.3, 1);
 export const upper = (s: string, lang: string) => s.toLocaleUpperCase(lang === 'tr' ? 'tr-TR' : 'en-US');
+export const surname = (name: string) => {
+  const w = name.replace(/^Sir /, '').split(/\s+/);
+  const i = w.findIndex((x, k) => k > 0 && /^(van|de|da|ten|von|di|del|le)$/.test(x));
+  return (i > 0 ? w.slice(i) : w.slice(-1)).join(' ');
+};
 export const abbr = (name: string) => {
   const w = name.replace(/\b(FC|CF|CP|SC)\b/g, '').trim().split(/\s+/);
   return (w.length > 1 ? w.map(x => x[0]).join('') : w[0].slice(0, 3)).slice(0, 3).toUpperCase();
