@@ -13,3 +13,5 @@ node_modules/
 .wrangler/
 .dev.vars
 .venv/
+setup-cloudflare.log
+setup-github.log
