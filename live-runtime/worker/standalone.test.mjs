@@ -23,9 +23,9 @@ test('refresh POST requires the operator token',async()=>{
 test('idle cron wakes are free',async()=>{
  const e=env(false),now=Date.parse('2026-12-12T03:00:00Z'),api=provider([{id:1,date:'2026-12-12T20:00:00Z',league:39,home:1,away:2}]);
  await refresh(e,now,u=>api.fetcher(u,now));// today's schedule
- for(let i=1;i<=10;i++)await refresh(e,now+i*5*60000,u=>api.fetcher(u,now));// yesterday + 7 future dates
+ for(let i=1;i<=15;i++)await refresh(e,now+i*5*60000,u=>api.fetcher(u,now));// Elo gap days, yesterday, 7 future dates
  const before=api.calls.length;
- const calls=await noProvider(async()=>{const pending=[];await worker.scheduled({scheduledTime:now+60*60000},e,{waitUntil:p=>pending.push(p)});await Promise.all(pending);});
+ const calls=await noProvider(async()=>{const pending=[];await worker.scheduled({scheduledTime:now+90*60000},e,{waitUntil:p=>pending.push(p)});await Promise.all(pending);});
  assert.equal(calls,0);assert.equal(api.calls.length,before);
 });
 test('database API serves league, team, search and status from stored fixtures',async()=>{

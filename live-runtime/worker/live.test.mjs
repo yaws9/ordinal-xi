@@ -50,9 +50,9 @@ test('quiet day: spare quota collects coaches, then history going backwards',asy
  api.calls.length=0;const start=T('2026-12-16T00:00:00Z');await runDay(env,api,start,start+DAY);
  const coach=api.calls.filter(u=>u.includes('coachs')).length,history=api.calls.filter(u=>/date=2026-12-0[0-8]|date=2026-11/.test(u)).length;
  console.log('Quiet day: requests',api.calls.length,'coach',coach,'history',history);
- assert.ok(api.calls.length<=LIMIT-RESERVE);assert.ok(coach>=20,'coach '+coach);assert.ok(history>=5,'history '+history);
+ assert.ok(api.calls.length<=LIMIT-RESERVE);assert.ok(coach>=15,'coach '+coach);assert.ok(history>=5,'history '+history);
  const c=env.BUCKET.read('football/control.json');assert.ok(c.backfill.cursor<'2026-12-08');
- assert.ok(env.DB.count('coaches')>=20);
+ assert.ok(env.DB.count('coaches')>=15);
 });
 test('history stops cleanly when the plan does not cover older seasons',async()=>{
  const api=provider([{id:1,date:'2026-12-16T20:00:00Z',league:2,home:3,away:4}],{historyFrom:'2026-12-07'});
@@ -113,4 +113,18 @@ test('a failing database never stops the score feed',async()=>{
  const t=T('2026-12-12T16:00:00Z'),r=await refresh(env,t,u=>api.fetcher(u,t));
  assert.equal(r.error,null);assert.equal(env.BUCKET.read('football/days/2026-12-12.json').fixtures.length,28);
  const c=env.BUCKET.read('football/control.json');assert.match(c.dbError.message,/too many rows/);assert.equal(c.dbBlockedDay,'2026-12-12');
+});
+test('Elo replays every finished match since the archive baseline, including filled gap days',async()=>{
+ const clubs=(await import('./ratings.mjs')).default,eng=clubs.rows.filter(r=>r[1]==='england');
+ const base=clubs.date,d=n=>new Date(Date.parse(base)+n*DAY).toISOString().slice(0,10);
+ // Two finals on gap days (never in the 7-day R2 window at migration time) and one today.
+ const sched=[{id:501,date:d(2)+'T15:00:00Z',league:39,home:1,away:2,homeName:eng[0][0],awayName:eng[1][0],goals:3},
+  {id:502,date:d(3)+'T15:00:00Z',league:39,home:3,away:1,homeName:eng[2][0],awayName:eng[0][0],goals:2},
+  {id:503,date:d(6)+'T12:00:00Z',league:39,home:2,away:3,homeName:eng[1][0],awayName:eng[2][0],goals:1}];
+ const api=provider(sched),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'};
+ const start=T(d(6)+'T00:00:00Z');await runDay(env,api,start,start+DAY);
+ assert.ok([d(2),d(3)].every(x=>api.calls.some(u=>u.endsWith('date='+x))),'gap days fetched');
+ const elo=env.BUCKET.read('football/live-elo.json').clubs;
+ assert.deepEqual(elo.applied.map(a=>a.id).sort(),[501,502,503]);assert.equal(elo.through,d(6));
+ const before=eng[0][2],after=elo.rows.find(r=>r[6]===eng[0][6])[2];assert.notEqual(after,before);
 });

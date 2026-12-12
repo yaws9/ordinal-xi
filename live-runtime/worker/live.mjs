@@ -1,6 +1,6 @@
 import {relevant,CLUB_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
-import {updateElo} from './live-elo.mjs';
+import {updateElo,clubBaseline} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
 import {plan,used,inPlay,LIMIT,DAY,MIN} from './planner.mjs';
 import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
@@ -54,7 +54,9 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(state.error==='provider_quota_exhausted')state.error=null;}
  if(state.quotaDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
  const today=(await read(b,'football/days/'+day+'.json')).data;
- const p=plan(state,now,today?.fixtures||[]);
+ // Dates the Elo replay needs (after the archive baseline, before yesterday) that were never fetched.
+ const gaps=[];for(let t=Date.parse(clubBaseline())+DAY;t<=now-2*DAY&&gaps.length<40;t+=DAY){const d=isoDay(t);if(!state.gapDone?.[d])gaps.push(d);}
+ const p=plan(state,now,today?.fixtures||[],gaps);
  let job=p.job;
  if(!job&&manual&&LIMIT-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
  // Spare requests: decide the concrete target before reserving quota.
@@ -62,7 +64,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;
   else{
    // Alternate coach records and history so neither starves the other.
-   const history=state.backfill?.blocked?null:{type:'date',date:state.backfill?.cursor||isoDay(now-8*DAY),reason:'history'};
+   const history=state.backfill?.blocked?null:{type:'date',date:state.backfill?.cursor||clubBaseline(),reason:'history'};
    const team=state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')?null:await coachDue(db,CLUB_LEAGUES,now);
    job=team?{type:'coach',team}:history;
    if(job)state.spareTurn=job.type;
@@ -129,6 +131,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
      if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));state.todayDay=day;state.todayAt=now;state.finishPending=false;if(state.flaggedDay!==day){state.flagged=[];state.flaggedDay=day;}}
     }
     if(job.reason==='yesterday')state.yesterdayDay=day;
+    if(job.reason==='gap'||job.reason==='history')state.gapDone={...state.gapDone,[date]:true};
     if(job.reason==='future')state.future={...state.future,[date]:now};
     if(job.reason==='history'){state.backfill={...state.backfill,cursor:isoDay(Date.parse(date)-DAY),days:(state.backfill?.days||0)+1,last:date};}
     result.updated=source.length;
@@ -151,10 +154,10 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  }
  if(touchedWindow){
   try{await rebuildWeek(b,now);}catch{state.warnings.push({code:'week_build_failed'});}
-  try{await updateElo(b);state.eloError=null;}catch{state.eloError='elo_update_failed';}
+  try{await updateElo(b,db);state.eloError=null;}catch{state.eloError='elo_update_failed';}
  }
  const after=(await read(b,'football/days/'+day+'.json')).data;
- state.nextAttempt=state.quotaDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[]).nextAttempt;
+ state.nextAttempt=state.quotaDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[],gaps.filter(d=>!state.gapDone?.[d])).nextAttempt;
  await b.put(META,JSON.stringify(state),{onlyIf:{etagMatches:claim.etag}});
  return {...result,nextAttempt:state.nextAttempt,requests:state.requests,warnings:state.warnings};
 }

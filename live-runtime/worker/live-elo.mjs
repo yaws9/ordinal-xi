@@ -5,18 +5,26 @@ import nations from './nation-ratings.mjs';
 import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
+const DOMESTIC={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'},UEFA_CUPS=new Set([2,3,848]);
+const OUTSIDE_UEFA=new Set(['brazil','argentina','uruguay','ecuador','colombia','chile','peru','paraguay','bolivia','venezuela','mexico','united-states','canada','saudi-arabia','egypt','korea-republic','australia','new-zealand']);
 export function replay(fixtures,base,mode){
  const rows=structuredClone(base.rows),index=new Map();
  // Normalise each archive name once; identical matching to filtering rows by norm().
  for(const r of rows){const k=norm(r[0]);if(!index.has(k))index.set(k,[]);index.get(k).push(r);}
- const lookup=name=>index.get(norm(aliases[name]||name))||[];
+ // Same club name in two countries (Liverpool, Nacional, Al Ittihad...): use the
+ // league's country, and for UEFA competitions drop non-European candidates.
+ const lookup=(name,league)=>{
+  const all=index.get(norm(aliases[name]||name))||[];if(all.length<2)return all;
+  const country=DOMESTIC[league];
+  return all.filter(r=>country?r[1]===country:UEFA_CUPS.has(league)?!OUTSIDE_UEFA.has(r[1]):true);
+ };
  const skipped=[],applied=[];
  // Replay from immutable archive on each pass: corrections replace, never add twice.
  const unique=new Map(fixtures.map(m=>[m.id,m]));
  const games=[...unique.values()].filter(m=>(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(m.league.id)&&m.date.slice(0,10)>base.date).sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);
  for(const m of games){
   if(!['FT','AET'].includes(m.status))continue; // PEN excluded, matching archive convention
-  const h=lookup(m.home.name),a=lookup(m.away.name);
+  const h=lookup(m.home.name,m.league.id),a=lookup(m.away.name,m.league.id);
   if(h.length!==1||a.length!==1||h[0][6]===a[0][6]){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,date:m.date,reason:'unmapped_or_ambiguous_team'});continue;}
   const goals=m.status==='AET'?m.score?.extratime:m.goals;
   if(!Number.isInteger(goals?.home)||!Number.isInteger(goals?.away))continue;
@@ -34,17 +42,31 @@ export function replay(fixtures,base,mode){
  }
  rows.sort((a,b)=>b[2]-a[2]);return {mode,through:applied.length?applied.at(-1).date:base.date,baselineDate:base.date,model:'ordinal-live-sequential-v1',provisional:true,rows,applied,skipped};
 }
-export async function updateElo(bucket){
+// Every finished target-competition match after the archive baseline, from the world
+// database. The R2 ledger alone only ever saw the last seven days.
+export const baselineDate=()=>[permanent.clubs.date,permanent.nations.date].sort()[0];
+export const clubBaseline=()=>permanent.clubs.date;
+export async function databaseFinals(db,after){
+ const ids=[...CLUB_LEAGUES,...NATIONAL_LEAGUES].join(',');
+ const {results}=await db.prepare(`SELECT f.id,f.kickoff,f.status,f.league_id,f.home_id,f.away_id,f.home_goals,f.away_goals,f.et_home,f.et_away,l.name AS league,h.name AS home,a.name AS away
+  FROM fixtures f JOIN teams h ON h.id=f.home_id JOIN teams a ON a.id=f.away_id LEFT JOIN leagues l ON l.id=f.league_id
+  WHERE f.league_id IN (${ids}) AND f.day>?1 AND f.status IN ('FT','AET','PEN')`).bind(after).all();
+ return results.map(r=>({id:r.id,date:new Date(r.kickoff).toISOString(),status:r.status,league:{id:r.league_id,name:r.league||''},home:{id:r.home_id,name:r.home},away:{id:r.away_id,name:r.away},
+  goals:{home:r.home_goals,away:r.away_goals},score:{extratime:{home:r.et_home,away:r.et_away}}}));
+}
+export async function updateElo(bucket,db=null){
  const get=async key=>{const o=await bucket.get(key);return o?await o.json():null};
  const last=await get('football/elo-ledger.json')||{};
  const control=await get('football/control.json');
  const day=control?.day;if(!day)return;
+ if(db){try{for(const m of await databaseFinals(db,baselineDate()))last[m.id]=last[m.id]?{...last[m.id],...m,neutral:last[m.id].neutral}:m;}catch{/* R2 days still apply */}}
  // All known post-baseline finals retained; fresh snapshots replace by provider fixture ID.
  for(let offset=0;offset<=7;offset++){
   const date=new Date(Date.parse(day)-offset*86400000).toISOString().slice(0,10);
   const snap=await get('football/days/'+date+'.json');
   for(const m of snap?.fixtures||[])last[m.id]=m;
  }
+ const floor=baselineDate();for(const [id,m] of Object.entries(last))if(String(m.date).slice(0,10)<=floor)delete last[id];
  await bucket.put('football/elo-ledger.json',JSON.stringify(last));
  const fixtures=Object.values(last);
  const previous=await get('football/live-elo.json');

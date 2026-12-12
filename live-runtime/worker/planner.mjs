@@ -5,6 +5,7 @@
 //      in-play time, never more often than every 5 minutes
 //   3. today's rediscovery every 3 hours, yesterday's late corrections once a day,
 //      the next 7 days' schedule every 48 hours
+//      missing days between the archive baseline and yesterday (Elo needs them)
 //   4. spare requests only (would otherwise expire at UTC midnight): coach records
 //      for the target competitions, then historical dates going backwards
 import {relevant} from './cadence.mjs';
@@ -33,13 +34,13 @@ export function futureDates(state,now){
  return out;
 }
 // -> {job:{type,date?}|null, spare, live, nextAttempt}
-export function plan(state,now,fixtures){
+export function plan(state,now,fixtures,gaps=[]){
  const day=isoDay(now),midnight=(Math.floor(now/DAY)+1)*DAY;
  const remaining=LIMIT-RESERVE-used(state,now);
  const target=fixtures.filter(relevant),live=target.some(m=>inPlay(m,now));
  const left=liveLeft(target,now),liveNeed=Math.ceil(left/LIVE_MIN);
  const discoveryNeed=Math.ceil((midnight-now)/DISCOVERY),future=futureDates(state,now);
- const spare=remaining-liveNeed-discoveryNeed-future.length-1;
+ const spare=remaining-liveNeed-discoveryNeed-future.length-gaps.length-1;
  const out=(job,next)=>({job,spare,live,nextAttempt:next});
  if(remaining<=0)return out(null,midnight);
  const todayAt=state.todayDay===day?state.todayAt||0:0;
@@ -49,6 +50,8 @@ export function plan(state,now,fixtures){
   const due=(state.liveAt||0)+interval;
   if(now>=due-30000)return out({type:'live'},now+interval);
  }
+ // Missing finished days since the archive baseline: needed for Elo, fetched once each.
+ if(gaps.length&&(!live||remaining>liveNeed+discoveryNeed+gaps.length))return out({type:'date',date:gaps[0],reason:'gap'},now+LIVE_MIN);
  if(!live&&now-todayAt>=DISCOVERY)return out({type:'date',date:day,reason:'rediscovery'},now+LIVE_MIN);
  if(state.yesterdayDay!==day&&now>=Date.parse(day)+30*MIN)return out({type:'date',date:isoDay(now-DAY),reason:'yesterday'},now+LIVE_MIN);
  if(future.length&&(remaining>liveNeed+discoveryNeed||!live))return out({type:'date',date:future[0],reason:'future'},now+LIVE_MIN);

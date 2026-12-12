@@ -216,7 +216,7 @@ function initialLimit(){return place?36:15}
 function renderBoard(){
  const rows=filtered.map((r,i)=>[r,i+1]).filter(([r])=>fold(r[0]).includes(fold($('search').value)));
  orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
- put('date',archive.date+' · '+rows.length+' '+term('powerTeams'));$('rows').replaceChildren();
+ put('date',archive.date+' · '+rows.length+' '+term('powerTeams')+(archive.provisional?' · '+t('live Elo, provisional: ','canlı Elo, geçici: ')+archive.provisional.matches+' '+t('matches since ','maç, şu tarihten beri: ')+archive.provisional.baseline:''));$('rows').replaceChildren();
  for(const [r,pos] of rows.slice(0,limit)){
  const row=$('rows').insertRow();row.insertCell().textContent=pos;
  const cell=row.insertCell(),name=document.createElement('a');name.className='name';name.textContent=r[0];name.prepend(teamMark(mode==='nations'?r[0]:clubCountry(r[6],r[1])));name.href=profileLink(mode,r[6],$('year').value);cell.append(name);

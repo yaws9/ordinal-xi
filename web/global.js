@@ -274,3 +274,28 @@ function formCount(covered,total){return covered+' / '+total+' '+term('record').
 if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
  const fixturesScript=document.createElement('script');fixturesScript.src='/competition-fixtures.js';fixturesScript.defer=true;document.head.append(fixturesScript);
 }
+// Live Elo: the archive snapshot for the latest year (clubs-YYYY.json / nations-YYYY.json)
+// is updated in place with provisional ratings replayed by the Worker from every
+// finished match since the archive date. One hook here covers rankings, league,
+// cup and team pages. Older years and the weekly history charts stay archival.
+(()=>{
+ const native=window.fetch.bind(window);let live=null;
+ const liveElo=()=>live||(live=native('/api/elo/live').then(r=>r.ok?r.json():null).catch(()=>null));
+ window.fetch=async function(input,init){
+  const url=typeof input==='string'?input:input?.url||'';
+  const m=url.match(/(?:^|\/)(clubs|nations)-(\d{4})\.json(?:$|\?)/);
+  const response=await native(input,init);
+  if(!m||!response.ok)return response;
+  try{
+   const [snap,elo]=await Promise.all([response.clone().json(),liveElo()]);
+   const run=elo?.[m[1]];
+   if(!run||run.baselineDate!==snap.date||!(run.through>snap.date)||!run.applied?.length)return response;
+   const rating=new Map(run.rows.map(r=>[r[6],r[2]]));
+   const patch=r=>{const v=rating.get(r[6]);if(v==null)return;const d=v-r[2];r[2]=Math.round(v*10)/10;if(typeof r[3]==='number')r[3]=Math.round((r[3]+d)*10)/10;};
+   snap.rows.forEach(patch);Object.values(snap.cupRatings||{}).forEach(patch);
+   snap.rows.sort((a,b)=>b[2]-a[2]);
+   snap.archiveDate=snap.date;snap.date=run.through;snap.provisional={baseline:run.baselineDate,through:run.through,matches:run.applied.length};
+   return new Response(JSON.stringify(snap),{status:200,headers:{'content-type':'application/json'}});
+  }catch{return response}
+ };
+})();
