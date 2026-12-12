@@ -1,0 +1,2863 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+1980-12-28,clubs,turkey,Zonguldak Koemuerspor,Boluspor,A,0c021427038166c2
+1980-12-28,clubs,turkey,Orduspor,Eskisehirspor,A,1bfd12cf76161720
+1980-12-28,clubs,turkey,Mersin Idmanyurdu,Altay Izmir,A,4a153fe68369ba52
+1980-12-28,clubs,turkey,Kocaelispor,Bursaspor,H,23e6e8e445631142
+1980-12-28,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+1980-12-28,clubs,turkey,Eskisehirspor,Orduspor,H,5be531bc6f520119
+1980-12-28,clubs,turkey,Bursaspor,Kocaelispor,A,7b7562c06b8a1f4a
+1980-12-28,clubs,turkey,Boluspor,Zonguldak Koemuerspor,H,5cf8f091085d9e15
+1980-12-28,clubs,turkey,Altay Izmir,Mersin Idmanyurdu,H,3512008f1ede8764
+1980-12-28,clubs,turkey,Adanaspor,Adana Demirspor,A,68aa0c41e6ebb1bf
+1980-12-28,clubs,turkey,Adana Demirspor,Adanaspor,H,dac6d1f94565f6c3
+1980-12-28,clubs,spain,Ud Salamanca,Athletic Club,H,7bc0317432bf1811
+1980-12-28,clubs,spain,Sporting Gijon,Real Sociedad,A,23692ccd7bf0969e
+1980-12-28,clubs,spain,Sevilla,FC Barcelona,A,ef97e4a2ea8c284e
+1980-12-28,clubs,spain,Real Zaragoza,AD Almeria,H,3aaf22a01a31d948
+1980-12-28,clubs,spain,Real Valladolid,Real Madrid,A,483cca08a44a67f8
+1980-12-28,clubs,spain,Real Murcia,Hercules CF,A,2eda2d1fff0ab166
+1980-12-28,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+1980-12-28,clubs,spain,Osasuna,Atlético Madrid,H,d510ea77dea6daf2
+1980-12-28,clubs,spain,Hercules CF,Real Murcia,H,e0a9b7cf30cddd3e
+1980-12-28,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+1980-12-28,clubs,spain,Atlético Madrid,Osasuna,A,1ef82b6cf3def52f
+1980-12-28,clubs,spain,Athletic Club,Ud Salamanca,A,3bb43948b1939e13
+1980-12-28,clubs,spain,AD Almeria,Real Zaragoza,A,6b196dd370f3415e
+1980-12-28,clubs,italy,Udinese,Brescia Calcio,H,4e278bbd0184dafa
+1980-12-28,clubs,italy,US Catanzaro,Ac Pistoiese,H,9d3566fff64a8d68
+1980-12-28,clubs,italy,US Avellino,Juventus FC,H,b13512f2a848fecf
+1980-12-28,clubs,italy,Torino,Bologna,H,ed9b716a31c6b817
+1980-12-28,clubs,italy,Roma,Ac Perugia Calcio,A,edc01a8c54fac3a1
+1980-12-28,clubs,italy,Napoli,Acf Fiorentina,A,616c5c6f73b211dd
+1980-12-28,clubs,italy,Como,Cagliari,H,4acf860b96b3f6f2
+1980-12-28,clubs,italy,Cagliari,Como,A,2f332565ffb7a651
+1980-12-28,clubs,italy,Brescia Calcio,Udinese,A,98b8dd97b3243184
+1980-12-28,clubs,italy,Ascoli Calcio,Inter,H,55fba681b4f8db29
+1980-12-28,clubs,italy,Acf Fiorentina,Napoli,H,3fd67f300580973e
+1980-12-28,clubs,italy,Ac Pistoiese,US Catanzaro,A,61bd62ff253887f6
+1980-12-28,clubs,italy,Ac Perugia Calcio,Roma,H,5a259d9a9a4b5e38
+1980-12-27,clubs,turkey,Rizespor,Beşiktaş,A,53b531a39a4c94bc
+1980-12-27,clubs,turkey,Beşiktaş,Rizespor,H,300d2235840cd74a
+1980-12-27,clubs,spain,Las Palmas,Valencia,H,4ae54df4a9d797a0
+1980-12-27,clubs,england,Wolverhampton Wanderers,Manchester City,A,4db9e3c88c6cd252
+1980-12-27,clubs,england,West Bromwich Albion,Manchester United,H,bb5f2dde4d524fbe
+1980-12-27,clubs,england,Sunderland AFC,Birmingham City,A,1c0494cfc987fbe2
+1980-12-27,clubs,england,Stoke City,Coventry City,H,492af861904836ee
+1980-12-27,clubs,england,Norwich City,Tottenham Hotspur,H,a1caf3f1280705de
+1980-12-27,clubs,england,Middlesbrough FC,Everton,H,85d3df3134506c2c
+1980-12-27,clubs,england,Crystal Palace,Brighton & Hove Albion,A,a199ecbe76e72e92
+1980-12-27,clubs,england,Brighton & Hove Albion,Crystal Palace,H,778127b39d8c84ef
+1980-12-27,clubs,england,Birmingham City,Sunderland AFC,H,8844a67a774f7f08
+1980-12-26,clubs,england,Wolverhampton Wanderers,Nottingham Forest,H,4db9e3c88c6cd252
+1980-12-26,clubs,england,West Bromwich Albion,Sunderland AFC,A,bb5f2dde4d524fbe
+1980-12-26,clubs,england,Sunderland AFC,West Bromwich Albion,H,1c0494cfc987fbe2
+1980-12-26,clubs,england,Stoke City,Aston Villa,A,492af861904836ee
+1980-12-26,clubs,england,Norwich City,Ipswich Town,A,a1caf3f1280705de
+1980-12-26,clubs,england,Middlesbrough FC,Coventry City,A,85d3df3134506c2c
+1980-12-26,clubs,england,Crystal Palace,Arsenal FC,H,a199ecbe76e72e92
+1980-12-26,clubs,england,Brighton & Hove Albion,Leicester City,A,778127b39d8c84ef
+1980-12-26,clubs,england,Birmingham City,Leeds United,A,8844a67a774f7f08
+1980-12-21,clubs,turkey,Zonguldak Koemuerspor,Beşiktaş,H,0c021427038166c2
+1980-12-21,clubs,turkey,Rizespor,Boluspor,A,53b531a39a4c94bc
+1980-12-21,clubs,turkey,Orduspor,Kocaelispor,H,1bfd12cf76161720
+1980-12-21,clubs,turkey,Mersin Idmanyurdu,Bursaspor,H,4a153fe68369ba52
+1980-12-21,clubs,turkey,Kocaelispor,Orduspor,A,23e6e8e445631142
+1980-12-21,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+1980-12-21,clubs,turkey,Eskisehirspor,Adanaspor,A,5be531bc6f520119
+1980-12-21,clubs,turkey,Bursaspor,Mersin Idmanyurdu,A,7b7562c06b8a1f4a
+1980-12-21,clubs,turkey,Boluspor,Rizespor,H,5cf8f091085d9e15
+1980-12-21,clubs,turkey,Beşiktaş,Zonguldak Koemuerspor,A,300d2235840cd74a
+1980-12-21,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+1980-12-21,clubs,turkey,Adanaspor,Eskisehirspor,H,68aa0c41e6ebb1bf
+1980-12-21,clubs,turkey,Adana Demirspor,Trabzonspor,A,dac6d1f94565f6c3
+1980-12-21,clubs,spain,Ud Salamanca,AD Almeria,A,7bc0317432bf1811
+1980-12-21,clubs,spain,Sporting Gijon,Las Palmas,H,23692ccd7bf0969e
+1980-12-21,clubs,spain,Sevilla,Hercules CF,H,ef97e4a2ea8c284e
+1980-12-21,clubs,spain,Real Zaragoza,Real Valladolid,A,3aaf22a01a31d948
+1980-12-21,clubs,spain,Real Valladolid,Real Zaragoza,H,483cca08a44a67f8
+1980-12-21,clubs,spain,Real Murcia,Real Betis,H,2eda2d1fff0ab166
+1980-12-21,clubs,spain,Real Betis,Real Murcia,A,e806e84eefcce3ca
+1980-12-21,clubs,spain,Osasuna,Valencia,A,d510ea77dea6daf2
+1980-12-21,clubs,spain,Las Palmas,Sporting Gijon,A,4ae54df4a9d797a0
+1980-12-21,clubs,spain,Hercules CF,Sevilla,A,e0a9b7cf30cddd3e
+1980-12-21,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1980-12-21,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+1980-12-21,clubs,spain,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+1980-12-21,clubs,spain,AD Almeria,Ud Salamanca,H,6b196dd370f3415e
+1980-12-21,clubs,italy,Udinese,Juventus FC,A,4e278bbd0184dafa
+1980-12-21,clubs,italy,US Catanzaro,US Avellino,A,9d3566fff64a8d68
+1980-12-21,clubs,italy,US Avellino,US Catanzaro,H,b13512f2a848fecf
+1980-12-21,clubs,italy,Torino,Inter,A,ed9b716a31c6b817
+1980-12-21,clubs,italy,Roma,Ascoli Calcio,H,edc01a8c54fac3a1
+1980-12-21,clubs,italy,Napoli,Ac Perugia Calcio,A,616c5c6f73b211dd
+1980-12-21,clubs,italy,Como,Ac Pistoiese,A,4acf860b96b3f6f2
+1980-12-21,clubs,italy,Cagliari,Brescia Calcio,H,2f332565ffb7a651
+1980-12-21,clubs,italy,Brescia Calcio,Cagliari,A,98b8dd97b3243184
+1980-12-21,clubs,italy,Ascoli Calcio,Roma,A,55fba681b4f8db29
+1980-12-21,clubs,italy,Acf Fiorentina,Bologna,A,3fd67f300580973e
+1980-12-21,clubs,italy,Ac Pistoiese,Como,H,61bd62ff253887f6
+1980-12-21,clubs,italy,Ac Perugia Calcio,Napoli,H,5a259d9a9a4b5e38
+1980-12-21,clubs,france,Strasbourg,Saint-Étienne,A,989ee598a807eef9
+1980-12-21,clubs,france,Nice,FC Sochaux,A,37fff448d1b95903
+1980-12-21,clubs,france,FC Sochaux,Nice,H,96a24f08840ded0b
+1980-12-20,clubs,france,Tours FC,Nimes Olympique,A,869709c5f99198b2
+1980-12-20,clubs,france,Stade Laval,Olympique Lyon,H,3832fabdfb670993
+1980-12-20,clubs,france,SC Bastia,Monaco,A,884c6001a226ce83
+1980-12-20,clubs,france,Olympique Lyon,Stade Laval,A,68b0af9d16efc74c
+1980-12-20,clubs,france,Nimes Olympique,Tours FC,H,c100465ffa449fef
+1980-12-20,clubs,france,Monaco,SC Bastia,H,24bcdf7b1e67a5a9
+1980-12-20,clubs,france,Lille,Auxerre,A,974cd1198b072da2
+1980-12-20,clubs,france,FC Metz,Angers SCO,H,31dceea6663d8e3c
+1980-12-20,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+1980-12-20,clubs,france,As Nancy,Nantes,A,1637d0f871dc31d6
+1980-12-20,clubs,england,Wolverhampton Wanderers,Liverpool,A,4db9e3c88c6cd252
+1980-12-20,clubs,england,Sunderland AFC,Nottingham Forest,A,1c0494cfc987fbe2
+1980-12-20,clubs,england,Stoke City,Leicester City,H,492af861904836ee
+1980-12-20,clubs,england,Norwich City,Coventry City,H,a1caf3f1280705de
+1980-12-20,clubs,england,Middlesbrough FC,Tottenham Hotspur,H,85d3df3134506c2c
+1980-12-20,clubs,england,Crystal Palace,Southampton,A,a199ecbe76e72e92
+1980-12-20,clubs,england,Brighton & Hove Albion,Aston Villa,H,778127b39d8c84ef
+1980-12-20,clubs,england,Birmingham City,Ipswich Town,H,8844a67a774f7f08
+1980-12-17,clubs,spain,Real Murcia,Osasuna,A,2eda2d1fff0ab166
+1980-12-17,clubs,spain,Osasuna,Real Murcia,H,d510ea77dea6daf2
+1980-12-16,clubs,germany,TSV 1860 Muenchen,Hamburger SV,A,2e26dc66c06de224
+1980-12-16,clubs,germany,Karlsruher SC,KSC Uerdingen 05,H,29cc8ab90bcf2309
+1980-12-16,clubs,germany,KSC Uerdingen 05,Karlsruher SC,A,f384aa7bd4494e08
+1980-12-14,clubs,turkey,Zonguldak Koemuerspor,Orduspor,H,0c021427038166c2
+1980-12-14,clubs,turkey,Rizespor,Gaziantepspor,A,53b531a39a4c94bc
+1980-12-14,clubs,turkey,Orduspor,Zonguldak Koemuerspor,A,1bfd12cf76161720
+1980-12-14,clubs,turkey,Mersin Idmanyurdu,Eskisehirspor,A,4a153fe68369ba52
+1980-12-14,clubs,turkey,Kocaelispor,Altay Izmir,H,23e6e8e445631142
+1980-12-14,clubs,turkey,Gaziantepspor,Rizespor,H,8c2efdad726cc7f7
+1980-12-14,clubs,turkey,Eskisehirspor,Mersin Idmanyurdu,H,5be531bc6f520119
+1980-12-14,clubs,turkey,Bursaspor,Adanaspor,H,7b7562c06b8a1f4a
+1980-12-14,clubs,turkey,Boluspor,Fenerbahçe,A,5cf8f091085d9e15
+1980-12-14,clubs,turkey,Altay Izmir,Kocaelispor,A,3512008f1ede8764
+1980-12-14,clubs,turkey,Adanaspor,Bursaspor,A,68aa0c41e6ebb1bf
+1980-12-14,clubs,turkey,Adana Demirspor,Galatasaray,H,dac6d1f94565f6c3
+1980-12-14,clubs,spain,Ud Salamanca,Real Valladolid,H,7bc0317432bf1811
+1980-12-14,clubs,spain,Sporting Gijon,Osasuna,A,23692ccd7bf0969e
+1980-12-14,clubs,spain,Sevilla,Real Betis,A,ef97e4a2ea8c284e
+1980-12-14,clubs,spain,Real Zaragoza,Real Madrid,H,3aaf22a01a31d948
+1980-12-14,clubs,spain,Real Valladolid,Ud Salamanca,A,483cca08a44a67f8
+1980-12-14,clubs,spain,Real Murcia,Real Sociedad,A,2eda2d1fff0ab166
+1980-12-14,clubs,spain,Real Betis,Sevilla,H,e806e84eefcce3ca
+1980-12-14,clubs,spain,Osasuna,Sporting Gijon,H,d510ea77dea6daf2
+1980-12-14,clubs,spain,Hercules CF,Athletic Club,H,e0a9b7cf30cddd3e
+1980-12-14,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+1980-12-14,clubs,spain,Athletic Club,Hercules CF,A,3bb43948b1939e13
+1980-12-14,clubs,italy,Udinese,US Avellino,H,4e278bbd0184dafa
+1980-12-14,clubs,italy,US Catanzaro,Ascoli Calcio,H,9d3566fff64a8d68
+1980-12-14,clubs,italy,US Avellino,Udinese,A,b13512f2a848fecf
+1980-12-14,clubs,italy,Torino,Napoli,A,ed9b716a31c6b817
+1980-12-14,clubs,italy,Roma,Acf Fiorentina,A,edc01a8c54fac3a1
+1980-12-14,clubs,italy,Napoli,Torino,H,616c5c6f73b211dd
+1980-12-14,clubs,italy,Como,Ac Perugia Calcio,H,4acf860b96b3f6f2
+1980-12-14,clubs,italy,Cagliari,Bologna,H,2f332565ffb7a651
+1980-12-14,clubs,italy,Brescia Calcio,Inter,H,98b8dd97b3243184
+1980-12-14,clubs,italy,Ascoli Calcio,US Catanzaro,A,55fba681b4f8db29
+1980-12-14,clubs,italy,Acf Fiorentina,Roma,H,3fd67f300580973e
+1980-12-14,clubs,italy,Ac Pistoiese,Juventus FC,A,61bd62ff253887f6
+1980-12-14,clubs,italy,Ac Perugia Calcio,Como,A,5a259d9a9a4b5e38
+1980-12-14,clubs,france,Strasbourg,Valenciennes FC,H,989ee598a807eef9
+1980-12-14,clubs,france,Olympique Lyon,Nimes Olympique,H,68b0af9d16efc74c
+1980-12-14,clubs,france,Nimes Olympique,Olympique Lyon,A,c100465ffa449fef
+1980-12-14,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+1980-12-14,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+1980-12-13,clubs,turkey,Beşiktaş,Trabzonspor,H,300d2235840cd74a
+1980-12-13,clubs,spain,Las Palmas,Espanyol,H,4ae54df4a9d797a0
+1980-12-13,clubs,spain,Espanyol,Las Palmas,A,a5f4b83ebe727ff6
+1980-12-13,clubs,spain,AD Almeria,FC Barcelona,A,6b196dd370f3415e
+1980-12-13,clubs,germany,TSV 1860 Muenchen,Karlsruher SC,H,2e26dc66c06de224
+1980-12-13,clubs,germany,Stuttgart,MSV Duisburg,A,b51c28406af491db
+1980-12-13,clubs,germany,MSV Duisburg,Stuttgart,H,f27b2943fd2e8983
+1980-12-13,clubs,germany,Karlsruher SC,TSV 1860 Muenchen,A,29cc8ab90bcf2309
+1980-12-13,clubs,germany,KSC Uerdingen 05,Bayern München,H,f384aa7bd4494e08
+1980-12-13,clubs,germany,Fortuna Duesseldorf,Eintracht Frankfurt,A,1194a6ceca28683d
+1980-12-13,clubs,germany,FC Schalke 04,1 FC Koeln,A,b3cb1e35d67cd10e
+1980-12-13,clubs,germany,Bochum,Hamburger SV,H,f586ffaae049a797
+1980-12-13,clubs,germany,Bayer Leverkusen,1 FC Nuernberg,A,570bcf3e433ddfaa
+1980-12-13,clubs,germany,Arminia Bielefeld,1 FC Kaiserslautern,A,0c8b655f25d1fccc
+1980-12-13,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,H,2d772881db7ee61e
+1980-12-13,clubs,france,Tours FC,Nantes,H,869709c5f99198b2
+1980-12-13,clubs,france,Stade Laval,Lille,A,3832fabdfb670993
+1980-12-13,clubs,france,SC Bastia,FC Metz,H,884c6001a226ce83
+1980-12-13,clubs,france,Nice,Lens,H,37fff448d1b95903
+1980-12-13,clubs,france,Monaco,Angers SCO,A,24bcdf7b1e67a5a9
+1980-12-13,clubs,france,Lille,Stade Laval,H,974cd1198b072da2
+1980-12-13,clubs,france,FC Metz,SC Bastia,A,31dceea6663d8e3c
+1980-12-13,clubs,france,As Nancy,Saint-Étienne,H,1637d0f871dc31d6
+1980-12-13,clubs,england,Wolverhampton Wanderers,Southampton,H,4db9e3c88c6cd252
+1980-12-13,clubs,england,West Bromwich Albion,Coventry City,A,bb5f2dde4d524fbe
+1980-12-13,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+1980-12-13,clubs,england,Stoke City,Manchester United,A,492af861904836ee
+1980-12-13,clubs,england,Norwich City,Crystal Palace,A,a1caf3f1280705de
+1980-12-13,clubs,england,Middlesbrough FC,Leicester City,A,85d3df3134506c2c
+1980-12-13,clubs,england,Crystal Palace,Norwich City,H,a199ecbe76e72e92
+1980-12-13,clubs,england,Brighton & Hove Albion,Everton,A,778127b39d8c84ef
+1980-12-13,clubs,england,Birmingham City,Aston Villa,A,8844a67a774f7f08
+1980-12-10,clubs,UEFA EL,Widzew Łódź,Ipswich Town,H,03ef6d42141b49cd
+1980-12-10,clubs,UEFA EL,Torino,Grasshoppers,H,ed9b716a31c6b817
+1980-12-10,clubs,UEFA EL,Stuttgart,1 FC Koeln,A,b51c28406af491db
+1980-12-10,clubs,UEFA EL,Standard Liège,Dynamo Dresden,A,f779f2d1e24efa7f
+1980-12-10,clubs,UEFA EL,Sporting Lokeren,Real Sociedad,A,930aad383d0d5f08
+1980-12-10,clubs,UEFA EL,Radnički Niš,AZ,A,9f9e34d19a2b4aef
+1980-12-10,clubs,UEFA EL,Grasshoppers,Torino,A,52de0be8c9d9ae6d
+1980-12-10,clubs,UEFA EL,FC Sochaux,Eintracht Frankfurt,H,96a24f08840ded0b
+1980-12-10,clubs,UEFA EL,Dynamo Dresden,Standard Liège,H,7f53e7db07511528
+1980-12-09,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,H,b3cb1e35d67cd10e
+1980-12-07,clubs,turkey,Zonguldak Koemuerspor,Trabzonspor,A,0c021427038166c2
+1980-12-07,clubs,turkey,Rizespor,Fenerbahçe,H,53b531a39a4c94bc
+1980-12-07,clubs,turkey,Mersin Idmanyurdu,Adanaspor,A,4a153fe68369ba52
+1980-12-07,clubs,turkey,Kocaelispor,Galatasaray,A,23e6e8e445631142
+1980-12-07,clubs,turkey,Gaziantepspor,Boluspor,A,8c2efdad726cc7f7
+1980-12-07,clubs,turkey,Eskisehirspor,Bursaspor,A,5be531bc6f520119
+1980-12-07,clubs,turkey,Bursaspor,Eskisehirspor,H,7b7562c06b8a1f4a
+1980-12-07,clubs,turkey,Boluspor,Gaziantepspor,H,5cf8f091085d9e15
+1980-12-07,clubs,turkey,Altay Izmir,Adana Demirspor,H,3512008f1ede8764
+1980-12-07,clubs,turkey,Adanaspor,Mersin Idmanyurdu,H,68aa0c41e6ebb1bf
+1980-12-07,clubs,turkey,Adana Demirspor,Altay Izmir,A,dac6d1f94565f6c3
+1980-12-07,clubs,spain,Ud Salamanca,Real Madrid,A,7bc0317432bf1811
+1980-12-07,clubs,spain,Sporting Gijon,Valencia,H,23692ccd7bf0969e
+1980-12-07,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+1980-12-07,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+1980-12-07,clubs,spain,Real Valladolid,FC Barcelona,H,483cca08a44a67f8
+1980-12-07,clubs,spain,Real Murcia,Las Palmas,H,2eda2d1fff0ab166
+1980-12-07,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1980-12-07,clubs,spain,Osasuna,Espanyol,A,d510ea77dea6daf2
+1980-12-07,clubs,spain,Las Palmas,Real Murcia,A,4ae54df4a9d797a0
+1980-12-07,clubs,spain,Hercules CF,AD Almeria,A,e0a9b7cf30cddd3e
+1980-12-07,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+1980-12-07,clubs,spain,Atlético Madrid,Real Zaragoza,A,1ef82b6cf3def52f
+1980-12-07,clubs,spain,Athletic Club,Real Betis,H,3bb43948b1939e13
+1980-12-07,clubs,spain,AD Almeria,Hercules CF,H,6b196dd370f3415e
+1980-12-06,clubs,turkey,Orduspor,Beşiktaş,H,1bfd12cf76161720
+1980-12-06,clubs,turkey,Beşiktaş,Orduspor,A,300d2235840cd74a
+1980-12-06,clubs,germany,Stuttgart,Bochum,H,b51c28406af491db
+1980-12-06,clubs,germany,MSV Duisburg,Bayer Leverkusen,A,f27b2943fd2e8983
+1980-12-06,clubs,germany,Fortuna Duesseldorf,1 FC Koeln,H,1194a6ceca28683d
+1980-12-06,clubs,germany,Bochum,Stuttgart,A,f586ffaae049a797
+1980-12-06,clubs,germany,Bayer Leverkusen,MSV Duisburg,H,570bcf3e433ddfaa
+1980-12-06,clubs,germany,Arminia Bielefeld,1 FC Nuernberg,H,0c8b655f25d1fccc
+1980-12-06,clubs,germany,1 FC Nuernberg,Arminia Bielefeld,A,2d772881db7ee61e
+1980-12-06,clubs,france,Tours FC,Lens,A,869709c5f99198b2
+1980-12-06,clubs,france,Strasbourg,Auxerre,A,989ee598a807eef9
+1980-12-06,clubs,france,Stade Laval,Girondins Bordeaux,H,3832fabdfb670993
+1980-12-06,clubs,france,Olympique Lyon,Monaco,A,68b0af9d16efc74c
+1980-12-06,clubs,france,Nimes Olympique,FC Sochaux,A,c100465ffa449fef
+1980-12-06,clubs,france,Nice,Nantes,A,37fff448d1b95903
+1980-12-06,clubs,france,Monaco,Olympique Lyon,H,24bcdf7b1e67a5a9
+1980-12-06,clubs,france,Lille,PSG,A,974cd1198b072da2
+1980-12-06,clubs,france,FC Sochaux,Nimes Olympique,H,96a24f08840ded0b
+1980-12-06,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+1980-12-06,clubs,france,Auxerre,Strasbourg,H,d7af7b19f7f8def1
+1980-12-06,clubs,france,As Nancy,FC Metz,A,1637d0f871dc31d6
+1980-12-06,clubs,england,Wolverhampton Wanderers,Arsenal FC,A,4db9e3c88c6cd252
+1980-12-06,clubs,england,West Bromwich Albion,Leeds United,H,bb5f2dde4d524fbe
+1980-12-06,clubs,england,Sunderland AFC,Brighton & Hove Albion,A,1c0494cfc987fbe2
+1980-12-06,clubs,england,Stoke City,Everton,H,492af861904836ee
+1980-12-06,clubs,england,Norwich City,Manchester United,H,a1caf3f1280705de
+1980-12-06,clubs,england,Middlesbrough FC,Aston Villa,H,85d3df3134506c2c
+1980-12-06,clubs,england,Crystal Palace,Nottingham Forest,A,a199ecbe76e72e92
+1980-12-06,clubs,england,Brighton & Hove Albion,Sunderland AFC,H,778127b39d8c84ef
+1980-12-06,clubs,england,Birmingham City,Leicester City,H,8844a67a774f7f08
+1980-12-05,clubs,france,SC Bastia,Saint-Étienne,A,884c6001a226ce83
+1980-11-30,clubs,spain,Ud Salamanca,Real Zaragoza,H,7bc0317432bf1811
+1980-11-30,clubs,spain,Sporting Gijon,Atlético Madrid,A,23692ccd7bf0969e
+1980-11-30,clubs,spain,Real Zaragoza,Ud Salamanca,A,3aaf22a01a31d948
+1980-11-30,clubs,spain,Real Valladolid,Hercules CF,A,483cca08a44a67f8
+1980-11-30,clubs,spain,Real Betis,AD Almeria,H,e806e84eefcce3ca
+1980-11-30,clubs,spain,Hercules CF,Real Valladolid,H,e0a9b7cf30cddd3e
+1980-11-30,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+1980-11-30,clubs,spain,Atlético Madrid,Sporting Gijon,H,1ef82b6cf3def52f
+1980-11-30,clubs,spain,Athletic Club,Real Sociedad,A,3bb43948b1939e13
+1980-11-30,clubs,spain,AD Almeria,Real Betis,A,6b196dd370f3415e
+1980-11-30,clubs,italy,Udinese,Roma,A,4e278bbd0184dafa
+1980-11-30,clubs,italy,US Catanzaro,Juventus FC,H,9d3566fff64a8d68
+1980-11-30,clubs,italy,US Avellino,Ac Pistoiese,A,b13512f2a848fecf
+1980-11-30,clubs,italy,Torino,Acf Fiorentina,H,ed9b716a31c6b817
+1980-11-30,clubs,italy,Roma,Udinese,H,edc01a8c54fac3a1
+1980-11-30,clubs,italy,Napoli,Brescia Calcio,H,616c5c6f73b211dd
+1980-11-30,clubs,italy,Como,Ascoli Calcio,A,4acf860b96b3f6f2
+1980-11-30,clubs,italy,Cagliari,Ac Perugia Calcio,A,2f332565ffb7a651
+1980-11-30,clubs,italy,Brescia Calcio,Napoli,A,98b8dd97b3243184
+1980-11-30,clubs,italy,Ascoli Calcio,Como,H,55fba681b4f8db29
+1980-11-30,clubs,italy,Acf Fiorentina,Torino,A,3fd67f300580973e
+1980-11-30,clubs,italy,Ac Pistoiese,US Avellino,H,61bd62ff253887f6
+1980-11-30,clubs,italy,Ac Perugia Calcio,Cagliari,H,5a259d9a9a4b5e38
+1980-11-30,clubs,france,SC Bastia,Valenciennes FC,H,884c6001a226ce83
+1980-11-29,clubs,spain,Sevilla,Las Palmas,A,ef97e4a2ea8c284e
+1980-11-29,clubs,spain,Las Palmas,Sevilla,H,4ae54df4a9d797a0
+1980-11-29,clubs,germany,TSV 1860 Muenchen,Stuttgart,H,2e26dc66c06de224
+1980-11-29,clubs,germany,Stuttgart,TSV 1860 Muenchen,A,b51c28406af491db
+1980-11-29,clubs,germany,MSV Duisburg,Arminia Bielefeld,H,f27b2943fd2e8983
+1980-11-29,clubs,germany,Karlsruher SC,Hamburger SV,A,29cc8ab90bcf2309
+1980-11-29,clubs,germany,KSC Uerdingen 05,Borussia M'gladbach,H,f384aa7bd4494e08
+1980-11-29,clubs,germany,Fortuna Duesseldorf,1 FC Kaiserslautern,A,1194a6ceca28683d
+1980-11-29,clubs,germany,FC Schalke 04,1 FC Nuernberg,A,b3cb1e35d67cd10e
+1980-11-29,clubs,germany,Arminia Bielefeld,MSV Duisburg,A,0c8b655f25d1fccc
+1980-11-29,clubs,germany,1 FC Nuernberg,FC Schalke 04,H,2d772881db7ee61e
+1980-11-29,clubs,france,Olympique Lyon,FC Metz,H,68b0af9d16efc74c
+1980-11-29,clubs,france,Nimes Olympique,Lens,H,c100465ffa449fef
+1980-11-29,clubs,france,Nice,Saint-Étienne,H,37fff448d1b95903
+1980-11-29,clubs,france,Monaco,Lille,A,24bcdf7b1e67a5a9
+1980-11-29,clubs,france,Lille,Monaco,H,974cd1198b072da2
+1980-11-29,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1980-11-29,clubs,france,Auxerre,Angers SCO,A,d7af7b19f7f8def1
+1980-11-29,clubs,england,Wolverhampton Wanderers,Stoke City,H,4db9e3c88c6cd252
+1980-11-29,clubs,england,West Bromwich Albion,Tottenham Hotspur,A,bb5f2dde4d524fbe
+1980-11-29,clubs,england,Sunderland AFC,Liverpool,H,1c0494cfc987fbe2
+1980-11-29,clubs,england,Stoke City,Wolverhampton Wanderers,A,492af861904836ee
+1980-11-29,clubs,england,Norwich City,Leicester City,A,a1caf3f1280705de
+1980-11-29,clubs,england,Crystal Palace,Manchester City,H,a199ecbe76e72e92
+1980-11-29,clubs,england,Brighton & Hove Albion,Leeds United,A,778127b39d8c84ef
+1980-11-29,clubs,england,Birmingham City,Everton,A,8844a67a774f7f08
+1980-11-28,clubs,germany,Bochum,Bayer Leverkusen,H,f586ffaae049a797
+1980-11-28,clubs,germany,Bayer Leverkusen,Bochum,A,570bcf3e433ddfaa
+1980-11-28,clubs,france,Tours FC,FC Sochaux,H,869709c5f99198b2
+1980-11-28,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+1980-11-28,clubs,france,Stade Laval,As Nancy,A,3832fabdfb670993
+1980-11-28,clubs,france,FC Sochaux,Tours FC,A,96a24f08840ded0b
+1980-11-28,clubs,france,As Nancy,Stade Laval,H,1637d0f871dc31d6
+1980-11-26,clubs,UEFA EL,Widzew Łódź,Ipswich Town,A,03ef6d42141b49cd
+1980-11-26,clubs,UEFA EL,Torino,Grasshoppers,A,ed9b716a31c6b817
+1980-11-26,clubs,UEFA EL,Stuttgart,1 FC Koeln,H,b51c28406af491db
+1980-11-26,clubs,UEFA EL,Standard Liège,Dynamo Dresden,H,f779f2d1e24efa7f
+1980-11-26,clubs,UEFA EL,Sporting Lokeren,Real Sociedad,H,930aad383d0d5f08
+1980-11-26,clubs,UEFA EL,Radnički Niš,AZ,H,9f9e34d19a2b4aef
+1980-11-26,clubs,UEFA EL,Grasshoppers,Torino,H,52de0be8c9d9ae6d
+1980-11-26,clubs,UEFA EL,FC Sochaux,Eintracht Frankfurt,A,96a24f08840ded0b
+1980-11-26,clubs,UEFA EL,Dynamo Dresden,Standard Liège,A,7f53e7db07511528
+1980-11-25,clubs,germany,MSV Duisburg,Fortuna Duesseldorf,H,f27b2943fd2e8983
+1980-11-25,clubs,germany,Fortuna Duesseldorf,MSV Duisburg,A,1194a6ceca28683d
+1980-11-25,clubs,england,Wolverhampton Wanderers,Liverpool,H,4db9e3c88c6cd252
+1980-11-25,clubs,england,West Bromwich Albion,Stoke City,H,bb5f2dde4d524fbe
+1980-11-25,clubs,england,Stoke City,West Bromwich Albion,A,492af861904836ee
+1980-11-24,clubs,turkey,Rizespor,Adanaspor,H,53b531a39a4c94bc
+1980-11-24,clubs,turkey,Adanaspor,Rizespor,A,68aa0c41e6ebb1bf
+1980-11-23,clubs,turkey,Zonguldak Koemuerspor,Altay Izmir,H,0c021427038166c2
+1980-11-23,clubs,turkey,Orduspor,Trabzonspor,H,1bfd12cf76161720
+1980-11-23,clubs,turkey,Mersin Idmanyurdu,Boluspor,H,4a153fe68369ba52
+1980-11-23,clubs,turkey,Kocaelispor,Adana Demirspor,A,23e6e8e445631142
+1980-11-23,clubs,turkey,Gaziantepspor,Eskisehirspor,H,8c2efdad726cc7f7
+1980-11-23,clubs,turkey,Eskisehirspor,Gaziantepspor,A,5be531bc6f520119
+1980-11-23,clubs,turkey,Boluspor,Mersin Idmanyurdu,A,5cf8f091085d9e15
+1980-11-23,clubs,turkey,Beşiktaş,Galatasaray,H,300d2235840cd74a
+1980-11-23,clubs,turkey,Altay Izmir,Zonguldak Koemuerspor,A,3512008f1ede8764
+1980-11-23,clubs,turkey,Adana Demirspor,Kocaelispor,H,dac6d1f94565f6c3
+1980-11-23,clubs,spain,Ud Salamanca,Atlético Madrid,H,7bc0317432bf1811
+1980-11-23,clubs,spain,Sporting Gijon,Espanyol,A,23692ccd7bf0969e
+1980-11-23,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+1980-11-23,clubs,spain,Real Zaragoza,FC Barcelona,H,3aaf22a01a31d948
+1980-11-23,clubs,spain,Real Valladolid,Real Betis,H,483cca08a44a67f8
+1980-11-23,clubs,spain,Real Murcia,Valencia,H,2eda2d1fff0ab166
+1980-11-23,clubs,spain,Real Betis,Real Valladolid,A,e806e84eefcce3ca
+1980-11-23,clubs,spain,Osasuna,Sevilla,A,d510ea77dea6daf2
+1980-11-23,clubs,spain,Las Palmas,Athletic Club,A,4ae54df4a9d797a0
+1980-11-23,clubs,spain,Hercules CF,Real Madrid,A,e0a9b7cf30cddd3e
+1980-11-23,clubs,spain,Espanyol,Sporting Gijon,H,a5f4b83ebe727ff6
+1980-11-23,clubs,spain,Atlético Madrid,Ud Salamanca,A,1ef82b6cf3def52f
+1980-11-23,clubs,spain,Athletic Club,Las Palmas,H,3bb43948b1939e13
+1980-11-23,clubs,spain,AD Almeria,Real Sociedad,H,6b196dd370f3415e
+1980-11-23,clubs,italy,Udinese,US Catanzaro,H,4e278bbd0184dafa
+1980-11-23,clubs,italy,US Catanzaro,Udinese,A,9d3566fff64a8d68
+1980-11-23,clubs,italy,US Avellino,Ascoli Calcio,H,b13512f2a848fecf
+1980-11-23,clubs,italy,Torino,Brescia Calcio,A,ed9b716a31c6b817
+1980-11-23,clubs,italy,Roma,Cagliari,A,edc01a8c54fac3a1
+1980-11-23,clubs,italy,Napoli,Bologna,A,616c5c6f73b211dd
+1980-11-23,clubs,italy,Como,Acf Fiorentina,H,4acf860b96b3f6f2
+1980-11-23,clubs,italy,Cagliari,Roma,H,2f332565ffb7a651
+1980-11-23,clubs,italy,Brescia Calcio,Torino,H,98b8dd97b3243184
+1980-11-23,clubs,italy,Ascoli Calcio,US Avellino,A,55fba681b4f8db29
+1980-11-23,clubs,italy,Acf Fiorentina,Como,A,3fd67f300580973e
+1980-11-23,clubs,italy,Ac Pistoiese,Ac Perugia Calcio,H,61bd62ff253887f6
+1980-11-23,clubs,italy,Ac Perugia Calcio,Ac Pistoiese,A,5a259d9a9a4b5e38
+1980-11-23,clubs,france,Tours FC,Saint-Étienne,A,869709c5f99198b2
+1980-11-23,clubs,france,Strasbourg,Angers SCO,H,989ee598a807eef9
+1980-11-23,clubs,france,Stade Laval,Nimes Olympique,H,3832fabdfb670993
+1980-11-23,clubs,france,Olympique Lyon,Auxerre,A,68b0af9d16efc74c
+1980-11-23,clubs,france,Nimes Olympique,Stade Laval,A,c100465ffa449fef
+1980-11-23,clubs,france,Nice,Monaco,A,37fff448d1b95903
+1980-11-23,clubs,france,Monaco,Nice,H,24bcdf7b1e67a5a9
+1980-11-23,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1980-11-23,clubs,france,FC Metz,Girondins Bordeaux,H,31dceea6663d8e3c
+1980-11-23,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+1980-11-23,clubs,france,As Nancy,Valenciennes FC,A,1637d0f871dc31d6
+1980-11-22,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1980-11-22,clubs,france,SC Bastia,Lille,A,884c6001a226ce83
+1980-11-22,clubs,france,Lille,SC Bastia,H,974cd1198b072da2
+1980-11-22,clubs,england,Wolverhampton Wanderers,Middlesbrough FC,A,4db9e3c88c6cd252
+1980-11-22,clubs,england,West Bromwich Albion,Leicester City,H,bb5f2dde4d524fbe
+1980-11-22,clubs,england,Sunderland AFC,Norwich City,A,1c0494cfc987fbe2
+1980-11-22,clubs,england,Stoke City,Crystal Palace,H,492af861904836ee
+1980-11-22,clubs,england,Norwich City,Sunderland AFC,H,a1caf3f1280705de
+1980-11-22,clubs,england,Middlesbrough FC,Wolverhampton Wanderers,H,85d3df3134506c2c
+1980-11-22,clubs,england,Crystal Palace,Stoke City,A,a199ecbe76e72e92
+1980-11-22,clubs,england,Brighton & Hove Albion,Manchester United,H,778127b39d8c84ef
+1980-11-22,clubs,england,Birmingham City,Tottenham Hotspur,H,8844a67a774f7f08
+1980-11-16,clubs,turkey,Zonguldak Koemuerspor,Kocaelispor,A,0c021427038166c2
+1980-11-16,clubs,turkey,Rizespor,Eskisehirspor,A,53b531a39a4c94bc
+1980-11-16,clubs,turkey,Orduspor,Altay Izmir,A,1bfd12cf76161720
+1980-11-16,clubs,turkey,Mersin Idmanyurdu,Fenerbahçe,H,4a153fe68369ba52
+1980-11-16,clubs,turkey,Kocaelispor,Zonguldak Koemuerspor,H,23e6e8e445631142
+1980-11-16,clubs,turkey,Gaziantepspor,Adanaspor,A,8c2efdad726cc7f7
+1980-11-16,clubs,turkey,Eskisehirspor,Rizespor,H,5be531bc6f520119
+1980-11-16,clubs,turkey,Bursaspor,Boluspor,H,7b7562c06b8a1f4a
+1980-11-16,clubs,turkey,Boluspor,Bursaspor,A,5cf8f091085d9e15
+1980-11-16,clubs,turkey,Beşiktaş,Adana Demirspor,H,300d2235840cd74a
+1980-11-16,clubs,turkey,Altay Izmir,Orduspor,H,3512008f1ede8764
+1980-11-16,clubs,turkey,Adanaspor,Gaziantepspor,H,68aa0c41e6ebb1bf
+1980-11-16,clubs,turkey,Adana Demirspor,Beşiktaş,A,dac6d1f94565f6c3
+1980-11-16,clubs,spain,Ud Salamanca,FC Barcelona,A,7bc0317432bf1811
+1980-11-16,clubs,spain,Sporting Gijon,Real Murcia,H,23692ccd7bf0969e
+1980-11-16,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+1980-11-16,clubs,spain,Real Zaragoza,Hercules CF,A,3aaf22a01a31d948
+1980-11-16,clubs,spain,Real Valladolid,Real Sociedad,A,483cca08a44a67f8
+1980-11-16,clubs,spain,Real Murcia,Sporting Gijon,A,2eda2d1fff0ab166
+1980-11-16,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca
+1980-11-16,clubs,spain,Osasuna,Athletic Club,H,d510ea77dea6daf2
+1980-11-16,clubs,spain,Hercules CF,Real Zaragoza,H,e0a9b7cf30cddd3e
+1980-11-16,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+1980-11-16,clubs,spain,Atlético Madrid,Espanyol,H,1ef82b6cf3def52f
+1980-11-16,clubs,spain,Athletic Club,Osasuna,A,3bb43948b1939e13
+1980-11-15,clubs,spain,Las Palmas,AD Almeria,H,4ae54df4a9d797a0
+1980-11-15,clubs,spain,AD Almeria,Las Palmas,A,6b196dd370f3415e
+1980-11-15,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,A,2e26dc66c06de224
+1980-11-15,clubs,germany,Stuttgart,Hamburger SV,H,b51c28406af491db
+1980-11-15,clubs,germany,MSV Duisburg,FC Schalke 04,A,f27b2943fd2e8983
+1980-11-15,clubs,germany,Karlsruher SC,Borussia M'gladbach,A,29cc8ab90bcf2309
+1980-11-15,clubs,germany,KSC Uerdingen 05,Eintracht Frankfurt,H,f384aa7bd4494e08
+1980-11-15,clubs,germany,Fortuna Duesseldorf,1 FC Nuernberg,H,1194a6ceca28683d
+1980-11-15,clubs,germany,FC Schalke 04,MSV Duisburg,H,b3cb1e35d67cd10e
+1980-11-15,clubs,germany,Bochum,Arminia Bielefeld,A,f586ffaae049a797
+1980-11-15,clubs,germany,Bayer Leverkusen,TSV 1860 Muenchen,H,570bcf3e433ddfaa
+1980-11-15,clubs,germany,Arminia Bielefeld,Bochum,H,0c8b655f25d1fccc
+1980-11-15,clubs,germany,1 FC Nuernberg,Fortuna Duesseldorf,A,2d772881db7ee61e
+1980-11-15,clubs,england,Wolverhampton Wanderers,Brighton & Hove Albion,H,4db9e3c88c6cd252
+1980-11-15,clubs,england,West Bromwich Albion,Arsenal FC,A,bb5f2dde4d524fbe
+1980-11-15,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+1980-11-15,clubs,england,Stoke City,Norwich City,H,492af861904836ee
+1980-11-15,clubs,england,Norwich City,Stoke City,A,a1caf3f1280705de
+1980-11-15,clubs,england,Middlesbrough FC,Manchester United,H,85d3df3134506c2c
+1980-11-15,clubs,england,Crystal Palace,Liverpool,H,a199ecbe76e72e92
+1980-11-15,clubs,england,Brighton & Hove Albion,Wolverhampton Wanderers,A,778127b39d8c84ef
+1980-11-15,clubs,england,Birmingham City,Coventry City,A,8844a67a774f7f08
+1980-11-12,clubs,france,Tours FC,FC Metz,H,869709c5f99198b2
+1980-11-12,clubs,france,Strasbourg,SC Bastia,A,989ee598a807eef9
+1980-11-12,clubs,france,Stade Laval,FC Sochaux,A,3832fabdfb670993
+1980-11-12,clubs,france,SC Bastia,Strasbourg,H,884c6001a226ce83
+1980-11-12,clubs,france,Nimes Olympique,Saint-Étienne,H,c100465ffa449fef
+1980-11-12,clubs,france,Nice,Valenciennes FC,H,37fff448d1b95903
+1980-11-12,clubs,france,Monaco,Girondins Bordeaux,A,24bcdf7b1e67a5a9
+1980-11-12,clubs,france,Lille,Angers SCO,A,974cd1198b072da2
+1980-11-12,clubs,france,FC Sochaux,Stade Laval,H,96a24f08840ded0b
+1980-11-12,clubs,france,FC Metz,Tours FC,A,31dceea6663d8e3c
+1980-11-12,clubs,france,Auxerre,As Nancy,A,d7af7b19f7f8def1
+1980-11-12,clubs,france,As Nancy,Auxerre,H,1637d0f871dc31d6
+1980-11-12,clubs,england,Wolverhampton Wanderers,Manchester United,A,4db9e3c88c6cd252
+1980-11-12,clubs,england,Sunderland AFC,Manchester City,H,1c0494cfc987fbe2
+1980-11-12,clubs,england,Norwich City,Aston Villa,H,a1caf3f1280705de
+1980-11-12,clubs,england,Middlesbrough FC,Leeds United,A,85d3df3134506c2c
+1980-11-12,clubs,england,Crystal Palace,Tottenham Hotspur,A,a199ecbe76e72e92
+1980-11-11,clubs,germany,FC Schalke 04,Bochum,A,b3cb1e35d67cd10e
+1980-11-11,clubs,germany,Bochum,FC Schalke 04,H,f586ffaae049a797
+1980-11-11,clubs,england,Brighton & Hove Albion,Ipswich Town,H,778127b39d8c84ef
+1980-11-11,clubs,england,Birmingham City,Nottingham Forest,H,8844a67a774f7f08
+1980-11-09,clubs,turkey,Zonguldak Koemuerspor,Adana Demirspor,A,0c021427038166c2
+1980-11-09,clubs,turkey,Rizespor,Mersin Idmanyurdu,H,53b531a39a4c94bc
+1980-11-09,clubs,turkey,Mersin Idmanyurdu,Rizespor,A,4a153fe68369ba52
+1980-11-09,clubs,turkey,Kocaelispor,Trabzonspor,H,23e6e8e445631142
+1980-11-09,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+1980-11-09,clubs,turkey,Eskisehirspor,Boluspor,A,5be531bc6f520119
+1980-11-09,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+1980-11-09,clubs,turkey,Boluspor,Eskisehirspor,H,5cf8f091085d9e15
+1980-11-09,clubs,turkey,Beşiktaş,Altay Izmir,A,300d2235840cd74a
+1980-11-09,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1980-11-09,clubs,turkey,Adanaspor,Fenerbahçe,A,68aa0c41e6ebb1bf
+1980-11-09,clubs,turkey,Adana Demirspor,Zonguldak Koemuerspor,H,dac6d1f94565f6c3
+1980-11-09,clubs,spain,Ud Salamanca,Hercules CF,H,7bc0317432bf1811
+1980-11-09,clubs,spain,Sporting Gijon,Sevilla,A,23692ccd7bf0969e
+1980-11-09,clubs,spain,Sevilla,Sporting Gijon,H,ef97e4a2ea8c284e
+1980-11-09,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+1980-11-09,clubs,spain,Real Valladolid,Las Palmas,H,483cca08a44a67f8
+1980-11-09,clubs,spain,Real Murcia,Espanyol,H,2eda2d1fff0ab166
+1980-11-09,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+1980-11-09,clubs,spain,Osasuna,AD Almeria,A,d510ea77dea6daf2
+1980-11-09,clubs,spain,Las Palmas,Real Valladolid,A,4ae54df4a9d797a0
+1980-11-09,clubs,spain,Hercules CF,Ud Salamanca,A,e0a9b7cf30cddd3e
+1980-11-09,clubs,spain,Espanyol,Real Murcia,A,a5f4b83ebe727ff6
+1980-11-09,clubs,spain,Atlético Madrid,FC Barcelona,A,1ef82b6cf3def52f
+1980-11-09,clubs,spain,Athletic Club,Valencia,H,3bb43948b1939e13
+1980-11-09,clubs,spain,AD Almeria,Osasuna,H,6b196dd370f3415e
+1980-11-09,clubs,italy,Udinese,Ascoli Calcio,A,4e278bbd0184dafa
+1980-11-09,clubs,italy,US Catanzaro,Roma,A,9d3566fff64a8d68
+1980-11-09,clubs,italy,US Avellino,Napoli,A,b13512f2a848fecf
+1980-11-09,clubs,italy,Torino,Como,H,ed9b716a31c6b817
+1980-11-09,clubs,italy,Roma,US Catanzaro,H,edc01a8c54fac3a1
+1980-11-09,clubs,italy,Napoli,US Avellino,H,616c5c6f73b211dd
+1980-11-09,clubs,italy,Como,Torino,A,4acf860b96b3f6f2
+1980-11-09,clubs,italy,Cagliari,Acf Fiorentina,A,2f332565ffb7a651
+1980-11-09,clubs,italy,Brescia Calcio,Bologna,A,98b8dd97b3243184
+1980-11-09,clubs,italy,Ascoli Calcio,Udinese,H,55fba681b4f8db29
+1980-11-09,clubs,italy,Acf Fiorentina,Cagliari,H,3fd67f300580973e
+1980-11-09,clubs,italy,Ac Pistoiese,Inter,A,61bd62ff253887f6
+1980-11-09,clubs,italy,Ac Perugia Calcio,Juventus FC,H,5a259d9a9a4b5e38
+1980-11-08,clubs,turkey,Orduspor,Galatasaray,A,1bfd12cf76161720
+1980-11-08,clubs,germany,TSV 1860 Muenchen,Arminia Bielefeld,H,2e26dc66c06de224
+1980-11-08,clubs,germany,Stuttgart,Karlsruher SC,A,b51c28406af491db
+1980-11-08,clubs,germany,Karlsruher SC,Stuttgart,H,29cc8ab90bcf2309
+1980-11-08,clubs,germany,KSC Uerdingen 05,1 FC Koeln,A,f384aa7bd4494e08
+1980-11-08,clubs,germany,Bayer Leverkusen,Hamburger SV,A,570bcf3e433ddfaa
+1980-11-08,clubs,germany,Arminia Bielefeld,TSV 1860 Muenchen,A,0c8b655f25d1fccc
+1980-11-08,clubs,germany,1 FC Nuernberg,Borussia Dortmund,H,2d772881db7ee61e
+1980-11-08,clubs,france,Tours FC,Monaco,A,869709c5f99198b2
+1980-11-08,clubs,france,Stade Laval,Lens,H,3832fabdfb670993
+1980-11-08,clubs,france,SC Bastia,Angers SCO,A,884c6001a226ce83
+1980-11-08,clubs,france,Nice,Auxerre,A,37fff448d1b95903
+1980-11-08,clubs,france,Monaco,Tours FC,H,24bcdf7b1e67a5a9
+1980-11-08,clubs,france,Lille,FC Sochaux,H,974cd1198b072da2
+1980-11-08,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+1980-11-08,clubs,france,Auxerre,Nice,H,d7af7b19f7f8def1
+1980-11-08,clubs,england,Wolverhampton Wanderers,Tottenham Hotspur,A,4db9e3c88c6cd252
+1980-11-08,clubs,england,West Bromwich Albion,Aston Villa,H,bb5f2dde4d524fbe
+1980-11-08,clubs,england,Sunderland AFC,Stoke City,H,1c0494cfc987fbe2
+1980-11-08,clubs,england,Stoke City,Sunderland AFC,A,492af861904836ee
+1980-11-08,clubs,england,Norwich City,Everton,H,a1caf3f1280705de
+1980-11-08,clubs,england,Middlesbrough FC,Brighton & Hove Albion,A,85d3df3134506c2c
+1980-11-08,clubs,england,Crystal Palace,Birmingham City,A,a199ecbe76e72e92
+1980-11-08,clubs,england,Brighton & Hove Albion,Middlesbrough FC,H,778127b39d8c84ef
+1980-11-08,clubs,england,Birmingham City,Crystal Palace,H,8844a67a774f7f08
+1980-11-07,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+1980-11-07,clubs,france,Olympique Lyon,Strasbourg,A,68b0af9d16efc74c
+1980-11-07,clubs,france,Nimes Olympique,FC Metz,A,c100465ffa449fef
+1980-11-07,clubs,france,FC Metz,Nimes Olympique,H,31dceea6663d8e3c
+1980-11-07,clubs,france,As Nancy,PSG,A,1637d0f871dc31d6
+1980-11-05,clubs,UEFA EL,Widzew Łódź,Juventus FC,A,03ef6d42141b49cd
+1980-11-05,clubs,UEFA EL,Torino,1 FC Magdeburg,A,ed9b716a31c6b817
+1980-11-05,clubs,UEFA EL,Stuttgart,1 FC Frankfurt Oder,A,b51c28406af491db
+1980-11-05,clubs,UEFA EL,Standard Liège,1 FC Kaiserslautern,H,f779f2d1e24efa7f
+1980-11-05,clubs,UEFA EL,St. Mirren,Saint-Étienne,A,679b738462240c56
+1980-11-05,clubs,UEFA EL,Sporting Lokeren,Dundee United,H,930aad383d0d5f08
+1980-11-05,clubs,UEFA EL,Radnički Niš,Beroe Stara Zagora,H,9f9e34d19a2b4aef
+1980-11-05,clubs,UEFA EL,Porto,Grasshoppers,A,322ab9c19994c276
+1980-11-05,clubs,UEFA EL,PSV,Hamburger SV,A,4b6c2d05910d1733
+1980-11-05,clubs,UEFA EL,Grasshoppers,Porto,H,52de0be8c9d9ae6d
+1980-11-05,clubs,UEFA EL,FC Zbrojovka Brno,Real Sociedad,A,d1b2ed3956972121
+1980-11-05,clubs,UEFA EL,FC Twente,Dynamo Dresden,A,6dedc271b0356e80
+1980-11-05,clubs,UEFA EL,FC Sochaux,Boavista FC,A,96a24f08840ded0b
+1980-11-05,clubs,UEFA EL,Dynamo Dresden,FC Twente,H,7f53e7db07511528
+1980-11-05,clubs,UEFA EL,Dundee United,Sporting Lokeren,A,58c30694f2f91f0f
+1980-11-05,clubs,UEFA EL,Bohemians 1905,Ipswich Town,H,cbb4011ddf2deaac
+1980-11-05,clubs,UEFA EL,Boavista FC,FC Sochaux,H,ae581823724356b5
+1980-11-05,clubs,UEFA EL,Beroe Stara Zagora,Radnički Niš,A,9140dd8b475bea24
+1980-11-05,clubs,UEFA EL,1 FC Magdeburg,Torino,H,f7fa133c797b3db3
+1980-11-05,clubs,UEFA EL,1 FC Frankfurt Oder,Stuttgart,H,9d1c0d7a9616147e
+1980-11-05,clubs,UEFA CL,Szombierki Bytom,CSKA Sofia,H,bbd40458b0ae10af
+1980-11-05,clubs,UEFA CL,Spartak Moskva,Esbjerg Fb,A,302b836939dee09c
+1980-11-05,clubs,UEFA CL,Esbjerg Fb,Spartak Moskva,H,d75d9b82c7327b86
+1980-11-05,clubs,UEFA CL,Crvena zvezda,Basel,H,60f41d4a1552df51
+1980-11-05,clubs,UEFA CL,CSKA Sofia,Szombierki Bytom,A,dac3a5dcc48cb13f
+1980-11-05,clubs,UEFA CL,Bfc Dynamo,Baník Ostrava,H,5fe91717a158ed80
+1980-11-05,clubs,UEFA CL,Basel,Crvena zvezda,A,714997fe6a44e9ef
+1980-11-05,clubs,UEFA CL,Baník Ostrava,Bfc Dynamo,A,db6c68c76261420d
+1980-11-05,clubs,UEFA CL,Aberdeen,Liverpool,A,39532e9287d35525
+1980-11-04,clubs,UEFA EL,Levski Sofia,Alkmaar 54,A,9d30034c2a0948c6
+1980-11-04,clubs,UEFA EL,Alkmaar 54,Levski Sofia,H,2080f1455c898882
+1980-11-04,clubs,UEFA CL,Budapest Honved,Real Madrid,H,a66cd8ed0f1d3eef
+1980-11-02,clubs,turkey,Zonguldak Koemuerspor,Galatasaray,H,0c021427038166c2
+1980-11-02,clubs,turkey,Rizespor,Bursaspor,A,53b531a39a4c94bc
+1980-11-02,clubs,turkey,Orduspor,Adana Demirspor,H,1bfd12cf76161720
+1980-11-02,clubs,turkey,Mersin Idmanyurdu,Gaziantepspor,H,4a153fe68369ba52
+1980-11-02,clubs,turkey,Kocaelispor,Beşiktaş,A,23e6e8e445631142
+1980-11-02,clubs,turkey,Gaziantepspor,Mersin Idmanyurdu,A,8c2efdad726cc7f7
+1980-11-02,clubs,turkey,Eskisehirspor,Fenerbahçe,H,5be531bc6f520119
+1980-11-02,clubs,turkey,Bursaspor,Rizespor,H,7b7562c06b8a1f4a
+1980-11-02,clubs,turkey,Boluspor,Adanaspor,A,5cf8f091085d9e15
+1980-11-02,clubs,turkey,Beşiktaş,Kocaelispor,H,300d2235840cd74a
+1980-11-02,clubs,turkey,Altay Izmir,Trabzonspor,A,3512008f1ede8764
+1980-11-02,clubs,turkey,Adanaspor,Boluspor,H,68aa0c41e6ebb1bf
+1980-11-02,clubs,turkey,Adana Demirspor,Orduspor,A,dac6d1f94565f6c3
+1980-11-02,clubs,spain,Ud Salamanca,Real Betis,A,7bc0317432bf1811
+1980-11-02,clubs,spain,Sporting Gijon,Athletic Club,H,23692ccd7bf0969e
+1980-11-02,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+1980-11-02,clubs,spain,Real Valladolid,Osasuna,A,483cca08a44a67f8
+1980-11-02,clubs,spain,Real Murcia,Atlético Madrid,A,2eda2d1fff0ab166
+1980-11-02,clubs,spain,Real Betis,Ud Salamanca,H,e806e84eefcce3ca
+1980-11-02,clubs,spain,Osasuna,Real Valladolid,H,d510ea77dea6daf2
+1980-11-02,clubs,spain,Hercules CF,FC Barcelona,H,e0a9b7cf30cddd3e
+1980-11-02,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+1980-11-02,clubs,spain,Atlético Madrid,Real Murcia,H,1ef82b6cf3def52f
+1980-11-02,clubs,spain,Athletic Club,Sporting Gijon,A,3bb43948b1939e13
+1980-11-01,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+1980-11-01,clubs,spain,Las Palmas,Real Madrid,H,4ae54df4a9d797a0
+1980-11-01,clubs,spain,AD Almeria,Valencia,A,6b196dd370f3415e
+1980-11-01,clubs,germany,Karlsruher SC,Eintracht Frankfurt,A,29cc8ab90bcf2309
+1980-11-01,clubs,england,Wolverhampton Wanderers,Sunderland AFC,H,4db9e3c88c6cd252
+1980-11-01,clubs,england,West Bromwich Albion,Ipswich Town,A,bb5f2dde4d524fbe
+1980-11-01,clubs,england,Sunderland AFC,Wolverhampton Wanderers,A,1c0494cfc987fbe2
+1980-11-01,clubs,england,Stoke City,Liverpool,H,492af861904836ee
+1980-11-01,clubs,england,Norwich City,Manchester City,A,a1caf3f1280705de
+1980-11-01,clubs,england,Middlesbrough FC,Birmingham City,H,85d3df3134506c2c
+1980-11-01,clubs,england,Crystal Palace,Manchester United,H,a199ecbe76e72e92
+1980-11-01,clubs,england,Brighton & Hove Albion,Arsenal FC,A,778127b39d8c84ef
+1980-11-01,clubs,england,Birmingham City,Middlesbrough FC,A,8844a67a774f7f08
+1980-10-31,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,A,2e26dc66c06de224
+1980-10-31,clubs,germany,Stuttgart,Bayer Leverkusen,A,b51c28406af491db
+1980-10-31,clubs,germany,MSV Duisburg,Borussia Dortmund,A,f27b2943fd2e8983
+1980-10-31,clubs,germany,KSC Uerdingen 05,1 FC Kaiserslautern,H,f384aa7bd4494e08
+1980-10-31,clubs,germany,FC Schalke 04,TSV 1860 Muenchen,H,b3cb1e35d67cd10e
+1980-10-31,clubs,germany,Bayer Leverkusen,Stuttgart,H,570bcf3e433ddfaa
+1980-10-31,clubs,germany,Arminia Bielefeld,Hamburger SV,H,0c8b655f25d1fccc
+1980-10-31,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+1980-10-31,clubs,france,Tours FC,Valenciennes FC,H,869709c5f99198b2
+1980-10-31,clubs,france,Strasbourg,As Nancy,A,989ee598a807eef9
+1980-10-31,clubs,france,Stade Laval,Nantes,A,3832fabdfb670993
+1980-10-31,clubs,france,SC Bastia,PSG,H,884c6001a226ce83
+1980-10-31,clubs,france,Olympique Lyon,Lille,H,68b0af9d16efc74c
+1980-10-31,clubs,france,Nimes Olympique,Monaco,H,c100465ffa449fef
+1980-10-31,clubs,france,Nice,Angers SCO,H,37fff448d1b95903
+1980-10-31,clubs,france,Monaco,Nimes Olympique,A,24bcdf7b1e67a5a9
+1980-10-31,clubs,france,Lille,Olympique Lyon,A,974cd1198b072da2
+1980-10-31,clubs,france,FC Sochaux,FC Metz,H,96a24f08840ded0b
+1980-10-31,clubs,france,FC Metz,FC Sochaux,A,31dceea6663d8e3c
+1980-10-31,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+1980-10-31,clubs,france,As Nancy,Strasbourg,H,1637d0f871dc31d6
+1980-10-29,clubs,germany,Fortuna Duesseldorf,Bochum,H,1194a6ceca28683d
+1980-10-29,clubs,germany,Bochum,Fortuna Duesseldorf,A,f586ffaae049a797
+1980-10-29,clubs,england,Norwich City,Crystal Palace,H,a1caf3f1280705de
+1980-10-29,clubs,england,Crystal Palace,Norwich City,A,a199ecbe76e72e92
+1980-10-26,clubs,turkey,Zonguldak Koemuerspor,Rizespor,H,0c021427038166c2
+1980-10-26,clubs,turkey,Rizespor,Zonguldak Koemuerspor,A,53b531a39a4c94bc
+1980-10-26,clubs,turkey,Orduspor,Bursaspor,H,1bfd12cf76161720
+1980-10-26,clubs,turkey,Mersin Idmanyurdu,Adana Demirspor,A,4a153fe68369ba52
+1980-10-26,clubs,turkey,Kocaelispor,Boluspor,H,23e6e8e445631142
+1980-10-26,clubs,turkey,Eskisehirspor,Trabzonspor,A,5be531bc6f520119
+1980-10-26,clubs,turkey,Bursaspor,Orduspor,A,7b7562c06b8a1f4a
+1980-10-26,clubs,turkey,Boluspor,Kocaelispor,A,5cf8f091085d9e15
+1980-10-26,clubs,turkey,Beşiktaş,Fenerbahçe,A,300d2235840cd74a
+1980-10-26,clubs,turkey,Altay Izmir,Adanaspor,H,3512008f1ede8764
+1980-10-26,clubs,turkey,Adanaspor,Altay Izmir,A,68aa0c41e6ebb1bf
+1980-10-26,clubs,turkey,Adana Demirspor,Mersin Idmanyurdu,H,dac6d1f94565f6c3
+1980-10-26,clubs,spain,Ud Salamanca,Real Sociedad,H,7bc0317432bf1811
+1980-10-26,clubs,spain,Sporting Gijon,AD Almeria,A,23692ccd7bf0969e
+1980-10-26,clubs,spain,Sevilla,Real Murcia,H,ef97e4a2ea8c284e
+1980-10-26,clubs,spain,Real Zaragoza,Las Palmas,H,3aaf22a01a31d948
+1980-10-26,clubs,spain,Real Valladolid,Valencia,H,483cca08a44a67f8
+1980-10-26,clubs,spain,Real Murcia,Sevilla,A,2eda2d1fff0ab166
+1980-10-26,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+1980-10-26,clubs,spain,Osasuna,Real Madrid,A,d510ea77dea6daf2
+1980-10-26,clubs,spain,Las Palmas,Real Zaragoza,A,4ae54df4a9d797a0
+1980-10-26,clubs,spain,Hercules CF,Atlético Madrid,H,e0a9b7cf30cddd3e
+1980-10-26,clubs,spain,Espanyol,Athletic Club,A,a5f4b83ebe727ff6
+1980-10-26,clubs,spain,Atlético Madrid,Hercules CF,A,1ef82b6cf3def52f
+1980-10-26,clubs,spain,Athletic Club,Espanyol,H,3bb43948b1939e13
+1980-10-26,clubs,spain,AD Almeria,Sporting Gijon,H,6b196dd370f3415e
+1980-10-26,clubs,italy,Udinese,Bologna,H,4e278bbd0184dafa
+1980-10-26,clubs,italy,US Catanzaro,Ac Perugia Calcio,H,9d3566fff64a8d68
+1980-10-26,clubs,italy,US Avellino,Como,H,b13512f2a848fecf
+1980-10-26,clubs,italy,Torino,Juventus FC,A,ed9b716a31c6b817
+1980-10-26,clubs,italy,Roma,Inter,A,edc01a8c54fac3a1
+1980-10-26,clubs,italy,Napoli,Cagliari,A,616c5c6f73b211dd
+1980-10-26,clubs,italy,Como,US Avellino,A,4acf860b96b3f6f2
+1980-10-26,clubs,italy,Cagliari,Napoli,H,2f332565ffb7a651
+1980-10-26,clubs,italy,Brescia Calcio,Acf Fiorentina,H,98b8dd97b3243184
+1980-10-26,clubs,italy,Ascoli Calcio,Ac Pistoiese,A,55fba681b4f8db29
+1980-10-26,clubs,italy,Acf Fiorentina,Brescia Calcio,A,3fd67f300580973e
+1980-10-26,clubs,italy,Ac Pistoiese,Ascoli Calcio,H,61bd62ff253887f6
+1980-10-26,clubs,italy,Ac Perugia Calcio,US Catanzaro,A,5a259d9a9a4b5e38
+1980-10-25,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+1980-10-25,clubs,germany,TSV 1860 Muenchen,Fortuna Duesseldorf,H,2e26dc66c06de224
+1980-10-25,clubs,germany,Stuttgart,Arminia Bielefeld,H,b51c28406af491db
+1980-10-25,clubs,germany,MSV Duisburg,Bayern München,H,f27b2943fd2e8983
+1980-10-25,clubs,germany,Karlsruher SC,Bayer Leverkusen,H,29cc8ab90bcf2309
+1980-10-25,clubs,germany,Fortuna Duesseldorf,TSV 1860 Muenchen,A,1194a6ceca28683d
+1980-10-25,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+1980-10-25,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1980-10-25,clubs,germany,Bayer Leverkusen,Karlsruher SC,A,570bcf3e433ddfaa
+1980-10-25,clubs,germany,Arminia Bielefeld,Stuttgart,A,0c8b655f25d1fccc
+1980-10-25,clubs,england,Wolverhampton Wanderers,Leicester City,A,4db9e3c88c6cd252
+1980-10-25,clubs,england,West Bromwich Albion,Middlesbrough FC,H,bb5f2dde4d524fbe
+1980-10-25,clubs,england,Sunderland AFC,Ipswich Town,H,1c0494cfc987fbe2
+1980-10-25,clubs,england,Stoke City,Birmingham City,A,492af861904836ee
+1980-10-25,clubs,england,Norwich City,Nottingham Forest,H,a1caf3f1280705de
+1980-10-25,clubs,england,Middlesbrough FC,West Bromwich Albion,A,85d3df3134506c2c
+1980-10-25,clubs,england,Crystal Palace,Leeds United,A,a199ecbe76e72e92
+1980-10-25,clubs,england,Brighton & Hove Albion,Manchester City,H,778127b39d8c84ef
+1980-10-25,clubs,england,Birmingham City,Stoke City,H,8844a67a774f7f08
+1980-10-24,clubs,germany,KSC Uerdingen 05,1 FC Nuernberg,A,f384aa7bd4494e08
+1980-10-24,clubs,germany,1 FC Nuernberg,KSC Uerdingen 05,H,2d772881db7ee61e
+1980-10-22,clubs,england,Stoke City,Manchester United,H,492af861904836ee
+1980-10-22,clubs,england,Brighton & Hove Albion,Aston Villa,A,778127b39d8c84ef
+1980-10-22,clubs,UEFA EL,Widzew Łódź,Juventus FC,H,03ef6d42141b49cd
+1980-10-22,clubs,UEFA EL,Torino,1 FC Magdeburg,H,ed9b716a31c6b817
+1980-10-22,clubs,UEFA EL,Stuttgart,1 FC Frankfurt Oder,H,b51c28406af491db
+1980-10-22,clubs,UEFA EL,Standard Liège,1 FC Kaiserslautern,A,f779f2d1e24efa7f
+1980-10-22,clubs,UEFA EL,St. Mirren,Saint-Étienne,H,679b738462240c56
+1980-10-22,clubs,UEFA EL,Sporting Lokeren,Dundee United,A,930aad383d0d5f08
+1980-10-22,clubs,UEFA EL,Radnički Niš,Beroe Stara Zagora,A,9f9e34d19a2b4aef
+1980-10-22,clubs,UEFA EL,Porto,Grasshoppers,H,322ab9c19994c276
+1980-10-22,clubs,UEFA EL,PSV,Hamburger SV,H,4b6c2d05910d1733
+1980-10-22,clubs,UEFA EL,Grasshoppers,Porto,A,52de0be8c9d9ae6d
+1980-10-22,clubs,UEFA EL,FC Zbrojovka Brno,Real Sociedad,H,d1b2ed3956972121
+1980-10-22,clubs,UEFA EL,FC Twente,Dynamo Dresden,H,6dedc271b0356e80
+1980-10-22,clubs,UEFA EL,FC Sochaux,Boavista FC,H,96a24f08840ded0b
+1980-10-22,clubs,UEFA EL,Dynamo Dresden,FC Twente,A,7f53e7db07511528
+1980-10-22,clubs,UEFA EL,Dundee United,Sporting Lokeren,H,58c30694f2f91f0f
+1980-10-22,clubs,UEFA EL,Bohemians 1905,Ipswich Town,A,cbb4011ddf2deaac
+1980-10-22,clubs,UEFA EL,Boavista FC,FC Sochaux,A,ae581823724356b5
+1980-10-22,clubs,UEFA EL,Beroe Stara Zagora,Radnički Niš,H,9140dd8b475bea24
+1980-10-22,clubs,UEFA EL,1 FC Magdeburg,Torino,A,f7fa133c797b3db3
+1980-10-22,clubs,UEFA EL,1 FC Frankfurt Oder,Stuttgart,A,9d1c0d7a9616147e
+1980-10-22,clubs,UEFA CL,Szombierki Bytom,CSKA Sofia,A,bbd40458b0ae10af
+1980-10-22,clubs,UEFA CL,Spartak Moskva,Esbjerg Fb,H,302b836939dee09c
+1980-10-22,clubs,UEFA CL,Esbjerg Fb,Spartak Moskva,A,d75d9b82c7327b86
+1980-10-22,clubs,UEFA CL,Crvena zvezda,Basel,A,60f41d4a1552df51
+1980-10-22,clubs,UEFA CL,CSKA Sofia,Szombierki Bytom,H,dac3a5dcc48cb13f
+1980-10-22,clubs,UEFA CL,Budapest Honved,Real Madrid,A,a66cd8ed0f1d3eef
+1980-10-22,clubs,UEFA CL,Bfc Dynamo,Baník Ostrava,A,5fe91717a158ed80
+1980-10-22,clubs,UEFA CL,Basel,Crvena zvezda,H,714997fe6a44e9ef
+1980-10-22,clubs,UEFA CL,Baník Ostrava,Bfc Dynamo,H,db6c68c76261420d
+1980-10-22,clubs,UEFA CL,Aberdeen,Liverpool,H,39532e9287d35525
+1980-10-21,clubs,england,West Bromwich Albion,Everton,A,bb5f2dde4d524fbe
+1980-10-21,clubs,england,Sunderland AFC,Coventry City,A,1c0494cfc987fbe2
+1980-10-21,clubs,england,Norwich City,Arsenal FC,A,a1caf3f1280705de
+1980-10-21,clubs,england,Middlesbrough FC,Leicester City,H,85d3df3134506c2c
+1980-10-21,clubs,england,Crystal Palace,Southampton,H,a199ecbe76e72e92
+1980-10-21,clubs,UEFA EL,Levski Sofia,Alkmaar 54,H,9d30034c2a0948c6
+1980-10-21,clubs,UEFA EL,Alkmaar 54,Levski Sofia,A,2080f1455c898882
+1980-10-19,clubs,turkey,Zonguldak Koemuerspor,Bursaspor,A,0c021427038166c2
+1980-10-19,clubs,turkey,Rizespor,Orduspor,H,53b531a39a4c94bc
+1980-10-19,clubs,turkey,Orduspor,Rizespor,A,1bfd12cf76161720
+1980-10-19,clubs,turkey,Mersin Idmanyurdu,Galatasaray,H,4a153fe68369ba52
+1980-10-19,clubs,turkey,Kocaelispor,Eskisehirspor,A,23e6e8e445631142
+1980-10-19,clubs,turkey,Gaziantepspor,Adana Demirspor,H,8c2efdad726cc7f7
+1980-10-19,clubs,turkey,Eskisehirspor,Kocaelispor,H,5be531bc6f520119
+1980-10-19,clubs,turkey,Bursaspor,Zonguldak Koemuerspor,H,7b7562c06b8a1f4a
+1980-10-19,clubs,turkey,Boluspor,Trabzonspor,H,5cf8f091085d9e15
+1980-10-19,clubs,turkey,Beşiktaş,Adanaspor,A,300d2235840cd74a
+1980-10-19,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1980-10-19,clubs,turkey,Adanaspor,Beşiktaş,H,68aa0c41e6ebb1bf
+1980-10-19,clubs,turkey,Adana Demirspor,Gaziantepspor,A,dac6d1f94565f6c3
+1980-10-19,clubs,spain,Sporting Gijon,Real Valladolid,H,23692ccd7bf0969e
+1980-10-19,clubs,spain,Sevilla,Atlético Madrid,A,ef97e4a2ea8c284e
+1980-10-19,clubs,spain,Real Zaragoza,Osasuna,A,3aaf22a01a31d948
+1980-10-19,clubs,spain,Real Valladolid,Sporting Gijon,A,483cca08a44a67f8
+1980-10-19,clubs,spain,Real Murcia,Athletic Club,H,2eda2d1fff0ab166
+1980-10-19,clubs,spain,Real Betis,Hercules CF,H,e806e84eefcce3ca
+1980-10-19,clubs,spain,Osasuna,Real Zaragoza,H,d510ea77dea6daf2
+1980-10-19,clubs,spain,Hercules CF,Real Betis,A,e0a9b7cf30cddd3e
+1980-10-19,clubs,spain,Espanyol,AD Almeria,H,a5f4b83ebe727ff6
+1980-10-19,clubs,spain,Atlético Madrid,Sevilla,H,1ef82b6cf3def52f
+1980-10-19,clubs,spain,Athletic Club,Real Murcia,A,3bb43948b1939e13
+1980-10-19,clubs,spain,AD Almeria,Espanyol,A,6b196dd370f3415e
+1980-10-19,clubs,italy,Udinese,Como,A,4e278bbd0184dafa
+1980-10-19,clubs,italy,US Catanzaro,Brescia Calcio,A,9d3566fff64a8d68
+1980-10-19,clubs,italy,US Avellino,Ac Perugia Calcio,A,b13512f2a848fecf
+1980-10-19,clubs,italy,Torino,Cagliari,H,ed9b716a31c6b817
+1980-10-19,clubs,italy,Roma,Napoli,A,edc01a8c54fac3a1
+1980-10-19,clubs,italy,Napoli,Roma,H,616c5c6f73b211dd
+1980-10-19,clubs,italy,Como,Udinese,H,4acf860b96b3f6f2
+1980-10-19,clubs,italy,Cagliari,Torino,A,2f332565ffb7a651
+1980-10-19,clubs,italy,Brescia Calcio,US Catanzaro,H,98b8dd97b3243184
+1980-10-19,clubs,italy,Ascoli Calcio,Juventus FC,H,55fba681b4f8db29
+1980-10-19,clubs,italy,Acf Fiorentina,Inter,H,3fd67f300580973e
+1980-10-19,clubs,italy,Ac Pistoiese,Bologna,A,61bd62ff253887f6
+1980-10-19,clubs,italy,Ac Perugia Calcio,US Avellino,H,5a259d9a9a4b5e38
+1980-10-18,clubs,spain,Ud Salamanca,Las Palmas,A,7bc0317432bf1811
+1980-10-18,clubs,spain,Las Palmas,Ud Salamanca,H,4ae54df4a9d797a0
+1980-10-18,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,A,2e26dc66c06de224
+1980-10-18,clubs,germany,Stuttgart,FC Schalke 04,A,b51c28406af491db
+1980-10-18,clubs,germany,MSV Duisburg,KSC Uerdingen 05,A,f27b2943fd2e8983
+1980-10-18,clubs,germany,Karlsruher SC,1 FC Koeln,A,29cc8ab90bcf2309
+1980-10-18,clubs,germany,KSC Uerdingen 05,MSV Duisburg,H,f384aa7bd4494e08
+1980-10-18,clubs,germany,Fortuna Duesseldorf,Hamburger SV,H,1194a6ceca28683d
+1980-10-18,clubs,germany,FC Schalke 04,Stuttgart,H,b3cb1e35d67cd10e
+1980-10-18,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+1980-10-18,clubs,germany,Bayer Leverkusen,Arminia Bielefeld,A,570bcf3e433ddfaa
+1980-10-18,clubs,germany,Arminia Bielefeld,Bayer Leverkusen,H,0c8b655f25d1fccc
+1980-10-18,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,A,2d772881db7ee61e
+1980-10-18,clubs,england,Wolverhampton Wanderers,Leeds United,H,4db9e3c88c6cd252
+1980-10-18,clubs,england,West Bromwich Albion,Nottingham Forest,A,bb5f2dde4d524fbe
+1980-10-18,clubs,england,Sunderland AFC,Arsenal FC,A,1c0494cfc987fbe2
+1980-10-18,clubs,england,Stoke City,Brighton & Hove Albion,H,492af861904836ee
+1980-10-18,clubs,england,Norwich City,Coventry City,A,a1caf3f1280705de
+1980-10-18,clubs,england,Middlesbrough FC,Southampton,H,85d3df3134506c2c
+1980-10-18,clubs,england,Crystal Palace,Leicester City,H,a199ecbe76e72e92
+1980-10-18,clubs,england,Brighton & Hove Albion,Stoke City,A,778127b39d8c84ef
+1980-10-18,clubs,england,Birmingham City,Manchester City,A,8844a67a774f7f08
+1980-10-17,clubs,france,Tours FC,Auxerre,A,869709c5f99198b2
+1980-10-17,clubs,france,Strasbourg,Nice,H,989ee598a807eef9
+1980-10-17,clubs,france,Stade Laval,Valenciennes FC,A,3832fabdfb670993
+1980-10-17,clubs,france,SC Bastia,Olympique Lyon,H,884c6001a226ce83
+1980-10-17,clubs,france,Olympique Lyon,SC Bastia,A,68b0af9d16efc74c
+1980-10-17,clubs,france,Nimes Olympique,Lille,A,c100465ffa449fef
+1980-10-17,clubs,france,Nice,Strasbourg,A,37fff448d1b95903
+1980-10-17,clubs,france,Monaco,Nantes,H,24bcdf7b1e67a5a9
+1980-10-17,clubs,france,Lille,Nimes Olympique,H,974cd1198b072da2
+1980-10-17,clubs,france,FC Sochaux,Saint-Étienne,A,96a24f08840ded0b
+1980-10-17,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1980-10-17,clubs,france,Auxerre,Tours FC,H,d7af7b19f7f8def1
+1980-10-17,clubs,france,As Nancy,Angers SCO,A,1637d0f871dc31d6
+1980-10-15,clubs,germany,Stuttgart,Fortuna Duesseldorf,H,b51c28406af491db
+1980-10-15,clubs,germany,MSV Duisburg,Borussia M'gladbach,H,f27b2943fd2e8983
+1980-10-15,clubs,germany,KSC Uerdingen 05,Bochum,A,f384aa7bd4494e08
+1980-10-15,clubs,germany,Fortuna Duesseldorf,Stuttgart,A,1194a6ceca28683d
+1980-10-15,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+1980-10-15,clubs,germany,Bochum,KSC Uerdingen 05,H,f586ffaae049a797
+1980-10-15,clubs,germany,Bayer Leverkusen,FC Schalke 04,H,570bcf3e433ddfaa
+1980-10-15,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,H,2d772881db7ee61e
+1980-10-14,clubs,germany,TSV 1860 Muenchen,Bayern München,H,2e26dc66c06de224
+1980-10-14,clubs,germany,Karlsruher SC,Arminia Bielefeld,H,29cc8ab90bcf2309
+1980-10-14,clubs,germany,Arminia Bielefeld,Karlsruher SC,A,0c8b655f25d1fccc
+1980-10-14,clubs,france,Tours FC,PSG,H,869709c5f99198b2
+1980-10-14,clubs,france,Strasbourg,Girondins Bordeaux,A,989ee598a807eef9
+1980-10-14,clubs,france,Stade Laval,Saint-Étienne,H,3832fabdfb670993
+1980-10-14,clubs,france,SC Bastia,Nice,A,884c6001a226ce83
+1980-10-14,clubs,france,Olympique Lyon,Angers SCO,H,68b0af9d16efc74c
+1980-10-14,clubs,france,Nimes Olympique,Auxerre,H,c100465ffa449fef
+1980-10-14,clubs,france,Nice,SC Bastia,H,37fff448d1b95903
+1980-10-14,clubs,france,Monaco,Lens,A,24bcdf7b1e67a5a9
+1980-10-14,clubs,france,Lille,As Nancy,A,974cd1198b072da2
+1980-10-14,clubs,france,FC Sochaux,Valenciennes FC,H,96a24f08840ded0b
+1980-10-14,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1980-10-14,clubs,france,Auxerre,Nimes Olympique,A,d7af7b19f7f8def1
+1980-10-14,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+1980-10-12,clubs,spain,Ud Salamanca,Osasuna,H,7bc0317432bf1811
+1980-10-12,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+1980-10-12,clubs,spain,Real Zaragoza,Valencia,H,3aaf22a01a31d948
+1980-10-12,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+1980-10-12,clubs,spain,Real Murcia,AD Almeria,A,2eda2d1fff0ab166
+1980-10-12,clubs,spain,Real Betis,Atlético Madrid,H,e806e84eefcce3ca
+1980-10-12,clubs,spain,Osasuna,Ud Salamanca,A,d510ea77dea6daf2
+1980-10-12,clubs,spain,Las Palmas,FC Barcelona,A,4ae54df4a9d797a0
+1980-10-12,clubs,spain,Hercules CF,Real Sociedad,H,e0a9b7cf30cddd3e
+1980-10-12,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+1980-10-12,clubs,spain,Atlético Madrid,Real Betis,A,1ef82b6cf3def52f
+1980-10-12,clubs,spain,AD Almeria,Real Murcia,H,6b196dd370f3415e
+1980-10-11,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+1980-10-11,clubs,spain,Athletic Club,Sevilla,H,3bb43948b1939e13
+1980-10-11,clubs,england,Wolverhampton Wanderers,Norwich City,A,4db9e3c88c6cd252
+1980-10-11,clubs,england,West Bromwich Albion,Manchester City,H,bb5f2dde4d524fbe
+1980-10-11,clubs,england,Sunderland AFC,Crystal Palace,H,1c0494cfc987fbe2
+1980-10-11,clubs,england,Stoke City,Southampton,A,492af861904836ee
+1980-10-11,clubs,england,Norwich City,Wolverhampton Wanderers,H,a1caf3f1280705de
+1980-10-11,clubs,england,Middlesbrough FC,Tottenham Hotspur,A,85d3df3134506c2c
+1980-10-11,clubs,england,Crystal Palace,Sunderland AFC,A,a199ecbe76e72e92
+1980-10-11,clubs,england,Brighton & Hove Albion,Nottingham Forest,H,778127b39d8c84ef
+1980-10-11,clubs,england,Birmingham City,Aston Villa,H,8844a67a774f7f08
+1980-10-08,clubs,england,West Bromwich Albion,Coventry City,H,bb5f2dde4d524fbe
+1980-10-08,clubs,england,Sunderland AFC,Nottingham Forest,H,1c0494cfc987fbe2
+1980-10-08,clubs,england,Stoke City,Leicester City,A,492af861904836ee
+1980-10-07,clubs,england,Wolverhampton Wanderers,Southampton,A,4db9e3c88c6cd252
+1980-10-07,clubs,england,Middlesbrough FC,Liverpool,A,85d3df3134506c2c
+1980-10-07,clubs,england,Brighton & Hove Albion,Everton,H,778127b39d8c84ef
+1980-10-07,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08
+1980-10-05,clubs,spain,Ud Salamanca,Valencia,A,7bc0317432bf1811
+1980-10-05,clubs,spain,Sporting Gijon,Real Zaragoza,H,23692ccd7bf0969e
+1980-10-05,clubs,spain,Sevilla,AD Almeria,H,ef97e4a2ea8c284e
+1980-10-05,clubs,spain,Real Zaragoza,Sporting Gijon,A,3aaf22a01a31d948
+1980-10-05,clubs,spain,Real Valladolid,Real Murcia,A,483cca08a44a67f8
+1980-10-05,clubs,spain,Real Murcia,Real Valladolid,H,2eda2d1fff0ab166
+1980-10-05,clubs,spain,Real Betis,Real Sociedad,A,e806e84eefcce3ca
+1980-10-05,clubs,spain,Osasuna,FC Barcelona,H,d510ea77dea6daf2
+1980-10-05,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+1980-10-05,clubs,spain,Atlético Madrid,Athletic Club,H,1ef82b6cf3def52f
+1980-10-05,clubs,spain,Athletic Club,Atlético Madrid,A,3bb43948b1939e13
+1980-10-05,clubs,spain,AD Almeria,Sevilla,A,6b196dd370f3415e
+1980-10-05,clubs,italy,Udinese,Acf Fiorentina,H,4e278bbd0184dafa
+1980-10-05,clubs,italy,US Catanzaro,Como,H,9d3566fff64a8d68
+1980-10-05,clubs,italy,US Avellino,Cagliari,H,b13512f2a848fecf
+1980-10-05,clubs,italy,Torino,Roma,A,ed9b716a31c6b817
+1980-10-05,clubs,italy,Roma,Torino,H,edc01a8c54fac3a1
+1980-10-05,clubs,italy,Napoli,Inter,A,616c5c6f73b211dd
+1980-10-05,clubs,italy,Como,US Catanzaro,A,4acf860b96b3f6f2
+1980-10-05,clubs,italy,Cagliari,US Avellino,A,2f332565ffb7a651
+1980-10-05,clubs,italy,Brescia Calcio,Ac Pistoiese,A,98b8dd97b3243184
+1980-10-05,clubs,italy,Ascoli Calcio,Ac Perugia Calcio,H,55fba681b4f8db29
+1980-10-05,clubs,italy,Acf Fiorentina,Udinese,A,3fd67f300580973e
+1980-10-05,clubs,italy,Ac Pistoiese,Brescia Calcio,H,61bd62ff253887f6
+1980-10-05,clubs,italy,Ac Perugia Calcio,Ascoli Calcio,A,5a259d9a9a4b5e38
+1980-10-04,clubs,spain,Las Palmas,Hercules CF,H,4ae54df4a9d797a0
+1980-10-04,clubs,spain,Hercules CF,Las Palmas,A,e0a9b7cf30cddd3e
+1980-10-04,clubs,france,Tours FC,Strasbourg,A,869709c5f99198b2
+1980-10-04,clubs,france,Strasbourg,Tours FC,H,989ee598a807eef9
+1980-10-04,clubs,france,SC Bastia,As Nancy,H,884c6001a226ce83
+1980-10-04,clubs,france,Olympique Lyon,Nice,H,68b0af9d16efc74c
+1980-10-04,clubs,france,Nimes Olympique,Angers SCO,A,c100465ffa449fef
+1980-10-04,clubs,france,Nice,Olympique Lyon,A,37fff448d1b95903
+1980-10-04,clubs,france,Monaco,FC Sochaux,H,24bcdf7b1e67a5a9
+1980-10-04,clubs,france,Lille,Girondins Bordeaux,H,974cd1198b072da2
+1980-10-04,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+1980-10-04,clubs,france,Auxerre,Nantes,H,d7af7b19f7f8def1
+1980-10-04,clubs,france,As Nancy,SC Bastia,A,1637d0f871dc31d6
+1980-10-04,clubs,england,Wolverhampton Wanderers,Birmingham City,H,4db9e3c88c6cd252
+1980-10-04,clubs,england,West Bromwich Albion,Crystal Palace,A,bb5f2dde4d524fbe
+1980-10-04,clubs,england,Sunderland AFC,Aston Villa,A,1c0494cfc987fbe2
+1980-10-04,clubs,england,Stoke City,Tottenham Hotspur,H,492af861904836ee
+1980-10-04,clubs,england,Norwich City,Middlesbrough FC,A,a1caf3f1280705de
+1980-10-04,clubs,england,Middlesbrough FC,Norwich City,H,85d3df3134506c2c
+1980-10-04,clubs,england,Crystal Palace,West Bromwich Albion,H,a199ecbe76e72e92
+1980-10-04,clubs,england,Brighton & Hove Albion,Coventry City,A,778127b39d8c84ef
+1980-10-04,clubs,england,Birmingham City,Wolverhampton Wanderers,A,8844a67a774f7f08
+1980-10-03,clubs,france,Stade Laval,FC Metz,A,3832fabdfb670993
+1980-10-03,clubs,france,FC Metz,Stade Laval,H,31dceea6663d8e3c
+1980-10-01,clubs,UEFA EL,Újpest,Real Sociedad,A,55570db96e713c6e
+1980-10-01,clubs,UEFA EL,ÍA,1 FC Koeln,A,96fc05123dea8811
+1980-10-01,clubs,UEFA EL,Wolverhampton Wanderers,PSV,H,4db9e3c88c6cd252
+1980-10-01,clubs,UEFA EL,Widzew Łódź,Manchester United,H,03ef6d42141b49cd
+1980-10-01,clubs,UEFA EL,Torino,Racing White Brussels,H,ed9b716a31c6b817
+1980-10-01,clubs,UEFA EL,Standard Liège,FCSB,A,f779f2d1e24efa7f
+1980-10-01,clubs,UEFA EL,St. Mirren,Elfsborg,H,679b738462240c56
+1980-10-01,clubs,UEFA EL,Sporting Lokeren,Dinamo Moskva,A,930aad383d0d5f08
+1980-10-01,clubs,UEFA EL,Sporting Gijon,Bohemians 1905,H,23692ccd7bf0969e
+1980-10-01,clubs,UEFA EL,Sliema Wanderers,FC Barcelona,A,5688d3a781ae9a47
+1980-10-01,clubs,UEFA EL,Shakhtar Donetsk,Eintracht Frankfurt,A,339d7e950a19cf99
+1980-10-01,clubs,UEFA EL,Servette,FC Sochaux,H,2cc67438532141b2
+1980-10-01,clubs,UEFA EL,Sarajevo,Hamburger SV,H,9074550599cf836c
+1980-10-01,clubs,UEFA EL,Radnički Niš,LASK,H,9f9e34d19a2b4aef
+1980-10-01,clubs,UEFA EL,Racing White Brussels,Torino,A,3d7e53e7938f8118
+1980-10-01,clubs,UEFA EL,Porto,Dundalk FC,A,322ab9c19994c276
+1980-10-01,clubs,UEFA EL,Panathinaikos,Juventus FC,H,f590bb2f39f34480
+1980-10-01,clubs,UEFA EL,PSV,Wolverhampton Wanderers,A,4b6c2d05910d1733
+1980-10-01,clubs,UEFA EL,Napredak,Dynamo Dresden,H,36ccd0416fc33f51
+1980-10-01,clubs,UEFA EL,Moss FK,1 FC Magdeburg,H,1c3e2b05a668cbbf
+1980-10-01,clubs,UEFA EL,Levski Sofia,Dynamo Kyiv,H,9d30034c2a0948c6
+1980-10-01,clubs,UEFA EL,LASK,Radnički Niš,A,2e118cda4102f945
+1980-10-01,clubs,UEFA EL,KuPS,Saint-Étienne,A,7a73ad5d03bed958
+1980-10-01,clubs,UEFA EL,KB Koebenhavn,Grasshoppers,H,4fa540cd323a7e1c
+1980-10-01,clubs,UEFA EL,Grasshoppers,KB Koebenhavn,A,52de0be8c9d9ae6d
+1980-10-01,clubs,UEFA EL,FCSB,Standard Liège,H,61f61d9c3b2878c0
+1980-10-01,clubs,UEFA EL,FC Zbrojovka Brno,Blau-Weiß Linz,A,d1b2ed3956972121
+1980-10-01,clubs,UEFA EL,FC Twente,IFK Göteborg,A,6dedc271b0356e80
+1980-10-01,clubs,UEFA EL,FC Sochaux,Servette,A,96a24f08840ded0b
+1980-10-01,clubs,UEFA EL,Elfsborg,St. Mirren,A,0683ee75e6df58af
+1980-10-01,clubs,UEFA EL,Dynamo Kyiv,Levski Sofia,A,6998da47fb409b76
+1980-10-01,clubs,UEFA EL,Dynamo Dresden,Napredak,A,7f53e7db07511528
+1980-10-01,clubs,UEFA EL,Dundee United,Śląsk Wrocław,H,58c30694f2f91f0f
+1980-10-01,clubs,UEFA EL,Dinamo Moskva,Sporting Lokeren,H,3d586b978b1f4093
+1980-10-01,clubs,UEFA EL,Budapesti Vasas,Boavista FC,A,e86a4164367d0bd6
+1980-10-01,clubs,UEFA EL,Bohemians 1905,Sporting Gijon,A,cbb4011ddf2deaac
+1980-10-01,clubs,UEFA EL,Boavista FC,Budapesti Vasas,H,ae581823724356b5
+1980-10-01,clubs,UEFA EL,Blau-Weiß Linz,FC Zbrojovka Brno,H,bd213f276e00afdb
+1980-10-01,clubs,UEFA EL,Beroe Stara Zagora,Fenerbahçe,H,9140dd8b475bea24
+1980-10-01,clubs,UEFA EL,Ballymena United,1 FC Frankfurt Oder,A,b06c162a887d2b3a
+1980-10-01,clubs,UEFA EL,Aris,Ipswich Town,H,4c6589d723287c72
+1980-10-01,clubs,UEFA EL,Arge Piteti,Utrecht,A,45f84ce61a3a0d95
+1980-10-01,clubs,UEFA EL,Anderlecht,1 FC Kaiserslautern,H,8e6ad73138ba2487
+1980-10-01,clubs,UEFA EL,1 FC Magdeburg,Moss FK,A,f7fa133c797b3db3
+1980-10-01,clubs,UEFA EL,1 FC Koeln,ÍA,H,636145dd661f95ad
+1980-10-01,clubs,UEFA EL,1 FC Frankfurt Oder,Ballymena United,H,9d1c0d7a9616147e
+1980-10-01,clubs,UEFA CL,ÍBV,Baník Ostrava,A,e7c80f3b1310ac15
+1980-10-01,clubs,UEFA CL,Viking,Crvena zvezda,A,806b8577467856de
+1980-10-01,clubs,UEFA CL,Szombierki Bytom,Trabzonspor,H,bbd40458b0ae10af
+1980-10-01,clubs,UEFA CL,Sporting CP,Budapest Honved,A,8dee6fc1aa3a07ce
+1980-10-01,clubs,UEFA CL,Spartak Moskva,Jeunesse Esch,H,302b836939dee09c
+1980-10-01,clubs,UEFA CL,Ops Oulu,Liverpool,A,7f16a489fe9bf71e
+1980-10-01,clubs,UEFA CL,Olympiakos Piraeus,Bayern München,A,91f4d40bc200edee
+1980-10-01,clubs,UEFA CL,Linfield,Nantes,A,032403a8bd2d987d
+1980-10-01,clubs,UEFA CL,Limerick FC,Real Madrid,A,2fed42b963115760
+1980-10-01,clubs,UEFA CL,Jeunesse Esch,Spartak Moskva,A,c2cd6932d68318ea
+1980-10-01,clubs,UEFA CL,Halmstad,Esbjerg Fb,A,79577687b7cdf188
+1980-10-01,clubs,UEFA CL,FC Universitatea Craiova,Inter,H,0c19fccf6c41bf65
+1980-10-01,clubs,UEFA CL,Esbjerg Fb,Halmstad,H,d75d9b82c7327b86
+1980-10-01,clubs,UEFA CL,Dinamo City,Ajax,A,561430cdaa68b0be
+1980-10-01,clubs,UEFA CL,Crvena zvezda,Viking,H,60f41d4a1552df51
+1980-10-01,clubs,UEFA CL,Club Brugge,Basel,A,5e38d613966d61f3
+1980-10-01,clubs,UEFA CL,CSKA Sofia,Nottingham Forest,A,dac3a5dcc48cb13f
+1980-10-01,clubs,UEFA CL,Budapest Honved,Sporting CP,H,a66cd8ed0f1d3eef
+1980-10-01,clubs,UEFA CL,Bfc Dynamo,APOEL,A,5fe91717a158ed80
+1980-10-01,clubs,UEFA CL,Basel,Club Brugge,H,714997fe6a44e9ef
+1980-10-01,clubs,UEFA CL,Baník Ostrava,ÍBV,H,db6c68c76261420d
+1980-10-01,clubs,UEFA CL,Austria Wien,Aberdeen,H,ec0a842888b6374b
+1980-10-01,clubs,UEFA CL,Aberdeen,Austria Wien,A,39532e9287d35525
+1980-10-01,clubs,UEFA CL,APOEL,Bfc Dynamo,H,bd6e385088e4ef02
+1980-09-30,clubs,UEFA EL,FC Differdange 03,AZ,H,cf5671dcf8a6a95b
+1980-09-28,clubs,spain,Ud Salamanca,Sporting Gijon,H,7bc0317432bf1811
+1980-09-28,clubs,spain,Sporting Gijon,Ud Salamanca,A,23692ccd7bf0969e
+1980-09-28,clubs,spain,Sevilla,Real Valladolid,A,ef97e4a2ea8c284e
+1980-09-28,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+1980-09-28,clubs,spain,Real Valladolid,Sevilla,H,483cca08a44a67f8
+1980-09-28,clubs,spain,Real Murcia,Real Madrid,A,2eda2d1fff0ab166
+1980-09-28,clubs,spain,Real Betis,Las Palmas,H,e806e84eefcce3ca
+1980-09-28,clubs,spain,Osasuna,Hercules CF,A,d510ea77dea6daf2
+1980-09-28,clubs,spain,Las Palmas,Real Betis,A,4ae54df4a9d797a0
+1980-09-28,clubs,spain,Hercules CF,Osasuna,H,e0a9b7cf30cddd3e
+1980-09-28,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1980-09-28,clubs,spain,Athletic Club,AD Almeria,A,3bb43948b1939e13
+1980-09-28,clubs,spain,AD Almeria,Athletic Club,H,6b196dd370f3415e
+1980-09-28,clubs,italy,Udinese,Ac Perugia Calcio,H,4e278bbd0184dafa
+1980-09-28,clubs,italy,US Catanzaro,Acf Fiorentina,A,9d3566fff64a8d68
+1980-09-28,clubs,italy,US Avellino,Torino,A,b13512f2a848fecf
+1980-09-28,clubs,italy,Torino,US Avellino,H,ed9b716a31c6b817
+1980-09-28,clubs,italy,Roma,Bologna,A,edc01a8c54fac3a1
+1980-09-28,clubs,italy,Napoli,Ac Pistoiese,H,616c5c6f73b211dd
+1980-09-28,clubs,italy,Como,Inter,H,4acf860b96b3f6f2
+1980-09-28,clubs,italy,Cagliari,Ascoli Calcio,H,2f332565ffb7a651
+1980-09-28,clubs,italy,Brescia Calcio,Juventus FC,H,98b8dd97b3243184
+1980-09-28,clubs,italy,Ascoli Calcio,Cagliari,A,55fba681b4f8db29
+1980-09-28,clubs,italy,Acf Fiorentina,US Catanzaro,H,3fd67f300580973e
+1980-09-28,clubs,italy,Ac Pistoiese,Napoli,A,61bd62ff253887f6
+1980-09-28,clubs,italy,Ac Perugia Calcio,Udinese,A,5a259d9a9a4b5e38
+1980-09-27,clubs,turkey,Zonguldak Koemuerspor,Mersin Idmanyurdu,A,0c021427038166c2
+1980-09-27,clubs,turkey,Orduspor,Gaziantepspor,A,1bfd12cf76161720
+1980-09-27,clubs,turkey,Mersin Idmanyurdu,Zonguldak Koemuerspor,H,4a153fe68369ba52
+1980-09-27,clubs,turkey,Kocaelispor,Adanaspor,A,23e6e8e445631142
+1980-09-27,clubs,turkey,Gaziantepspor,Orduspor,H,8c2efdad726cc7f7
+1980-09-27,clubs,turkey,Eskisehirspor,Altay Izmir,H,5be531bc6f520119
+1980-09-27,clubs,turkey,Bursaspor,Adana Demirspor,H,7b7562c06b8a1f4a
+1980-09-27,clubs,turkey,Boluspor,Beşiktaş,H,5cf8f091085d9e15
+1980-09-27,clubs,turkey,Beşiktaş,Boluspor,A,300d2235840cd74a
+1980-09-27,clubs,turkey,Altay Izmir,Eskisehirspor,A,3512008f1ede8764
+1980-09-27,clubs,turkey,Adanaspor,Kocaelispor,H,68aa0c41e6ebb1bf
+1980-09-27,clubs,turkey,Adana Demirspor,Bursaspor,A,dac6d1f94565f6c3
+1980-09-27,clubs,spain,Atlético Madrid,Real Sociedad,A,1ef82b6cf3def52f
+1980-09-27,clubs,germany,TSV 1860 Muenchen,KSC Uerdingen 05,A,2e26dc66c06de224
+1980-09-27,clubs,germany,Stuttgart,Borussia Dortmund,A,b51c28406af491db
+1980-09-27,clubs,germany,MSV Duisburg,Eintracht Frankfurt,A,f27b2943fd2e8983
+1980-09-27,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,A,29cc8ab90bcf2309
+1980-09-27,clubs,germany,KSC Uerdingen 05,TSV 1860 Muenchen,H,f384aa7bd4494e08
+1980-09-27,clubs,germany,Fortuna Duesseldorf,Bayer Leverkusen,H,1194a6ceca28683d
+1980-09-27,clubs,germany,Bayer Leverkusen,Fortuna Duesseldorf,A,570bcf3e433ddfaa
+1980-09-27,clubs,germany,1 FC Nuernberg,1 FC Koeln,A,2d772881db7ee61e
+1980-09-27,clubs,germany,1 FC Koeln,1 FC Nuernberg,H,636145dd661f95ad
+1980-09-27,clubs,england,Wolverhampton Wanderers,Ipswich Town,H,4db9e3c88c6cd252
+1980-09-27,clubs,england,West Bromwich Albion,Southampton,H,bb5f2dde4d524fbe
+1980-09-27,clubs,england,Sunderland AFC,Leeds United,H,1c0494cfc987fbe2
+1980-09-27,clubs,england,Stoke City,Middlesbrough FC,H,492af861904836ee
+1980-09-27,clubs,england,Norwich City,Birmingham City,H,a1caf3f1280705de
+1980-09-27,clubs,england,Middlesbrough FC,Stoke City,A,85d3df3134506c2c
+1980-09-27,clubs,england,Crystal Palace,Aston Villa,H,a199ecbe76e72e92
+1980-09-27,clubs,england,Brighton & Hove Albion,Liverpool,A,778127b39d8c84ef
+1980-09-27,clubs,england,Birmingham City,Norwich City,A,8844a67a774f7f08
+1980-09-26,clubs,germany,FC Schalke 04,Arminia Bielefeld,H,b3cb1e35d67cd10e
+1980-09-26,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+1980-09-26,clubs,germany,Arminia Bielefeld,FC Schalke 04,A,0c8b655f25d1fccc
+1980-09-26,clubs,france,Tours FC,Angers SCO,H,869709c5f99198b2
+1980-09-26,clubs,france,Strasbourg,Nimes Olympique,A,989ee598a807eef9
+1980-09-26,clubs,france,Stade Laval,Monaco,H,3832fabdfb670993
+1980-09-26,clubs,france,SC Bastia,Girondins Bordeaux,A,884c6001a226ce83
+1980-09-26,clubs,france,Olympique Lyon,As Nancy,A,68b0af9d16efc74c
+1980-09-26,clubs,france,Nimes Olympique,Strasbourg,H,c100465ffa449fef
+1980-09-26,clubs,france,Nice,Lille,H,37fff448d1b95903
+1980-09-26,clubs,france,Monaco,Stade Laval,A,24bcdf7b1e67a5a9
+1980-09-26,clubs,france,Lille,Nice,A,974cd1198b072da2
+1980-09-26,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+1980-09-26,clubs,france,FC Metz,Saint-Étienne,A,31dceea6663d8e3c
+1980-09-26,clubs,france,Auxerre,Lens,A,d7af7b19f7f8def1
+1980-09-26,clubs,france,As Nancy,Olympique Lyon,H,1637d0f871dc31d6
+1980-09-24,clubs,UEFA EL,Stuttgart,Pezoporikos Larnaca,A,b51c28406af491db
+1980-09-24,clubs,UEFA EL,Pezoporikos Larnaca,Stuttgart,H,43df14d6d550c5d3
+1980-09-23,clubs,france,Tours FC,SC Bastia,A,869709c5f99198b2
+1980-09-23,clubs,france,Strasbourg,Nantes,H,989ee598a807eef9
+1980-09-23,clubs,france,Stade Laval,PSG,A,3832fabdfb670993
+1980-09-23,clubs,france,SC Bastia,Tours FC,H,884c6001a226ce83
+1980-09-23,clubs,france,Olympique Lyon,Girondins Bordeaux,H,68b0af9d16efc74c
+1980-09-23,clubs,france,Nimes Olympique,Valenciennes FC,A,c100465ffa449fef
+1980-09-23,clubs,france,Nice,As Nancy,A,37fff448d1b95903
+1980-09-23,clubs,france,Monaco,Saint-Étienne,H,24bcdf7b1e67a5a9
+1980-09-23,clubs,france,Lille,FC Metz,H,974cd1198b072da2
+1980-09-23,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+1980-09-23,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+1980-09-23,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+1980-09-23,clubs,france,As Nancy,Nice,H,1637d0f871dc31d6
+1980-09-21,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+1980-09-21,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+1980-09-21,clubs,spain,Real Zaragoza,Real Murcia,A,3aaf22a01a31d948
+1980-09-21,clubs,spain,Real Valladolid,Athletic Club,A,483cca08a44a67f8
+1980-09-21,clubs,spain,Real Murcia,Real Zaragoza,H,2eda2d1fff0ab166
+1980-09-21,clubs,spain,Real Betis,Osasuna,A,e806e84eefcce3ca
+1980-09-21,clubs,spain,Osasuna,Real Betis,H,d510ea77dea6daf2
+1980-09-21,clubs,spain,Las Palmas,Real Sociedad,H,4ae54df4a9d797a0
+1980-09-21,clubs,spain,Hercules CF,Valencia,A,e0a9b7cf30cddd3e
+1980-09-21,clubs,spain,Atlético Madrid,AD Almeria,H,1ef82b6cf3def52f
+1980-09-21,clubs,spain,Athletic Club,Real Valladolid,H,3bb43948b1939e13
+1980-09-21,clubs,spain,AD Almeria,Atlético Madrid,A,6b196dd370f3415e
+1980-09-21,clubs,italy,Udinese,Ac Pistoiese,A,4e278bbd0184dafa
+1980-09-21,clubs,italy,US Catanzaro,Torino,H,9d3566fff64a8d68
+1980-09-21,clubs,italy,US Avellino,Acf Fiorentina,H,b13512f2a848fecf
+1980-09-21,clubs,italy,Torino,US Catanzaro,A,ed9b716a31c6b817
+1980-09-21,clubs,italy,Roma,Brescia Calcio,H,edc01a8c54fac3a1
+1980-09-21,clubs,italy,Napoli,Ascoli Calcio,A,616c5c6f73b211dd
+1980-09-21,clubs,italy,Como,Juventus FC,A,4acf860b96b3f6f2
+1980-09-21,clubs,italy,Cagliari,Inter,A,2f332565ffb7a651
+1980-09-21,clubs,italy,Brescia Calcio,Roma,A,98b8dd97b3243184
+1980-09-21,clubs,italy,Ascoli Calcio,Napoli,H,55fba681b4f8db29
+1980-09-21,clubs,italy,Acf Fiorentina,US Avellino,A,3fd67f300580973e
+1980-09-21,clubs,italy,Ac Pistoiese,Udinese,H,61bd62ff253887f6
+1980-09-21,clubs,italy,Ac Perugia Calcio,Bologna,H,5a259d9a9a4b5e38
+1980-09-20,clubs,spain,Ud Salamanca,Espanyol,A,7bc0317432bf1811
+1980-09-20,clubs,spain,Espanyol,Ud Salamanca,H,a5f4b83ebe727ff6
+1980-09-20,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,H,2e26dc66c06de224
+1980-09-20,clubs,germany,Stuttgart,Bayern München,H,b51c28406af491db
+1980-09-20,clubs,germany,MSV Duisburg,1 FC Koeln,H,f27b2943fd2e8983
+1980-09-20,clubs,germany,Karlsruher SC,FC Schalke 04,H,29cc8ab90bcf2309
+1980-09-20,clubs,germany,KSC Uerdingen 05,Hamburger SV,A,f384aa7bd4494e08
+1980-09-20,clubs,germany,Fortuna Duesseldorf,Arminia Bielefeld,A,1194a6ceca28683d
+1980-09-20,clubs,germany,FC Schalke 04,Karlsruher SC,A,b3cb1e35d67cd10e
+1980-09-20,clubs,germany,Bochum,Eintracht Frankfurt,H,f586ffaae049a797
+1980-09-20,clubs,germany,Bayer Leverkusen,Borussia Dortmund,H,570bcf3e433ddfaa
+1980-09-20,clubs,germany,Arminia Bielefeld,Fortuna Duesseldorf,H,0c8b655f25d1fccc
+1980-09-20,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,H,2d772881db7ee61e
+1980-09-20,clubs,germany,1 FC Koeln,MSV Duisburg,A,636145dd661f95ad
+1980-09-20,clubs,england,Wolverhampton Wanderers,Aston Villa,A,4db9e3c88c6cd252
+1980-09-20,clubs,england,West Bromwich Albion,Birmingham City,A,bb5f2dde4d524fbe
+1980-09-20,clubs,england,Sunderland AFC,Tottenham Hotspur,A,1c0494cfc987fbe2
+1980-09-20,clubs,england,Stoke City,Manchester City,A,492af861904836ee
+1980-09-20,clubs,england,Norwich City,Brighton & Hove Albion,A,a1caf3f1280705de
+1980-09-20,clubs,england,Middlesbrough FC,Arsenal FC,H,85d3df3134506c2c
+1980-09-20,clubs,england,Crystal Palace,Everton,A,a199ecbe76e72e92
+1980-09-20,clubs,england,Brighton & Hove Albion,Norwich City,H,778127b39d8c84ef
+1980-09-20,clubs,england,Birmingham City,West Bromwich Albion,H,8844a67a774f7f08
+1980-09-17,clubs,UEFA EL,Wolverhampton Wanderers,PSV,A,4db9e3c88c6cd252
+1980-09-17,clubs,UEFA EL,Widzew Łódź,Manchester United,A,03ef6d42141b49cd
+1980-09-17,clubs,UEFA EL,Torino,Racing White Brussels,A,ed9b716a31c6b817
+1980-09-17,clubs,UEFA EL,Stuttgart,Pezoporikos Larnaca,H,b51c28406af491db
+1980-09-17,clubs,UEFA EL,Standard Liège,FCSB,H,f779f2d1e24efa7f
+1980-09-17,clubs,UEFA EL,St. Mirren,Elfsborg,A,679b738462240c56
+1980-09-17,clubs,UEFA EL,Sporting Lokeren,Dinamo Moskva,H,930aad383d0d5f08
+1980-09-17,clubs,UEFA EL,Sporting Gijon,Bohemians 1905,A,23692ccd7bf0969e
+1980-09-17,clubs,UEFA EL,Shakhtar Donetsk,Eintracht Frankfurt,H,339d7e950a19cf99
+1980-09-17,clubs,UEFA EL,Servette,FC Sochaux,A,2cc67438532141b2
+1980-09-17,clubs,UEFA EL,Sarajevo,Hamburger SV,A,9074550599cf836c
+1980-09-17,clubs,UEFA EL,Radnički Niš,LASK,A,9f9e34d19a2b4aef
+1980-09-17,clubs,UEFA EL,Racing White Brussels,Torino,H,3d7e53e7938f8118
+1980-09-17,clubs,UEFA EL,Porto,Dundalk FC,H,322ab9c19994c276
+1980-09-17,clubs,UEFA EL,Pezoporikos Larnaca,Stuttgart,A,43df14d6d550c5d3
+1980-09-17,clubs,UEFA EL,Panathinaikos,Juventus FC,A,f590bb2f39f34480
+1980-09-17,clubs,UEFA EL,PSV,Wolverhampton Wanderers,H,4b6c2d05910d1733
+1980-09-17,clubs,UEFA EL,Napredak,Dynamo Dresden,A,36ccd0416fc33f51
+1980-09-17,clubs,UEFA EL,Moss FK,1 FC Magdeburg,A,1c3e2b05a668cbbf
+1980-09-17,clubs,UEFA EL,Levski Sofia,Dynamo Kyiv,A,9d30034c2a0948c6
+1980-09-17,clubs,UEFA EL,LASK,Radnički Niš,H,2e118cda4102f945
+1980-09-17,clubs,UEFA EL,KuPS,Saint-Étienne,H,7a73ad5d03bed958
+1980-09-17,clubs,UEFA EL,KB Koebenhavn,Grasshoppers,A,4fa540cd323a7e1c
+1980-09-17,clubs,UEFA EL,Grasshoppers,KB Koebenhavn,H,52de0be8c9d9ae6d
+1980-09-17,clubs,UEFA EL,FCSB,Standard Liège,A,61f61d9c3b2878c0
+1980-09-17,clubs,UEFA EL,FC Zbrojovka Brno,Blau-Weiß Linz,H,d1b2ed3956972121
+1980-09-17,clubs,UEFA EL,FC Twente,IFK Göteborg,H,6dedc271b0356e80
+1980-09-17,clubs,UEFA EL,FC Sochaux,Servette,H,96a24f08840ded0b
+1980-09-17,clubs,UEFA EL,FC Differdange 03,AZ,A,cf5671dcf8a6a95b
+1980-09-17,clubs,UEFA EL,Elfsborg,St. Mirren,H,0683ee75e6df58af
+1980-09-17,clubs,UEFA EL,Dynamo Kyiv,Levski Sofia,H,6998da47fb409b76
+1980-09-17,clubs,UEFA EL,Dynamo Dresden,Napredak,H,7f53e7db07511528
+1980-09-17,clubs,UEFA EL,Dundee United,Śląsk Wrocław,A,58c30694f2f91f0f
+1980-09-17,clubs,UEFA EL,Dinamo Moskva,Sporting Lokeren,A,3d586b978b1f4093
+1980-09-17,clubs,UEFA EL,Budapesti Vasas,Boavista FC,H,e86a4164367d0bd6
+1980-09-17,clubs,UEFA EL,Bohemians 1905,Sporting Gijon,H,cbb4011ddf2deaac
+1980-09-17,clubs,UEFA EL,Boavista FC,Budapesti Vasas,A,ae581823724356b5
+1980-09-17,clubs,UEFA EL,Blau-Weiß Linz,FC Zbrojovka Brno,A,bd213f276e00afdb
+1980-09-17,clubs,UEFA EL,Beroe Stara Zagora,Fenerbahçe,A,9140dd8b475bea24
+1980-09-17,clubs,UEFA EL,Ballymena United,1 FC Frankfurt Oder,H,b06c162a887d2b3a
+1980-09-17,clubs,UEFA EL,Aris,Ipswich Town,A,4c6589d723287c72
+1980-09-17,clubs,UEFA EL,Arge Piteti,Utrecht,H,45f84ce61a3a0d95
+1980-09-17,clubs,UEFA EL,Anderlecht,1 FC Kaiserslautern,A,8e6ad73138ba2487
+1980-09-17,clubs,UEFA EL,1 FC Magdeburg,Moss FK,H,f7fa133c797b3db3
+1980-09-17,clubs,UEFA EL,1 FC Frankfurt Oder,Ballymena United,A,9d1c0d7a9616147e
+1980-09-17,clubs,UEFA CL,ÍBV,Baník Ostrava,H,e7c80f3b1310ac15
+1980-09-17,clubs,UEFA CL,Viking,Crvena zvezda,H,806b8577467856de
+1980-09-17,clubs,UEFA CL,Szombierki Bytom,Trabzonspor,A,bbd40458b0ae10af
+1980-09-17,clubs,UEFA CL,Sporting CP,Budapest Honved,H,8dee6fc1aa3a07ce
+1980-09-17,clubs,UEFA CL,Spartak Moskva,Jeunesse Esch,A,302b836939dee09c
+1980-09-17,clubs,UEFA CL,Ops Oulu,Liverpool,H,7f16a489fe9bf71e
+1980-09-17,clubs,UEFA CL,Olympiakos Piraeus,Bayern München,H,91f4d40bc200edee
+1980-09-17,clubs,UEFA CL,Limerick FC,Real Madrid,H,2fed42b963115760
+1980-09-17,clubs,UEFA CL,Jeunesse Esch,Spartak Moskva,H,c2cd6932d68318ea
+1980-09-17,clubs,UEFA CL,Halmstad,Esbjerg Fb,H,79577687b7cdf188
+1980-09-17,clubs,UEFA CL,FC Universitatea Craiova,Inter,A,0c19fccf6c41bf65
+1980-09-17,clubs,UEFA CL,Esbjerg Fb,Halmstad,A,d75d9b82c7327b86
+1980-09-17,clubs,UEFA CL,Dinamo City,Ajax,H,561430cdaa68b0be
+1980-09-17,clubs,UEFA CL,Crvena zvezda,Viking,A,60f41d4a1552df51
+1980-09-17,clubs,UEFA CL,Club Brugge,Basel,H,5e38d613966d61f3
+1980-09-17,clubs,UEFA CL,CSKA Sofia,Nottingham Forest,H,dac3a5dcc48cb13f
+1980-09-17,clubs,UEFA CL,Budapest Honved,Sporting CP,A,a66cd8ed0f1d3eef
+1980-09-17,clubs,UEFA CL,Bfc Dynamo,APOEL,H,5fe91717a158ed80
+1980-09-17,clubs,UEFA CL,Basel,Club Brugge,A,714997fe6a44e9ef
+1980-09-17,clubs,UEFA CL,Baník Ostrava,ÍBV,A,db6c68c76261420d
+1980-09-17,clubs,UEFA CL,Austria Wien,Aberdeen,A,ec0a842888b6374b
+1980-09-17,clubs,UEFA CL,Aberdeen,Austria Wien,H,39532e9287d35525
+1980-09-17,clubs,UEFA CL,APOEL,Bfc Dynamo,A,bd6e385088e4ef02
+1980-09-16,clubs,UEFA EL,Újpest,Real Sociedad,H,55570db96e713c6e
+1980-09-16,clubs,UEFA EL,ÍA,1 FC Koeln,H,96fc05123dea8811
+1980-09-16,clubs,UEFA EL,Sliema Wanderers,FC Barcelona,H,5688d3a781ae9a47
+1980-09-16,clubs,UEFA EL,1 FC Koeln,ÍA,A,636145dd661f95ad
+1980-09-16,clubs,UEFA CL,Linfield,Nantes,H,032403a8bd2d987d
+1980-09-14,clubs,spain,Sporting Gijon,Hercules CF,A,23692ccd7bf0969e
+1980-09-14,clubs,spain,Sevilla,Real Zaragoza,A,ef97e4a2ea8c284e
+1980-09-14,clubs,spain,Real Zaragoza,Sevilla,H,3aaf22a01a31d948
+1980-09-14,clubs,spain,Real Valladolid,AD Almeria,H,483cca08a44a67f8
+1980-09-14,clubs,spain,Hercules CF,Sporting Gijon,H,e0a9b7cf30cddd3e
+1980-09-14,clubs,spain,Athletic Club,Real Madrid,A,3bb43948b1939e13
+1980-09-14,clubs,spain,AD Almeria,Real Valladolid,A,6b196dd370f3415e
+1980-09-14,clubs,italy,Udinese,Inter,H,4e278bbd0184dafa
+1980-09-14,clubs,italy,US Catanzaro,Napoli,A,9d3566fff64a8d68
+1980-09-14,clubs,italy,US Avellino,Brescia Calcio,A,b13512f2a848fecf
+1980-09-14,clubs,italy,Torino,Ac Pistoiese,H,ed9b716a31c6b817
+1980-09-14,clubs,italy,Roma,Como,A,edc01a8c54fac3a1
+1980-09-14,clubs,italy,Napoli,US Catanzaro,H,616c5c6f73b211dd
+1980-09-14,clubs,italy,Como,Roma,H,4acf860b96b3f6f2
+1980-09-14,clubs,italy,Cagliari,Juventus FC,H,2f332565ffb7a651
+1980-09-14,clubs,italy,Brescia Calcio,US Avellino,H,98b8dd97b3243184
+1980-09-14,clubs,italy,Ascoli Calcio,Bologna,A,55fba681b4f8db29
+1980-09-14,clubs,italy,Acf Fiorentina,Ac Perugia Calcio,H,3fd67f300580973e
+1980-09-14,clubs,italy,Ac Pistoiese,Torino,A,61bd62ff253887f6
+1980-09-14,clubs,italy,Ac Perugia Calcio,Acf Fiorentina,A,5a259d9a9a4b5e38
+1980-09-13,clubs,spain,Ud Salamanca,Real Murcia,H,7bc0317432bf1811
+1980-09-13,clubs,spain,Real Murcia,Ud Salamanca,A,2eda2d1fff0ab166
+1980-09-13,clubs,spain,Real Betis,Valencia,A,e806e84eefcce3ca
+1980-09-13,clubs,spain,Osasuna,Real Sociedad,A,d510ea77dea6daf2
+1980-09-13,clubs,spain,Las Palmas,Atlético Madrid,H,4ae54df4a9d797a0
+1980-09-13,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1980-09-13,clubs,spain,Atlético Madrid,Las Palmas,A,1ef82b6cf3def52f
+1980-09-13,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,A,2e26dc66c06de224
+1980-09-13,clubs,germany,Stuttgart,KSC Uerdingen 05,A,b51c28406af491db
+1980-09-13,clubs,germany,Karlsruher SC,1 FC Nuernberg,A,29cc8ab90bcf2309
+1980-09-13,clubs,germany,KSC Uerdingen 05,Stuttgart,H,f384aa7bd4494e08
+1980-09-13,clubs,germany,Bochum,1 FC Koeln,A,f586ffaae049a797
+1980-09-13,clubs,germany,Bayer Leverkusen,Bayern München,A,570bcf3e433ddfaa
+1980-09-13,clubs,germany,Arminia Bielefeld,Borussia Dortmund,A,0c8b655f25d1fccc
+1980-09-13,clubs,germany,1 FC Nuernberg,Karlsruher SC,H,2d772881db7ee61e
+1980-09-13,clubs,germany,1 FC Koeln,Bochum,H,636145dd661f95ad
+1980-09-13,clubs,england,Wolverhampton Wanderers,Coventry City,H,4db9e3c88c6cd252
+1980-09-13,clubs,england,West Bromwich Albion,Liverpool,A,bb5f2dde4d524fbe
+1980-09-13,clubs,england,Sunderland AFC,Middlesbrough FC,H,1c0494cfc987fbe2
+1980-09-13,clubs,england,Stoke City,Arsenal FC,A,492af861904836ee
+1980-09-13,clubs,england,Norwich City,Southampton,H,a1caf3f1280705de
+1980-09-13,clubs,england,Middlesbrough FC,Sunderland AFC,A,85d3df3134506c2c
+1980-09-13,clubs,england,Crystal Palace,Ipswich Town,H,a199ecbe76e72e92
+1980-09-13,clubs,england,Brighton & Hove Albion,Birmingham City,H,778127b39d8c84ef
+1980-09-13,clubs,england,Birmingham City,Brighton & Hove Albion,A,8844a67a774f7f08
+1980-09-12,clubs,germany,MSV Duisburg,1 FC Kaiserslautern,A,f27b2943fd2e8983
+1980-09-12,clubs,germany,Fortuna Duesseldorf,FC Schalke 04,H,1194a6ceca28683d
+1980-09-12,clubs,germany,FC Schalke 04,Fortuna Duesseldorf,A,b3cb1e35d67cd10e
+1980-09-12,clubs,france,Tours FC,Olympique Lyon,H,869709c5f99198b2
+1980-09-12,clubs,france,Strasbourg,Lens,A,989ee598a807eef9
+1980-09-12,clubs,france,Stade Laval,Auxerre,H,3832fabdfb670993
+1980-09-12,clubs,france,SC Bastia,Nimes Olympique,A,884c6001a226ce83
+1980-09-12,clubs,france,Olympique Lyon,Tours FC,A,68b0af9d16efc74c
+1980-09-12,clubs,france,Nimes Olympique,SC Bastia,H,c100465ffa449fef
+1980-09-12,clubs,france,Nice,PSG,H,37fff448d1b95903
+1980-09-12,clubs,france,Monaco,FC Metz,A,24bcdf7b1e67a5a9
+1980-09-12,clubs,france,Lille,Nantes,A,974cd1198b072da2
+1980-09-12,clubs,france,FC Sochaux,Angers SCO,H,96a24f08840ded0b
+1980-09-12,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+1980-09-12,clubs,france,Auxerre,Stade Laval,A,d7af7b19f7f8def1
+1980-09-12,clubs,france,As Nancy,Girondins Bordeaux,A,1637d0f871dc31d6
+1980-09-09,clubs,france,Tours FC,As Nancy,A,869709c5f99198b2
+1980-09-09,clubs,france,Strasbourg,FC Sochaux,H,989ee598a807eef9
+1980-09-09,clubs,france,Stade Laval,SC Bastia,A,3832fabdfb670993
+1980-09-09,clubs,france,SC Bastia,Stade Laval,H,884c6001a226ce83
+1980-09-09,clubs,france,Olympique Lyon,Saint-Étienne,H,68b0af9d16efc74c
+1980-09-09,clubs,france,Nimes Olympique,PSG,A,c100465ffa449fef
+1980-09-09,clubs,france,Nice,Girondins Bordeaux,H,37fff448d1b95903
+1980-09-09,clubs,france,Monaco,Auxerre,A,24bcdf7b1e67a5a9
+1980-09-09,clubs,france,Lille,Lens,H,974cd1198b072da2
+1980-09-09,clubs,france,FC Sochaux,Strasbourg,A,96a24f08840ded0b
+1980-09-09,clubs,france,FC Metz,Valenciennes FC,A,31dceea6663d8e3c
+1980-09-09,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+1980-09-09,clubs,france,As Nancy,Tours FC,H,1637d0f871dc31d6
+1980-09-08,clubs,turkey,Rizespor,Kocaelispor,H,53b531a39a4c94bc
+1980-09-08,clubs,turkey,Kocaelispor,Rizespor,A,23e6e8e445631142
+1980-09-07,clubs,turkey,Zonguldak Koemuerspor,Eskisehirspor,H,0c021427038166c2
+1980-09-07,clubs,turkey,Orduspor,Boluspor,H,1bfd12cf76161720
+1980-09-07,clubs,turkey,Mersin Idmanyurdu,Trabzonspor,H,4a153fe68369ba52
+1980-09-07,clubs,turkey,Gaziantepspor,Altay Izmir,H,8c2efdad726cc7f7
+1980-09-07,clubs,turkey,Eskisehirspor,Zonguldak Koemuerspor,A,5be531bc6f520119
+1980-09-07,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+1980-09-07,clubs,turkey,Boluspor,Orduspor,A,5cf8f091085d9e15
+1980-09-07,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+1980-09-07,clubs,turkey,Altay Izmir,Gaziantepspor,A,3512008f1ede8764
+1980-09-07,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+1980-09-07,clubs,turkey,Adana Demirspor,Fenerbahçe,H,dac6d1f94565f6c3
+1980-09-07,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1980-09-07,clubs,spain,Real Valladolid,Atlético Madrid,A,483cca08a44a67f8
+1980-09-07,clubs,spain,Real Murcia,FC Barcelona,H,2eda2d1fff0ab166
+1980-09-07,clubs,spain,Osasuna,Las Palmas,H,d510ea77dea6daf2
+1980-09-07,clubs,spain,Las Palmas,Osasuna,A,4ae54df4a9d797a0
+1980-09-07,clubs,spain,Atlético Madrid,Real Valladolid,H,1ef82b6cf3def52f
+1980-09-07,clubs,spain,Athletic Club,Real Zaragoza,H,3bb43948b1939e13
+1980-09-07,clubs,spain,AD Almeria,Real Madrid,H,6b196dd370f3415e
+1980-09-06,clubs,spain,Ud Salamanca,Sevilla,A,7bc0317432bf1811
+1980-09-06,clubs,spain,Sporting Gijon,Real Betis,H,23692ccd7bf0969e
+1980-09-06,clubs,spain,Sevilla,Ud Salamanca,H,ef97e4a2ea8c284e
+1980-09-06,clubs,spain,Real Betis,Sporting Gijon,A,e806e84eefcce3ca
+1980-09-06,clubs,spain,Hercules CF,Espanyol,A,e0a9b7cf30cddd3e
+1980-09-06,clubs,spain,Espanyol,Hercules CF,H,a5f4b83ebe727ff6
+1980-09-06,clubs,germany,TSV 1860 Muenchen,1 FC Koeln,H,2e26dc66c06de224
+1980-09-06,clubs,germany,Stuttgart,Borussia M'gladbach,H,b51c28406af491db
+1980-09-06,clubs,germany,MSV Duisburg,1 FC Nuernberg,H,f27b2943fd2e8983
+1980-09-06,clubs,germany,Karlsruher SC,Fortuna Duesseldorf,H,29cc8ab90bcf2309
+1980-09-06,clubs,germany,KSC Uerdingen 05,Bayer Leverkusen,A,f384aa7bd4494e08
+1980-09-06,clubs,germany,Fortuna Duesseldorf,Karlsruher SC,A,1194a6ceca28683d
+1980-09-06,clubs,germany,FC Schalke 04,Borussia Dortmund,H,b3cb1e35d67cd10e
+1980-09-06,clubs,germany,Bayer Leverkusen,KSC Uerdingen 05,H,570bcf3e433ddfaa
+1980-09-06,clubs,germany,Arminia Bielefeld,Bayern München,H,0c8b655f25d1fccc
+1980-09-06,clubs,germany,1 FC Nuernberg,MSV Duisburg,A,2d772881db7ee61e
+1980-09-06,clubs,germany,1 FC Koeln,TSV 1860 Muenchen,A,636145dd661f95ad
+1980-09-06,clubs,england,Wolverhampton Wanderers,Everton,A,4db9e3c88c6cd252
+1980-09-06,clubs,england,West Bromwich Albion,Norwich City,H,bb5f2dde4d524fbe
+1980-09-06,clubs,england,Sunderland AFC,Leicester City,A,1c0494cfc987fbe2
+1980-09-06,clubs,england,Stoke City,Leeds United,H,492af861904836ee
+1980-09-06,clubs,england,Norwich City,West Bromwich Albion,A,a1caf3f1280705de
+1980-09-06,clubs,england,Middlesbrough FC,Nottingham Forest,H,85d3df3134506c2c
+1980-09-06,clubs,england,Crystal Palace,Coventry City,A,a199ecbe76e72e92
+1980-09-06,clubs,england,Brighton & Hove Albion,Southampton,A,778127b39d8c84ef
+1980-09-06,clubs,england,Birmingham City,Liverpool,H,8844a67a774f7f08
+1980-09-05,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+1980-09-03,clubs,germany,Stuttgart,Eintracht Frankfurt,A,b51c28406af491db
+1980-09-03,clubs,germany,KSC Uerdingen 05,Arminia Bielefeld,H,f384aa7bd4494e08
+1980-09-03,clubs,germany,FC Schalke 04,Bayern München,A,b3cb1e35d67cd10e
+1980-09-03,clubs,germany,Bochum,1 FC Nuernberg,A,f586ffaae049a797
+1980-09-03,clubs,germany,Arminia Bielefeld,KSC Uerdingen 05,A,0c8b655f25d1fccc
+1980-09-03,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+1980-09-03,clubs,germany,1 FC Koeln,Hamburger SV,H,636145dd661f95ad
+1980-09-03,clubs,UEFA CL,Valletta FC,Budapest Honved,H,38cb42b90696062d
+1980-09-03,clubs,UEFA CL,Budapest Honved,Valletta FC,A,a66cd8ed0f1d3eef
+1980-09-02,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,A,2e26dc66c06de224
+1980-09-02,clubs,germany,MSV Duisburg,Karlsruher SC,H,f27b2943fd2e8983
+1980-09-02,clubs,germany,Karlsruher SC,MSV Duisburg,A,29cc8ab90bcf2309
+1980-09-02,clubs,germany,Fortuna Duesseldorf,Borussia Dortmund,A,1194a6ceca28683d
+1980-09-02,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,A,570bcf3e433ddfaa
+1980-08-31,clubs,turkey,Rizespor,Trabzonspor,A,53b531a39a4c94bc
+1980-08-31,clubs,turkey,Orduspor,Adanaspor,A,1bfd12cf76161720
+1980-08-31,clubs,turkey,Mersin Idmanyurdu,Beşiktaş,A,4a153fe68369ba52
+1980-08-31,clubs,turkey,Kocaelispor,Gaziantepspor,H,23e6e8e445631142
+1980-08-31,clubs,turkey,Gaziantepspor,Kocaelispor,A,8c2efdad726cc7f7
+1980-08-31,clubs,turkey,Eskisehirspor,Adana Demirspor,H,5be531bc6f520119
+1980-08-31,clubs,turkey,Boluspor,Galatasaray,H,5cf8f091085d9e15
+1980-08-31,clubs,turkey,Beşiktaş,Mersin Idmanyurdu,H,300d2235840cd74a
+1980-08-31,clubs,turkey,Adanaspor,Orduspor,H,68aa0c41e6ebb1bf
+1980-08-31,clubs,turkey,Adana Demirspor,Eskisehirspor,A,dac6d1f94565f6c3
+1980-08-30,clubs,turkey,Zonguldak Koemuerspor,Fenerbahçe,A,0c021427038166c2
+1980-08-30,clubs,turkey,Bursaspor,Altay Izmir,A,7b7562c06b8a1f4a
+1980-08-30,clubs,turkey,Altay Izmir,Bursaspor,H,3512008f1ede8764
+1980-08-30,clubs,england,Wolverhampton Wanderers,Crystal Palace,H,4db9e3c88c6cd252
+1980-08-30,clubs,england,West Bromwich Albion,Brighton & Hove Albion,A,bb5f2dde4d524fbe
+1980-08-30,clubs,england,Sunderland AFC,Manchester United,A,1c0494cfc987fbe2
+1980-08-30,clubs,england,Stoke City,Nottingham Forest,A,492af861904836ee
+1980-08-30,clubs,england,Norwich City,Liverpool,A,a1caf3f1280705de
+1980-08-30,clubs,england,Middlesbrough FC,Manchester City,H,85d3df3134506c2c
+1980-08-30,clubs,england,Crystal Palace,Wolverhampton Wanderers,A,a199ecbe76e72e92
+1980-08-30,clubs,england,Brighton & Hove Albion,West Bromwich Albion,H,778127b39d8c84ef
+1980-08-30,clubs,england,Birmingham City,Southampton,A,8844a67a774f7f08
+1980-08-29,clubs,france,Tours FC,Nice,H,869709c5f99198b2
+1980-08-29,clubs,france,Strasbourg,Stade Laval,A,989ee598a807eef9
+1980-08-29,clubs,france,Stade Laval,Strasbourg,H,3832fabdfb670993
+1980-08-29,clubs,france,SC Bastia,Lens,A,884c6001a226ce83
+1980-08-29,clubs,france,Olympique Lyon,FC Sochaux,A,68b0af9d16efc74c
+1980-08-29,clubs,france,Nimes Olympique,As Nancy,H,c100465ffa449fef
+1980-08-29,clubs,france,Nice,Tours FC,A,37fff448d1b95903
+1980-08-29,clubs,france,Monaco,Valenciennes FC,H,24bcdf7b1e67a5a9
+1980-08-29,clubs,france,Lille,Saint-Étienne,A,974cd1198b072da2
+1980-08-29,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+1980-08-29,clubs,france,FC Metz,Auxerre,H,31dceea6663d8e3c
+1980-08-29,clubs,france,Auxerre,FC Metz,A,d7af7b19f7f8def1
+1980-08-29,clubs,france,As Nancy,Nimes Olympique,A,1637d0f871dc31d6
+1980-08-26,clubs,france,Tours FC,Girondins Bordeaux,A,869709c5f99198b2
+1980-08-26,clubs,france,Strasbourg,Monaco,H,989ee598a807eef9
+1980-08-26,clubs,france,Stade Laval,Angers SCO,A,3832fabdfb670993
+1980-08-26,clubs,france,SC Bastia,Nantes,H,884c6001a226ce83
+1980-08-26,clubs,france,Olympique Lyon,Lens,H,68b0af9d16efc74c
+1980-08-26,clubs,france,Nimes Olympique,Nice,A,c100465ffa449fef
+1980-08-26,clubs,france,Nice,Nimes Olympique,H,37fff448d1b95903
+1980-08-26,clubs,france,Monaco,Strasbourg,A,24bcdf7b1e67a5a9
+1980-08-26,clubs,france,Lille,Valenciennes FC,H,974cd1198b072da2
+1980-08-26,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+1980-08-26,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1980-08-26,clubs,france,Auxerre,Saint-Étienne,H,d7af7b19f7f8def1
+1980-08-26,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+1980-08-24,clubs,turkey,Zonguldak Koemuerspor,Adanaspor,H,0c021427038166c2
+1980-08-24,clubs,turkey,Rizespor,Altay Izmir,H,53b531a39a4c94bc
+1980-08-24,clubs,turkey,Orduspor,Fenerbahçe,H,1bfd12cf76161720
+1980-08-24,clubs,turkey,Mersin Idmanyurdu,Kocaelispor,H,4a153fe68369ba52
+1980-08-24,clubs,turkey,Kocaelispor,Mersin Idmanyurdu,A,23e6e8e445631142
+1980-08-24,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1980-08-24,clubs,turkey,Eskisehirspor,Galatasaray,A,5be531bc6f520119
+1980-08-24,clubs,turkey,Boluspor,Adana Demirspor,A,5cf8f091085d9e15
+1980-08-24,clubs,turkey,Beşiktaş,Gaziantepspor,A,300d2235840cd74a
+1980-08-24,clubs,turkey,Altay Izmir,Rizespor,A,3512008f1ede8764
+1980-08-24,clubs,turkey,Adanaspor,Zonguldak Koemuerspor,A,68aa0c41e6ebb1bf
+1980-08-24,clubs,turkey,Adana Demirspor,Boluspor,H,dac6d1f94565f6c3
+1980-08-23,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1980-08-23,clubs,germany,TSV 1860 Muenchen,1 FC Nuernberg,H,2e26dc66c06de224
+1980-08-23,clubs,germany,Stuttgart,1 FC Koeln,H,b51c28406af491db
+1980-08-23,clubs,germany,MSV Duisburg,Bochum,A,f27b2943fd2e8983
+1980-08-23,clubs,germany,Karlsruher SC,Borussia Dortmund,H,29cc8ab90bcf2309
+1980-08-23,clubs,germany,KSC Uerdingen 05,FC Schalke 04,A,f384aa7bd4494e08
+1980-08-23,clubs,germany,Fortuna Duesseldorf,Bayern München,H,1194a6ceca28683d
+1980-08-23,clubs,germany,FC Schalke 04,KSC Uerdingen 05,H,b3cb1e35d67cd10e
+1980-08-23,clubs,germany,Bochum,MSV Duisburg,H,f586ffaae049a797
+1980-08-23,clubs,germany,Bayer Leverkusen,Eintracht Frankfurt,H,570bcf3e433ddfaa
+1980-08-23,clubs,germany,Arminia Bielefeld,Borussia M'gladbach,H,0c8b655f25d1fccc
+1980-08-23,clubs,germany,1 FC Nuernberg,TSV 1860 Muenchen,A,2d772881db7ee61e
+1980-08-23,clubs,germany,1 FC Koeln,Stuttgart,A,636145dd661f95ad
+1980-08-23,clubs,england,Wolverhampton Wanderers,West Bromwich Albion,A,4db9e3c88c6cd252
+1980-08-23,clubs,england,West Bromwich Albion,Wolverhampton Wanderers,H,bb5f2dde4d524fbe
+1980-08-23,clubs,england,Sunderland AFC,Southampton,H,1c0494cfc987fbe2
+1980-08-23,clubs,england,Stoke City,Ipswich Town,H,492af861904836ee
+1980-08-23,clubs,england,Norwich City,Leeds United,H,a1caf3f1280705de
+1980-08-23,clubs,england,Middlesbrough FC,Crystal Palace,A,85d3df3134506c2c
+1980-08-23,clubs,england,Crystal Palace,Middlesbrough FC,H,a199ecbe76e72e92
+1980-08-23,clubs,england,Brighton & Hove Albion,Tottenham Hotspur,A,778127b39d8c84ef
+1980-08-23,clubs,england,Birmingham City,Manchester United,H,8844a67a774f7f08
+1980-08-22,clubs,france,Tours FC,Lille,H,869709c5f99198b2
+1980-08-22,clubs,france,Strasbourg,FC Metz,A,989ee598a807eef9
+1980-08-22,clubs,france,Stade Laval,Nice,H,3832fabdfb670993
+1980-08-22,clubs,france,SC Bastia,FC Sochaux,A,884c6001a226ce83
+1980-08-22,clubs,france,Olympique Lyon,Nantes,A,68b0af9d16efc74c
+1980-08-22,clubs,france,Nimes Olympique,Girondins Bordeaux,H,c100465ffa449fef
+1980-08-22,clubs,france,Nice,Stade Laval,A,37fff448d1b95903
+1980-08-22,clubs,france,Monaco,PSG,H,24bcdf7b1e67a5a9
+1980-08-22,clubs,france,Lille,Tours FC,A,974cd1198b072da2
+1980-08-22,clubs,france,FC Sochaux,SC Bastia,H,96a24f08840ded0b
+1980-08-22,clubs,france,FC Metz,Strasbourg,H,31dceea6663d8e3c
+1980-08-22,clubs,france,Auxerre,Valenciennes FC,A,d7af7b19f7f8def1
+1980-08-22,clubs,france,As Nancy,Lens,A,1637d0f871dc31d6
+1980-08-20,clubs,germany,Stuttgart,1 FC Kaiserslautern,A,b51c28406af491db
+1980-08-20,clubs,germany,Karlsruher SC,Bochum,A,29cc8ab90bcf2309
+1980-08-20,clubs,germany,Bochum,Karlsruher SC,H,f586ffaae049a797
+1980-08-20,clubs,germany,Bayer Leverkusen,1 FC Koeln,A,570bcf3e433ddfaa
+1980-08-20,clubs,germany,1 FC Nuernberg,Hamburger SV,H,2d772881db7ee61e
+1980-08-20,clubs,germany,1 FC Koeln,Bayer Leverkusen,H,636145dd661f95ad
+1980-08-20,clubs,england,West Bromwich Albion,Stoke City,A,bb5f2dde4d524fbe
+1980-08-20,clubs,england,Sunderland AFC,Manchester City,A,1c0494cfc987fbe2
+1980-08-20,clubs,england,Stoke City,West Bromwich Albion,H,492af861904836ee
+1980-08-20,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1980-08-20,clubs,england,Birmingham City,Nottingham Forest,A,8844a67a774f7f08
+1980-08-19,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,A,2e26dc66c06de224
+1980-08-19,clubs,germany,MSV Duisburg,TSV 1860 Muenchen,H,f27b2943fd2e8983
+1980-08-19,clubs,germany,KSC Uerdingen 05,Fortuna Duesseldorf,H,f384aa7bd4494e08
+1980-08-19,clubs,germany,Fortuna Duesseldorf,KSC Uerdingen 05,A,1194a6ceca28683d
+1980-08-19,clubs,germany,FC Schalke 04,Borussia M'gladbach,A,b3cb1e35d67cd10e
+1980-08-19,clubs,germany,Arminia Bielefeld,Eintracht Frankfurt,A,0c8b655f25d1fccc
+1980-08-19,clubs,france,Tours FC,Nimes Olympique,H,869709c5f99198b2
+1980-08-19,clubs,france,Strasbourg,Saint-Étienne,H,989ee598a807eef9
+1980-08-19,clubs,france,Stade Laval,Olympique Lyon,A,3832fabdfb670993
+1980-08-19,clubs,france,SC Bastia,Monaco,H,884c6001a226ce83
+1980-08-19,clubs,france,Olympique Lyon,Stade Laval,H,68b0af9d16efc74c
+1980-08-19,clubs,france,Nimes Olympique,Tours FC,A,c100465ffa449fef
+1980-08-19,clubs,france,Nice,FC Sochaux,H,37fff448d1b95903
+1980-08-19,clubs,france,Monaco,SC Bastia,A,24bcdf7b1e67a5a9
+1980-08-19,clubs,france,Lille,Auxerre,H,974cd1198b072da2
+1980-08-19,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+1980-08-19,clubs,france,FC Metz,Angers SCO,A,31dceea6663d8e3c
+1980-08-19,clubs,france,Auxerre,Lille,A,d7af7b19f7f8def1
+1980-08-19,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+1980-08-19,clubs,england,Wolverhampton Wanderers,Manchester United,H,4db9e3c88c6cd252
+1980-08-19,clubs,england,Middlesbrough FC,Leeds United,H,85d3df3134506c2c
+1980-08-19,clubs,england,Crystal Palace,Tottenham Hotspur,H,a199ecbe76e72e92
+1980-08-19,clubs,england,Brighton & Hove Albion,Ipswich Town,A,778127b39d8c84ef
+1980-08-16,clubs,germany,TSV 1860 Muenchen,Bochum,H,2e26dc66c06de224
+1980-08-16,clubs,germany,Stuttgart,1 FC Nuernberg,H,b51c28406af491db
+1980-08-16,clubs,germany,MSV Duisburg,Hamburger SV,A,f27b2943fd2e8983
+1980-08-16,clubs,germany,Karlsruher SC,Bayern München,H,29cc8ab90bcf2309
+1980-08-16,clubs,germany,Fortuna Duesseldorf,Borussia M'gladbach,H,1194a6ceca28683d
+1980-08-16,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+1980-08-16,clubs,germany,Bochum,TSV 1860 Muenchen,A,f586ffaae049a797
+1980-08-16,clubs,germany,Arminia Bielefeld,1 FC Koeln,H,0c8b655f25d1fccc
+1980-08-16,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+1980-08-16,clubs,germany,1 FC Koeln,Arminia Bielefeld,A,636145dd661f95ad
+1980-08-16,clubs,england,Wolverhampton Wanderers,Brighton & Hove Albion,A,4db9e3c88c6cd252
+1980-08-16,clubs,england,West Bromwich Albion,Arsenal FC,H,bb5f2dde4d524fbe
+1980-08-16,clubs,england,Sunderland AFC,Everton,H,1c0494cfc987fbe2
+1980-08-16,clubs,england,Stoke City,Norwich City,A,492af861904836ee
+1980-08-16,clubs,england,Norwich City,Stoke City,H,a1caf3f1280705de
+1980-08-16,clubs,england,Middlesbrough FC,Manchester United,A,85d3df3134506c2c
+1980-08-16,clubs,england,Crystal Palace,Liverpool,A,a199ecbe76e72e92
+1980-08-16,clubs,england,Brighton & Hove Albion,Wolverhampton Wanderers,H,778127b39d8c84ef
+1980-08-16,clubs,england,Birmingham City,Coventry City,H,8844a67a774f7f08
+1980-08-16,clubs,UEFA CL,Valletta FC,Budapest Honved,A,38cb42b90696062d
+1980-08-16,clubs,UEFA CL,Budapest Honved,Valletta FC,H,a66cd8ed0f1d3eef
+1980-08-15,clubs,germany,KSC Uerdingen 05,Borussia Dortmund,A,f384aa7bd4494e08
+1980-08-15,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,H,570bcf3e433ddfaa
+1980-08-12,clubs,france,Tours FC,Nantes,A,869709c5f99198b2
+1980-08-12,clubs,france,Strasbourg,Valenciennes FC,A,989ee598a807eef9
+1980-08-12,clubs,france,Stade Laval,Lille,H,3832fabdfb670993
+1980-08-12,clubs,france,SC Bastia,FC Metz,A,884c6001a226ce83
+1980-08-12,clubs,france,Olympique Lyon,Nimes Olympique,A,68b0af9d16efc74c
+1980-08-12,clubs,france,Nimes Olympique,Olympique Lyon,H,c100465ffa449fef
+1980-08-12,clubs,france,Nice,Lens,A,37fff448d1b95903
+1980-08-12,clubs,france,Monaco,Angers SCO,H,24bcdf7b1e67a5a9
+1980-08-12,clubs,france,Lille,Stade Laval,A,974cd1198b072da2
+1980-08-12,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+1980-08-12,clubs,france,FC Metz,SC Bastia,H,31dceea6663d8e3c
+1980-08-12,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+1980-08-12,clubs,france,As Nancy,Saint-Étienne,A,1637d0f871dc31d6
+1980-08-05,clubs,france,Tours FC,Lens,H,869709c5f99198b2
+1980-08-05,clubs,france,Strasbourg,Auxerre,H,989ee598a807eef9
+1980-08-05,clubs,france,Stade Laval,Girondins Bordeaux,A,3832fabdfb670993
+1980-08-05,clubs,france,SC Bastia,Saint-Étienne,H,884c6001a226ce83
+1980-08-05,clubs,france,Olympique Lyon,Monaco,H,68b0af9d16efc74c
+1980-08-05,clubs,france,Nimes Olympique,FC Sochaux,H,c100465ffa449fef
+1980-08-05,clubs,france,Nice,Nantes,H,37fff448d1b95903
+1980-08-05,clubs,france,Monaco,Olympique Lyon,A,24bcdf7b1e67a5a9
+1980-08-05,clubs,france,Lille,PSG,H,974cd1198b072da2
+1980-08-05,clubs,france,FC Sochaux,Nimes Olympique,A,96a24f08840ded0b
+1980-08-05,clubs,france,FC Metz,As Nancy,A,31dceea6663d8e3c
+1980-08-05,clubs,france,Auxerre,Strasbourg,A,d7af7b19f7f8def1
+1980-08-05,clubs,france,As Nancy,FC Metz,H,1637d0f871dc31d6
+1980-07-29,clubs,france,Tours FC,FC Sochaux,A,869709c5f99198b2
+1980-07-29,clubs,france,Strasbourg,PSG,A,989ee598a807eef9
+1980-07-29,clubs,france,Stade Laval,As Nancy,H,3832fabdfb670993
+1980-07-29,clubs,france,SC Bastia,Valenciennes FC,A,884c6001a226ce83
+1980-07-29,clubs,france,Olympique Lyon,FC Metz,A,68b0af9d16efc74c
+1980-07-29,clubs,france,Nimes Olympique,Lens,A,c100465ffa449fef
+1980-07-29,clubs,france,Nice,Saint-Étienne,A,37fff448d1b95903
+1980-07-29,clubs,france,Monaco,Lille,H,24bcdf7b1e67a5a9
+1980-07-29,clubs,france,Lille,Monaco,A,974cd1198b072da2
+1980-07-29,clubs,france,FC Sochaux,Tours FC,H,96a24f08840ded0b
+1980-07-29,clubs,france,FC Metz,Olympique Lyon,H,31dceea6663d8e3c
+1980-07-29,clubs,france,Auxerre,Angers SCO,H,d7af7b19f7f8def1
+1980-07-29,clubs,france,As Nancy,Stade Laval,A,1637d0f871dc31d6
+1980-07-24,clubs,france,Tours FC,Stade Laval,H,869709c5f99198b2
+1980-07-24,clubs,france,Strasbourg,Lille,A,989ee598a807eef9
+1980-07-24,clubs,france,Stade Laval,Tours FC,A,3832fabdfb670993
+1980-07-24,clubs,france,SC Bastia,Auxerre,H,884c6001a226ce83
+1980-07-24,clubs,france,Olympique Lyon,Valenciennes FC,H,68b0af9d16efc74c
+1980-07-24,clubs,france,Nimes Olympique,Nantes,H,c100465ffa449fef
+1980-07-24,clubs,france,Nice,FC Metz,H,37fff448d1b95903
+1980-07-24,clubs,france,Monaco,As Nancy,A,24bcdf7b1e67a5a9
+1980-07-24,clubs,france,Lille,Strasbourg,H,974cd1198b072da2
+1980-07-24,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+1980-07-24,clubs,france,FC Metz,Nice,A,31dceea6663d8e3c
+1980-07-24,clubs,france,Auxerre,SC Bastia,A,d7af7b19f7f8def1
+1980-07-24,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+1980-05-31,clubs,germany,Werder Bremen,Bochum,A,82a910ea542872b8
+1980-05-31,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,A,2e26dc66c06de224
+1980-05-31,clubs,germany,Stuttgart,Hertha BSC Berlin,A,b51c28406af491db
+1980-05-31,clubs,germany,MSV Duisburg,Fortuna Duesseldorf,H,f27b2943fd2e8983
+1980-05-31,clubs,germany,KSC Uerdingen 05,1 FC Koeln,A,f384aa7bd4494e08
+1980-05-31,clubs,germany,Hertha BSC Berlin,Stuttgart,H,ab41d274d5082610
+1980-05-31,clubs,germany,Fortuna Duesseldorf,MSV Duisburg,A,1194a6ceca28683d
+1980-05-31,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+1980-05-31,clubs,germany,Eintracht Braunschweig,Bayern München,A,f897190fd3a17e80
+1980-05-31,clubs,germany,Bochum,Werder Bremen,H,f586ffaae049a797
+1980-05-31,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,A,570bcf3e433ddfaa
+1980-05-31,clubs,germany,1 FC Koeln,KSC Uerdingen 05,H,636145dd661f95ad
+1980-05-27,clubs,france,Strasbourg,Girondins Bordeaux,H,989ee598a807eef9
+1980-05-27,clubs,france,Stade Laval,Nantes,A,3832fabdfb670993
+1980-05-27,clubs,france,SC Bastia,Saint-Étienne,A,884c6001a226ce83
+1980-05-27,clubs,france,Olympique Marseille,Brest,A,45f969945a0ae252
+1980-05-27,clubs,france,Olympique Lyon,PSG,A,68b0af9d16efc74c
+1980-05-27,clubs,france,Nimes Olympique,Nice,H,c100465ffa449fef
+1980-05-27,clubs,france,Nice,Nimes Olympique,A,37fff448d1b95903
+1980-05-27,clubs,france,Monaco,FC Sochaux,H,24bcdf7b1e67a5a9
+1980-05-27,clubs,france,Lille,As Nancy,A,974cd1198b072da2
+1980-05-27,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+1980-05-27,clubs,france,FC Metz,Lens,A,31dceea6663d8e3c
+1980-05-27,clubs,france,Brest,Olympique Marseille,H,637a68f0a5a87285
+1980-05-27,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+1980-05-25,clubs,turkey,Rizespor,Galatasaray,A,53b531a39a4c94bc
+1980-05-25,clubs,turkey,Orduspor,Diyarbakirspor,A,1bfd12cf76161720
+1980-05-25,clubs,turkey,Kayserispor,Eskisehirspor,A,bfd9e59bc01380b6
+1980-05-25,clubs,turkey,Göztepe,Adana Demirspor,A,eb1ebbbc20b41e20
+1980-05-25,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+1980-05-25,clubs,turkey,Fenerbahçe,Bursaspor,A,cdec96e18b6e5aa9
+1980-05-25,clubs,turkey,Eskisehirspor,Kayserispor,H,5be531bc6f520119
+1980-05-25,clubs,turkey,Diyarbakirspor,Orduspor,H,3829e93988345711
+1980-05-25,clubs,turkey,Bursaspor,Fenerbahçe,H,7b7562c06b8a1f4a
+1980-05-25,clubs,turkey,Altay Izmir,Adanaspor,H,3512008f1ede8764
+1980-05-25,clubs,turkey,Adanaspor,Altay Izmir,A,68aa0c41e6ebb1bf
+1980-05-25,clubs,turkey,Adana Demirspor,Göztepe,H,dac6d1f94565f6c3
+1980-05-24,clubs,turkey,Zonguldak Koemuerspor,Beşiktaş,A,0c021427038166c2
+1980-05-24,clubs,turkey,Beşiktaş,Zonguldak Koemuerspor,H,300d2235840cd74a
+1980-05-24,clubs,germany,Werder Bremen,1 FC Koeln,H,82a910ea542872b8
+1980-05-24,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,H,2e26dc66c06de224
+1980-05-24,clubs,germany,Stuttgart,Bayern München,H,b51c28406af491db
+1980-05-24,clubs,germany,MSV Duisburg,Borussia Dortmund,A,f27b2943fd2e8983
+1980-05-24,clubs,germany,KSC Uerdingen 05,Eintracht Frankfurt,H,f384aa7bd4494e08
+1980-05-24,clubs,germany,Hertha BSC Berlin,Fortuna Duesseldorf,A,ab41d274d5082610
+1980-05-24,clubs,germany,Fortuna Duesseldorf,Hertha BSC Berlin,H,1194a6ceca28683d
+1980-05-24,clubs,germany,FC Schalke 04,Bochum,H,b3cb1e35d67cd10e
+1980-05-24,clubs,germany,Eintracht Braunschweig,Borussia M'gladbach,H,f897190fd3a17e80
+1980-05-24,clubs,germany,Bochum,FC Schalke 04,A,f586ffaae049a797
+1980-05-24,clubs,germany,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+1980-05-24,clubs,germany,1 FC Koeln,Werder Bremen,A,636145dd661f95ad
+1980-05-19,clubs,turkey,Zonguldak Koemuerspor,Trabzonspor,H,0c021427038166c2
+1980-05-19,clubs,turkey,Rizespor,Diyarbakirspor,H,53b531a39a4c94bc
+1980-05-19,clubs,turkey,Orduspor,Galatasaray,H,1bfd12cf76161720
+1980-05-19,clubs,turkey,Kayserispor,Adana Demirspor,H,bfd9e59bc01380b6
+1980-05-19,clubs,turkey,Göztepe,Eskisehirspor,H,eb1ebbbc20b41e20
+1980-05-19,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1980-05-19,clubs,turkey,Fenerbahçe,Altay Izmir,H,cdec96e18b6e5aa9
+1980-05-19,clubs,turkey,Eskisehirspor,Göztepe,A,5be531bc6f520119
+1980-05-19,clubs,turkey,Diyarbakirspor,Rizespor,A,3829e93988345711
+1980-05-19,clubs,turkey,Bursaspor,Adanaspor,A,7b7562c06b8a1f4a
+1980-05-19,clubs,turkey,Beşiktaş,Gaziantepspor,A,300d2235840cd74a
+1980-05-19,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1980-05-19,clubs,turkey,Adanaspor,Bursaspor,H,68aa0c41e6ebb1bf
+1980-05-19,clubs,turkey,Adana Demirspor,Kayserispor,A,dac6d1f94565f6c3
+1980-05-19,clubs,england,Middlesbrough FC,Arsenal FC,H,85d3df3134506c2c
+1980-05-18,clubs,spain,Ud Salamanca,Las Palmas,H,7bc0317432bf1811
+1980-05-18,clubs,spain,Sporting Gijon,Malaga CF,H,23692ccd7bf0969e
+1980-05-18,clubs,spain,Sevilla,Hercules CF,A,ef97e4a2ea8c284e
+1980-05-18,clubs,spain,Real Zaragoza,Rayo Vallecano,H,3aaf22a01a31d948
+1980-05-18,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+1980-05-18,clubs,spain,Rayo Vallecano,Real Zaragoza,A,8642602af03ae69f
+1980-05-18,clubs,spain,Malaga CF,Sporting Gijon,A,910a80f25c09dd58
+1980-05-18,clubs,spain,Las Palmas,Ud Salamanca,A,4ae54df4a9d797a0
+1980-05-18,clubs,spain,Hercules CF,Sevilla,H,e0a9b7cf30cddd3e
+1980-05-18,clubs,spain,Espanyol,Burgos CF,H,a5f4b83ebe727ff6
+1980-05-18,clubs,spain,Burgos CF,Espanyol,A,98f62f15cedf4343
+1980-05-18,clubs,spain,Atlético Madrid,Real Sociedad,A,1ef82b6cf3def52f
+1980-05-18,clubs,spain,Athletic Club,Real Madrid,A,3bb43948b1939e13
+1980-05-18,clubs,spain,AD Almeria,FC Barcelona,H,6b196dd370f3415e
+1980-05-17,clubs,germany,Werder Bremen,Eintracht Frankfurt,A,82a910ea542872b8
+1980-05-17,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,A,2e26dc66c06de224
+1980-05-17,clubs,germany,Stuttgart,Borussia M'gladbach,A,b51c28406af491db
+1980-05-17,clubs,germany,MSV Duisburg,TSV 1860 Muenchen,H,f27b2943fd2e8983
+1980-05-17,clubs,germany,Fortuna Duesseldorf,Bayern München,A,1194a6ceca28683d
+1980-05-17,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+1980-05-17,clubs,germany,Bochum,1 FC Koeln,H,f586ffaae049a797
+1980-05-17,clubs,germany,Bayer Leverkusen,FC Schalke 04,H,570bcf3e433ddfaa
+1980-05-17,clubs,germany,1 FC Koeln,Bochum,A,636145dd661f95ad
+1980-05-17,clubs,france,Strasbourg,Nice,A,989ee598a807eef9
+1980-05-17,clubs,france,Stade Laval,FC Sochaux,A,3832fabdfb670993
+1980-05-17,clubs,france,SC Bastia,As Nancy,H,884c6001a226ce83
+1980-05-17,clubs,france,Olympique Marseille,Nantes,H,45f969945a0ae252
+1980-05-17,clubs,france,Olympique Lyon,Brest,H,68b0af9d16efc74c
+1980-05-17,clubs,france,Nimes Olympique,Angers SCO,A,c100465ffa449fef
+1980-05-17,clubs,france,Nice,Strasbourg,H,37fff448d1b95903
+1980-05-17,clubs,france,Monaco,Valenciennes FC,A,24bcdf7b1e67a5a9
+1980-05-17,clubs,france,Lille,Lens,H,974cd1198b072da2
+1980-05-17,clubs,france,FC Sochaux,Stade Laval,H,96a24f08840ded0b
+1980-05-17,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+1980-05-17,clubs,france,Brest,Olympique Lyon,A,637a68f0a5a87285
+1980-05-17,clubs,france,As Nancy,SC Bastia,A,1637d0f871dc31d6
+1980-05-16,clubs,germany,KSC Uerdingen 05,1 FC Kaiserslautern,A,f384aa7bd4494e08
+1980-05-16,clubs,germany,Hertha BSC Berlin,Borussia Dortmund,H,ab41d274d5082610
+1980-05-16,clubs,germany,Eintracht Braunschweig,Hamburger SV,A,f897190fd3a17e80
+1980-05-16,clubs,england,Wolverhampton Wanderers,Arsenal FC,H,4db9e3c88c6cd252
+1980-05-12,clubs,england,Wolverhampton Wanderers,Nottingham Forest,H,4db9e3c88c6cd252
+1980-05-11,clubs,turkey,Zonguldak Koemuerspor,Adana Demirspor,H,0c021427038166c2
+1980-05-11,clubs,turkey,Rizespor,Adanaspor,A,53b531a39a4c94bc
+1980-05-11,clubs,turkey,Orduspor,Gaziantepspor,H,1bfd12cf76161720
+1980-05-11,clubs,turkey,Kayserispor,Altay Izmir,A,bfd9e59bc01380b6
+1980-05-11,clubs,turkey,Göztepe,Beşiktaş,A,eb1ebbbc20b41e20
+1980-05-11,clubs,turkey,Gaziantepspor,Orduspor,A,8c2efdad726cc7f7
+1980-05-11,clubs,turkey,Fenerbahçe,Eskisehirspor,A,cdec96e18b6e5aa9
+1980-05-11,clubs,turkey,Eskisehirspor,Fenerbahçe,H,5be531bc6f520119
+1980-05-11,clubs,turkey,Diyarbakirspor,Trabzonspor,A,3829e93988345711
+1980-05-11,clubs,turkey,Beşiktaş,Göztepe,H,300d2235840cd74a
+1980-05-11,clubs,turkey,Altay Izmir,Kayserispor,H,3512008f1ede8764
+1980-05-11,clubs,turkey,Adanaspor,Rizespor,H,68aa0c41e6ebb1bf
+1980-05-11,clubs,turkey,Adana Demirspor,Zonguldak Koemuerspor,A,dac6d1f94565f6c3
+1980-05-11,clubs,spain,Ud Salamanca,Atlético Madrid,A,7bc0317432bf1811
+1980-05-11,clubs,spain,Sporting Gijon,Burgos CF,A,23692ccd7bf0969e
+1980-05-11,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+1980-05-11,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1980-05-11,clubs,spain,Rayo Vallecano,AD Almeria,H,8642602af03ae69f
+1980-05-11,clubs,spain,Malaga CF,Hercules CF,H,910a80f25c09dd58
+1980-05-11,clubs,spain,Las Palmas,Real Madrid,H,4ae54df4a9d797a0
+1980-05-11,clubs,spain,Hercules CF,Malaga CF,A,e0a9b7cf30cddd3e
+1980-05-11,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1980-05-11,clubs,spain,Burgos CF,Sporting Gijon,H,98f62f15cedf4343
+1980-05-11,clubs,spain,Atlético Madrid,Ud Salamanca,H,1ef82b6cf3def52f
+1980-05-11,clubs,spain,Athletic Club,Real Betis,H,3bb43948b1939e13
+1980-05-11,clubs,spain,AD Almeria,Rayo Vallecano,A,6b196dd370f3415e
+1980-05-11,clubs,italy,Udinese,Pescara Calcio,A,4e278bbd0184dafa
+1980-05-11,clubs,italy,US Catanzaro,Napoli,H,9d3566fff64a8d68
+1980-05-11,clubs,italy,US Avellino,Roma,H,b13512f2a848fecf
+1980-05-11,clubs,italy,Torino,Bologna,A,ed9b716a31c6b817
+1980-05-11,clubs,italy,Roma,US Avellino,A,edc01a8c54fac3a1
+1980-05-11,clubs,italy,Pescara Calcio,Udinese,H,cce17fd9023e1c1a
+1980-05-11,clubs,italy,Napoli,US Catanzaro,A,616c5c6f73b211dd
+1980-05-11,clubs,italy,Milan,Lazio,A,7d0c875e42081f3c
+1980-05-11,clubs,italy,Lazio,Milan,H,a3a101a6432a7b04
+1980-05-11,clubs,italy,Cagliari,Ac Perugia Calcio,H,2f332565ffb7a651
+1980-05-11,clubs,italy,Bologna,Torino,H,6f8799f9a814f326
+1980-05-11,clubs,italy,Ascoli Calcio,Inter,A,55fba681b4f8db29
+1980-05-11,clubs,italy,Acf Fiorentina,Juventus FC,A,3fd67f300580973e
+1980-05-10,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+1980-05-10,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+1980-05-10,clubs,germany,TSV 1860 Muenchen,Bayern München,A,2e26dc66c06de224
+1980-05-06,clubs,france,Strasbourg,Angers SCO,H,989ee598a807eef9
+1980-05-06,clubs,france,Stade Laval,Olympique Marseille,H,3832fabdfb670993
+1980-05-06,clubs,france,SC Bastia,Lens,A,884c6001a226ce83
+1980-05-06,clubs,france,Olympique Marseille,Stade Laval,A,45f969945a0ae252
+1980-05-06,clubs,france,Olympique Lyon,Monaco,A,68b0af9d16efc74c
+1980-05-06,clubs,france,Nimes Olympique,Valenciennes FC,H,c100465ffa449fef
+1980-05-06,clubs,france,Nice,Saint-Étienne,A,37fff448d1b95903
+1980-05-06,clubs,france,Monaco,Olympique Lyon,H,24bcdf7b1e67a5a9
+1980-05-06,clubs,france,Lille,PSG,A,974cd1198b072da2
+1980-05-06,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1980-05-06,clubs,france,FC Metz,Brest,A,31dceea6663d8e3c
+1980-05-06,clubs,france,Brest,FC Metz,H,637a68f0a5a87285
+1980-05-06,clubs,france,As Nancy,Girondins Bordeaux,H,1637d0f871dc31d6
+1980-05-06,clubs,england,Middlesbrough FC,Liverpool,H,85d3df3134506c2c
+1980-05-04,clubs,turkey,Zonguldak Koemuerspor,Göztepe,A,0c021427038166c2
+1980-05-04,clubs,turkey,Rizespor,Altay Izmir,H,53b531a39a4c94bc
+1980-05-04,clubs,turkey,Orduspor,Bursaspor,A,1bfd12cf76161720
+1980-05-04,clubs,turkey,Kayserispor,Adanaspor,H,bfd9e59bc01380b6
+1980-05-04,clubs,turkey,Göztepe,Zonguldak Koemuerspor,H,eb1ebbbc20b41e20
+1980-05-04,clubs,turkey,Gaziantepspor,Diyarbakirspor,A,8c2efdad726cc7f7
+1980-05-04,clubs,turkey,Fenerbahçe,Galatasaray,A,cdec96e18b6e5aa9
+1980-05-04,clubs,turkey,Eskisehirspor,Trabzonspor,A,5be531bc6f520119
+1980-05-04,clubs,turkey,Diyarbakirspor,Gaziantepspor,H,3829e93988345711
+1980-05-04,clubs,turkey,Bursaspor,Orduspor,H,7b7562c06b8a1f4a
+1980-05-04,clubs,turkey,Beşiktaş,Adana Demirspor,A,300d2235840cd74a
+1980-05-04,clubs,turkey,Altay Izmir,Rizespor,A,3512008f1ede8764
+1980-05-04,clubs,turkey,Adanaspor,Kayserispor,A,68aa0c41e6ebb1bf
+1980-05-04,clubs,turkey,Adana Demirspor,Beşiktaş,H,dac6d1f94565f6c3
+1980-05-04,clubs,spain,Ud Salamanca,Sevilla,H,7bc0317432bf1811
+1980-05-04,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+1980-05-04,clubs,spain,Sevilla,Ud Salamanca,A,ef97e4a2ea8c284e
+1980-05-04,clubs,spain,Real Zaragoza,Athletic Club,H,3aaf22a01a31d948
+1980-05-04,clubs,spain,Real Betis,Las Palmas,H,e806e84eefcce3ca
+1980-05-04,clubs,spain,Rayo Vallecano,FC Barcelona,A,8642602af03ae69f
+1980-05-04,clubs,spain,Malaga CF,Real Sociedad,A,910a80f25c09dd58
+1980-05-04,clubs,spain,Las Palmas,Real Betis,A,4ae54df4a9d797a0
+1980-05-04,clubs,spain,Hercules CF,Burgos CF,H,e0a9b7cf30cddd3e
+1980-05-04,clubs,spain,Espanyol,Sporting Gijon,A,a5f4b83ebe727ff6
+1980-05-04,clubs,spain,Burgos CF,Hercules CF,A,98f62f15cedf4343
+1980-05-04,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+1980-05-04,clubs,spain,Athletic Club,Real Zaragoza,A,3bb43948b1939e13
+1980-05-04,clubs,spain,AD Almeria,Valencia,H,6b196dd370f3415e
+1980-05-04,clubs,italy,Udinese,US Catanzaro,H,4e278bbd0184dafa
+1980-05-04,clubs,italy,US Catanzaro,Udinese,A,9d3566fff64a8d68
+1980-05-04,clubs,italy,US Avellino,Ac Perugia Calcio,A,b13512f2a848fecf
+1980-05-04,clubs,italy,Torino,Lazio,H,ed9b716a31c6b817
+1980-05-04,clubs,italy,Roma,Cagliari,H,edc01a8c54fac3a1
+1980-05-04,clubs,italy,Pescara Calcio,Milan,A,cce17fd9023e1c1a
+1980-05-04,clubs,italy,Napoli,Bologna,H,616c5c6f73b211dd
+1980-05-04,clubs,italy,Milan,Pescara Calcio,H,7d0c875e42081f3c
+1980-05-04,clubs,italy,Lazio,Torino,A,a3a101a6432a7b04
+1980-05-04,clubs,italy,Cagliari,Roma,A,2f332565ffb7a651
+1980-05-04,clubs,italy,Bologna,Napoli,A,6f8799f9a814f326
+1980-05-04,clubs,italy,Ascoli Calcio,Juventus FC,H,55fba681b4f8db29
+1980-05-04,clubs,italy,Acf Fiorentina,Inter,H,3fd67f300580973e
+1980-05-03,clubs,germany,Werder Bremen,1 FC Kaiserslautern,H,82a910ea542872b8
+1980-05-03,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,H,2e26dc66c06de224
+1980-05-03,clubs,germany,Stuttgart,Hamburger SV,H,b51c28406af491db
+1980-05-03,clubs,germany,Hertha BSC Berlin,TSV 1860 Muenchen,A,ab41d274d5082610
+1980-05-03,clubs,germany,FC Schalke 04,Eintracht Braunschweig,A,b3cb1e35d67cd10e
+1980-05-03,clubs,germany,Eintracht Braunschweig,FC Schalke 04,H,f897190fd3a17e80
+1980-05-03,clubs,germany,1 FC Koeln,Eintracht Frankfurt,H,636145dd661f95ad
+1980-05-03,clubs,england,Wolverhampton Wanderers,Bolton Wanderers,A,4db9e3c88c6cd252
+1980-05-03,clubs,england,West Bromwich Albion,Stoke City,H,bb5f2dde4d524fbe
+1980-05-03,clubs,england,Stoke City,West Bromwich Albion,A,492af861904836ee
+1980-05-03,clubs,england,Norwich City,Derby County,H,a1caf3f1280705de
+1980-05-03,clubs,england,Middlesbrough FC,Southampton,A,85d3df3134506c2c
+1980-05-03,clubs,england,Derby County,Norwich City,A,7d9bae45012f92c8
+1980-05-03,clubs,england,Crystal Palace,Nottingham Forest,A,a199ecbe76e72e92
+1980-05-03,clubs,england,Bristol City,Tottenham Hotspur,A,6c9f04df6bc41fdf
+1980-05-03,clubs,england,Brighton & Hove Albion,Everton,H,778127b39d8c84ef
+1980-05-03,clubs,england,Bolton Wanderers,Wolverhampton Wanderers,H,cb1c90722e604be3
+1980-05-02,clubs,germany,MSV Duisburg,KSC Uerdingen 05,A,f27b2943fd2e8983
+1980-05-02,clubs,germany,KSC Uerdingen 05,MSV Duisburg,H,f384aa7bd4494e08
+1980-05-02,clubs,germany,Fortuna Duesseldorf,Borussia M'gladbach,H,1194a6ceca28683d
+1980-05-02,clubs,germany,Bochum,Bayer Leverkusen,H,f586ffaae049a797
+1980-05-02,clubs,germany,Bayer Leverkusen,Bochum,A,570bcf3e433ddfaa
+1980-05-02,clubs,france,Strasbourg,Valenciennes FC,A,989ee598a807eef9
+1980-05-02,clubs,france,Stade Laval,Olympique Lyon,A,3832fabdfb670993
+1980-05-02,clubs,france,SC Bastia,PSG,H,884c6001a226ce83
+1980-05-02,clubs,france,Olympique Marseille,FC Sochaux,H,45f969945a0ae252
+1980-05-02,clubs,france,Olympique Lyon,Stade Laval,H,68b0af9d16efc74c
+1980-05-02,clubs,france,Nimes Olympique,Saint-Étienne,H,c100465ffa449fef
+1980-05-02,clubs,france,Nice,As Nancy,H,37fff448d1b95903
+1980-05-02,clubs,france,Monaco,FC Metz,A,24bcdf7b1e67a5a9
+1980-05-02,clubs,france,Lille,Brest,H,974cd1198b072da2
+1980-05-02,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+1980-05-02,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+1980-05-02,clubs,france,Brest,Lille,A,637a68f0a5a87285
+1980-05-02,clubs,france,As Nancy,Nice,A,1637d0f871dc31d6
+1980-04-30,clubs,england,Norwich City,Nottingham Forest,A,a1caf3f1280705de
+1980-04-29,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1980-04-29,clubs,england,Bristol City,Southampton,A,6c9f04df6bc41fdf
+1980-04-28,clubs,england,West Bromwich Albion,Everton,A,bb5f2dde4d524fbe
+1980-04-27,clubs,turkey,Zonguldak Koemuerspor,Diyarbakirspor,A,0c021427038166c2
+1980-04-27,clubs,turkey,Rizespor,Orduspor,H,53b531a39a4c94bc
+1980-04-27,clubs,turkey,Orduspor,Rizespor,A,1bfd12cf76161720
+1980-04-27,clubs,turkey,Göztepe,Gaziantepspor,A,eb1ebbbc20b41e20
+1980-04-27,clubs,turkey,Gaziantepspor,Göztepe,H,8c2efdad726cc7f7
+1980-04-27,clubs,turkey,Eskisehirspor,Adana Demirspor,H,5be531bc6f520119
+1980-04-27,clubs,turkey,Diyarbakirspor,Zonguldak Koemuerspor,H,3829e93988345711
+1980-04-27,clubs,turkey,Bursaspor,Altay Izmir,A,7b7562c06b8a1f4a
+1980-04-27,clubs,turkey,Beşiktaş,Trabzonspor,H,300d2235840cd74a
+1980-04-27,clubs,turkey,Altay Izmir,Bursaspor,H,3512008f1ede8764
+1980-04-27,clubs,turkey,Adanaspor,Galatasaray,H,68aa0c41e6ebb1bf
+1980-04-27,clubs,turkey,Adana Demirspor,Eskisehirspor,A,dac6d1f94565f6c3
+1980-04-27,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+1980-04-27,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+1980-04-27,clubs,spain,Rayo Vallecano,Espanyol,A,8642602af03ae69f
+1980-04-27,clubs,spain,Espanyol,Rayo Vallecano,H,a5f4b83ebe727ff6
+1980-04-27,clubs,spain,Burgos CF,Real Sociedad,H,98f62f15cedf4343
+1980-04-27,clubs,spain,Atlético Madrid,Real Betis,H,1ef82b6cf3def52f
+1980-04-27,clubs,spain,Athletic Club,AD Almeria,H,3bb43948b1939e13
+1980-04-27,clubs,spain,AD Almeria,Athletic Club,A,6b196dd370f3415e
+1980-04-27,clubs,italy,Udinese,Bologna,A,4e278bbd0184dafa
+1980-04-27,clubs,italy,US Catanzaro,Milan,H,9d3566fff64a8d68
+1980-04-27,clubs,italy,US Avellino,Acf Fiorentina,H,b13512f2a848fecf
+1980-04-27,clubs,italy,Torino,Pescara Calcio,A,ed9b716a31c6b817
+1980-04-27,clubs,italy,Roma,Inter,A,edc01a8c54fac3a1
+1980-04-27,clubs,italy,Pescara Calcio,Torino,H,cce17fd9023e1c1a
+1980-04-27,clubs,italy,Napoli,Lazio,A,616c5c6f73b211dd
+1980-04-27,clubs,italy,Milan,US Catanzaro,A,7d0c875e42081f3c
+1980-04-27,clubs,italy,Lazio,Napoli,H,a3a101a6432a7b04
+1980-04-27,clubs,italy,Cagliari,Ascoli Calcio,H,2f332565ffb7a651
+1980-04-27,clubs,italy,Bologna,Udinese,H,6f8799f9a814f326
+1980-04-27,clubs,italy,Ascoli Calcio,Cagliari,A,55fba681b4f8db29
+1980-04-27,clubs,italy,Acf Fiorentina,US Avellino,A,3fd67f300580973e
+1980-04-26,clubs,turkey,Kayserispor,Fenerbahçe,A,bfd9e59bc01380b6
+1980-04-26,clubs,turkey,Fenerbahçe,Kayserispor,H,cdec96e18b6e5aa9
+1980-04-26,clubs,spain,Sporting Gijon,Hercules CF,H,23692ccd7bf0969e
+1980-04-26,clubs,spain,Real Zaragoza,Las Palmas,A,3aaf22a01a31d948
+1980-04-26,clubs,spain,Las Palmas,Real Zaragoza,H,4ae54df4a9d797a0
+1980-04-26,clubs,spain,Hercules CF,Sporting Gijon,A,e0a9b7cf30cddd3e
+1980-04-26,clubs,germany,Stuttgart,FC Schalke 04,A,b51c28406af491db
+1980-04-26,clubs,germany,KSC Uerdingen 05,Hertha BSC Berlin,A,f384aa7bd4494e08
+1980-04-26,clubs,germany,Hertha BSC Berlin,KSC Uerdingen 05,H,ab41d274d5082610
+1980-04-26,clubs,germany,Fortuna Duesseldorf,Hamburger SV,A,1194a6ceca28683d
+1980-04-26,clubs,germany,FC Schalke 04,Stuttgart,H,b3cb1e35d67cd10e
+1980-04-26,clubs,germany,Eintracht Braunschweig,Bayer Leverkusen,A,f897190fd3a17e80
+1980-04-26,clubs,germany,Bochum,Eintracht Frankfurt,A,f586ffaae049a797
+1980-04-26,clubs,germany,Bayer Leverkusen,Eintracht Braunschweig,H,570bcf3e433ddfaa
+1980-04-26,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,A,636145dd661f95ad
+1980-04-26,clubs,france,Olympique Lyon,Nantes,A,68b0af9d16efc74c
+1980-04-26,clubs,france,Lille,FC Sochaux,A,974cd1198b072da2
+1980-04-26,clubs,france,FC Sochaux,Lille,H,96a24f08840ded0b
+1980-04-26,clubs,england,Wolverhampton Wanderers,Leeds United,H,4db9e3c88c6cd252
+1980-04-26,clubs,england,West Bromwich Albion,Arsenal FC,A,bb5f2dde4d524fbe
+1980-04-26,clubs,england,Stoke City,Brighton & Hove Albion,H,492af861904836ee
+1980-04-26,clubs,england,Norwich City,Bristol City,A,a1caf3f1280705de
+1980-04-26,clubs,england,Middlesbrough FC,Nottingham Forest,H,85d3df3134506c2c
+1980-04-26,clubs,england,Derby County,Manchester City,H,7d9bae45012f92c8
+1980-04-26,clubs,england,Crystal Palace,Liverpool,H,a199ecbe76e72e92
+1980-04-26,clubs,england,Bristol City,Norwich City,H,6c9f04df6bc41fdf
+1980-04-26,clubs,england,Brighton & Hove Albion,Stoke City,A,778127b39d8c84ef
+1980-04-26,clubs,england,Bolton Wanderers,Ipswich Town,A,cb1c90722e604be3
+1980-04-25,clubs,germany,Werder Bremen,MSV Duisburg,A,82a910ea542872b8
+1980-04-25,clubs,germany,MSV Duisburg,Werder Bremen,H,f27b2943fd2e8983
+1980-04-25,clubs,france,Strasbourg,Nimes Olympique,H,989ee598a807eef9
+1980-04-25,clubs,france,Stade Laval,FC Metz,H,3832fabdfb670993
+1980-04-25,clubs,france,SC Bastia,Brest,A,884c6001a226ce83
+1980-04-25,clubs,france,Olympique Marseille,Monaco,A,45f969945a0ae252
+1980-04-25,clubs,france,Nimes Olympique,Strasbourg,A,c100465ffa449fef
+1980-04-25,clubs,france,Nice,Lens,A,37fff448d1b95903
+1980-04-25,clubs,france,Monaco,Olympique Marseille,H,24bcdf7b1e67a5a9
+1980-04-25,clubs,france,FC Metz,Stade Laval,A,31dceea6663d8e3c
+1980-04-25,clubs,france,Brest,SC Bastia,H,637a68f0a5a87285
+1980-04-25,clubs,france,As Nancy,Angers SCO,H,1637d0f871dc31d6
+1980-04-23,clubs,england,Wolverhampton Wanderers,Tottenham Hotspur,A,4db9e3c88c6cd252
+1980-04-23,clubs,england,Stoke City,Liverpool,H,492af861904836ee
+1980-04-22,clubs,england,Middlesbrough FC,Bristol City,A,85d3df3134506c2c
+1980-04-22,clubs,england,Bristol City,Middlesbrough FC,H,6c9f04df6bc41fdf
+1980-04-22,clubs,UEFA EL,Stuttgart,Borussia M'gladbach,A,b51c28406af491db
+1980-04-20,clubs,turkey,Gaziantepspor,Adana Demirspor,A,8c2efdad726cc7f7
+1980-04-20,clubs,turkey,Adana Demirspor,Gaziantepspor,H,dac6d1f94565f6c3
+1980-04-20,clubs,spain,Ud Salamanca,Burgos CF,H,7bc0317432bf1811
+1980-04-20,clubs,spain,Sporting Gijon,Real Sociedad,A,23692ccd7bf0969e
+1980-04-20,clubs,spain,Sevilla,Real Betis,A,ef97e4a2ea8c284e
+1980-04-20,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+1980-04-20,clubs,spain,Real Betis,Sevilla,H,e806e84eefcce3ca
+1980-04-20,clubs,spain,Rayo Vallecano,Valencia,H,8642602af03ae69f
+1980-04-20,clubs,spain,Las Palmas,AD Almeria,A,4ae54df4a9d797a0
+1980-04-20,clubs,spain,Hercules CF,Espanyol,H,e0a9b7cf30cddd3e
+1980-04-20,clubs,spain,Espanyol,Hercules CF,A,a5f4b83ebe727ff6
+1980-04-20,clubs,spain,Burgos CF,Ud Salamanca,A,98f62f15cedf4343
+1980-04-20,clubs,spain,Atlético Madrid,Real Zaragoza,A,1ef82b6cf3def52f
+1980-04-20,clubs,spain,Athletic Club,FC Barcelona,A,3bb43948b1939e13
+1980-04-20,clubs,spain,AD Almeria,Las Palmas,H,6b196dd370f3415e
+1980-04-19,clubs,turkey,Adanaspor,Trabzonspor,H,68aa0c41e6ebb1bf
+1980-04-19,clubs,spain,Malaga CF,Real Madrid,A,910a80f25c09dd58
+1980-04-19,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,H,2e26dc66c06de224
+1980-04-19,clubs,germany,Stuttgart,Bayer Leverkusen,H,b51c28406af491db
+1980-04-19,clubs,germany,MSV Duisburg,1 FC Koeln,A,f27b2943fd2e8983
+1980-04-19,clubs,germany,KSC Uerdingen 05,Bayern München,H,f384aa7bd4494e08
+1980-04-19,clubs,germany,Fortuna Duesseldorf,FC Schalke 04,H,1194a6ceca28683d
+1980-04-19,clubs,germany,FC Schalke 04,Fortuna Duesseldorf,A,b3cb1e35d67cd10e
+1980-04-19,clubs,germany,Bayer Leverkusen,Stuttgart,A,570bcf3e433ddfaa
+1980-04-19,clubs,germany,1 FC Koeln,MSV Duisburg,H,636145dd661f95ad
+1980-04-19,clubs,england,Wolverhampton Wanderers,West Bromwich Albion,A,4db9e3c88c6cd252
+1980-04-19,clubs,england,West Bromwich Albion,Wolverhampton Wanderers,H,bb5f2dde4d524fbe
+1980-04-19,clubs,england,Stoke City,Bolton Wanderers,A,492af861904836ee
+1980-04-19,clubs,england,Norwich City,Manchester United,H,a1caf3f1280705de
+1980-04-19,clubs,england,Middlesbrough FC,Brighton & Hove Albion,A,85d3df3134506c2c
+1980-04-19,clubs,england,Derby County,Nottingham Forest,A,7d9bae45012f92c8
+1980-04-19,clubs,england,Crystal Palace,Coventry City,A,a199ecbe76e72e92
+1980-04-19,clubs,england,Bristol City,Manchester City,A,6c9f04df6bc41fdf
+1980-04-19,clubs,england,Brighton & Hove Albion,Middlesbrough FC,H,778127b39d8c84ef
+1980-04-19,clubs,england,Bolton Wanderers,Stoke City,H,cb1c90722e604be3
+1980-04-18,clubs,germany,Werder Bremen,Hertha BSC Berlin,H,82a910ea542872b8
+1980-04-18,clubs,germany,Hertha BSC Berlin,Werder Bremen,A,ab41d274d5082610
+1980-04-18,clubs,germany,Eintracht Braunschweig,Bochum,A,f897190fd3a17e80
+1980-04-18,clubs,germany,Bochum,Eintracht Braunschweig,H,f586ffaae049a797
+1980-04-18,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+1980-04-18,clubs,france,Stade Laval,Lille,A,3832fabdfb670993
+1980-04-18,clubs,france,SC Bastia,Monaco,H,884c6001a226ce83
+1980-04-18,clubs,france,Olympique Marseille,Olympique Lyon,A,45f969945a0ae252
+1980-04-18,clubs,france,Olympique Lyon,Olympique Marseille,H,68b0af9d16efc74c
+1980-04-18,clubs,france,Nimes Olympique,Lens,H,c100465ffa449fef
+1980-04-18,clubs,france,Nice,Nantes,H,37fff448d1b95903
+1980-04-18,clubs,france,Monaco,SC Bastia,A,24bcdf7b1e67a5a9
+1980-04-18,clubs,france,Lille,Stade Laval,H,974cd1198b072da2
+1980-04-18,clubs,france,FC Sochaux,FC Metz,A,96a24f08840ded0b
+1980-04-18,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+1980-04-18,clubs,france,Brest,Girondins Bordeaux,A,637a68f0a5a87285
+1980-04-18,clubs,france,As Nancy,Valenciennes FC,A,1637d0f871dc31d6
+1980-04-15,clubs,england,Bolton Wanderers,Coventry City,H,cb1c90722e604be3
+1980-04-13,clubs,turkey,Zonguldak Koemuerspor,Fenerbahçe,H,0c021427038166c2
+1980-04-13,clubs,turkey,Rizespor,Bursaspor,A,53b531a39a4c94bc
+1980-04-13,clubs,turkey,Orduspor,Altay Izmir,H,1bfd12cf76161720
+1980-04-13,clubs,turkey,Kayserispor,Galatasaray,A,bfd9e59bc01380b6
+1980-04-13,clubs,turkey,Göztepe,Diyarbakirspor,H,eb1ebbbc20b41e20
+1980-04-13,clubs,turkey,Gaziantepspor,Adanaspor,H,8c2efdad726cc7f7
+1980-04-13,clubs,turkey,Fenerbahçe,Zonguldak Koemuerspor,A,cdec96e18b6e5aa9
+1980-04-13,clubs,turkey,Diyarbakirspor,Göztepe,A,3829e93988345711
+1980-04-13,clubs,turkey,Bursaspor,Rizespor,H,7b7562c06b8a1f4a
+1980-04-13,clubs,turkey,Altay Izmir,Orduspor,A,3512008f1ede8764
+1980-04-13,clubs,turkey,Adanaspor,Gaziantepspor,A,68aa0c41e6ebb1bf
+1980-04-13,clubs,turkey,Adana Demirspor,Trabzonspor,H,dac6d1f94565f6c3
+1980-04-13,clubs,spain,Ud Salamanca,Sporting Gijon,A,7bc0317432bf1811
+1980-04-13,clubs,spain,Sporting Gijon,Ud Salamanca,H,23692ccd7bf0969e
+1980-04-13,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+1980-04-13,clubs,spain,Real Zaragoza,Sevilla,A,3aaf22a01a31d948
+1980-04-13,clubs,spain,Real Betis,Malaga CF,A,e806e84eefcce3ca
+1980-04-13,clubs,spain,Rayo Vallecano,Athletic Club,A,8642602af03ae69f
+1980-04-13,clubs,spain,Malaga CF,Real Betis,H,910a80f25c09dd58
+1980-04-13,clubs,spain,Hercules CF,Real Sociedad,H,e0a9b7cf30cddd3e
+1980-04-13,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+1980-04-13,clubs,spain,Burgos CF,Real Madrid,H,98f62f15cedf4343
+1980-04-13,clubs,spain,Atlético Madrid,AD Almeria,H,1ef82b6cf3def52f
+1980-04-13,clubs,spain,Athletic Club,Rayo Vallecano,H,3bb43948b1939e13
+1980-04-13,clubs,spain,AD Almeria,Atlético Madrid,A,6b196dd370f3415e
+1980-04-13,clubs,italy,Udinese,Lazio,H,4e278bbd0184dafa
+1980-04-13,clubs,italy,US Catanzaro,Pescara Calcio,A,9d3566fff64a8d68
+1980-04-13,clubs,italy,US Avellino,Ascoli Calcio,H,b13512f2a848fecf
+1980-04-13,clubs,italy,Torino,Napoli,H,ed9b716a31c6b817
+1980-04-13,clubs,italy,Roma,Juventus FC,H,edc01a8c54fac3a1
+1980-04-13,clubs,italy,Pescara Calcio,US Catanzaro,H,cce17fd9023e1c1a
+1980-04-13,clubs,italy,Napoli,Torino,A,616c5c6f73b211dd
+1980-04-13,clubs,italy,Milan,Bologna,H,7d0c875e42081f3c
+1980-04-13,clubs,italy,Lazio,Udinese,A,a3a101a6432a7b04
+1980-04-13,clubs,italy,Cagliari,Acf Fiorentina,A,2f332565ffb7a651
+1980-04-13,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+1980-04-13,clubs,italy,Ascoli Calcio,US Avellino,A,55fba681b4f8db29
+1980-04-13,clubs,italy,Acf Fiorentina,Cagliari,H,3fd67f300580973e
+1980-04-12,clubs,turkey,Eskisehirspor,Beşiktaş,A,5be531bc6f520119
+1980-04-12,clubs,turkey,Beşiktaş,Eskisehirspor,H,300d2235840cd74a
+1980-04-12,clubs,spain,Las Palmas,FC Barcelona,H,4ae54df4a9d797a0
+1980-04-12,clubs,germany,Werder Bremen,Bayern München,A,82a910ea542872b8
+1980-04-12,clubs,germany,TSV 1860 Muenchen,Hamburger SV,A,2e26dc66c06de224
+1980-04-12,clubs,germany,Stuttgart,Eintracht Braunschweig,A,b51c28406af491db
+1980-04-12,clubs,germany,MSV Duisburg,Eintracht Frankfurt,H,f27b2943fd2e8983
+1980-04-12,clubs,germany,KSC Uerdingen 05,Borussia M'gladbach,A,f384aa7bd4494e08
+1980-04-12,clubs,germany,Hertha BSC Berlin,1 FC Koeln,H,ab41d274d5082610
+1980-04-12,clubs,germany,FC Schalke 04,Borussia Dortmund,H,b3cb1e35d67cd10e
+1980-04-12,clubs,germany,Eintracht Braunschweig,Stuttgart,H,f897190fd3a17e80
+1980-04-12,clubs,germany,1 FC Koeln,Hertha BSC Berlin,A,636145dd661f95ad
+1980-04-12,clubs,england,Wolverhampton Wanderers,Manchester City,H,4db9e3c88c6cd252
+1980-04-12,clubs,england,Stoke City,Southampton,H,492af861904836ee
+1980-04-12,clubs,england,Derby County,Brighton & Hove Albion,H,7d9bae45012f92c8
+1980-04-12,clubs,england,Crystal Palace,Leeds United,H,a199ecbe76e72e92
+1980-04-12,clubs,england,Bristol City,Bolton Wanderers,H,6c9f04df6bc41fdf
+1980-04-12,clubs,england,Brighton & Hove Albion,Derby County,A,778127b39d8c84ef
+1980-04-12,clubs,england,Bolton Wanderers,Bristol City,A,cb1c90722e604be3
+1980-04-11,clubs,germany,Fortuna Duesseldorf,Bayer Leverkusen,A,1194a6ceca28683d
+1980-04-11,clubs,germany,Bochum,1 FC Kaiserslautern,A,f586ffaae049a797
+1980-04-11,clubs,germany,Bayer Leverkusen,Fortuna Duesseldorf,H,570bcf3e433ddfaa
+1980-04-09,clubs,UEFA EL,Stuttgart,Borussia M'gladbach,H,b51c28406af491db
+1980-04-08,clubs,france,Strasbourg,Saint-Étienne,A,989ee598a807eef9
+1980-04-08,clubs,france,Stade Laval,SC Bastia,H,3832fabdfb670993
+1980-04-08,clubs,france,SC Bastia,Stade Laval,A,884c6001a226ce83
+1980-04-08,clubs,france,Olympique Marseille,Lille,H,45f969945a0ae252
+1980-04-08,clubs,france,Olympique Lyon,FC Sochaux,A,68b0af9d16efc74c
+1980-04-08,clubs,france,Nimes Olympique,As Nancy,A,c100465ffa449fef
+1980-04-08,clubs,france,Nice,Brest,A,37fff448d1b95903
+1980-04-08,clubs,france,Monaco,Girondins Bordeaux,H,24bcdf7b1e67a5a9
+1980-04-08,clubs,france,Lille,Olympique Marseille,A,974cd1198b072da2
+1980-04-08,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+1980-04-08,clubs,france,Brest,Nice,H,637a68f0a5a87285
+1980-04-08,clubs,france,As Nancy,Nimes Olympique,H,1637d0f871dc31d6
+1980-04-08,clubs,england,Wolverhampton Wanderers,Brighton & Hove Albion,A,4db9e3c88c6cd252
+1980-04-08,clubs,england,Stoke City,Leeds United,A,492af861904836ee
+1980-04-08,clubs,england,Middlesbrough FC,Bolton Wanderers,A,85d3df3134506c2c
+1980-04-08,clubs,england,Derby County,Liverpool,A,7d9bae45012f92c8
+1980-04-08,clubs,england,Brighton & Hove Albion,Wolverhampton Wanderers,H,778127b39d8c84ef
+1980-04-08,clubs,england,Bolton Wanderers,Middlesbrough FC,H,cb1c90722e604be3
+1980-04-07,clubs,england,Wolverhampton Wanderers,Southampton,A,4db9e3c88c6cd252
+1980-04-07,clubs,england,West Bromwich Albion,Ipswich Town,H,bb5f2dde4d524fbe
+1980-04-07,clubs,england,Norwich City,Crystal Palace,H,a1caf3f1280705de
+1980-04-07,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1980-04-07,clubs,england,Crystal Palace,Norwich City,A,a199ecbe76e72e92
+1980-04-07,clubs,england,Bristol City,Brighton & Hove Albion,A,6c9f04df6bc41fdf
+1980-04-07,clubs,england,Brighton & Hove Albion,Bristol City,H,778127b39d8c84ef
+1980-04-07,clubs,england,Bolton Wanderers,Manchester United,H,cb1c90722e604be3
+1980-04-06,clubs,turkey,Zonguldak Koemuerspor,Rizespor,H,0c021427038166c2
+1980-04-06,clubs,turkey,Rizespor,Zonguldak Koemuerspor,A,53b531a39a4c94bc
+1980-04-06,clubs,turkey,Orduspor,Fenerbahçe,A,1bfd12cf76161720
+1980-04-06,clubs,turkey,Kayserispor,Beşiktaş,H,bfd9e59bc01380b6
+1980-04-06,clubs,turkey,Göztepe,Trabzonspor,A,eb1ebbbc20b41e20
+1980-04-06,clubs,turkey,Fenerbahçe,Orduspor,H,cdec96e18b6e5aa9
+1980-04-06,clubs,turkey,Eskisehirspor,Adanaspor,H,5be531bc6f520119
+1980-04-06,clubs,turkey,Diyarbakirspor,Bursaspor,H,3829e93988345711
+1980-04-06,clubs,turkey,Bursaspor,Diyarbakirspor,A,7b7562c06b8a1f4a
+1980-04-06,clubs,turkey,Beşiktaş,Kayserispor,A,300d2235840cd74a
+1980-04-06,clubs,turkey,Altay Izmir,Galatasaray,H,3512008f1ede8764
+1980-04-06,clubs,turkey,Adanaspor,Eskisehirspor,A,68aa0c41e6ebb1bf
+1980-04-06,clubs,spain,Ud Salamanca,Hercules CF,H,7bc0317432bf1811
+1980-04-06,clubs,spain,Sevilla,AD Almeria,A,ef97e4a2ea8c284e
+1980-04-06,clubs,spain,Real Zaragoza,Malaga CF,H,3aaf22a01a31d948
+1980-04-06,clubs,spain,Real Betis,Burgos CF,H,e806e84eefcce3ca
+1980-04-06,clubs,spain,Rayo Vallecano,Las Palmas,H,8642602af03ae69f
+1980-04-06,clubs,spain,Malaga CF,Real Zaragoza,A,910a80f25c09dd58
+1980-04-06,clubs,spain,Las Palmas,Rayo Vallecano,A,4ae54df4a9d797a0
+1980-04-06,clubs,spain,Hercules CF,Ud Salamanca,A,e0a9b7cf30cddd3e
+1980-04-06,clubs,spain,Espanyol,Real Sociedad,A,a5f4b83ebe727ff6
+1980-04-06,clubs,spain,Burgos CF,Real Betis,A,98f62f15cedf4343
+1980-04-06,clubs,spain,Atlético Madrid,FC Barcelona,A,1ef82b6cf3def52f
+1980-04-06,clubs,spain,AD Almeria,Sevilla,H,6b196dd370f3415e
+1980-04-05,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+1980-04-05,clubs,spain,Athletic Club,Valencia,A,3bb43948b1939e13
+1980-04-05,clubs,italy,Udinese,Milan,H,4e278bbd0184dafa
+1980-04-05,clubs,italy,US Catanzaro,Torino,H,9d3566fff64a8d68
+1980-04-05,clubs,italy,US Avellino,Juventus FC,A,b13512f2a848fecf
+1980-04-05,clubs,italy,Torino,US Catanzaro,A,ed9b716a31c6b817
+1980-04-05,clubs,italy,Roma,Acf Fiorentina,A,edc01a8c54fac3a1
+1980-04-05,clubs,italy,Pescara Calcio,Napoli,A,cce17fd9023e1c1a
+1980-04-05,clubs,italy,Napoli,Pescara Calcio,H,616c5c6f73b211dd
+1980-04-05,clubs,italy,Milan,Udinese,A,7d0c875e42081f3c
+1980-04-05,clubs,italy,Lazio,Bologna,H,a3a101a6432a7b04
+1980-04-05,clubs,italy,Cagliari,Inter,A,2f332565ffb7a651
+1980-04-05,clubs,italy,Bologna,Lazio,A,6f8799f9a814f326
+1980-04-05,clubs,italy,Ascoli Calcio,Ac Perugia Calcio,H,55fba681b4f8db29
+1980-04-05,clubs,italy,Acf Fiorentina,Roma,H,3fd67f300580973e
+1980-04-05,clubs,germany,Hertha BSC Berlin,Hamburger SV,H,ab41d274d5082610
+1980-04-05,clubs,england,Wolverhampton Wanderers,Tottenham Hotspur,H,4db9e3c88c6cd252
+1980-04-05,clubs,england,West Bromwich Albion,Bristol City,A,bb5f2dde4d524fbe
+1980-04-05,clubs,england,Stoke City,Manchester City,H,492af861904836ee
+1980-04-05,clubs,england,Norwich City,Ipswich Town,A,a1caf3f1280705de
+1980-04-05,clubs,england,Middlesbrough FC,Coventry City,H,85d3df3134506c2c
+1980-04-05,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1980-04-05,clubs,england,Crystal Palace,Brighton & Hove Albion,H,a199ecbe76e72e92
+1980-04-05,clubs,england,Bristol City,West Bromwich Albion,H,6c9f04df6bc41fdf
+1980-04-05,clubs,england,Brighton & Hove Albion,Crystal Palace,A,778127b39d8c84ef
+1980-04-05,clubs,england,Bolton Wanderers,Everton,A,cb1c90722e604be3
+1980-04-03,clubs,france,Strasbourg,As Nancy,H,989ee598a807eef9
+1980-04-03,clubs,france,As Nancy,Strasbourg,A,1637d0f871dc31d6
+1980-04-02,clubs,france,Stade Laval,Girondins Bordeaux,A,3832fabdfb670993
+1980-04-02,clubs,france,SC Bastia,Nantes,H,884c6001a226ce83
+1980-04-02,clubs,france,Olympique Marseille,FC Metz,A,45f969945a0ae252
+1980-04-02,clubs,france,Olympique Lyon,Lille,A,68b0af9d16efc74c
+1980-04-02,clubs,france,Nimes Olympique,Brest,H,c100465ffa449fef
+1980-04-02,clubs,france,Nice,FC Sochaux,H,37fff448d1b95903
+1980-04-02,clubs,france,Monaco,Saint-Étienne,A,24bcdf7b1e67a5a9
+1980-04-02,clubs,france,Lille,Olympique Lyon,H,974cd1198b072da2
+1980-04-02,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+1980-04-02,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+1980-04-02,clubs,france,Brest,Nimes Olympique,A,637a68f0a5a87285
+1980-04-02,clubs,england,Norwich City,Arsenal FC,H,a1caf3f1280705de
+1980-04-02,clubs,england,Middlesbrough FC,Leeds United,A,85d3df3134506c2c
+1980-04-01,clubs,england,West Bromwich Albion,Crystal Palace,H,bb5f2dde4d524fbe
+1980-04-01,clubs,england,Stoke City,Liverpool,A,492af861904836ee
+1980-04-01,clubs,england,Crystal Palace,West Bromwich Albion,A,a199ecbe76e72e92
+1980-03-30,clubs,turkey,Zonguldak Koemuerspor,Altay Izmir,A,0c021427038166c2
+1980-03-30,clubs,turkey,Rizespor,Göztepe,H,53b531a39a4c94bc
+1980-03-30,clubs,turkey,Orduspor,Kayserispor,H,1bfd12cf76161720
+1980-03-30,clubs,turkey,Kayserispor,Orduspor,A,bfd9e59bc01380b6
+1980-03-30,clubs,turkey,Göztepe,Rizespor,A,eb1ebbbc20b41e20
+1980-03-30,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+1980-03-30,clubs,turkey,Fenerbahçe,Beşiktaş,A,cdec96e18b6e5aa9
+1980-03-30,clubs,turkey,Diyarbakirspor,Adana Demirspor,H,3829e93988345711
+1980-03-30,clubs,turkey,Bursaspor,Gaziantepspor,H,7b7562c06b8a1f4a
+1980-03-30,clubs,turkey,Beşiktaş,Fenerbahçe,H,300d2235840cd74a
+1980-03-30,clubs,turkey,Altay Izmir,Zonguldak Koemuerspor,H,3512008f1ede8764
+1980-03-30,clubs,turkey,Adana Demirspor,Diyarbakirspor,A,dac6d1f94565f6c3
+1980-03-30,clubs,spain,Ud Salamanca,Real Sociedad,A,7bc0317432bf1811
+1980-03-30,clubs,spain,Sevilla,FC Barcelona,H,ef97e4a2ea8c284e
+1980-03-30,clubs,spain,Real Zaragoza,Burgos CF,A,3aaf22a01a31d948
+1980-03-30,clubs,spain,Rayo Vallecano,Atlético Madrid,A,8642602af03ae69f
+1980-03-30,clubs,spain,Malaga CF,AD Almeria,H,910a80f25c09dd58
+1980-03-30,clubs,spain,Hercules CF,Real Madrid,H,e0a9b7cf30cddd3e
+1980-03-30,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+1980-03-30,clubs,spain,Burgos CF,Real Zaragoza,H,98f62f15cedf4343
+1980-03-30,clubs,spain,Atlético Madrid,Rayo Vallecano,H,1ef82b6cf3def52f
+1980-03-30,clubs,spain,Athletic Club,Espanyol,A,3bb43948b1939e13
+1980-03-30,clubs,spain,AD Almeria,Malaga CF,A,6b196dd370f3415e
+1980-03-30,clubs,italy,Udinese,Torino,A,4e278bbd0184dafa
+1980-03-30,clubs,italy,US Catanzaro,Lazio,A,9d3566fff64a8d68
+1980-03-30,clubs,italy,US Avellino,Inter,A,b13512f2a848fecf
+1980-03-30,clubs,italy,Torino,Udinese,H,ed9b716a31c6b817
+1980-03-30,clubs,italy,Roma,Ascoli Calcio,A,edc01a8c54fac3a1
+1980-03-30,clubs,italy,Pescara Calcio,Bologna,A,cce17fd9023e1c1a
+1980-03-30,clubs,italy,Napoli,Milan,H,616c5c6f73b211dd
+1980-03-30,clubs,italy,Milan,Napoli,A,7d0c875e42081f3c
+1980-03-30,clubs,italy,Lazio,US Catanzaro,H,a3a101a6432a7b04
+1980-03-30,clubs,italy,Cagliari,Juventus FC,H,2f332565ffb7a651
+1980-03-30,clubs,italy,Bologna,Pescara Calcio,H,6f8799f9a814f326
+1980-03-30,clubs,italy,Ascoli Calcio,Roma,H,55fba681b4f8db29
+1980-03-30,clubs,italy,Acf Fiorentina,Ac Perugia Calcio,A,3fd67f300580973e
+1980-03-29,clubs,turkey,Eskisehirspor,Galatasaray,A,5be531bc6f520119
+1980-03-29,clubs,spain,Sporting Gijon,Real Betis,H,23692ccd7bf0969e
+1980-03-29,clubs,spain,Real Betis,Sporting Gijon,A,e806e84eefcce3ca
+1980-03-29,clubs,spain,Las Palmas,Valencia,H,4ae54df4a9d797a0
+1980-03-29,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,H,2e26dc66c06de224
+1980-03-29,clubs,germany,Stuttgart,Bochum,A,b51c28406af491db
+1980-03-29,clubs,germany,KSC Uerdingen 05,Hamburger SV,H,f384aa7bd4494e08
+1980-03-29,clubs,germany,Hertha BSC Berlin,Eintracht Frankfurt,A,ab41d274d5082610
+1980-03-29,clubs,germany,Fortuna Duesseldorf,Eintracht Braunschweig,H,1194a6ceca28683d
+1980-03-29,clubs,germany,FC Schalke 04,TSV 1860 Muenchen,A,b3cb1e35d67cd10e
+1980-03-29,clubs,germany,Eintracht Braunschweig,Fortuna Duesseldorf,A,f897190fd3a17e80
+1980-03-29,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+1980-03-29,clubs,germany,1 FC Koeln,Bayern München,H,636145dd661f95ad
+1980-03-29,clubs,france,Strasbourg,Lens,A,989ee598a807eef9
+1980-03-29,clubs,france,Stade Laval,Nice,H,3832fabdfb670993
+1980-03-29,clubs,france,SC Bastia,Olympique Marseille,A,884c6001a226ce83
+1980-03-29,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+1980-03-29,clubs,france,Olympique Lyon,FC Metz,H,68b0af9d16efc74c
+1980-03-29,clubs,france,Nimes Olympique,PSG,A,c100465ffa449fef
+1980-03-29,clubs,france,Nice,Stade Laval,A,37fff448d1b95903
+1980-03-29,clubs,france,Monaco,Angers SCO,H,24bcdf7b1e67a5a9
+1980-03-29,clubs,france,Lille,Nantes,A,974cd1198b072da2
+1980-03-29,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+1980-03-29,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1980-03-29,clubs,france,Brest,Valenciennes FC,H,637a68f0a5a87285
+1980-03-29,clubs,france,As Nancy,Saint-Étienne,H,1637d0f871dc31d6
+1980-03-29,clubs,england,Wolverhampton Wanderers,Coventry City,A,4db9e3c88c6cd252
+1980-03-29,clubs,england,West Bromwich Albion,Leeds United,H,bb5f2dde4d524fbe
+1980-03-29,clubs,england,Stoke City,Aston Villa,H,492af861904836ee
+1980-03-29,clubs,england,Norwich City,Southampton,A,a1caf3f1280705de
+1980-03-29,clubs,england,Derby County,Ipswich Town,A,7d9bae45012f92c8
+1980-03-29,clubs,england,Crystal Palace,Manchester United,H,a199ecbe76e72e92
+1980-03-29,clubs,england,Brighton & Hove Albion,Nottingham Forest,H,778127b39d8c84ef
+1980-03-29,clubs,england,Bolton Wanderers,Manchester City,A,cb1c90722e604be3
+1980-03-28,clubs,germany,Werder Bremen,Borussia M'gladbach,H,82a910ea542872b8
+1980-03-28,clubs,germany,MSV Duisburg,1 FC Kaiserslautern,A,f27b2943fd2e8983
+1980-03-28,clubs,germany,Bayer Leverkusen,Borussia Dortmund,A,570bcf3e433ddfaa
+1980-03-26,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1980-03-23,clubs,turkey,Zonguldak Koemuerspor,Bursaspor,H,0c021427038166c2
+1980-03-23,clubs,turkey,Rizespor,Kayserispor,A,53b531a39a4c94bc
+1980-03-23,clubs,turkey,Orduspor,Göztepe,A,1bfd12cf76161720
+1980-03-23,clubs,turkey,Kayserispor,Rizespor,H,bfd9e59bc01380b6
+1980-03-23,clubs,turkey,Göztepe,Orduspor,H,eb1ebbbc20b41e20
+1980-03-23,clubs,turkey,Gaziantepspor,Altay Izmir,H,8c2efdad726cc7f7
+1980-03-23,clubs,turkey,Fenerbahçe,Trabzonspor,A,cdec96e18b6e5aa9
+1980-03-23,clubs,turkey,Eskisehirspor,Diyarbakirspor,H,5be531bc6f520119
+1980-03-23,clubs,turkey,Diyarbakirspor,Eskisehirspor,A,3829e93988345711
+1980-03-23,clubs,turkey,Bursaspor,Zonguldak Koemuerspor,A,7b7562c06b8a1f4a
+1980-03-23,clubs,turkey,Beşiktaş,Adanaspor,H,300d2235840cd74a
+1980-03-23,clubs,turkey,Altay Izmir,Gaziantepspor,A,3512008f1ede8764
+1980-03-23,clubs,turkey,Adanaspor,Beşiktaş,A,68aa0c41e6ebb1bf
+1980-03-23,clubs,turkey,Adana Demirspor,Galatasaray,H,dac6d1f94565f6c3
+1980-03-23,clubs,spain,Ud Salamanca,Espanyol,H,7bc0317432bf1811
+1980-03-23,clubs,spain,Sporting Gijon,Real Zaragoza,A,23692ccd7bf0969e
+1980-03-23,clubs,spain,Sevilla,Rayo Vallecano,A,ef97e4a2ea8c284e
+1980-03-23,clubs,spain,Real Zaragoza,Sporting Gijon,H,3aaf22a01a31d948
+1980-03-23,clubs,spain,Real Betis,Hercules CF,H,e806e84eefcce3ca
+1980-03-23,clubs,spain,Rayo Vallecano,Sevilla,H,8642602af03ae69f
+1980-03-23,clubs,spain,Malaga CF,FC Barcelona,A,910a80f25c09dd58
+1980-03-23,clubs,spain,Las Palmas,Athletic Club,A,4ae54df4a9d797a0
+1980-03-23,clubs,spain,Hercules CF,Real Betis,A,e0a9b7cf30cddd3e
+1980-03-23,clubs,spain,Espanyol,Ud Salamanca,A,a5f4b83ebe727ff6
+1980-03-23,clubs,spain,Burgos CF,AD Almeria,A,98f62f15cedf4343
+1980-03-23,clubs,spain,Atlético Madrid,Valencia,A,1ef82b6cf3def52f
+1980-03-23,clubs,spain,Athletic Club,Las Palmas,H,3bb43948b1939e13
+1980-03-23,clubs,spain,AD Almeria,Burgos CF,H,6b196dd370f3415e
+1980-03-23,clubs,italy,Udinese,Napoli,H,4e278bbd0184dafa
+1980-03-23,clubs,italy,US Catanzaro,Bologna,H,9d3566fff64a8d68
+1980-03-23,clubs,italy,US Avellino,Cagliari,H,b13512f2a848fecf
+1980-03-23,clubs,italy,Torino,Milan,A,ed9b716a31c6b817
+1980-03-23,clubs,italy,Roma,Ac Perugia Calcio,H,edc01a8c54fac3a1
+1980-03-23,clubs,italy,Pescara Calcio,Lazio,H,cce17fd9023e1c1a
+1980-03-23,clubs,italy,Napoli,Udinese,A,616c5c6f73b211dd
+1980-03-23,clubs,italy,Milan,Torino,H,7d0c875e42081f3c
+1980-03-23,clubs,italy,Lazio,Pescara Calcio,A,a3a101a6432a7b04
+1980-03-23,clubs,italy,Cagliari,US Avellino,A,2f332565ffb7a651
+1980-03-23,clubs,italy,Bologna,US Catanzaro,A,6f8799f9a814f326
+1980-03-23,clubs,italy,Ascoli Calcio,Acf Fiorentina,A,55fba681b4f8db29
+1980-03-23,clubs,italy,Acf Fiorentina,Ascoli Calcio,H,3fd67f300580973e
+1980-03-22,clubs,germany,Werder Bremen,Hamburger SV,A,82a910ea542872b8
+1980-03-22,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,A,2e26dc66c06de224
+1980-03-22,clubs,germany,Stuttgart,Fortuna Duesseldorf,H,b51c28406af491db
+1980-03-22,clubs,germany,KSC Uerdingen 05,FC Schalke 04,A,f384aa7bd4494e08
+1980-03-22,clubs,germany,Hertha BSC Berlin,1 FC Kaiserslautern,H,ab41d274d5082610
+1980-03-22,clubs,germany,Fortuna Duesseldorf,Stuttgart,A,1194a6ceca28683d
+1980-03-22,clubs,germany,FC Schalke 04,KSC Uerdingen 05,H,b3cb1e35d67cd10e
+1980-03-22,clubs,germany,Eintracht Braunschweig,Borussia Dortmund,H,f897190fd3a17e80
+1980-03-22,clubs,germany,Bayer Leverkusen,TSV 1860 Muenchen,H,570bcf3e433ddfaa
+1980-03-22,clubs,germany,1 FC Koeln,Borussia M'gladbach,A,636145dd661f95ad
+1980-03-22,clubs,france,Strasbourg,Monaco,H,989ee598a807eef9
+1980-03-22,clubs,france,Stade Laval,Nimes Olympique,A,3832fabdfb670993
+1980-03-22,clubs,france,SC Bastia,Olympique Lyon,H,884c6001a226ce83
+1980-03-22,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+1980-03-22,clubs,france,Olympique Lyon,SC Bastia,A,68b0af9d16efc74c
+1980-03-22,clubs,france,Nimes Olympique,Stade Laval,H,c100465ffa449fef
+1980-03-22,clubs,france,Nice,PSG,H,37fff448d1b95903
+1980-03-22,clubs,france,Monaco,Strasbourg,A,24bcdf7b1e67a5a9
+1980-03-22,clubs,france,Lille,FC Metz,H,974cd1198b072da2
+1980-03-22,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+1980-03-22,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+1980-03-22,clubs,france,Brest,Angers SCO,A,637a68f0a5a87285
+1980-03-22,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+1980-03-22,clubs,england,Wolverhampton Wanderers,Stoke City,H,4db9e3c88c6cd252
+1980-03-22,clubs,england,West Bromwich Albion,Norwich City,A,bb5f2dde4d524fbe
+1980-03-22,clubs,england,Stoke City,Wolverhampton Wanderers,A,492af861904836ee
+1980-03-22,clubs,england,Norwich City,West Bromwich Albion,H,a1caf3f1280705de
+1980-03-22,clubs,england,Middlesbrough FC,Everton,H,85d3df3134506c2c
+1980-03-22,clubs,england,Derby County,Bristol City,H,7d9bae45012f92c8
+1980-03-22,clubs,england,Crystal Palace,Arsenal FC,A,a199ecbe76e72e92
+1980-03-22,clubs,england,Bristol City,Derby County,A,6c9f04df6bc41fdf
+1980-03-22,clubs,england,Brighton & Hove Albion,Liverpool,A,778127b39d8c84ef
+1980-03-22,clubs,england,Bolton Wanderers,Tottenham Hotspur,H,cb1c90722e604be3
+1980-03-21,clubs,germany,MSV Duisburg,Bochum,H,f27b2943fd2e8983
+1980-03-21,clubs,germany,Bochum,MSV Duisburg,A,f586ffaae049a797
+1980-03-19,clubs,england,Middlesbrough FC,Aston Villa,A,85d3df3134506c2c
+1980-03-19,clubs,UEFA EL,Stuttgart,Lokomotiv Sofia,A,b51c28406af491db
+1980-03-19,clubs,UEFA EL,Lokomotiv Sofia,Stuttgart,H,6d4765a2b5c07b2c
+1980-03-19,clubs,UEFA EL,FC Zbrojovka Brno,Eintracht Frankfurt,H,d1b2ed3956972121
+1980-03-19,clubs,UEFA CL,Strasbourg,Ajax,A,989ee598a807eef9
+1980-03-19,clubs,UEFA CL,Hajduk Split,Hamburger SV,H,c777cd223b90b9de
+1980-03-19,clubs,UEFA CL,Celtic,Real Madrid,A,5ff21c31a72bcce9
+1980-03-19,clubs,UEFA CL,Bfc Dynamo,Nottingham Forest,H,5fe91717a158ed80
+1980-03-18,clubs,england,West Bromwich Albion,Bolton Wanderers,H,bb5f2dde4d524fbe
+1980-03-18,clubs,england,Stoke City,Everton,A,492af861904836ee
+1980-03-18,clubs,england,Bolton Wanderers,West Bromwich Albion,A,cb1c90722e604be3
+1980-03-16,clubs,turkey,Zonguldak Koemuerspor,Adanaspor,A,0c021427038166c2
+1980-03-16,clubs,turkey,Rizespor,Adana Demirspor,H,53b531a39a4c94bc
+1980-03-16,clubs,turkey,Orduspor,Eskisehirspor,H,1bfd12cf76161720
+1980-03-16,clubs,turkey,Kayserispor,Göztepe,H,bfd9e59bc01380b6
+1980-03-16,clubs,turkey,Göztepe,Kayserispor,A,eb1ebbbc20b41e20
+1980-03-16,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+1980-03-16,clubs,turkey,Fenerbahçe,Gaziantepspor,H,cdec96e18b6e5aa9
+1980-03-16,clubs,turkey,Eskisehirspor,Orduspor,A,5be531bc6f520119
+1980-03-16,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+1980-03-16,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+1980-03-16,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1980-03-16,clubs,turkey,Adanaspor,Zonguldak Koemuerspor,H,68aa0c41e6ebb1bf
+1980-03-16,clubs,turkey,Adana Demirspor,Rizespor,A,dac6d1f94565f6c3
+1980-03-16,clubs,spain,Ud Salamanca,Real Madrid,H,7bc0317432bf1811
+1980-03-16,clubs,spain,Sporting Gijon,AD Almeria,H,23692ccd7bf0969e
+1980-03-16,clubs,spain,Sevilla,Valencia,H,ef97e4a2ea8c284e
+1980-03-16,clubs,spain,Real Zaragoza,Hercules CF,A,3aaf22a01a31d948
+1980-03-16,clubs,spain,Real Betis,Real Sociedad,A,e806e84eefcce3ca
+1980-03-16,clubs,spain,Rayo Vallecano,Malaga CF,A,8642602af03ae69f
+1980-03-16,clubs,spain,Malaga CF,Rayo Vallecano,H,910a80f25c09dd58
+1980-03-16,clubs,spain,Las Palmas,Espanyol,A,4ae54df4a9d797a0
+1980-03-16,clubs,spain,Hercules CF,Real Zaragoza,H,e0a9b7cf30cddd3e
+1980-03-16,clubs,spain,Espanyol,Las Palmas,H,a5f4b83ebe727ff6
+1980-03-16,clubs,spain,Burgos CF,FC Barcelona,H,98f62f15cedf4343
+1980-03-16,clubs,spain,Atlético Madrid,Athletic Club,H,1ef82b6cf3def52f
+1980-03-16,clubs,spain,Athletic Club,Atlético Madrid,A,3bb43948b1939e13
+1980-03-16,clubs,spain,AD Almeria,Sporting Gijon,A,6b196dd370f3415e
+1980-03-15,clubs,turkey,Diyarbakirspor,Galatasaray,A,3829e93988345711
+1980-03-15,clubs,germany,TSV 1860 Muenchen,Eintracht Braunschweig,H,2e26dc66c06de224
+1980-03-15,clubs,germany,Stuttgart,Borussia Dortmund,A,b51c28406af491db
+1980-03-15,clubs,germany,MSV Duisburg,Hertha BSC Berlin,H,f27b2943fd2e8983
+1980-03-15,clubs,germany,KSC Uerdingen 05,Bayer Leverkusen,H,f384aa7bd4494e08
+1980-03-15,clubs,germany,Hertha BSC Berlin,MSV Duisburg,A,ab41d274d5082610
+1980-03-15,clubs,germany,Eintracht Braunschweig,TSV 1860 Muenchen,A,f897190fd3a17e80
+1980-03-15,clubs,germany,Bayer Leverkusen,KSC Uerdingen 05,A,570bcf3e433ddfaa
+1980-03-15,clubs,germany,1 FC Koeln,Hamburger SV,H,636145dd661f95ad
+1980-03-15,clubs,england,Stoke City,Norwich City,H,492af861904836ee
+1980-03-15,clubs,england,Norwich City,Stoke City,A,a1caf3f1280705de
+1980-03-15,clubs,england,Derby County,Bolton Wanderers,A,7d9bae45012f92c8
+1980-03-15,clubs,england,Crystal Palace,Tottenham Hotspur,A,a199ecbe76e72e92
+1980-03-15,clubs,england,Bristol City,Liverpool,H,6c9f04df6bc41fdf
+1980-03-15,clubs,england,Brighton & Hove Albion,Manchester United,H,778127b39d8c84ef
+1980-03-15,clubs,england,Bolton Wanderers,Derby County,H,cb1c90722e604be3
+1980-03-14,clubs,germany,Werder Bremen,FC Schalke 04,H,82a910ea542872b8
+1980-03-14,clubs,germany,Fortuna Duesseldorf,Bochum,A,1194a6ceca28683d
+1980-03-14,clubs,germany,FC Schalke 04,Werder Bremen,A,b3cb1e35d67cd10e
+1980-03-14,clubs,germany,Bochum,Fortuna Duesseldorf,H,f586ffaae049a797
+1980-03-14,clubs,england,West Bromwich Albion,Middlesbrough FC,H,bb5f2dde4d524fbe
+1980-03-14,clubs,england,Middlesbrough FC,West Bromwich Albion,A,85d3df3134506c2c
+1980-03-12,clubs,france,Strasbourg,Brest,A,989ee598a807eef9
+1980-03-12,clubs,france,Stade Laval,Valenciennes FC,H,3832fabdfb670993
+1980-03-12,clubs,france,SC Bastia,FC Metz,A,884c6001a226ce83
+1980-03-12,clubs,france,Olympique Marseille,Nice,H,45f969945a0ae252
+1980-03-12,clubs,france,Olympique Lyon,Girondins Bordeaux,H,68b0af9d16efc74c
+1980-03-12,clubs,france,Nimes Olympique,Nantes,A,c100465ffa449fef
+1980-03-12,clubs,france,Nice,Olympique Marseille,A,37fff448d1b95903
+1980-03-12,clubs,france,Monaco,Lille,H,24bcdf7b1e67a5a9
+1980-03-12,clubs,france,Lille,Monaco,A,974cd1198b072da2
+1980-03-12,clubs,france,FC Sochaux,Angers SCO,H,96a24f08840ded0b
+1980-03-12,clubs,france,FC Metz,SC Bastia,H,31dceea6663d8e3c
+1980-03-12,clubs,france,Brest,Strasbourg,H,637a68f0a5a87285
+1980-03-12,clubs,france,As Nancy,Lens,A,1637d0f871dc31d6
+1980-03-11,clubs,england,Norwich City,Bolton Wanderers,A,a1caf3f1280705de
+1980-03-11,clubs,england,Middlesbrough FC,Ipswich Town,H,85d3df3134506c2c
+1980-03-11,clubs,england,Bristol City,Arsenal FC,A,6c9f04df6bc41fdf
+1980-03-11,clubs,england,Bolton Wanderers,Norwich City,H,cb1c90722e604be3
+1980-03-10,clubs,england,Wolverhampton Wanderers,Aston Villa,A,4db9e3c88c6cd252
+1980-03-09,clubs,turkey,Zonguldak Koemuerspor,Kayserispor,H,0c021427038166c2
+1980-03-09,clubs,turkey,Rizespor,Trabzonspor,A,53b531a39a4c94bc
+1980-03-09,clubs,turkey,Orduspor,Beşiktaş,A,1bfd12cf76161720
+1980-03-09,clubs,turkey,Kayserispor,Zonguldak Koemuerspor,A,bfd9e59bc01380b6
+1980-03-09,clubs,turkey,Göztepe,Fenerbahçe,H,eb1ebbbc20b41e20
+1980-03-09,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+1980-03-09,clubs,turkey,Fenerbahçe,Göztepe,A,cdec96e18b6e5aa9
+1980-03-09,clubs,turkey,Eskisehirspor,Bursaspor,H,5be531bc6f520119
+1980-03-09,clubs,turkey,Diyarbakirspor,Adanaspor,H,3829e93988345711
+1980-03-09,clubs,turkey,Bursaspor,Eskisehirspor,A,7b7562c06b8a1f4a
+1980-03-09,clubs,turkey,Beşiktaş,Orduspor,H,300d2235840cd74a
+1980-03-09,clubs,turkey,Altay Izmir,Adana Demirspor,A,3512008f1ede8764
+1980-03-09,clubs,turkey,Adanaspor,Diyarbakirspor,A,68aa0c41e6ebb1bf
+1980-03-09,clubs,turkey,Adana Demirspor,Altay Izmir,H,dac6d1f94565f6c3
+1980-03-09,clubs,spain,Sporting Gijon,FC Barcelona,A,23692ccd7bf0969e
+1980-03-09,clubs,spain,Real Zaragoza,Real Sociedad,H,3aaf22a01a31d948
+1980-03-09,clubs,spain,Rayo Vallecano,Burgos CF,H,8642602af03ae69f
+1980-03-09,clubs,spain,Malaga CF,Valencia,A,910a80f25c09dd58
+1980-03-09,clubs,spain,Hercules CF,AD Almeria,A,e0a9b7cf30cddd3e
+1980-03-09,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+1980-03-09,clubs,spain,Burgos CF,Rayo Vallecano,A,98f62f15cedf4343
+1980-03-09,clubs,spain,AD Almeria,Hercules CF,H,6b196dd370f3415e
+1980-03-09,clubs,italy,Udinese,Ascoli Calcio,A,4e278bbd0184dafa
+1980-03-09,clubs,italy,US Catanzaro,Roma,A,9d3566fff64a8d68
+1980-03-09,clubs,italy,US Avellino,Napoli,H,b13512f2a848fecf
+1980-03-09,clubs,italy,Torino,Inter,A,ed9b716a31c6b817
+1980-03-09,clubs,italy,Roma,US Catanzaro,H,edc01a8c54fac3a1
+1980-03-09,clubs,italy,Pescara Calcio,Ac Perugia Calcio,A,cce17fd9023e1c1a
+1980-03-09,clubs,italy,Napoli,US Avellino,A,616c5c6f73b211dd
+1980-03-09,clubs,italy,Milan,Acf Fiorentina,A,7d0c875e42081f3c
+1980-03-09,clubs,italy,Lazio,Juventus FC,A,a3a101a6432a7b04
+1980-03-09,clubs,italy,Cagliari,Bologna,H,2f332565ffb7a651
+1980-03-09,clubs,italy,Bologna,Cagliari,A,6f8799f9a814f326
+1980-03-09,clubs,italy,Ascoli Calcio,Udinese,H,55fba681b4f8db29
+1980-03-09,clubs,italy,Acf Fiorentina,Milan,H,3fd67f300580973e
+1980-03-08,clubs,spain,Ud Salamanca,Real Betis,A,7bc0317432bf1811
+1980-03-08,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+1980-03-08,clubs,spain,Real Betis,Ud Salamanca,H,e806e84eefcce3ca
+1980-03-08,clubs,spain,Las Palmas,Atlético Madrid,H,4ae54df4a9d797a0
+1980-03-08,clubs,spain,Atlético Madrid,Las Palmas,A,1ef82b6cf3def52f
+1980-03-08,clubs,spain,Athletic Club,Sevilla,H,3bb43948b1939e13
+1980-03-08,clubs,germany,TSV 1860 Muenchen,Stuttgart,A,2e26dc66c06de224
+1980-03-08,clubs,germany,Stuttgart,TSV 1860 Muenchen,H,b51c28406af491db
+1980-03-08,clubs,germany,MSV Duisburg,Bayern München,A,f27b2943fd2e8983
+1980-03-08,clubs,germany,KSC Uerdingen 05,Eintracht Braunschweig,A,f384aa7bd4494e08
+1980-03-08,clubs,germany,Hertha BSC Berlin,Bochum,H,ab41d274d5082610
+1980-03-08,clubs,germany,Fortuna Duesseldorf,Borussia Dortmund,H,1194a6ceca28683d
+1980-03-08,clubs,germany,FC Schalke 04,1 FC Koeln,H,b3cb1e35d67cd10e
+1980-03-08,clubs,germany,Eintracht Braunschweig,KSC Uerdingen 05,H,f897190fd3a17e80
+1980-03-08,clubs,germany,Bochum,Hertha BSC Berlin,A,f586ffaae049a797
+1980-03-08,clubs,germany,1 FC Koeln,FC Schalke 04,A,636145dd661f95ad
+1980-03-08,clubs,england,West Bromwich Albion,Coventry City,A,bb5f2dde4d524fbe
+1980-03-08,clubs,england,Stoke City,Derby County,A,492af861904836ee
+1980-03-08,clubs,england,Norwich City,Brighton & Hove Albion,H,a1caf3f1280705de
+1980-03-08,clubs,england,Derby County,Stoke City,H,7d9bae45012f92c8
+1980-03-08,clubs,england,Crystal Palace,Bolton Wanderers,H,a199ecbe76e72e92
+1980-03-08,clubs,england,Brighton & Hove Albion,Norwich City,A,778127b39d8c84ef
+1980-03-08,clubs,england,Bolton Wanderers,Crystal Palace,A,cb1c90722e604be3
+1980-03-07,clubs,germany,Werder Bremen,Bayer Leverkusen,A,82a910ea542872b8
+1980-03-07,clubs,germany,Bayer Leverkusen,Werder Bremen,H,570bcf3e433ddfaa
+1980-03-05,clubs,UEFA EL,Stuttgart,Lokomotiv Sofia,H,b51c28406af491db
+1980-03-05,clubs,UEFA EL,Lokomotiv Sofia,Stuttgart,A,6d4765a2b5c07b2c
+1980-03-05,clubs,UEFA EL,FC Zbrojovka Brno,Eintracht Frankfurt,A,d1b2ed3956972121
+1980-03-05,clubs,UEFA CL,Strasbourg,Ajax,H,989ee598a807eef9
+1980-03-05,clubs,UEFA CL,Hajduk Split,Hamburger SV,A,c777cd223b90b9de
+1980-03-05,clubs,UEFA CL,Celtic,Real Madrid,H,5ff21c31a72bcce9
+1980-03-05,clubs,UEFA CL,Bfc Dynamo,Nottingham Forest,A,5fe91717a158ed80
+1980-03-04,clubs,germany,Werder Bremen,Fortuna Duesseldorf,H,82a910ea542872b8
+1980-03-04,clubs,germany,Fortuna Duesseldorf,Werder Bremen,A,1194a6ceca28683d
+1980-03-03,clubs,england,Brighton & Hove Albion,Aston Villa,H,778127b39d8c84ef
+1980-03-02,clubs,turkey,Zonguldak Koemuerspor,Eskisehirspor,A,0c021427038166c2
+1980-03-02,clubs,turkey,Rizespor,Gaziantepspor,H,53b531a39a4c94bc
+1980-03-02,clubs,turkey,Orduspor,Adanaspor,A,1bfd12cf76161720
+1980-03-02,clubs,turkey,Kayserispor,Trabzonspor,H,bfd9e59bc01380b6
+1980-03-02,clubs,turkey,Göztepe,Bursaspor,A,eb1ebbbc20b41e20
+1980-03-02,clubs,turkey,Gaziantepspor,Rizespor,A,8c2efdad726cc7f7
+1980-03-02,clubs,turkey,Eskisehirspor,Zonguldak Koemuerspor,H,5be531bc6f520119
+1980-03-02,clubs,turkey,Diyarbakirspor,Altay Izmir,A,3829e93988345711
+1980-03-02,clubs,turkey,Bursaspor,Göztepe,H,7b7562c06b8a1f4a
+1980-03-02,clubs,turkey,Beşiktaş,Galatasaray,A,300d2235840cd74a
+1980-03-02,clubs,turkey,Altay Izmir,Diyarbakirspor,H,3512008f1ede8764
+1980-03-02,clubs,turkey,Adanaspor,Orduspor,H,68aa0c41e6ebb1bf
+1980-03-02,clubs,spain,Ud Salamanca,Real Zaragoza,H,7bc0317432bf1811
+1980-03-02,clubs,spain,Sporting Gijon,Rayo Vallecano,H,23692ccd7bf0969e
+1980-03-02,clubs,spain,Sevilla,Las Palmas,H,ef97e4a2ea8c284e
+1980-03-02,clubs,spain,Real Zaragoza,Ud Salamanca,A,3aaf22a01a31d948
+1980-03-02,clubs,spain,Rayo Vallecano,Sporting Gijon,A,8642602af03ae69f
+1980-03-02,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+1980-03-02,clubs,spain,Las Palmas,Sevilla,A,4ae54df4a9d797a0
+1980-03-02,clubs,spain,Hercules CF,FC Barcelona,H,e0a9b7cf30cddd3e
+1980-03-02,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+1980-03-02,clubs,spain,Burgos CF,Valencia,H,98f62f15cedf4343
+1980-03-02,clubs,spain,Atlético Madrid,Espanyol,A,1ef82b6cf3def52f
+1980-03-02,clubs,spain,Athletic Club,Malaga CF,A,3bb43948b1939e13
+1980-03-02,clubs,spain,AD Almeria,Real Sociedad,A,6b196dd370f3415e
+1980-03-02,clubs,italy,Udinese,US Avellino,H,4e278bbd0184dafa
+1980-03-02,clubs,italy,US Catanzaro,Acf Fiorentina,H,9d3566fff64a8d68
+1980-03-02,clubs,italy,US Avellino,Udinese,A,b13512f2a848fecf
+1980-03-02,clubs,italy,Torino,Ac Perugia Calcio,H,ed9b716a31c6b817
+1980-03-02,clubs,italy,Roma,Lazio,A,edc01a8c54fac3a1
+1980-03-02,clubs,italy,Pescara Calcio,Cagliari,H,cce17fd9023e1c1a
+1980-03-02,clubs,italy,Napoli,Juventus FC,H,616c5c6f73b211dd
+1980-03-02,clubs,italy,Milan,Inter,H,7d0c875e42081f3c
+1980-03-02,clubs,italy,Lazio,Roma,H,a3a101a6432a7b04
+1980-03-02,clubs,italy,Cagliari,Pescara Calcio,A,2f332565ffb7a651
+1980-03-02,clubs,italy,Bologna,Ascoli Calcio,H,6f8799f9a814f326
+1980-03-02,clubs,italy,Ascoli Calcio,Bologna,A,55fba681b4f8db29
+1980-03-02,clubs,italy,Acf Fiorentina,US Catanzaro,A,3fd67f300580973e
+1980-03-02,clubs,france,Nice,Monaco,H,37fff448d1b95903
+1980-03-02,clubs,france,Monaco,Nice,A,24bcdf7b1e67a5a9
+1980-03-01,clubs,turkey,Fenerbahçe,Adana Demirspor,H,cdec96e18b6e5aa9
+1980-03-01,clubs,turkey,Adana Demirspor,Fenerbahçe,A,dac6d1f94565f6c3
+1980-03-01,clubs,spain,Real Betis,Real Madrid,A,e806e84eefcce3ca
+1980-03-01,clubs,germany,Werder Bremen,Eintracht Braunschweig,H,82a910ea542872b8
+1980-03-01,clubs,germany,TSV 1860 Muenchen,Fortuna Duesseldorf,H,2e26dc66c06de224
+1980-03-01,clubs,germany,Stuttgart,KSC Uerdingen 05,A,b51c28406af491db
+1980-03-01,clubs,germany,MSV Duisburg,Borussia M'gladbach,H,f27b2943fd2e8983
+1980-03-01,clubs,germany,KSC Uerdingen 05,Stuttgart,H,f384aa7bd4494e08
+1980-03-01,clubs,germany,Hertha BSC Berlin,Bayern München,H,ab41d274d5082610
+1980-03-01,clubs,germany,Fortuna Duesseldorf,TSV 1860 Muenchen,A,1194a6ceca28683d
+1980-03-01,clubs,germany,FC Schalke 04,Eintracht Frankfurt,A,b3cb1e35d67cd10e
+1980-03-01,clubs,germany,Eintracht Braunschweig,Werder Bremen,A,f897190fd3a17e80
+1980-03-01,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1980-03-01,clubs,germany,Bayer Leverkusen,1 FC Koeln,A,570bcf3e433ddfaa
+1980-03-01,clubs,germany,1 FC Koeln,Bayer Leverkusen,H,636145dd661f95ad
+1980-03-01,clubs,france,Strasbourg,Olympique Marseille,H,989ee598a807eef9
+1980-03-01,clubs,france,Stade Laval,Angers SCO,A,3832fabdfb670993
+1980-03-01,clubs,france,SC Bastia,Lille,H,884c6001a226ce83
+1980-03-01,clubs,france,Olympique Marseille,Strasbourg,A,45f969945a0ae252
+1980-03-01,clubs,france,Olympique Lyon,Saint-Étienne,A,68b0af9d16efc74c
+1980-03-01,clubs,france,Nimes Olympique,FC Sochaux,H,c100465ffa449fef
+1980-03-01,clubs,france,Lille,SC Bastia,A,974cd1198b072da2
+1980-03-01,clubs,france,FC Sochaux,Nimes Olympique,A,96a24f08840ded0b
+1980-03-01,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+1980-03-01,clubs,france,Brest,Lens,A,637a68f0a5a87285
+1980-03-01,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+1980-03-01,clubs,england,Wolverhampton Wanderers,Middlesbrough FC,H,4db9e3c88c6cd252
+1980-03-01,clubs,england,West Bromwich Albion,Southampton,A,bb5f2dde4d524fbe
+1980-03-01,clubs,england,Stoke City,Arsenal FC,H,492af861904836ee
+1980-03-01,clubs,england,Norwich City,Manchester City,A,a1caf3f1280705de
+1980-03-01,clubs,england,Middlesbrough FC,Wolverhampton Wanderers,A,85d3df3134506c2c
+1980-03-01,clubs,england,Derby County,Aston Villa,A,7d9bae45012f92c8
+1980-03-01,clubs,england,Crystal Palace,Bristol City,A,a199ecbe76e72e92
+1980-03-01,clubs,england,Bristol City,Crystal Palace,H,6c9f04df6bc41fdf
+1980-03-01,clubs,england,Brighton & Hove Albion,Coventry City,H,778127b39d8c84ef
+1980-03-01,clubs,england,Bolton Wanderers,Nottingham Forest,H,cb1c90722e604be3
+1980-02-27,clubs,england,Norwich City,Middlesbrough FC,H,a1caf3f1280705de
+1980-02-27,clubs,england,Middlesbrough FC,Norwich City,A,85d3df3134506c2c
+1980-02-27,clubs,england,Bolton Wanderers,Manchester United,A,cb1c90722e604be3
+1980-02-26,clubs,england,Wolverhampton Wanderers,Liverpool,H,4db9e3c88c6cd252
+1980-02-24,clubs,turkey,Zonguldak Koemuerspor,Orduspor,A,0c021427038166c2
+1980-02-24,clubs,turkey,Rizespor,Fenerbahçe,H,53b531a39a4c94bc
+1980-02-24,clubs,turkey,Orduspor,Zonguldak Koemuerspor,H,1bfd12cf76161720
+1980-02-24,clubs,turkey,Göztepe,Altay Izmir,H,eb1ebbbc20b41e20
+1980-02-24,clubs,turkey,Gaziantepspor,Eskisehirspor,H,8c2efdad726cc7f7
+1980-02-24,clubs,turkey,Fenerbahçe,Rizespor,A,cdec96e18b6e5aa9
+1980-02-24,clubs,turkey,Eskisehirspor,Gaziantepspor,A,5be531bc6f520119
+1980-02-24,clubs,turkey,Diyarbakirspor,Beşiktaş,H,3829e93988345711
+1980-02-24,clubs,turkey,Beşiktaş,Diyarbakirspor,A,300d2235840cd74a
+1980-02-24,clubs,turkey,Altay Izmir,Göztepe,A,3512008f1ede8764
+1980-02-24,clubs,turkey,Adanaspor,Adana Demirspor,A,68aa0c41e6ebb1bf
+1980-02-24,clubs,turkey,Adana Demirspor,Adanaspor,H,dac6d1f94565f6c3
+1980-02-24,clubs,spain,Ud Salamanca,AD Almeria,A,7bc0317432bf1811
+1980-02-24,clubs,spain,Sporting Gijon,Valencia,A,23692ccd7bf0969e
+1980-02-24,clubs,spain,Sevilla,Atlético Madrid,A,ef97e4a2ea8c284e
+1980-02-24,clubs,spain,Real Zaragoza,Real Madrid,H,3aaf22a01a31d948
+1980-02-24,clubs,spain,Rayo Vallecano,Hercules CF,H,8642602af03ae69f
+1980-02-24,clubs,spain,Malaga CF,Las Palmas,A,910a80f25c09dd58
+1980-02-24,clubs,spain,Las Palmas,Malaga CF,H,4ae54df4a9d797a0
+1980-02-24,clubs,spain,Hercules CF,Rayo Vallecano,A,e0a9b7cf30cddd3e
+1980-02-24,clubs,spain,Burgos CF,Athletic Club,A,98f62f15cedf4343
+1980-02-24,clubs,spain,Atlético Madrid,Sevilla,H,1ef82b6cf3def52f
+1980-02-24,clubs,spain,Athletic Club,Burgos CF,H,3bb43948b1939e13
+1980-02-24,clubs,spain,AD Almeria,Ud Salamanca,H,6b196dd370f3415e
+1980-02-24,clubs,italy,Udinese,Roma,A,4e278bbd0184dafa
+1980-02-24,clubs,italy,US Catanzaro,Inter,A,9d3566fff64a8d68
+1980-02-24,clubs,italy,US Avellino,Pescara Calcio,H,b13512f2a848fecf
+1980-02-24,clubs,italy,Torino,Juventus FC,A,ed9b716a31c6b817
+1980-02-24,clubs,italy,Roma,Udinese,H,edc01a8c54fac3a1
+1980-02-24,clubs,italy,Pescara Calcio,US Avellino,A,cce17fd9023e1c1a
+1980-02-24,clubs,italy,Napoli,Ac Perugia Calcio,A,616c5c6f73b211dd
+1980-02-24,clubs,italy,Milan,Ascoli Calcio,A,7d0c875e42081f3c
+1980-02-24,clubs,italy,Lazio,Cagliari,A,a3a101a6432a7b04
+1980-02-24,clubs,italy,Cagliari,Lazio,H,2f332565ffb7a651
+1980-02-24,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+1980-02-24,clubs,italy,Ascoli Calcio,Milan,H,55fba681b4f8db29
+1980-02-24,clubs,italy,Acf Fiorentina,Bologna,H,3fd67f300580973e
+1980-02-24,clubs,france,SC Bastia,FC Sochaux,A,884c6001a226ce83
+1980-02-24,clubs,france,Olympique Marseille,Valenciennes FC,H,45f969945a0ae252
+1980-02-24,clubs,france,Olympique Lyon,Angers SCO,H,68b0af9d16efc74c
+1980-02-24,clubs,france,FC Sochaux,SC Bastia,H,96a24f08840ded0b
+1980-02-23,clubs,turkey,Kayserispor,Bursaspor,A,bfd9e59bc01380b6
+1980-02-23,clubs,turkey,Bursaspor,Kayserispor,H,7b7562c06b8a1f4a
+1980-02-23,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+1980-02-23,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+1980-02-23,clubs,germany,Werder Bremen,Stuttgart,A,82a910ea542872b8
+1980-02-23,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,A,2e26dc66c06de224
+1980-02-23,clubs,germany,Stuttgart,Werder Bremen,H,b51c28406af491db
+1980-02-23,clubs,germany,MSV Duisburg,Hamburger SV,A,f27b2943fd2e8983
+1980-02-23,clubs,germany,KSC Uerdingen 05,Fortuna Duesseldorf,A,f384aa7bd4494e08
+1980-02-23,clubs,germany,Hertha BSC Berlin,Borussia M'gladbach,A,ab41d274d5082610
+1980-02-23,clubs,germany,Fortuna Duesseldorf,KSC Uerdingen 05,H,1194a6ceca28683d
+1980-02-23,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,H,b3cb1e35d67cd10e
+1980-02-23,clubs,germany,Eintracht Braunschweig,1 FC Koeln,H,f897190fd3a17e80
+1980-02-23,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+1980-02-23,clubs,germany,1 FC Koeln,Eintracht Braunschweig,A,636145dd661f95ad
+1980-02-23,clubs,france,Strasbourg,Stade Laval,A,989ee598a807eef9
+1980-02-23,clubs,france,Stade Laval,Strasbourg,H,3832fabdfb670993
+1980-02-23,clubs,france,Nimes Olympique,Monaco,A,c100465ffa449fef
+1980-02-23,clubs,france,Nice,FC Metz,A,37fff448d1b95903
+1980-02-23,clubs,france,Monaco,Nimes Olympique,H,24bcdf7b1e67a5a9
+1980-02-23,clubs,france,Lille,Girondins Bordeaux,H,974cd1198b072da2
+1980-02-23,clubs,france,FC Metz,Nice,H,31dceea6663d8e3c
+1980-02-23,clubs,france,Brest,As Nancy,H,637a68f0a5a87285
+1980-02-23,clubs,france,As Nancy,Brest,A,1637d0f871dc31d6
+1980-02-23,clubs,england,Wolverhampton Wanderers,Norwich City,A,4db9e3c88c6cd252
+1980-02-23,clubs,england,West Bromwich Albion,Aston Villa,H,bb5f2dde4d524fbe
+1980-02-23,clubs,england,Stoke City,Middlesbrough FC,A,492af861904836ee
+1980-02-23,clubs,england,Norwich City,Wolverhampton Wanderers,H,a1caf3f1280705de
+1980-02-23,clubs,england,Middlesbrough FC,Stoke City,H,85d3df3134506c2c
+1980-02-23,clubs,england,Derby County,Tottenham Hotspur,H,7d9bae45012f92c8
+1980-02-23,clubs,england,Crystal Palace,Everton,H,a199ecbe76e72e92
+1980-02-23,clubs,england,Bristol City,Manchester United,A,6c9f04df6bc41fdf
+1980-02-23,clubs,england,Brighton & Hove Albion,Leeds United,A,778127b39d8c84ef
+1980-02-23,clubs,england,Bolton Wanderers,Arsenal FC,A,cb1c90722e604be3
+1980-02-22,clubs,germany,Bayer Leverkusen,Eintracht Frankfurt,H,570bcf3e433ddfaa
+1980-02-19,clubs,england,Crystal Palace,Ipswich Town,A,a199ecbe76e72e92
+1980-02-19,clubs,england,Bristol City,Everton,H,6c9f04df6bc41fdf
+1980-02-17,clubs,turkey,Zonguldak Koemuerspor,Galatasaray,H,0c021427038166c2
+1980-02-17,clubs,turkey,Orduspor,Trabzonspor,A,1bfd12cf76161720
+1980-02-17,clubs,turkey,Kayserispor,Gaziantepspor,H,bfd9e59bc01380b6
+1980-02-17,clubs,turkey,Göztepe,Adanaspor,H,eb1ebbbc20b41e20
+1980-02-17,clubs,turkey,Gaziantepspor,Kayserispor,A,8c2efdad726cc7f7
+1980-02-17,clubs,turkey,Fenerbahçe,Diyarbakirspor,H,cdec96e18b6e5aa9
+1980-02-17,clubs,turkey,Eskisehirspor,Altay Izmir,H,5be531bc6f520119
+1980-02-17,clubs,turkey,Diyarbakirspor,Fenerbahçe,A,3829e93988345711
+1980-02-17,clubs,turkey,Bursaspor,Adana Demirspor,A,7b7562c06b8a1f4a
+1980-02-17,clubs,turkey,Altay Izmir,Eskisehirspor,A,3512008f1ede8764
+1980-02-17,clubs,turkey,Adanaspor,Göztepe,A,68aa0c41e6ebb1bf
+1980-02-17,clubs,turkey,Adana Demirspor,Bursaspor,H,dac6d1f94565f6c3
+1980-02-17,clubs,spain,Ud Salamanca,FC Barcelona,H,7bc0317432bf1811
+1980-02-17,clubs,spain,Sporting Gijon,Athletic Club,H,23692ccd7bf0969e
+1980-02-17,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+1980-02-17,clubs,spain,Real Zaragoza,Real Betis,A,3aaf22a01a31d948
+1980-02-17,clubs,spain,Real Betis,Real Zaragoza,H,e806e84eefcce3ca
+1980-02-17,clubs,spain,Rayo Vallecano,Real Sociedad,A,8642602af03ae69f
+1980-02-17,clubs,spain,Malaga CF,Atlético Madrid,H,910a80f25c09dd58
+1980-02-17,clubs,spain,Las Palmas,Burgos CF,A,4ae54df4a9d797a0
+1980-02-17,clubs,spain,Hercules CF,Valencia,H,e0a9b7cf30cddd3e
+1980-02-17,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+1980-02-17,clubs,spain,Burgos CF,Las Palmas,H,98f62f15cedf4343
+1980-02-17,clubs,spain,Atlético Madrid,Malaga CF,A,1ef82b6cf3def52f
+1980-02-17,clubs,spain,Athletic Club,Sporting Gijon,A,3bb43948b1939e13
+1980-02-17,clubs,spain,AD Almeria,Real Madrid,A,6b196dd370f3415e
+1980-02-17,clubs,france,Olympique Marseille,Nimes Olympique,A,45f969945a0ae252
+1980-02-17,clubs,france,Nimes Olympique,Olympique Marseille,H,c100465ffa449fef
+1980-02-17,clubs,france,Monaco,As Nancy,A,24bcdf7b1e67a5a9
+1980-02-17,clubs,france,Brest,Saint-Étienne,A,637a68f0a5a87285
+1980-02-17,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+1980-02-16,clubs,turkey,Rizespor,Beşiktaş,A,53b531a39a4c94bc
+1980-02-16,clubs,turkey,Beşiktaş,Rizespor,H,300d2235840cd74a
+1980-02-16,clubs,france,Strasbourg,FC Sochaux,H,989ee598a807eef9
+1980-02-16,clubs,france,Stade Laval,Lens,A,3832fabdfb670993
+1980-02-16,clubs,france,SC Bastia,Girondins Bordeaux,A,884c6001a226ce83
+1980-02-16,clubs,france,Olympique Lyon,Valenciennes FC,A,68b0af9d16efc74c
+1980-02-16,clubs,france,FC Sochaux,Strasbourg,A,96a24f08840ded0b
+1980-02-16,clubs,france,FC Metz,Angers SCO,A,31dceea6663d8e3c
+1980-02-16,clubs,england,West Bromwich Albion,Brighton & Hove Albion,A,bb5f2dde4d524fbe
+1980-02-16,clubs,england,Stoke City,Manchester United,H,492af861904836ee
+1980-02-16,clubs,england,Middlesbrough FC,Nottingham Forest,A,85d3df3134506c2c
+1980-02-16,clubs,england,Derby County,Southampton,H,7d9bae45012f92c8
+1980-02-16,clubs,england,Brighton & Hove Albion,West Bromwich Albion,H,778127b39d8c84ef
+1980-02-15,clubs,france,Nice,Lille,H,37fff448d1b95903
+1980-02-15,clubs,france,Lille,Nice,A,974cd1198b072da2
+1980-02-10,clubs,turkey,Zonguldak Koemuerspor,Gaziantepspor,A,0c021427038166c2
+1980-02-10,clubs,turkey,Rizespor,Eskisehirspor,H,53b531a39a4c94bc
+1980-02-10,clubs,turkey,Orduspor,Adana Demirspor,H,1bfd12cf76161720
+1980-02-10,clubs,turkey,Kayserispor,Diyarbakirspor,A,bfd9e59bc01380b6
+1980-02-10,clubs,turkey,Göztepe,Galatasaray,A,eb1ebbbc20b41e20
+1980-02-10,clubs,turkey,Gaziantepspor,Zonguldak Koemuerspor,H,8c2efdad726cc7f7
+1980-02-10,clubs,turkey,Fenerbahçe,Adanaspor,A,cdec96e18b6e5aa9
+1980-02-10,clubs,turkey,Eskisehirspor,Rizespor,A,5be531bc6f520119
+1980-02-10,clubs,turkey,Diyarbakirspor,Kayserispor,H,3829e93988345711
+1980-02-10,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1980-02-10,clubs,turkey,Beşiktaş,Altay Izmir,A,300d2235840cd74a
+1980-02-10,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1980-02-10,clubs,turkey,Adanaspor,Fenerbahçe,H,68aa0c41e6ebb1bf
+1980-02-10,clubs,turkey,Adana Demirspor,Orduspor,A,dac6d1f94565f6c3
+1980-02-10,clubs,spain,Ud Salamanca,Rayo Vallecano,A,7bc0317432bf1811
+1980-02-10,clubs,spain,Sporting Gijon,Las Palmas,A,23692ccd7bf0969e
+1980-02-10,clubs,spain,Sevilla,Malaga CF,H,ef97e4a2ea8c284e
+1980-02-10,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+1980-02-10,clubs,spain,Real Betis,AD Almeria,A,e806e84eefcce3ca
+1980-02-10,clubs,spain,Rayo Vallecano,Ud Salamanca,H,8642602af03ae69f
+1980-02-10,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+1980-02-10,clubs,spain,Las Palmas,Sporting Gijon,H,4ae54df4a9d797a0
+1980-02-10,clubs,spain,Hercules CF,Athletic Club,A,e0a9b7cf30cddd3e
+1980-02-10,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1980-02-10,clubs,spain,Burgos CF,Atlético Madrid,A,98f62f15cedf4343
+1980-02-10,clubs,spain,Atlético Madrid,Burgos CF,H,1ef82b6cf3def52f
+1980-02-10,clubs,spain,Athletic Club,Hercules CF,H,3bb43948b1939e13
+1980-02-10,clubs,spain,AD Almeria,Real Betis,H,6b196dd370f3415e
+1980-02-10,clubs,italy,Udinese,Juventus FC,H,4e278bbd0184dafa
+1980-02-10,clubs,italy,US Catanzaro,Cagliari,H,9d3566fff64a8d68
+1980-02-10,clubs,italy,US Avellino,Bologna,A,b13512f2a848fecf
+1980-02-10,clubs,italy,Torino,Roma,H,ed9b716a31c6b817
+1980-02-10,clubs,italy,Roma,Torino,A,edc01a8c54fac3a1
+1980-02-10,clubs,italy,Pescara Calcio,Acf Fiorentina,H,cce17fd9023e1c1a
+1980-02-10,clubs,italy,Napoli,Inter,H,616c5c6f73b211dd
+1980-02-10,clubs,italy,Milan,Ac Perugia Calcio,H,7d0c875e42081f3c
+1980-02-10,clubs,italy,Lazio,Ascoli Calcio,H,a3a101a6432a7b04
+1980-02-10,clubs,italy,Cagliari,US Catanzaro,A,2f332565ffb7a651
+1980-02-10,clubs,italy,Bologna,US Avellino,H,6f8799f9a814f326
+1980-02-10,clubs,italy,Ascoli Calcio,Lazio,A,55fba681b4f8db29
+1980-02-10,clubs,italy,Acf Fiorentina,Pescara Calcio,A,3fd67f300580973e
+1980-02-09,clubs,germany,TSV 1860 Muenchen,Bochum,A,2e26dc66c06de224
+1980-02-09,clubs,germany,Stuttgart,1 FC Koeln,A,b51c28406af491db
+1980-02-09,clubs,germany,MSV Duisburg,FC Schalke 04,H,f27b2943fd2e8983
+1980-02-09,clubs,germany,KSC Uerdingen 05,Borussia Dortmund,H,f384aa7bd4494e08
+1980-02-09,clubs,germany,FC Schalke 04,MSV Duisburg,A,b3cb1e35d67cd10e
+1980-02-09,clubs,germany,Eintracht Braunschweig,Eintracht Frankfurt,A,f897190fd3a17e80
+1980-02-09,clubs,germany,Bochum,TSV 1860 Muenchen,H,f586ffaae049a797
+1980-02-09,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,A,570bcf3e433ddfaa
+1980-02-09,clubs,germany,1 FC Koeln,Stuttgart,H,636145dd661f95ad
+1980-02-09,clubs,england,Wolverhampton Wanderers,Manchester United,A,4db9e3c88c6cd252
+1980-02-09,clubs,england,West Bromwich Albion,Tottenham Hotspur,H,bb5f2dde4d524fbe
+1980-02-09,clubs,england,Stoke City,Crystal Palace,A,492af861904836ee
+1980-02-09,clubs,england,Norwich City,Liverpool,H,a1caf3f1280705de
+1980-02-09,clubs,england,Middlesbrough FC,Derby County,H,85d3df3134506c2c
+1980-02-09,clubs,england,Derby County,Middlesbrough FC,A,7d9bae45012f92c8
+1980-02-09,clubs,england,Crystal Palace,Stoke City,H,a199ecbe76e72e92
+1980-02-09,clubs,england,Bristol City,Nottingham Forest,A,6c9f04df6bc41fdf
+1980-02-09,clubs,england,Brighton & Hove Albion,Southampton,A,778127b39d8c84ef
+1980-02-09,clubs,england,Bolton Wanderers,Leeds United,A,cb1c90722e604be3
+1980-02-03,clubs,spain,Ud Salamanca,Valencia,H,7bc0317432bf1811
+1980-02-03,clubs,spain,Sporting Gijon,Atlético Madrid,H,23692ccd7bf0969e
+1980-02-03,clubs,spain,Sevilla,Burgos CF,A,ef97e4a2ea8c284e
+1980-02-03,clubs,spain,Real Zaragoza,AD Almeria,H,3aaf22a01a31d948
+1980-02-03,clubs,spain,Real Betis,FC Barcelona,H,e806e84eefcce3ca
+1980-02-03,clubs,spain,Rayo Vallecano,Real Madrid,A,8642602af03ae69f
+1980-02-03,clubs,spain,Malaga CF,Espanyol,A,910a80f25c09dd58
+1980-02-03,clubs,spain,Las Palmas,Hercules CF,A,4ae54df4a9d797a0
+1980-02-03,clubs,spain,Hercules CF,Las Palmas,H,e0a9b7cf30cddd3e
+1980-02-03,clubs,spain,Espanyol,Malaga CF,H,a5f4b83ebe727ff6
+1980-02-03,clubs,spain,Burgos CF,Sevilla,H,98f62f15cedf4343
+1980-02-03,clubs,spain,Atlético Madrid,Sporting Gijon,A,1ef82b6cf3def52f
+1980-02-03,clubs,spain,Athletic Club,Real Sociedad,A,3bb43948b1939e13
+1980-02-03,clubs,spain,AD Almeria,Real Zaragoza,A,6b196dd370f3415e
+1980-02-03,clubs,italy,Udinese,Cagliari,A,4e278bbd0184dafa
+1980-02-03,clubs,italy,US Catanzaro,US Avellino,A,9d3566fff64a8d68
+1980-02-03,clubs,italy,US Avellino,US Catanzaro,H,b13512f2a848fecf
+1980-02-03,clubs,italy,Roma,Napoli,H,edc01a8c54fac3a1
+1980-02-03,clubs,italy,Pescara Calcio,Ascoli Calcio,A,cce17fd9023e1c1a
+1980-02-03,clubs,italy,Napoli,Roma,A,616c5c6f73b211dd
+1980-02-03,clubs,italy,Milan,Juventus FC,A,7d0c875e42081f3c
+1980-02-03,clubs,italy,Lazio,Ac Perugia Calcio,A,a3a101a6432a7b04
+1980-02-03,clubs,italy,Cagliari,Udinese,H,2f332565ffb7a651
+1980-02-03,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+1980-02-03,clubs,italy,Ascoli Calcio,Pescara Calcio,H,55fba681b4f8db29
+1980-02-03,clubs,italy,Acf Fiorentina,Torino,H,3fd67f300580973e
+1980-02-03,clubs,france,Olympique Marseille,Angers SCO,H,45f969945a0ae252
+1980-02-03,clubs,france,Olympique Lyon,Nimes Olympique,H,68b0af9d16efc74c
+1980-02-03,clubs,france,Nimes Olympique,Olympique Lyon,A,c100465ffa449fef
+1980-02-03,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+1980-02-02,clubs,germany,Werder Bremen,Borussia Dortmund,A,82a910ea542872b8
+1980-02-02,clubs,germany,TSV 1860 Muenchen,KSC Uerdingen 05,H,2e26dc66c06de224
+1980-02-02,clubs,germany,Stuttgart,Eintracht Frankfurt,H,b51c28406af491db
+1980-02-02,clubs,germany,MSV Duisburg,Bayer Leverkusen,A,f27b2943fd2e8983
+1980-02-02,clubs,germany,KSC Uerdingen 05,TSV 1860 Muenchen,A,f384aa7bd4494e08
+1980-02-02,clubs,germany,Hertha BSC Berlin,FC Schalke 04,A,ab41d274d5082610
+1980-02-02,clubs,germany,Fortuna Duesseldorf,1 FC Koeln,H,1194a6ceca28683d
+1980-02-02,clubs,germany,FC Schalke 04,Hertha BSC Berlin,H,b3cb1e35d67cd10e
+1980-02-02,clubs,germany,Eintracht Braunschweig,1 FC Kaiserslautern,H,f897190fd3a17e80
+1980-02-02,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+1980-02-02,clubs,germany,Bayer Leverkusen,MSV Duisburg,H,570bcf3e433ddfaa
+1980-02-02,clubs,germany,1 FC Koeln,Fortuna Duesseldorf,A,636145dd661f95ad
+1980-02-02,clubs,france,Strasbourg,Lille,A,989ee598a807eef9
+1980-02-02,clubs,france,Stade Laval,As Nancy,H,3832fabdfb670993
+1980-02-02,clubs,france,SC Bastia,Nice,H,884c6001a226ce83
+1980-02-02,clubs,france,Nice,SC Bastia,A,37fff448d1b95903
+1980-02-02,clubs,france,Monaco,Lens,H,24bcdf7b1e67a5a9
+1980-02-02,clubs,france,Lille,Strasbourg,H,974cd1198b072da2
+1980-02-02,clubs,france,FC Metz,Valenciennes FC,H,31dceea6663d8e3c
+1980-02-02,clubs,france,Brest,PSG,H,637a68f0a5a87285
+1980-02-02,clubs,france,As Nancy,Stade Laval,A,1637d0f871dc31d6
+1980-02-02,clubs,england,Wolverhampton Wanderers,Everton,H,4db9e3c88c6cd252
+1980-02-02,clubs,england,West Bromwich Albion,Manchester City,A,bb5f2dde4d524fbe
+1980-02-02,clubs,england,Stoke City,Bristol City,H,492af861904836ee
+1980-02-02,clubs,england,Derby County,Manchester United,H,7d9bae45012f92c8
+1980-02-02,clubs,england,Crystal Palace,Aston Villa,A,a199ecbe76e72e92
+1980-02-02,clubs,england,Bristol City,Stoke City,A,6c9f04df6bc41fdf
+1980-02-02,clubs,england,Brighton & Hove Albion,Ipswich Town,A,778127b39d8c84ef
+1980-01-27,clubs,spain,Ud Salamanca,Athletic Club,A,7bc0317432bf1811
+1980-01-27,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1980-01-27,clubs,spain,Real Betis,Rayo Vallecano,A,e806e84eefcce3ca
+1980-01-27,clubs,spain,Rayo Vallecano,Real Betis,H,8642602af03ae69f
+1980-01-27,clubs,spain,Malaga CF,Burgos CF,H,910a80f25c09dd58
+1980-01-27,clubs,spain,Las Palmas,Real Sociedad,H,4ae54df4a9d797a0
+1980-01-27,clubs,spain,Hercules CF,Atlético Madrid,A,e0a9b7cf30cddd3e
+1980-01-27,clubs,spain,Espanyol,AD Almeria,A,a5f4b83ebe727ff6
+1980-01-27,clubs,spain,Burgos CF,Malaga CF,A,98f62f15cedf4343
+1980-01-27,clubs,spain,Atlético Madrid,Hercules CF,H,1ef82b6cf3def52f
+1980-01-27,clubs,spain,Athletic Club,Ud Salamanca,H,3bb43948b1939e13
+1980-01-27,clubs,spain,AD Almeria,Espanyol,H,6b196dd370f3415e
+1980-01-27,clubs,italy,Udinese,Ac Perugia Calcio,H,4e278bbd0184dafa
+1980-01-27,clubs,italy,US Catanzaro,Ascoli Calcio,H,9d3566fff64a8d68
+1980-01-27,clubs,italy,US Avellino,Torino,A,b13512f2a848fecf
+1980-01-27,clubs,italy,Roma,Bologna,A,edc01a8c54fac3a1
+1980-01-27,clubs,italy,Pescara Calcio,Juventus FC,H,cce17fd9023e1c1a
+1980-01-27,clubs,italy,Napoli,Acf Fiorentina,H,616c5c6f73b211dd
+1980-01-27,clubs,italy,Milan,Cagliari,H,7d0c875e42081f3c
+1980-01-27,clubs,italy,Lazio,Inter,H,a3a101a6432a7b04
+1980-01-27,clubs,italy,Cagliari,Milan,A,2f332565ffb7a651
+1980-01-27,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+1980-01-27,clubs,italy,Ascoli Calcio,US Catanzaro,A,55fba681b4f8db29
+1980-01-27,clubs,italy,Acf Fiorentina,Napoli,A,3fd67f300580973e
+1980-01-27,clubs,france,Stade Laval,Saint-Étienne,A,3832fabdfb670993
+1980-01-27,clubs,france,Nimes Olympique,FC Metz,H,c100465ffa449fef
+1980-01-27,clubs,france,Nice,Girondins Bordeaux,H,37fff448d1b95903
+1980-01-27,clubs,france,Monaco,PSG,A,24bcdf7b1e67a5a9
+1980-01-27,clubs,france,FC Metz,Nimes Olympique,A,31dceea6663d8e3c
+1980-01-26,clubs,spain,Sporting Gijon,Sevilla,A,23692ccd7bf0969e
+1980-01-26,clubs,spain,Sevilla,Sporting Gijon,H,ef97e4a2ea8c284e
+1980-01-26,clubs,germany,Werder Bremen,TSV 1860 Muenchen,H,82a910ea542872b8
+1980-01-26,clubs,germany,TSV 1860 Muenchen,Werder Bremen,A,2e26dc66c06de224
+1980-01-26,clubs,germany,Stuttgart,1 FC Kaiserslautern,A,b51c28406af491db
+1980-01-26,clubs,germany,MSV Duisburg,Eintracht Braunschweig,H,f27b2943fd2e8983
+1980-01-26,clubs,germany,KSC Uerdingen 05,Bochum,A,f384aa7bd4494e08
+1980-01-26,clubs,germany,Hertha BSC Berlin,Bayer Leverkusen,H,ab41d274d5082610
+1980-01-26,clubs,germany,Fortuna Duesseldorf,Eintracht Frankfurt,A,1194a6ceca28683d
+1980-01-26,clubs,germany,FC Schalke 04,Bayern München,A,b3cb1e35d67cd10e
+1980-01-26,clubs,germany,Eintracht Braunschweig,MSV Duisburg,A,f897190fd3a17e80
+1980-01-26,clubs,germany,Bochum,KSC Uerdingen 05,H,f586ffaae049a797
+1980-01-26,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,A,570bcf3e433ddfaa
+1980-01-26,clubs,germany,1 FC Koeln,Borussia Dortmund,H,636145dd661f95ad
+1980-01-26,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+1980-01-26,clubs,france,SC Bastia,Valenciennes FC,A,884c6001a226ce83
+1980-01-26,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+1980-01-26,clubs,france,Olympique Lyon,Strasbourg,A,68b0af9d16efc74c
+1980-01-26,clubs,france,Lille,Angers SCO,A,974cd1198b072da2
+1980-01-26,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+1980-01-26,clubs,france,Brest,Nantes,H,637a68f0a5a87285
+1980-01-26,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+1980-01-26,clubs,england,West Bromwich Albion,Crystal Palace,A,bb5f2dde4d524fbe
+1980-01-26,clubs,england,Crystal Palace,West Bromwich Albion,H,a199ecbe76e72e92
+1980-01-20,clubs,spain,Ud Salamanca,Las Palmas,A,7bc0317432bf1811
+1980-01-20,clubs,spain,Sporting Gijon,Malaga CF,A,23692ccd7bf0969e
+1980-01-20,clubs,spain,Sevilla,Hercules CF,H,ef97e4a2ea8c284e
+1980-01-20,clubs,spain,Real Zaragoza,Rayo Vallecano,A,3aaf22a01a31d948
+1980-01-20,clubs,spain,Real Betis,Valencia,A,e806e84eefcce3ca
+1980-01-20,clubs,spain,Rayo Vallecano,Real Zaragoza,H,8642602af03ae69f
+1980-01-20,clubs,spain,Malaga CF,Sporting Gijon,H,910a80f25c09dd58
+1980-01-20,clubs,spain,Las Palmas,Ud Salamanca,H,4ae54df4a9d797a0
+1980-01-20,clubs,spain,Hercules CF,Sevilla,A,e0a9b7cf30cddd3e
+1980-01-20,clubs,spain,Espanyol,Burgos CF,A,a5f4b83ebe727ff6
+1980-01-20,clubs,spain,Burgos CF,Espanyol,H,98f62f15cedf4343
+1980-01-20,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+1980-01-20,clubs,spain,Athletic Club,Real Madrid,H,3bb43948b1939e13
+1980-01-20,clubs,spain,AD Almeria,FC Barcelona,A,6b196dd370f3415e
+1980-01-20,clubs,italy,Udinese,Inter,A,4e278bbd0184dafa
+1980-01-20,clubs,italy,US Catanzaro,Juventus FC,A,9d3566fff64a8d68
+1980-01-20,clubs,italy,US Avellino,Milan,H,b13512f2a848fecf
+1980-01-20,clubs,italy,Roma,Pescara Calcio,H,edc01a8c54fac3a1
+1980-01-20,clubs,italy,Pescara Calcio,Roma,A,cce17fd9023e1c1a
+1980-01-20,clubs,italy,Napoli,Cagliari,A,616c5c6f73b211dd
+1980-01-20,clubs,italy,Milan,US Avellino,A,7d0c875e42081f3c
+1980-01-20,clubs,italy,Lazio,Acf Fiorentina,A,a3a101a6432a7b04
+1980-01-20,clubs,italy,Cagliari,Napoli,H,2f332565ffb7a651
+1980-01-20,clubs,italy,Bologna,Ac Perugia Calcio,A,6f8799f9a814f326
+1980-01-20,clubs,italy,Ascoli Calcio,Torino,H,55fba681b4f8db29
+1980-01-20,clubs,italy,Acf Fiorentina,Lazio,H,3fd67f300580973e
+1980-01-20,clubs,france,Olympique Marseille,As Nancy,H,45f969945a0ae252
+1980-01-20,clubs,france,Olympique Lyon,Nice,H,68b0af9d16efc74c
+1980-01-20,clubs,france,Nimes Olympique,Girondins Bordeaux,A,c100465ffa449fef
+1980-01-20,clubs,france,Nice,Olympique Lyon,A,37fff448d1b95903
+1980-01-20,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+1980-01-20,clubs,france,As Nancy,Olympique Marseille,A,1637d0f871dc31d6
+1980-01-19,clubs,germany,Werder Bremen,KSC Uerdingen 05,A,82a910ea542872b8
+1980-01-19,clubs,germany,TSV 1860 Muenchen,1 FC Koeln,H,2e26dc66c06de224
+1980-01-19,clubs,germany,Stuttgart,MSV Duisburg,H,b51c28406af491db
+1980-01-19,clubs,germany,MSV Duisburg,Stuttgart,A,f27b2943fd2e8983
+1980-01-19,clubs,germany,KSC Uerdingen 05,Werder Bremen,H,f384aa7bd4494e08
+1980-01-19,clubs,germany,Hertha BSC Berlin,Eintracht Braunschweig,A,ab41d274d5082610
+1980-01-19,clubs,germany,Fortuna Duesseldorf,1 FC Kaiserslautern,H,1194a6ceca28683d
+1980-01-19,clubs,germany,FC Schalke 04,Borussia M'gladbach,H,b3cb1e35d67cd10e
+1980-01-19,clubs,germany,Eintracht Braunschweig,Hertha BSC Berlin,H,f897190fd3a17e80
+1980-01-19,clubs,germany,Bochum,Hamburger SV,A,f586ffaae049a797
+1980-01-19,clubs,germany,Bayer Leverkusen,Bayern München,H,570bcf3e433ddfaa
+1980-01-19,clubs,germany,1 FC Koeln,TSV 1860 Muenchen,A,636145dd661f95ad
+1980-01-19,clubs,france,Strasbourg,Nantes,A,989ee598a807eef9
+1980-01-19,clubs,france,Stade Laval,PSG,H,3832fabdfb670993
+1980-01-19,clubs,france,SC Bastia,Angers SCO,H,884c6001a226ce83
+1980-01-19,clubs,france,Monaco,Brest,H,24bcdf7b1e67a5a9
+1980-01-19,clubs,france,Lille,Valenciennes FC,H,974cd1198b072da2
+1980-01-19,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+1980-01-19,clubs,france,Brest,Monaco,A,637a68f0a5a87285
+1980-01-19,clubs,england,Wolverhampton Wanderers,Crystal Palace,A,4db9e3c88c6cd252
+1980-01-19,clubs,england,Derby County,Arsenal FC,A,7d9bae45012f92c8
+1980-01-19,clubs,england,Crystal Palace,Wolverhampton Wanderers,H,a199ecbe76e72e92
+1980-01-19,clubs,england,Bristol City,Ipswich Town,H,6c9f04df6bc41fdf
+1980-01-19,clubs,england,Brighton & Hove Albion,Tottenham Hotspur,H,778127b39d8c84ef
+1980-01-13,clubs,spain,Ud Salamanca,Atlético Madrid,H,7bc0317432bf1811
+1980-01-13,clubs,spain,Sporting Gijon,Burgos CF,H,23692ccd7bf0969e
+1980-01-13,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+1980-01-13,clubs,spain,Real Zaragoza,Valencia,H,3aaf22a01a31d948
+1980-01-13,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+1980-01-13,clubs,spain,Rayo Vallecano,AD Almeria,A,8642602af03ae69f
+1980-01-13,clubs,spain,Malaga CF,Hercules CF,A,910a80f25c09dd58
+1980-01-13,clubs,spain,Las Palmas,Real Madrid,A,4ae54df4a9d797a0
+1980-01-13,clubs,spain,Hercules CF,Malaga CF,H,e0a9b7cf30cddd3e
+1980-01-13,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+1980-01-13,clubs,spain,Burgos CF,Sporting Gijon,A,98f62f15cedf4343
+1980-01-13,clubs,spain,Atlético Madrid,Ud Salamanca,A,1ef82b6cf3def52f
+1980-01-13,clubs,spain,Athletic Club,Real Betis,A,3bb43948b1939e13
+1980-01-13,clubs,spain,AD Almeria,Rayo Vallecano,H,6b196dd370f3415e
+1980-01-13,clubs,italy,Udinese,Acf Fiorentina,H,4e278bbd0184dafa
+1980-01-13,clubs,italy,US Catanzaro,Ac Perugia Calcio,H,9d3566fff64a8d68
+1980-01-13,clubs,italy,US Avellino,Lazio,A,b13512f2a848fecf
+1980-01-13,clubs,italy,Roma,Milan,A,edc01a8c54fac3a1
+1980-01-13,clubs,italy,Pescara Calcio,Inter,H,cce17fd9023e1c1a
+1980-01-13,clubs,italy,Napoli,Ascoli Calcio,H,616c5c6f73b211dd
+1980-01-13,clubs,italy,Milan,Roma,H,7d0c875e42081f3c
+1980-01-13,clubs,italy,Lazio,US Avellino,H,a3a101a6432a7b04
+1980-01-13,clubs,italy,Cagliari,Torino,A,2f332565ffb7a651
+1980-01-13,clubs,italy,Bologna,Juventus FC,H,6f8799f9a814f326
+1980-01-13,clubs,italy,Ascoli Calcio,Napoli,A,55fba681b4f8db29
+1980-01-13,clubs,italy,Acf Fiorentina,Udinese,A,3fd67f300580973e
+1980-01-12,clubs,england,Wolverhampton Wanderers,Bristol City,H,4db9e3c88c6cd252
+1980-01-12,clubs,england,West Bromwich Albion,Nottingham Forest,A,bb5f2dde4d524fbe
+1980-01-12,clubs,england,Stoke City,Ipswich Town,H,492af861904836ee
+1980-01-12,clubs,england,Norwich City,Coventry City,H,a1caf3f1280705de
+1980-01-12,clubs,england,Middlesbrough FC,Manchester United,H,85d3df3134506c2c
+1980-01-12,clubs,england,Derby County,Crystal Palace,H,7d9bae45012f92c8
+1980-01-12,clubs,england,Crystal Palace,Derby County,A,a199ecbe76e72e92
+1980-01-12,clubs,england,Bristol City,Wolverhampton Wanderers,A,6c9f04df6bc41fdf
+1980-01-12,clubs,england,Brighton & Hove Albion,Bolton Wanderers,A,778127b39d8c84ef
+1980-01-12,clubs,england,Bolton Wanderers,Brighton & Hove Albion,H,cb1c90722e604be3
+1980-01-06,clubs,turkey,Zonguldak Koemuerspor,Diyarbakirspor,H,0c021427038166c2
+1980-01-06,clubs,turkey,Rizespor,Orduspor,A,53b531a39a4c94bc
+1980-01-06,clubs,turkey,Orduspor,Rizespor,H,1bfd12cf76161720
+1980-01-06,clubs,turkey,Kayserispor,Fenerbahçe,H,bfd9e59bc01380b6
+1980-01-06,clubs,turkey,Göztepe,Gaziantepspor,H,eb1ebbbc20b41e20
+1980-01-06,clubs,turkey,Gaziantepspor,Göztepe,A,8c2efdad726cc7f7
+1980-01-06,clubs,turkey,Fenerbahçe,Kayserispor,A,cdec96e18b6e5aa9
+1980-01-06,clubs,turkey,Eskisehirspor,Adana Demirspor,A,5be531bc6f520119
+1980-01-06,clubs,turkey,Diyarbakirspor,Zonguldak Koemuerspor,A,3829e93988345711
+1980-01-06,clubs,turkey,Bursaspor,Altay Izmir,H,7b7562c06b8a1f4a
+1980-01-06,clubs,turkey,Beşiktaş,Trabzonspor,A,300d2235840cd74a
+1980-01-06,clubs,turkey,Altay Izmir,Bursaspor,A,3512008f1ede8764
+1980-01-06,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+1980-01-06,clubs,turkey,Adana Demirspor,Eskisehirspor,H,dac6d1f94565f6c3
+1980-01-06,clubs,spain,Ud Salamanca,Sevilla,A,7bc0317432bf1811
+1980-01-06,clubs,spain,Sporting Gijon,Espanyol,A,23692ccd7bf0969e
+1980-01-06,clubs,spain,Sevilla,Ud Salamanca,H,ef97e4a2ea8c284e
+1980-01-06,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1980-01-06,clubs,spain,Real Betis,Las Palmas,A,e806e84eefcce3ca
+1980-01-06,clubs,spain,Rayo Vallecano,FC Barcelona,H,8642602af03ae69f
+1980-01-06,clubs,spain,Malaga CF,Real Sociedad,H,910a80f25c09dd58
+1980-01-06,clubs,spain,Las Palmas,Real Betis,H,4ae54df4a9d797a0
+1980-01-06,clubs,spain,Hercules CF,Burgos CF,A,e0a9b7cf30cddd3e
+1980-01-06,clubs,spain,Espanyol,Sporting Gijon,H,a5f4b83ebe727ff6
+1980-01-06,clubs,spain,Burgos CF,Hercules CF,H,98f62f15cedf4343
+1980-01-06,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+1980-01-06,clubs,spain,Athletic Club,Real Zaragoza,H,3bb43948b1939e13
+1980-01-06,clubs,spain,AD Almeria,Valencia,A,6b196dd370f3415e
+1980-01-06,clubs,italy,Udinese,Pescara Calcio,H,4e278bbd0184dafa
+1980-01-06,clubs,italy,US Catanzaro,Napoli,A,9d3566fff64a8d68
+1980-01-06,clubs,italy,US Avellino,Roma,A,b13512f2a848fecf
+1980-01-06,clubs,italy,Roma,US Avellino,H,edc01a8c54fac3a1
+1980-01-06,clubs,italy,Pescara Calcio,Udinese,A,cce17fd9023e1c1a
+1980-01-06,clubs,italy,Napoli,US Catanzaro,H,616c5c6f73b211dd
+1980-01-06,clubs,italy,Milan,Lazio,H,7d0c875e42081f3c
+1980-01-06,clubs,italy,Lazio,Milan,A,a3a101a6432a7b04
+1980-01-06,clubs,italy,Cagliari,Ac Perugia Calcio,A,2f332565ffb7a651
+1980-01-06,clubs,italy,Bologna,Torino,A,6f8799f9a814f326
+1980-01-06,clubs,italy,Ascoli Calcio,Inter,H,55fba681b4f8db29
+1980-01-06,clubs,italy,Acf Fiorentina,Juventus FC,H,3fd67f300580973e
+1980-01-01,clubs,england,West Bromwich Albion,Ipswich Town,A,bb5f2dde4d524fbe
+1980-01-01,clubs,england,Norwich City,Crystal Palace,A,a1caf3f1280705de
+1980-01-01,clubs,england,Middlesbrough FC,Coventry City,A,85d3df3134506c2c
+1980-01-01,clubs,england,Derby County,Leeds United,A,7d9bae45012f92c8
+1980-01-01,clubs,england,Bristol City,Brighton & Hove Albion,H,6c9f04df6bc41fdf
+1980-01-01,clubs,england,Brighton & Hove Albion,Bristol City,A,778127b39d8c84ef

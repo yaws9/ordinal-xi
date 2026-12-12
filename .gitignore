@@ -1,0 +1,11 @@
+
+__pycache__/
+*.pyc
+/live-runtime/node_modules/
+/live-runtime/public/
+/live-runtime/dist/
+/live-runtime/.wrangler/
+/live-runtime/.vinext/
+/live-runtime/.sites-runtime/
+/dist/client/
+/dist/server/

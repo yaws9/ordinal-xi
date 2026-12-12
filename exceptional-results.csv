@@ -1,0 +1,41 @@
+date,competition,home,away,official_home,official_away,on_field_home,on_field_away,status,source
+1965-12-01,UEFA CL,Derry City,Anderlecht,0,3,,,unplayed_then_awarded,https://rsssf.org/ec/ec196566.html
+1991-03-20,UEFA CL,Olympique Marseille,Milan,3,0,1,0,abandoned_then_awarded,https://en.wikipedia.org/wiki/1990%E2%80%9391_European_Cup
+1992-09-30,UEFA CL,Leeds United,Stuttgart,3,0,4,1,completed_then_awarded,https://www.uefa.com/uefachampionsleague/match/6737/
+2001-08-22,UEFA CL,FC Wacker Innsbruck,Lokomotiv Moskva,,,0,1,void_and_replayed_2001-09-08,https://www.uefa.com/newsfiles/5166.pdf
+2004-09-15,UEFA CL,Roma,Dynamo Kyiv,0,3,0,1,abandoned_then_awarded,https://www.uefa.com/uefachampionsleague/news/01a1-0e6b16a30c56-e755b7f91769-1000--dynamo-handed-victory/
+2010-06-29,UEFA CL,FC Santa Coloma,Birkirkara FC,0,3,,,unplayed_then_awarded,https://www.uefa.com/uefachampionsleague/news/01e7-0ea187bc2a42-6f623f951a7c-1000--fc-santa-coloma-must-forfeit-cancelled-match/
+2020-08-11,UEFA CL,Drita,Linfield,0,3,,,unplayed_then_awarded,https://www.uefa.com/news-media/news/0260-101d753d1c07-49ff9213820b-1000--ab-kf-drita-v-linfield-fc/
+2020-08-21,UEFA CL,KÍ,Slovan Bratislava,3,0,,,unplayed_then_awarded,https://www.uefa.com/news-media/news/0260-1035795da3be-41fdb8281cb1-1000--uefa-appeals-body-renders-decision-on-ucl-first-qualifying-r/
+2021-12-21,italy,Udinese,Salernitana Calcio 1919,,,,,rescheduled_2022-04-20,https://www.udinese.it/news/squadra/udinese-salernitana-0-1
+2023-03-05,turkey,Adana Demirspor,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-03-05,turkey,Gaziantep FK,Galatasaray,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-03-12,turkey,Hatayspor,Konyaspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-03-12,turkey,Umraniyespor,Gaziantep FK,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-03-19,turkey,Gaziantep FK,Trabzonspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-03-19,turkey,Kayserispor,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-02,turkey,Gaziantep FK,Kasımpaşa,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-02,turkey,Hatayspor,Sivasspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-09,turkey,Adana Demirspor,Gaziantep FK,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-09,turkey,Alanyaspor,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-16,turkey,Gaziantep FK,Konyaspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-16,turkey,Hatayspor,Fatih Karaguemruek SK,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-19,turkey,Beşiktaş,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-23,turkey,Gaziantep FK,Alanyaspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-23,turkey,Hatayspor,Mke Ankaraguecue,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-30,turkey,Kayserispor,Gaziantep FK,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-04-30,turkey,İstanbul Başakşehir,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-07,turkey,Gaziantep FK,Fatih Karaguemruek SK,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-07,turkey,Hatayspor,Istanbulspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-17,turkey,Beşiktaş,Gaziantep FK,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-17,turkey,Giresunspor,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-21,turkey,Gaziantep FK,Giresunspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-21,turkey,Hatayspor,Fenerbahçe,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-30,turkey,Hatayspor,Umraniyespor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-05-30,turkey,İstanbul Başakşehir,Gaziantep FK,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-06-03,turkey,Antalyaspor,Hatayspor,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-06-03,turkey,Gaziantep FK,Istanbulspor,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-06-07,turkey,Fenerbahçe,Gaziantep FK,3,0,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2023-06-07,turkey,Hatayspor,Galatasaray,0,3,,,unplayed_then_awarded,https://www.tff.org/Default.aspx?ftxtId=39572&pageId=200
+2024-12-14,germany,Union Berlin,Bochum,0,2,1,1,abandoned_then_awarded,https://www.bundesliga.com/en/bundesliga/news/dfb-rules-in-favour-of-bochum-win-union-berlin-lighter-hit-player-appeal-30346
+2025-02-09,turkey,Galatasaray,Adana Demirspor,3,0,1,0,abandoned_then_awarded,https://www.tff.org/Default.aspx?macId=264193&pageID=29

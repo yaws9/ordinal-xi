@@ -1,0 +1,2733 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+1998-12-29,clubs,england,Afc Wimbledon,Leeds United,A,d863e9b57450bd14
+1998-12-28,clubs,england,Sheffield Wednesday,Aston Villa,A,5052776f2d98140c
+1998-12-28,clubs,england,Nottingham Forest,Southampton,H,3f840e06f92c5629
+1998-12-28,clubs,england,Middlesbrough FC,Derby County,A,85d3df3134506c2c
+1998-12-28,clubs,england,Derby County,Middlesbrough FC,H,7d9bae45012f92c8
+1998-12-28,clubs,england,Charlton Athletic,Arsenal FC,H,f6e2879beeb66a51
+1998-12-28,clubs,england,Blackburn Rovers,Leicester City,A,177b934add30b0cc
+1998-12-26,clubs,england,Sheffield Wednesday,Leicester City,H,5052776f2d98140c
+1998-12-26,clubs,england,Nottingham Forest,Manchester United,A,3f840e06f92c5629
+1998-12-26,clubs,england,Middlesbrough FC,Liverpool,H,85d3df3134506c2c
+1998-12-26,clubs,england,Derby County,Everton,A,7d9bae45012f92c8
+1998-12-26,clubs,england,Charlton Athletic,Afc Wimbledon,A,f6e2879beeb66a51
+1998-12-26,clubs,england,Blackburn Rovers,Aston Villa,H,177b934add30b0cc
+1998-12-26,clubs,england,Afc Wimbledon,Charlton Athletic,H,d863e9b57450bd14
+1998-12-21,clubs,england,Charlton Athletic,Aston Villa,H,f6e2879beeb66a51
+1998-12-20,clubs,turkey,Sakaryaspor,Mke Ankaraguecue,A,875d3876f40ebba3
+1998-12-20,clubs,turkey,Mke Ankaraguecue,Sakaryaspor,H,507b1759dca82a20
+1998-12-20,clubs,turkey,Kocaelispor,Adanaspor,H,23e6e8e445631142
+1998-12-20,clubs,turkey,Karabuekspor,Altay Izmir,A,e8b3c5f69b44df9b
+1998-12-20,clubs,turkey,Genclerbirligi,Istanbulspor,A,015743e659748b35
+1998-12-20,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+1998-12-20,clubs,turkey,Fenerbahçe,Erzurumspor,A,cdec96e18b6e5aa9
+1998-12-20,clubs,turkey,Erzurumspor,Fenerbahçe,H,f52f5365265c7ec0
+1998-12-20,clubs,turkey,Canakkale Dardanelspor,Beşiktaş,A,8add18dadc69ba46
+1998-12-20,clubs,turkey,Altay Izmir,Karabuekspor,H,3512008f1ede8764
+1998-12-20,clubs,turkey,Adanaspor,Kocaelispor,A,68aa0c41e6ebb1bf
+1998-12-20,clubs,spain,Villarreal,Athletic Club,H,8aa52fc18a48caea
+1998-12-20,clubs,spain,Ud Salamanca,Deportivo Alavés,A,7bc0317432bf1811
+1998-12-20,clubs,spain,Real Zaragoza,Atlético Madrid,A,3aaf22a01a31d948
+1998-12-20,clubs,spain,Real Valladolid,FC Barcelona,H,483cca08a44a67f8
+1998-12-20,clubs,spain,Real Oviedo,Real Madrid,H,32ddc885bee8f483
+1998-12-20,clubs,spain,Racing Santander,Mallorca,A,9f3dd6df9820a704
+1998-12-20,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+1998-12-20,clubs,spain,Deportivo Alavés,Ud Salamanca,H,f4d7f7b76713f15e
+1998-12-20,clubs,spain,Celta de Vigo,Real Sociedad,A,12b31b4dfb4f7b0d
+1998-12-20,clubs,spain,CD Tenerife,CF Extremadura,H,423cf5cf7c13e08f
+1998-12-20,clubs,italy,Vicenza Calcio,Venezia,H,15f7285db335a757
+1998-12-20,clubs,italy,Venezia,Vicenza Calcio,A,d2819465319d1016
+1998-12-20,clubs,italy,Sampdoria,Milan,H,ec3f12672909af1d
+1998-12-20,clubs,italy,Salernitana Calcio 1919,Juventus FC,A,b1fe2fff461db5b8
+1998-12-20,clubs,italy,Piacenza Calcio,As Bari,H,e5205ba2a0882c73
+1998-12-20,clubs,italy,Parma,Empoli,A,2b8e14b5da096260
+1998-12-20,clubs,italy,Milan,Sampdoria,A,7d0c875e42081f3c
+1998-12-20,clubs,italy,Inter,Roma,H,acd92853e730ad67
+1998-12-20,clubs,italy,Empoli,Parma,H,a41dcbdf856bdb5a
+1998-12-20,clubs,italy,Bologna,Cagliari,A,6f8799f9a814f326
+1998-12-20,clubs,italy,As Bari,Piacenza Calcio,A,f13d9b6fa3b70646
+1998-12-19,clubs,turkey,Trabzonspor,Antalyaspor,A,1c1547d5b6f6009d
+1998-12-19,clubs,turkey,Antalyaspor,Trabzonspor,H,0f331d8ff8f7030c
+1998-12-19,clubs,spain,Real Betis,Deportivo La Coruna,A,e806e84eefcce3ca
+1998-12-19,clubs,spain,Deportivo La Coruna,Real Betis,H,998b67da988e154f
+1998-12-19,clubs,germany,Wolfsburg,Bayern München,A,193e6f3a65c9e26d
+1998-12-19,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,A,2e26dc66c06de224
+1998-12-19,clubs,germany,Hansa Rostock,Bayer Leverkusen,H,edef767088fcf0a1
+1998-12-19,clubs,germany,Hamburger SV,1 FC Nuernberg,H,0dad850772c36082
+1998-12-19,clubs,germany,Borussia M'gladbach,FC Schalke 04,A,ece04803587fb1db
+1998-12-19,clubs,germany,1 FC Nuernberg,Hamburger SV,A,2d772881db7ee61e
+1998-12-19,clubs,france,Toulouse,Montpellier,H,b65339060b103baf
+1998-12-19,clubs,france,Strasbourg,Rennes,H,989ee598a807eef9
+1998-12-19,clubs,france,SC Bastia,Auxerre,H,884c6001a226ce83
+1998-12-19,clubs,france,Rennes,Strasbourg,A,3f73762ddb9ab63e
+1998-12-19,clubs,france,Olympique Marseille,Le Havre,H,45f969945a0ae252
+1998-12-19,clubs,france,Montpellier,Toulouse,A,443d7ac653a37171
+1998-12-19,clubs,france,Monaco,Olympique Lyon,H,24bcdf7b1e67a5a9
+1998-12-19,clubs,france,Lens,As Nancy,A,b6cd71cad93bcccc
+1998-12-19,clubs,france,Le Havre,Olympique Marseille,A,dcaf867bea8510e3
+1998-12-19,clubs,france,Girondins Bordeaux,FC Metz,H,a890d5fcea13fd8f
+1998-12-19,clubs,france,FC Sochaux,Nantes,H,96a24f08840ded0b
+1998-12-19,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+1998-12-19,clubs,france,Auxerre,SC Bastia,A,d7af7b19f7f8def1
+1998-12-19,clubs,england,Sheffield Wednesday,Liverpool,A,5052776f2d98140c
+1998-12-19,clubs,england,Nottingham Forest,Blackburn Rovers,H,3f840e06f92c5629
+1998-12-19,clubs,england,Middlesbrough FC,Manchester United,A,85d3df3134506c2c
+1998-12-19,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1998-12-19,clubs,england,Blackburn Rovers,Nottingham Forest,A,177b934add30b0cc
+1998-12-19,clubs,england,Afc Wimbledon,Southampton,A,d863e9b57450bd14
+1998-12-18,clubs,turkey,Samsunspor,Bursaspor,A,ae9156800b369f56
+1998-12-18,clubs,turkey,Bursaspor,Samsunspor,H,7b7562c06b8a1f4a
+1998-12-18,clubs,germany,Stuttgart,Borussia Dortmund,A,b51c28406af491db
+1998-12-18,clubs,germany,Borussia Dortmund,Stuttgart,H,d5da04739b66c434
+1998-12-16,clubs,germany,Borussia M'gladbach,Bayern München,H,ece04803587fb1db
+1998-12-16,clubs,france,Toulouse,Monaco,A,b65339060b103baf
+1998-12-16,clubs,france,Strasbourg,PSG,A,989ee598a807eef9
+1998-12-16,clubs,france,Rennes,Le Havre,A,3f73762ddb9ab63e
+1998-12-16,clubs,france,Olympique Marseille,Montpellier,A,45f969945a0ae252
+1998-12-16,clubs,france,Montpellier,Olympique Marseille,H,443d7ac653a37171
+1998-12-16,clubs,france,Monaco,Toulouse,H,24bcdf7b1e67a5a9
+1998-12-16,clubs,france,Lens,FC Sochaux,H,b6cd71cad93bcccc
+1998-12-16,clubs,france,Le Havre,Rennes,H,dcaf867bea8510e3
+1998-12-16,clubs,france,FC Sochaux,Lens,A,96a24f08840ded0b
+1998-12-15,clubs,france,SC Bastia,FC Metz,A,884c6001a226ce83
+1998-12-15,clubs,france,Girondins Bordeaux,Auxerre,A,a890d5fcea13fd8f
+1998-12-15,clubs,france,FC Metz,SC Bastia,H,31dceea6663d8e3c
+1998-12-15,clubs,france,Auxerre,Girondins Bordeaux,H,d7af7b19f7f8def1
+1998-12-13,clubs,turkey,Trabzonspor,Mke Ankaraguecue,H,1c1547d5b6f6009d
+1998-12-13,clubs,turkey,Samsunspor,Altay Izmir,H,ae9156800b369f56
+1998-12-13,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+1998-12-13,clubs,turkey,Karabuekspor,Gaziantepspor,H,e8b3c5f69b44df9b
+1998-12-13,clubs,turkey,Gaziantepspor,Karabuekspor,A,8c2efdad726cc7f7
+1998-12-13,clubs,turkey,Fenerbahçe,Istanbulspor,H,cdec96e18b6e5aa9
+1998-12-13,clubs,turkey,Erzurumspor,Canakkale Dardanelspor,A,f52f5365265c7ec0
+1998-12-13,clubs,turkey,Canakkale Dardanelspor,Erzurumspor,H,8add18dadc69ba46
+1998-12-13,clubs,turkey,Bursaspor,Adanaspor,A,7b7562c06b8a1f4a
+1998-12-13,clubs,turkey,Altay Izmir,Samsunspor,A,3512008f1ede8764
+1998-12-13,clubs,turkey,Adanaspor,Bursaspor,H,68aa0c41e6ebb1bf
+1998-12-13,clubs,spain,Villarreal,FC Barcelona,A,8aa52fc18a48caea
+1998-12-13,clubs,spain,Ud Salamanca,Valencia,A,7bc0317432bf1811
+1998-12-13,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+1998-12-13,clubs,spain,Real Valladolid,Deportivo Alavés,H,483cca08a44a67f8
+1998-12-13,clubs,spain,Real Oviedo,CF Extremadura,A,32ddc885bee8f483
+1998-12-13,clubs,spain,Racing Santander,CD Tenerife,H,9f3dd6df9820a704
+1998-12-13,clubs,spain,Espanyol,Celta de Vigo,A,a5f4b83ebe727ff6
+1998-12-13,clubs,spain,Deportivo La Coruna,Athletic Club,A,998b67da988e154f
+1998-12-13,clubs,spain,Deportivo Alavés,Real Valladolid,A,f4d7f7b76713f15e
+1998-12-13,clubs,spain,Celta de Vigo,Espanyol,H,12b31b4dfb4f7b0d
+1998-12-13,clubs,spain,CD Tenerife,Racing Santander,A,423cf5cf7c13e08f
+1998-12-13,clubs,italy,Vicenza Calcio,Milan,A,15f7285db335a757
+1998-12-13,clubs,italy,Venezia,Piacenza Calcio,H,d2819465319d1016
+1998-12-13,clubs,italy,Salernitana Calcio 1919,Bologna,A,b1fe2fff461db5b8
+1998-12-13,clubs,italy,Piacenza Calcio,Venezia,A,e5205ba2a0882c73
+1998-12-13,clubs,italy,Parma,Roma,H,2b8e14b5da096260
+1998-12-13,clubs,italy,Milan,Vicenza Calcio,H,7d0c875e42081f3c
+1998-12-13,clubs,italy,Inter,Udinese,A,acd92853e730ad67
+1998-12-13,clubs,italy,Empoli,As Bari,A,a41dcbdf856bdb5a
+1998-12-13,clubs,italy,Bologna,Salernitana Calcio 1919,H,6f8799f9a814f326
+1998-12-13,clubs,italy,As Bari,Empoli,H,f13d9b6fa3b70646
+1998-12-13,clubs,england,Afc Wimbledon,Liverpool,H,d863e9b57450bd14
+1998-12-12,clubs,turkey,Sakaryaspor,Beşiktaş,H,875d3876f40ebba3
+1998-12-12,clubs,turkey,Antalyaspor,Galatasaray,A,0f331d8ff8f7030c
+1998-12-12,clubs,spain,Real Betis,Atlético Madrid,H,e806e84eefcce3ca
+1998-12-12,clubs,germany,Wolfsburg,MSV Duisburg,H,193e6f3a65c9e26d
+1998-12-12,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,A,2e26dc66c06de224
+1998-12-12,clubs,germany,Stuttgart,Werder Bremen,A,b51c28406af491db
+1998-12-12,clubs,germany,Hansa Rostock,Bochum,H,edef767088fcf0a1
+1998-12-12,clubs,germany,1 FC Nuernberg,Freiburg,A,2d772881db7ee61e
+1998-12-12,clubs,france,Toulouse,Olympique Lyon,H,b65339060b103baf
+1998-12-12,clubs,france,SC Bastia,PSG,H,884c6001a226ce83
+1998-12-12,clubs,france,Olympique Marseille,FC Metz,H,45f969945a0ae252
+1998-12-12,clubs,france,Lens,FC Lorient,A,b6cd71cad93bcccc
+1998-12-12,clubs,france,Le Havre,Girondins Bordeaux,A,dcaf867bea8510e3
+1998-12-12,clubs,france,Girondins Bordeaux,Le Havre,H,a890d5fcea13fd8f
+1998-12-12,clubs,france,FC Metz,Olympique Marseille,A,31dceea6663d8e3c
+1998-12-12,clubs,france,Auxerre,As Nancy,A,d7af7b19f7f8def1
+1998-12-12,clubs,england,Sheffield Wednesday,Charlton Athletic,H,5052776f2d98140c
+1998-12-12,clubs,england,Nottingham Forest,Leicester City,A,3f840e06f92c5629
+1998-12-12,clubs,england,Middlesbrough FC,West Ham United,H,85d3df3134506c2c
+1998-12-12,clubs,england,Derby County,Chelsea,H,7d9bae45012f92c8
+1998-12-12,clubs,england,Charlton Athletic,Sheffield Wednesday,A,f6e2879beeb66a51
+1998-12-12,clubs,england,Blackburn Rovers,Newcastle United,H,177b934add30b0cc
+1998-12-11,clubs,turkey,Kocaelispor,Genclerbirligi,A,23e6e8e445631142
+1998-12-11,clubs,turkey,Genclerbirligi,Kocaelispor,H,015743e659748b35
+1998-12-11,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+1998-12-11,clubs,germany,Borussia M'gladbach,Borussia Dortmund,A,ece04803587fb1db
+1998-12-11,clubs,germany,Borussia Dortmund,Borussia M'gladbach,H,d5da04739b66c434
+1998-12-11,clubs,france,Strasbourg,Nantes,H,989ee598a807eef9
+1998-12-11,clubs,france,Rennes,Montpellier,H,3f73762ddb9ab63e
+1998-12-11,clubs,france,Montpellier,Rennes,A,443d7ac653a37171
+1998-12-09,clubs,UEFA CL,Sturm Graz,Inter,H,611f269792360fe8
+1998-12-09,clubs,UEFA CL,Spartak Moskva,Real Madrid,A,302b836939dee09c
+1998-12-09,clubs,UEFA CL,Rosenborg,Juventus FC,A,839e04def0cc0ebb
+1998-12-09,clubs,UEFA CL,Porto,Ajax,H,322ab9c19994c276
+1998-12-09,clubs,UEFA CL,Panathinaikos,Arsenal FC,H,f590bb2f39f34480
+1998-12-09,clubs,UEFA CL,Lens,Dynamo Kyiv,H,b6cd71cad93bcccc
+1998-12-09,clubs,UEFA CL,Inter,Sturm Graz,A,acd92853e730ad67
+1998-12-09,clubs,UEFA CL,HJK,1 FC Kaiserslautern,A,64c5c8f59a86938d
+1998-12-09,clubs,UEFA CL,Dynamo Kyiv,Lens,A,6998da47fb409b76
+1998-12-09,clubs,UEFA CL,Dinamo Zagreb,Olympiakos Piraeus,H,4a4fac4b80fd2147
+1998-12-09,clubs,UEFA CL,Brøndby,FC Barcelona,H,0791c7761ef197dc
+1998-12-08,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+1998-12-08,clubs,UEFA EL,Zürich,Roma,H,46473448f259731e
+1998-12-08,clubs,UEFA EL,Real Betis,Bologna,H,e806e84eefcce3ca
+1998-12-08,clubs,UEFA EL,Rangers,Parma,A,33cfe3facc380ec0
+1998-12-08,clubs,UEFA EL,Parma,Rangers,H,2b8e14b5da096260
+1998-12-08,clubs,UEFA EL,Olympique Marseille,Monaco,H,45f969945a0ae252
+1998-12-08,clubs,UEFA EL,Monaco,Olympique Marseille,A,24bcdf7b1e67a5a9
+1998-12-08,clubs,UEFA EL,Grasshoppers,Girondins Bordeaux,A,52de0be8c9d9ae6d
+1998-12-08,clubs,UEFA EL,Girondins Bordeaux,Grasshoppers,H,a890d5fcea13fd8f
+1998-12-08,clubs,UEFA EL,Celta de Vigo,Liverpool,A,12b31b4dfb4f7b0d
+1998-12-08,clubs,UEFA EL,Bologna,Real Betis,A,6f8799f9a814f326
+1998-12-07,clubs,england,Sheffield Wednesday,Nottingham Forest,H,5052776f2d98140c
+1998-12-07,clubs,england,Nottingham Forest,Sheffield Wednesday,A,3f840e06f92c5629
+1998-12-06,clubs,turkey,Trabzonspor,Beşiktaş,A,1c1547d5b6f6009d
+1998-12-06,clubs,turkey,Samsunspor,Gaziantepspor,A,ae9156800b369f56
+1998-12-06,clubs,turkey,Sakaryaspor,Canakkale Dardanelspor,H,875d3876f40ebba3
+1998-12-06,clubs,turkey,Karabuekspor,Antalyaspor,A,e8b3c5f69b44df9b
+1998-12-06,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+1998-12-06,clubs,turkey,Gaziantepspor,Samsunspor,H,8c2efdad726cc7f7
+1998-12-06,clubs,turkey,Canakkale Dardanelspor,Sakaryaspor,A,8add18dadc69ba46
+1998-12-06,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+1998-12-06,clubs,turkey,Antalyaspor,Karabuekspor,H,0f331d8ff8f7030c
+1998-12-06,clubs,turkey,Altay Izmir,Adanaspor,H,3512008f1ede8764
+1998-12-06,clubs,turkey,Adanaspor,Altay Izmir,A,68aa0c41e6ebb1bf
+1998-12-06,clubs,spain,Villarreal,Real Valladolid,H,8aa52fc18a48caea
+1998-12-06,clubs,spain,Real Zaragoza,CD Tenerife,A,3aaf22a01a31d948
+1998-12-06,clubs,spain,Real Valladolid,Villarreal,A,483cca08a44a67f8
+1998-12-06,clubs,spain,Real Oviedo,Racing Santander,H,32ddc885bee8f483
+1998-12-06,clubs,spain,Racing Santander,Real Oviedo,A,9f3dd6df9820a704
+1998-12-06,clubs,spain,Deportivo Alavés,Valencia,H,f4d7f7b76713f15e
+1998-12-06,clubs,spain,CD Tenerife,Real Zaragoza,H,423cf5cf7c13e08f
+1998-12-06,clubs,italy,Vicenza Calcio,Inter,H,15f7285db335a757
+1998-12-06,clubs,italy,Venezia,Cagliari,A,d2819465319d1016
+1998-12-06,clubs,italy,Salernitana Calcio 1919,As Bari,H,b1fe2fff461db5b8
+1998-12-06,clubs,italy,Piacenza Calcio,Empoli,H,e5205ba2a0882c73
+1998-12-06,clubs,italy,Milan,Udinese,H,7d0c875e42081f3c
+1998-12-06,clubs,italy,Inter,Vicenza Calcio,A,acd92853e730ad67
+1998-12-06,clubs,italy,Empoli,Piacenza Calcio,A,a41dcbdf856bdb5a
+1998-12-06,clubs,italy,As Bari,Salernitana Calcio 1919,A,f13d9b6fa3b70646
+1998-12-06,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,H,2e26dc66c06de224
+1998-12-06,clubs,germany,Borussia Dortmund,TSV 1860 Muenchen,A,d5da04739b66c434
+1998-12-06,clubs,england,Middlesbrough FC,Newcastle United,H,85d3df3134506c2c
+1998-12-05,clubs,turkey,Erzurumspor,Istanbulspor,H,f52f5365265c7ec0
+1998-12-05,clubs,spain,Ud Salamanca,Celta de Vigo,H,7bc0317432bf1811
+1998-12-05,clubs,spain,Real Betis,Mallorca,A,e806e84eefcce3ca
+1998-12-05,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+1998-12-05,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+1998-12-05,clubs,spain,Celta de Vigo,Ud Salamanca,A,12b31b4dfb4f7b0d
+1998-12-05,clubs,italy,Parma,Sampdoria,A,2b8e14b5da096260
+1998-12-05,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+1998-12-05,clubs,germany,Wolfsburg,Bayer Leverkusen,A,193e6f3a65c9e26d
+1998-12-05,clubs,germany,Stuttgart,Hamburger SV,H,b51c28406af491db
+1998-12-05,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+1998-12-05,clubs,england,Derby County,Arsenal FC,H,7d9bae45012f92c8
+1998-12-05,clubs,england,Charlton Athletic,Blackburn Rovers,A,f6e2879beeb66a51
+1998-12-05,clubs,england,Blackburn Rovers,Charlton Athletic,H,177b934add30b0cc
+1998-12-05,clubs,england,Afc Wimbledon,Coventry City,H,d863e9b57450bd14
+1998-12-04,clubs,turkey,Kocaelispor,Fenerbahçe,H,23e6e8e445631142
+1998-12-04,clubs,turkey,Fenerbahçe,Kocaelispor,A,cdec96e18b6e5aa9
+1998-12-04,clubs,germany,Hansa Rostock,1 FC Nuernberg,A,edef767088fcf0a1
+1998-12-04,clubs,germany,1 FC Nuernberg,Hansa Rostock,H,2d772881db7ee61e
+1998-12-04,clubs,france,Toulouse,PSG,A,b65339060b103baf
+1998-12-04,clubs,france,Strasbourg,Lens,A,989ee598a807eef9
+1998-12-04,clubs,france,SC Bastia,Nantes,A,884c6001a226ce83
+1998-12-04,clubs,france,Rennes,FC Metz,A,3f73762ddb9ab63e
+1998-12-04,clubs,france,Montpellier,Le Havre,H,443d7ac653a37171
+1998-12-04,clubs,france,Lens,Strasbourg,H,b6cd71cad93bcccc
+1998-12-04,clubs,france,Le Havre,Montpellier,A,dcaf867bea8510e3
+1998-12-04,clubs,france,FC Sochaux,FC Lorient,H,96a24f08840ded0b
+1998-12-04,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+1998-12-03,clubs,france,Olympique Marseille,Auxerre,A,45f969945a0ae252
+1998-12-03,clubs,france,Monaco,As Nancy,H,24bcdf7b1e67a5a9
+1998-12-03,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+1998-12-03,clubs,france,Auxerre,Olympique Marseille,H,d7af7b19f7f8def1
+1998-11-29,clubs,turkey,Samsunspor,Antalyaspor,H,ae9156800b369f56
+1998-11-29,clubs,turkey,Genclerbirligi,Altay Izmir,H,015743e659748b35
+1998-11-29,clubs,turkey,Fenerbahçe,Bursaspor,H,cdec96e18b6e5aa9
+1998-11-29,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1998-11-29,clubs,turkey,Antalyaspor,Samsunspor,A,0f331d8ff8f7030c
+1998-11-29,clubs,turkey,Altay Izmir,Genclerbirligi,A,3512008f1ede8764
+1998-11-29,clubs,spain,Villarreal,Deportivo Alavés,H,8aa52fc18a48caea
+1998-11-29,clubs,spain,Real Zaragoza,Real Oviedo,H,3aaf22a01a31d948
+1998-11-29,clubs,spain,Real Valladolid,Deportivo La Coruna,H,483cca08a44a67f8
+1998-11-29,clubs,spain,Real Oviedo,Real Zaragoza,A,32ddc885bee8f483
+1998-11-29,clubs,spain,Real Betis,CD Tenerife,H,e806e84eefcce3ca
+1998-11-29,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+1998-11-29,clubs,spain,Espanyol,CF Extremadura,A,a5f4b83ebe727ff6
+1998-11-29,clubs,spain,Deportivo La Coruna,Real Valladolid,A,998b67da988e154f
+1998-11-29,clubs,spain,Deportivo Alavés,Villarreal,A,f4d7f7b76713f15e
+1998-11-29,clubs,spain,Celta de Vigo,Valencia,H,12b31b4dfb4f7b0d
+1998-11-29,clubs,spain,CD Tenerife,Real Betis,A,423cf5cf7c13e08f
+1998-11-29,clubs,italy,Vicenza Calcio,Empoli,A,15f7285db335a757
+1998-11-29,clubs,italy,Venezia,Sampdoria,H,d2819465319d1016
+1998-11-29,clubs,italy,Salernitana Calcio 1919,Inter,A,b1fe2fff461db5b8
+1998-11-29,clubs,italy,Piacenza Calcio,Ac Perugia Calcio,A,e5205ba2a0882c73
+1998-11-29,clubs,italy,Parma,Milan,H,2b8e14b5da096260
+1998-11-29,clubs,italy,Milan,Parma,A,7d0c875e42081f3c
+1998-11-29,clubs,italy,Empoli,Vicenza Calcio,H,a41dcbdf856bdb5a
+1998-11-29,clubs,italy,Bologna,Juventus FC,H,6f8799f9a814f326
+1998-11-29,clubs,italy,As Bari,Acf Fiorentina,H,f13d9b6fa3b70646
+1998-11-29,clubs,france,Olympique Marseille,PSG,H,45f969945a0ae252
+1998-11-29,clubs,france,Lens,Girondins Bordeaux,A,b6cd71cad93bcccc
+1998-11-29,clubs,france,Girondins Bordeaux,Lens,H,a890d5fcea13fd8f
+1998-11-29,clubs,england,Middlesbrough FC,Arsenal FC,A,85d3df3134506c2c
+1998-11-29,clubs,england,Blackburn Rovers,Liverpool,A,177b934add30b0cc
+1998-11-28,clubs,turkey,Trabzonspor,Sakaryaspor,H,1c1547d5b6f6009d
+1998-11-28,clubs,turkey,Sakaryaspor,Trabzonspor,A,875d3876f40ebba3
+1998-11-28,clubs,turkey,Mke Ankaraguecue,Karabuekspor,A,507b1759dca82a20
+1998-11-28,clubs,turkey,Kocaelispor,Erzurumspor,A,23e6e8e445631142
+1998-11-28,clubs,turkey,Karabuekspor,Mke Ankaraguecue,H,e8b3c5f69b44df9b
+1998-11-28,clubs,turkey,Erzurumspor,Kocaelispor,H,f52f5365265c7ec0
+1998-11-28,clubs,turkey,Canakkale Dardanelspor,Istanbulspor,A,8add18dadc69ba46
+1998-11-28,clubs,germany,Wolfsburg,Bochum,H,193e6f3a65c9e26d
+1998-11-28,clubs,germany,TSV 1860 Muenchen,Werder Bremen,A,2e26dc66c06de224
+1998-11-28,clubs,germany,Stuttgart,Freiburg,A,b51c28406af491db
+1998-11-28,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+1998-11-28,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+1998-11-28,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+1998-11-28,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+1998-11-28,clubs,france,Strasbourg,Monaco,H,989ee598a807eef9
+1998-11-28,clubs,france,SC Bastia,Olympique Lyon,H,884c6001a226ce83
+1998-11-28,clubs,france,Rennes,Nantes,H,3f73762ddb9ab63e
+1998-11-28,clubs,france,Montpellier,FC Metz,A,443d7ac653a37171
+1998-11-28,clubs,france,Monaco,Strasbourg,A,24bcdf7b1e67a5a9
+1998-11-28,clubs,france,Le Havre,Auxerre,H,dcaf867bea8510e3
+1998-11-28,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+1998-11-28,clubs,france,FC Metz,Montpellier,H,31dceea6663d8e3c
+1998-11-28,clubs,france,Auxerre,Le Havre,A,d7af7b19f7f8def1
+1998-11-28,clubs,england,Sheffield Wednesday,Chelsea,A,5052776f2d98140c
+1998-11-28,clubs,england,Nottingham Forest,Aston Villa,H,3f840e06f92c5629
+1998-11-28,clubs,england,Derby County,Southampton,A,7d9bae45012f92c8
+1998-11-28,clubs,england,Charlton Athletic,Everton,H,f6e2879beeb66a51
+1998-11-28,clubs,england,Afc Wimbledon,Newcastle United,A,d863e9b57450bd14
+1998-11-27,clubs,turkey,Gaziantepspor,Adanaspor,A,8c2efdad726cc7f7
+1998-11-27,clubs,turkey,Adanaspor,Gaziantepspor,H,68aa0c41e6ebb1bf
+1998-11-27,clubs,germany,Hansa Rostock,Hertha BSC Berlin,H,edef767088fcf0a1
+1998-11-27,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,H,d5da04739b66c434
+1998-11-25,clubs,UEFA CL,Sturm Graz,Spartak Moskva,A,611f269792360fe8
+1998-11-25,clubs,UEFA CL,Spartak Moskva,Sturm Graz,H,302b836939dee09c
+1998-11-25,clubs,UEFA CL,Rosenborg,Athletic Club,H,839e04def0cc0ebb
+1998-11-25,clubs,UEFA CL,Porto,Olympiakos Piraeus,A,322ab9c19994c276
+1998-11-25,clubs,UEFA CL,Panathinaikos,Dynamo Kyiv,A,f590bb2f39f34480
+1998-11-25,clubs,UEFA CL,Lens,Arsenal FC,A,b6cd71cad93bcccc
+1998-11-25,clubs,UEFA CL,HJK,PSV,H,64c5c8f59a86938d
+1998-11-25,clubs,UEFA CL,Dynamo Kyiv,Panathinaikos,H,6998da47fb409b76
+1998-11-25,clubs,UEFA CL,Dinamo Zagreb,Ajax,A,4a4fac4b80fd2147
+1998-11-25,clubs,UEFA CL,Brøndby,Bayern München,A,0791c7761ef197dc
+1998-11-24,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+1998-11-24,clubs,germany,Borussia Dortmund,Hamburger SV,H,d5da04739b66c434
+1998-11-24,clubs,UEFA EL,Zürich,Roma,A,46473448f259731e
+1998-11-24,clubs,UEFA EL,Real Betis,Bologna,A,e806e84eefcce3ca
+1998-11-24,clubs,UEFA EL,Rangers,Parma,H,33cfe3facc380ec0
+1998-11-24,clubs,UEFA EL,Parma,Rangers,A,2b8e14b5da096260
+1998-11-24,clubs,UEFA EL,Olympique Marseille,Monaco,A,45f969945a0ae252
+1998-11-24,clubs,UEFA EL,Monaco,Olympique Marseille,H,24bcdf7b1e67a5a9
+1998-11-24,clubs,UEFA EL,Grasshoppers,Girondins Bordeaux,H,52de0be8c9d9ae6d
+1998-11-24,clubs,UEFA EL,Girondins Bordeaux,Grasshoppers,A,a890d5fcea13fd8f
+1998-11-24,clubs,UEFA EL,Celta de Vigo,Liverpool,H,12b31b4dfb4f7b0d
+1998-11-24,clubs,UEFA EL,Bologna,Real Betis,H,6f8799f9a814f326
+1998-11-22,clubs,turkey,Samsunspor,Mke Ankaraguecue,A,ae9156800b369f56
+1998-11-22,clubs,turkey,Mke Ankaraguecue,Samsunspor,H,507b1759dca82a20
+1998-11-22,clubs,turkey,Karabuekspor,Beşiktaş,A,e8b3c5f69b44df9b
+1998-11-22,clubs,turkey,Genclerbirligi,Gaziantepspor,A,015743e659748b35
+1998-11-22,clubs,turkey,Gaziantepspor,Genclerbirligi,H,8c2efdad726cc7f7
+1998-11-22,clubs,turkey,Erzurumspor,Bursaspor,A,f52f5365265c7ec0
+1998-11-22,clubs,turkey,Bursaspor,Erzurumspor,H,7b7562c06b8a1f4a
+1998-11-22,clubs,turkey,Antalyaspor,Adanaspor,H,0f331d8ff8f7030c
+1998-11-22,clubs,turkey,Adanaspor,Antalyaspor,A,68aa0c41e6ebb1bf
+1998-11-22,clubs,spain,Villarreal,Deportivo La Coruna,A,8aa52fc18a48caea
+1998-11-22,clubs,spain,Ud Salamanca,CF Extremadura,H,7bc0317432bf1811
+1998-11-22,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+1998-11-22,clubs,spain,Espanyol,Racing Santander,H,a5f4b83ebe727ff6
+1998-11-22,clubs,spain,Deportivo La Coruna,Villarreal,H,998b67da988e154f
+1998-11-22,clubs,italy,Vicenza Calcio,Sampdoria,A,15f7285db335a757
+1998-11-22,clubs,italy,Venezia,Salernitana Calcio 1919,A,d2819465319d1016
+1998-11-22,clubs,italy,Salernitana Calcio 1919,Venezia,H,b1fe2fff461db5b8
+1998-11-22,clubs,italy,Piacenza Calcio,Udinese,A,e5205ba2a0882c73
+1998-11-22,clubs,italy,Milan,Lazio,H,7d0c875e42081f3c
+1998-11-22,clubs,italy,Empoli,Juventus FC,A,a41dcbdf856bdb5a
+1998-11-22,clubs,germany,Borussia M'gladbach,Freiburg,H,ece04803587fb1db
+1998-11-22,clubs,england,Derby County,West Ham United,H,7d9bae45012f92c8
+1998-11-21,clubs,turkey,Trabzonspor,Canakkale Dardanelspor,A,1c1547d5b6f6009d
+1998-11-21,clubs,turkey,Sakaryaspor,Galatasaray,H,875d3876f40ebba3
+1998-11-21,clubs,turkey,Kocaelispor,Istanbulspor,H,23e6e8e445631142
+1998-11-21,clubs,turkey,Canakkale Dardanelspor,Trabzonspor,H,8add18dadc69ba46
+1998-11-21,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+1998-11-21,clubs,spain,Real Valladolid,Atlético Madrid,A,483cca08a44a67f8
+1998-11-21,clubs,spain,Real Oviedo,Real Betis,H,32ddc885bee8f483
+1998-11-21,clubs,spain,Real Betis,Real Oviedo,A,e806e84eefcce3ca
+1998-11-21,clubs,spain,Deportivo Alavés,Celta de Vigo,H,f4d7f7b76713f15e
+1998-11-21,clubs,spain,Celta de Vigo,Deportivo Alavés,A,12b31b4dfb4f7b0d
+1998-11-21,clubs,italy,Parma,Cagliari,A,2b8e14b5da096260
+1998-11-21,clubs,italy,Bologna,Ac Perugia Calcio,H,6f8799f9a814f326
+1998-11-21,clubs,italy,As Bari,Roma,A,f13d9b6fa3b70646
+1998-11-21,clubs,germany,Wolfsburg,1 FC Nuernberg,A,193e6f3a65c9e26d
+1998-11-21,clubs,germany,TSV 1860 Muenchen,Hamburger SV,H,2e26dc66c06de224
+1998-11-21,clubs,germany,Stuttgart,Hansa Rostock,H,b51c28406af491db
+1998-11-21,clubs,germany,Hansa Rostock,Stuttgart,A,edef767088fcf0a1
+1998-11-21,clubs,germany,Hamburger SV,TSV 1860 Muenchen,A,0dad850772c36082
+1998-11-21,clubs,germany,Borussia Dortmund,1 FC Kaiserslautern,A,d5da04739b66c434
+1998-11-21,clubs,germany,1 FC Nuernberg,Wolfsburg,H,2d772881db7ee61e
+1998-11-21,clubs,england,Sheffield Wednesday,Manchester United,H,5052776f2d98140c
+1998-11-21,clubs,england,Nottingham Forest,Tottenham Hotspur,A,3f840e06f92c5629
+1998-11-21,clubs,england,Middlesbrough FC,Coventry City,H,85d3df3134506c2c
+1998-11-21,clubs,england,Charlton Athletic,Leeds United,A,f6e2879beeb66a51
+1998-11-21,clubs,england,Blackburn Rovers,Southampton,H,177b934add30b0cc
+1998-11-21,clubs,england,Afc Wimbledon,Arsenal FC,H,d863e9b57450bd14
+1998-11-20,clubs,turkey,Fenerbahçe,Altay Izmir,A,cdec96e18b6e5aa9
+1998-11-20,clubs,turkey,Altay Izmir,Fenerbahçe,H,3512008f1ede8764
+1998-11-20,clubs,spain,CD Tenerife,Athletic Club,H,423cf5cf7c13e08f
+1998-11-20,clubs,france,Toulouse,FC Lorient,A,b65339060b103baf
+1998-11-20,clubs,france,Strasbourg,FC Sochaux,A,989ee598a807eef9
+1998-11-20,clubs,france,SC Bastia,Lens,A,884c6001a226ce83
+1998-11-20,clubs,france,Rennes,PSG,A,3f73762ddb9ab63e
+1998-11-20,clubs,france,Montpellier,Nantes,A,443d7ac653a37171
+1998-11-20,clubs,france,Lens,SC Bastia,H,b6cd71cad93bcccc
+1998-11-20,clubs,france,Le Havre,As Nancy,A,dcaf867bea8510e3
+1998-11-20,clubs,france,FC Sochaux,Strasbourg,H,96a24f08840ded0b
+1998-11-20,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+1998-11-20,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+1998-11-19,clubs,france,Olympique Marseille,Olympique Lyon,A,45f969945a0ae252
+1998-11-19,clubs,france,Monaco,Girondins Bordeaux,H,24bcdf7b1e67a5a9
+1998-11-19,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+1998-11-16,clubs,england,Nottingham Forest,Derby County,H,3f840e06f92c5629
+1998-11-16,clubs,england,Derby County,Nottingham Forest,A,7d9bae45012f92c8
+1998-11-15,clubs,turkey,Trabzonspor,Galatasaray,A,1c1547d5b6f6009d
+1998-11-15,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+1998-11-15,clubs,turkey,Mke Ankaraguecue,Adanaspor,A,507b1759dca82a20
+1998-11-15,clubs,turkey,Genclerbirligi,Antalyaspor,H,015743e659748b35
+1998-11-15,clubs,turkey,Bursaspor,Istanbulspor,A,7b7562c06b8a1f4a
+1998-11-15,clubs,turkey,Antalyaspor,Genclerbirligi,A,0f331d8ff8f7030c
+1998-11-15,clubs,turkey,Adanaspor,Mke Ankaraguecue,H,68aa0c41e6ebb1bf
+1998-11-15,clubs,spain,Villarreal,Atlético Madrid,H,8aa52fc18a48caea
+1998-11-15,clubs,spain,Ud Salamanca,Racing Santander,A,7bc0317432bf1811
+1998-11-15,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+1998-11-15,clubs,spain,Real Valladolid,Mallorca,H,483cca08a44a67f8
+1998-11-15,clubs,spain,Real Oviedo,Athletic Club,A,32ddc885bee8f483
+1998-11-15,clubs,spain,Real Betis,Real Sociedad,H,e806e84eefcce3ca
+1998-11-15,clubs,spain,Racing Santander,Ud Salamanca,H,9f3dd6df9820a704
+1998-11-15,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1998-11-15,clubs,spain,Deportivo La Coruna,Deportivo Alavés,H,998b67da988e154f
+1998-11-15,clubs,spain,Deportivo Alavés,Deportivo La Coruna,A,f4d7f7b76713f15e
+1998-11-15,clubs,spain,CD Tenerife,FC Barcelona,A,423cf5cf7c13e08f
+1998-11-15,clubs,italy,Vicenza Calcio,Bologna,H,15f7285db335a757
+1998-11-15,clubs,italy,Venezia,Lazio,H,d2819465319d1016
+1998-11-15,clubs,italy,Salernitana Calcio 1919,Ac Perugia Calcio,H,b1fe2fff461db5b8
+1998-11-15,clubs,italy,Piacenza Calcio,Acf Fiorentina,H,e5205ba2a0882c73
+1998-11-15,clubs,italy,Parma,Udinese,H,2b8e14b5da096260
+1998-11-15,clubs,italy,Milan,As Bari,A,7d0c875e42081f3c
+1998-11-15,clubs,italy,Empoli,Cagliari,H,a41dcbdf856bdb5a
+1998-11-15,clubs,italy,Bologna,Vicenza Calcio,A,6f8799f9a814f326
+1998-11-15,clubs,italy,As Bari,Milan,H,f13d9b6fa3b70646
+1998-11-15,clubs,germany,TSV 1860 Muenchen,Freiburg,A,2e26dc66c06de224
+1998-11-15,clubs,france,Strasbourg,FC Lorient,H,989ee598a807eef9
+1998-11-15,clubs,france,Le Havre,PSG,H,dcaf867bea8510e3
+1998-11-14,clubs,turkey,Sakaryaspor,Karabuekspor,A,875d3876f40ebba3
+1998-11-14,clubs,turkey,Karabuekspor,Sakaryaspor,H,e8b3c5f69b44df9b
+1998-11-14,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+1998-11-14,clubs,turkey,Fenerbahçe,Gaziantepspor,H,cdec96e18b6e5aa9
+1998-11-14,clubs,turkey,Erzurumspor,Altay Izmir,H,f52f5365265c7ec0
+1998-11-14,clubs,turkey,Altay Izmir,Erzurumspor,A,3512008f1ede8764
+1998-11-14,clubs,spain,Celta de Vigo,Real Madrid,A,12b31b4dfb4f7b0d
+1998-11-14,clubs,germany,Wolfsburg,Hertha BSC Berlin,H,193e6f3a65c9e26d
+1998-11-14,clubs,germany,Stuttgart,Bayern München,A,b51c28406af491db
+1998-11-14,clubs,germany,Hamburger SV,Eintracht Frankfurt,H,0dad850772c36082
+1998-11-14,clubs,germany,Borussia Dortmund,FC Schalke 04,H,d5da04739b66c434
+1998-11-14,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,A,2d772881db7ee61e
+1998-11-14,clubs,france,Toulouse,As Nancy,H,b65339060b103baf
+1998-11-14,clubs,france,SC Bastia,Monaco,H,884c6001a226ce83
+1998-11-14,clubs,france,Rennes,Olympique Lyon,H,3f73762ddb9ab63e
+1998-11-14,clubs,france,Olympique Marseille,Lens,H,45f969945a0ae252
+1998-11-14,clubs,france,Montpellier,Auxerre,H,443d7ac653a37171
+1998-11-14,clubs,france,Monaco,SC Bastia,A,24bcdf7b1e67a5a9
+1998-11-14,clubs,france,Lens,Olympique Marseille,A,b6cd71cad93bcccc
+1998-11-14,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+1998-11-14,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+1998-11-14,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+1998-11-14,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+1998-11-14,clubs,england,Sheffield Wednesday,Newcastle United,A,5052776f2d98140c
+1998-11-14,clubs,england,Middlesbrough FC,Charlton Athletic,A,85d3df3134506c2c
+1998-11-14,clubs,england,Charlton Athletic,Middlesbrough FC,H,f6e2879beeb66a51
+1998-11-14,clubs,england,Blackburn Rovers,Manchester United,A,177b934add30b0cc
+1998-11-14,clubs,england,Afc Wimbledon,Chelsea,A,d863e9b57450bd14
+1998-11-13,clubs,turkey,Kocaelispor,Canakkale Dardanelspor,H,23e6e8e445631142
+1998-11-13,clubs,turkey,Canakkale Dardanelspor,Kocaelispor,A,8add18dadc69ba46
+1998-11-13,clubs,germany,Hansa Rostock,Borussia M'gladbach,H,edef767088fcf0a1
+1998-11-13,clubs,germany,Borussia M'gladbach,Hansa Rostock,A,ece04803587fb1db
+1998-11-11,clubs,germany,Wolfsburg,Stuttgart,A,193e6f3a65c9e26d
+1998-11-11,clubs,germany,Stuttgart,Wolfsburg,H,b51c28406af491db
+1998-11-11,clubs,germany,Borussia Dortmund,MSV Duisburg,H,d5da04739b66c434
+1998-11-11,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+1998-11-11,clubs,france,Toulouse,Strasbourg,H,b65339060b103baf
+1998-11-11,clubs,france,Strasbourg,Toulouse,A,989ee598a807eef9
+1998-11-11,clubs,france,SC Bastia,FC Sochaux,A,884c6001a226ce83
+1998-11-11,clubs,france,Rennes,Lens,A,3f73762ddb9ab63e
+1998-11-11,clubs,france,Montpellier,Olympique Lyon,A,443d7ac653a37171
+1998-11-11,clubs,france,Monaco,Auxerre,H,24bcdf7b1e67a5a9
+1998-11-11,clubs,france,Lens,Rennes,H,b6cd71cad93bcccc
+1998-11-11,clubs,france,Girondins Bordeaux,FC Lorient,A,a890d5fcea13fd8f
+1998-11-11,clubs,france,FC Sochaux,SC Bastia,H,96a24f08840ded0b
+1998-11-11,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1998-11-11,clubs,france,Auxerre,Monaco,A,d7af7b19f7f8def1
+1998-11-10,clubs,germany,TSV 1860 Muenchen,Hansa Rostock,H,2e26dc66c06de224
+1998-11-10,clubs,germany,Hansa Rostock,TSV 1860 Muenchen,A,edef767088fcf0a1
+1998-11-10,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+1998-11-10,clubs,france,Olympique Marseille,As Nancy,A,45f969945a0ae252
+1998-11-10,clubs,france,Le Havre,Nantes,A,dcaf867bea8510e3
+1998-11-08,clubs,turkey,Samsunspor,Sakaryaspor,A,ae9156800b369f56
+1998-11-08,clubs,turkey,Sakaryaspor,Samsunspor,H,875d3876f40ebba3
+1998-11-08,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+1998-11-08,clubs,turkey,Kocaelispor,Bursaspor,A,23e6e8e445631142
+1998-11-08,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+1998-11-08,clubs,turkey,Gaziantepspor,Erzurumspor,H,8c2efdad726cc7f7
+1998-11-08,clubs,turkey,Erzurumspor,Gaziantepspor,A,f52f5365265c7ec0
+1998-11-08,clubs,turkey,Canakkale Dardanelspor,Galatasaray,H,8add18dadc69ba46
+1998-11-08,clubs,turkey,Bursaspor,Kocaelispor,H,7b7562c06b8a1f4a
+1998-11-08,clubs,turkey,Altay Izmir,Istanbulspor,H,3512008f1ede8764
+1998-11-08,clubs,turkey,Adanaspor,Beşiktaş,A,68aa0c41e6ebb1bf
+1998-11-08,clubs,spain,Villarreal,Mallorca,A,8aa52fc18a48caea
+1998-11-08,clubs,spain,Ud Salamanca,Real Zaragoza,H,7bc0317432bf1811
+1998-11-08,clubs,spain,Real Zaragoza,Ud Salamanca,A,3aaf22a01a31d948
+1998-11-08,clubs,spain,Real Valladolid,CD Tenerife,A,483cca08a44a67f8
+1998-11-08,clubs,spain,Real Oviedo,FC Barcelona,H,32ddc885bee8f483
+1998-11-08,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+1998-11-08,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+1998-11-08,clubs,spain,Deportivo Alavés,Real Madrid,H,f4d7f7b76713f15e
+1998-11-08,clubs,spain,Celta de Vigo,CF Extremadura,H,12b31b4dfb4f7b0d
+1998-11-08,clubs,spain,CD Tenerife,Real Valladolid,H,423cf5cf7c13e08f
+1998-11-08,clubs,italy,Vicenza Calcio,Ac Perugia Calcio,A,15f7285db335a757
+1998-11-08,clubs,italy,Venezia,Acf Fiorentina,A,d2819465319d1016
+1998-11-08,clubs,italy,Salernitana Calcio 1919,Sampdoria,A,b1fe2fff461db5b8
+1998-11-08,clubs,italy,Piacenza Calcio,Cagliari,A,e5205ba2a0882c73
+1998-11-08,clubs,italy,Parma,As Bari,A,2b8e14b5da096260
+1998-11-08,clubs,italy,Milan,Inter,H,7d0c875e42081f3c
+1998-11-08,clubs,italy,Empoli,Lazio,A,a41dcbdf856bdb5a
+1998-11-08,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+1998-11-08,clubs,italy,As Bari,Parma,H,f13d9b6fa3b70646
+1998-11-08,clubs,germany,Stuttgart,Bayer Leverkusen,A,b51c28406af491db
+1998-11-08,clubs,england,Sheffield Wednesday,Leeds United,A,5052776f2d98140c
+1998-11-07,clubs,turkey,Trabzonspor,Karabuekspor,H,1c1547d5b6f6009d
+1998-11-07,clubs,turkey,Karabuekspor,Trabzonspor,A,e8b3c5f69b44df9b
+1998-11-07,clubs,spain,Real Betis,Espanyol,A,e806e84eefcce3ca
+1998-11-07,clubs,spain,Espanyol,Real Betis,H,a5f4b83ebe727ff6
+1998-11-07,clubs,germany,Wolfsburg,Borussia M'gladbach,H,193e6f3a65c9e26d
+1998-11-07,clubs,germany,TSV 1860 Muenchen,Bayern München,A,2e26dc66c06de224
+1998-11-07,clubs,germany,Hansa Rostock,Eintracht Frankfurt,H,edef767088fcf0a1
+1998-11-07,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+1998-11-07,clubs,germany,Borussia M'gladbach,Wolfsburg,A,ece04803587fb1db
+1998-11-07,clubs,france,Toulouse,Girondins Bordeaux,A,b65339060b103baf
+1998-11-07,clubs,france,Strasbourg,As Nancy,H,989ee598a807eef9
+1998-11-07,clubs,france,Rennes,FC Sochaux,H,3f73762ddb9ab63e
+1998-11-07,clubs,france,Montpellier,PSG,H,443d7ac653a37171
+1998-11-07,clubs,france,Lens,Le Havre,A,b6cd71cad93bcccc
+1998-11-07,clubs,france,Le Havre,Lens,H,dcaf867bea8510e3
+1998-11-07,clubs,france,Girondins Bordeaux,Toulouse,H,a890d5fcea13fd8f
+1998-11-07,clubs,france,FC Sochaux,Rennes,A,96a24f08840ded0b
+1998-11-07,clubs,france,FC Metz,Olympique Lyon,H,31dceea6663d8e3c
+1998-11-07,clubs,france,Auxerre,Nantes,H,d7af7b19f7f8def1
+1998-11-07,clubs,england,Nottingham Forest,Afc Wimbledon,H,3f840e06f92c5629
+1998-11-07,clubs,england,Middlesbrough FC,Southampton,A,85d3df3134506c2c
+1998-11-07,clubs,england,Liverpool,Derby County,H,c5e09ef088ca9ecf
+1998-11-07,clubs,england,Derby County,Liverpool,A,7d9bae45012f92c8
+1998-11-07,clubs,england,Charlton Athletic,Leicester City,H,f6e2879beeb66a51
+1998-11-07,clubs,england,Blackburn Rovers,Coventry City,H,177b934add30b0cc
+1998-11-07,clubs,england,Afc Wimbledon,Nottingham Forest,A,d863e9b57450bd14
+1998-11-06,clubs,turkey,Fenerbahçe,Antalyaspor,A,cdec96e18b6e5aa9
+1998-11-06,clubs,turkey,Antalyaspor,Fenerbahçe,H,0f331d8ff8f7030c
+1998-11-06,clubs,germany,Borussia Dortmund,Werder Bremen,A,d5da04739b66c434
+1998-11-06,clubs,germany,1 FC Nuernberg,MSV Duisburg,A,2d772881db7ee61e
+1998-11-06,clubs,france,SC Bastia,FC Lorient,H,884c6001a226ce83
+1998-11-06,clubs,france,Olympique Marseille,Monaco,H,45f969945a0ae252
+1998-11-06,clubs,france,Monaco,Olympique Marseille,A,24bcdf7b1e67a5a9
+1998-11-05,clubs,UEFA EL,Rangers,Bayer Leverkusen,H,33cfe3facc380ec0
+1998-11-05,clubs,UEFA CL,Sturm Graz,Real Madrid,H,611f269792360fe8
+1998-11-04,clubs,UEFA CL,Spartak Moskva,Inter,H,302b836939dee09c
+1998-11-04,clubs,UEFA CL,Rosenborg,Galatasaray,A,839e04def0cc0ebb
+1998-11-04,clubs,UEFA CL,Porto,Dinamo Zagreb,A,322ab9c19994c276
+1998-11-04,clubs,UEFA CL,Panathinaikos,Lens,H,f590bb2f39f34480
+1998-11-04,clubs,UEFA CL,Lens,Panathinaikos,A,b6cd71cad93bcccc
+1998-11-04,clubs,UEFA CL,HJK,Benfica,A,64c5c8f59a86938d
+1998-11-04,clubs,UEFA CL,Dynamo Kyiv,Arsenal FC,H,6998da47fb409b76
+1998-11-04,clubs,UEFA CL,Dinamo Zagreb,Porto,H,4a4fac4b80fd2147
+1998-11-04,clubs,UEFA CL,Brøndby,Manchester United,A,0791c7761ef197dc
+1998-11-03,clubs,UEFA EL,Zürich,Celtic,H,46473448f259731e
+1998-11-03,clubs,UEFA EL,Wisla Krakow,Parma,A,442617a8e5b2e92f
+1998-11-03,clubs,UEFA EL,Willem II,Real Betis,A,02ef0a044bc72492
+1998-11-03,clubs,UEFA EL,Vitesse,Girondins Bordeaux,A,cafe9140b78a4712
+1998-11-03,clubs,UEFA EL,Stuttgart,Club Brugge,A,b51c28406af491db
+1998-11-03,clubs,UEFA EL,Real Betis,Willem II,H,e806e84eefcce3ca
+1998-11-03,clubs,UEFA EL,Parma,Wisla Krakow,H,2b8e14b5da096260
+1998-11-03,clubs,UEFA EL,Olympique Marseille,Werder Bremen,H,45f969945a0ae252
+1998-11-03,clubs,UEFA EL,Monaco,Grazer AK,H,24bcdf7b1e67a5a9
+1998-11-03,clubs,UEFA EL,Liverpool,Valencia,A,c5e09ef088ca9ecf
+1998-11-03,clubs,UEFA EL,Grazer AK,Monaco,A,0b4bc600dea33039
+1998-11-03,clubs,UEFA EL,Grasshoppers,Acf Fiorentina,A,52de0be8c9d9ae6d
+1998-11-03,clubs,UEFA EL,Girondins Bordeaux,Vitesse,H,a890d5fcea13fd8f
+1998-11-03,clubs,UEFA EL,Dinamo Moskva,Real Sociedad,A,3d586b978b1f4093
+1998-11-03,clubs,UEFA EL,Crvena zvezda,Olympique Lyon,A,60f41d4a1552df51
+1998-11-03,clubs,UEFA EL,Celtic,Zürich,A,5ff21c31a72bcce9
+1998-11-03,clubs,UEFA EL,Celta de Vigo,Aston Villa,A,12b31b4dfb4f7b0d
+1998-11-03,clubs,UEFA EL,CSKA Sofia,Atlético Madrid,A,dac3a5dcc48cb13f
+1998-11-03,clubs,UEFA EL,Bologna,Slavia Praha,A,6f8799f9a814f326
+1998-11-02,clubs,england,Charlton Athletic,Tottenham Hotspur,A,f6e2879beeb66a51
+1998-11-01,clubs,turkey,Sakaryaspor,Adanaspor,A,875d3876f40ebba3
+1998-11-01,clubs,turkey,Kocaelispor,Altay Izmir,H,23e6e8e445631142
+1998-11-01,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+1998-11-01,clubs,turkey,Erzurumspor,Antalyaspor,H,f52f5365265c7ec0
+1998-11-01,clubs,turkey,Canakkale Dardanelspor,Bursaspor,A,8add18dadc69ba46
+1998-11-01,clubs,turkey,Bursaspor,Canakkale Dardanelspor,H,7b7562c06b8a1f4a
+1998-11-01,clubs,turkey,Antalyaspor,Erzurumspor,A,0f331d8ff8f7030c
+1998-11-01,clubs,turkey,Altay Izmir,Kocaelispor,A,3512008f1ede8764
+1998-11-01,clubs,turkey,Adanaspor,Sakaryaspor,H,68aa0c41e6ebb1bf
+1998-11-01,clubs,spain,Villarreal,CD Tenerife,H,8aa52fc18a48caea
+1998-11-01,clubs,spain,Real Valladolid,Real Oviedo,H,483cca08a44a67f8
+1998-11-01,clubs,spain,Real Oviedo,Real Valladolid,A,32ddc885bee8f483
+1998-11-01,clubs,spain,Deportivo La Coruna,Mallorca,H,998b67da988e154f
+1998-11-01,clubs,spain,CD Tenerife,Villarreal,A,423cf5cf7c13e08f
+1998-11-01,clubs,italy,Vicenza Calcio,Cagliari,H,15f7285db335a757
+1998-11-01,clubs,italy,Salernitana Calcio 1919,Lazio,H,b1fe2fff461db5b8
+1998-11-01,clubs,italy,Piacenza Calcio,Milan,H,e5205ba2a0882c73
+1998-11-01,clubs,italy,Milan,Piacenza Calcio,A,7d0c875e42081f3c
+1998-11-01,clubs,italy,Empoli,Ac Perugia Calcio,H,a41dcbdf856bdb5a
+1998-11-01,clubs,italy,As Bari,Inter,A,f13d9b6fa3b70646
+1998-11-01,clubs,germany,1 FC Nuernberg,Hertha BSC Berlin,A,2d772881db7ee61e
+1998-11-01,clubs,england,Nottingham Forest,Middlesbrough FC,A,3f840e06f92c5629
+1998-11-01,clubs,england,Middlesbrough FC,Nottingham Forest,H,85d3df3134506c2c
+1998-10-31,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,A,507b1759dca82a20
+1998-10-31,clubs,turkey,Karabuekspor,Galatasaray,H,e8b3c5f69b44df9b
+1998-10-31,clubs,turkey,Gaziantepspor,Istanbulspor,A,8c2efdad726cc7f7
+1998-10-31,clubs,turkey,Fenerbahçe,Mke Ankaraguecue,H,cdec96e18b6e5aa9
+1998-10-31,clubs,spain,Ud Salamanca,Real Betis,A,7bc0317432bf1811
+1998-10-31,clubs,spain,Real Zaragoza,Valencia,H,3aaf22a01a31d948
+1998-10-31,clubs,spain,Real Betis,Ud Salamanca,H,e806e84eefcce3ca
+1998-10-31,clubs,spain,Racing Santander,Celta de Vigo,H,9f3dd6df9820a704
+1998-10-31,clubs,spain,Espanyol,Athletic Club,A,a5f4b83ebe727ff6
+1998-10-31,clubs,spain,Deportivo Alavés,Atlético Madrid,A,f4d7f7b76713f15e
+1998-10-31,clubs,spain,Celta de Vigo,Racing Santander,A,12b31b4dfb4f7b0d
+1998-10-31,clubs,italy,Venezia,Bologna,H,d2819465319d1016
+1998-10-31,clubs,italy,Parma,Acf Fiorentina,H,2b8e14b5da096260
+1998-10-31,clubs,italy,Bologna,Venezia,A,6f8799f9a814f326
+1998-10-31,clubs,germany,Wolfsburg,TSV 1860 Muenchen,A,193e6f3a65c9e26d
+1998-10-31,clubs,germany,TSV 1860 Muenchen,Wolfsburg,H,2e26dc66c06de224
+1998-10-31,clubs,germany,Stuttgart,Bochum,H,b51c28406af491db
+1998-10-31,clubs,france,Montpellier,FC Sochaux,A,443d7ac653a37171
+1998-10-31,clubs,france,FC Sochaux,Montpellier,H,96a24f08840ded0b
+1998-10-31,clubs,england,Sheffield Wednesday,Southampton,H,5052776f2d98140c
+1998-10-31,clubs,england,Liverpool,Leicester City,A,c5e09ef088ca9ecf
+1998-10-31,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1998-10-31,clubs,england,Blackburn Rovers,Afc Wimbledon,A,177b934add30b0cc
+1998-10-31,clubs,england,Afc Wimbledon,Blackburn Rovers,H,d863e9b57450bd14
+1998-10-30,clubs,turkey,Trabzonspor,Samsunspor,A,1c1547d5b6f6009d
+1998-10-30,clubs,turkey,Samsunspor,Trabzonspor,H,ae9156800b369f56
+1998-10-30,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,A,edef767088fcf0a1
+1998-10-30,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+1998-10-30,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+1998-10-30,clubs,france,Strasbourg,Girondins Bordeaux,H,989ee598a807eef9
+1998-10-30,clubs,france,SC Bastia,As Nancy,A,884c6001a226ce83
+1998-10-30,clubs,france,Rennes,Toulouse,A,3f73762ddb9ab63e
+1998-10-30,clubs,france,Lens,FC Metz,H,b6cd71cad93bcccc
+1998-10-30,clubs,france,Girondins Bordeaux,Strasbourg,A,a890d5fcea13fd8f
+1998-10-30,clubs,france,FC Metz,Lens,A,31dceea6663d8e3c
+1998-10-30,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+1998-10-29,clubs,france,Olympique Marseille,FC Lorient,A,45f969945a0ae252
+1998-10-29,clubs,france,Monaco,Nantes,H,24bcdf7b1e67a5a9
+1998-10-29,clubs,france,Le Havre,Olympique Lyon,A,dcaf867bea8510e3
+1998-10-25,clubs,turkey,Sakaryaspor,Genclerbirligi,H,875d3876f40ebba3
+1998-10-25,clubs,turkey,Mke Ankaraguecue,Erzurumspor,H,507b1759dca82a20
+1998-10-25,clubs,turkey,Kocaelispor,Gaziantepspor,A,23e6e8e445631142
+1998-10-25,clubs,turkey,Karabuekspor,Canakkale Dardanelspor,A,e8b3c5f69b44df9b
+1998-10-25,clubs,turkey,Genclerbirligi,Sakaryaspor,A,015743e659748b35
+1998-10-25,clubs,turkey,Gaziantepspor,Kocaelispor,H,8c2efdad726cc7f7
+1998-10-25,clubs,turkey,Fenerbahçe,Beşiktaş,A,cdec96e18b6e5aa9
+1998-10-25,clubs,turkey,Erzurumspor,Mke Ankaraguecue,A,f52f5365265c7ec0
+1998-10-25,clubs,turkey,Canakkale Dardanelspor,Karabuekspor,H,8add18dadc69ba46
+1998-10-25,clubs,turkey,Bursaspor,Altay Izmir,A,7b7562c06b8a1f4a
+1998-10-25,clubs,turkey,Altay Izmir,Bursaspor,H,3512008f1ede8764
+1998-10-25,clubs,spain,Villarreal,Real Oviedo,A,8aa52fc18a48caea
+1998-10-25,clubs,spain,Ud Salamanca,Athletic Club,H,7bc0317432bf1811
+1998-10-25,clubs,spain,Real Valladolid,Real Sociedad,A,483cca08a44a67f8
+1998-10-25,clubs,spain,Real Oviedo,Villarreal,H,32ddc885bee8f483
+1998-10-25,clubs,spain,Real Betis,Valencia,A,e806e84eefcce3ca
+1998-10-25,clubs,spain,Racing Santander,Real Madrid,A,9f3dd6df9820a704
+1998-10-25,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+1998-10-25,clubs,spain,Deportivo La Coruna,CD Tenerife,A,998b67da988e154f
+1998-10-25,clubs,spain,Deportivo Alavés,CF Extremadura,H,f4d7f7b76713f15e
+1998-10-25,clubs,spain,CD Tenerife,Deportivo La Coruna,H,423cf5cf7c13e08f
+1998-10-25,clubs,italy,Vicenza Calcio,Lazio,A,15f7285db335a757
+1998-10-25,clubs,italy,Venezia,Udinese,A,d2819465319d1016
+1998-10-25,clubs,italy,Salernitana Calcio 1919,Acf Fiorentina,A,b1fe2fff461db5b8
+1998-10-25,clubs,italy,Piacenza Calcio,Bologna,A,e5205ba2a0882c73
+1998-10-25,clubs,italy,Parma,Ac Perugia Calcio,A,2b8e14b5da096260
+1998-10-25,clubs,italy,Milan,Roma,H,7d0c875e42081f3c
+1998-10-25,clubs,italy,Empoli,Sampdoria,A,a41dcbdf856bdb5a
+1998-10-25,clubs,italy,Bologna,Piacenza Calcio,H,6f8799f9a814f326
+1998-10-25,clubs,italy,As Bari,Cagliari,A,f13d9b6fa3b70646
+1998-10-25,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,A,2e26dc66c06de224
+1998-10-25,clubs,france,Montpellier,Lens,H,443d7ac653a37171
+1998-10-25,clubs,france,Lens,Montpellier,A,b6cd71cad93bcccc
+1998-10-25,clubs,france,Girondins Bordeaux,As Nancy,H,a890d5fcea13fd8f
+1998-10-25,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+1998-10-24,clubs,turkey,Samsunspor,Galatasaray,A,ae9156800b369f56
+1998-10-24,clubs,turkey,Antalyaspor,Istanbulspor,H,0f331d8ff8f7030c
+1998-10-24,clubs,spain,Real Zaragoza,Celta de Vigo,A,3aaf22a01a31d948
+1998-10-24,clubs,spain,Celta de Vigo,Real Zaragoza,H,12b31b4dfb4f7b0d
+1998-10-24,clubs,germany,Wolfsburg,Eintracht Frankfurt,H,193e6f3a65c9e26d
+1998-10-24,clubs,germany,Stuttgart,1 FC Nuernberg,A,b51c28406af491db
+1998-10-24,clubs,germany,Hansa Rostock,FC Schalke 04,H,edef767088fcf0a1
+1998-10-24,clubs,germany,Borussia M'gladbach,Bochum,A,ece04803587fb1db
+1998-10-24,clubs,germany,1 FC Nuernberg,Stuttgart,H,2d772881db7ee61e
+1998-10-24,clubs,france,Toulouse,Le Havre,A,b65339060b103baf
+1998-10-24,clubs,france,Strasbourg,SC Bastia,A,989ee598a807eef9
+1998-10-24,clubs,france,SC Bastia,Strasbourg,H,884c6001a226ce83
+1998-10-24,clubs,france,Rennes,FC Lorient,H,3f73762ddb9ab63e
+1998-10-24,clubs,france,Olympique Marseille,FC Sochaux,H,45f969945a0ae252
+1998-10-24,clubs,france,Monaco,FC Metz,A,24bcdf7b1e67a5a9
+1998-10-24,clubs,france,Le Havre,Toulouse,H,dcaf867bea8510e3
+1998-10-24,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+1998-10-24,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+1998-10-24,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+1998-10-24,clubs,england,Sheffield Wednesday,Everton,H,5052776f2d98140c
+1998-10-24,clubs,england,Nottingham Forest,Liverpool,A,3f840e06f92c5629
+1998-10-24,clubs,england,Middlesbrough FC,Afc Wimbledon,A,85d3df3134506c2c
+1998-10-24,clubs,england,Liverpool,Nottingham Forest,H,c5e09ef088ca9ecf
+1998-10-24,clubs,england,Derby County,Manchester United,H,7d9bae45012f92c8
+1998-10-24,clubs,england,Charlton Athletic,West Ham United,H,f6e2879beeb66a51
+1998-10-24,clubs,england,Afc Wimbledon,Middlesbrough FC,H,d863e9b57450bd14
+1998-10-23,clubs,turkey,Trabzonspor,Adanaspor,H,1c1547d5b6f6009d
+1998-10-23,clubs,turkey,Adanaspor,Trabzonspor,A,68aa0c41e6ebb1bf
+1998-10-23,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+1998-10-23,clubs,germany,Borussia Dortmund,Freiburg,A,d5da04739b66c434
+1998-10-22,clubs,UEFA EL,Rangers,Bayer Leverkusen,A,33cfe3facc380ec0
+1998-10-21,clubs,UEFA CL,Sturm Graz,Real Madrid,A,611f269792360fe8
+1998-10-21,clubs,UEFA CL,Spartak Moskva,Inter,A,302b836939dee09c
+1998-10-21,clubs,UEFA CL,Rosenborg,Galatasaray,H,839e04def0cc0ebb
+1998-10-21,clubs,UEFA CL,Porto,Dinamo Zagreb,H,322ab9c19994c276
+1998-10-21,clubs,UEFA CL,Panathinaikos,Lens,A,f590bb2f39f34480
+1998-10-21,clubs,UEFA CL,Lens,Panathinaikos,H,b6cd71cad93bcccc
+1998-10-21,clubs,UEFA CL,HJK,Benfica,H,64c5c8f59a86938d
+1998-10-21,clubs,UEFA CL,Dynamo Kyiv,Arsenal FC,A,6998da47fb409b76
+1998-10-21,clubs,UEFA CL,Dinamo Zagreb,Porto,A,4a4fac4b80fd2147
+1998-10-21,clubs,UEFA CL,Brøndby,Manchester United,H,0791c7761ef197dc
+1998-10-20,clubs,UEFA EL,Zürich,Celtic,A,46473448f259731e
+1998-10-20,clubs,UEFA EL,Wisla Krakow,Parma,H,442617a8e5b2e92f
+1998-10-20,clubs,UEFA EL,Willem II,Real Betis,H,02ef0a044bc72492
+1998-10-20,clubs,UEFA EL,Werder Bremen,Olympique Marseille,H,82a910ea542872b8
+1998-10-20,clubs,UEFA EL,Vitesse,Girondins Bordeaux,H,cafe9140b78a4712
+1998-10-20,clubs,UEFA EL,Stuttgart,Club Brugge,H,b51c28406af491db
+1998-10-20,clubs,UEFA EL,Real Betis,Willem II,A,e806e84eefcce3ca
+1998-10-20,clubs,UEFA EL,Parma,Wisla Krakow,A,2b8e14b5da096260
+1998-10-20,clubs,UEFA EL,Olympique Marseille,Werder Bremen,A,45f969945a0ae252
+1998-10-20,clubs,UEFA EL,Monaco,Grazer AK,A,24bcdf7b1e67a5a9
+1998-10-20,clubs,UEFA EL,Liverpool,Valencia,H,c5e09ef088ca9ecf
+1998-10-20,clubs,UEFA EL,Grazer AK,Monaco,H,0b4bc600dea33039
+1998-10-20,clubs,UEFA EL,Grasshoppers,Acf Fiorentina,H,52de0be8c9d9ae6d
+1998-10-20,clubs,UEFA EL,Girondins Bordeaux,Vitesse,A,a890d5fcea13fd8f
+1998-10-20,clubs,UEFA EL,Dinamo Moskva,Real Sociedad,H,3d586b978b1f4093
+1998-10-20,clubs,UEFA EL,Crvena zvezda,Olympique Lyon,H,60f41d4a1552df51
+1998-10-20,clubs,UEFA EL,Celtic,Zürich,H,5ff21c31a72bcce9
+1998-10-20,clubs,UEFA EL,Celta de Vigo,Aston Villa,H,12b31b4dfb4f7b0d
+1998-10-20,clubs,UEFA EL,CSKA Sofia,Atlético Madrid,H,dac3a5dcc48cb13f
+1998-10-20,clubs,UEFA EL,Bologna,Slavia Praha,H,6f8799f9a814f326
+1998-10-18,clubs,turkey,Trabzonspor,Genclerbirligi,A,1c1547d5b6f6009d
+1998-10-18,clubs,turkey,Samsunspor,Karabuekspor,H,ae9156800b369f56
+1998-10-18,clubs,turkey,Sakaryaspor,Fenerbahçe,A,875d3876f40ebba3
+1998-10-18,clubs,turkey,Mke Ankaraguecue,Istanbulspor,A,507b1759dca82a20
+1998-10-18,clubs,turkey,Kocaelispor,Antalyaspor,H,23e6e8e445631142
+1998-10-18,clubs,turkey,Karabuekspor,Samsunspor,A,e8b3c5f69b44df9b
+1998-10-18,clubs,turkey,Genclerbirligi,Trabzonspor,H,015743e659748b35
+1998-10-18,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+1998-10-18,clubs,turkey,Fenerbahçe,Sakaryaspor,H,cdec96e18b6e5aa9
+1998-10-18,clubs,turkey,Erzurumspor,Beşiktaş,H,f52f5365265c7ec0
+1998-10-18,clubs,turkey,Canakkale Dardanelspor,Altay Izmir,A,8add18dadc69ba46
+1998-10-18,clubs,turkey,Bursaspor,Gaziantepspor,H,7b7562c06b8a1f4a
+1998-10-18,clubs,turkey,Antalyaspor,Kocaelispor,A,0f331d8ff8f7030c
+1998-10-18,clubs,turkey,Altay Izmir,Canakkale Dardanelspor,H,3512008f1ede8764
+1998-10-18,clubs,turkey,Adanaspor,Galatasaray,H,68aa0c41e6ebb1bf
+1998-10-18,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+1998-10-18,clubs,spain,Real Oviedo,Deportivo La Coruna,A,32ddc885bee8f483
+1998-10-18,clubs,spain,Racing Santander,CF Extremadura,H,9f3dd6df9820a704
+1998-10-18,clubs,spain,Deportivo La Coruna,Real Oviedo,H,998b67da988e154f
+1998-10-18,clubs,spain,Deportivo Alavés,Mallorca,A,f4d7f7b76713f15e
+1998-10-18,clubs,italy,Vicenza Calcio,Juventus FC,H,15f7285db335a757
+1998-10-18,clubs,italy,Venezia,Ac Perugia Calcio,A,d2819465319d1016
+1998-10-18,clubs,italy,Piacenza Calcio,Sampdoria,H,e5205ba2a0882c73
+1998-10-18,clubs,italy,Milan,Cagliari,A,7d0c875e42081f3c
+1998-10-18,clubs,italy,As Bari,Udinese,H,f13d9b6fa3b70646
+1998-10-18,clubs,germany,Hansa Rostock,Borussia Dortmund,A,edef767088fcf0a1
+1998-10-18,clubs,germany,Borussia Dortmund,Hansa Rostock,H,d5da04739b66c434
+1998-10-18,clubs,france,Toulouse,SC Bastia,H,b65339060b103baf
+1998-10-18,clubs,france,SC Bastia,Toulouse,A,884c6001a226ce83
+1998-10-18,clubs,england,Sheffield Wednesday,Coventry City,A,5052776f2d98140c
+1998-10-17,clubs,spain,Villarreal,Real Sociedad,H,8aa52fc18a48caea
+1998-10-17,clubs,spain,Ud Salamanca,FC Barcelona,A,7bc0317432bf1811
+1998-10-17,clubs,spain,Real Zaragoza,Real Madrid,H,3aaf22a01a31d948
+1998-10-17,clubs,spain,Real Betis,Celta de Vigo,H,e806e84eefcce3ca
+1998-10-17,clubs,spain,Celta de Vigo,Real Betis,A,12b31b4dfb4f7b0d
+1998-10-17,clubs,spain,CD Tenerife,Atlético Madrid,A,423cf5cf7c13e08f
+1998-10-17,clubs,italy,Salernitana Calcio 1919,Parma,A,b1fe2fff461db5b8
+1998-10-17,clubs,italy,Parma,Salernitana Calcio 1919,H,2b8e14b5da096260
+1998-10-17,clubs,italy,Empoli,Bologna,H,a41dcbdf856bdb5a
+1998-10-17,clubs,italy,Bologna,Empoli,A,6f8799f9a814f326
+1998-10-17,clubs,germany,Werder Bremen,Freiburg,H,82a910ea542872b8
+1998-10-17,clubs,germany,Stuttgart,Hertha BSC Berlin,H,b51c28406af491db
+1998-10-17,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+1998-10-17,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,H,ece04803587fb1db
+1998-10-17,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,A,2d772881db7ee61e
+1998-10-17,clubs,france,Strasbourg,Olympique Marseille,H,989ee598a807eef9
+1998-10-17,clubs,france,Rennes,As Nancy,A,3f73762ddb9ab63e
+1998-10-17,clubs,france,PSG,Olympique Lyon,A,97ccbaf681fd10f6
+1998-10-17,clubs,france,Olympique Marseille,Strasbourg,A,45f969945a0ae252
+1998-10-17,clubs,france,Montpellier,Monaco,A,443d7ac653a37171
+1998-10-17,clubs,france,Monaco,Montpellier,H,24bcdf7b1e67a5a9
+1998-10-17,clubs,france,Lens,Auxerre,H,b6cd71cad93bcccc
+1998-10-17,clubs,france,Le Havre,FC Lorient,A,dcaf867bea8510e3
+1998-10-17,clubs,france,Girondins Bordeaux,Nantes,H,a890d5fcea13fd8f
+1998-10-17,clubs,france,FC Sochaux,FC Metz,H,96a24f08840ded0b
+1998-10-17,clubs,france,FC Metz,FC Sochaux,A,31dceea6663d8e3c
+1998-10-17,clubs,france,Auxerre,Lens,A,d7af7b19f7f8def1
+1998-10-17,clubs,england,Nottingham Forest,Leeds United,H,3f840e06f92c5629
+1998-10-17,clubs,england,Middlesbrough FC,Blackburn Rovers,H,85d3df3134506c2c
+1998-10-17,clubs,england,Liverpool,Everton,A,c5e09ef088ca9ecf
+1998-10-17,clubs,england,Derby County,Newcastle United,A,7d9bae45012f92c8
+1998-10-17,clubs,england,Charlton Athletic,Chelsea,A,f6e2879beeb66a51
+1998-10-17,clubs,england,Blackburn Rovers,Middlesbrough FC,A,177b934add30b0cc
+1998-10-17,clubs,england,Afc Wimbledon,Manchester United,A,d863e9b57450bd14
+1998-10-16,clubs,germany,Wolfsburg,1 FC Kaiserslautern,A,193e6f3a65c9e26d
+1998-10-16,clubs,germany,TSV 1860 Muenchen,Bochum,H,2e26dc66c06de224
+1998-10-04,clubs,spain,Villarreal,Espanyol,A,8aa52fc18a48caea
+1998-10-04,clubs,spain,Ud Salamanca,Real Valladolid,H,7bc0317432bf1811
+1998-10-04,clubs,spain,Real Zaragoza,CF Extremadura,A,3aaf22a01a31d948
+1998-10-04,clubs,spain,Real Valladolid,Ud Salamanca,A,483cca08a44a67f8
+1998-10-04,clubs,spain,Real Oviedo,Atlético Madrid,H,32ddc885bee8f483
+1998-10-04,clubs,spain,Real Betis,Real Madrid,A,e806e84eefcce3ca
+1998-10-04,clubs,spain,Racing Santander,Deportivo Alavés,A,9f3dd6df9820a704
+1998-10-04,clubs,spain,Deportivo La Coruna,Real Sociedad,A,998b67da988e154f
+1998-10-04,clubs,spain,Deportivo Alavés,Racing Santander,H,f4d7f7b76713f15e
+1998-10-04,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+1998-10-04,clubs,spain,CD Tenerife,Mallorca,H,423cf5cf7c13e08f
+1998-10-04,clubs,italy,Vicenza Calcio,As Bari,H,15f7285db335a757
+1998-10-04,clubs,italy,Venezia,Milan,H,d2819465319d1016
+1998-10-04,clubs,italy,Salernitana Calcio 1919,Empoli,H,b1fe2fff461db5b8
+1998-10-04,clubs,italy,Piacenza Calcio,Juventus FC,A,e5205ba2a0882c73
+1998-10-04,clubs,italy,Parma,Bologna,A,2b8e14b5da096260
+1998-10-04,clubs,italy,Milan,Venezia,A,7d0c875e42081f3c
+1998-10-04,clubs,italy,Empoli,Salernitana Calcio 1919,A,a41dcbdf856bdb5a
+1998-10-04,clubs,italy,Bologna,Parma,H,6f8799f9a814f326
+1998-10-04,clubs,italy,As Bari,Vicenza Calcio,A,f13d9b6fa3b70646
+1998-10-04,clubs,germany,Stuttgart,MSV Duisburg,A,b51c28406af491db
+1998-10-04,clubs,germany,Borussia Dortmund,Bayern München,A,d5da04739b66c434
+1998-10-04,clubs,france,Lens,PSG,A,b6cd71cad93bcccc
+1998-10-04,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+1998-10-04,clubs,england,Liverpool,Chelsea,H,c5e09ef088ca9ecf
+1998-10-03,clubs,germany,Werder Bremen,Hansa Rostock,A,82a910ea542872b8
+1998-10-03,clubs,germany,TSV 1860 Muenchen,1 FC Nuernberg,A,2e26dc66c06de224
+1998-10-03,clubs,germany,Hansa Rostock,Werder Bremen,H,edef767088fcf0a1
+1998-10-03,clubs,germany,Hamburger SV,Freiburg,A,0dad850772c36082
+1998-10-03,clubs,germany,1 FC Nuernberg,TSV 1860 Muenchen,H,2d772881db7ee61e
+1998-10-03,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+1998-10-03,clubs,france,Strasbourg,Auxerre,A,989ee598a807eef9
+1998-10-03,clubs,france,SC Bastia,Girondins Bordeaux,H,884c6001a226ce83
+1998-10-03,clubs,france,Rennes,Monaco,H,3f73762ddb9ab63e
+1998-10-03,clubs,france,Olympique Marseille,Toulouse,H,45f969945a0ae252
+1998-10-03,clubs,france,Montpellier,FC Lorient,H,443d7ac653a37171
+1998-10-03,clubs,france,Monaco,Rennes,A,24bcdf7b1e67a5a9
+1998-10-03,clubs,france,Le Havre,FC Sochaux,H,dcaf867bea8510e3
+1998-10-03,clubs,france,Girondins Bordeaux,SC Bastia,A,a890d5fcea13fd8f
+1998-10-03,clubs,france,FC Sochaux,Le Havre,A,96a24f08840ded0b
+1998-10-03,clubs,france,Auxerre,Strasbourg,H,d7af7b19f7f8def1
+1998-10-03,clubs,england,Sheffield Wednesday,Middlesbrough FC,A,5052776f2d98140c
+1998-10-03,clubs,england,Nottingham Forest,Charlton Athletic,H,3f840e06f92c5629
+1998-10-03,clubs,england,Middlesbrough FC,Sheffield Wednesday,H,85d3df3134506c2c
+1998-10-03,clubs,england,Derby County,Tottenham Hotspur,H,7d9bae45012f92c8
+1998-10-03,clubs,england,Charlton Athletic,Nottingham Forest,A,f6e2879beeb66a51
+1998-10-03,clubs,england,Blackburn Rovers,West Ham United,H,177b934add30b0cc
+1998-10-03,clubs,england,Afc Wimbledon,Everton,H,d863e9b57450bd14
+1998-10-02,clubs,germany,Wolfsburg,FC Schalke 04,H,193e6f3a65c9e26d
+1998-10-02,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,A,ece04803587fb1db
+1998-09-30,clubs,UEFA CL,Sturm Graz,Inter,A,611f269792360fe8
+1998-09-30,clubs,UEFA CL,Spartak Moskva,Real Madrid,H,302b836939dee09c
+1998-09-30,clubs,UEFA CL,Rosenborg,Juventus FC,H,839e04def0cc0ebb
+1998-09-30,clubs,UEFA CL,Porto,Ajax,A,322ab9c19994c276
+1998-09-30,clubs,UEFA CL,Panathinaikos,Arsenal FC,A,f590bb2f39f34480
+1998-09-30,clubs,UEFA CL,Lens,Dynamo Kyiv,A,b6cd71cad93bcccc
+1998-09-30,clubs,UEFA CL,HJK,1 FC Kaiserslautern,H,64c5c8f59a86938d
+1998-09-30,clubs,UEFA CL,Dynamo Kyiv,Lens,H,6998da47fb409b76
+1998-09-30,clubs,UEFA CL,Dinamo Zagreb,Olympiakos Piraeus,A,4a4fac4b80fd2147
+1998-09-30,clubs,UEFA CL,Brøndby,FC Barcelona,A,0791c7761ef197dc
+1998-09-29,clubs,UEFA EL,Újpest,Club Brugge,A,55570db96e713c6e
+1998-09-29,clubs,UEFA EL,Zürich,Anorthosis,A,46473448f259731e
+1998-09-29,clubs,UEFA EL,Wisla Krakow,Maribor,H,442617a8e5b2e92f
+1998-09-29,clubs,UEFA EL,Willem II,Dinamo Tbilisi,A,02ef0a044bc72492
+1998-09-29,clubs,UEFA EL,Werder Bremen,Brann,H,82a910ea542872b8
+1998-09-29,clubs,UEFA EL,Vitória Guimarães,Celtic,A,e2722c3009f7f0a9
+1998-09-29,clubs,UEFA EL,Vitesse,AEK Athens,A,cafe9140b78a4712
+1998-09-29,clubs,UEFA EL,Vejle,Real Betis,A,5c38ebcd6c077884
+1998-09-29,clubs,UEFA EL,Stuttgart,Feyenoord,A,b51c28406af491db
+1998-09-29,clubs,UEFA EL,Strømsgodset,Aston Villa,H,bb485503c158dd12
+1998-09-29,clubs,UEFA EL,Sporting CP,Bologna,A,8dee6fc1aa3a07ce
+1998-09-29,clubs,UEFA EL,Skonto FC,Dinamo Moskva,H,8ff260d22852860e
+1998-09-29,clubs,UEFA EL,Silkeborg,Roma,A,e6a676dfd491936d
+1998-09-29,clubs,UEFA EL,Sigma Olomouc,Olympique Marseille,A,64648ab43d848de3
+1998-09-29,clubs,UEFA EL,Servette,CSKA Sofia,A,2cc67438532141b2
+1998-09-29,clubs,UEFA EL,Real Betis,Vejle,H,e806e84eefcce3ca
+1998-09-29,clubs,UEFA EL,Rapid,Girondins Bordeaux,H,9e6d3bf81ac871b7
+1998-09-29,clubs,UEFA EL,Rangers,Beitar Jerusalem,H,33cfe3facc380ec0
+1998-09-29,clubs,UEFA EL,Parma,Fenerbahçe,H,2b8e14b5da096260
+1998-09-29,clubs,UEFA EL,PFC Litex Lovech,Grazer AK,A,c7d0318edae1d0ae
+1998-09-29,clubs,UEFA EL,Olympique Marseille,Sigma Olomouc,H,45f969945a0ae252
+1998-09-29,clubs,UEFA EL,Monaco,LKS Lodz,H,24bcdf7b1e67a5a9
+1998-09-29,clubs,UEFA EL,Maribor,Wisla Krakow,A,08803b56fb2ed427
+1998-09-29,clubs,UEFA EL,Liverpool,FC Vss Kosice,H,c5e09ef088ca9ecf
+1998-09-29,clubs,UEFA EL,LKS Lodz,Monaco,A,d8fbd352122561cd
+1998-09-29,clubs,UEFA EL,Hajduk Split,Acf Fiorentina,H,c777cd223b90b9de
+1998-09-29,clubs,UEFA EL,Grazer AK,PFC Litex Lovech,H,0b4bc600dea33039
+1998-09-29,clubs,UEFA EL,Grasshoppers,Anderlecht,H,52de0be8c9d9ae6d
+1998-09-29,clubs,UEFA EL,Girondins Bordeaux,Rapid,A,a890d5fcea13fd8f
+1998-09-29,clubs,UEFA EL,Fenerbahçe,Parma,A,cdec96e18b6e5aa9
+1998-09-29,clubs,UEFA EL,FK Obilic,Atlético Madrid,H,f8bd4e2ccfd0fc86
+1998-09-29,clubs,UEFA EL,FCSB,Valencia,A,61f61d9c3b2878c0
+1998-09-29,clubs,UEFA EL,FC Vss Kosice,Liverpool,A,00b457f1a51c995b
+1998-09-29,clubs,UEFA EL,FC Metz,Crvena zvezda,H,31dceea6663d8e3c
+1998-09-29,clubs,UEFA EL,Dinamo Tbilisi,Willem II,H,d2f7e54219e2ab37
+1998-09-29,clubs,UEFA EL,Dinamo Moskva,Skonto FC,A,3d586b978b1f4093
+1998-09-29,clubs,UEFA EL,Crvena zvezda,FC Metz,A,60f41d4a1552df51
+1998-09-29,clubs,UEFA EL,Celtic,Vitória Guimarães,H,5ff21c31a72bcce9
+1998-09-29,clubs,UEFA EL,Celta de Vigo,Arge Piteti,H,12b31b4dfb4f7b0d
+1998-09-29,clubs,UEFA EL,CSKA Sofia,Servette,H,dac3a5dcc48cb13f
+1998-09-29,clubs,UEFA EL,Brann,Werder Bremen,A,d6b2ee10f151060a
+1998-09-29,clubs,UEFA EL,Bologna,Sporting CP,H,6f8799f9a814f326
+1998-09-29,clubs,UEFA EL,Blackburn Rovers,Olympique Lyon,A,177b934add30b0cc
+1998-09-29,clubs,UEFA EL,Arge Piteti,Celta de Vigo,A,45f84ce61a3a0d95
+1998-09-29,clubs,UEFA EL,Anorthosis,Zürich,H,e385626a3c41c00f
+1998-09-29,clubs,UEFA EL,Anderlecht,Grasshoppers,A,8e6ad73138ba2487
+1998-09-29,clubs,UEFA EL,AEK Athens,Vitesse,H,d3b80b14d90643e3
+1998-09-27,clubs,spain,Villarreal,Ud Salamanca,H,8aa52fc18a48caea
+1998-09-27,clubs,spain,Ud Salamanca,Villarreal,A,7bc0317432bf1811
+1998-09-27,clubs,spain,Real Zaragoza,Racing Santander,H,3aaf22a01a31d948
+1998-09-27,clubs,spain,Real Oviedo,Mallorca,A,32ddc885bee8f483
+1998-09-27,clubs,spain,Racing Santander,Real Zaragoza,A,9f3dd6df9820a704
+1998-09-27,clubs,spain,Deportivo La Coruna,Espanyol,H,998b67da988e154f
+1998-09-27,clubs,spain,Deportivo Alavés,CD Tenerife,A,f4d7f7b76713f15e
+1998-09-27,clubs,spain,CD Tenerife,Deportivo Alavés,H,423cf5cf7c13e08f
+1998-09-27,clubs,italy,Vicenza Calcio,Piacenza Calcio,A,15f7285db335a757
+1998-09-27,clubs,italy,Piacenza Calcio,Vicenza Calcio,H,e5205ba2a0882c73
+1998-09-27,clubs,italy,Empoli,Inter,H,a41dcbdf856bdb5a
+1998-09-27,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,A,2d772881db7ee61e
+1998-09-27,clubs,england,Afc Wimbledon,Leicester City,A,d863e9b57450bd14
+1998-09-26,clubs,spain,Real Valladolid,Valencia,H,483cca08a44a67f8
+1998-09-26,clubs,spain,Real Betis,CF Extremadura,H,e806e84eefcce3ca
+1998-09-26,clubs,spain,Celta de Vigo,FC Barcelona,A,12b31b4dfb4f7b0d
+1998-09-26,clubs,italy,Venezia,Roma,A,d2819465319d1016
+1998-09-26,clubs,italy,Salernitana Calcio 1919,Udinese,A,b1fe2fff461db5b8
+1998-09-26,clubs,italy,Parma,Juventus FC,H,2b8e14b5da096260
+1998-09-26,clubs,italy,Milan,Acf Fiorentina,H,7d0c875e42081f3c
+1998-09-26,clubs,italy,Bologna,As Bari,A,6f8799f9a814f326
+1998-09-26,clubs,italy,As Bari,Bologna,H,f13d9b6fa3b70646
+1998-09-26,clubs,germany,Wolfsburg,Borussia Dortmund,A,193e6f3a65c9e26d
+1998-09-26,clubs,germany,Werder Bremen,Bayern München,H,82a910ea542872b8
+1998-09-26,clubs,germany,Stuttgart,Borussia M'gladbach,A,b51c28406af491db
+1998-09-26,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+1998-09-26,clubs,germany,Borussia Dortmund,Wolfsburg,H,d5da04739b66c434
+1998-09-26,clubs,england,Tottenham Hotspur,Leeds United,H,25a0d26910338323
+1998-09-26,clubs,england,Sheffield Wednesday,Arsenal FC,H,5052776f2d98140c
+1998-09-26,clubs,england,Nottingham Forest,Newcastle United,A,3f840e06f92c5629
+1998-09-26,clubs,england,Middlesbrough FC,Chelsea,A,85d3df3134506c2c
+1998-09-26,clubs,england,Derby County,Aston Villa,A,7d9bae45012f92c8
+1998-09-26,clubs,england,Charlton Athletic,Coventry City,H,f6e2879beeb66a51
+1998-09-26,clubs,england,Blackburn Rovers,Everton,A,177b934add30b0cc
+1998-09-25,clubs,turkey,Trabzonspor,Fenerbahçe,H,1c1547d5b6f6009d
+1998-09-25,clubs,turkey,Samsunspor,Canakkale Dardanelspor,A,ae9156800b369f56
+1998-09-25,clubs,turkey,Sakaryaspor,Erzurumspor,H,875d3876f40ebba3
+1998-09-25,clubs,turkey,Mke Ankaraguecue,Kocaelispor,H,507b1759dca82a20
+1998-09-25,clubs,turkey,Kocaelispor,Mke Ankaraguecue,A,23e6e8e445631142
+1998-09-25,clubs,turkey,Karabuekspor,Adanaspor,H,e8b3c5f69b44df9b
+1998-09-25,clubs,turkey,Genclerbirligi,Galatasaray,A,015743e659748b35
+1998-09-25,clubs,turkey,Gaziantepspor,Altay Izmir,H,8c2efdad726cc7f7
+1998-09-25,clubs,turkey,Fenerbahçe,Trabzonspor,A,cdec96e18b6e5aa9
+1998-09-25,clubs,turkey,Erzurumspor,Sakaryaspor,A,f52f5365265c7ec0
+1998-09-25,clubs,turkey,Canakkale Dardanelspor,Samsunspor,H,8add18dadc69ba46
+1998-09-25,clubs,turkey,Bursaspor,Antalyaspor,A,7b7562c06b8a1f4a
+1998-09-25,clubs,turkey,Antalyaspor,Bursaspor,H,0f331d8ff8f7030c
+1998-09-25,clubs,turkey,Altay Izmir,Gaziantepspor,A,3512008f1ede8764
+1998-09-25,clubs,turkey,Adanaspor,Karabuekspor,A,68aa0c41e6ebb1bf
+1998-09-25,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,H,2e26dc66c06de224
+1998-09-25,clubs,germany,Hansa Rostock,Hamburger SV,A,edef767088fcf0a1
+1998-09-25,clubs,germany,Hamburger SV,Hansa Rostock,H,0dad850772c36082
+1998-09-25,clubs,france,Toulouse,Auxerre,H,b65339060b103baf
+1998-09-25,clubs,france,Strasbourg,Montpellier,H,989ee598a807eef9
+1998-09-25,clubs,france,SC Bastia,Olympique Marseille,H,884c6001a226ce83
+1998-09-25,clubs,france,Rennes,Girondins Bordeaux,A,3f73762ddb9ab63e
+1998-09-25,clubs,france,Olympique Marseille,SC Bastia,A,45f969945a0ae252
+1998-09-25,clubs,france,Montpellier,Strasbourg,A,443d7ac653a37171
+1998-09-25,clubs,france,Monaco,Le Havre,H,24bcdf7b1e67a5a9
+1998-09-25,clubs,france,Lens,Nantes,H,b6cd71cad93bcccc
+1998-09-25,clubs,france,Le Havre,Monaco,A,dcaf867bea8510e3
+1998-09-25,clubs,france,Girondins Bordeaux,Rennes,H,a890d5fcea13fd8f
+1998-09-25,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+1998-09-25,clubs,france,FC Metz,FC Lorient,A,31dceea6663d8e3c
+1998-09-25,clubs,france,Auxerre,Toulouse,A,d7af7b19f7f8def1
+1998-09-24,clubs,england,Liverpool,Manchester United,A,c5e09ef088ca9ecf
+1998-09-21,clubs,england,Blackburn Rovers,Chelsea,H,177b934add30b0cc
+1998-09-20,clubs,turkey,Trabzonspor,Erzurumspor,A,1c1547d5b6f6009d
+1998-09-20,clubs,turkey,Samsunspor,Adanaspor,A,ae9156800b369f56
+1998-09-20,clubs,turkey,Kocaelispor,Beşiktaş,H,23e6e8e445631142
+1998-09-20,clubs,turkey,Gaziantepspor,Canakkale Dardanelspor,H,8c2efdad726cc7f7
+1998-09-20,clubs,turkey,Fenerbahçe,Galatasaray,H,cdec96e18b6e5aa9
+1998-09-20,clubs,turkey,Erzurumspor,Trabzonspor,H,f52f5365265c7ec0
+1998-09-20,clubs,turkey,Canakkale Dardanelspor,Gaziantepspor,A,8add18dadc69ba46
+1998-09-20,clubs,turkey,Antalyaspor,Altay Izmir,A,0f331d8ff8f7030c
+1998-09-20,clubs,turkey,Altay Izmir,Antalyaspor,H,3512008f1ede8764
+1998-09-20,clubs,turkey,Adanaspor,Samsunspor,H,68aa0c41e6ebb1bf
+1998-09-20,clubs,spain,Villarreal,Valencia,A,8aa52fc18a48caea
+1998-09-20,clubs,spain,Ud Salamanca,Deportivo La Coruna,H,7bc0317432bf1811
+1998-09-20,clubs,spain,Real Zaragoza,Deportivo Alavés,A,3aaf22a01a31d948
+1998-09-20,clubs,spain,Real Valladolid,Celta de Vigo,A,483cca08a44a67f8
+1998-09-20,clubs,spain,Real Oviedo,CD Tenerife,H,32ddc885bee8f483
+1998-09-20,clubs,spain,Real Betis,Racing Santander,A,e806e84eefcce3ca
+1998-09-20,clubs,spain,Racing Santander,Real Betis,H,9f3dd6df9820a704
+1998-09-20,clubs,spain,Deportivo La Coruna,Ud Salamanca,A,998b67da988e154f
+1998-09-20,clubs,spain,Deportivo Alavés,Real Zaragoza,H,f4d7f7b76713f15e
+1998-09-20,clubs,spain,Celta de Vigo,Real Valladolid,H,12b31b4dfb4f7b0d
+1998-09-20,clubs,spain,CD Tenerife,Real Oviedo,A,423cf5cf7c13e08f
+1998-09-20,clubs,italy,Vicenza Calcio,Acf Fiorentina,H,15f7285db335a757
+1998-09-20,clubs,italy,Venezia,Parma,H,d2819465319d1016
+1998-09-20,clubs,italy,Salernitana Calcio 1919,Milan,H,b1fe2fff461db5b8
+1998-09-20,clubs,italy,Piacenza Calcio,Inter,A,e5205ba2a0882c73
+1998-09-20,clubs,italy,Parma,Venezia,A,2b8e14b5da096260
+1998-09-20,clubs,italy,Milan,Salernitana Calcio 1919,A,7d0c875e42081f3c
+1998-09-20,clubs,italy,Empoli,Roma,H,a41dcbdf856bdb5a
+1998-09-20,clubs,italy,Bologna,Udinese,H,6f8799f9a814f326
+1998-09-20,clubs,italy,As Bari,Lazio,A,f13d9b6fa3b70646
+1998-09-20,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+1998-09-20,clubs,germany,Borussia M'gladbach,MSV Duisburg,A,ece04803587fb1db
+1998-09-20,clubs,france,Olympique Marseille,Girondins Bordeaux,H,45f969945a0ae252
+1998-09-20,clubs,france,Monaco,PSG,A,24bcdf7b1e67a5a9
+1998-09-20,clubs,france,Girondins Bordeaux,Olympique Marseille,A,a890d5fcea13fd8f
+1998-09-19,clubs,turkey,Sakaryaspor,Istanbulspor,A,875d3876f40ebba3
+1998-09-19,clubs,turkey,Karabuekspor,Genclerbirligi,A,e8b3c5f69b44df9b
+1998-09-19,clubs,turkey,Genclerbirligi,Karabuekspor,H,015743e659748b35
+1998-09-19,clubs,germany,Wolfsburg,Werder Bremen,H,193e6f3a65c9e26d
+1998-09-19,clubs,germany,Werder Bremen,Wolfsburg,A,82a910ea542872b8
+1998-09-19,clubs,germany,TSV 1860 Muenchen,Stuttgart,A,2e26dc66c06de224
+1998-09-19,clubs,germany,Stuttgart,TSV 1860 Muenchen,H,b51c28406af491db
+1998-09-19,clubs,germany,Borussia Dortmund,Bayer Leverkusen,A,d5da04739b66c434
+1998-09-19,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,H,2d772881db7ee61e
+1998-09-19,clubs,france,Toulouse,FC Metz,A,b65339060b103baf
+1998-09-19,clubs,france,Strasbourg,Le Havre,A,989ee598a807eef9
+1998-09-19,clubs,france,SC Bastia,Rennes,A,884c6001a226ce83
+1998-09-19,clubs,france,Rennes,SC Bastia,H,3f73762ddb9ab63e
+1998-09-19,clubs,france,Montpellier,As Nancy,H,443d7ac653a37171
+1998-09-19,clubs,france,Lens,Olympique Lyon,A,b6cd71cad93bcccc
+1998-09-19,clubs,france,Le Havre,Strasbourg,H,dcaf867bea8510e3
+1998-09-19,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+1998-09-19,clubs,france,FC Metz,Toulouse,H,31dceea6663d8e3c
+1998-09-19,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+1998-09-19,clubs,england,Tottenham Hotspur,Southampton,A,25a0d26910338323
+1998-09-19,clubs,england,Sheffield Wednesday,Afc Wimbledon,A,5052776f2d98140c
+1998-09-19,clubs,england,Nottingham Forest,West Ham United,H,3f840e06f92c5629
+1998-09-19,clubs,england,Middlesbrough FC,Everton,H,85d3df3134506c2c
+1998-09-19,clubs,england,Liverpool,Charlton Athletic,H,c5e09ef088ca9ecf
+1998-09-19,clubs,england,Derby County,Leicester City,H,7d9bae45012f92c8
+1998-09-19,clubs,england,Charlton Athletic,Liverpool,A,f6e2879beeb66a51
+1998-09-19,clubs,england,Afc Wimbledon,Sheffield Wednesday,H,d863e9b57450bd14
+1998-09-18,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+1998-09-18,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+1998-09-18,clubs,germany,Hansa Rostock,Freiburg,H,edef767088fcf0a1
+1998-09-16,clubs,UEFA EL,Grasshoppers,Anderlecht,A,52de0be8c9d9ae6d
+1998-09-16,clubs,UEFA EL,Anderlecht,Grasshoppers,H,8e6ad73138ba2487
+1998-09-16,clubs,UEFA CL,Sturm Graz,Spartak Moskva,H,611f269792360fe8
+1998-09-16,clubs,UEFA CL,Spartak Moskva,Sturm Graz,A,302b836939dee09c
+1998-09-16,clubs,UEFA CL,Rosenborg,Athletic Club,A,839e04def0cc0ebb
+1998-09-16,clubs,UEFA CL,Porto,Olympiakos Piraeus,H,322ab9c19994c276
+1998-09-16,clubs,UEFA CL,Panathinaikos,Dynamo Kyiv,H,f590bb2f39f34480
+1998-09-16,clubs,UEFA CL,Lens,Arsenal FC,H,b6cd71cad93bcccc
+1998-09-16,clubs,UEFA CL,HJK,PSV,A,64c5c8f59a86938d
+1998-09-16,clubs,UEFA CL,Dynamo Kyiv,Panathinaikos,A,6998da47fb409b76
+1998-09-16,clubs,UEFA CL,Dinamo Zagreb,Ajax,H,4a4fac4b80fd2147
+1998-09-16,clubs,UEFA CL,Brøndby,Bayern München,H,0791c7761ef197dc
+1998-09-15,clubs,UEFA EL,Újpest,Club Brugge,H,55570db96e713c6e
+1998-09-15,clubs,UEFA EL,Zürich,Anorthosis,H,46473448f259731e
+1998-09-15,clubs,UEFA EL,Wisla Krakow,Maribor,A,442617a8e5b2e92f
+1998-09-15,clubs,UEFA EL,Willem II,Dinamo Tbilisi,H,02ef0a044bc72492
+1998-09-15,clubs,UEFA EL,Werder Bremen,Brann,A,82a910ea542872b8
+1998-09-15,clubs,UEFA EL,Vitória Guimarães,Celtic,H,e2722c3009f7f0a9
+1998-09-15,clubs,UEFA EL,Vitesse,AEK Athens,H,cafe9140b78a4712
+1998-09-15,clubs,UEFA EL,Vejle,Real Betis,H,5c38ebcd6c077884
+1998-09-15,clubs,UEFA EL,Stuttgart,Feyenoord,H,b51c28406af491db
+1998-09-15,clubs,UEFA EL,Strømsgodset,Aston Villa,A,bb485503c158dd12
+1998-09-15,clubs,UEFA EL,Sporting CP,Bologna,H,8dee6fc1aa3a07ce
+1998-09-15,clubs,UEFA EL,Skonto FC,Dinamo Moskva,A,8ff260d22852860e
+1998-09-15,clubs,UEFA EL,Silkeborg,Roma,H,e6a676dfd491936d
+1998-09-15,clubs,UEFA EL,Sigma Olomouc,Olympique Marseille,H,64648ab43d848de3
+1998-09-15,clubs,UEFA EL,Servette,CSKA Sofia,H,2cc67438532141b2
+1998-09-15,clubs,UEFA EL,Real Betis,Vejle,A,e806e84eefcce3ca
+1998-09-15,clubs,UEFA EL,Rapid,Girondins Bordeaux,A,9e6d3bf81ac871b7
+1998-09-15,clubs,UEFA EL,Rangers,Beitar Jerusalem,A,33cfe3facc380ec0
+1998-09-15,clubs,UEFA EL,Parma,Fenerbahçe,A,2b8e14b5da096260
+1998-09-15,clubs,UEFA EL,PFC Litex Lovech,Grazer AK,H,c7d0318edae1d0ae
+1998-09-15,clubs,UEFA EL,Olympique Marseille,Sigma Olomouc,A,45f969945a0ae252
+1998-09-15,clubs,UEFA EL,Monaco,LKS Lodz,A,24bcdf7b1e67a5a9
+1998-09-15,clubs,UEFA EL,Maribor,Wisla Krakow,H,08803b56fb2ed427
+1998-09-15,clubs,UEFA EL,Liverpool,FC Vss Kosice,A,c5e09ef088ca9ecf
+1998-09-15,clubs,UEFA EL,LKS Lodz,Monaco,H,d8fbd352122561cd
+1998-09-15,clubs,UEFA EL,Hajduk Split,Acf Fiorentina,A,c777cd223b90b9de
+1998-09-15,clubs,UEFA EL,Grazer AK,PFC Litex Lovech,A,0b4bc600dea33039
+1998-09-15,clubs,UEFA EL,Girondins Bordeaux,Rapid,H,a890d5fcea13fd8f
+1998-09-15,clubs,UEFA EL,Fenerbahçe,Parma,H,cdec96e18b6e5aa9
+1998-09-15,clubs,UEFA EL,FK Obilic,Atlético Madrid,A,f8bd4e2ccfd0fc86
+1998-09-15,clubs,UEFA EL,FCSB,Valencia,H,61f61d9c3b2878c0
+1998-09-15,clubs,UEFA EL,FC Vss Kosice,Liverpool,H,00b457f1a51c995b
+1998-09-15,clubs,UEFA EL,FC Metz,Crvena zvezda,A,31dceea6663d8e3c
+1998-09-15,clubs,UEFA EL,Dinamo Tbilisi,Willem II,A,d2f7e54219e2ab37
+1998-09-15,clubs,UEFA EL,Dinamo Moskva,Skonto FC,H,3d586b978b1f4093
+1998-09-15,clubs,UEFA EL,Crvena zvezda,FC Metz,H,60f41d4a1552df51
+1998-09-15,clubs,UEFA EL,Celtic,Vitória Guimarães,A,5ff21c31a72bcce9
+1998-09-15,clubs,UEFA EL,Celta de Vigo,Arge Piteti,A,12b31b4dfb4f7b0d
+1998-09-15,clubs,UEFA EL,CSKA Sofia,Servette,A,dac3a5dcc48cb13f
+1998-09-15,clubs,UEFA EL,Brann,Werder Bremen,H,d6b2ee10f151060a
+1998-09-15,clubs,UEFA EL,Bologna,Sporting CP,A,6f8799f9a814f326
+1998-09-15,clubs,UEFA EL,Blackburn Rovers,Olympique Lyon,H,177b934add30b0cc
+1998-09-15,clubs,UEFA EL,Arge Piteti,Celta de Vigo,H,45f84ce61a3a0d95
+1998-09-15,clubs,UEFA EL,Anorthosis,Zürich,A,e385626a3c41c00f
+1998-09-15,clubs,UEFA EL,AEK Athens,Vitesse,A,d3b80b14d90643e3
+1998-09-13,clubs,turkey,Sakaryaspor,Kocaelispor,H,875d3876f40ebba3
+1998-09-13,clubs,turkey,Mke Ankaraguecue,Altay Izmir,H,507b1759dca82a20
+1998-09-13,clubs,turkey,Kocaelispor,Sakaryaspor,A,23e6e8e445631142
+1998-09-13,clubs,turkey,Gaziantepspor,Antalyaspor,A,8c2efdad726cc7f7
+1998-09-13,clubs,turkey,Canakkale Dardanelspor,Adanaspor,H,8add18dadc69ba46
+1998-09-13,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+1998-09-13,clubs,turkey,Antalyaspor,Gaziantepspor,H,0f331d8ff8f7030c
+1998-09-13,clubs,turkey,Altay Izmir,Mke Ankaraguecue,A,3512008f1ede8764
+1998-09-13,clubs,turkey,Adanaspor,Canakkale Dardanelspor,A,68aa0c41e6ebb1bf
+1998-09-13,clubs,spain,Real Oviedo,Deportivo Alavés,H,32ddc885bee8f483
+1998-09-13,clubs,spain,Deportivo Alavés,Real Oviedo,A,f4d7f7b76713f15e
+1998-09-13,clubs,italy,Venezia,As Bari,A,d2819465319d1016
+1998-09-13,clubs,italy,Piacenza Calcio,Lazio,H,e5205ba2a0882c73
+1998-09-13,clubs,italy,As Bari,Venezia,H,f13d9b6fa3b70646
+1998-09-13,clubs,germany,Borussia Dortmund,Bochum,H,d5da04739b66c434
+1998-09-13,clubs,england,Tottenham Hotspur,Middlesbrough FC,H,25a0d26910338323
+1998-09-13,clubs,england,Middlesbrough FC,Tottenham Hotspur,A,85d3df3134506c2c
+1998-09-12,clubs,turkey,Samsunspor,Genclerbirligi,H,ae9156800b369f56
+1998-09-12,clubs,turkey,Karabuekspor,Fenerbahçe,A,e8b3c5f69b44df9b
+1998-09-12,clubs,turkey,Genclerbirligi,Samsunspor,A,015743e659748b35
+1998-09-12,clubs,turkey,Fenerbahçe,Karabuekspor,H,cdec96e18b6e5aa9
+1998-09-12,clubs,turkey,Erzurumspor,Galatasaray,A,f52f5365265c7ec0
+1998-09-12,clubs,spain,Villarreal,Celta de Vigo,H,8aa52fc18a48caea
+1998-09-12,clubs,spain,Ud Salamanca,Atlético Madrid,A,7bc0317432bf1811
+1998-09-12,clubs,spain,Real Zaragoza,Real Betis,A,3aaf22a01a31d948
+1998-09-12,clubs,spain,Real Valladolid,Real Madrid,H,483cca08a44a67f8
+1998-09-12,clubs,spain,Real Betis,Real Zaragoza,H,e806e84eefcce3ca
+1998-09-12,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+1998-09-12,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+1998-09-12,clubs,spain,Celta de Vigo,Villarreal,A,12b31b4dfb4f7b0d
+1998-09-12,clubs,spain,CD Tenerife,Real Sociedad,H,423cf5cf7c13e08f
+1998-09-12,clubs,italy,Vicenza Calcio,Parma,A,15f7285db335a757
+1998-09-12,clubs,italy,Salernitana Calcio 1919,Roma,A,b1fe2fff461db5b8
+1998-09-12,clubs,italy,Parma,Vicenza Calcio,H,2b8e14b5da096260
+1998-09-12,clubs,italy,Milan,Bologna,H,7d0c875e42081f3c
+1998-09-12,clubs,italy,Empoli,Acf Fiorentina,A,a41dcbdf856bdb5a
+1998-09-12,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+1998-09-12,clubs,germany,Wolfsburg,Hamburger SV,A,193e6f3a65c9e26d
+1998-09-12,clubs,germany,Werder Bremen,Bayer Leverkusen,H,82a910ea542872b8
+1998-09-12,clubs,germany,Hansa Rostock,MSV Duisburg,H,edef767088fcf0a1
+1998-09-12,clubs,germany,Hamburger SV,Wolfsburg,H,0dad850772c36082
+1998-09-12,clubs,germany,1 FC Nuernberg,FC Schalke 04,A,2d772881db7ee61e
+1998-09-12,clubs,france,Monaco,Lens,H,24bcdf7b1e67a5a9
+1998-09-12,clubs,france,Lens,Monaco,A,b6cd71cad93bcccc
+1998-09-12,clubs,france,Auxerre,FC Lorient,A,d7af7b19f7f8def1
+1998-09-12,clubs,england,Sheffield Wednesday,Blackburn Rovers,H,5052776f2d98140c
+1998-09-12,clubs,england,Nottingham Forest,Chelsea,A,3f840e06f92c5629
+1998-09-12,clubs,england,Liverpool,West Ham United,A,c5e09ef088ca9ecf
+1998-09-12,clubs,england,Derby County,Charlton Athletic,A,7d9bae45012f92c8
+1998-09-12,clubs,england,Charlton Athletic,Derby County,H,f6e2879beeb66a51
+1998-09-12,clubs,england,Blackburn Rovers,Sheffield Wednesday,A,177b934add30b0cc
+1998-09-12,clubs,england,Afc Wimbledon,Aston Villa,A,d863e9b57450bd14
+1998-09-11,clubs,turkey,Trabzonspor,Istanbulspor,H,1c1547d5b6f6009d
+1998-09-11,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,H,2e26dc66c06de224
+1998-09-11,clubs,germany,Stuttgart,Eintracht Frankfurt,A,b51c28406af491db
+1998-09-11,clubs,germany,Borussia M'gladbach,TSV 1860 Muenchen,A,ece04803587fb1db
+1998-09-11,clubs,france,Toulouse,Nantes,H,b65339060b103baf
+1998-09-11,clubs,france,Strasbourg,FC Metz,H,989ee598a807eef9
+1998-09-11,clubs,france,SC Bastia,Le Havre,H,884c6001a226ce83
+1998-09-11,clubs,france,Rennes,Olympique Marseille,A,3f73762ddb9ab63e
+1998-09-11,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+1998-09-11,clubs,france,Montpellier,Girondins Bordeaux,A,443d7ac653a37171
+1998-09-11,clubs,france,Le Havre,SC Bastia,A,dcaf867bea8510e3
+1998-09-11,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+1998-09-11,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+1998-09-11,clubs,france,FC Metz,Strasbourg,A,31dceea6663d8e3c
+1998-09-09,clubs,germany,Hansa Rostock,Bayern München,A,edef767088fcf0a1
+1998-09-09,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+1998-09-09,clubs,germany,Borussia Dortmund,1 FC Nuernberg,A,d5da04739b66c434
+1998-09-09,clubs,germany,1 FC Nuernberg,Borussia Dortmund,H,2d772881db7ee61e
+1998-09-09,clubs,england,Tottenham Hotspur,Blackburn Rovers,H,25a0d26910338323
+1998-09-09,clubs,england,Sheffield Wednesday,Derby County,A,5052776f2d98140c
+1998-09-09,clubs,england,Middlesbrough FC,Leicester City,A,85d3df3134506c2c
+1998-09-09,clubs,england,Liverpool,Coventry City,H,c5e09ef088ca9ecf
+1998-09-09,clubs,england,Derby County,Sheffield Wednesday,H,7d9bae45012f92c8
+1998-09-09,clubs,england,Charlton Athletic,Manchester United,A,f6e2879beeb66a51
+1998-09-09,clubs,england,Blackburn Rovers,Tottenham Hotspur,A,177b934add30b0cc
+1998-09-09,clubs,england,Afc Wimbledon,West Ham United,A,d863e9b57450bd14
+1998-09-08,clubs,germany,Wolfsburg,Freiburg,H,193e6f3a65c9e26d
+1998-09-08,clubs,germany,Werder Bremen,Bochum,A,82a910ea542872b8
+1998-09-08,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,A,2e26dc66c06de224
+1998-09-08,clubs,germany,Stuttgart,1 FC Kaiserslautern,H,b51c28406af491db
+1998-09-08,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,H,ece04803587fb1db
+1998-09-08,clubs,england,Nottingham Forest,Everton,H,3f840e06f92c5629
+1998-08-31,clubs,spain,Villarreal,Real Madrid,A,8aa52fc18a48caea
+1998-08-30,clubs,spain,Ud Salamanca,Mallorca,H,7bc0317432bf1811
+1998-08-30,clubs,spain,Real Zaragoza,Athletic Club,H,3aaf22a01a31d948
+1998-08-30,clubs,spain,Real Valladolid,CF Extremadura,A,483cca08a44a67f8
+1998-08-30,clubs,spain,Real Oviedo,Real Sociedad,A,32ddc885bee8f483
+1998-08-30,clubs,spain,Racing Santander,FC Barcelona,H,9f3dd6df9820a704
+1998-08-30,clubs,spain,Deportivo La Coruna,Celta de Vigo,A,998b67da988e154f
+1998-08-30,clubs,spain,Celta de Vigo,Deportivo La Coruna,H,12b31b4dfb4f7b0d
+1998-08-30,clubs,spain,CD Tenerife,Espanyol,A,423cf5cf7c13e08f
+1998-08-30,clubs,france,Strasbourg,Rennes,A,989ee598a807eef9
+1998-08-30,clubs,france,SC Bastia,Auxerre,A,884c6001a226ce83
+1998-08-30,clubs,france,Rennes,Strasbourg,H,3f73762ddb9ab63e
+1998-08-30,clubs,france,Auxerre,SC Bastia,H,d7af7b19f7f8def1
+1998-08-30,clubs,england,Liverpool,Newcastle United,A,c5e09ef088ca9ecf
+1998-08-29,clubs,turkey,Trabzonspor,Kocaelispor,A,1c1547d5b6f6009d
+1998-08-29,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+1998-08-29,clubs,turkey,Sakaryaspor,Bursaspor,A,875d3876f40ebba3
+1998-08-29,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+1998-08-29,clubs,turkey,Kocaelispor,Trabzonspor,H,23e6e8e445631142
+1998-08-29,clubs,turkey,Genclerbirligi,Adanaspor,H,015743e659748b35
+1998-08-29,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+1998-08-29,clubs,turkey,Fenerbahçe,Samsunspor,H,cdec96e18b6e5aa9
+1998-08-29,clubs,turkey,Erzurumspor,Karabuekspor,H,f52f5365265c7ec0
+1998-08-29,clubs,turkey,Canakkale Dardanelspor,Antalyaspor,A,8add18dadc69ba46
+1998-08-29,clubs,turkey,Bursaspor,Sakaryaspor,H,7b7562c06b8a1f4a
+1998-08-29,clubs,turkey,Antalyaspor,Canakkale Dardanelspor,H,0f331d8ff8f7030c
+1998-08-29,clubs,turkey,Adanaspor,Genclerbirligi,A,68aa0c41e6ebb1bf
+1998-08-29,clubs,spain,Real Betis,Deportivo Alavés,A,e806e84eefcce3ca
+1998-08-29,clubs,spain,Deportivo Alavés,Real Betis,H,f4d7f7b76713f15e
+1998-08-29,clubs,france,Toulouse,Montpellier,A,b65339060b103baf
+1998-08-29,clubs,france,Olympique Marseille,Le Havre,A,45f969945a0ae252
+1998-08-29,clubs,france,Montpellier,Toulouse,H,443d7ac653a37171
+1998-08-29,clubs,france,Monaco,Olympique Lyon,A,24bcdf7b1e67a5a9
+1998-08-29,clubs,france,Lens,As Nancy,H,b6cd71cad93bcccc
+1998-08-29,clubs,france,Le Havre,Olympique Marseille,H,dcaf867bea8510e3
+1998-08-29,clubs,france,Girondins Bordeaux,FC Metz,A,a890d5fcea13fd8f
+1998-08-29,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1998-08-29,clubs,france,FC Metz,Girondins Bordeaux,H,31dceea6663d8e3c
+1998-08-29,clubs,england,Tottenham Hotspur,Everton,A,25a0d26910338323
+1998-08-29,clubs,england,Sheffield Wednesday,Aston Villa,H,5052776f2d98140c
+1998-08-29,clubs,england,Nottingham Forest,Southampton,A,3f840e06f92c5629
+1998-08-29,clubs,england,Middlesbrough FC,Derby County,H,85d3df3134506c2c
+1998-08-29,clubs,england,Derby County,Middlesbrough FC,A,7d9bae45012f92c8
+1998-08-29,clubs,england,Charlton Athletic,Arsenal FC,A,f6e2879beeb66a51
+1998-08-29,clubs,england,Blackburn Rovers,Leicester City,H,177b934add30b0cc
+1998-08-29,clubs,england,Afc Wimbledon,Leeds United,H,d863e9b57450bd14
+1998-08-28,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1998-08-26,clubs,UEFA CL,Újpest,Sturm Graz,H,55570db96e713c6e
+1998-08-26,clubs,UEFA CL,Sturm Graz,Újpest,A,611f269792360fe8
+1998-08-26,clubs,UEFA CL,Spartak Moskva,PFC Litex Lovech,H,302b836939dee09c
+1998-08-26,clubs,UEFA CL,Skonto FC,Inter,H,8ff260d22852860e
+1998-08-26,clubs,UEFA CL,Rosenborg,Club Brugge,A,839e04def0cc0ebb
+1998-08-26,clubs,UEFA CL,Panathinaikos,FCSB,H,f590bb2f39f34480
+1998-08-26,clubs,UEFA CL,PFC Litex Lovech,Spartak Moskva,A,c7d0318edae1d0ae
+1998-08-26,clubs,UEFA CL,OFK Beograd,Bayern München,H,b902aaf8aad2b82b
+1998-08-26,clubs,UEFA CL,Maribor,PSV,A,08803b56fb2ed427
+1998-08-26,clubs,UEFA CL,LKS Lodz,Manchester United,H,d8fbd352122561cd
+1998-08-26,clubs,UEFA CL,HJK,FC Metz,A,64c5c8f59a86938d
+1998-08-26,clubs,UEFA CL,Grasshoppers,Galatasaray,H,52de0be8c9d9ae6d
+1998-08-26,clubs,UEFA CL,FCSB,Panathinaikos,A,61f61d9c3b2878c0
+1998-08-26,clubs,UEFA CL,FC Metz,HJK,H,31dceea6663d8e3c
+1998-08-26,clubs,UEFA CL,Dinamo Zagreb,Celtic,H,4a4fac4b80fd2147
+1998-08-26,clubs,UEFA CL,Dinamo Tbilisi,Athletic Club,A,d2f7e54219e2ab37
+1998-08-26,clubs,UEFA CL,Celtic,Dinamo Zagreb,A,5ff21c31a72bcce9
+1998-08-26,clubs,UEFA CL,Brøndby,1 FC Kosice,H,0791c7761ef197dc
+1998-08-26,clubs,UEFA CL,Anorthosis,Olympiakos Piraeus,H,e385626a3c41c00f
+1998-08-26,clubs,UEFA CL,1 FC Kosice,Brøndby,A,23a1384e5901c7bd
+1998-08-25,clubs,UEFA EL,Žalgiris,Brann,H,4597eeb0c75e00ac
+1998-08-25,clubs,UEFA EL,Zürich,Shakhtar Donetsk,A,46473448f259731e
+1998-08-25,clubs,UEFA EL,Wisla Krakow,Trabzonspor,A,442617a8e5b2e92f
+1998-08-25,clubs,UEFA EL,Vejle,Oţelul,A,5c38ebcd6c077884
+1998-08-25,clubs,UEFA EL,VPS,Grazer AK,A,cf36eadd29fe5b18
+1998-08-25,clubs,UEFA EL,Trabzonspor,Wisla Krakow,H,1c1547d5b6f6009d
+1998-08-25,clubs,UEFA EL,Strømsgodset,Hapoel Tel Aviv,H,bb485503c158dd12
+1998-08-25,clubs,UEFA EL,Silkeborg,Nd Mura 05,H,e6a676dfd491936d
+1998-08-25,clubs,UEFA EL,Sigma Olomouc,Kilmarnock,A,64648ab43d848de3
+1998-08-25,clubs,UEFA EL,Shakhtar Donetsk,Zürich,H,339d7e950a19cf99
+1998-08-25,clubs,UEFA EL,Servette,Beerschot AC,H,2cc67438532141b2
+1998-08-25,clubs,UEFA EL,Rotor Volgograd,Crvena zvezda,H,2c79b88573d02590
+1998-08-25,clubs,UEFA EL,Rapid,Omonia Nicosia,H,9e6d3bf81ac871b7
+1998-08-25,clubs,UEFA EL,Rangers,PAOK,A,33cfe3facc380ec0
+1998-08-25,clubs,UEFA EL,Polonia Warszawa,Dinamo Moskva,A,b357e0485aeebeca
+1998-08-25,clubs,UEFA EL,PAOK,Rangers,H,f7b8af3fa00ec36f
+1998-08-25,clubs,UEFA EL,Oţelul,Vejle,H,e6bb3035b305d70d
+1998-08-25,clubs,UEFA EL,Osijek,Anderlecht,A,2edae2a4907a7e71
+1998-08-25,clubs,UEFA EL,Nd Mura 05,Silkeborg,A,8783ed388a01613a
+1998-08-25,clubs,UEFA EL,Molde,CSKA Sofia,A,f741f37b8d106e08
+1998-08-25,clubs,UEFA EL,Malmö FF,Hajduk Split,H,da07fb8120185a5c
+1998-08-25,clubs,UEFA EL,Kilmarnock,Sigma Olomouc,H,16715e1d86d23c13
+1998-08-25,clubs,UEFA EL,Inter Bratislava,Slavia Praha,H,f10772c255f9eb63
+1998-08-25,clubs,UEFA EL,Hapoel Tel Aviv,Strømsgodset,A,9217d3c4aee93e1a
+1998-08-25,clubs,UEFA EL,Hajduk Split,Malmö FF,A,c777cd223b90b9de
+1998-08-25,clubs,UEFA EL,Grazer AK,VPS,H,0b4bc600dea33039
+1998-08-25,clubs,UEFA EL,Ferencváros,AEK Athens,A,91eb5999f9cb9483
+1998-08-25,clubs,UEFA EL,Fenerbahçe,IFK Göteborg,H,cdec96e18b6e5aa9
+1998-08-25,clubs,UEFA EL,Dinamo Moskva,Polonia Warszawa,H,3d586b978b1f4093
+1998-08-25,clubs,UEFA EL,Crvena zvezda,Rotor Volgograd,A,60f41d4a1552df51
+1998-08-25,clubs,UEFA EL,CSKA Sofia,Molde,H,dac3a5dcc48cb13f
+1998-08-25,clubs,UEFA EL,Brann,Žalgiris,A,d6b2ee10f151060a
+1998-08-25,clubs,UEFA EL,Beerschot AC,Servette,A,0ee684d354f6441c
+1998-08-25,clubs,UEFA EL,Arge Piteti,Istanbulspor,A,45f84ce61a3a0d95
+1998-08-25,clubs,UEFA EL,Anderlecht,Osijek,H,8e6ad73138ba2487
+1998-08-25,clubs,UEFA EL,AEK Athens,Ferencváros,H,d3b80b14d90643e3
+1998-08-24,clubs,england,Blackburn Rovers,Leeds United,A,177b934add30b0cc
+1998-08-23,clubs,turkey,Sakaryaspor,Altay Izmir,H,875d3876f40ebba3
+1998-08-23,clubs,turkey,Mke Ankaraguecue,Antalyaspor,H,507b1759dca82a20
+1998-08-23,clubs,turkey,Genclerbirligi,Canakkale Dardanelspor,A,015743e659748b35
+1998-08-23,clubs,turkey,Canakkale Dardanelspor,Genclerbirligi,H,8add18dadc69ba46
+1998-08-23,clubs,turkey,Antalyaspor,Mke Ankaraguecue,A,0f331d8ff8f7030c
+1998-08-23,clubs,turkey,Altay Izmir,Sakaryaspor,A,3512008f1ede8764
+1998-08-23,clubs,germany,Hamburger SV,Bochum,H,0dad850772c36082
+1998-08-23,clubs,england,Middlesbrough FC,Aston Villa,A,85d3df3134506c2c
+1998-08-22,clubs,turkey,Trabzonspor,Bursaspor,H,1c1547d5b6f6009d
+1998-08-22,clubs,turkey,Samsunspor,Erzurumspor,H,ae9156800b369f56
+1998-08-22,clubs,turkey,Kocaelispor,Galatasaray,A,23e6e8e445631142
+1998-08-22,clubs,turkey,Gaziantepspor,Beşiktaş,A,8c2efdad726cc7f7
+1998-08-22,clubs,turkey,Erzurumspor,Samsunspor,A,f52f5365265c7ec0
+1998-08-22,clubs,turkey,Bursaspor,Trabzonspor,A,7b7562c06b8a1f4a
+1998-08-22,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,A,2e26dc66c06de224
+1998-08-22,clubs,germany,Stuttgart,FC Schalke 04,A,b51c28406af491db
+1998-08-22,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+1998-08-22,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,H,d5da04739b66c434
+1998-08-22,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+1998-08-22,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+1998-08-22,clubs,france,SC Bastia,FC Metz,H,884c6001a226ce83
+1998-08-22,clubs,france,Rennes,Le Havre,H,3f73762ddb9ab63e
+1998-08-22,clubs,france,Olympique Marseille,Montpellier,H,45f969945a0ae252
+1998-08-22,clubs,france,Montpellier,Olympique Marseille,A,443d7ac653a37171
+1998-08-22,clubs,france,Monaco,Toulouse,A,24bcdf7b1e67a5a9
+1998-08-22,clubs,france,Lens,FC Sochaux,A,b6cd71cad93bcccc
+1998-08-22,clubs,france,Le Havre,Rennes,A,dcaf867bea8510e3
+1998-08-22,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+1998-08-22,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+1998-08-22,clubs,france,FC Metz,SC Bastia,A,31dceea6663d8e3c
+1998-08-22,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+1998-08-22,clubs,england,Tottenham Hotspur,Sheffield Wednesday,H,25a0d26910338323
+1998-08-22,clubs,england,Sheffield Wednesday,Tottenham Hotspur,A,5052776f2d98140c
+1998-08-22,clubs,england,Nottingham Forest,Coventry City,H,3f840e06f92c5629
+1998-08-22,clubs,england,Liverpool,Arsenal FC,H,c5e09ef088ca9ecf
+1998-08-22,clubs,england,Derby County,Afc Wimbledon,H,7d9bae45012f92c8
+1998-08-22,clubs,england,Charlton Athletic,Southampton,H,f6e2879beeb66a51
+1998-08-22,clubs,england,Afc Wimbledon,Derby County,A,d863e9b57450bd14
+1998-08-21,clubs,turkey,Fenerbahçe,Adanaspor,A,cdec96e18b6e5aa9
+1998-08-21,clubs,turkey,Adanaspor,Fenerbahçe,H,68aa0c41e6ebb1bf
+1998-08-21,clubs,germany,Wolfsburg,Hansa Rostock,A,193e6f3a65c9e26d
+1998-08-21,clubs,germany,Werder Bremen,1 FC Nuernberg,H,82a910ea542872b8
+1998-08-21,clubs,germany,Hansa Rostock,Wolfsburg,H,edef767088fcf0a1
+1998-08-21,clubs,germany,1 FC Nuernberg,Werder Bremen,A,2d772881db7ee61e
+1998-08-17,clubs,england,Nottingham Forest,Arsenal FC,A,3f840e06f92c5629
+1998-08-16,clubs,turkey,Trabzonspor,Altay Izmir,A,1c1547d5b6f6009d
+1998-08-16,clubs,turkey,Samsunspor,Istanbulspor,A,ae9156800b369f56
+1998-08-16,clubs,turkey,Sakaryaspor,Gaziantepspor,A,875d3876f40ebba3
+1998-08-16,clubs,turkey,Mke Ankaraguecue,Canakkale Dardanelspor,H,507b1759dca82a20
+1998-08-16,clubs,turkey,Kocaelispor,Karabuekspor,H,23e6e8e445631142
+1998-08-16,clubs,turkey,Gaziantepspor,Sakaryaspor,H,8c2efdad726cc7f7
+1998-08-16,clubs,turkey,Erzurumspor,Adanaspor,H,f52f5365265c7ec0
+1998-08-16,clubs,turkey,Canakkale Dardanelspor,Mke Ankaraguecue,A,8add18dadc69ba46
+1998-08-16,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+1998-08-16,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1998-08-16,clubs,turkey,Adanaspor,Erzurumspor,A,68aa0c41e6ebb1bf
+1998-08-16,clubs,germany,Werder Bremen,Hertha BSC Berlin,A,82a910ea542872b8
+1998-08-16,clubs,england,Liverpool,Southampton,A,c5e09ef088ca9ecf
+1998-08-15,clubs,turkey,Genclerbirligi,Fenerbahçe,A,015743e659748b35
+1998-08-15,clubs,turkey,Fenerbahçe,Genclerbirligi,H,cdec96e18b6e5aa9
+1998-08-15,clubs,germany,Wolfsburg,Bayern München,H,193e6f3a65c9e26d
+1998-08-15,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,H,2e26dc66c06de224
+1998-08-15,clubs,germany,Hansa Rostock,Bayer Leverkusen,A,edef767088fcf0a1
+1998-08-15,clubs,germany,Hamburger SV,1 FC Nuernberg,A,0dad850772c36082
+1998-08-15,clubs,germany,Borussia M'gladbach,FC Schalke 04,H,ece04803587fb1db
+1998-08-15,clubs,germany,1 FC Nuernberg,Hamburger SV,H,2d772881db7ee61e
+1998-08-15,clubs,france,Strasbourg,Nantes,A,989ee598a807eef9
+1998-08-15,clubs,france,SC Bastia,PSG,A,884c6001a226ce83
+1998-08-15,clubs,france,Rennes,Montpellier,A,3f73762ddb9ab63e
+1998-08-15,clubs,france,Olympique Marseille,FC Metz,A,45f969945a0ae252
+1998-08-15,clubs,france,Montpellier,Rennes,H,443d7ac653a37171
+1998-08-15,clubs,france,Monaco,FC Sochaux,H,24bcdf7b1e67a5a9
+1998-08-15,clubs,france,Le Havre,Girondins Bordeaux,H,dcaf867bea8510e3
+1998-08-15,clubs,france,Girondins Bordeaux,Le Havre,A,a890d5fcea13fd8f
+1998-08-15,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+1998-08-15,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+1998-08-15,clubs,france,Auxerre,As Nancy,H,d7af7b19f7f8def1
+1998-08-15,clubs,england,Tottenham Hotspur,Afc Wimbledon,A,25a0d26910338323
+1998-08-15,clubs,england,Sheffield Wednesday,West Ham United,H,5052776f2d98140c
+1998-08-15,clubs,england,Middlesbrough FC,Leeds United,H,85d3df3134506c2c
+1998-08-15,clubs,england,Derby County,Blackburn Rovers,A,7d9bae45012f92c8
+1998-08-15,clubs,england,Charlton Athletic,Newcastle United,A,f6e2879beeb66a51
+1998-08-15,clubs,england,Blackburn Rovers,Derby County,H,177b934add30b0cc
+1998-08-15,clubs,england,Afc Wimbledon,Tottenham Hotspur,H,d863e9b57450bd14
+1998-08-14,clubs,turkey,Antalyaspor,Beşiktaş,H,0f331d8ff8f7030c
+1998-08-14,clubs,germany,Stuttgart,Borussia Dortmund,H,b51c28406af491db
+1998-08-14,clubs,germany,Borussia Dortmund,Stuttgart,A,d5da04739b66c434
+1998-08-14,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+1998-08-14,clubs,france,Lens,FC Lorient,H,b6cd71cad93bcccc
+1998-08-12,clubs,UEFA CL,Újpest,Sturm Graz,A,55570db96e713c6e
+1998-08-12,clubs,UEFA CL,Sturm Graz,Újpest,H,611f269792360fe8
+1998-08-12,clubs,UEFA CL,Spartak Moskva,PFC Litex Lovech,A,302b836939dee09c
+1998-08-12,clubs,UEFA CL,Skonto FC,Inter,A,8ff260d22852860e
+1998-08-12,clubs,UEFA CL,Rosenborg,Club Brugge,H,839e04def0cc0ebb
+1998-08-12,clubs,UEFA CL,Panathinaikos,FCSB,A,f590bb2f39f34480
+1998-08-12,clubs,UEFA CL,PFC Litex Lovech,Spartak Moskva,H,c7d0318edae1d0ae
+1998-08-12,clubs,UEFA CL,OFK Beograd,Bayern München,A,b902aaf8aad2b82b
+1998-08-12,clubs,UEFA CL,Maribor,PSV,H,08803b56fb2ed427
+1998-08-12,clubs,UEFA CL,LKS Lodz,Manchester United,A,d8fbd352122561cd
+1998-08-12,clubs,UEFA CL,HJK,FC Metz,H,64c5c8f59a86938d
+1998-08-12,clubs,UEFA CL,Grasshoppers,Galatasaray,A,52de0be8c9d9ae6d
+1998-08-12,clubs,UEFA CL,FCSB,Panathinaikos,H,61f61d9c3b2878c0
+1998-08-12,clubs,UEFA CL,FC Metz,HJK,A,31dceea6663d8e3c
+1998-08-12,clubs,UEFA CL,Dynamo Kyiv,Sparta Praha,H,6998da47fb409b76
+1998-08-12,clubs,UEFA CL,Dinamo Zagreb,Celtic,A,4a4fac4b80fd2147
+1998-08-12,clubs,UEFA CL,Dinamo Tbilisi,Athletic Club,H,d2f7e54219e2ab37
+1998-08-12,clubs,UEFA CL,Celtic,Dinamo Zagreb,H,5ff21c31a72bcce9
+1998-08-12,clubs,UEFA CL,Brøndby,1 FC Kosice,A,0791c7761ef197dc
+1998-08-12,clubs,UEFA CL,Anorthosis,Olympiakos Piraeus,A,e385626a3c41c00f
+1998-08-12,clubs,UEFA CL,1 FC Kosice,Brøndby,H,23a1384e5901c7bd
+1998-08-11,clubs,UEFA EL,Žalgiris,Brann,A,4597eeb0c75e00ac
+1998-08-11,clubs,UEFA EL,Zürich,Shakhtar Donetsk,H,46473448f259731e
+1998-08-11,clubs,UEFA EL,Wisla Krakow,Trabzonspor,H,442617a8e5b2e92f
+1998-08-11,clubs,UEFA EL,Vejle,Oţelul,H,5c38ebcd6c077884
+1998-08-11,clubs,UEFA EL,VPS,Grazer AK,H,cf36eadd29fe5b18
+1998-08-11,clubs,UEFA EL,Trabzonspor,Wisla Krakow,A,1c1547d5b6f6009d
+1998-08-11,clubs,UEFA EL,Strømsgodset,Hapoel Tel Aviv,A,bb485503c158dd12
+1998-08-11,clubs,UEFA EL,Silkeborg,Nd Mura 05,A,e6a676dfd491936d
+1998-08-11,clubs,UEFA EL,Sigma Olomouc,Kilmarnock,H,64648ab43d848de3
+1998-08-11,clubs,UEFA EL,Shakhtar Donetsk,Zürich,A,339d7e950a19cf99
+1998-08-11,clubs,UEFA EL,Servette,Beerschot AC,A,2cc67438532141b2
+1998-08-11,clubs,UEFA EL,Rotor Volgograd,Crvena zvezda,A,2c79b88573d02590
+1998-08-11,clubs,UEFA EL,Rapid,Omonia Nicosia,A,9e6d3bf81ac871b7
+1998-08-11,clubs,UEFA EL,Rangers,PAOK,H,33cfe3facc380ec0
+1998-08-11,clubs,UEFA EL,Polonia Warszawa,Dinamo Moskva,H,b357e0485aeebeca
+1998-08-11,clubs,UEFA EL,PAOK,Rangers,A,f7b8af3fa00ec36f
+1998-08-11,clubs,UEFA EL,Oţelul,Vejle,A,e6bb3035b305d70d
+1998-08-11,clubs,UEFA EL,Osijek,Anderlecht,H,2edae2a4907a7e71
+1998-08-11,clubs,UEFA EL,Nd Mura 05,Silkeborg,H,8783ed388a01613a
+1998-08-11,clubs,UEFA EL,Molde,CSKA Sofia,H,f741f37b8d106e08
+1998-08-11,clubs,UEFA EL,Malmö FF,Hajduk Split,A,da07fb8120185a5c
+1998-08-11,clubs,UEFA EL,Kilmarnock,Sigma Olomouc,A,16715e1d86d23c13
+1998-08-11,clubs,UEFA EL,Inter Bratislava,Slavia Praha,A,f10772c255f9eb63
+1998-08-11,clubs,UEFA EL,Hapoel Tel Aviv,Strømsgodset,H,9217d3c4aee93e1a
+1998-08-11,clubs,UEFA EL,Hajduk Split,Malmö FF,H,c777cd223b90b9de
+1998-08-11,clubs,UEFA EL,Grazer AK,VPS,A,0b4bc600dea33039
+1998-08-11,clubs,UEFA EL,Ferencváros,AEK Athens,H,91eb5999f9cb9483
+1998-08-11,clubs,UEFA EL,Fenerbahçe,IFK Göteborg,A,cdec96e18b6e5aa9
+1998-08-11,clubs,UEFA EL,Dinamo Moskva,Polonia Warszawa,A,3d586b978b1f4093
+1998-08-11,clubs,UEFA EL,Crvena zvezda,Rotor Volgograd,H,60f41d4a1552df51
+1998-08-11,clubs,UEFA EL,CSKA Sofia,Molde,A,dac3a5dcc48cb13f
+1998-08-11,clubs,UEFA EL,Brann,Žalgiris,H,d6b2ee10f151060a
+1998-08-11,clubs,UEFA EL,Beerschot AC,Servette,H,0ee684d354f6441c
+1998-08-11,clubs,UEFA EL,Arge Piteti,Istanbulspor,H,45f84ce61a3a0d95
+1998-08-11,clubs,UEFA EL,Anderlecht,Osijek,A,8e6ad73138ba2487
+1998-08-11,clubs,UEFA EL,AEK Athens,Ferencváros,A,d3b80b14d90643e3
+1998-08-09,clubs,turkey,Sakaryaspor,Antalyaspor,H,875d3876f40ebba3
+1998-08-09,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+1998-08-09,clubs,turkey,Genclerbirligi,Erzurumspor,H,015743e659748b35
+1998-08-09,clubs,turkey,Erzurumspor,Genclerbirligi,A,f52f5365265c7ec0
+1998-08-09,clubs,turkey,Bursaspor,Karabuekspor,H,7b7562c06b8a1f4a
+1998-08-09,clubs,turkey,Antalyaspor,Sakaryaspor,A,0f331d8ff8f7030c
+1998-08-08,clubs,turkey,Trabzonspor,Gaziantepspor,H,1c1547d5b6f6009d
+1998-08-08,clubs,turkey,Samsunspor,Kocaelispor,H,ae9156800b369f56
+1998-08-08,clubs,turkey,Kocaelispor,Samsunspor,A,23e6e8e445631142
+1998-08-08,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+1998-08-08,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+1998-08-08,clubs,turkey,Adanaspor,Istanbulspor,H,68aa0c41e6ebb1bf
+1998-08-08,clubs,france,Toulouse,Lens,H,b65339060b103baf
+1998-08-08,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+1998-08-08,clubs,france,SC Bastia,Montpellier,H,884c6001a226ce83
+1998-08-08,clubs,france,Rennes,Auxerre,H,3f73762ddb9ab63e
+1998-08-08,clubs,france,Olympique Marseille,Nantes,H,45f969945a0ae252
+1998-08-08,clubs,france,Montpellier,SC Bastia,A,443d7ac653a37171
+1998-08-08,clubs,france,Lens,Toulouse,A,b6cd71cad93bcccc
+1998-08-08,clubs,france,Girondins Bordeaux,PSG,H,a890d5fcea13fd8f
+1998-08-08,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+1998-08-08,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+1998-08-07,clubs,turkey,Fenerbahçe,Canakkale Dardanelspor,A,cdec96e18b6e5aa9
+1998-08-07,clubs,turkey,Canakkale Dardanelspor,Fenerbahçe,H,8add18dadc69ba46
+1998-08-07,clubs,france,Monaco,FC Lorient,A,24bcdf7b1e67a5a9
+1998-08-07,clubs,france,Le Havre,FC Metz,H,dcaf867bea8510e3
+1998-08-07,clubs,france,FC Metz,Le Havre,A,31dceea6663d8e3c
+1998-07-29,clubs,UEFA EL,Željezničar,Kilmarnock,A,8d2c3a0a92c12f25
+1998-07-29,clubs,UEFA EL,Žalgiris,ÍA,H,4597eeb0c75e00ac
+1998-07-29,clubs,UEFA EL,ÍA,Žalgiris,A,96fc05123dea8811
+1998-07-29,clubs,UEFA EL,Wisla Krakow,Newtown,H,442617a8e5b2e92f
+1998-07-29,clubs,UEFA EL,VPS,HB,H,cf36eadd29fe5b18
+1998-07-29,clubs,UEFA EL,Tirana,Inter Bratislava,H,6ea8413e427a4501
+1998-07-29,clubs,UEFA EL,Tiligul Tiraspol,Anderlecht,A,d6558694455a580b
+1998-07-29,clubs,UEFA EL,Shkupi,Oţelul,H,aa77562725028287
+1998-07-29,clubs,UEFA EL,Shirak,Malmö FF,A,2ce816555e9598cb
+1998-07-29,clubs,UEFA EL,Shelbourne,Rangers,A,2e5cd8563f796957
+1998-07-29,clubs,UEFA EL,Shakhtar Donetsk,Birkirkara FC,A,339d7e950a19cf99
+1998-07-29,clubs,UEFA EL,Sadam Tallinn,Polonia Warszawa,A,8c75085fc1bb45b5
+1998-07-29,clubs,UEFA EL,Rīgas FS,Nd Mura 05,H,301a0e7e1fd3c08c
+1998-07-29,clubs,UEFA EL,Rangers,Shelbourne,H,33cfe3facc380ec0
+1998-07-29,clubs,UEFA EL,Polonia Warszawa,Sadam Tallinn,H,b357e0485aeebeca
+1998-07-29,clubs,UEFA EL,Oţelul,Shkupi,A,e6bb3035b305d70d
+1998-07-29,clubs,UEFA EL,Newtown,Wisla Krakow,A,3b715d8b16d9a2ca
+1998-07-29,clubs,UEFA EL,Nd Mura 05,Rīgas FS,A,8783ed388a01613a
+1998-07-29,clubs,UEFA EL,Malmö FF,Shirak,H,da07fb8120185a5c
+1998-07-29,clubs,UEFA EL,Linfield,Omonia Nicosia,H,032403a8bd2d987d
+1998-07-29,clubs,UEFA EL,Kolkheti Poti,Crvena zvezda,A,e82b658dedb4d9cb
+1998-07-29,clubs,UEFA EL,Kilmarnock,Željezničar,H,16715e1d86d23c13
+1998-07-29,clubs,UEFA EL,Inter Bratislava,Tirana,A,f10772c255f9eb63
+1998-07-29,clubs,UEFA EL,Hapoel Tel Aviv,Finnpa Helsinki,A,9217d3c4aee93e1a
+1998-07-29,clubs,UEFA EL,HB,VPS,A,c3ff27d7bb5edd6a
+1998-07-29,clubs,UEFA EL,Finnpa Helsinki,Hapoel Tel Aviv,H,58c7114feeaad58a
+1998-07-29,clubs,UEFA EL,Ferencváros,Ce Principat,A,91eb5999f9cb9483
+1998-07-29,clubs,UEFA EL,FK Baku,Arge Piteti,H,0646cf572e7b7ecf
+1998-07-29,clubs,UEFA EL,Crvena zvezda,Kolkheti Poti,H,60f41d4a1552df51
+1998-07-29,clubs,UEFA EL,Ce Principat,Ferencváros,H,67bed2051467a48d
+1998-07-29,clubs,UEFA EL,CSKA Sofia,Belshina Bobruisk,H,dac3a5dcc48cb13f
+1998-07-29,clubs,UEFA EL,Birkirkara FC,Shakhtar Donetsk,H,13476a5edae6d820
+1998-07-29,clubs,UEFA EL,Belshina Bobruisk,CSKA Sofia,A,a0c65cea383744bc
+1998-07-29,clubs,UEFA EL,Arge Piteti,FK Baku,A,45f84ce61a3a0d95
+1998-07-29,clubs,UEFA EL,Anderlecht,Tiligul Tiraspol,H,8e6ad73138ba2487
+1998-07-29,clubs,UEFA CL,Újpest,Zimbru,H,55570db96e713c6e
+1998-07-29,clubs,UEFA CL,ÍBV,OFK Beograd,H,e7c80f3b1310ac15
+1998-07-29,clubs,UEFA CL,Zimbru,Újpest,A,362e777c72069396
+1998-07-29,clubs,UEFA CL,Vllaznia Shkodër,Dinamo Tbilisi,H,bbb2a593abb2a88b
+1998-07-29,clubs,UEFA CL,Valletta FC,Anorthosis,A,38cb42b90696062d
+1998-07-29,clubs,UEFA CL,St Patrick's Athletic,Celtic,H,ab89c0b35d4f8bfb
+1998-07-29,clubs,UEFA CL,Skonto FC,Dinamo Minsk,A,8ff260d22852860e
+1998-07-29,clubs,UEFA CL,Sileks,Club Brugge,A,e4c23a52574b008e
+1998-07-29,clubs,UEFA CL,PFC Litex Lovech,Halmstad,A,c7d0318edae1d0ae
+1998-07-29,clubs,UEFA CL,OFK Beograd,ÍBV,A,b902aaf8aad2b82b
+1998-07-29,clubs,UEFA CL,Maribor,Kareda Kaunas,H,08803b56fb2ed427
+1998-07-29,clubs,UEFA CL,LKS Lodz,Kapaz,A,d8fbd352122561cd
+1998-07-29,clubs,UEFA CL,Kareda Kaunas,Maribor,A,03e3a0d2b9a62064
+1998-07-29,clubs,UEFA CL,Kapaz,LKS Lodz,H,e347c39ccf66e9aa
+1998-07-29,clubs,UEFA CL,Jeunesse Esch,Grasshoppers,H,c2cd6932d68318ea
+1998-07-29,clubs,UEFA CL,Halmstad,PFC Litex Lovech,H,79577687b7cdf188
+1998-07-29,clubs,UEFA CL,HJK,FK Yerevan,A,64c5c8f59a86938d
+1998-07-29,clubs,UEFA CL,Grasshoppers,Jeunesse Esch,A,52de0be8c9d9ae6d
+1998-07-29,clubs,UEFA CL,Flora,FCSB,H,cab8d84f5f3df7e0
+1998-07-29,clubs,UEFA CL,FK Yerevan,HJK,H,4653669915b96f65
+1998-07-29,clubs,UEFA CL,FCSB,Flora,A,61f61d9c3b2878c0
+1998-07-29,clubs,UEFA CL,Dynamo Kyiv,Barry Town United,A,6998da47fb409b76
+1998-07-29,clubs,UEFA CL,Dinamo Tbilisi,Vllaznia Shkodër,A,d2f7e54219e2ab37
+1998-07-29,clubs,UEFA CL,Dinamo Minsk,Skonto FC,H,b4872b5d265e5814
+1998-07-29,clubs,UEFA CL,Cliftonville,1 FC Kosice,A,7574f0d6022e2c07
+1998-07-29,clubs,UEFA CL,Celtic,St Patrick's Athletic,A,5ff21c31a72bcce9
+1998-07-29,clubs,UEFA CL,Barry Town United,Dynamo Kyiv,H,6e8959996231c8a4
+1998-07-29,clubs,UEFA CL,Anorthosis,Valletta FC,H,e385626a3c41c00f
+1998-07-29,clubs,UEFA CL,1 FC Kosice,Cliftonville,H,23a1384e5901c7bd
+1998-07-28,clubs,UEFA EL,Union Luxembourg,IFK Göteborg,A,6909fd1558951503
+1998-07-28,clubs,UEFA EL,Sarajevo,Beerschot AC,H,9074550599cf836c
+1998-07-28,clubs,UEFA EL,Beerschot AC,Sarajevo,A,0ee684d354f6441c
+1998-07-22,clubs,UEFA EL,Željezničar,Kilmarnock,H,8d2c3a0a92c12f25
+1998-07-22,clubs,UEFA EL,Žalgiris,ÍA,A,4597eeb0c75e00ac
+1998-07-22,clubs,UEFA EL,ÍA,Žalgiris,H,96fc05123dea8811
+1998-07-22,clubs,UEFA EL,Wisla Krakow,Newtown,A,442617a8e5b2e92f
+1998-07-22,clubs,UEFA EL,VPS,HB,A,cf36eadd29fe5b18
+1998-07-22,clubs,UEFA EL,Union Luxembourg,IFK Göteborg,H,6909fd1558951503
+1998-07-22,clubs,UEFA EL,Tirana,Inter Bratislava,A,6ea8413e427a4501
+1998-07-22,clubs,UEFA EL,Tiligul Tiraspol,Anderlecht,H,d6558694455a580b
+1998-07-22,clubs,UEFA EL,Shkupi,Oţelul,A,aa77562725028287
+1998-07-22,clubs,UEFA EL,Shirak,Malmö FF,H,2ce816555e9598cb
+1998-07-22,clubs,UEFA EL,Shelbourne,Rangers,H,2e5cd8563f796957
+1998-07-22,clubs,UEFA EL,Shakhtar Donetsk,Birkirkara FC,H,339d7e950a19cf99
+1998-07-22,clubs,UEFA EL,Sadam Tallinn,Polonia Warszawa,H,8c75085fc1bb45b5
+1998-07-22,clubs,UEFA EL,Rīgas FS,Nd Mura 05,A,301a0e7e1fd3c08c
+1998-07-22,clubs,UEFA EL,Rangers,Shelbourne,A,33cfe3facc380ec0
+1998-07-22,clubs,UEFA EL,Polonia Warszawa,Sadam Tallinn,A,b357e0485aeebeca
+1998-07-22,clubs,UEFA EL,Oţelul,Shkupi,H,e6bb3035b305d70d
+1998-07-22,clubs,UEFA EL,Newtown,Wisla Krakow,H,3b715d8b16d9a2ca
+1998-07-22,clubs,UEFA EL,Nd Mura 05,Rīgas FS,H,8783ed388a01613a
+1998-07-22,clubs,UEFA EL,Malmö FF,Shirak,A,da07fb8120185a5c
+1998-07-22,clubs,UEFA EL,Linfield,Omonia Nicosia,A,032403a8bd2d987d
+1998-07-22,clubs,UEFA EL,Kolkheti Poti,Crvena zvezda,H,e82b658dedb4d9cb
+1998-07-22,clubs,UEFA EL,Kilmarnock,Željezničar,A,16715e1d86d23c13
+1998-07-22,clubs,UEFA EL,Inter Bratislava,Tirana,H,f10772c255f9eb63
+1998-07-22,clubs,UEFA EL,Hapoel Tel Aviv,Finnpa Helsinki,H,9217d3c4aee93e1a
+1998-07-22,clubs,UEFA EL,HB,VPS,H,c3ff27d7bb5edd6a
+1998-07-22,clubs,UEFA EL,Finnpa Helsinki,Hapoel Tel Aviv,A,58c7114feeaad58a
+1998-07-22,clubs,UEFA EL,Ferencváros,Ce Principat,H,91eb5999f9cb9483
+1998-07-22,clubs,UEFA EL,FK Baku,Arge Piteti,A,0646cf572e7b7ecf
+1998-07-22,clubs,UEFA EL,Crvena zvezda,Kolkheti Poti,A,60f41d4a1552df51
+1998-07-22,clubs,UEFA EL,Ce Principat,Ferencváros,A,67bed2051467a48d
+1998-07-22,clubs,UEFA EL,CSKA Sofia,Belshina Bobruisk,A,dac3a5dcc48cb13f
+1998-07-22,clubs,UEFA EL,Birkirkara FC,Shakhtar Donetsk,A,13476a5edae6d820
+1998-07-22,clubs,UEFA EL,Belshina Bobruisk,CSKA Sofia,H,a0c65cea383744bc
+1998-07-22,clubs,UEFA EL,Arge Piteti,FK Baku,H,45f84ce61a3a0d95
+1998-07-22,clubs,UEFA EL,Anderlecht,Tiligul Tiraspol,A,8e6ad73138ba2487
+1998-07-22,clubs,UEFA CL,Újpest,Zimbru,A,55570db96e713c6e
+1998-07-22,clubs,UEFA CL,ÍBV,OFK Beograd,A,e7c80f3b1310ac15
+1998-07-22,clubs,UEFA CL,Zimbru,Újpest,H,362e777c72069396
+1998-07-22,clubs,UEFA CL,Vllaznia Shkodër,Dinamo Tbilisi,A,bbb2a593abb2a88b
+1998-07-22,clubs,UEFA CL,Valletta FC,Anorthosis,H,38cb42b90696062d
+1998-07-22,clubs,UEFA CL,St Patrick's Athletic,Celtic,A,ab89c0b35d4f8bfb
+1998-07-22,clubs,UEFA CL,Skonto FC,Dinamo Minsk,H,8ff260d22852860e
+1998-07-22,clubs,UEFA CL,Sileks,Club Brugge,H,e4c23a52574b008e
+1998-07-22,clubs,UEFA CL,PFC Litex Lovech,Halmstad,H,c7d0318edae1d0ae
+1998-07-22,clubs,UEFA CL,OFK Beograd,ÍBV,H,b902aaf8aad2b82b
+1998-07-22,clubs,UEFA CL,Maribor,Kareda Kaunas,A,08803b56fb2ed427
+1998-07-22,clubs,UEFA CL,LKS Lodz,Kapaz,H,d8fbd352122561cd
+1998-07-22,clubs,UEFA CL,Kareda Kaunas,Maribor,H,03e3a0d2b9a62064
+1998-07-22,clubs,UEFA CL,Kapaz,LKS Lodz,A,e347c39ccf66e9aa
+1998-07-22,clubs,UEFA CL,Jeunesse Esch,Grasshoppers,A,c2cd6932d68318ea
+1998-07-22,clubs,UEFA CL,Halmstad,PFC Litex Lovech,A,79577687b7cdf188
+1998-07-22,clubs,UEFA CL,HJK,FK Yerevan,H,64c5c8f59a86938d
+1998-07-22,clubs,UEFA CL,Grasshoppers,Jeunesse Esch,H,52de0be8c9d9ae6d
+1998-07-22,clubs,UEFA CL,Flora,FCSB,A,cab8d84f5f3df7e0
+1998-07-22,clubs,UEFA CL,FK Yerevan,HJK,A,4653669915b96f65
+1998-07-22,clubs,UEFA CL,FCSB,Flora,H,61f61d9c3b2878c0
+1998-07-22,clubs,UEFA CL,Dynamo Kyiv,Barry Town United,H,6998da47fb409b76
+1998-07-22,clubs,UEFA CL,Dinamo Tbilisi,Vllaznia Shkodër,H,d2f7e54219e2ab37
+1998-07-22,clubs,UEFA CL,Dinamo Minsk,Skonto FC,A,b4872b5d265e5814
+1998-07-22,clubs,UEFA CL,Cliftonville,1 FC Kosice,H,7574f0d6022e2c07
+1998-07-22,clubs,UEFA CL,Celtic,St Patrick's Athletic,H,5ff21c31a72bcce9
+1998-07-22,clubs,UEFA CL,Barry Town United,Dynamo Kyiv,A,6e8959996231c8a4
+1998-07-22,clubs,UEFA CL,Anorthosis,Valletta FC,A,e385626a3c41c00f
+1998-07-22,clubs,UEFA CL,1 FC Kosice,Cliftonville,A,23a1384e5901c7bd
+1998-07-21,clubs,UEFA EL,Sarajevo,Beerschot AC,A,9074550599cf836c
+1998-07-21,clubs,UEFA EL,Beerschot AC,Sarajevo,H,0ee684d354f6441c
+1998-05-16,clubs,spain,Sporting Gijon,Deportivo La Coruna,H,23692ccd7bf0969e
+1998-05-16,clubs,spain,Deportivo La Coruna,Sporting Gijon,A,998b67da988e154f
+1998-05-16,clubs,italy,Vicenza Calcio,Udinese,H,15f7285db335a757
+1998-05-16,clubs,italy,Piacenza Calcio,Lecce,A,e5205ba2a0882c73
+1998-05-16,clubs,italy,Napoli,As Bari,H,616c5c6f73b211dd
+1998-05-16,clubs,italy,Brescia Calcio,Parma,A,98b8dd97b3243184
+1998-05-16,clubs,italy,Bologna,Lazio,H,6f8799f9a814f326
+1998-05-16,clubs,italy,As Bari,Napoli,A,f13d9b6fa3b70646
+1998-05-16,clubs,italy,Acf Fiorentina,Milan,H,3fd67f300580973e
+1998-05-15,clubs,spain,Ud Salamanca,FC Barcelona,A,7bc0317432bf1811
+1998-05-15,clubs,spain,Sd Compostela,Real Oviedo,H,90b57e093300a889
+1998-05-15,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1998-05-15,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+1998-05-15,clubs,spain,Real Oviedo,Sd Compostela,A,32ddc885bee8f483
+1998-05-15,clubs,spain,Real Betis,Real Madrid,A,e806e84eefcce3ca
+1998-05-15,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+1998-05-15,clubs,spain,Merida Ad,Celta de Vigo,A,ca8cf46c7808dddc
+1998-05-15,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+1998-05-15,clubs,spain,Celta de Vigo,Merida Ad,H,12b31b4dfb4f7b0d
+1998-05-15,clubs,spain,CD Tenerife,Valencia,H,423cf5cf7c13e08f
+1998-05-15,clubs,spain,Atlético Madrid,Racing Santander,A,1ef82b6cf3def52f
+1998-05-10,clubs,turkey,Trabzonspor,Bursaspor,A,1c1547d5b6f6009d
+1998-05-10,clubs,turkey,Kayserispor,Istanbulspor,A,bfd9e59bc01380b6
+1998-05-10,clubs,turkey,Genclerbirligi,Fenerbahçe,A,015743e659748b35
+1998-05-10,clubs,turkey,Gaziantepspor,Belediye Vanspor,A,8c2efdad726cc7f7
+1998-05-10,clubs,turkey,Fenerbahçe,Genclerbirligi,H,cdec96e18b6e5aa9
+1998-05-10,clubs,turkey,Etimesgut Sekerspor,Antalyaspor,A,d634abf1374e89b4
+1998-05-10,clubs,turkey,Canakkale Dardanelspor,Beşiktaş,H,8add18dadc69ba46
+1998-05-10,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1998-05-10,clubs,turkey,Belediye Vanspor,Gaziantepspor,H,5cbbb74f58e60278
+1998-05-10,clubs,turkey,Antalyaspor,Etimesgut Sekerspor,H,0f331d8ff8f7030c
+1998-05-10,clubs,spain,Ud Salamanca,Mallorca,H,7bc0317432bf1811
+1998-05-10,clubs,spain,Sd Compostela,Deportivo La Coruna,A,90b57e093300a889
+1998-05-10,clubs,spain,Real Zaragoza,Real Valladolid,H,3aaf22a01a31d948
+1998-05-10,clubs,spain,Real Valladolid,Real Zaragoza,A,483cca08a44a67f8
+1998-05-10,clubs,spain,Real Oviedo,Celta de Vigo,H,32ddc885bee8f483
+1998-05-10,clubs,spain,Real Betis,Racing Santander,H,e806e84eefcce3ca
+1998-05-10,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+1998-05-10,clubs,spain,Merida Ad,Athletic Club,H,ca8cf46c7808dddc
+1998-05-10,clubs,spain,Deportivo La Coruna,Sd Compostela,H,998b67da988e154f
+1998-05-10,clubs,spain,Celta de Vigo,Real Oviedo,A,12b31b4dfb4f7b0d
+1998-05-10,clubs,spain,CD Tenerife,Real Sociedad,A,423cf5cf7c13e08f
+1998-05-10,clubs,spain,Atlético Madrid,FC Barcelona,H,1ef82b6cf3def52f
+1998-05-10,clubs,italy,Vicenza Calcio,Empoli,A,15f7285db335a757
+1998-05-10,clubs,italy,Piacenza Calcio,Roma,H,e5205ba2a0882c73
+1998-05-10,clubs,italy,Napoli,Brescia Calcio,A,616c5c6f73b211dd
+1998-05-10,clubs,italy,Brescia Calcio,Napoli,H,98b8dd97b3243184
+1998-05-10,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+1998-05-10,clubs,italy,As Bari,Inter,H,f13d9b6fa3b70646
+1998-05-10,clubs,italy,Acf Fiorentina,Lazio,A,3fd67f300580973e
+1998-05-10,clubs,england,Tottenham Hotspur,Southampton,H,25a0d26910338323
+1998-05-10,clubs,england,Sheffield Wednesday,Crystal Palace,A,5052776f2d98140c
+1998-05-10,clubs,england,Derby County,Liverpool,H,7d9bae45012f92c8
+1998-05-10,clubs,england,Crystal Palace,Sheffield Wednesday,H,a199ecbe76e72e92
+1998-05-10,clubs,england,Bolton Wanderers,Chelsea,A,cb1c90722e604be3
+1998-05-10,clubs,england,Blackburn Rovers,Newcastle United,H,177b934add30b0cc
+1998-05-10,clubs,england,Barnsley FC,Manchester United,H,e1dc495f55637358
+1998-05-10,clubs,england,Afc Wimbledon,Leeds United,A,d863e9b57450bd14
+1998-05-09,clubs,turkey,Samsunspor,Kocaelispor,A,ae9156800b369f56
+1998-05-09,clubs,turkey,Kocaelispor,Samsunspor,H,23e6e8e445631142
+1998-05-09,clubs,turkey,Karabuekspor,Galatasaray,H,e8b3c5f69b44df9b
+1998-05-09,clubs,spain,Sporting Gijon,Valencia,A,23692ccd7bf0969e
+1998-05-09,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+1998-05-09,clubs,germany,Wolfsburg,Borussia M'gladbach,H,193e6f3a65c9e26d
+1998-05-09,clubs,germany,Werder Bremen,Stuttgart,A,82a910ea542872b8
+1998-05-09,clubs,germany,TSV 1860 Muenchen,Bochum,A,2e26dc66c06de224
+1998-05-09,clubs,germany,Karlsruher SC,Hansa Rostock,A,29cc8ab90bcf2309
+1998-05-09,clubs,germany,Hansa Rostock,Karlsruher SC,H,edef767088fcf0a1
+1998-05-09,clubs,germany,Hamburger SV,1 FC Kaiserslautern,H,0dad850772c36082
+1998-05-09,clubs,germany,Borussia M'gladbach,Wolfsburg,A,ece04803587fb1db
+1998-05-09,clubs,germany,Arminia Bielefeld,FC Schalke 04,A,0c8b655f25d1fccc
+1998-05-09,clubs,germany,1 FC Koeln,Bayer Leverkusen,H,636145dd661f95ad
+1998-05-09,clubs,france,Strasbourg,Montpellier,H,989ee598a807eef9
+1998-05-09,clubs,france,Rennes,Toulouse,H,3f73762ddb9ab63e
+1998-05-09,clubs,france,Olympique Marseille,Le Havre,A,45f969945a0ae252
+1998-05-09,clubs,france,Montpellier,Strasbourg,A,443d7ac653a37171
+1998-05-09,clubs,france,Monaco,Girondins Bordeaux,H,24bcdf7b1e67a5a9
+1998-05-09,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+1998-05-09,clubs,france,Le Havre,Olympique Marseille,H,dcaf867bea8510e3
+1998-05-09,clubs,france,Lb Chateauroux,PSG,H,ae9c47a9ab20473a
+1998-05-09,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+1998-05-09,clubs,france,FC Metz,Olympique Lyon,H,31dceea6663d8e3c
+1998-05-09,clubs,france,EA Guingamp,As Cannes,A,0596b760ff526dda
+1998-05-09,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+1998-05-09,clubs,france,As Cannes,EA Guingamp,H,1a40e533b2b0ab4d
+1998-05-08,clubs,turkey,Mke Ankaraguecue,Altay Izmir,H,507b1759dca82a20
+1998-05-08,clubs,turkey,Altay Izmir,Mke Ankaraguecue,A,3512008f1ede8764
+1998-05-05,clubs,england,Crystal Palace,West Ham United,H,a199ecbe76e72e92
+1998-05-04,clubs,spain,Real Zaragoza,Real Madrid,A,3aaf22a01a31d948
+1998-05-03,clubs,turkey,Kocaelispor,Gaziantepspor,A,23e6e8e445631142
+1998-05-03,clubs,turkey,Kayserispor,Canakkale Dardanelspor,H,bfd9e59bc01380b6
+1998-05-03,clubs,turkey,Karabuekspor,Altay Izmir,A,e8b3c5f69b44df9b
+1998-05-03,clubs,turkey,Gaziantepspor,Kocaelispor,H,8c2efdad726cc7f7
+1998-05-03,clubs,turkey,Fenerbahçe,Etimesgut Sekerspor,A,cdec96e18b6e5aa9
+1998-05-03,clubs,turkey,Etimesgut Sekerspor,Fenerbahçe,H,d634abf1374e89b4
+1998-05-03,clubs,turkey,Canakkale Dardanelspor,Kayserispor,A,8add18dadc69ba46
+1998-05-03,clubs,turkey,Antalyaspor,Beşiktaş,A,0f331d8ff8f7030c
+1998-05-03,clubs,turkey,Altay Izmir,Karabuekspor,H,3512008f1ede8764
+1998-05-03,clubs,spain,Ud Salamanca,CD Tenerife,A,7bc0317432bf1811
+1998-05-03,clubs,spain,Sporting Gijon,Real Sociedad,H,23692ccd7bf0969e
+1998-05-03,clubs,spain,Sd Compostela,Celta de Vigo,A,90b57e093300a889
+1998-05-03,clubs,spain,Real Valladolid,Merida Ad,H,483cca08a44a67f8
+1998-05-03,clubs,spain,Real Oviedo,Athletic Club,A,32ddc885bee8f483
+1998-05-03,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+1998-05-03,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+1998-05-03,clubs,spain,Merida Ad,Real Valladolid,A,ca8cf46c7808dddc
+1998-05-03,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+1998-05-03,clubs,spain,Celta de Vigo,Sd Compostela,H,12b31b4dfb4f7b0d
+1998-05-03,clubs,spain,CD Tenerife,Ud Salamanca,H,423cf5cf7c13e08f
+1998-05-03,clubs,spain,Atlético Madrid,Mallorca,A,1ef82b6cf3def52f
+1998-05-03,clubs,italy,Vicenza Calcio,Juventus FC,H,15f7285db335a757
+1998-05-03,clubs,italy,Piacenza Calcio,Inter,A,e5205ba2a0882c73
+1998-05-03,clubs,italy,Napoli,Udinese,H,616c5c6f73b211dd
+1998-05-03,clubs,italy,Brescia Calcio,Acf Fiorentina,A,98b8dd97b3243184
+1998-05-03,clubs,italy,Bologna,Empoli,H,6f8799f9a814f326
+1998-05-03,clubs,italy,As Bari,Atalanta,A,f13d9b6fa3b70646
+1998-05-03,clubs,italy,Acf Fiorentina,Brescia Calcio,H,3fd67f300580973e
+1998-05-02,clubs,turkey,Trabzonspor,Mke Ankaraguecue,H,1c1547d5b6f6009d
+1998-05-02,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+1998-05-02,clubs,turkey,Genclerbirligi,Belediye Vanspor,H,015743e659748b35
+1998-05-02,clubs,turkey,Belediye Vanspor,Genclerbirligi,A,5cbbb74f58e60278
+1998-05-02,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+1998-05-02,clubs,germany,Wolfsburg,1 FC Kaiserslautern,A,193e6f3a65c9e26d
+1998-05-02,clubs,germany,Werder Bremen,Bochum,H,82a910ea542872b8
+1998-05-02,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,H,2e26dc66c06de224
+1998-05-02,clubs,germany,Karlsruher SC,Stuttgart,H,29cc8ab90bcf2309
+1998-05-02,clubs,germany,Hansa Rostock,Borussia M'gladbach,A,edef767088fcf0a1
+1998-05-02,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+1998-05-02,clubs,germany,Borussia M'gladbach,Hansa Rostock,H,ece04803587fb1db
+1998-05-02,clubs,germany,Arminia Bielefeld,1 FC Koeln,H,0c8b655f25d1fccc
+1998-05-02,clubs,germany,1 FC Koeln,Arminia Bielefeld,A,636145dd661f95ad
+1998-05-02,clubs,england,Tottenham Hotspur,Afc Wimbledon,A,25a0d26910338323
+1998-05-02,clubs,england,Sheffield Wednesday,Aston Villa,H,5052776f2d98140c
+1998-05-02,clubs,england,Derby County,Southampton,A,7d9bae45012f92c8
+1998-05-02,clubs,england,Crystal Palace,Bolton Wanderers,A,a199ecbe76e72e92
+1998-05-02,clubs,england,Bolton Wanderers,Crystal Palace,H,cb1c90722e604be3
+1998-05-02,clubs,england,Blackburn Rovers,Coventry City,A,177b934add30b0cc
+1998-05-02,clubs,england,Barnsley FC,Leicester City,A,e1dc495f55637358
+1998-05-02,clubs,england,Afc Wimbledon,Tottenham Hotspur,H,d863e9b57450bd14
+1998-05-01,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+1998-05-01,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+1998-04-29,clubs,germany,Arminia Bielefeld,1 FC Kaiserslautern,H,0c8b655f25d1fccc
+1998-04-29,clubs,germany,1 FC Koeln,FC Schalke 04,A,636145dd661f95ad
+1998-04-29,clubs,england,Derby County,Arsenal FC,A,7d9bae45012f92c8
+1998-04-29,clubs,england,Blackburn Rovers,Chelsea,A,177b934add30b0cc
+1998-04-29,clubs,england,Afc Wimbledon,Coventry City,A,d863e9b57450bd14
+1998-04-27,clubs,spain,Deportivo La Coruna,Real Sociedad,A,998b67da988e154f
+1998-04-27,clubs,england,Crystal Palace,Manchester United,H,a199ecbe76e72e92
+1998-04-26,clubs,spain,Ud Salamanca,Sporting Gijon,H,7bc0317432bf1811
+1998-04-26,clubs,spain,Sporting Gijon,Ud Salamanca,A,23692ccd7bf0969e
+1998-04-26,clubs,spain,Sd Compostela,Valencia,H,90b57e093300a889
+1998-04-26,clubs,spain,Real Zaragoza,Racing Santander,H,3aaf22a01a31d948
+1998-04-26,clubs,spain,Real Valladolid,Real Oviedo,A,483cca08a44a67f8
+1998-04-26,clubs,spain,Real Oviedo,Real Valladolid,H,32ddc885bee8f483
+1998-04-26,clubs,spain,Racing Santander,Real Zaragoza,A,9f3dd6df9820a704
+1998-04-26,clubs,spain,Merida Ad,Real Madrid,H,ca8cf46c7808dddc
+1998-04-26,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+1998-04-26,clubs,spain,CD Tenerife,Atlético Madrid,A,423cf5cf7c13e08f
+1998-04-26,clubs,spain,Atlético Madrid,CD Tenerife,H,1ef82b6cf3def52f
+1998-04-26,clubs,italy,Vicenza Calcio,As Bari,A,15f7285db335a757
+1998-04-26,clubs,italy,Piacenza Calcio,Atalanta,H,e5205ba2a0882c73
+1998-04-26,clubs,italy,Napoli,Milan,A,616c5c6f73b211dd
+1998-04-26,clubs,italy,Brescia Calcio,Bologna,H,98b8dd97b3243184
+1998-04-26,clubs,italy,Bologna,Brescia Calcio,A,6f8799f9a814f326
+1998-04-26,clubs,italy,As Bari,Vicenza Calcio,H,f13d9b6fa3b70646
+1998-04-26,clubs,italy,Acf Fiorentina,Sampdoria,A,3fd67f300580973e
+1998-04-26,clubs,england,Derby County,Leicester City,H,7d9bae45012f92c8
+1998-04-25,clubs,turkey,Trabzonspor,Karabuekspor,A,1c1547d5b6f6009d
+1998-04-25,clubs,turkey,Samsunspor,Mke Ankaraguecue,A,ae9156800b369f56
+1998-04-25,clubs,turkey,Mke Ankaraguecue,Samsunspor,H,507b1759dca82a20
+1998-04-25,clubs,turkey,Kocaelispor,Genclerbirligi,H,23e6e8e445631142
+1998-04-25,clubs,turkey,Kayserispor,Galatasaray,A,bfd9e59bc01380b6
+1998-04-25,clubs,turkey,Karabuekspor,Trabzonspor,H,e8b3c5f69b44df9b
+1998-04-25,clubs,turkey,Genclerbirligi,Kocaelispor,A,015743e659748b35
+1998-04-25,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+1998-04-25,clubs,turkey,Fenerbahçe,Beşiktaş,H,cdec96e18b6e5aa9
+1998-04-25,clubs,turkey,Etimesgut Sekerspor,Belediye Vanspor,A,d634abf1374e89b4
+1998-04-25,clubs,turkey,Canakkale Dardanelspor,Antalyaspor,H,8add18dadc69ba46
+1998-04-25,clubs,turkey,Bursaspor,Gaziantepspor,H,7b7562c06b8a1f4a
+1998-04-25,clubs,turkey,Belediye Vanspor,Etimesgut Sekerspor,H,5cbbb74f58e60278
+1998-04-25,clubs,turkey,Antalyaspor,Canakkale Dardanelspor,A,0f331d8ff8f7030c
+1998-04-25,clubs,turkey,Altay Izmir,Istanbulspor,A,3512008f1ede8764
+1998-04-25,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+1998-04-25,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+1998-04-25,clubs,germany,Wolfsburg,Borussia Dortmund,H,193e6f3a65c9e26d
+1998-04-25,clubs,germany,Werder Bremen,FC Schalke 04,A,82a910ea542872b8
+1998-04-25,clubs,germany,TSV 1860 Muenchen,1 FC Koeln,A,2e26dc66c06de224
+1998-04-25,clubs,germany,Karlsruher SC,Bochum,A,29cc8ab90bcf2309
+1998-04-25,clubs,germany,Hansa Rostock,Stuttgart,H,edef767088fcf0a1
+1998-04-25,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+1998-04-25,clubs,germany,1 FC Koeln,TSV 1860 Muenchen,H,636145dd661f95ad
+1998-04-25,clubs,france,Strasbourg,Olympique Marseille,A,989ee598a807eef9
+1998-04-25,clubs,france,Rennes,Nantes,A,3f73762ddb9ab63e
+1998-04-25,clubs,france,Olympique Marseille,Strasbourg,H,45f969945a0ae252
+1998-04-25,clubs,france,Montpellier,Auxerre,H,443d7ac653a37171
+1998-04-25,clubs,france,Monaco,PSG,A,24bcdf7b1e67a5a9
+1998-04-25,clubs,france,Lens,SC Bastia,H,b6cd71cad93bcccc
+1998-04-25,clubs,france,Le Havre,EA Guingamp,A,dcaf867bea8510e3
+1998-04-25,clubs,france,Lb Chateauroux,Girondins Bordeaux,A,ae9c47a9ab20473a
+1998-04-25,clubs,france,Girondins Bordeaux,Lb Chateauroux,H,a890d5fcea13fd8f
+1998-04-25,clubs,france,FC Metz,Toulouse,A,31dceea6663d8e3c
+1998-04-25,clubs,france,EA Guingamp,Le Havre,H,0596b760ff526dda
+1998-04-25,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+1998-04-25,clubs,france,As Cannes,Olympique Lyon,A,1a40e533b2b0ab4d
+1998-04-25,clubs,england,Tottenham Hotspur,Newcastle United,H,25a0d26910338323
+1998-04-25,clubs,england,Sheffield Wednesday,Everton,A,5052776f2d98140c
+1998-04-25,clubs,england,Bolton Wanderers,Aston Villa,A,cb1c90722e604be3
+1998-04-25,clubs,england,Blackburn Rovers,Afc Wimbledon,H,177b934add30b0cc
+1998-04-25,clubs,england,Barnsley FC,Arsenal FC,H,e1dc495f55637358
+1998-04-25,clubs,england,Afc Wimbledon,Blackburn Rovers,A,d863e9b57450bd14
+1998-04-24,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+1998-04-24,clubs,germany,Arminia Bielefeld,Hertha BSC Berlin,A,0c8b655f25d1fccc
+1998-04-19,clubs,turkey,Fenerbahçe,Antalyaspor,A,cdec96e18b6e5aa9
+1998-04-19,clubs,turkey,Belediye Vanspor,Beşiktaş,A,5cbbb74f58e60278
+1998-04-19,clubs,turkey,Antalyaspor,Fenerbahçe,H,0f331d8ff8f7030c
+1998-04-19,clubs,spain,Ud Salamanca,Deportivo La Coruna,A,7bc0317432bf1811
+1998-04-19,clubs,spain,Sporting Gijon,Atlético Madrid,H,23692ccd7bf0969e
+1998-04-19,clubs,spain,Sd Compostela,Athletic Club,A,90b57e093300a889
+1998-04-19,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1998-04-19,clubs,spain,Real Valladolid,Celta de Vigo,H,483cca08a44a67f8
+1998-04-19,clubs,spain,Real Oviedo,Real Madrid,A,32ddc885bee8f483
+1998-04-19,clubs,spain,Real Betis,CD Tenerife,A,e806e84eefcce3ca
+1998-04-19,clubs,spain,Racing Santander,Merida Ad,H,9f3dd6df9820a704
+1998-04-19,clubs,spain,Merida Ad,Racing Santander,A,ca8cf46c7808dddc
+1998-04-19,clubs,spain,Espanyol,Mallorca,A,a5f4b83ebe727ff6
+1998-04-19,clubs,spain,Deportivo La Coruna,Ud Salamanca,H,998b67da988e154f
+1998-04-19,clubs,spain,Celta de Vigo,Real Valladolid,A,12b31b4dfb4f7b0d
+1998-04-19,clubs,spain,CD Tenerife,Real Betis,H,423cf5cf7c13e08f
+1998-04-19,clubs,spain,Atlético Madrid,Sporting Gijon,A,1ef82b6cf3def52f
+1998-04-19,clubs,italy,Vicenza Calcio,Lazio,H,15f7285db335a757
+1998-04-19,clubs,italy,Piacenza Calcio,As Bari,H,e5205ba2a0882c73
+1998-04-19,clubs,italy,Napoli,Sampdoria,H,616c5c6f73b211dd
+1998-04-19,clubs,italy,Brescia Calcio,Roma,A,98b8dd97b3243184
+1998-04-19,clubs,italy,Bologna,Milan,H,6f8799f9a814f326
+1998-04-19,clubs,italy,As Bari,Piacenza Calcio,A,f13d9b6fa3b70646
+1998-04-19,clubs,italy,Acf Fiorentina,Atalanta,A,3fd67f300580973e
+1998-04-19,clubs,england,Sheffield Wednesday,Chelsea,A,5052776f2d98140c
+1998-04-18,clubs,turkey,Trabzonspor,Istanbulspor,H,1c1547d5b6f6009d
+1998-04-18,clubs,turkey,Samsunspor,Karabuekspor,H,ae9156800b369f56
+1998-04-18,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+1998-04-18,clubs,turkey,Kocaelispor,Etimesgut Sekerspor,A,23e6e8e445631142
+1998-04-18,clubs,turkey,Kayserispor,Altay Izmir,A,bfd9e59bc01380b6
+1998-04-18,clubs,turkey,Karabuekspor,Samsunspor,A,e8b3c5f69b44df9b
+1998-04-18,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+1998-04-18,clubs,turkey,Etimesgut Sekerspor,Kocaelispor,H,d634abf1374e89b4
+1998-04-18,clubs,turkey,Canakkale Dardanelspor,Galatasaray,H,8add18dadc69ba46
+1998-04-18,clubs,turkey,Altay Izmir,Kayserispor,H,3512008f1ede8764
+1998-04-18,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,H,2e26dc66c06de224
+1998-04-18,clubs,germany,Karlsruher SC,FC Schalke 04,H,29cc8ab90bcf2309
+1998-04-18,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,H,edef767088fcf0a1
+1998-04-18,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+1998-04-18,clubs,germany,Borussia M'gladbach,Borussia Dortmund,A,ece04803587fb1db
+1998-04-18,clubs,germany,Arminia Bielefeld,Bayern München,H,0c8b655f25d1fccc
+1998-04-18,clubs,france,Strasbourg,Le Havre,H,989ee598a807eef9
+1998-04-18,clubs,france,Rennes,EA Guingamp,H,3f73762ddb9ab63e
+1998-04-18,clubs,france,Olympique Marseille,Auxerre,A,45f969945a0ae252
+1998-04-18,clubs,france,Montpellier,SC Bastia,A,443d7ac653a37171
+1998-04-18,clubs,france,Monaco,Toulouse,H,24bcdf7b1e67a5a9
+1998-04-18,clubs,france,Le Havre,Strasbourg,A,dcaf867bea8510e3
+1998-04-18,clubs,france,Lb Chateauroux,Olympique Lyon,H,ae9c47a9ab20473a
+1998-04-18,clubs,france,Girondins Bordeaux,PSG,A,a890d5fcea13fd8f
+1998-04-18,clubs,france,EA Guingamp,Rennes,A,0596b760ff526dda
+1998-04-18,clubs,france,Auxerre,Olympique Marseille,H,d7af7b19f7f8def1
+1998-04-18,clubs,england,Tottenham Hotspur,Barnsley FC,A,25a0d26910338323
+1998-04-18,clubs,england,Derby County,Crystal Palace,A,7d9bae45012f92c8
+1998-04-18,clubs,england,Crystal Palace,Derby County,H,a199ecbe76e72e92
+1998-04-18,clubs,england,Bolton Wanderers,Leeds United,H,cb1c90722e604be3
+1998-04-18,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+1998-04-18,clubs,england,Barnsley FC,Tottenham Hotspur,H,e1dc495f55637358
+1998-04-18,clubs,england,Afc Wimbledon,Arsenal FC,A,d863e9b57450bd14
+1998-04-17,clubs,turkey,Genclerbirligi,Bursaspor,H,015743e659748b35
+1998-04-17,clubs,turkey,Bursaspor,Genclerbirligi,A,7b7562c06b8a1f4a
+1998-04-17,clubs,germany,Wolfsburg,MSV Duisburg,A,193e6f3a65c9e26d
+1998-04-17,clubs,germany,Werder Bremen,1 FC Koeln,H,82a910ea542872b8
+1998-04-17,clubs,germany,1 FC Koeln,Werder Bremen,A,636145dd661f95ad
+1998-04-17,clubs,france,Lens,As Cannes,A,b6cd71cad93bcccc
+1998-04-17,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+1998-04-17,clubs,france,As Cannes,Lens,H,1a40e533b2b0ab4d
+1998-04-15,clubs,UEFA CL,Monaco,Juventus FC,H,24bcdf7b1e67a5a9
+1998-04-14,clubs,UEFA EL,Spartak Moskva,Inter,H,302b836939dee09c
+1998-04-14,clubs,UEFA EL,Atlético Madrid,Lazio,A,1ef82b6cf3def52f
+1998-04-13,clubs,spain,Sporting Gijon,Real Betis,A,23692ccd7bf0969e
+1998-04-13,clubs,spain,Real Betis,Sporting Gijon,H,e806e84eefcce3ca
+1998-04-13,clubs,england,Tottenham Hotspur,Coventry City,H,25a0d26910338323
+1998-04-13,clubs,england,Sheffield Wednesday,West Ham United,H,5052776f2d98140c
+1998-04-13,clubs,england,Derby County,Bolton Wanderers,H,7d9bae45012f92c8
+1998-04-13,clubs,england,Crystal Palace,Liverpool,A,a199ecbe76e72e92
+1998-04-13,clubs,england,Bolton Wanderers,Derby County,A,cb1c90722e604be3
+1998-04-13,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+1998-04-13,clubs,england,Barnsley FC,Newcastle United,A,e1dc495f55637358
+1998-04-13,clubs,england,Afc Wimbledon,Everton,H,d863e9b57450bd14
+1998-04-12,clubs,turkey,Trabzonspor,Kayserispor,A,1c1547d5b6f6009d
+1998-04-12,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+1998-04-12,clubs,turkey,Kayserispor,Trabzonspor,H,bfd9e59bc01380b6
+1998-04-12,clubs,turkey,Karabuekspor,Gaziantepspor,H,e8b3c5f69b44df9b
+1998-04-12,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+1998-04-12,clubs,turkey,Gaziantepspor,Karabuekspor,A,8c2efdad726cc7f7
+1998-04-12,clubs,turkey,Etimesgut Sekerspor,Bursaspor,A,d634abf1374e89b4
+1998-04-12,clubs,turkey,Bursaspor,Etimesgut Sekerspor,H,7b7562c06b8a1f4a
+1998-04-12,clubs,turkey,Belediye Vanspor,Antalyaspor,A,5cbbb74f58e60278
+1998-04-12,clubs,turkey,Antalyaspor,Belediye Vanspor,H,0f331d8ff8f7030c
+1998-04-12,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+1998-04-12,clubs,spain,Ud Salamanca,Valencia,H,7bc0317432bf1811
+1998-04-12,clubs,spain,Sd Compostela,Real Sociedad,H,90b57e093300a889
+1998-04-12,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+1998-04-12,clubs,spain,Real Valladolid,Athletic Club,A,483cca08a44a67f8
+1998-04-12,clubs,spain,Real Oviedo,Racing Santander,H,32ddc885bee8f483
+1998-04-12,clubs,spain,Racing Santander,Real Oviedo,A,9f3dd6df9820a704
+1998-04-12,clubs,spain,Espanyol,CD Tenerife,H,a5f4b83ebe727ff6
+1998-04-12,clubs,spain,CD Tenerife,Espanyol,A,423cf5cf7c13e08f
+1998-04-12,clubs,germany,Borussia M'gladbach,MSV Duisburg,H,ece04803587fb1db
+1998-04-11,clubs,turkey,Kocaelispor,Beşiktaş,H,23e6e8e445631142
+1998-04-11,clubs,turkey,Fenerbahçe,Canakkale Dardanelspor,H,cdec96e18b6e5aa9
+1998-04-11,clubs,turkey,Canakkale Dardanelspor,Fenerbahçe,A,8add18dadc69ba46
+1998-04-11,clubs,spain,Merida Ad,FC Barcelona,H,ca8cf46c7808dddc
+1998-04-11,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+1998-04-11,clubs,spain,Celta de Vigo,Real Madrid,H,12b31b4dfb4f7b0d
+1998-04-11,clubs,spain,Atlético Madrid,Deportivo La Coruna,H,1ef82b6cf3def52f
+1998-04-11,clubs,italy,Vicenza Calcio,Acf Fiorentina,A,15f7285db335a757
+1998-04-11,clubs,italy,Piacenza Calcio,Juventus FC,A,e5205ba2a0882c73
+1998-04-11,clubs,italy,Napoli,Parma,A,616c5c6f73b211dd
+1998-04-11,clubs,italy,Brescia Calcio,Lazio,H,98b8dd97b3243184
+1998-04-11,clubs,italy,Bologna,Lecce,A,6f8799f9a814f326
+1998-04-11,clubs,italy,As Bari,Udinese,A,f13d9b6fa3b70646
+1998-04-11,clubs,italy,Acf Fiorentina,Vicenza Calcio,H,3fd67f300580973e
+1998-04-11,clubs,germany,Wolfsburg,Bayer Leverkusen,H,193e6f3a65c9e26d
+1998-04-11,clubs,germany,Werder Bremen,Hertha BSC Berlin,A,82a910ea542872b8
+1998-04-11,clubs,germany,TSV 1860 Muenchen,Bayern München,A,2e26dc66c06de224
+1998-04-11,clubs,germany,Karlsruher SC,1 FC Koeln,A,29cc8ab90bcf2309
+1998-04-11,clubs,germany,Hamburger SV,Arminia Bielefeld,H,0dad850772c36082
+1998-04-11,clubs,germany,Arminia Bielefeld,Hamburger SV,A,0c8b655f25d1fccc
+1998-04-11,clubs,germany,1 FC Koeln,Karlsruher SC,H,636145dd661f95ad
+1998-04-11,clubs,england,Tottenham Hotspur,Chelsea,A,25a0d26910338323
+1998-04-11,clubs,england,Sheffield Wednesday,Barnsley FC,A,5052776f2d98140c
+1998-04-11,clubs,england,Derby County,West Ham United,A,7d9bae45012f92c8
+1998-04-11,clubs,england,Crystal Palace,Leicester City,H,a199ecbe76e72e92
+1998-04-11,clubs,england,Bolton Wanderers,Blackburn Rovers,H,cb1c90722e604be3
+1998-04-11,clubs,england,Blackburn Rovers,Bolton Wanderers,A,177b934add30b0cc
+1998-04-11,clubs,england,Barnsley FC,Sheffield Wednesday,H,e1dc495f55637358
+1998-04-11,clubs,england,Afc Wimbledon,Southampton,A,d863e9b57450bd14
+1998-04-10,clubs,turkey,Samsunspor,Istanbulspor,A,ae9156800b369f56
+1998-04-09,clubs,germany,Hansa Rostock,Bochum,A,edef767088fcf0a1
+1998-04-08,clubs,france,Olympique Marseille,PSG,H,45f969945a0ae252
+1998-04-08,clubs,france,FC Metz,EA Guingamp,A,31dceea6663d8e3c
+1998-04-08,clubs,france,EA Guingamp,FC Metz,H,0596b760ff526dda
+1998-04-07,clubs,spain,Real Betis,FC Barcelona,H,e806e84eefcce3ca
+1998-04-07,clubs,france,Strasbourg,SC Bastia,H,989ee598a807eef9
+1998-04-07,clubs,france,Rennes,Lens,A,3f73762ddb9ab63e
+1998-04-07,clubs,france,Montpellier,As Cannes,H,443d7ac653a37171
+1998-04-07,clubs,france,Monaco,Nantes,A,24bcdf7b1e67a5a9
+1998-04-07,clubs,france,Lens,Rennes,H,b6cd71cad93bcccc
+1998-04-07,clubs,france,Le Havre,Auxerre,H,dcaf867bea8510e3
+1998-04-07,clubs,france,Lb Chateauroux,Toulouse,A,ae9c47a9ab20473a
+1998-04-07,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+1998-04-07,clubs,france,Auxerre,Le Havre,A,d7af7b19f7f8def1
+1998-04-07,clubs,france,As Cannes,Montpellier,A,1a40e533b2b0ab4d
+1998-04-06,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+1998-04-05,clubs,turkey,Samsunspor,Kayserispor,H,ae9156800b369f56
+1998-04-05,clubs,turkey,Mke Ankaraguecue,Etimesgut Sekerspor,A,507b1759dca82a20
+1998-04-05,clubs,turkey,Kayserispor,Samsunspor,A,bfd9e59bc01380b6
+1998-04-05,clubs,turkey,Gaziantepspor,Istanbulspor,H,8c2efdad726cc7f7
+1998-04-05,clubs,turkey,Fenerbahçe,Belediye Vanspor,H,cdec96e18b6e5aa9
+1998-04-05,clubs,turkey,Etimesgut Sekerspor,Mke Ankaraguecue,H,d634abf1374e89b4
+1998-04-05,clubs,turkey,Canakkale Dardanelspor,Altay Izmir,H,8add18dadc69ba46
+1998-04-05,clubs,turkey,Belediye Vanspor,Fenerbahçe,A,5cbbb74f58e60278
+1998-04-05,clubs,turkey,Altay Izmir,Canakkale Dardanelspor,A,3512008f1ede8764
+1998-04-05,clubs,spain,Ud Salamanca,Real Sociedad,A,7bc0317432bf1811
+1998-04-05,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+1998-04-05,clubs,spain,Sd Compostela,Real Valladolid,A,90b57e093300a889
+1998-04-05,clubs,spain,Real Zaragoza,CD Tenerife,A,3aaf22a01a31d948
+1998-04-05,clubs,spain,Real Valladolid,Sd Compostela,H,483cca08a44a67f8
+1998-04-05,clubs,spain,Racing Santander,Celta de Vigo,H,9f3dd6df9820a704
+1998-04-05,clubs,spain,Merida Ad,Mallorca,A,ca8cf46c7808dddc
+1998-04-05,clubs,spain,Espanyol,Sporting Gijon,A,a5f4b83ebe727ff6
+1998-04-05,clubs,spain,Celta de Vigo,Racing Santander,A,12b31b4dfb4f7b0d
+1998-04-05,clubs,spain,CD Tenerife,Real Zaragoza,H,423cf5cf7c13e08f
+1998-04-05,clubs,spain,Atlético Madrid,Valencia,A,1ef82b6cf3def52f
+1998-04-05,clubs,italy,Brescia Calcio,Empoli,A,98b8dd97b3243184
+1998-04-05,clubs,italy,Bologna,Udinese,H,6f8799f9a814f326
+1998-04-05,clubs,italy,As Bari,Milan,H,f13d9b6fa3b70646
+1998-04-05,clubs,italy,Acf Fiorentina,Parma,A,3fd67f300580973e
+1998-04-05,clubs,germany,1 FC Koeln,Stuttgart,A,636145dd661f95ad
+1998-04-05,clubs,england,Derby County,Chelsea,H,7d9bae45012f92c8
+1998-04-04,clubs,turkey,Trabzonspor,Galatasaray,H,1c1547d5b6f6009d
+1998-04-04,clubs,turkey,Karabuekspor,Genclerbirligi,A,e8b3c5f69b44df9b
+1998-04-04,clubs,turkey,Genclerbirligi,Karabuekspor,H,015743e659748b35
+1998-04-04,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+1998-04-04,clubs,spain,Real Oviedo,FC Barcelona,A,32ddc885bee8f483
+1998-04-04,clubs,spain,Real Betis,Deportivo La Coruna,A,e806e84eefcce3ca
+1998-04-04,clubs,spain,Deportivo La Coruna,Real Betis,H,998b67da988e154f
+1998-04-04,clubs,italy,Vicenza Calcio,Lecce,H,15f7285db335a757
+1998-04-04,clubs,italy,Piacenza Calcio,Napoli,A,e5205ba2a0882c73
+1998-04-04,clubs,italy,Napoli,Piacenza Calcio,H,616c5c6f73b211dd
+1998-04-04,clubs,germany,Wolfsburg,Arminia Bielefeld,A,193e6f3a65c9e26d
+1998-04-04,clubs,germany,Werder Bremen,Bayern München,H,82a910ea542872b8
+1998-04-04,clubs,germany,TSV 1860 Muenchen,Hamburger SV,H,2e26dc66c06de224
+1998-04-04,clubs,germany,Hansa Rostock,Borussia Dortmund,H,edef767088fcf0a1
+1998-04-04,clubs,germany,Hamburger SV,TSV 1860 Muenchen,A,0dad850772c36082
+1998-04-04,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,A,ece04803587fb1db
+1998-04-04,clubs,germany,Arminia Bielefeld,Wolfsburg,H,0c8b655f25d1fccc
+1998-04-04,clubs,england,Tottenham Hotspur,Everton,H,25a0d26910338323
+1998-04-04,clubs,england,Sheffield Wednesday,Southampton,H,5052776f2d98140c
+1998-04-04,clubs,england,Bolton Wanderers,Afc Wimbledon,A,cb1c90722e604be3
+1998-04-04,clubs,england,Barnsley FC,Leeds United,A,e1dc495f55637358
+1998-04-04,clubs,england,Afc Wimbledon,Bolton Wanderers,H,d863e9b57450bd14
+1998-04-03,clubs,turkey,Kocaelispor,Antalyaspor,A,23e6e8e445631142
+1998-04-03,clubs,turkey,Antalyaspor,Kocaelispor,H,0f331d8ff8f7030c
+1998-04-03,clubs,germany,Karlsruher SC,Hertha BSC Berlin,H,29cc8ab90bcf2309
+1998-04-01,clubs,UEFA CL,Monaco,Juventus FC,A,24bcdf7b1e67a5a9
+1998-03-31,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+1998-03-31,clubs,england,Blackburn Rovers,Barnsley FC,H,177b934add30b0cc
+1998-03-31,clubs,england,Barnsley FC,Blackburn Rovers,A,e1dc495f55637358
+1998-03-31,clubs,england,Afc Wimbledon,Newcastle United,H,d863e9b57450bd14
+1998-03-31,clubs,UEFA EL,Spartak Moskva,Inter,A,302b836939dee09c
+1998-03-31,clubs,UEFA EL,Atlético Madrid,Lazio,H,1ef82b6cf3def52f
+1998-03-29,clubs,turkey,Samsunspor,Galatasaray,A,ae9156800b369f56
+1998-03-29,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+1998-03-29,clubs,turkey,Kayserispor,Gaziantepspor,H,bfd9e59bc01380b6
+1998-03-29,clubs,turkey,Karabuekspor,Etimesgut Sekerspor,H,e8b3c5f69b44df9b
+1998-03-29,clubs,turkey,Gaziantepspor,Kayserispor,A,8c2efdad726cc7f7
+1998-03-29,clubs,turkey,Etimesgut Sekerspor,Karabuekspor,A,d634abf1374e89b4
+1998-03-29,clubs,turkey,Canakkale Dardanelspor,Belediye Vanspor,A,8add18dadc69ba46
+1998-03-29,clubs,turkey,Bursaspor,Antalyaspor,A,7b7562c06b8a1f4a
+1998-03-29,clubs,turkey,Belediye Vanspor,Canakkale Dardanelspor,H,5cbbb74f58e60278
+1998-03-29,clubs,turkey,Antalyaspor,Bursaspor,H,0f331d8ff8f7030c
+1998-03-29,clubs,spain,Ud Salamanca,Sd Compostela,A,7bc0317432bf1811
+1998-03-29,clubs,spain,Sporting Gijon,Real Zaragoza,A,23692ccd7bf0969e
+1998-03-29,clubs,spain,Sd Compostela,Ud Salamanca,H,90b57e093300a889
+1998-03-29,clubs,spain,Real Zaragoza,Sporting Gijon,H,3aaf22a01a31d948
+1998-03-29,clubs,spain,Real Oviedo,Mallorca,H,32ddc885bee8f483
+1998-03-29,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+1998-03-29,clubs,spain,Merida Ad,CD Tenerife,H,ca8cf46c7808dddc
+1998-03-29,clubs,spain,Espanyol,Deportivo La Coruna,H,a5f4b83ebe727ff6
+1998-03-29,clubs,spain,Deportivo La Coruna,Espanyol,A,998b67da988e154f
+1998-03-29,clubs,spain,Celta de Vigo,FC Barcelona,H,12b31b4dfb4f7b0d
+1998-03-29,clubs,spain,CD Tenerife,Merida Ad,A,423cf5cf7c13e08f
+1998-03-29,clubs,italy,Piacenza Calcio,Empoli,H,e5205ba2a0882c73
+1998-03-29,clubs,italy,Napoli,Acf Fiorentina,A,616c5c6f73b211dd
+1998-03-29,clubs,italy,Brescia Calcio,As Bari,H,98b8dd97b3243184
+1998-03-29,clubs,italy,Bologna,Sampdoria,A,6f8799f9a814f326
+1998-03-29,clubs,italy,As Bari,Brescia Calcio,A,f13d9b6fa3b70646
+1998-03-29,clubs,italy,Acf Fiorentina,Napoli,H,3fd67f300580973e
+1998-03-29,clubs,germany,1 FC Koeln,Bochum,H,636145dd661f95ad
+1998-03-29,clubs,france,Olympique Marseille,As Cannes,A,45f969945a0ae252
+1998-03-29,clubs,france,Lens,FC Metz,A,b6cd71cad93bcccc
+1998-03-29,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1998-03-29,clubs,france,As Cannes,Olympique Marseille,H,1a40e533b2b0ab4d
+1998-03-28,clubs,turkey,Trabzonspor,Altay Izmir,A,1c1547d5b6f6009d
+1998-03-28,clubs,turkey,Genclerbirligi,Istanbulspor,A,015743e659748b35
+1998-03-28,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1998-03-28,clubs,spain,Real Valladolid,Real Madrid,H,483cca08a44a67f8
+1998-03-28,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+1998-03-28,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+1998-03-28,clubs,italy,Vicenza Calcio,Inter,A,15f7285db335a757
+1998-03-28,clubs,germany,Karlsruher SC,Bayern München,A,29cc8ab90bcf2309
+1998-03-28,clubs,germany,Hansa Rostock,FC Schalke 04,A,edef767088fcf0a1
+1998-03-28,clubs,germany,Borussia M'gladbach,Arminia Bielefeld,H,ece04803587fb1db
+1998-03-28,clubs,germany,Arminia Bielefeld,Borussia M'gladbach,A,0c8b655f25d1fccc
+1998-03-28,clubs,france,Strasbourg,Auxerre,A,989ee598a807eef9
+1998-03-28,clubs,france,Rennes,Montpellier,H,3f73762ddb9ab63e
+1998-03-28,clubs,france,Montpellier,Rennes,A,443d7ac653a37171
+1998-03-28,clubs,france,Monaco,EA Guingamp,H,24bcdf7b1e67a5a9
+1998-03-28,clubs,france,Le Havre,SC Bastia,A,dcaf867bea8510e3
+1998-03-28,clubs,france,Lb Chateauroux,Nantes,H,ae9c47a9ab20473a
+1998-03-28,clubs,france,Girondins Bordeaux,Toulouse,H,a890d5fcea13fd8f
+1998-03-28,clubs,france,EA Guingamp,Monaco,A,0596b760ff526dda
+1998-03-28,clubs,france,Auxerre,Strasbourg,H,d7af7b19f7f8def1
+1998-03-28,clubs,england,Tottenham Hotspur,Crystal Palace,A,25a0d26910338323
+1998-03-28,clubs,england,Sheffield Wednesday,Arsenal FC,A,5052776f2d98140c
+1998-03-28,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1998-03-28,clubs,england,Crystal Palace,Tottenham Hotspur,H,a199ecbe76e72e92
+1998-03-28,clubs,england,Bolton Wanderers,Leicester City,H,cb1c90722e604be3
+1998-03-28,clubs,england,Barnsley FC,Liverpool,H,e1dc495f55637358
+1998-03-28,clubs,england,Afc Wimbledon,Manchester United,A,d863e9b57450bd14
+1998-03-27,clubs,turkey,Kocaelispor,Fenerbahçe,H,23e6e8e445631142
+1998-03-27,clubs,turkey,Fenerbahçe,Kocaelispor,A,cdec96e18b6e5aa9
+1998-03-27,clubs,germany,Wolfsburg,TSV 1860 Muenchen,H,193e6f3a65c9e26d
+1998-03-27,clubs,germany,Werder Bremen,Hamburger SV,A,82a910ea542872b8
+1998-03-27,clubs,germany,TSV 1860 Muenchen,Wolfsburg,A,2e26dc66c06de224
+1998-03-27,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+1998-03-22,clubs,turkey,Trabzonspor,Canakkale Dardanelspor,A,1c1547d5b6f6009d
+1998-03-22,clubs,turkey,Samsunspor,Altay Izmir,H,ae9156800b369f56
+1998-03-22,clubs,turkey,Mke Ankaraguecue,Antalyaspor,A,507b1759dca82a20
+1998-03-22,clubs,turkey,Kocaelispor,Belediye Vanspor,A,23e6e8e445631142
+1998-03-22,clubs,turkey,Kayserispor,Genclerbirligi,A,bfd9e59bc01380b6
+1998-03-22,clubs,turkey,Karabuekspor,Beşiktaş,A,e8b3c5f69b44df9b
+1998-03-22,clubs,turkey,Genclerbirligi,Kayserispor,H,015743e659748b35
+1998-03-22,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+1998-03-22,clubs,turkey,Fenerbahçe,Bursaspor,H,cdec96e18b6e5aa9
+1998-03-22,clubs,turkey,Etimesgut Sekerspor,Istanbulspor,H,d634abf1374e89b4
+1998-03-22,clubs,turkey,Canakkale Dardanelspor,Trabzonspor,H,8add18dadc69ba46
+1998-03-22,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1998-03-22,clubs,turkey,Belediye Vanspor,Kocaelispor,H,5cbbb74f58e60278
+1998-03-22,clubs,turkey,Antalyaspor,Mke Ankaraguecue,H,0f331d8ff8f7030c
+1998-03-22,clubs,turkey,Altay Izmir,Samsunspor,A,3512008f1ede8764
+1998-03-22,clubs,spain,Sporting Gijon,Merida Ad,H,23692ccd7bf0969e
+1998-03-22,clubs,spain,Sd Compostela,Real Madrid,A,90b57e093300a889
+1998-03-22,clubs,spain,Real Zaragoza,Deportivo La Coruna,A,3aaf22a01a31d948
+1998-03-22,clubs,spain,Real Valladolid,Racing Santander,A,483cca08a44a67f8
+1998-03-22,clubs,spain,Real Oviedo,CD Tenerife,A,32ddc885bee8f483
+1998-03-22,clubs,spain,Real Betis,Real Sociedad,A,e806e84eefcce3ca
+1998-03-22,clubs,spain,Racing Santander,Real Valladolid,H,9f3dd6df9820a704
+1998-03-22,clubs,spain,Merida Ad,Sporting Gijon,A,ca8cf46c7808dddc
+1998-03-22,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+1998-03-22,clubs,spain,Deportivo La Coruna,Real Zaragoza,H,998b67da988e154f
+1998-03-22,clubs,spain,Celta de Vigo,Mallorca,A,12b31b4dfb4f7b0d
+1998-03-22,clubs,spain,CD Tenerife,Real Oviedo,H,423cf5cf7c13e08f
+1998-03-22,clubs,italy,Vicenza Calcio,Roma,H,15f7285db335a757
+1998-03-22,clubs,italy,Piacenza Calcio,Lazio,A,e5205ba2a0882c73
+1998-03-22,clubs,italy,Napoli,Lecce,H,616c5c6f73b211dd
+1998-03-22,clubs,italy,Brescia Calcio,Udinese,A,98b8dd97b3243184
+1998-03-22,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+1998-03-22,clubs,italy,As Bari,Sampdoria,H,f13d9b6fa3b70646
+1998-03-22,clubs,italy,Acf Fiorentina,Bologna,H,3fd67f300580973e
+1998-03-21,clubs,spain,Ud Salamanca,Atlético Madrid,H,7bc0317432bf1811
+1998-03-21,clubs,spain,Atlético Madrid,Ud Salamanca,A,1ef82b6cf3def52f
+1998-03-21,clubs,germany,Wolfsburg,Werder Bremen,A,193e6f3a65c9e26d
+1998-03-21,clubs,germany,Werder Bremen,Wolfsburg,H,82a910ea542872b8
+1998-03-21,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,H,2e26dc66c06de224
+1998-03-21,clubs,germany,Karlsruher SC,Hamburger SV,H,29cc8ab90bcf2309
+1998-03-21,clubs,germany,Hansa Rostock,MSV Duisburg,H,edef767088fcf0a1
+1998-03-21,clubs,germany,Hamburger SV,Karlsruher SC,A,0dad850772c36082
+1998-03-21,clubs,germany,Borussia M'gladbach,TSV 1860 Muenchen,A,ece04803587fb1db
+1998-03-18,clubs,england,Crystal Palace,Newcastle United,A,a199ecbe76e72e92
+1998-03-18,clubs,UEFA CL,Monaco,Manchester United,A,24bcdf7b1e67a5a9
+1998-03-18,clubs,UEFA CL,Dynamo Kyiv,Juventus FC,H,6998da47fb409b76
+1998-03-17,clubs,UEFA EL,Spartak Moskva,Ajax,H,302b836939dee09c
+1998-03-17,clubs,UEFA EL,Auxerre,Lazio,H,d7af7b19f7f8def1
+1998-03-17,clubs,UEFA EL,Atlético Madrid,Aston Villa,A,1ef82b6cf3def52f
+1998-03-15,clubs,turkey,Trabzonspor,Samsunspor,H,1c1547d5b6f6009d
+1998-03-15,clubs,turkey,Samsunspor,Trabzonspor,A,ae9156800b369f56
+1998-03-15,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+1998-03-15,clubs,turkey,Kocaelispor,Canakkale Dardanelspor,H,23e6e8e445631142
+1998-03-15,clubs,turkey,Kayserispor,Etimesgut Sekerspor,H,bfd9e59bc01380b6
+1998-03-15,clubs,turkey,Karabuekspor,Antalyaspor,A,e8b3c5f69b44df9b
+1998-03-15,clubs,turkey,Genclerbirligi,Galatasaray,A,015743e659748b35
+1998-03-15,clubs,turkey,Gaziantepspor,Altay Izmir,A,8c2efdad726cc7f7
+1998-03-15,clubs,turkey,Fenerbahçe,Mke Ankaraguecue,A,cdec96e18b6e5aa9
+1998-03-15,clubs,turkey,Etimesgut Sekerspor,Kayserispor,A,d634abf1374e89b4
+1998-03-15,clubs,turkey,Canakkale Dardanelspor,Kocaelispor,A,8add18dadc69ba46
+1998-03-15,clubs,turkey,Bursaspor,Belediye Vanspor,H,7b7562c06b8a1f4a
+1998-03-15,clubs,turkey,Belediye Vanspor,Bursaspor,A,5cbbb74f58e60278
+1998-03-15,clubs,turkey,Antalyaspor,Karabuekspor,H,0f331d8ff8f7030c
+1998-03-15,clubs,turkey,Altay Izmir,Gaziantepspor,H,3512008f1ede8764
+1998-03-15,clubs,spain,Ud Salamanca,Real Betis,A,7bc0317432bf1811
+1998-03-15,clubs,spain,Sporting Gijon,Real Oviedo,A,23692ccd7bf0969e
+1998-03-15,clubs,spain,Real Zaragoza,Valencia,H,3aaf22a01a31d948
+1998-03-15,clubs,spain,Real Valladolid,FC Barcelona,H,483cca08a44a67f8
+1998-03-15,clubs,spain,Real Oviedo,Sporting Gijon,H,32ddc885bee8f483
+1998-03-15,clubs,spain,Real Betis,Ud Salamanca,H,e806e84eefcce3ca
+1998-03-15,clubs,spain,Merida Ad,Deportivo La Coruna,H,ca8cf46c7808dddc
+1998-03-15,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1998-03-15,clubs,spain,Deportivo La Coruna,Merida Ad,A,998b67da988e154f
+1998-03-15,clubs,spain,Celta de Vigo,CD Tenerife,H,12b31b4dfb4f7b0d
+1998-03-15,clubs,spain,CD Tenerife,Celta de Vigo,A,423cf5cf7c13e08f
+1998-03-15,clubs,italy,Piacenza Calcio,Udinese,H,e5205ba2a0882c73
+1998-03-15,clubs,italy,Brescia Calcio,Milan,H,98b8dd97b3243184
+1998-03-15,clubs,italy,As Bari,Roma,A,f13d9b6fa3b70646
+1998-03-15,clubs,italy,Acf Fiorentina,Lecce,A,3fd67f300580973e
+1998-03-15,clubs,germany,Hansa Rostock,1 FC Koeln,A,edef767088fcf0a1
+1998-03-15,clubs,germany,1 FC Koeln,Hansa Rostock,H,636145dd661f95ad
+1998-03-15,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+1998-03-15,clubs,france,Lens,PSG,H,b6cd71cad93bcccc
+1998-03-15,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1998-03-14,clubs,spain,Sd Compostela,Atlético Madrid,H,90b57e093300a889
+1998-03-14,clubs,spain,Racing Santander,Real Madrid,A,9f3dd6df9820a704
+1998-03-14,clubs,spain,Atlético Madrid,Sd Compostela,A,1ef82b6cf3def52f
+1998-03-14,clubs,italy,Vicenza Calcio,Bologna,A,15f7285db335a757
+1998-03-14,clubs,italy,Napoli,Juventus FC,A,616c5c6f73b211dd
+1998-03-14,clubs,italy,Bologna,Vicenza Calcio,H,6f8799f9a814f326
+1998-03-14,clubs,germany,Wolfsburg,Karlsruher SC,H,193e6f3a65c9e26d
+1998-03-14,clubs,germany,Werder Bremen,Borussia M'gladbach,A,82a910ea542872b8
+1998-03-14,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,A,2e26dc66c06de224
+1998-03-14,clubs,germany,Karlsruher SC,Wolfsburg,A,29cc8ab90bcf2309
+1998-03-14,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+1998-03-14,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+1998-03-14,clubs,germany,Arminia Bielefeld,Borussia Dortmund,A,0c8b655f25d1fccc
+1998-03-14,clubs,england,Tottenham Hotspur,Liverpool,H,25a0d26910338323
+1998-03-14,clubs,england,Sheffield Wednesday,Bolton Wanderers,A,5052776f2d98140c
+1998-03-14,clubs,england,Crystal Palace,Aston Villa,A,a199ecbe76e72e92
+1998-03-14,clubs,england,Bolton Wanderers,Sheffield Wednesday,H,cb1c90722e604be3
+1998-03-14,clubs,england,Blackburn Rovers,Everton,A,177b934add30b0cc
+1998-03-14,clubs,england,Barnsley FC,Southampton,H,e1dc495f55637358
+1998-03-14,clubs,england,Afc Wimbledon,Leicester City,H,d863e9b57450bd14
+1998-03-13,clubs,france,Strasbourg,Rennes,H,989ee598a807eef9
+1998-03-13,clubs,france,Rennes,Strasbourg,A,3f73762ddb9ab63e
+1998-03-13,clubs,france,Montpellier,FC Metz,H,443d7ac653a37171
+1998-03-13,clubs,france,Monaco,Auxerre,A,24bcdf7b1e67a5a9
+1998-03-13,clubs,france,Le Havre,As Cannes,H,dcaf867bea8510e3
+1998-03-13,clubs,france,Lb Chateauroux,EA Guingamp,A,ae9c47a9ab20473a
+1998-03-13,clubs,france,Girondins Bordeaux,Nantes,A,a890d5fcea13fd8f
+1998-03-13,clubs,france,FC Metz,Montpellier,A,31dceea6663d8e3c
+1998-03-13,clubs,france,EA Guingamp,Lb Chateauroux,H,0596b760ff526dda
+1998-03-13,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+1998-03-13,clubs,france,As Cannes,Le Havre,A,1a40e533b2b0ab4d
+1998-03-11,clubs,england,Crystal Palace,Chelsea,A,a199ecbe76e72e92
+1998-03-11,clubs,england,Blackburn Rovers,Leeds United,A,177b934add30b0cc
+1998-03-11,clubs,england,Barnsley FC,Aston Villa,A,e1dc495f55637358
+1998-03-11,clubs,england,Afc Wimbledon,Arsenal FC,H,d863e9b57450bd14
+1998-03-09,clubs,spain,Merida Ad,Valencia,A,ca8cf46c7808dddc
+1998-03-08,clubs,turkey,Trabzonspor,Gaziantepspor,A,1c1547d5b6f6009d
+1998-03-08,clubs,turkey,Samsunspor,Canakkale Dardanelspor,A,ae9156800b369f56
+1998-03-08,clubs,turkey,Mke Ankaraguecue,Belediye Vanspor,A,507b1759dca82a20
+1998-03-08,clubs,turkey,Kocaelispor,Bursaspor,H,23e6e8e445631142
+1998-03-08,clubs,turkey,Kayserispor,Beşiktaş,A,bfd9e59bc01380b6
+1998-03-08,clubs,turkey,Karabuekspor,Fenerbahçe,A,e8b3c5f69b44df9b
+1998-03-08,clubs,turkey,Genclerbirligi,Altay Izmir,H,015743e659748b35
+1998-03-08,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+1998-03-08,clubs,turkey,Fenerbahçe,Karabuekspor,H,cdec96e18b6e5aa9
+1998-03-08,clubs,turkey,Etimesgut Sekerspor,Galatasaray,H,d634abf1374e89b4
+1998-03-08,clubs,turkey,Canakkale Dardanelspor,Samsunspor,H,8add18dadc69ba46
+1998-03-08,clubs,turkey,Bursaspor,Kocaelispor,A,7b7562c06b8a1f4a
+1998-03-08,clubs,turkey,Belediye Vanspor,Mke Ankaraguecue,H,5cbbb74f58e60278
+1998-03-08,clubs,turkey,Antalyaspor,Istanbulspor,H,0f331d8ff8f7030c
+1998-03-08,clubs,turkey,Altay Izmir,Genclerbirligi,A,3512008f1ede8764
+1998-03-08,clubs,spain,Ud Salamanca,Espanyol,H,7bc0317432bf1811
+1998-03-08,clubs,spain,Sporting Gijon,Celta de Vigo,H,23692ccd7bf0969e
+1998-03-08,clubs,spain,Sd Compostela,Racing Santander,A,90b57e093300a889
+1998-03-08,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+1998-03-08,clubs,spain,Real Valladolid,Mallorca,A,483cca08a44a67f8
+1998-03-08,clubs,spain,Real Oviedo,Deportivo La Coruna,A,32ddc885bee8f483
+1998-03-08,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+1998-03-08,clubs,spain,Racing Santander,Sd Compostela,H,9f3dd6df9820a704
+1998-03-08,clubs,spain,Espanyol,Ud Salamanca,A,a5f4b83ebe727ff6
+1998-03-08,clubs,spain,Deportivo La Coruna,Real Oviedo,H,998b67da988e154f
+1998-03-08,clubs,spain,Celta de Vigo,Sporting Gijon,A,12b31b4dfb4f7b0d
+1998-03-08,clubs,spain,CD Tenerife,Athletic Club,H,423cf5cf7c13e08f
+1998-03-08,clubs,spain,Atlético Madrid,Real Betis,H,1ef82b6cf3def52f
+1998-03-08,clubs,italy,Vicenza Calcio,Atalanta,H,15f7285db335a757
+1998-03-08,clubs,italy,Piacenza Calcio,Acf Fiorentina,A,e5205ba2a0882c73
+1998-03-08,clubs,italy,Napoli,Bologna,H,616c5c6f73b211dd
+1998-03-08,clubs,italy,Brescia Calcio,Lecce,H,98b8dd97b3243184
+1998-03-08,clubs,italy,Bologna,Napoli,A,6f8799f9a814f326
+1998-03-08,clubs,italy,As Bari,Empoli,H,f13d9b6fa3b70646
+1998-03-08,clubs,italy,Acf Fiorentina,Piacenza Calcio,H,3fd67f300580973e
+1998-03-08,clubs,germany,Wolfsburg,Stuttgart,A,193e6f3a65c9e26d
+1998-03-07,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,H,2e26dc66c06de224
+1998-03-07,clubs,germany,Karlsruher SC,Borussia M'gladbach,H,29cc8ab90bcf2309
+1998-03-07,clubs,germany,Hansa Rostock,Bayer Leverkusen,H,edef767088fcf0a1
+1998-03-07,clubs,germany,Borussia M'gladbach,Karlsruher SC,A,ece04803587fb1db
+1998-03-07,clubs,germany,Arminia Bielefeld,MSV Duisburg,H,0c8b655f25d1fccc
+1998-03-07,clubs,germany,1 FC Koeln,Hertha BSC Berlin,H,636145dd661f95ad
+1998-03-07,clubs,france,Strasbourg,As Cannes,A,989ee598a807eef9
+1998-03-07,clubs,france,Rennes,Le Havre,H,3f73762ddb9ab63e
+1998-03-07,clubs,france,Olympique Marseille,FC Metz,A,45f969945a0ae252
+1998-03-07,clubs,france,Montpellier,Lb Chateauroux,A,443d7ac653a37171
+1998-03-07,clubs,france,Monaco,Lens,H,24bcdf7b1e67a5a9
+1998-03-07,clubs,france,Lens,Monaco,A,b6cd71cad93bcccc
+1998-03-07,clubs,france,Le Havre,Rennes,A,dcaf867bea8510e3
+1998-03-07,clubs,france,Lb Chateauroux,Montpellier,H,ae9c47a9ab20473a
+1998-03-07,clubs,france,Girondins Bordeaux,EA Guingamp,H,a890d5fcea13fd8f
+1998-03-07,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+1998-03-07,clubs,france,EA Guingamp,Girondins Bordeaux,A,0596b760ff526dda
+1998-03-07,clubs,france,Auxerre,SC Bastia,A,d7af7b19f7f8def1
+1998-03-07,clubs,france,As Cannes,Strasbourg,H,1a40e533b2b0ab4d
+1998-03-07,clubs,england,Sheffield Wednesday,Manchester United,H,5052776f2d98140c
+1998-03-07,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+1998-03-06,clubs,germany,Werder Bremen,1 FC Kaiserslautern,H,82a910ea542872b8
+1998-03-06,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+1998-03-04,clubs,england,Tottenham Hotspur,Leeds United,A,25a0d26910338323
+1998-03-04,clubs,UEFA CL,Monaco,Manchester United,H,24bcdf7b1e67a5a9
+1998-03-04,clubs,UEFA CL,Dynamo Kyiv,Juventus FC,A,6998da47fb409b76
+1998-03-03,clubs,UEFA EL,Spartak Moskva,Ajax,A,302b836939dee09c
+1998-03-03,clubs,UEFA EL,Auxerre,Lazio,A,d7af7b19f7f8def1
+1998-03-03,clubs,UEFA EL,Atlético Madrid,Aston Villa,H,1ef82b6cf3def52f
+1998-03-02,clubs,spain,Racing Santander,FC Barcelona,H,9f3dd6df9820a704
+1998-03-01,clubs,turkey,Trabzonspor,Genclerbirligi,H,1c1547d5b6f6009d
+1998-03-01,clubs,turkey,Samsunspor,Gaziantepspor,H,ae9156800b369f56
+1998-03-01,clubs,turkey,Mke Ankaraguecue,Kocaelispor,H,507b1759dca82a20
+1998-03-01,clubs,turkey,Kocaelispor,Mke Ankaraguecue,A,23e6e8e445631142
+1998-03-01,clubs,turkey,Kayserispor,Antalyaspor,A,bfd9e59bc01380b6
+1998-03-01,clubs,turkey,Karabuekspor,Belediye Vanspor,H,e8b3c5f69b44df9b
+1998-03-01,clubs,turkey,Genclerbirligi,Trabzonspor,A,015743e659748b35
+1998-03-01,clubs,turkey,Gaziantepspor,Samsunspor,A,8c2efdad726cc7f7
+1998-03-01,clubs,turkey,Fenerbahçe,Istanbulspor,A,cdec96e18b6e5aa9
+1998-03-01,clubs,turkey,Etimesgut Sekerspor,Altay Izmir,A,d634abf1374e89b4
+1998-03-01,clubs,turkey,Canakkale Dardanelspor,Bursaspor,A,8add18dadc69ba46
+1998-03-01,clubs,turkey,Bursaspor,Canakkale Dardanelspor,H,7b7562c06b8a1f4a
+1998-03-01,clubs,turkey,Belediye Vanspor,Karabuekspor,A,5cbbb74f58e60278
+1998-03-01,clubs,turkey,Antalyaspor,Kayserispor,H,0f331d8ff8f7030c
+1998-03-01,clubs,turkey,Altay Izmir,Etimesgut Sekerspor,H,3512008f1ede8764
+1998-03-01,clubs,spain,Ud Salamanca,Real Zaragoza,A,7bc0317432bf1811
+1998-03-01,clubs,spain,Sporting Gijon,Athletic Club,A,23692ccd7bf0969e
+1998-03-01,clubs,spain,Real Zaragoza,Ud Salamanca,H,3aaf22a01a31d948
+1998-03-01,clubs,spain,Real Valladolid,CD Tenerife,H,483cca08a44a67f8
+1998-03-01,clubs,spain,Real Oviedo,Valencia,H,32ddc885bee8f483
+1998-03-01,clubs,spain,Merida Ad,Real Sociedad,H,ca8cf46c7808dddc
+1998-03-01,clubs,spain,Deportivo La Coruna,Celta de Vigo,A,998b67da988e154f
+1998-03-01,clubs,spain,Celta de Vigo,Deportivo La Coruna,H,12b31b4dfb4f7b0d
+1998-03-01,clubs,spain,CD Tenerife,Real Valladolid,A,423cf5cf7c13e08f
+1998-03-01,clubs,italy,Vicenza Calcio,Brescia Calcio,H,15f7285db335a757
+1998-03-01,clubs,italy,Piacenza Calcio,Sampdoria,H,e5205ba2a0882c73
+1998-03-01,clubs,italy,Brescia Calcio,Vicenza Calcio,A,98b8dd97b3243184
+1998-03-01,clubs,italy,Bologna,Parma,H,6f8799f9a814f326
+1998-03-01,clubs,italy,Acf Fiorentina,Roma,A,3fd67f300580973e
+1998-03-01,clubs,germany,Hansa Rostock,Hertha BSC Berlin,A,edef767088fcf0a1
+1998-03-01,clubs,england,Tottenham Hotspur,Bolton Wanderers,H,25a0d26910338323
+1998-03-01,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+1998-02-28,clubs,spain,Sd Compostela,Real Betis,H,90b57e093300a889
+1998-02-28,clubs,spain,Real Betis,Sd Compostela,A,e806e84eefcce3ca
+1998-02-28,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+1998-02-28,clubs,spain,Atlético Madrid,Espanyol,A,1ef82b6cf3def52f
+1998-02-28,clubs,italy,Napoli,Inter,A,616c5c6f73b211dd
+1998-02-28,clubs,italy,As Bari,Juventus FC,A,f13d9b6fa3b70646
+1998-02-28,clubs,germany,Wolfsburg,Bochum,H,193e6f3a65c9e26d
+1998-02-28,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,A,2e26dc66c06de224
+1998-02-28,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+1998-02-28,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+1998-02-28,clubs,germany,Arminia Bielefeld,Bayer Leverkusen,A,0c8b655f25d1fccc
+1998-02-28,clubs,germany,1 FC Koeln,Bayern München,A,636145dd661f95ad
+1998-02-28,clubs,england,Sheffield Wednesday,Derby County,A,5052776f2d98140c
+1998-02-28,clubs,england,Derby County,Sheffield Wednesday,H,7d9bae45012f92c8
+1998-02-28,clubs,england,Crystal Palace,Coventry City,H,a199ecbe76e72e92
+1998-02-28,clubs,england,Blackburn Rovers,Leicester City,H,177b934add30b0cc
+1998-02-28,clubs,england,Barnsley FC,Afc Wimbledon,H,e1dc495f55637358
+1998-02-28,clubs,england,Afc Wimbledon,Barnsley FC,A,d863e9b57450bd14
+1998-02-27,clubs,germany,Werder Bremen,Borussia Dortmund,A,82a910ea542872b8
+1998-02-27,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,A,29cc8ab90bcf2309
+1998-02-25,clubs,spain,Real Valladolid,Real Betis,A,483cca08a44a67f8
+1998-02-25,clubs,spain,Real Betis,Real Valladolid,H,e806e84eefcce3ca
+1998-02-23,clubs,spain,Real Zaragoza,Atlético Madrid,A,3aaf22a01a31d948
+1998-02-23,clubs,spain,Atlético Madrid,Real Zaragoza,H,1ef82b6cf3def52f
+1998-02-22,clubs,turkey,Trabzonspor,Etimesgut Sekerspor,A,1c1547d5b6f6009d
+1998-02-22,clubs,turkey,Samsunspor,Genclerbirligi,A,ae9156800b369f56
+1998-02-22,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+1998-02-22,clubs,turkey,Kocaelispor,Karabuekspor,H,23e6e8e445631142
+1998-02-22,clubs,turkey,Kayserispor,Fenerbahçe,A,bfd9e59bc01380b6
+1998-02-22,clubs,turkey,Karabuekspor,Kocaelispor,A,e8b3c5f69b44df9b
+1998-02-22,clubs,turkey,Genclerbirligi,Samsunspor,H,015743e659748b35
+1998-02-22,clubs,turkey,Gaziantepspor,Canakkale Dardanelspor,A,8c2efdad726cc7f7
+1998-02-22,clubs,turkey,Fenerbahçe,Kayserispor,H,cdec96e18b6e5aa9
+1998-02-22,clubs,turkey,Etimesgut Sekerspor,Trabzonspor,H,d634abf1374e89b4
+1998-02-22,clubs,turkey,Canakkale Dardanelspor,Gaziantepspor,H,8add18dadc69ba46
+1998-02-22,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+1998-02-22,clubs,turkey,Belediye Vanspor,Istanbulspor,H,5cbbb74f58e60278
+1998-02-22,clubs,turkey,Antalyaspor,Galatasaray,H,0f331d8ff8f7030c
+1998-02-22,clubs,turkey,Altay Izmir,Beşiktaş,A,3512008f1ede8764
+1998-02-22,clubs,spain,Ud Salamanca,Merida Ad,H,7bc0317432bf1811
+1998-02-22,clubs,spain,Sd Compostela,FC Barcelona,A,90b57e093300a889
+1998-02-22,clubs,spain,Real Oviedo,Real Sociedad,A,32ddc885bee8f483
+1998-02-22,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+1998-02-22,clubs,spain,Racing Santander,Mallorca,A,9f3dd6df9820a704
+1998-02-22,clubs,spain,Merida Ad,Ud Salamanca,A,ca8cf46c7808dddc
+1998-02-22,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+1998-02-22,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+1998-02-22,clubs,spain,Celta de Vigo,Valencia,A,12b31b4dfb4f7b0d
+1998-02-22,clubs,italy,Vicenza Calcio,Parma,A,15f7285db335a757
+1998-02-22,clubs,italy,Piacenza Calcio,Bologna,A,e5205ba2a0882c73
+1998-02-22,clubs,italy,Napoli,Roma,H,616c5c6f73b211dd
+1998-02-22,clubs,italy,Brescia Calcio,Atalanta,H,98b8dd97b3243184
+1998-02-22,clubs,italy,Bologna,Piacenza Calcio,H,6f8799f9a814f326
+1998-02-22,clubs,italy,As Bari,Lecce,H,f13d9b6fa3b70646
+1998-02-22,clubs,italy,Acf Fiorentina,Juventus FC,H,3fd67f300580973e
+1998-02-21,clubs,spain,Sporting Gijon,Real Valladolid,H,23692ccd7bf0969e
+1998-02-21,clubs,spain,Real Valladolid,Sporting Gijon,A,483cca08a44a67f8
+1998-02-21,clubs,spain,CD Tenerife,Real Madrid,H,423cf5cf7c13e08f
+1998-02-21,clubs,france,Rennes,Olympique Marseille,A,3f73762ddb9ab63e
+1998-02-21,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+1998-02-21,clubs,france,Montpellier,Olympique Lyon,H,443d7ac653a37171
+1998-02-21,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+1998-02-21,clubs,france,Le Havre,FC Metz,H,dcaf867bea8510e3
+1998-02-21,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+1998-02-21,clubs,france,FC Metz,Le Havre,A,31dceea6663d8e3c
+1998-02-21,clubs,france,EA Guingamp,PSG,H,0596b760ff526dda
+1998-02-21,clubs,france,Auxerre,As Cannes,H,d7af7b19f7f8def1
+1998-02-21,clubs,france,As Cannes,Auxerre,A,1a40e533b2b0ab4d
+1998-02-21,clubs,england,Tottenham Hotspur,Sheffield Wednesday,A,25a0d26910338323
+1998-02-21,clubs,england,Sheffield Wednesday,Tottenham Hotspur,H,5052776f2d98140c
+1998-02-21,clubs,england,Derby County,Manchester United,A,7d9bae45012f92c8
+1998-02-21,clubs,england,Crystal Palace,Arsenal FC,A,a199ecbe76e72e92
+1998-02-21,clubs,england,Bolton Wanderers,West Ham United,H,cb1c90722e604be3
+1998-02-21,clubs,england,Blackburn Rovers,Southampton,A,177b934add30b0cc
+1998-02-21,clubs,england,Barnsley FC,Coventry City,A,e1dc495f55637358
+1998-02-21,clubs,england,Aston Villa,Afc Wimbledon,A,442f0a0a1ac2f06a
+1998-02-21,clubs,england,Afc Wimbledon,Aston Villa,H,d863e9b57450bd14
+1998-02-20,clubs,france,Strasbourg,Lb Chateauroux,H,989ee598a807eef9
+1998-02-20,clubs,france,Monaco,SC Bastia,A,24bcdf7b1e67a5a9
+1998-02-20,clubs,france,Lb Chateauroux,Strasbourg,A,ae9c47a9ab20473a
+1998-02-18,clubs,england,Aston Villa,Manchester United,H,442f0a0a1ac2f06a
+1998-02-15,clubs,turkey,Trabzonspor,Beşiktaş,H,1c1547d5b6f6009d
+1998-02-15,clubs,turkey,Samsunspor,Etimesgut Sekerspor,H,ae9156800b369f56
+1998-02-15,clubs,turkey,Mke Ankaraguecue,Canakkale Dardanelspor,H,507b1759dca82a20
+1998-02-15,clubs,turkey,Kocaelispor,Istanbulspor,A,23e6e8e445631142
+1998-02-15,clubs,turkey,Kayserispor,Belediye Vanspor,A,bfd9e59bc01380b6
+1998-02-15,clubs,turkey,Karabuekspor,Bursaspor,H,e8b3c5f69b44df9b
+1998-02-15,clubs,turkey,Genclerbirligi,Gaziantepspor,A,015743e659748b35
+1998-02-15,clubs,turkey,Gaziantepspor,Genclerbirligi,H,8c2efdad726cc7f7
+1998-02-15,clubs,turkey,Fenerbahçe,Galatasaray,A,cdec96e18b6e5aa9
+1998-02-15,clubs,turkey,Etimesgut Sekerspor,Samsunspor,A,d634abf1374e89b4
+1998-02-15,clubs,turkey,Canakkale Dardanelspor,Mke Ankaraguecue,A,8add18dadc69ba46
+1998-02-15,clubs,turkey,Bursaspor,Karabuekspor,A,7b7562c06b8a1f4a
+1998-02-15,clubs,turkey,Belediye Vanspor,Kayserispor,H,5cbbb74f58e60278
+1998-02-15,clubs,turkey,Antalyaspor,Altay Izmir,H,0f331d8ff8f7030c
+1998-02-15,clubs,turkey,Altay Izmir,Antalyaspor,A,3512008f1ede8764
+1998-02-15,clubs,spain,Ud Salamanca,Real Oviedo,A,7bc0317432bf1811
+1998-02-15,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+1998-02-15,clubs,spain,Sd Compostela,Espanyol,H,90b57e093300a889
+1998-02-15,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+1998-02-15,clubs,spain,Real Oviedo,Ud Salamanca,H,32ddc885bee8f483
+1998-02-15,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+1998-02-15,clubs,spain,Racing Santander,CD Tenerife,H,9f3dd6df9820a704
+1998-02-15,clubs,spain,Merida Ad,Atlético Madrid,H,ca8cf46c7808dddc
+1998-02-15,clubs,spain,Espanyol,Sd Compostela,A,a5f4b83ebe727ff6
+1998-02-15,clubs,spain,Celta de Vigo,Real Sociedad,H,12b31b4dfb4f7b0d
+1998-02-15,clubs,spain,CD Tenerife,Racing Santander,A,423cf5cf7c13e08f
+1998-02-15,clubs,spain,Atlético Madrid,Merida Ad,A,1ef82b6cf3def52f
+1998-02-15,clubs,italy,Vicenza Calcio,Milan,H,15f7285db335a757
+1998-02-15,clubs,italy,Piacenza Calcio,Brescia Calcio,H,e5205ba2a0882c73
+1998-02-15,clubs,italy,Napoli,Atalanta,A,616c5c6f73b211dd
+1998-02-15,clubs,italy,Lecce,Inter,A,a89b8409c1616393
+1998-02-15,clubs,italy,Brescia Calcio,Piacenza Calcio,A,98b8dd97b3243184
+1998-02-15,clubs,italy,Bologna,Roma,A,6f8799f9a814f326
+1998-02-15,clubs,italy,As Bari,Lazio,H,f13d9b6fa3b70646
+1998-02-15,clubs,italy,Acf Fiorentina,Empoli,A,3fd67f300580973e
+1998-02-14,clubs,spain,Real Valladolid,Deportivo La Coruna,H,483cca08a44a67f8
+1998-02-14,clubs,spain,Deportivo La Coruna,Real Valladolid,A,998b67da988e154f
+1998-02-14,clubs,germany,Wolfsburg,FC Schalke 04,A,193e6f3a65c9e26d
+1998-02-14,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,H,2e26dc66c06de224
+1998-02-14,clubs,germany,Hansa Rostock,Arminia Bielefeld,H,edef767088fcf0a1
+1998-02-14,clubs,germany,Borussia M'gladbach,Bochum,A,ece04803587fb1db
+1998-02-14,clubs,germany,Arminia Bielefeld,Hansa Rostock,A,0c8b655f25d1fccc
+1998-02-14,clubs,england,Tottenham Hotspur,Leicester City,H,25a0d26910338323
+1998-02-14,clubs,england,Sheffield Wednesday,Liverpool,H,5052776f2d98140c
+1998-02-14,clubs,england,Derby County,Everton,A,7d9bae45012f92c8
+1998-02-13,clubs,germany,Werder Bremen,MSV Duisburg,H,82a910ea542872b8
+1998-02-13,clubs,germany,Karlsruher SC,Borussia Dortmund,H,29cc8ab90bcf2309
+1998-02-13,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+1998-02-13,clubs,germany,1 FC Koeln,Hamburger SV,H,636145dd661f95ad
+1998-02-13,clubs,france,Strasbourg,FC Metz,A,989ee598a807eef9
+1998-02-13,clubs,france,Olympique Marseille,Toulouse,A,45f969945a0ae252
+1998-02-13,clubs,france,Montpellier,Girondins Bordeaux,A,443d7ac653a37171
+1998-02-13,clubs,france,Monaco,Le Havre,H,24bcdf7b1e67a5a9
+1998-02-13,clubs,france,Le Havre,Monaco,A,dcaf867bea8510e3
+1998-02-13,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+1998-02-13,clubs,france,FC Metz,Strasbourg,H,31dceea6663d8e3c
+1998-02-13,clubs,france,EA Guingamp,Olympique Lyon,A,0596b760ff526dda
+1998-02-13,clubs,france,As Cannes,SC Bastia,H,1a40e533b2b0ab4d
+1998-02-12,clubs,france,Rennes,Auxerre,H,3f73762ddb9ab63e
+1998-02-12,clubs,france,Lens,Lb Chateauroux,A,b6cd71cad93bcccc
+1998-02-12,clubs,france,Lb Chateauroux,Lens,H,ae9c47a9ab20473a
+1998-02-12,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+1998-02-11,clubs,italy,Vicenza Calcio,Napoli,A,15f7285db335a757
+1998-02-11,clubs,italy,Piacenza Calcio,Parma,A,e5205ba2a0882c73
+1998-02-11,clubs,italy,Napoli,Vicenza Calcio,H,616c5c6f73b211dd
+1998-02-11,clubs,italy,Lecce,Roma,H,a89b8409c1616393
+1998-02-11,clubs,italy,Brescia Calcio,Juventus FC,H,98b8dd97b3243184
+1998-02-11,clubs,italy,Bologna,As Bari,H,6f8799f9a814f326
+1998-02-11,clubs,italy,As Bari,Bologna,A,f13d9b6fa3b70646
+1998-02-11,clubs,italy,Acf Fiorentina,Inter,H,3fd67f300580973e
+1998-02-09,clubs,spain,Real Oviedo,Atlético Madrid,A,32ddc885bee8f483
+1998-02-09,clubs,spain,Atlético Madrid,Real Oviedo,H,1ef82b6cf3def52f
+1998-02-09,clubs,england,Crystal Palace,Afc Wimbledon,H,a199ecbe76e72e92
+1998-02-09,clubs,england,Afc Wimbledon,Crystal Palace,A,d863e9b57450bd14
+1998-02-08,clubs,turkey,Trabzonspor,Antalyaspor,A,1c1547d5b6f6009d
+1998-02-08,clubs,turkey,Samsunspor,Beşiktaş,A,ae9156800b369f56
+1998-02-08,clubs,turkey,Mke Ankaraguecue,Karabuekspor,H,507b1759dca82a20
+1998-02-08,clubs,turkey,Kocaelispor,Kayserispor,H,23e6e8e445631142
+1998-02-08,clubs,turkey,Kayserispor,Kocaelispor,A,bfd9e59bc01380b6
+1998-02-08,clubs,turkey,Karabuekspor,Mke Ankaraguecue,A,e8b3c5f69b44df9b
+1998-02-08,clubs,turkey,Genclerbirligi,Canakkale Dardanelspor,A,015743e659748b35
+1998-02-08,clubs,turkey,Gaziantepspor,Etimesgut Sekerspor,A,8c2efdad726cc7f7
+1998-02-08,clubs,turkey,Fenerbahçe,Altay Izmir,H,cdec96e18b6e5aa9
+1998-02-08,clubs,turkey,Etimesgut Sekerspor,Gaziantepspor,H,d634abf1374e89b4
+1998-02-08,clubs,turkey,Canakkale Dardanelspor,Genclerbirligi,H,8add18dadc69ba46
+1998-02-08,clubs,turkey,Bursaspor,Istanbulspor,H,7b7562c06b8a1f4a
+1998-02-08,clubs,turkey,Belediye Vanspor,Galatasaray,H,5cbbb74f58e60278
+1998-02-08,clubs,turkey,Antalyaspor,Trabzonspor,H,0f331d8ff8f7030c
+1998-02-08,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1998-02-08,clubs,spain,Ud Salamanca,Celta de Vigo,H,7bc0317432bf1811
+1998-02-08,clubs,spain,Sporting Gijon,Racing Santander,H,23692ccd7bf0969e
+1998-02-08,clubs,spain,Sd Compostela,Mallorca,A,90b57e093300a889
+1998-02-08,clubs,spain,Real Zaragoza,Espanyol,A,3aaf22a01a31d948
+1998-02-08,clubs,spain,Real Valladolid,Valencia,A,483cca08a44a67f8
+1998-02-08,clubs,spain,Real Betis,Merida Ad,H,e806e84eefcce3ca
+1998-02-08,clubs,spain,Racing Santander,Sporting Gijon,A,9f3dd6df9820a704
+1998-02-08,clubs,spain,Merida Ad,Real Betis,A,ca8cf46c7808dddc
+1998-02-08,clubs,spain,Espanyol,Real Zaragoza,H,a5f4b83ebe727ff6
+1998-02-08,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+1998-02-08,clubs,spain,Celta de Vigo,Ud Salamanca,A,12b31b4dfb4f7b0d
+1998-02-08,clubs,spain,CD Tenerife,FC Barcelona,H,423cf5cf7c13e08f
+1998-02-08,clubs,italy,Vicenza Calcio,Piacenza Calcio,A,15f7285db335a757
+1998-02-08,clubs,italy,Piacenza Calcio,Vicenza Calcio,H,e5205ba2a0882c73
+1998-02-08,clubs,italy,Napoli,Empoli,A,616c5c6f73b211dd
+1998-02-08,clubs,italy,Lecce,Udinese,A,a89b8409c1616393
+1998-02-08,clubs,italy,Brescia Calcio,Sampdoria,A,98b8dd97b3243184
+1998-02-08,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+1998-02-08,clubs,italy,As Bari,Acf Fiorentina,H,f13d9b6fa3b70646
+1998-02-08,clubs,italy,Acf Fiorentina,As Bari,A,3fd67f300580973e
+1998-02-08,clubs,germany,Wolfsburg,1 FC Koeln,H,193e6f3a65c9e26d
+1998-02-08,clubs,germany,1 FC Koeln,Wolfsburg,A,636145dd661f95ad
+1998-02-07,clubs,germany,Werder Bremen,Bayer Leverkusen,A,82a910ea542872b8
+1998-02-07,clubs,germany,TSV 1860 Muenchen,Arminia Bielefeld,A,2e26dc66c06de224
+1998-02-07,clubs,germany,Hansa Rostock,Bayern München,A,edef767088fcf0a1
+1998-02-07,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+1998-02-07,clubs,germany,Borussia M'gladbach,FC Schalke 04,H,ece04803587fb1db
+1998-02-07,clubs,germany,Arminia Bielefeld,TSV 1860 Muenchen,H,0c8b655f25d1fccc
+1998-02-07,clubs,england,Tottenham Hotspur,Blackburn Rovers,A,25a0d26910338323
+1998-02-07,clubs,england,Sheffield Wednesday,Coventry City,A,5052776f2d98140c
+1998-02-07,clubs,england,Derby County,Aston Villa,H,7d9bae45012f92c8
+1998-02-07,clubs,england,Bolton Wanderers,Manchester United,A,cb1c90722e604be3
+1998-02-07,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+1998-02-07,clubs,england,Barnsley FC,Everton,H,e1dc495f55637358
+1998-02-07,clubs,england,Aston Villa,Derby County,A,442f0a0a1ac2f06a
+1998-02-06,clubs,germany,Karlsruher SC,MSV Duisburg,A,29cc8ab90bcf2309
+1998-02-05,clubs,france,Le Havre,Lb Chateauroux,H,dcaf867bea8510e3
+1998-02-05,clubs,france,Lb Chateauroux,Le Havre,A,ae9c47a9ab20473a
+1998-02-05,clubs,france,As Cannes,Nantes,H,1a40e533b2b0ab4d
+1998-02-04,clubs,france,Olympique Marseille,Girondins Bordeaux,H,45f969945a0ae252
+1998-02-04,clubs,france,Montpellier,PSG,H,443d7ac653a37171
+1998-02-04,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+1998-02-04,clubs,france,Girondins Bordeaux,Olympique Marseille,A,a890d5fcea13fd8f
+1998-02-04,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+1998-02-04,clubs,france,EA Guingamp,Toulouse,H,0596b760ff526dda
+1998-02-04,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+1998-02-03,clubs,france,Strasbourg,Monaco,H,989ee598a807eef9
+1998-02-03,clubs,france,Rennes,SC Bastia,A,3f73762ddb9ab63e
+1998-02-03,clubs,france,Monaco,Strasbourg,A,24bcdf7b1e67a5a9
+1998-02-01,clubs,turkey,Trabzonspor,Fenerbahçe,H,1c1547d5b6f6009d
+1998-02-01,clubs,turkey,Samsunspor,Antalyaspor,A,ae9156800b369f56
+1998-02-01,clubs,turkey,Mke Ankaraguecue,Istanbulspor,A,507b1759dca82a20
+1998-02-01,clubs,turkey,Kocaelispor,Galatasaray,A,23e6e8e445631142
+1998-02-01,clubs,turkey,Kayserispor,Bursaspor,H,bfd9e59bc01380b6
+1998-02-01,clubs,turkey,Karabuekspor,Canakkale Dardanelspor,H,e8b3c5f69b44df9b
+1998-02-01,clubs,turkey,Genclerbirligi,Etimesgut Sekerspor,H,015743e659748b35
+1998-02-01,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1998-02-01,clubs,turkey,Fenerbahçe,Trabzonspor,A,cdec96e18b6e5aa9
+1998-02-01,clubs,turkey,Etimesgut Sekerspor,Genclerbirligi,A,d634abf1374e89b4
+1998-02-01,clubs,turkey,Canakkale Dardanelspor,Karabuekspor,A,8add18dadc69ba46
+1998-02-01,clubs,turkey,Bursaspor,Kayserispor,A,7b7562c06b8a1f4a
+1998-02-01,clubs,turkey,Belediye Vanspor,Altay Izmir,H,5cbbb74f58e60278
+1998-02-01,clubs,turkey,Antalyaspor,Samsunspor,H,0f331d8ff8f7030c
+1998-02-01,clubs,turkey,Altay Izmir,Belediye Vanspor,A,3512008f1ede8764
+1998-02-01,clubs,spain,Sporting Gijon,FC Barcelona,A,23692ccd7bf0969e
+1998-02-01,clubs,spain,Sd Compostela,Real Zaragoza,H,90b57e093300a889
+1998-02-01,clubs,spain,Real Zaragoza,Sd Compostela,A,3aaf22a01a31d948
+1998-02-01,clubs,spain,Real Valladolid,Real Sociedad,H,483cca08a44a67f8
+1998-02-01,clubs,spain,Racing Santander,Deportivo La Coruna,H,9f3dd6df9820a704
+1998-02-01,clubs,spain,Merida Ad,Espanyol,H,ca8cf46c7808dddc
+1998-02-01,clubs,spain,Espanyol,Merida Ad,A,a5f4b83ebe727ff6
+1998-02-01,clubs,spain,Deportivo La Coruna,Racing Santander,A,998b67da988e154f
+1998-02-01,clubs,spain,Celta de Vigo,Atlético Madrid,H,12b31b4dfb4f7b0d
+1998-02-01,clubs,spain,Atlético Madrid,Celta de Vigo,A,1ef82b6cf3def52f
+1998-02-01,clubs,italy,Vicenza Calcio,Sampdoria,H,15f7285db335a757
+1998-02-01,clubs,italy,Piacenza Calcio,Milan,A,e5205ba2a0882c73
+1998-02-01,clubs,italy,Napoli,Lazio,H,616c5c6f73b211dd
+1998-02-01,clubs,italy,Lecce,Juventus FC,H,a89b8409c1616393
+1998-02-01,clubs,italy,Brescia Calcio,Inter,H,98b8dd97b3243184
+1998-02-01,clubs,italy,Bologna,Atalanta,H,6f8799f9a814f326
+1998-02-01,clubs,italy,As Bari,Parma,A,f13d9b6fa3b70646
+1998-02-01,clubs,italy,Acf Fiorentina,Udinese,H,3fd67f300580973e
+1998-02-01,clubs,germany,Karlsruher SC,Bayer Leverkusen,H,29cc8ab90bcf2309
+1998-01-31,clubs,spain,Ud Salamanca,Athletic Club,A,7bc0317432bf1811
+1998-01-31,clubs,spain,Real Oviedo,Real Betis,H,32ddc885bee8f483
+1998-01-31,clubs,spain,Real Betis,Real Oviedo,A,e806e84eefcce3ca
+1998-01-31,clubs,spain,CD Tenerife,Mallorca,A,423cf5cf7c13e08f
+1998-01-31,clubs,germany,Wolfsburg,Hertha BSC Berlin,A,193e6f3a65c9e26d
+1998-01-31,clubs,germany,Werder Bremen,Arminia Bielefeld,H,82a910ea542872b8
+1998-01-31,clubs,germany,TSV 1860 Muenchen,Hansa Rostock,A,2e26dc66c06de224
+1998-01-31,clubs,germany,Hansa Rostock,TSV 1860 Muenchen,H,edef767088fcf0a1
+1998-01-31,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+1998-01-31,clubs,germany,Borussia M'gladbach,1 FC Koeln,A,ece04803587fb1db
+1998-01-31,clubs,germany,Arminia Bielefeld,Werder Bremen,A,0c8b655f25d1fccc
+1998-01-31,clubs,germany,1 FC Koeln,Borussia M'gladbach,H,636145dd661f95ad
+1998-01-31,clubs,england,Tottenham Hotspur,Derby County,A,25a0d26910338323
+1998-01-31,clubs,england,Sheffield Wednesday,Afc Wimbledon,H,5052776f2d98140c
+1998-01-31,clubs,england,Derby County,Tottenham Hotspur,H,7d9bae45012f92c8
+1998-01-31,clubs,england,Crystal Palace,Leeds United,H,a199ecbe76e72e92
+1998-01-31,clubs,england,Bolton Wanderers,Coventry City,H,cb1c90722e604be3
+1998-01-31,clubs,england,Blackburn Rovers,Liverpool,A,177b934add30b0cc
+1998-01-31,clubs,england,Barnsley FC,Chelsea,A,e1dc495f55637358
+1998-01-31,clubs,england,Afc Wimbledon,Sheffield Wednesday,A,d863e9b57450bd14
+1998-01-26,clubs,spain,Ud Salamanca,Real Valladolid,H,7bc0317432bf1811
+1998-01-26,clubs,spain,Real Valladolid,Ud Salamanca,A,483cca08a44a67f8
+1998-01-25,clubs,turkey,Trabzonspor,Belediye Vanspor,A,1c1547d5b6f6009d
+1998-01-25,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+1998-01-25,clubs,turkey,Mke Ankaraguecue,Kayserispor,H,507b1759dca82a20
+1998-01-25,clubs,turkey,Kocaelispor,Altay Izmir,H,23e6e8e445631142
+1998-01-25,clubs,turkey,Kayserispor,Mke Ankaraguecue,A,bfd9e59bc01380b6
+1998-01-25,clubs,turkey,Karabuekspor,Istanbulspor,H,e8b3c5f69b44df9b
+1998-01-25,clubs,turkey,Genclerbirligi,Beşiktaş,A,015743e659748b35
+1998-01-25,clubs,turkey,Gaziantepspor,Antalyaspor,A,8c2efdad726cc7f7
+1998-01-25,clubs,turkey,Fenerbahçe,Samsunspor,H,cdec96e18b6e5aa9
+1998-01-25,clubs,turkey,Etimesgut Sekerspor,Canakkale Dardanelspor,A,d634abf1374e89b4
+1998-01-25,clubs,turkey,Canakkale Dardanelspor,Etimesgut Sekerspor,H,8add18dadc69ba46
+1998-01-25,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+1998-01-25,clubs,turkey,Belediye Vanspor,Trabzonspor,H,5cbbb74f58e60278
+1998-01-25,clubs,turkey,Antalyaspor,Gaziantepspor,H,0f331d8ff8f7030c
+1998-01-25,clubs,turkey,Altay Izmir,Kocaelispor,A,3512008f1ede8764
+1998-01-25,clubs,spain,Sporting Gijon,Mallorca,H,23692ccd7bf0969e
+1998-01-25,clubs,spain,Sd Compostela,CD Tenerife,A,90b57e093300a889
+1998-01-25,clubs,spain,Real Zaragoza,Merida Ad,H,3aaf22a01a31d948
+1998-01-25,clubs,spain,Real Oviedo,Espanyol,A,32ddc885bee8f483
+1998-01-25,clubs,spain,Real Betis,Celta de Vigo,H,e806e84eefcce3ca
+1998-01-25,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+1998-01-25,clubs,spain,Merida Ad,Real Zaragoza,A,ca8cf46c7808dddc
+1998-01-25,clubs,spain,Espanyol,Real Oviedo,H,a5f4b83ebe727ff6
+1998-01-25,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+1998-01-25,clubs,spain,Celta de Vigo,Real Betis,A,12b31b4dfb4f7b0d
+1998-01-25,clubs,spain,CD Tenerife,Sd Compostela,H,423cf5cf7c13e08f
+1998-01-25,clubs,italy,Vicenza Calcio,Udinese,A,15f7285db335a757
+1998-01-25,clubs,italy,Piacenza Calcio,Lecce,H,e5205ba2a0882c73
+1998-01-25,clubs,italy,Napoli,As Bari,A,616c5c6f73b211dd
+1998-01-25,clubs,italy,Lecce,Piacenza Calcio,A,a89b8409c1616393
+1998-01-25,clubs,italy,Brescia Calcio,Parma,H,98b8dd97b3243184
+1998-01-25,clubs,italy,Bologna,Lazio,A,6f8799f9a814f326
+1998-01-25,clubs,italy,As Bari,Napoli,H,f13d9b6fa3b70646
+1998-01-25,clubs,italy,Acf Fiorentina,Milan,A,3fd67f300580973e
+1998-01-24,clubs,spain,Atlético Madrid,Athletic Club,H,1ef82b6cf3def52f
+1998-01-24,clubs,france,Strasbourg,Girondins Bordeaux,A,989ee598a807eef9
+1998-01-24,clubs,france,Rennes,As Cannes,H,3f73762ddb9ab63e
+1998-01-24,clubs,france,Olympique Marseille,Lb Chateauroux,A,45f969945a0ae252
+1998-01-24,clubs,france,Montpellier,Monaco,A,443d7ac653a37171
+1998-01-24,clubs,france,Monaco,Montpellier,H,24bcdf7b1e67a5a9
+1998-01-24,clubs,france,Lens,Toulouse,A,b6cd71cad93bcccc
+1998-01-24,clubs,france,Le Havre,PSG,A,dcaf867bea8510e3
+1998-01-24,clubs,france,Lb Chateauroux,Olympique Marseille,H,ae9c47a9ab20473a
+1998-01-24,clubs,france,Girondins Bordeaux,Strasbourg,H,a890d5fcea13fd8f
+1998-01-24,clubs,france,FC Metz,SC Bastia,H,31dceea6663d8e3c
+1998-01-24,clubs,france,EA Guingamp,Nantes,A,0596b760ff526dda
+1998-01-24,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+1998-01-24,clubs,france,As Cannes,Rennes,A,1a40e533b2b0ab4d
+1998-01-21,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+1998-01-21,clubs,france,Rennes,Lb Chateauroux,H,3f73762ddb9ab63e
+1998-01-21,clubs,france,Montpellier,Nantes,H,443d7ac653a37171
+1998-01-21,clubs,france,Lens,EA Guingamp,H,b6cd71cad93bcccc
+1998-01-21,clubs,france,Le Havre,Girondins Bordeaux,H,dcaf867bea8510e3
+1998-01-21,clubs,france,Lb Chateauroux,Rennes,A,ae9c47a9ab20473a
+1998-01-21,clubs,france,Girondins Bordeaux,Le Havre,A,a890d5fcea13fd8f
+1998-01-21,clubs,france,EA Guingamp,Lens,A,0596b760ff526dda
+1998-01-21,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+1998-01-20,clubs,france,Olympique Marseille,Monaco,H,45f969945a0ae252
+1998-01-20,clubs,france,Monaco,Olympique Marseille,A,24bcdf7b1e67a5a9
+1998-01-20,clubs,france,FC Metz,As Cannes,A,31dceea6663d8e3c
+1998-01-20,clubs,france,As Cannes,FC Metz,H,1a40e533b2b0ab4d
+1998-01-18,clubs,turkey,Trabzonspor,Kocaelispor,H,1c1547d5b6f6009d
+1998-01-18,clubs,turkey,Samsunspor,Belediye Vanspor,A,ae9156800b369f56
+1998-01-18,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1998-01-18,clubs,turkey,Kocaelispor,Trabzonspor,A,23e6e8e445631142
+1998-01-18,clubs,turkey,Kayserispor,Karabuekspor,H,bfd9e59bc01380b6
+1998-01-18,clubs,turkey,Karabuekspor,Kayserispor,A,e8b3c5f69b44df9b
+1998-01-18,clubs,turkey,Genclerbirligi,Antalyaspor,A,015743e659748b35
+1998-01-18,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+1998-01-18,clubs,turkey,Fenerbahçe,Gaziantepspor,A,cdec96e18b6e5aa9
+1998-01-18,clubs,turkey,Etimesgut Sekerspor,Beşiktaş,H,d634abf1374e89b4
+1998-01-18,clubs,turkey,Canakkale Dardanelspor,Istanbulspor,A,8add18dadc69ba46
+1998-01-18,clubs,turkey,Bursaspor,Altay Izmir,A,7b7562c06b8a1f4a
+1998-01-18,clubs,turkey,Belediye Vanspor,Samsunspor,H,5cbbb74f58e60278
+1998-01-18,clubs,turkey,Antalyaspor,Genclerbirligi,H,0f331d8ff8f7030c
+1998-01-18,clubs,turkey,Altay Izmir,Bursaspor,H,3512008f1ede8764
+1998-01-18,clubs,spain,Ud Salamanca,Real Madrid,A,7bc0317432bf1811
+1998-01-18,clubs,spain,Sporting Gijon,CD Tenerife,A,23692ccd7bf0969e
+1998-01-18,clubs,spain,Sd Compostela,Merida Ad,H,90b57e093300a889
+1998-01-18,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1998-01-18,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+1998-01-18,clubs,spain,Merida Ad,Sd Compostela,A,ca8cf46c7808dddc
+1998-01-18,clubs,spain,Deportivo La Coruna,Mallorca,A,998b67da988e154f
+1998-01-18,clubs,spain,CD Tenerife,Sporting Gijon,H,423cf5cf7c13e08f
+1998-01-18,clubs,italy,Vicenza Calcio,Empoli,H,15f7285db335a757
+1998-01-18,clubs,italy,Piacenza Calcio,Roma,A,e5205ba2a0882c73
+1998-01-18,clubs,italy,Napoli,Brescia Calcio,H,616c5c6f73b211dd
+1998-01-18,clubs,italy,Lecce,Sampdoria,H,a89b8409c1616393
+1998-01-18,clubs,italy,Brescia Calcio,Napoli,A,98b8dd97b3243184
+1998-01-18,clubs,italy,Bologna,Juventus FC,H,6f8799f9a814f326
+1998-01-18,clubs,italy,As Bari,Inter,A,f13d9b6fa3b70646
+1998-01-18,clubs,italy,Acf Fiorentina,Lazio,H,3fd67f300580973e
+1998-01-17,clubs,spain,Real Zaragoza,Real Oviedo,A,3aaf22a01a31d948
+1998-01-17,clubs,spain,Real Valladolid,Atlético Madrid,H,483cca08a44a67f8
+1998-01-17,clubs,spain,Real Oviedo,Real Zaragoza,H,32ddc885bee8f483
+1998-01-17,clubs,spain,Espanyol,Celta de Vigo,A,a5f4b83ebe727ff6
+1998-01-17,clubs,spain,Celta de Vigo,Espanyol,H,12b31b4dfb4f7b0d
+1998-01-17,clubs,spain,Atlético Madrid,Real Valladolid,A,1ef82b6cf3def52f
+1998-01-17,clubs,england,Tottenham Hotspur,West Ham United,H,25a0d26910338323
+1998-01-17,clubs,england,Sheffield Wednesday,Leeds United,A,5052776f2d98140c
+1998-01-17,clubs,england,Derby County,Afc Wimbledon,A,7d9bae45012f92c8
+1998-01-17,clubs,england,Crystal Palace,Barnsley FC,A,a199ecbe76e72e92
+1998-01-17,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+1998-01-17,clubs,england,Blackburn Rovers,Aston Villa,H,177b934add30b0cc
+1998-01-17,clubs,england,Barnsley FC,Crystal Palace,H,e1dc495f55637358
+1998-01-17,clubs,england,Afc Wimbledon,Derby County,H,d863e9b57450bd14
+1998-01-14,clubs,france,Olympique Marseille,EA Guingamp,H,45f969945a0ae252
+1998-01-14,clubs,france,Lb Chateauroux,As Cannes,A,ae9c47a9ab20473a
+1998-01-14,clubs,france,EA Guingamp,Olympique Marseille,A,0596b760ff526dda
+1998-01-14,clubs,france,As Cannes,Lb Chateauroux,H,1a40e533b2b0ab4d
+1998-01-11,clubs,spain,Ud Salamanca,Racing Santander,H,7bc0317432bf1811
+1998-01-11,clubs,spain,Sporting Gijon,Sd Compostela,H,23692ccd7bf0969e
+1998-01-11,clubs,spain,Sd Compostela,Sporting Gijon,A,90b57e093300a889
+1998-01-11,clubs,spain,Real Zaragoza,Celta de Vigo,H,3aaf22a01a31d948
+1998-01-11,clubs,spain,Real Oviedo,Merida Ad,A,32ddc885bee8f483
+1998-01-11,clubs,spain,Racing Santander,Ud Salamanca,A,9f3dd6df9820a704
+1998-01-11,clubs,spain,Merida Ad,Real Oviedo,H,ca8cf46c7808dddc
+1998-01-11,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+1998-01-11,clubs,spain,Deportivo La Coruna,CD Tenerife,H,998b67da988e154f
+1998-01-11,clubs,spain,Celta de Vigo,Real Zaragoza,A,12b31b4dfb4f7b0d
+1998-01-11,clubs,spain,CD Tenerife,Deportivo La Coruna,A,423cf5cf7c13e08f
+1998-01-11,clubs,italy,Vicenza Calcio,Juventus FC,A,15f7285db335a757
+1998-01-11,clubs,italy,Piacenza Calcio,Inter,H,e5205ba2a0882c73
+1998-01-11,clubs,italy,Napoli,Udinese,A,616c5c6f73b211dd
+1998-01-11,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+1998-01-11,clubs,italy,Brescia Calcio,Acf Fiorentina,H,98b8dd97b3243184
+1998-01-11,clubs,italy,Bologna,Empoli,A,6f8799f9a814f326
+1998-01-11,clubs,italy,As Bari,Atalanta,H,f13d9b6fa3b70646
+1998-01-11,clubs,italy,Acf Fiorentina,Brescia Calcio,A,3fd67f300580973e
+1998-01-11,clubs,france,Strasbourg,PSG,A,989ee598a807eef9
+1998-01-11,clubs,france,Lens,Nantes,A,b6cd71cad93bcccc
+1998-01-11,clubs,england,Derby County,Blackburn Rovers,H,7d9bae45012f92c8
+1998-01-11,clubs,england,Blackburn Rovers,Derby County,A,177b934add30b0cc
+1998-01-10,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+1998-01-10,clubs,france,Rennes,FC Metz,A,3f73762ddb9ab63e
+1998-01-10,clubs,france,Olympique Marseille,Olympique Lyon,A,45f969945a0ae252
+1998-01-10,clubs,france,Montpellier,EA Guingamp,A,443d7ac653a37171
+1998-01-10,clubs,france,Monaco,As Cannes,H,24bcdf7b1e67a5a9
+1998-01-10,clubs,france,Le Havre,Toulouse,A,dcaf867bea8510e3
+1998-01-10,clubs,france,Lb Chateauroux,Auxerre,H,ae9c47a9ab20473a
+1998-01-10,clubs,france,Girondins Bordeaux,SC Bastia,H,a890d5fcea13fd8f
+1998-01-10,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+1998-01-10,clubs,france,EA Guingamp,Montpellier,H,0596b760ff526dda
+1998-01-10,clubs,france,Auxerre,Lb Chateauroux,A,d7af7b19f7f8def1
+1998-01-10,clubs,france,As Cannes,Monaco,A,1a40e533b2b0ab4d
+1998-01-10,clubs,england,Tottenham Hotspur,Manchester United,A,25a0d26910338323
+1998-01-10,clubs,england,Sheffield Wednesday,Newcastle United,H,5052776f2d98140c
+1998-01-10,clubs,england,Crystal Palace,Everton,H,a199ecbe76e72e92
+1998-01-10,clubs,england,Bolton Wanderers,Southampton,H,cb1c90722e604be3
+1998-01-10,clubs,england,Barnsley FC,West Ham United,A,e1dc495f55637358
+1998-01-10,clubs,england,Afc Wimbledon,Liverpool,A,d863e9b57450bd14
+1998-01-05,clubs,spain,Ud Salamanca,FC Barcelona,H,7bc0317432bf1811
+1998-01-04,clubs,spain,Sporting Gijon,Deportivo La Coruna,A,23692ccd7bf0969e
+1998-01-04,clubs,spain,Sd Compostela,Real Oviedo,A,90b57e093300a889
+1998-01-04,clubs,spain,Real Zaragoza,Athletic Club,H,3aaf22a01a31d948
+1998-01-04,clubs,spain,Real Valladolid,Espanyol,A,483cca08a44a67f8
+1998-01-04,clubs,spain,Real Oviedo,Sd Compostela,H,32ddc885bee8f483
+1998-01-04,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+1998-01-04,clubs,spain,Merida Ad,Celta de Vigo,H,ca8cf46c7808dddc
+1998-01-04,clubs,spain,Espanyol,Real Valladolid,H,a5f4b83ebe727ff6
+1998-01-04,clubs,spain,Deportivo La Coruna,Sporting Gijon,H,998b67da988e154f
+1998-01-04,clubs,spain,Celta de Vigo,Merida Ad,A,12b31b4dfb4f7b0d
+1998-01-04,clubs,spain,CD Tenerife,Valencia,A,423cf5cf7c13e08f
+1998-01-04,clubs,spain,Atlético Madrid,Racing Santander,H,1ef82b6cf3def52f
+1998-01-04,clubs,italy,Vicenza Calcio,As Bari,H,15f7285db335a757
+1998-01-04,clubs,italy,Piacenza Calcio,Atalanta,A,e5205ba2a0882c73
+1998-01-04,clubs,italy,Napoli,Milan,H,616c5c6f73b211dd
+1998-01-04,clubs,italy,Lecce,Empoli,H,a89b8409c1616393
+1998-01-04,clubs,italy,Brescia Calcio,Bologna,A,98b8dd97b3243184
+1998-01-04,clubs,italy,Bologna,Brescia Calcio,H,6f8799f9a814f326
+1998-01-04,clubs,italy,As Bari,Vicenza Calcio,A,f13d9b6fa3b70646
+1998-01-04,clubs,italy,Acf Fiorentina,Sampdoria,H,3fd67f300580973e
+1998-01-03,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca

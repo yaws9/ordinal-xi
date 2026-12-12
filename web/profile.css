@@ -1,0 +1,13 @@
+#metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}.profileLayout{grid-template-columns:1.35fr 1fr}.profileLayout .side{margin-bottom:0}#milestones,#impactRecords{display:flex;flex-wrap:wrap;gap:15px;margin-top:14px}.fact{flex:1;min-width:130px}.fact small,.fact strong,.fact span{display:block}.fact span,#impactExplain,#caveat{font-size:14px;color:#52695c}.fact strong{font-size:19px}.recordbar{display:flex;overflow:hidden;border-radius:6px;height:16px;background:#dee5da;margin:12px 0 9px}.recordbar i{height:100%}.recordkey{font:14px monospace}.split{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #e1e6df}.sparkbars{overflow-x:auto}.years{display:flex;align-items:end;height:80px;border-bottom:1px solid #d3dacc;gap:3px;min-width:280px}.years div{flex:1;height:100%;position:relative}.years div:before{content:"";position:absolute;width:100%;bottom:50%;border-bottom:1px solid #758474}.years i{position:absolute;left:0;right:0}.years .positive{bottom:50%;background:#378864}.years .negative{top:50%;background:#c76952}.axis{display:flex;justify-content:space-between;color:#657969;font:12px monospace}.matchFilters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.scrollTable{overflow-x:auto}.scrollTable td,.scrollTable th{text-align:left!important;white-space:nowrap}.scrollTable td{font-size:14px}.profileOpen,.name{text-decoration:none;color:inherit}.profileOpen{color:#c6fa68;text-decoration:underline}#elo{font:600 20px monospace}#periodText{font-size:13px;color:#c0d4c8}@media(max-width:700px){#metrics{grid-template-columns:1fr 1fr;gap:6px}.profileLayout{grid-template-columns:1fr}.matchFilters input{max-width:100%}}
+
+.officialStandings{margin:1.25rem 0;padding:.8rem 0;border-block:1px solid #a2b6a9}
+.officialStandings summary{cursor:pointer;font-weight:650}
+
+.coachChip{display:inline-flex;align-items:center;gap:.45rem;padding:.28rem .5rem;border-radius:.4rem;background:#f1f3ef}
+.coachChip button{padding:.15rem .45rem;line-height:1.2}
+.coachPicker{max-inline-size:28rem;margin-block:0 1rem}
+.coachPicker input{box-sizing:border-box;width:100%;padding:.55rem .75rem}
+.coachSuggestions{list-style:none;padding:0;margin:.35rem 0 0;border:1px solid #a2b6a9;border-radius:.4rem;overflow:auto;max-block-size:17rem}
+.coachSuggestions button{display:block;width:100%;border:0;border-radius:0;text-align:start;background:#f1f3ef;color:#173c2d}
+.coachSuggestions button:hover,.coachSuggestions button:focus-visible{background:#173c2d;color:white}
+.coachEloScope{display:block;margin-block:1.25rem .5rem}

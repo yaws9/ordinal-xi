@@ -1,0 +1,144 @@
+[
+  {
+    "task_id": "880af885bc40b9494b16a5359c53145eaf4b4d401785b1fa22b1a2f4a58c2fb0",
+    "kind": "scene_text",
+    "scene_id": "scene-0",
+    "locale": "tr",
+    "headline": "Saint Lucia",
+    "narration": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+    "facts": [
+      {
+        "id": "673b1cf863c8e2d1-form5",
+        "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+        "value": 75.9966,
+        "unit": "elo",
+        "display": "75.9966",
+        "source": "web/form/nations/2026.json",
+        "source_date": "2026-11-17"
+      }
+    ],
+    "max_chars": {
+      "headline": 100,
+      "narration": 650
+    }
+  },
+  {
+    "task_id": "0a1deed14b770cd5ad8b77a1bfbf6d54bd57abb92132a47bc14fe2efa31e95a5",
+    "kind": "scene_text",
+    "scene_id": "scene-1",
+    "locale": "tr",
+    "headline": "Son maçların Elo katkısı",
+    "narration": "Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli.",
+    "facts": [
+      {
+        "id": "673b1cf863c8e2d1-form5",
+        "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+        "value": 75.9966,
+        "unit": "elo",
+        "display": "75.9966",
+        "source": "web/form/nations/2026.json",
+        "source_date": "2026-11-17"
+      }
+    ],
+    "max_chars": {
+      "headline": 100,
+      "narration": 650
+    }
+  },
+  {
+    "task_id": "362e19b84465d2d0d73e7fe7b140d630207b33f01421c57a6eddad6a388e0d95",
+    "kind": "platform_copy",
+    "platform": "shorts",
+    "locale": "tr",
+    "hook": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+    "summary": "Saint Lucia: son maçlarda dikkat çeken değişim. Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli.",
+    "facts": [
+      {
+        "id": "673b1cf863c8e2d1-form5",
+        "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+        "value": 75.9966,
+        "unit": "elo",
+        "display": "75.9966",
+        "source": "web/form/nations/2026.json",
+        "source_date": "2026-11-17"
+      }
+    ],
+    "limits": {
+      "title_max_chars": 80,
+      "caption_max_chars": 500,
+      "hashtag_max": 4
+    }
+  },
+  {
+    "task_id": "922ea75969a9ed6e4fbb8be8888e870fa4daa5839fa32eca94089e9c827d0549",
+    "kind": "platform_copy",
+    "platform": "reels",
+    "locale": "tr",
+    "hook": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+    "summary": "Saint Lucia: son maçlarda dikkat çeken değişim. Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli.",
+    "facts": [
+      {
+        "id": "673b1cf863c8e2d1-form5",
+        "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+        "value": 75.9966,
+        "unit": "elo",
+        "display": "75.9966",
+        "source": "web/form/nations/2026.json",
+        "source_date": "2026-11-17"
+      }
+    ],
+    "limits": {
+      "title_max_chars": 80,
+      "caption_max_chars": 500,
+      "hashtag_max": 4
+    }
+  },
+  {
+    "task_id": "7d5d2a4236e06819f6991e3bfe096c60b8ecb40a0871125c2c317a009dc87002",
+    "kind": "platform_copy",
+    "platform": "tiktok",
+    "locale": "tr",
+    "hook": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+    "summary": "Saint Lucia: son maçlarda dikkat çeken değişim. Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli.",
+    "facts": [
+      {
+        "id": "673b1cf863c8e2d1-form5",
+        "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+        "value": 75.9966,
+        "unit": "elo",
+        "display": "75.9966",
+        "source": "web/form/nations/2026.json",
+        "source_date": "2026-11-17"
+      }
+    ],
+    "limits": {
+      "title_max_chars": 80,
+      "caption_max_chars": 500,
+      "hashtag_max": 4
+    }
+  },
+  {
+    "task_id": "b6d8fe8495b71d41440a311f32a319e44a7ee3139bdbfab87022ce29b134cffa",
+    "kind": "platform_copy",
+    "platform": "x",
+    "locale": "tr",
+    "hook": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+    "summary": "Saint Lucia: son maçlarda dikkat çeken değişim. Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli.",
+    "facts": [
+      {
+        "id": "673b1cf863c8e2d1-form5",
+        "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+        "value": 75.9966,
+        "unit": "elo",
+        "display": "75.9966",
+        "source": "web/form/nations/2026.json",
+        "source_date": "2026-11-17"
+      }
+    ],
+    "limits": {
+      "title_max_chars": 80,
+      "caption_max_chars": 180,
+      "hashtag_max": 2
+    }
+  }
+]

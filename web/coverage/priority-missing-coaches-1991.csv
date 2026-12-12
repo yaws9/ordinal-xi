@@ -1,0 +1,2831 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+1991-12-28,clubs,england,West Ham United,Notts County,A,c77255001a044529
+1991-12-28,clubs,england,Tottenham Hotspur,Norwich City,H,25a0d26910338323
+1991-12-28,clubs,england,Sheffield Wednesday,Queens Park Rangers,A,5052776f2d98140c
+1991-12-28,clubs,england,Sheffield United,Crystal Palace,H,a5931004d8ce1e58
+1991-12-28,clubs,england,Queens Park Rangers,Sheffield Wednesday,H,46b23e07d173bd4c
+1991-12-28,clubs,england,Oldham Athletic,Nottingham Forest,H,51e94651d4ecdc32
+1991-12-28,clubs,england,Notts County,West Ham United,H,2a7bf37996516cc5
+1991-12-28,clubs,england,Norwich City,Tottenham Hotspur,A,a1caf3f1280705de
+1991-12-28,clubs,england,Luton Town,Chelsea,H,f37652b686c5b674
+1991-12-28,clubs,england,Crystal Palace,Sheffield United,A,a199ecbe76e72e92
+1991-12-28,clubs,england,Afc Wimbledon,Coventry City,H,d863e9b57450bd14
+1991-12-26,clubs,england,West Ham United,Aston Villa,A,c77255001a044529
+1991-12-26,clubs,england,Tottenham Hotspur,Nottingham Forest,H,25a0d26910338323
+1991-12-26,clubs,england,Sheffield Wednesday,Everton,A,5052776f2d98140c
+1991-12-26,clubs,england,Sheffield United,Coventry City,H,a5931004d8ce1e58
+1991-12-26,clubs,england,Queens Park Rangers,Liverpool,H,46b23e07d173bd4c
+1991-12-26,clubs,england,Oldham Athletic,Manchester United,H,51e94651d4ecdc32
+1991-12-26,clubs,england,Notts County,Chelsea,H,2a7bf37996516cc5
+1991-12-26,clubs,england,Norwich City,Manchester City,A,a1caf3f1280705de
+1991-12-26,clubs,england,Luton Town,Arsenal FC,H,f37652b686c5b674
+1991-12-26,clubs,england,Crystal Palace,Afc Wimbledon,A,a199ecbe76e72e92
+1991-12-26,clubs,england,Afc Wimbledon,Crystal Palace,H,d863e9b57450bd14
+1991-12-22,clubs,turkey,Trabzonspor,Altay Izmir,A,1c1547d5b6f6009d
+1991-12-22,clubs,turkey,Sariyer SK,Beşiktaş,H,234a68fbb083678a
+1991-12-22,clubs,turkey,Samsunspor,Adana Demirspor,H,ae9156800b369f56
+1991-12-22,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+1991-12-22,clubs,turkey,Konyaspor,Aydinspor,A,60810f5b599aa592
+1991-12-22,clubs,turkey,Genclerbirligi,Boluspor,H,015743e659748b35
+1991-12-22,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+1991-12-22,clubs,turkey,Fenerbahçe,Gaziantepspor,A,cdec96e18b6e5aa9
+1991-12-22,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+1991-12-22,clubs,turkey,Aydinspor,Konyaspor,H,f8fe0172eabbceaf
+1991-12-22,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1991-12-22,clubs,turkey,Adana Demirspor,Samsunspor,A,dac6d1f94565f6c3
+1991-12-22,clubs,spain,Sporting Gijon,Atlético Madrid,H,23692ccd7bf0969e
+1991-12-22,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+1991-12-22,clubs,spain,Real Zaragoza,CD Logrones,A,3aaf22a01a31d948
+1991-12-22,clubs,spain,Real Valladolid,CD Tenerife,H,483cca08a44a67f8
+1991-12-22,clubs,spain,Real Oviedo,Real Madrid,A,32ddc885bee8f483
+1991-12-22,clubs,spain,Espanyol,Albacete,A,a5f4b83ebe727ff6
+1991-12-22,clubs,spain,Deportivo La Coruna,Real Sociedad,H,998b67da988e154f
+1991-12-22,clubs,spain,Burgos CF,Mallorca,H,98f62f15cedf4343
+1991-12-22,clubs,spain,Atlético Madrid,Sporting Gijon,A,1ef82b6cf3def52f
+1991-12-22,clubs,spain,Albacete,Espanyol,H,c4e3d58523be237e
+1991-12-22,clubs,england,Tottenham Hotspur,Crystal Palace,A,25a0d26910338323
+1991-12-22,clubs,england,Crystal Palace,Tottenham Hotspur,H,a199ecbe76e72e92
+1991-12-21,clubs,turkey,Bakirkoeyspor,Galatasaray,A,fcfb500cfbfb50ac
+1991-12-21,clubs,spain,Cadiz CF,FC Barcelona,A,bd65d0e716a72833
+1991-12-21,clubs,spain,Athletic Club,Valencia,H,3bb43948b1939e13
+1991-12-21,clubs,france,Toulouse,Lens,A,b65339060b103baf
+1991-12-21,clubs,france,Sporting Toulon Var,Le Havre,A,81efc8044de13cc1
+1991-12-21,clubs,france,Saint-Étienne,FC Metz,H,3f47b14ab780ae8f
+1991-12-21,clubs,france,SM Caen,Olympique Marseille,A,e3ba7ed771d170c5
+1991-12-21,clubs,france,Rennes,As Nancy,A,3f73762ddb9ab63e
+1991-12-21,clubs,france,Nimes Olympique,Nantes,A,c100465ffa449fef
+1991-12-21,clubs,france,Nantes,Nimes Olympique,H,1c47a877841daf6a
+1991-12-21,clubs,france,Lille,Montpellier,A,974cd1198b072da2
+1991-12-21,clubs,france,Le Havre,Sporting Toulon Var,H,dcaf867bea8510e3
+1991-12-21,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+1991-12-21,clubs,france,FC Metz,Saint-Étienne,A,31dceea6663d8e3c
+1991-12-21,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+1991-12-21,clubs,france,As Nancy,Rennes,H,1637d0f871dc31d6
+1991-12-21,clubs,england,West Ham United,Sheffield United,H,c77255001a044529
+1991-12-21,clubs,england,Sheffield Wednesday,Afc Wimbledon,H,5052776f2d98140c
+1991-12-21,clubs,england,Sheffield United,West Ham United,A,a5931004d8ce1e58
+1991-12-21,clubs,england,Queens Park Rangers,Norwich City,A,46b23e07d173bd4c
+1991-12-21,clubs,england,Oldham Athletic,Chelsea,A,51e94651d4ecdc32
+1991-12-21,clubs,england,Norwich City,Queens Park Rangers,H,a1caf3f1280705de
+1991-12-21,clubs,england,Afc Wimbledon,Sheffield Wednesday,A,d863e9b57450bd14
+1991-12-20,clubs,england,Notts County,Southampton,A,2a7bf37996516cc5
+1991-12-20,clubs,england,Luton Town,Coventry City,H,f37652b686c5b674
+1991-12-18,clubs,turkey,Trabzonspor,Sariyer SK,A,1c1547d5b6f6009d
+1991-12-18,clubs,turkey,Sariyer SK,Trabzonspor,H,234a68fbb083678a
+1991-12-18,clubs,france,Toulouse,Saint-Étienne,H,b65339060b103baf
+1991-12-18,clubs,france,Sporting Toulon Var,Montpellier,H,81efc8044de13cc1
+1991-12-18,clubs,france,Saint-Étienne,Toulouse,A,3f47b14ab780ae8f
+1991-12-18,clubs,france,SM Caen,Nantes,H,e3ba7ed771d170c5
+1991-12-18,clubs,france,Rennes,Le Havre,H,3f73762ddb9ab63e
+1991-12-18,clubs,france,Nimes Olympique,Auxerre,H,c100465ffa449fef
+1991-12-18,clubs,france,Nantes,SM Caen,A,1c47a877841daf6a
+1991-12-18,clubs,france,Lille,As Cannes,H,974cd1198b072da2
+1991-12-18,clubs,france,Le Havre,Rennes,A,dcaf867bea8510e3
+1991-12-18,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+1991-12-18,clubs,france,Auxerre,Nimes Olympique,A,d7af7b19f7f8def1
+1991-12-18,clubs,england,Tottenham Hotspur,Liverpool,H,25a0d26910338323
+1991-12-15,clubs,turkey,Trabzonspor,Genclerbirligi,H,1c1547d5b6f6009d
+1991-12-15,clubs,turkey,Sariyer SK,Boluspor,A,234a68fbb083678a
+1991-12-15,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+1991-12-15,clubs,turkey,Mke Ankaraguecue,Aydinspor,H,507b1759dca82a20
+1991-12-15,clubs,turkey,Konyaspor,Gaziantepspor,H,60810f5b599aa592
+1991-12-15,clubs,turkey,Genclerbirligi,Trabzonspor,A,015743e659748b35
+1991-12-15,clubs,turkey,Gaziantepspor,Konyaspor,A,8c2efdad726cc7f7
+1991-12-15,clubs,turkey,Fenerbahçe,Samsunspor,H,cdec96e18b6e5aa9
+1991-12-15,clubs,turkey,Bursaspor,Bakirkoeyspor,A,7b7562c06b8a1f4a
+1991-12-15,clubs,turkey,Bakirkoeyspor,Bursaspor,H,fcfb500cfbfb50ac
+1991-12-15,clubs,turkey,Aydinspor,Mke Ankaraguecue,A,f8fe0172eabbceaf
+1991-12-15,clubs,turkey,Altay Izmir,Adana Demirspor,A,3512008f1ede8764
+1991-12-15,clubs,turkey,Adana Demirspor,Altay Izmir,H,dac6d1f94565f6c3
+1991-12-15,clubs,spain,Sporting Gijon,Real Oviedo,A,23692ccd7bf0969e
+1991-12-15,clubs,spain,Real Zaragoza,Real Madrid,H,3aaf22a01a31d948
+1991-12-15,clubs,spain,Real Valladolid,Valencia,A,483cca08a44a67f8
+1991-12-15,clubs,spain,Real Oviedo,Sporting Gijon,H,32ddc885bee8f483
+1991-12-15,clubs,spain,Espanyol,Deportivo La Coruna,H,a5f4b83ebe727ff6
+1991-12-15,clubs,spain,Deportivo La Coruna,Espanyol,A,998b67da988e154f
+1991-12-15,clubs,spain,Cadiz CF,CD Tenerife,A,bd65d0e716a72833
+1991-12-15,clubs,spain,Burgos CF,FC Barcelona,H,98f62f15cedf4343
+1991-12-15,clubs,spain,Athletic Club,Osasuna,A,3bb43948b1939e13
+1991-12-15,clubs,spain,Albacete,Mallorca,A,c4e3d58523be237e
+1991-12-15,clubs,italy,US Foggia,Napoli,A,06fa9faf4bdf34d5
+1991-12-15,clubs,italy,US Cremonese,Cagliari,A,6615ec7986778352
+1991-12-15,clubs,italy,Inter,Genoa,H,acd92853e730ad67
+1991-12-15,clubs,italy,Genoa,Inter,A,71bb1761b09d38c9
+1991-12-15,clubs,italy,Cagliari,US Cremonese,H,2f332565ffb7a651
+1991-12-15,clubs,italy,Ascoli Calcio,Hellas Verona,A,55fba681b4f8db29
+1991-12-15,clubs,italy,As Bari,Atalanta,H,f13d9b6fa3b70646
+1991-12-14,clubs,spain,Sevilla,Atlético Madrid,A,ef97e4a2ea8c284e
+1991-12-14,clubs,spain,Atlético Madrid,Sevilla,H,1ef82b6cf3def52f
+1991-12-14,clubs,germany,Stuttgarter Kickers,Bayer Leverkusen,A,f3b31f125b7f2d6d
+1991-12-14,clubs,germany,Sg Wattenscheid 09,MSV Duisburg,H,522825d3d612ed54
+1991-12-14,clubs,germany,MSV Duisburg,Sg Wattenscheid 09,A,f27b2943fd2e8983
+1991-12-14,clubs,germany,Fortuna Duesseldorf,Bayern München,A,1194a6ceca28683d
+1991-12-14,clubs,germany,FC Schalke 04,1 FC Nuernberg,A,b3cb1e35d67cd10e
+1991-12-14,clubs,germany,Dynamo Dresden,Eintracht Frankfurt,A,7f53e7db07511528
+1991-12-14,clubs,germany,Bayern München,Fortuna Duesseldorf,H,6d3ab0369ba1e3aa
+1991-12-14,clubs,germany,Bayer Leverkusen,Stuttgarter Kickers,H,570bcf3e433ddfaa
+1991-12-14,clubs,germany,1 FC Nuernberg,FC Schalke 04,H,2d772881db7ee61e
+1991-12-14,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,A,636145dd661f95ad
+1991-12-14,clubs,france,Toulouse,FC Metz,H,b65339060b103baf
+1991-12-14,clubs,france,Sporting Toulon Var,Nantes,A,81efc8044de13cc1
+1991-12-14,clubs,france,Saint-Étienne,FC Sochaux,H,3f47b14ab780ae8f
+1991-12-14,clubs,france,SM Caen,Auxerre,A,e3ba7ed771d170c5
+1991-12-14,clubs,france,Rennes,Olympique Marseille,A,3f73762ddb9ab63e
+1991-12-14,clubs,france,Nimes Olympique,Lens,A,c100465ffa449fef
+1991-12-14,clubs,france,Nantes,Sporting Toulon Var,H,1c47a877841daf6a
+1991-12-14,clubs,france,Lille,As Nancy,A,974cd1198b072da2
+1991-12-14,clubs,france,Le Havre,PSG,H,dcaf867bea8510e3
+1991-12-14,clubs,france,FC Sochaux,Saint-Étienne,A,96a24f08840ded0b
+1991-12-14,clubs,france,FC Metz,Toulouse,A,31dceea6663d8e3c
+1991-12-14,clubs,france,Auxerre,SM Caen,H,d7af7b19f7f8def1
+1991-12-14,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+1991-12-14,clubs,england,Tottenham Hotspur,Leeds United,A,25a0d26910338323
+1991-12-14,clubs,england,Sheffield United,Aston Villa,H,a5931004d8ce1e58
+1991-12-14,clubs,england,Queens Park Rangers,Manchester City,A,46b23e07d173bd4c
+1991-12-14,clubs,england,Oldham Athletic,Everton,H,51e94651d4ecdc32
+1991-12-13,clubs,germany,Karlsruher SC,Borussia M'gladbach,A,29cc8ab90bcf2309
+1991-12-13,clubs,germany,Hansa Rostock,Borussia Dortmund,A,edef767088fcf0a1
+1991-12-13,clubs,germany,Hamburger SV,Bochum,H,0dad850772c36082
+1991-12-13,clubs,germany,Borussia M'gladbach,Karlsruher SC,H,ece04803587fb1db
+1991-12-13,clubs,germany,Bochum,Hamburger SV,A,f586ffaae049a797
+1991-12-12,clubs,UEFA CL,Crvena zvezda,Anderlecht,H,60f41d4a1552df51
+1991-12-12,clubs,UEFA CL,Anderlecht,Crvena zvezda,A,8e6ad73138ba2487
+1991-12-11,clubs,UEFA EL,Trabzonspor,B 1903 Kobenhavn,H,1c1547d5b6f6009d
+1991-12-11,clubs,UEFA EL,Sigma Olomouc,Hamburger SV,H,64648ab43d848de3
+1991-12-11,clubs,UEFA EL,Neuchatel Xamax FCS,Real Madrid,A,f18c887462251b70
+1991-12-11,clubs,UEFA EL,Hamburger SV,Sigma Olomouc,A,0dad850772c36082
+1991-12-11,clubs,UEFA EL,Gent,Dinamo Moskva,A,b53366287b3726f9
+1991-12-11,clubs,UEFA EL,Genoa,FCSB,H,71bb1761b09d38c9
+1991-12-11,clubs,UEFA EL,FCSB,Genoa,A,61f61d9c3b2878c0
+1991-12-11,clubs,UEFA EL,FC Wacker Innsbruck,Liverpool,A,beb9950e9c9fb0be
+1991-12-11,clubs,UEFA EL,Dinamo Moskva,Gent,H,3d586b978b1f4093
+1991-12-11,clubs,UEFA EL,B 1903 Kobenhavn,Trabzonspor,A,794fb51024b88e59
+1991-12-11,clubs,UEFA CL,Panathinaikos,Sampdoria,H,f590bb2f39f34480
+1991-12-11,clubs,UEFA CL,Dynamo Kyiv,Sparta Praha,A,6998da47fb409b76
+1991-12-10,clubs,germany,Dynamo Dresden,1 FC Koeln,A,7f53e7db07511528
+1991-12-10,clubs,germany,1 FC Koeln,Dynamo Dresden,H,636145dd661f95ad
+1991-12-08,clubs,turkey,Samsunspor,Konyaspor,H,ae9156800b369f56
+1991-12-08,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+1991-12-08,clubs,turkey,Konyaspor,Samsunspor,A,60810f5b599aa592
+1991-12-08,clubs,turkey,Genclerbirligi,Adana Demirspor,H,015743e659748b35
+1991-12-08,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+1991-12-08,clubs,turkey,Fenerbahçe,Altay Izmir,A,cdec96e18b6e5aa9
+1991-12-08,clubs,turkey,Bakirkoeyspor,Aydinspor,A,fcfb500cfbfb50ac
+1991-12-08,clubs,turkey,Aydinspor,Bakirkoeyspor,H,f8fe0172eabbceaf
+1991-12-08,clubs,turkey,Altay Izmir,Fenerbahçe,H,3512008f1ede8764
+1991-12-08,clubs,turkey,Adana Demirspor,Genclerbirligi,A,dac6d1f94565f6c3
+1991-12-08,clubs,spain,Sporting Gijon,Real Zaragoza,H,23692ccd7bf0969e
+1991-12-08,clubs,spain,Sevilla,Real Oviedo,H,ef97e4a2ea8c284e
+1991-12-08,clubs,spain,Real Zaragoza,Sporting Gijon,A,3aaf22a01a31d948
+1991-12-08,clubs,spain,Real Valladolid,Osasuna,H,483cca08a44a67f8
+1991-12-08,clubs,spain,Real Oviedo,Sevilla,A,32ddc885bee8f483
+1991-12-08,clubs,spain,Espanyol,CD Logrones,A,a5f4b83ebe727ff6
+1991-12-08,clubs,spain,Deportivo La Coruna,Mallorca,H,998b67da988e154f
+1991-12-08,clubs,spain,Cadiz CF,Valencia,H,bd65d0e716a72833
+1991-12-08,clubs,spain,Burgos CF,Albacete,A,98f62f15cedf4343
+1991-12-08,clubs,spain,Atlético Madrid,Athletic Club,A,1ef82b6cf3def52f
+1991-12-08,clubs,spain,Athletic Club,Atlético Madrid,H,3bb43948b1939e13
+1991-12-08,clubs,spain,Albacete,Burgos CF,H,c4e3d58523be237e
+1991-12-08,clubs,italy,US Foggia,Sampdoria,H,06fa9faf4bdf34d5
+1991-12-08,clubs,italy,US Cremonese,Lazio,H,6615ec7986778352
+1991-12-08,clubs,italy,Inter,Juventus FC,A,acd92853e730ad67
+1991-12-08,clubs,italy,Genoa,Parma,H,71bb1761b09d38c9
+1991-12-08,clubs,italy,Cagliari,Napoli,A,2f332565ffb7a651
+1991-12-08,clubs,italy,Ascoli Calcio,As Bari,H,55fba681b4f8db29
+1991-12-08,clubs,italy,As Bari,Ascoli Calcio,A,f13d9b6fa3b70646
+1991-12-08,clubs,germany,MSV Duisburg,Borussia M'gladbach,H,f27b2943fd2e8983
+1991-12-08,clubs,germany,Borussia M'gladbach,MSV Duisburg,A,ece04803587fb1db
+1991-12-07,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+1991-12-07,clubs,germany,Stuttgarter Kickers,1 FC Koeln,H,f3b31f125b7f2d6d
+1991-12-07,clubs,germany,Sg Wattenscheid 09,Bayer Leverkusen,A,522825d3d612ed54
+1991-12-07,clubs,germany,Karlsruher SC,Stuttgart,H,29cc8ab90bcf2309
+1991-12-07,clubs,germany,Hansa Rostock,Bayern München,H,edef767088fcf0a1
+1991-12-07,clubs,germany,Hamburger SV,Dynamo Dresden,A,0dad850772c36082
+1991-12-07,clubs,germany,Dynamo Dresden,Hamburger SV,H,7f53e7db07511528
+1991-12-07,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+1991-12-07,clubs,germany,Bayern München,Hansa Rostock,A,6d3ab0369ba1e3aa
+1991-12-07,clubs,germany,Bayer Leverkusen,Sg Wattenscheid 09,H,570bcf3e433ddfaa
+1991-12-07,clubs,germany,1 FC Koeln,Stuttgarter Kickers,A,636145dd661f95ad
+1991-12-07,clubs,france,Toulouse,FC Sochaux,A,b65339060b103baf
+1991-12-07,clubs,france,Sporting Toulon Var,Auxerre,H,81efc8044de13cc1
+1991-12-07,clubs,france,Saint-Étienne,Nimes Olympique,A,3f47b14ab780ae8f
+1991-12-07,clubs,france,Rennes,Monaco,H,3f73762ddb9ab63e
+1991-12-07,clubs,france,Nimes Olympique,Saint-Étienne,H,c100465ffa449fef
+1991-12-07,clubs,france,Nantes,Lille,A,1c47a877841daf6a
+1991-12-07,clubs,france,Lille,Nantes,H,974cd1198b072da2
+1991-12-07,clubs,france,Le Havre,As Cannes,A,dcaf867bea8510e3
+1991-12-07,clubs,france,FC Sochaux,Toulouse,H,96a24f08840ded0b
+1991-12-07,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+1991-12-07,clubs,france,Auxerre,Sporting Toulon Var,A,d7af7b19f7f8def1
+1991-12-07,clubs,france,As Nancy,Olympique Lyon,A,1637d0f871dc31d6
+1991-12-07,clubs,england,West Ham United,Everton,A,c77255001a044529
+1991-12-07,clubs,england,Tottenham Hotspur,Notts County,H,25a0d26910338323
+1991-12-07,clubs,england,Sheffield Wednesday,Chelsea,H,5052776f2d98140c
+1991-12-07,clubs,england,Sheffield United,Queens Park Rangers,A,a5931004d8ce1e58
+1991-12-07,clubs,england,Queens Park Rangers,Sheffield United,H,46b23e07d173bd4c
+1991-12-07,clubs,england,Oldham Athletic,Afc Wimbledon,A,51e94651d4ecdc32
+1991-12-07,clubs,england,Notts County,Tottenham Hotspur,A,2a7bf37996516cc5
+1991-12-07,clubs,england,Norwich City,Crystal Palace,H,a1caf3f1280705de
+1991-12-07,clubs,england,Luton Town,Leeds United,H,f37652b686c5b674
+1991-12-07,clubs,england,Crystal Palace,Norwich City,A,a199ecbe76e72e92
+1991-12-07,clubs,england,Afc Wimbledon,Oldham Athletic,H,d863e9b57450bd14
+1991-12-06,clubs,germany,Fortuna Duesseldorf,1 FC Nuernberg,H,1194a6ceca28683d
+1991-12-06,clubs,germany,1 FC Nuernberg,Fortuna Duesseldorf,A,2d772881db7ee61e
+1991-12-06,clubs,france,SM Caen,Lens,H,e3ba7ed771d170c5
+1991-12-05,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+1991-12-01,clubs,turkey,Trabzonspor,Beşiktaş,H,1c1547d5b6f6009d
+1991-12-01,clubs,turkey,Sariyer SK,Adana Demirspor,A,234a68fbb083678a
+1991-12-01,clubs,turkey,Samsunspor,Mke Ankaraguecue,A,ae9156800b369f56
+1991-12-01,clubs,turkey,Mke Ankaraguecue,Samsunspor,H,507b1759dca82a20
+1991-12-01,clubs,turkey,Konyaspor,Altay Izmir,H,60810f5b599aa592
+1991-12-01,clubs,turkey,Gaziantepspor,Bakirkoeyspor,A,8c2efdad726cc7f7
+1991-12-01,clubs,turkey,Bursaspor,Aydinspor,H,7b7562c06b8a1f4a
+1991-12-01,clubs,turkey,Bakirkoeyspor,Gaziantepspor,H,fcfb500cfbfb50ac
+1991-12-01,clubs,turkey,Aydinspor,Bursaspor,A,f8fe0172eabbceaf
+1991-12-01,clubs,turkey,Altay Izmir,Konyaspor,A,3512008f1ede8764
+1991-12-01,clubs,turkey,Adana Demirspor,Sariyer SK,H,dac6d1f94565f6c3
+1991-12-01,clubs,spain,Sporting Gijon,Real Sociedad,A,23692ccd7bf0969e
+1991-12-01,clubs,spain,Sevilla,Real Zaragoza,A,ef97e4a2ea8c284e
+1991-12-01,clubs,spain,Real Zaragoza,Sevilla,H,3aaf22a01a31d948
+1991-12-01,clubs,spain,Real Valladolid,Atlético Madrid,A,483cca08a44a67f8
+1991-12-01,clubs,spain,Real Oviedo,Athletic Club,H,32ddc885bee8f483
+1991-12-01,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+1991-12-01,clubs,spain,Deportivo La Coruna,Burgos CF,A,998b67da988e154f
+1991-12-01,clubs,spain,Cadiz CF,Osasuna,A,bd65d0e716a72833
+1991-12-01,clubs,spain,Burgos CF,Deportivo La Coruna,H,98f62f15cedf4343
+1991-12-01,clubs,spain,Atlético Madrid,Real Valladolid,H,1ef82b6cf3def52f
+1991-12-01,clubs,spain,Athletic Club,Real Oviedo,A,3bb43948b1939e13
+1991-12-01,clubs,italy,US Foggia,Hellas Verona,A,06fa9faf4bdf34d5
+1991-12-01,clubs,italy,US Cremonese,Acf Fiorentina,H,6615ec7986778352
+1991-12-01,clubs,italy,Inter,Milan,H,acd92853e730ad67
+1991-12-01,clubs,italy,Genoa,As Bari,A,71bb1761b09d38c9
+1991-12-01,clubs,italy,Cagliari,Ascoli Calcio,H,2f332565ffb7a651
+1991-12-01,clubs,italy,Ascoli Calcio,Cagliari,A,55fba681b4f8db29
+1991-12-01,clubs,italy,As Bari,Genoa,H,f13d9b6fa3b70646
+1991-12-01,clubs,france,Saint-Étienne,SM Caen,H,3f47b14ab780ae8f
+1991-12-01,clubs,france,SM Caen,Saint-Étienne,A,e3ba7ed771d170c5
+1991-12-01,clubs,england,Tottenham Hotspur,Arsenal FC,A,25a0d26910338323
+1991-11-30,clubs,turkey,Genclerbirligi,Fenerbahçe,A,015743e659748b35
+1991-11-30,clubs,turkey,Fenerbahçe,Genclerbirligi,H,cdec96e18b6e5aa9
+1991-11-30,clubs,spain,Albacete,FC Barcelona,H,c4e3d58523be237e
+1991-11-30,clubs,germany,MSV Duisburg,Stuttgart,A,f27b2943fd2e8983
+1991-11-30,clubs,germany,Hansa Rostock,1 FC Nuernberg,A,edef767088fcf0a1
+1991-11-30,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+1991-11-30,clubs,germany,Fortuna Duesseldorf,Eintracht Frankfurt,A,1194a6ceca28683d
+1991-11-30,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+1991-11-30,clubs,germany,Dynamo Dresden,1 FC Kaiserslautern,A,7f53e7db07511528
+1991-11-30,clubs,germany,Bochum,1 FC Koeln,A,f586ffaae049a797
+1991-11-30,clubs,germany,Bayern München,Werder Bremen,H,6d3ab0369ba1e3aa
+1991-11-30,clubs,germany,1 FC Nuernberg,Hansa Rostock,H,2d772881db7ee61e
+1991-11-30,clubs,germany,1 FC Koeln,Bochum,H,636145dd661f95ad
+1991-11-30,clubs,france,Toulouse,Nimes Olympique,H,b65339060b103baf
+1991-11-30,clubs,france,Sporting Toulon Var,Lens,A,81efc8044de13cc1
+1991-11-30,clubs,france,Nimes Olympique,Toulouse,A,c100465ffa449fef
+1991-11-30,clubs,france,Lille,Le Havre,A,974cd1198b072da2
+1991-11-30,clubs,france,Le Havre,Lille,H,dcaf867bea8510e3
+1991-11-30,clubs,france,FC Sochaux,FC Metz,H,96a24f08840ded0b
+1991-11-30,clubs,france,FC Metz,FC Sochaux,A,31dceea6663d8e3c
+1991-11-30,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+1991-11-30,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+1991-11-30,clubs,england,West Ham United,Sheffield Wednesday,H,c77255001a044529
+1991-11-30,clubs,england,Sheffield Wednesday,West Ham United,A,5052776f2d98140c
+1991-11-30,clubs,england,Sheffield United,Luton Town,H,a5931004d8ce1e58
+1991-11-30,clubs,england,Queens Park Rangers,Notts County,A,46b23e07d173bd4c
+1991-11-30,clubs,england,Oldham Athletic,Aston Villa,H,51e94651d4ecdc32
+1991-11-30,clubs,england,Notts County,Queens Park Rangers,H,2a7bf37996516cc5
+1991-11-30,clubs,england,Norwich City,Liverpool,A,a1caf3f1280705de
+1991-11-30,clubs,england,Luton Town,Sheffield United,A,f37652b686c5b674
+1991-11-30,clubs,england,Crystal Palace,Manchester United,H,a199ecbe76e72e92
+1991-11-30,clubs,england,Afc Wimbledon,Manchester City,A,d863e9b57450bd14
+1991-11-29,clubs,germany,Stuttgarter Kickers,Sg Wattenscheid 09,A,f3b31f125b7f2d6d
+1991-11-29,clubs,germany,Sg Wattenscheid 09,Stuttgarter Kickers,H,522825d3d612ed54
+1991-11-29,clubs,germany,Karlsruher SC,Borussia Dortmund,A,29cc8ab90bcf2309
+1991-11-29,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+1991-11-29,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,A,570bcf3e433ddfaa
+1991-11-29,clubs,france,Rennes,Nantes,A,3f73762ddb9ab63e
+1991-11-29,clubs,france,Nantes,Rennes,H,1c47a877841daf6a
+1991-11-27,clubs,UEFA EL,Trabzonspor,B 1903 Kobenhavn,A,1c1547d5b6f6009d
+1991-11-27,clubs,UEFA EL,Sigma Olomouc,Hamburger SV,A,64648ab43d848de3
+1991-11-27,clubs,UEFA EL,Neuchatel Xamax FCS,Real Madrid,H,f18c887462251b70
+1991-11-27,clubs,UEFA EL,Hamburger SV,Sigma Olomouc,H,0dad850772c36082
+1991-11-27,clubs,UEFA EL,Gent,Dinamo Moskva,H,b53366287b3726f9
+1991-11-27,clubs,UEFA EL,Genoa,FCSB,A,71bb1761b09d38c9
+1991-11-27,clubs,UEFA EL,FCSB,Genoa,H,61f61d9c3b2878c0
+1991-11-27,clubs,UEFA EL,FC Wacker Innsbruck,Liverpool,H,beb9950e9c9fb0be
+1991-11-27,clubs,UEFA EL,Dinamo Moskva,Gent,A,3d586b978b1f4093
+1991-11-27,clubs,UEFA EL,B 1903 Kobenhavn,Trabzonspor,H,794fb51024b88e59
+1991-11-27,clubs,UEFA CL,Panathinaikos,Anderlecht,A,f590bb2f39f34480
+1991-11-27,clubs,UEFA CL,Dynamo Kyiv,Benfica,H,6998da47fb409b76
+1991-11-27,clubs,UEFA CL,Crvena zvezda,Sampdoria,A,60f41d4a1552df51
+1991-11-27,clubs,UEFA CL,Anderlecht,Panathinaikos,H,8e6ad73138ba2487
+1991-11-24,clubs,turkey,Sariyer SK,Fenerbahçe,H,234a68fbb083678a
+1991-11-24,clubs,turkey,Samsunspor,Bakirkoeyspor,H,ae9156800b369f56
+1991-11-24,clubs,turkey,Mke Ankaraguecue,Altay Izmir,A,507b1759dca82a20
+1991-11-24,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+1991-11-24,clubs,turkey,Genclerbirligi,Konyaspor,H,015743e659748b35
+1991-11-24,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+1991-11-24,clubs,turkey,Fenerbahçe,Sariyer SK,A,cdec96e18b6e5aa9
+1991-11-24,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+1991-11-24,clubs,turkey,Bakirkoeyspor,Samsunspor,A,fcfb500cfbfb50ac
+1991-11-24,clubs,turkey,Aydinspor,Galatasaray,H,f8fe0172eabbceaf
+1991-11-24,clubs,turkey,Altay Izmir,Mke Ankaraguecue,H,3512008f1ede8764
+1991-11-24,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+1991-11-24,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+1991-11-24,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1991-11-24,clubs,spain,Real Valladolid,Real Oviedo,H,483cca08a44a67f8
+1991-11-24,clubs,spain,Real Oviedo,Real Valladolid,A,32ddc885bee8f483
+1991-11-24,clubs,spain,Espanyol,Sporting Gijon,A,a5f4b83ebe727ff6
+1991-11-24,clubs,spain,Deportivo La Coruna,Albacete,H,998b67da988e154f
+1991-11-24,clubs,spain,Cadiz CF,Atlético Madrid,H,bd65d0e716a72833
+1991-11-24,clubs,spain,Burgos CF,CD Logrones,A,98f62f15cedf4343
+1991-11-24,clubs,spain,Atlético Madrid,Cadiz CF,A,1ef82b6cf3def52f
+1991-11-24,clubs,spain,Athletic Club,Real Zaragoza,H,3bb43948b1939e13
+1991-11-24,clubs,spain,Albacete,Deportivo La Coruna,A,c4e3d58523be237e
+1991-11-24,clubs,italy,US Foggia,Atalanta,H,06fa9faf4bdf34d5
+1991-11-24,clubs,italy,US Cremonese,Milan,A,6615ec7986778352
+1991-11-24,clubs,italy,Inter,Parma,A,acd92853e730ad67
+1991-11-24,clubs,italy,Genoa,Cagliari,H,71bb1761b09d38c9
+1991-11-24,clubs,italy,Cagliari,Genoa,A,2f332565ffb7a651
+1991-11-24,clubs,italy,Ascoli Calcio,Juventus FC,H,55fba681b4f8db29
+1991-11-24,clubs,italy,As Bari,Napoli,A,f13d9b6fa3b70646
+1991-11-23,clubs,turkey,Trabzonspor,Boluspor,A,1c1547d5b6f6009d
+1991-11-23,clubs,turkey,Adana Demirspor,Beşiktaş,A,dac6d1f94565f6c3
+1991-11-23,clubs,germany,MSV Duisburg,Borussia Dortmund,A,f27b2943fd2e8983
+1991-11-23,clubs,germany,Karlsruher SC,Bayern München,A,29cc8ab90bcf2309
+1991-11-23,clubs,germany,Hansa Rostock,Eintracht Frankfurt,A,edef767088fcf0a1
+1991-11-23,clubs,germany,Hamburger SV,Fortuna Duesseldorf,H,0dad850772c36082
+1991-11-23,clubs,germany,Fortuna Duesseldorf,Hamburger SV,A,1194a6ceca28683d
+1991-11-23,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,A,b3cb1e35d67cd10e
+1991-11-23,clubs,germany,Bayern München,Karlsruher SC,H,6d3ab0369ba1e3aa
+1991-11-23,clubs,germany,Bayer Leverkusen,Stuttgart,A,570bcf3e433ddfaa
+1991-11-23,clubs,germany,1 FC Nuernberg,Werder Bremen,H,2d772881db7ee61e
+1991-11-23,clubs,france,Toulouse,Sporting Toulon Var,A,b65339060b103baf
+1991-11-23,clubs,france,Sporting Toulon Var,Toulouse,H,81efc8044de13cc1
+1991-11-23,clubs,france,Saint-Étienne,Rennes,A,3f47b14ab780ae8f
+1991-11-23,clubs,france,SM Caen,FC Sochaux,H,e3ba7ed771d170c5
+1991-11-23,clubs,france,Rennes,Saint-Étienne,H,3f73762ddb9ab63e
+1991-11-23,clubs,france,Nimes Olympique,FC Metz,A,c100465ffa449fef
+1991-11-23,clubs,france,Nantes,Olympique Lyon,A,1c47a877841daf6a
+1991-11-23,clubs,france,Lille,Auxerre,H,974cd1198b072da2
+1991-11-23,clubs,france,Le Havre,Monaco,A,dcaf867bea8510e3
+1991-11-23,clubs,france,FC Sochaux,SM Caen,A,96a24f08840ded0b
+1991-11-23,clubs,france,FC Metz,Nimes Olympique,H,31dceea6663d8e3c
+1991-11-23,clubs,france,Auxerre,Lille,A,d7af7b19f7f8def1
+1991-11-23,clubs,france,As Nancy,Montpellier,A,1637d0f871dc31d6
+1991-11-23,clubs,england,West Ham United,Manchester United,A,c77255001a044529
+1991-11-23,clubs,england,Tottenham Hotspur,Sheffield United,H,25a0d26910338323
+1991-11-23,clubs,england,Sheffield Wednesday,Arsenal FC,H,5052776f2d98140c
+1991-11-23,clubs,england,Sheffield United,Tottenham Hotspur,A,a5931004d8ce1e58
+1991-11-23,clubs,england,Queens Park Rangers,Oldham Athletic,H,46b23e07d173bd4c
+1991-11-23,clubs,england,Oldham Athletic,Queens Park Rangers,A,51e94651d4ecdc32
+1991-11-23,clubs,england,Notts County,Everton,A,2a7bf37996516cc5
+1991-11-23,clubs,england,Norwich City,Coventry City,H,a1caf3f1280705de
+1991-11-23,clubs,england,Luton Town,Manchester City,H,f37652b686c5b674
+1991-11-23,clubs,england,Crystal Palace,Nottingham Forest,A,a199ecbe76e72e92
+1991-11-23,clubs,england,Afc Wimbledon,Liverpool,H,d863e9b57450bd14
+1991-11-22,clubs,germany,Stuttgarter Kickers,Bochum,A,f3b31f125b7f2d6d
+1991-11-22,clubs,germany,Sg Wattenscheid 09,Borussia M'gladbach,A,522825d3d612ed54
+1991-11-22,clubs,germany,Borussia M'gladbach,Sg Wattenscheid 09,H,ece04803587fb1db
+1991-11-22,clubs,germany,Bochum,Stuttgarter Kickers,H,f586ffaae049a797
+1991-11-17,clubs,turkey,Trabzonspor,Galatasaray,A,1c1547d5b6f6009d
+1991-11-17,clubs,turkey,Sariyer SK,Konyaspor,A,234a68fbb083678a
+1991-11-17,clubs,turkey,Samsunspor,Bursaspor,A,ae9156800b369f56
+1991-11-17,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+1991-11-17,clubs,turkey,Konyaspor,Sariyer SK,H,60810f5b599aa592
+1991-11-17,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+1991-11-17,clubs,turkey,Gaziantepspor,Aydinspor,A,8c2efdad726cc7f7
+1991-11-17,clubs,turkey,Bursaspor,Samsunspor,H,7b7562c06b8a1f4a
+1991-11-17,clubs,turkey,Bakirkoeyspor,Altay Izmir,H,fcfb500cfbfb50ac
+1991-11-17,clubs,turkey,Aydinspor,Gaziantepspor,H,f8fe0172eabbceaf
+1991-11-17,clubs,turkey,Altay Izmir,Bakirkoeyspor,A,3512008f1ede8764
+1991-11-17,clubs,turkey,Adana Demirspor,Boluspor,H,dac6d1f94565f6c3
+1991-11-17,clubs,spain,Sporting Gijon,Mallorca,A,23692ccd7bf0969e
+1991-11-17,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+1991-11-17,clubs,spain,Real Zaragoza,Real Valladolid,H,3aaf22a01a31d948
+1991-11-17,clubs,spain,Real Valladolid,Real Zaragoza,A,483cca08a44a67f8
+1991-11-17,clubs,spain,Real Oviedo,Cadiz CF,H,32ddc885bee8f483
+1991-11-17,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+1991-11-17,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+1991-11-17,clubs,spain,Cadiz CF,Real Oviedo,A,bd65d0e716a72833
+1991-11-17,clubs,spain,Burgos CF,Real Madrid,H,98f62f15cedf4343
+1991-11-17,clubs,spain,Atlético Madrid,CD Tenerife,H,1ef82b6cf3def52f
+1991-11-17,clubs,spain,Albacete,CD Logrones,H,c4e3d58523be237e
+1991-11-17,clubs,italy,US Foggia,US Cremonese,A,06fa9faf4bdf34d5
+1991-11-17,clubs,italy,US Cremonese,US Foggia,H,6615ec7986778352
+1991-11-17,clubs,italy,Inter,Ascoli Calcio,H,acd92853e730ad67
+1991-11-17,clubs,italy,Genoa,Hellas Verona,A,71bb1761b09d38c9
+1991-11-17,clubs,italy,Cagliari,Parma,H,2f332565ffb7a651
+1991-11-17,clubs,italy,Ascoli Calcio,Inter,A,55fba681b4f8db29
+1991-11-17,clubs,italy,As Bari,Lazio,H,f13d9b6fa3b70646
+1991-11-17,clubs,england,West Ham United,Liverpool,H,c77255001a044529
+1991-11-17,clubs,england,Sheffield Wednesday,Sheffield United,A,5052776f2d98140c
+1991-11-17,clubs,england,Sheffield United,Sheffield Wednesday,H,a5931004d8ce1e58
+1991-11-16,clubs,turkey,Fenerbahçe,Beşiktaş,H,cdec96e18b6e5aa9
+1991-11-16,clubs,spain,Athletic Club,Real Sociedad,A,3bb43948b1939e13
+1991-11-16,clubs,germany,Stuttgarter Kickers,Borussia M'gladbach,H,f3b31f125b7f2d6d
+1991-11-16,clubs,germany,Karlsruher SC,1 FC Nuernberg,H,29cc8ab90bcf2309
+1991-11-16,clubs,germany,Hansa Rostock,Hamburger SV,H,edef767088fcf0a1
+1991-11-16,clubs,germany,Hamburger SV,Hansa Rostock,A,0dad850772c36082
+1991-11-16,clubs,germany,Fortuna Duesseldorf,1 FC Kaiserslautern,H,1194a6ceca28683d
+1991-11-16,clubs,germany,FC Schalke 04,1 FC Koeln,H,b3cb1e35d67cd10e
+1991-11-16,clubs,germany,Dynamo Dresden,Bochum,H,7f53e7db07511528
+1991-11-16,clubs,germany,Borussia M'gladbach,Stuttgarter Kickers,A,ece04803587fb1db
+1991-11-16,clubs,germany,Bochum,Dynamo Dresden,A,f586ffaae049a797
+1991-11-16,clubs,germany,Bayer Leverkusen,Borussia Dortmund,H,570bcf3e433ddfaa
+1991-11-16,clubs,germany,1 FC Nuernberg,Karlsruher SC,A,2d772881db7ee61e
+1991-11-16,clubs,germany,1 FC Koeln,FC Schalke 04,A,636145dd661f95ad
+1991-11-16,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+1991-11-16,clubs,france,Sporting Toulon Var,FC Metz,A,81efc8044de13cc1
+1991-11-16,clubs,france,Saint-Étienne,PSG,H,3f47b14ab780ae8f
+1991-11-16,clubs,france,SM Caen,Nimes Olympique,A,e3ba7ed771d170c5
+1991-11-16,clubs,france,Rennes,Toulouse,A,3f73762ddb9ab63e
+1991-11-16,clubs,france,Nimes Olympique,SM Caen,H,c100465ffa449fef
+1991-11-16,clubs,france,Nantes,As Cannes,H,1c47a877841daf6a
+1991-11-16,clubs,france,Lille,Lens,A,974cd1198b072da2
+1991-11-16,clubs,france,Le Havre,Montpellier,H,dcaf867bea8510e3
+1991-11-16,clubs,france,FC Sochaux,As Nancy,H,96a24f08840ded0b
+1991-11-16,clubs,france,FC Metz,Sporting Toulon Var,H,31dceea6663d8e3c
+1991-11-16,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+1991-11-16,clubs,france,As Nancy,FC Sochaux,A,1637d0f871dc31d6
+1991-11-16,clubs,england,Tottenham Hotspur,Luton Town,H,25a0d26910338323
+1991-11-16,clubs,england,Queens Park Rangers,Leeds United,A,46b23e07d173bd4c
+1991-11-16,clubs,england,Oldham Athletic,Arsenal FC,H,51e94651d4ecdc32
+1991-11-16,clubs,england,Notts County,Aston Villa,A,2a7bf37996516cc5
+1991-11-16,clubs,england,Norwich City,Chelsea,A,a1caf3f1280705de
+1991-11-16,clubs,england,Luton Town,Tottenham Hotspur,A,f37652b686c5b674
+1991-11-16,clubs,england,Crystal Palace,Southampton,H,a199ecbe76e72e92
+1991-11-16,clubs,england,Afc Wimbledon,Everton,A,d863e9b57450bd14
+1991-11-15,clubs,germany,Sg Wattenscheid 09,Stuttgart,H,522825d3d612ed54
+1991-11-15,clubs,germany,MSV Duisburg,Bayern München,H,f27b2943fd2e8983
+1991-11-15,clubs,germany,Bayern München,MSV Duisburg,A,6d3ab0369ba1e3aa
+1991-11-10,clubs,turkey,Samsunspor,Galatasaray,H,ae9156800b369f56
+1991-11-10,clubs,spain,Sporting Gijon,Burgos CF,H,23692ccd7bf0969e
+1991-11-10,clubs,spain,Sevilla,Mallorca,H,ef97e4a2ea8c284e
+1991-11-10,clubs,spain,Real Zaragoza,Cadiz CF,A,3aaf22a01a31d948
+1991-11-10,clubs,spain,Real Valladolid,Real Sociedad,H,483cca08a44a67f8
+1991-11-10,clubs,spain,Real Oviedo,CD Tenerife,A,32ddc885bee8f483
+1991-11-10,clubs,spain,Espanyol,Athletic Club,A,a5f4b83ebe727ff6
+1991-11-10,clubs,spain,Deportivo La Coruna,CD Logrones,A,998b67da988e154f
+1991-11-10,clubs,spain,Cadiz CF,Real Zaragoza,H,bd65d0e716a72833
+1991-11-10,clubs,spain,Burgos CF,Sporting Gijon,A,98f62f15cedf4343
+1991-11-10,clubs,spain,Athletic Club,Espanyol,H,3bb43948b1939e13
+1991-11-10,clubs,spain,Albacete,Real Madrid,A,c4e3d58523be237e
+1991-11-10,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+1991-11-09,clubs,spain,Atlético Madrid,Valencia,A,1ef82b6cf3def52f
+1991-11-09,clubs,germany,Stuttgarter Kickers,Dynamo Dresden,A,f3b31f125b7f2d6d
+1991-11-09,clubs,germany,Karlsruher SC,Eintracht Frankfurt,A,29cc8ab90bcf2309
+1991-11-09,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,A,edef767088fcf0a1
+1991-11-09,clubs,germany,Fortuna Duesseldorf,1 FC Koeln,A,1194a6ceca28683d
+1991-11-09,clubs,germany,FC Schalke 04,Bochum,A,b3cb1e35d67cd10e
+1991-11-09,clubs,germany,Dynamo Dresden,Stuttgarter Kickers,H,7f53e7db07511528
+1991-11-09,clubs,germany,Borussia M'gladbach,Stuttgart,A,ece04803587fb1db
+1991-11-09,clubs,germany,Bochum,FC Schalke 04,H,f586ffaae049a797
+1991-11-09,clubs,germany,Bayern München,Bayer Leverkusen,H,6d3ab0369ba1e3aa
+1991-11-09,clubs,germany,Bayer Leverkusen,Bayern München,A,570bcf3e433ddfaa
+1991-11-09,clubs,germany,1 FC Koeln,Fortuna Duesseldorf,H,636145dd661f95ad
+1991-11-09,clubs,france,Toulouse,PSG,A,b65339060b103baf
+1991-11-09,clubs,france,Sporting Toulon Var,Nimes Olympique,H,81efc8044de13cc1
+1991-11-09,clubs,france,Saint-Étienne,Lille,A,3f47b14ab780ae8f
+1991-11-09,clubs,france,SM Caen,FC Metz,H,e3ba7ed771d170c5
+1991-11-09,clubs,france,Rennes,FC Sochaux,H,3f73762ddb9ab63e
+1991-11-09,clubs,france,Nimes Olympique,Sporting Toulon Var,A,c100465ffa449fef
+1991-11-09,clubs,france,Nantes,Monaco,A,1c47a877841daf6a
+1991-11-09,clubs,france,Lille,Saint-Étienne,H,974cd1198b072da2
+1991-11-09,clubs,france,Le Havre,As Nancy,A,dcaf867bea8510e3
+1991-11-09,clubs,france,FC Sochaux,Rennes,A,96a24f08840ded0b
+1991-11-09,clubs,france,FC Metz,SM Caen,A,31dceea6663d8e3c
+1991-11-09,clubs,france,Auxerre,As Cannes,A,d7af7b19f7f8def1
+1991-11-09,clubs,france,As Nancy,Le Havre,H,1637d0f871dc31d6
+1991-11-08,clubs,germany,Sg Wattenscheid 09,Borussia Dortmund,A,522825d3d612ed54
+1991-11-08,clubs,germany,MSV Duisburg,1 FC Nuernberg,A,f27b2943fd2e8983
+1991-11-08,clubs,germany,1 FC Nuernberg,MSV Duisburg,H,2d772881db7ee61e
+1991-11-06,clubs,UEFA EL,Utrecht,Real Madrid,A,4c9fc7806eac6807
+1991-11-06,clubs,UEFA EL,Trabzonspor,Olympique Lyon,H,1c1547d5b6f6009d
+1991-11-06,clubs,UEFA EL,Torpedo Moskva,Sigma Olomouc,H,b92ad83d8fd3d092
+1991-11-06,clubs,UEFA EL,Sporting Gijon,FCSB,A,23692ccd7bf0969e
+1991-11-06,clubs,UEFA EL,Spartak Moskva,AEK Athens,A,302b836939dee09c
+1991-11-06,clubs,UEFA EL,Sigma Olomouc,Torpedo Moskva,A,64648ab43d848de3
+1991-11-06,clubs,UEFA EL,Rot Weiss Erfurt,Ajax,A,ca1396b8200cd807
+1991-11-06,clubs,UEFA EL,PAOK,FC Wacker Innsbruck,A,f7b8af3fa00ec36f
+1991-11-06,clubs,UEFA EL,Neuchatel Xamax FCS,Celtic,A,f18c887462251b70
+1991-11-06,clubs,UEFA EL,Hamburger SV,CSKA Sofia,A,0dad850772c36082
+1991-11-06,clubs,UEFA EL,Gent,Eintracht Frankfurt,A,b53366287b3726f9
+1991-11-06,clubs,UEFA EL,Genoa,Dinamo Bucureşti,A,71bb1761b09d38c9
+1991-11-06,clubs,UEFA EL,FCSB,Sporting Gijon,H,61f61d9c3b2878c0
+1991-11-06,clubs,UEFA EL,FC Wacker Innsbruck,PAOK,H,beb9950e9c9fb0be
+1991-11-06,clubs,UEFA EL,Dinamo Moskva,As Cannes,H,3d586b978b1f4093
+1991-11-06,clubs,UEFA EL,Dinamo Bucureşti,Genoa,H,3d047f8a1c462581
+1991-11-06,clubs,UEFA EL,Celtic,Neuchatel Xamax FCS,H,5ff21c31a72bcce9
+1991-11-06,clubs,UEFA EL,CSKA Sofia,Hamburger SV,H,dac3a5dcc48cb13f
+1991-11-06,clubs,UEFA EL,Boavista FC,Torino,H,ae581823724356b5
+1991-11-06,clubs,UEFA EL,Bayern München,B 1903 Kobenhavn,H,6d3ab0369ba1e3aa
+1991-11-06,clubs,UEFA EL,B 1903 Kobenhavn,Bayern München,A,794fb51024b88e59
+1991-11-06,clubs,UEFA EL,Auxerre,Liverpool,A,d7af7b19f7f8def1
+1991-11-06,clubs,UEFA CL,Panathinaikos,IFK Göteborg,A,f590bb2f39f34480
+1991-11-06,clubs,UEFA CL,PSV,Anderlecht,A,4b6c2d05910d1733
+1991-11-06,clubs,UEFA CL,IFK Göteborg,Panathinaikos,H,dba59b9581effe9e
+1991-11-06,clubs,UEFA CL,Dynamo Kyiv,Brøndby,A,6998da47fb409b76
+1991-11-06,clubs,UEFA CL,Crvena zvezda,Apollon,A,60f41d4a1552df51
+1991-11-06,clubs,UEFA CL,Budapest Honved,Sampdoria,A,a66cd8ed0f1d3eef
+1991-11-06,clubs,UEFA CL,Brøndby,Dynamo Kyiv,H,0791c7761ef197dc
+1991-11-06,clubs,UEFA CL,Apollon,Crvena zvezda,H,6e38d2d68a1f27a2
+1991-11-06,clubs,UEFA CL,Anderlecht,PSV,H,8e6ad73138ba2487
+1991-11-03,clubs,turkey,Trabzonspor,Adana Demirspor,H,1c1547d5b6f6009d
+1991-11-03,clubs,turkey,Samsunspor,Aydinspor,H,ae9156800b369f56
+1991-11-03,clubs,turkey,Genclerbirligi,Bakirkoeyspor,H,015743e659748b35
+1991-11-03,clubs,turkey,Fenerbahçe,Boluspor,A,cdec96e18b6e5aa9
+1991-11-03,clubs,turkey,Bursaspor,Altay Izmir,A,7b7562c06b8a1f4a
+1991-11-03,clubs,turkey,Bakirkoeyspor,Genclerbirligi,A,fcfb500cfbfb50ac
+1991-11-03,clubs,turkey,Aydinspor,Samsunspor,A,f8fe0172eabbceaf
+1991-11-03,clubs,turkey,Altay Izmir,Bursaspor,H,3512008f1ede8764
+1991-11-03,clubs,turkey,Adana Demirspor,Trabzonspor,A,dac6d1f94565f6c3
+1991-11-03,clubs,spain,Sporting Gijon,Albacete,A,23692ccd7bf0969e
+1991-11-03,clubs,spain,Sevilla,Burgos CF,A,ef97e4a2ea8c284e
+1991-11-03,clubs,spain,Real Zaragoza,CD Tenerife,H,3aaf22a01a31d948
+1991-11-03,clubs,spain,Real Valladolid,Espanyol,A,483cca08a44a67f8
+1991-11-03,clubs,spain,Real Oviedo,Valencia,H,32ddc885bee8f483
+1991-11-03,clubs,spain,Espanyol,Real Valladolid,H,a5f4b83ebe727ff6
+1991-11-03,clubs,spain,Cadiz CF,Real Sociedad,A,bd65d0e716a72833
+1991-11-03,clubs,spain,Burgos CF,Sevilla,H,98f62f15cedf4343
+1991-11-03,clubs,spain,Athletic Club,Mallorca,A,3bb43948b1939e13
+1991-11-03,clubs,spain,Albacete,Sporting Gijon,H,c4e3d58523be237e
+1991-11-03,clubs,italy,US Foggia,As Bari,H,06fa9faf4bdf34d5
+1991-11-03,clubs,italy,US Cremonese,Ascoli Calcio,A,6615ec7986778352
+1991-11-03,clubs,italy,Inter,Torino,A,acd92853e730ad67
+1991-11-03,clubs,italy,Genoa,Atalanta,H,71bb1761b09d38c9
+1991-11-03,clubs,italy,Cagliari,Acf Fiorentina,A,2f332565ffb7a651
+1991-11-03,clubs,italy,Ascoli Calcio,US Cremonese,H,55fba681b4f8db29
+1991-11-03,clubs,italy,As Bari,US Foggia,A,f13d9b6fa3b70646
+1991-11-02,clubs,turkey,Sariyer SK,Mke Ankaraguecue,H,234a68fbb083678a
+1991-11-02,clubs,turkey,Mke Ankaraguecue,Sariyer SK,A,507b1759dca82a20
+1991-11-02,clubs,turkey,Konyaspor,Beşiktaş,A,60810f5b599aa592
+1991-11-02,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+1991-11-02,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+1991-11-02,clubs,spain,Atlético Madrid,Osasuna,H,1ef82b6cf3def52f
+1991-11-02,clubs,germany,Stuttgarter Kickers,Stuttgart,A,f3b31f125b7f2d6d
+1991-11-02,clubs,germany,Karlsruher SC,Hamburger SV,H,29cc8ab90bcf2309
+1991-11-02,clubs,germany,Hansa Rostock,1 FC Koeln,H,edef767088fcf0a1
+1991-11-02,clubs,germany,Hamburger SV,Karlsruher SC,A,0dad850772c36082
+1991-11-02,clubs,germany,Fortuna Duesseldorf,Bochum,H,1194a6ceca28683d
+1991-11-02,clubs,germany,FC Schalke 04,Dynamo Dresden,H,b3cb1e35d67cd10e
+1991-11-02,clubs,germany,Dynamo Dresden,FC Schalke 04,A,7f53e7db07511528
+1991-11-02,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+1991-11-02,clubs,germany,Bochum,Fortuna Duesseldorf,A,f586ffaae049a797
+1991-11-02,clubs,germany,Bayer Leverkusen,1 FC Nuernberg,H,570bcf3e433ddfaa
+1991-11-02,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,A,2d772881db7ee61e
+1991-11-02,clubs,germany,1 FC Koeln,Hansa Rostock,A,636145dd661f95ad
+1991-11-02,clubs,france,Toulouse,Lille,H,b65339060b103baf
+1991-11-02,clubs,france,Sporting Toulon Var,SM Caen,A,81efc8044de13cc1
+1991-11-02,clubs,france,SM Caen,Sporting Toulon Var,H,e3ba7ed771d170c5
+1991-11-02,clubs,france,Rennes,Nimes Olympique,A,3f73762ddb9ab63e
+1991-11-02,clubs,france,Nimes Olympique,Rennes,H,c100465ffa449fef
+1991-11-02,clubs,france,Nantes,Le Havre,H,1c47a877841daf6a
+1991-11-02,clubs,france,Lille,Toulouse,A,974cd1198b072da2
+1991-11-02,clubs,france,Le Havre,Nantes,A,dcaf867bea8510e3
+1991-11-02,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+1991-11-02,clubs,england,West Ham United,Arsenal FC,A,c77255001a044529
+1991-11-02,clubs,england,Tottenham Hotspur,Sheffield Wednesday,A,25a0d26910338323
+1991-11-02,clubs,england,Sheffield Wednesday,Tottenham Hotspur,H,5052776f2d98140c
+1991-11-02,clubs,england,Sheffield United,Manchester United,A,a5931004d8ce1e58
+1991-11-02,clubs,england,Queens Park Rangers,Aston Villa,H,46b23e07d173bd4c
+1991-11-02,clubs,england,Oldham Athletic,Notts County,A,51e94651d4ecdc32
+1991-11-02,clubs,england,Notts County,Oldham Athletic,H,2a7bf37996516cc5
+1991-11-02,clubs,england,Norwich City,Nottingham Forest,H,a1caf3f1280705de
+1991-11-02,clubs,england,Luton Town,Everton,H,f37652b686c5b674
+1991-11-02,clubs,england,Crystal Palace,Liverpool,A,a199ecbe76e72e92
+1991-11-02,clubs,england,Afc Wimbledon,Leeds United,H,d863e9b57450bd14
+1991-11-01,clubs,germany,Sg Wattenscheid 09,Bayern München,H,522825d3d612ed54
+1991-11-01,clubs,germany,MSV Duisburg,Eintracht Frankfurt,H,f27b2943fd2e8983
+1991-11-01,clubs,germany,Bayern München,Sg Wattenscheid 09,A,6d3ab0369ba1e3aa
+1991-11-01,clubs,france,Saint-Étienne,Montpellier,H,3f47b14ab780ae8f
+1991-11-01,clubs,france,FC Metz,Olympique Lyon,H,31dceea6663d8e3c
+1991-11-01,clubs,france,As Nancy,Olympique Marseille,A,1637d0f871dc31d6
+1991-10-31,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+1991-10-27,clubs,turkey,Sariyer SK,Bakirkoeyspor,A,234a68fbb083678a
+1991-10-27,clubs,turkey,Samsunspor,Gaziantepspor,A,ae9156800b369f56
+1991-10-27,clubs,turkey,Konyaspor,Boluspor,H,60810f5b599aa592
+1991-10-27,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+1991-10-27,clubs,turkey,Gaziantepspor,Samsunspor,H,8c2efdad726cc7f7
+1991-10-27,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+1991-10-27,clubs,turkey,Bakirkoeyspor,Sariyer SK,H,fcfb500cfbfb50ac
+1991-10-27,clubs,turkey,Aydinspor,Altay Izmir,H,f8fe0172eabbceaf
+1991-10-27,clubs,turkey,Altay Izmir,Aydinspor,A,3512008f1ede8764
+1991-10-27,clubs,turkey,Adana Demirspor,Galatasaray,A,dac6d1f94565f6c3
+1991-10-27,clubs,spain,Sporting Gijon,Deportivo La Coruna,H,23692ccd7bf0969e
+1991-10-27,clubs,spain,Sevilla,Albacete,H,ef97e4a2ea8c284e
+1991-10-27,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+1991-10-27,clubs,spain,Real Valladolid,Mallorca,H,483cca08a44a67f8
+1991-10-27,clubs,spain,Real Oviedo,Osasuna,A,32ddc885bee8f483
+1991-10-27,clubs,spain,Espanyol,Cadiz CF,A,a5f4b83ebe727ff6
+1991-10-27,clubs,spain,Deportivo La Coruna,Sporting Gijon,A,998b67da988e154f
+1991-10-27,clubs,spain,Cadiz CF,Espanyol,H,bd65d0e716a72833
+1991-10-27,clubs,spain,Burgos CF,Athletic Club,A,98f62f15cedf4343
+1991-10-27,clubs,spain,Athletic Club,Burgos CF,H,3bb43948b1939e13
+1991-10-27,clubs,spain,Albacete,Sevilla,A,c4e3d58523be237e
+1991-10-27,clubs,italy,US Foggia,Roma,A,06fa9faf4bdf34d5
+1991-10-27,clubs,italy,US Cremonese,Juventus FC,A,6615ec7986778352
+1991-10-27,clubs,italy,Inter,Napoli,H,acd92853e730ad67
+1991-10-27,clubs,italy,Genoa,Sampdoria,H,71bb1761b09d38c9
+1991-10-27,clubs,italy,Cagliari,Atalanta,A,2f332565ffb7a651
+1991-10-27,clubs,italy,Ascoli Calcio,Acf Fiorentina,H,55fba681b4f8db29
+1991-10-27,clubs,italy,As Bari,Milan,H,f13d9b6fa3b70646
+1991-10-26,clubs,turkey,Trabzonspor,Fenerbahçe,A,1c1547d5b6f6009d
+1991-10-26,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+1991-10-26,clubs,turkey,Fenerbahçe,Trabzonspor,H,cdec96e18b6e5aa9
+1991-10-26,clubs,spain,Atlético Madrid,FC Barcelona,A,1ef82b6cf3def52f
+1991-10-26,clubs,germany,Stuttgarter Kickers,FC Schalke 04,H,f3b31f125b7f2d6d
+1991-10-26,clubs,germany,MSV Duisburg,Hamburger SV,A,f27b2943fd2e8983
+1991-10-26,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,A,29cc8ab90bcf2309
+1991-10-26,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+1991-10-26,clubs,germany,FC Schalke 04,Stuttgarter Kickers,A,b3cb1e35d67cd10e
+1991-10-26,clubs,germany,Borussia M'gladbach,Bayern München,A,ece04803587fb1db
+1991-10-26,clubs,germany,Bayern München,Borussia M'gladbach,H,6d3ab0369ba1e3aa
+1991-10-26,clubs,germany,Bayer Leverkusen,Eintracht Frankfurt,A,570bcf3e433ddfaa
+1991-10-26,clubs,germany,1 FC Koeln,Werder Bremen,H,636145dd661f95ad
+1991-10-26,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+1991-10-26,clubs,france,Sporting Toulon Var,FC Sochaux,H,81efc8044de13cc1
+1991-10-26,clubs,france,Saint-Étienne,As Cannes,A,3f47b14ab780ae8f
+1991-10-26,clubs,france,SM Caen,Lille,A,e3ba7ed771d170c5
+1991-10-26,clubs,france,Rennes,FC Metz,H,3f73762ddb9ab63e
+1991-10-26,clubs,france,Nimes Olympique,PSG,A,c100465ffa449fef
+1991-10-26,clubs,france,Nantes,As Nancy,A,1c47a877841daf6a
+1991-10-26,clubs,france,Lille,SM Caen,H,974cd1198b072da2
+1991-10-26,clubs,france,Le Havre,Olympique Marseille,H,dcaf867bea8510e3
+1991-10-26,clubs,france,FC Sochaux,Sporting Toulon Var,A,96a24f08840ded0b
+1991-10-26,clubs,france,FC Metz,Rennes,A,31dceea6663d8e3c
+1991-10-26,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+1991-10-26,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+1991-10-26,clubs,england,West Ham United,Tottenham Hotspur,H,c77255001a044529
+1991-10-26,clubs,england,Tottenham Hotspur,West Ham United,A,25a0d26910338323
+1991-10-26,clubs,england,Sheffield Wednesday,Manchester United,H,5052776f2d98140c
+1991-10-26,clubs,england,Sheffield United,Manchester City,A,a5931004d8ce1e58
+1991-10-26,clubs,england,Queens Park Rangers,Everton,H,46b23e07d173bd4c
+1991-10-26,clubs,england,Oldham Athletic,Leeds United,A,51e94651d4ecdc32
+1991-10-26,clubs,england,Notts County,Arsenal FC,A,2a7bf37996516cc5
+1991-10-26,clubs,england,Norwich City,Luton Town,H,a1caf3f1280705de
+1991-10-26,clubs,england,Luton Town,Norwich City,A,f37652b686c5b674
+1991-10-26,clubs,england,Crystal Palace,Chelsea,H,a199ecbe76e72e92
+1991-10-26,clubs,england,Afc Wimbledon,Aston Villa,A,d863e9b57450bd14
+1991-10-25,clubs,germany,Sg Wattenscheid 09,1 FC Nuernberg,A,522825d3d612ed54
+1991-10-25,clubs,germany,Hansa Rostock,Bochum,A,edef767088fcf0a1
+1991-10-25,clubs,germany,Fortuna Duesseldorf,Dynamo Dresden,A,1194a6ceca28683d
+1991-10-25,clubs,germany,Dynamo Dresden,Fortuna Duesseldorf,H,7f53e7db07511528
+1991-10-25,clubs,germany,Bochum,Hansa Rostock,H,f586ffaae049a797
+1991-10-25,clubs,germany,1 FC Nuernberg,Sg Wattenscheid 09,H,2d772881db7ee61e
+1991-10-23,clubs,UEFA EL,Utrecht,Real Madrid,H,4c9fc7806eac6807
+1991-10-23,clubs,UEFA EL,Trabzonspor,Olympique Lyon,A,1c1547d5b6f6009d
+1991-10-23,clubs,UEFA EL,Torpedo Moskva,Sigma Olomouc,A,b92ad83d8fd3d092
+1991-10-23,clubs,UEFA EL,Sporting Gijon,FCSB,H,23692ccd7bf0969e
+1991-10-23,clubs,UEFA EL,Spartak Moskva,AEK Athens,H,302b836939dee09c
+1991-10-23,clubs,UEFA EL,Sigma Olomouc,Torpedo Moskva,H,64648ab43d848de3
+1991-10-23,clubs,UEFA EL,Rot Weiss Erfurt,Ajax,H,ca1396b8200cd807
+1991-10-23,clubs,UEFA EL,PAOK,FC Wacker Innsbruck,H,f7b8af3fa00ec36f
+1991-10-23,clubs,UEFA EL,Neuchatel Xamax FCS,Celtic,H,f18c887462251b70
+1991-10-23,clubs,UEFA EL,Hamburger SV,CSKA Sofia,H,0dad850772c36082
+1991-10-23,clubs,UEFA EL,Gent,Eintracht Frankfurt,H,b53366287b3726f9
+1991-10-23,clubs,UEFA EL,Genoa,Dinamo Bucureşti,H,71bb1761b09d38c9
+1991-10-23,clubs,UEFA EL,FCSB,Sporting Gijon,A,61f61d9c3b2878c0
+1991-10-23,clubs,UEFA EL,FC Wacker Innsbruck,PAOK,A,beb9950e9c9fb0be
+1991-10-23,clubs,UEFA EL,Dinamo Moskva,As Cannes,A,3d586b978b1f4093
+1991-10-23,clubs,UEFA EL,Dinamo Bucureşti,Genoa,A,3d047f8a1c462581
+1991-10-23,clubs,UEFA EL,Celtic,Neuchatel Xamax FCS,A,5ff21c31a72bcce9
+1991-10-23,clubs,UEFA EL,CSKA Sofia,Hamburger SV,A,dac3a5dcc48cb13f
+1991-10-23,clubs,UEFA EL,Boavista FC,Torino,A,ae581823724356b5
+1991-10-23,clubs,UEFA EL,Bayern München,B 1903 Kobenhavn,A,6d3ab0369ba1e3aa
+1991-10-23,clubs,UEFA EL,B 1903 Kobenhavn,Bayern München,H,794fb51024b88e59
+1991-10-23,clubs,UEFA EL,Auxerre,Liverpool,H,d7af7b19f7f8def1
+1991-10-23,clubs,UEFA CL,Panathinaikos,IFK Göteborg,H,f590bb2f39f34480
+1991-10-23,clubs,UEFA CL,PSV,Anderlecht,H,4b6c2d05910d1733
+1991-10-23,clubs,UEFA CL,Olympique Marseille,Sparta Praha,H,45f969945a0ae252
+1991-10-23,clubs,UEFA CL,IFK Göteborg,Panathinaikos,A,dba59b9581effe9e
+1991-10-23,clubs,UEFA CL,Dynamo Kyiv,Brøndby,H,6998da47fb409b76
+1991-10-23,clubs,UEFA CL,Crvena zvezda,Apollon,H,60f41d4a1552df51
+1991-10-23,clubs,UEFA CL,Budapest Honved,Sampdoria,H,a66cd8ed0f1d3eef
+1991-10-23,clubs,UEFA CL,Brøndby,Dynamo Kyiv,A,0791c7761ef197dc
+1991-10-23,clubs,UEFA CL,Apollon,Crvena zvezda,A,6e38d2d68a1f27a2
+1991-10-23,clubs,UEFA CL,Anderlecht,PSV,A,8e6ad73138ba2487
+1991-10-20,clubs,spain,Sporting Gijon,CD Logrones,A,23692ccd7bf0969e
+1991-10-20,clubs,spain,Sevilla,Deportivo La Coruna,A,ef97e4a2ea8c284e
+1991-10-20,clubs,spain,Real Zaragoza,Osasuna,H,3aaf22a01a31d948
+1991-10-20,clubs,spain,Real Valladolid,Burgos CF,A,483cca08a44a67f8
+1991-10-20,clubs,spain,Espanyol,CD Tenerife,H,a5f4b83ebe727ff6
+1991-10-20,clubs,spain,Deportivo La Coruna,Sevilla,H,998b67da988e154f
+1991-10-20,clubs,spain,Cadiz CF,Mallorca,A,bd65d0e716a72833
+1991-10-20,clubs,spain,Burgos CF,Real Valladolid,H,98f62f15cedf4343
+1991-10-20,clubs,spain,Athletic Club,Albacete,A,3bb43948b1939e13
+1991-10-20,clubs,spain,Albacete,Athletic Club,H,c4e3d58523be237e
+1991-10-20,clubs,italy,US Foggia,Ascoli Calcio,H,06fa9faf4bdf34d5
+1991-10-20,clubs,italy,US Cremonese,Hellas Verona,H,6615ec7986778352
+1991-10-20,clubs,italy,Inter,Cagliari,A,acd92853e730ad67
+1991-10-20,clubs,italy,Genoa,Lazio,A,71bb1761b09d38c9
+1991-10-20,clubs,italy,Cagliari,Inter,H,2f332565ffb7a651
+1991-10-20,clubs,italy,Ascoli Calcio,US Foggia,A,55fba681b4f8db29
+1991-10-20,clubs,italy,As Bari,Acf Fiorentina,A,f13d9b6fa3b70646
+1991-10-20,clubs,france,Sporting Toulon Var,Rennes,H,81efc8044de13cc1
+1991-10-20,clubs,france,Rennes,Sporting Toulon Var,A,3f73762ddb9ab63e
+1991-10-19,clubs,turkey,Trabzonspor,Konyaspor,H,1c1547d5b6f6009d
+1991-10-19,clubs,turkey,Sariyer SK,Bursaspor,H,234a68fbb083678a
+1991-10-19,clubs,turkey,Mke Ankaraguecue,Boluspor,A,507b1759dca82a20
+1991-10-19,clubs,turkey,Konyaspor,Trabzonspor,A,60810f5b599aa592
+1991-10-19,clubs,turkey,Genclerbirligi,Aydinspor,H,015743e659748b35
+1991-10-19,clubs,turkey,Gaziantepspor,Altay Izmir,A,8c2efdad726cc7f7
+1991-10-19,clubs,turkey,Fenerbahçe,Adana Demirspor,A,cdec96e18b6e5aa9
+1991-10-19,clubs,turkey,Bursaspor,Sariyer SK,A,7b7562c06b8a1f4a
+1991-10-19,clubs,turkey,Bakirkoeyspor,Beşiktaş,A,fcfb500cfbfb50ac
+1991-10-19,clubs,turkey,Aydinspor,Genclerbirligi,A,f8fe0172eabbceaf
+1991-10-19,clubs,turkey,Altay Izmir,Gaziantepspor,H,3512008f1ede8764
+1991-10-19,clubs,turkey,Adana Demirspor,Fenerbahçe,H,dac6d1f94565f6c3
+1991-10-19,clubs,spain,Real Oviedo,Atlético Madrid,H,32ddc885bee8f483
+1991-10-19,clubs,spain,Atlético Madrid,Real Oviedo,A,1ef82b6cf3def52f
+1991-10-19,clubs,germany,Stuttgarter Kickers,Borussia Dortmund,A,f3b31f125b7f2d6d
+1991-10-19,clubs,germany,Sg Wattenscheid 09,Eintracht Frankfurt,H,522825d3d612ed54
+1991-10-19,clubs,germany,Karlsruher SC,1 FC Koeln,H,29cc8ab90bcf2309
+1991-10-19,clubs,germany,Hansa Rostock,Dynamo Dresden,H,edef767088fcf0a1
+1991-10-19,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+1991-10-19,clubs,germany,Fortuna Duesseldorf,FC Schalke 04,H,1194a6ceca28683d
+1991-10-19,clubs,germany,FC Schalke 04,Fortuna Duesseldorf,A,b3cb1e35d67cd10e
+1991-10-19,clubs,germany,Dynamo Dresden,Hansa Rostock,A,7f53e7db07511528
+1991-10-19,clubs,germany,Bayern München,Stuttgart,A,6d3ab0369ba1e3aa
+1991-10-19,clubs,germany,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+1991-10-19,clubs,germany,1 FC Koeln,Karlsruher SC,A,636145dd661f95ad
+1991-10-19,clubs,france,SM Caen,PSG,H,e3ba7ed771d170c5
+1991-10-19,clubs,france,Nimes Olympique,Lille,H,c100465ffa449fef
+1991-10-19,clubs,france,Nantes,Montpellier,H,1c47a877841daf6a
+1991-10-19,clubs,france,Lille,Nimes Olympique,A,974cd1198b072da2
+1991-10-19,clubs,france,Le Havre,Lens,A,dcaf867bea8510e3
+1991-10-19,clubs,england,West Ham United,Oldham Athletic,A,c77255001a044529
+1991-10-19,clubs,england,Tottenham Hotspur,Manchester City,H,25a0d26910338323
+1991-10-19,clubs,england,Sheffield Wednesday,Luton Town,A,5052776f2d98140c
+1991-10-19,clubs,england,Sheffield United,Nottingham Forest,H,a5931004d8ce1e58
+1991-10-19,clubs,england,Queens Park Rangers,Afc Wimbledon,A,46b23e07d173bd4c
+1991-10-19,clubs,england,Oldham Athletic,West Ham United,H,51e94651d4ecdc32
+1991-10-19,clubs,england,Notts County,Leeds United,H,2a7bf37996516cc5
+1991-10-19,clubs,england,Norwich City,Southampton,A,a1caf3f1280705de
+1991-10-19,clubs,england,Luton Town,Sheffield Wednesday,H,f37652b686c5b674
+1991-10-19,clubs,england,Crystal Palace,Coventry City,A,a199ecbe76e72e92
+1991-10-19,clubs,england,Afc Wimbledon,Queens Park Rangers,H,d863e9b57450bd14
+1991-10-18,clubs,germany,MSV Duisburg,1 FC Kaiserslautern,H,f27b2943fd2e8983
+1991-10-18,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,H,ece04803587fb1db
+1991-10-18,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+1991-10-18,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,A,2d772881db7ee61e
+1991-10-18,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+1991-10-18,clubs,france,Auxerre,As Nancy,H,d7af7b19f7f8def1
+1991-10-18,clubs,france,As Nancy,Auxerre,A,1637d0f871dc31d6
+1991-10-17,clubs,france,Toulouse,As Cannes,H,b65339060b103baf
+1991-10-17,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+1991-10-12,clubs,germany,Stuttgarter Kickers,Fortuna Duesseldorf,H,f3b31f125b7f2d6d
+1991-10-12,clubs,germany,Sg Wattenscheid 09,Hamburger SV,A,522825d3d612ed54
+1991-10-12,clubs,germany,MSV Duisburg,1 FC Koeln,A,f27b2943fd2e8983
+1991-10-12,clubs,germany,Hansa Rostock,FC Schalke 04,A,edef767088fcf0a1
+1991-10-12,clubs,germany,Hamburger SV,Sg Wattenscheid 09,H,0dad850772c36082
+1991-10-12,clubs,germany,Fortuna Duesseldorf,Stuttgarter Kickers,A,1194a6ceca28683d
+1991-10-12,clubs,germany,FC Schalke 04,Hansa Rostock,H,b3cb1e35d67cd10e
+1991-10-12,clubs,germany,Dynamo Dresden,Werder Bremen,H,7f53e7db07511528
+1991-10-12,clubs,germany,Bayern München,Borussia Dortmund,H,6d3ab0369ba1e3aa
+1991-10-12,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,A,570bcf3e433ddfaa
+1991-10-12,clubs,germany,1 FC Koeln,MSV Duisburg,H,636145dd661f95ad
+1991-10-11,clubs,germany,Karlsruher SC,Bochum,A,29cc8ab90bcf2309
+1991-10-11,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,A,ece04803587fb1db
+1991-10-11,clubs,germany,Bochum,Karlsruher SC,H,f586ffaae049a797
+1991-10-11,clubs,germany,1 FC Nuernberg,Stuttgart,H,2d772881db7ee61e
+1991-10-09,clubs,germany,Stuttgarter Kickers,MSV Duisburg,H,f3b31f125b7f2d6d
+1991-10-09,clubs,germany,MSV Duisburg,Stuttgarter Kickers,A,f27b2943fd2e8983
+1991-10-06,clubs,turkey,Trabzonspor,Mke Ankaraguecue,A,1c1547d5b6f6009d
+1991-10-06,clubs,turkey,Sariyer SK,Aydinspor,A,234a68fbb083678a
+1991-10-06,clubs,turkey,Samsunspor,Altay Izmir,H,ae9156800b369f56
+1991-10-06,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+1991-10-06,clubs,turkey,Konyaspor,Adana Demirspor,H,60810f5b599aa592
+1991-10-06,clubs,turkey,Genclerbirligi,Gaziantepspor,A,015743e659748b35
+1991-10-06,clubs,turkey,Gaziantepspor,Genclerbirligi,H,8c2efdad726cc7f7
+1991-10-06,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+1991-10-06,clubs,turkey,Bakirkoeyspor,Boluspor,H,fcfb500cfbfb50ac
+1991-10-06,clubs,turkey,Aydinspor,Sariyer SK,H,f8fe0172eabbceaf
+1991-10-06,clubs,turkey,Altay Izmir,Samsunspor,A,3512008f1ede8764
+1991-10-06,clubs,turkey,Adana Demirspor,Konyaspor,A,dac6d1f94565f6c3
+1991-10-06,clubs,spain,Sporting Gijon,Real Madrid,H,23692ccd7bf0969e
+1991-10-06,clubs,spain,Sevilla,CD Logrones,H,ef97e4a2ea8c284e
+1991-10-06,clubs,spain,Real Zaragoza,Atlético Madrid,A,3aaf22a01a31d948
+1991-10-06,clubs,spain,Real Valladolid,Albacete,H,483cca08a44a67f8
+1991-10-06,clubs,spain,Real Oviedo,FC Barcelona,A,32ddc885bee8f483
+1991-10-06,clubs,spain,Deportivo La Coruna,Athletic Club,A,998b67da988e154f
+1991-10-06,clubs,spain,Cadiz CF,Burgos CF,H,bd65d0e716a72833
+1991-10-06,clubs,spain,Burgos CF,Cadiz CF,A,98f62f15cedf4343
+1991-10-06,clubs,spain,Atlético Madrid,Real Zaragoza,H,1ef82b6cf3def52f
+1991-10-06,clubs,spain,Athletic Club,Deportivo La Coruna,H,3bb43948b1939e13
+1991-10-06,clubs,spain,Albacete,Real Valladolid,A,c4e3d58523be237e
+1991-10-06,clubs,italy,US Foggia,Torino,A,06fa9faf4bdf34d5
+1991-10-06,clubs,italy,US Cremonese,As Bari,A,6615ec7986778352
+1991-10-06,clubs,italy,Inter,Acf Fiorentina,H,acd92853e730ad67
+1991-10-06,clubs,italy,Genoa,Juventus FC,H,71bb1761b09d38c9
+1991-10-06,clubs,italy,Cagliari,Hellas Verona,A,2f332565ffb7a651
+1991-10-06,clubs,italy,Ascoli Calcio,Napoli,H,55fba681b4f8db29
+1991-10-06,clubs,italy,As Bari,US Cremonese,H,f13d9b6fa3b70646
+1991-10-06,clubs,france,Saint-Étienne,Olympique Lyon,A,3f47b14ab780ae8f
+1991-10-06,clubs,france,FC Sochaux,As Cannes,A,96a24f08840ded0b
+1991-10-06,clubs,england,Notts County,Manchester City,H,2a7bf37996516cc5
+1991-10-05,clubs,turkey,Fenerbahçe,Galatasaray,A,cdec96e18b6e5aa9
+1991-10-05,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+1991-10-05,clubs,germany,Stuttgarter Kickers,Bayern München,A,f3b31f125b7f2d6d
+1991-10-05,clubs,germany,Sg Wattenscheid 09,1 FC Kaiserslautern,H,522825d3d612ed54
+1991-10-05,clubs,germany,Hansa Rostock,Fortuna Duesseldorf,H,edef767088fcf0a1
+1991-10-05,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+1991-10-05,clubs,germany,Fortuna Duesseldorf,Hansa Rostock,A,1194a6ceca28683d
+1991-10-05,clubs,germany,FC Schalke 04,Werder Bremen,A,b3cb1e35d67cd10e
+1991-10-05,clubs,germany,Borussia M'gladbach,Hamburger SV,H,ece04803587fb1db
+1991-10-05,clubs,germany,Bayer Leverkusen,1 FC Koeln,H,570bcf3e433ddfaa
+1991-10-05,clubs,germany,1 FC Koeln,Bayer Leverkusen,A,636145dd661f95ad
+1991-10-05,clubs,france,Toulouse,Monaco,A,b65339060b103baf
+1991-10-05,clubs,france,Sporting Toulon Var,PSG,A,81efc8044de13cc1
+1991-10-05,clubs,france,SM Caen,Rennes,A,e3ba7ed771d170c5
+1991-10-05,clubs,france,Rennes,SM Caen,H,3f73762ddb9ab63e
+1991-10-05,clubs,france,Olympique Marseille,Nantes,H,45f969945a0ae252
+1991-10-05,clubs,france,Nimes Olympique,Montpellier,A,c100465ffa449fef
+1991-10-05,clubs,france,Nantes,Olympique Marseille,A,1c47a877841daf6a
+1991-10-05,clubs,france,Lille,FC Metz,H,974cd1198b072da2
+1991-10-05,clubs,france,Le Havre,Auxerre,H,dcaf867bea8510e3
+1991-10-05,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+1991-10-05,clubs,france,Auxerre,Le Havre,A,d7af7b19f7f8def1
+1991-10-05,clubs,france,As Nancy,Lens,H,1637d0f871dc31d6
+1991-10-05,clubs,england,West Ham United,Coventry City,H,c77255001a044529
+1991-10-05,clubs,england,Tottenham Hotspur,Everton,A,25a0d26910338323
+1991-10-05,clubs,england,Sheffield Wednesday,Crystal Palace,H,5052776f2d98140c
+1991-10-05,clubs,england,Sheffield United,Leeds United,A,a5931004d8ce1e58
+1991-10-05,clubs,england,Queens Park Rangers,Nottingham Forest,H,46b23e07d173bd4c
+1991-10-05,clubs,england,Oldham Athletic,Southampton,H,51e94651d4ecdc32
+1991-10-05,clubs,england,Norwich City,Afc Wimbledon,A,a1caf3f1280705de
+1991-10-05,clubs,england,Luton Town,Aston Villa,A,f37652b686c5b674
+1991-10-05,clubs,england,Crystal Palace,Sheffield Wednesday,A,a199ecbe76e72e92
+1991-10-05,clubs,england,Afc Wimbledon,Norwich City,H,d863e9b57450bd14
+1991-10-04,clubs,germany,MSV Duisburg,Bochum,H,f27b2943fd2e8983
+1991-10-04,clubs,germany,Karlsruher SC,Dynamo Dresden,H,29cc8ab90bcf2309
+1991-10-04,clubs,germany,Dynamo Dresden,Karlsruher SC,A,7f53e7db07511528
+1991-10-04,clubs,germany,Bochum,MSV Duisburg,A,f586ffaae049a797
+1991-10-04,clubs,germany,1 FC Nuernberg,Borussia Dortmund,A,2d772881db7ee61e
+1991-10-02,clubs,england,Sheffield Wednesday,Afc Wimbledon,A,5052776f2d98140c
+1991-10-02,clubs,england,Afc Wimbledon,Sheffield Wednesday,H,d863e9b57450bd14
+1991-10-02,clubs,UEFA EL,Öster,Olympique Lyon,H,0a2a03880c5320e1
+1991-10-02,clubs,UEFA EL,Vllaznia Shkodër,AEK Athens,A,bbb2a593abb2a88b
+1991-10-02,clubs,UEFA EL,Utrecht,Sturm Graz,H,4c9fc7806eac6807
+1991-10-02,clubs,UEFA EL,Tromsø,FC Wacker Innsbruck,H,da70186f773dc516
+1991-10-02,clubs,UEFA EL,Trabzonspor,Dinamo Zagreb,H,1c1547d5b6f6009d
+1991-10-02,clubs,UEFA EL,Torpedo Moskva,Hallescher FC,H,b92ad83d8fd3d092
+1991-10-02,clubs,UEFA EL,Sturm Graz,Utrecht,A,611f269792360fe8
+1991-10-02,clubs,UEFA EL,Sporting Gijon,Partizan,A,23692ccd7bf0969e
+1991-10-02,clubs,UEFA EL,Sporting CP,Dinamo Bucureşti,A,8dee6fc1aa3a07ce
+1991-10-02,clubs,UEFA EL,Spora Luxemburg,Eintracht Frankfurt,H,a3e510a89efe0785
+1991-10-02,clubs,UEFA EL,Spartak Moskva,Mp Mikkeli,H,302b836939dee09c
+1991-10-02,clubs,UEFA EL,Slovan Bratislava,Real Madrid,A,5a825ff1d36b30e2
+1991-10-02,clubs,UEFA EL,Slavia Sofia,Osasuna,A,a0c9d4905b35da1e
+1991-10-02,clubs,UEFA EL,Sigma Olomouc,Bangor FC,H,64648ab43d848de3
+1991-10-02,clubs,UEFA EL,SC Salgueiros,As Cannes,A,42e7d49e2a5aec69
+1991-10-02,clubs,UEFA EL,Rot Weiss Erfurt,Groningen,H,ca1396b8200cd807
+1991-10-02,clubs,UEFA EL,Real Oviedo,Genoa,A,32ddc885bee8f483
+1991-10-02,clubs,UEFA EL,Pecsi Mfc,Stuttgart,H,2d7fec802f8e1570
+1991-10-02,clubs,UEFA EL,Partizan,Sporting Gijon,H,f4f9bdfae92795bd
+1991-10-02,clubs,UEFA EL,PAOK,Mechelen,A,f7b8af3fa00ec36f
+1991-10-02,clubs,UEFA EL,Oerebro SK,Ajax,H,1e50fc25bce0e02b
+1991-10-02,clubs,UEFA EL,Neuchatel Xamax FCS,Floriana,A,f18c887462251b70
+1991-10-02,clubs,UEFA EL,Mp Mikkeli,Spartak Moskva,A,31b5e70a429a14c5
+1991-10-02,clubs,UEFA EL,Mechelen,PAOK,H,a1e5b338a4fe62a3
+1991-10-02,clubs,UEFA EL,Lausanne-Sport,Gent,H,dd7462b00afea2b6
+1991-10-02,clubs,UEFA EL,KR,Torino,A,cf6d3865e40134f6
+1991-10-02,clubs,UEFA EL,Inter,Boavista FC,H,acd92853e730ad67
+1991-10-02,clubs,UEFA EL,Ikast Fs,Auxerre,A,2843bce08baa2741
+1991-10-02,clubs,UEFA EL,Hamburger SV,Górnik Zabrze,A,0dad850772c36082
+1991-10-02,clubs,UEFA EL,Hallescher FC,Torpedo Moskva,A,91e61ab16fe5f1d8
+1991-10-02,clubs,UEFA EL,Górnik Zabrze,Hamburger SV,H,21ea6c6b03f396e0
+1991-10-02,clubs,UEFA EL,Groningen,Rot Weiss Erfurt,A,e8808b6119febfdf
+1991-10-02,clubs,UEFA EL,Gent,Lausanne-Sport,A,b53366287b3726f9
+1991-10-02,clubs,UEFA EL,Genoa,Real Oviedo,H,71bb1761b09d38c9
+1991-10-02,clubs,UEFA EL,Floriana,Neuchatel Xamax FCS,H,8fa0871052937e9d
+1991-10-02,clubs,UEFA EL,FCSB,Anorthosis,H,61f61d9c3b2878c0
+1991-10-02,clubs,UEFA EL,FC Wacker Innsbruck,Tromsø,A,beb9950e9c9fb0be
+1991-10-02,clubs,UEFA EL,FC Kuusysi,Liverpool,H,e7c4f0a54c1195a6
+1991-10-02,clubs,UEFA EL,Dunakanyar Vac FC,Dinamo Moskva,A,bb1e614011eee04f
+1991-10-02,clubs,UEFA EL,Dinamo Zagreb,Trabzonspor,A,4a4fac4b80fd2147
+1991-10-02,clubs,UEFA EL,Dinamo Moskva,Dunakanyar Vac FC,H,3d586b978b1f4093
+1991-10-02,clubs,UEFA EL,Dinamo Bucureşti,Sporting CP,H,3d047f8a1c462581
+1991-10-02,clubs,UEFA EL,Cork City,Bayern München,A,a83a21bbdcc276d5
+1991-10-02,clubs,UEFA EL,Celtic,Beerschot AC,A,5ff21c31a72bcce9
+1991-10-02,clubs,UEFA EL,CSKA Sofia,Parma,A,dac3a5dcc48cb13f
+1991-10-02,clubs,UEFA EL,Boavista FC,Inter,A,ae581823724356b5
+1991-10-02,clubs,UEFA EL,Beerschot AC,Celtic,H,0ee684d354f6441c
+1991-10-02,clubs,UEFA EL,Bangor FC,Sigma Olomouc,A,d79f6c5a4d53b129
+1991-10-02,clubs,UEFA EL,B 1903 Kobenhavn,Aberdeen,H,794fb51024b88e59
+1991-10-02,clubs,UEFA EL,Auxerre,Ikast Fs,H,d7af7b19f7f8def1
+1991-10-02,clubs,UEFA EL,Anorthosis,FCSB,A,e385626a3c41c00f
+1991-10-02,clubs,UEFA EL,Aberdeen,B 1903 Kobenhavn,A,39532e9287d35525
+1991-10-02,clubs,UEFA CL,Zagłębie Lubin,Brøndby,H,66af959a924485e0
+1991-10-02,clubs,UEFA CL,Union Luxembourg,Olympique Marseille,A,6909fd1558951503
+1991-10-02,clubs,UEFA CL,Rosenborg,Sampdoria,H,839e04def0cc0ebb
+1991-10-02,clubs,UEFA CL,Rangers,Sparta Praha,H,33cfe3facc380ec0
+1991-10-02,clubs,UEFA CL,Portadown,Crvena zvezda,H,ca526a3f25483643
+1991-10-02,clubs,UEFA CL,Panathinaikos,Fram Reykjavik,H,f590bb2f39f34480
+1991-10-02,clubs,UEFA CL,PSV,Beşiktaş,H,4b6c2d05910d1733
+1991-10-02,clubs,UEFA CL,Olympique Marseille,Union Luxembourg,H,45f969945a0ae252
+1991-10-02,clubs,UEFA CL,KS Flamurtari Vlore,IFK Göteborg,H,51e1ceb4652e5c58
+1991-10-02,clubs,UEFA CL,IFK Göteborg,KS Flamurtari Vlore,A,dba59b9581effe9e
+1991-10-02,clubs,UEFA CL,Hansa Rostock,FC Barcelona,H,edef767088fcf0a1
+1991-10-02,clubs,UEFA CL,Hamrun Spartans,Benfica,A,52f95435f28a5ec1
+1991-10-02,clubs,UEFA CL,HJK,Dynamo Kyiv,A,64c5c8f59a86938d
+1991-10-02,clubs,UEFA CL,Grasshoppers,Anderlecht,H,52de0be8c9d9ae6d
+1991-10-02,clubs,UEFA CL,Fram Reykjavik,Panathinaikos,A,34744c3671a64f58
+1991-10-02,clubs,UEFA CL,FC Universitatea Craiova,Apollon,A,0c19fccf6c41bf65
+1991-10-02,clubs,UEFA CL,Etar Tarnovo,1 FC Kaiserslautern,H,eba1643fc6393f14
+1991-10-02,clubs,UEFA CL,Dynamo Kyiv,HJK,H,6998da47fb409b76
+1991-10-02,clubs,UEFA CL,Dundalk FC,Budapest Honved,H,8d86caf909dcfe12
+1991-10-02,clubs,UEFA CL,Crvena zvezda,Portadown,A,60f41d4a1552df51
+1991-10-02,clubs,UEFA CL,Budapest Honved,Dundalk FC,A,a66cd8ed0f1d3eef
+1991-10-02,clubs,UEFA CL,Brøndby,Zagłębie Lubin,A,0791c7761ef197dc
+1991-10-02,clubs,UEFA CL,Austria Wien,Arsenal FC,H,ec0a842888b6374b
+1991-10-02,clubs,UEFA CL,Apollon,FC Universitatea Craiova,H,6e38d2d68a1f27a2
+1991-10-02,clubs,UEFA CL,Anderlecht,Grasshoppers,A,8e6ad73138ba2487
+1991-10-01,clubs,england,Crystal Palace,Leeds United,H,a199ecbe76e72e92
+1991-09-29,clubs,turkey,Trabzonspor,Bakirkoeyspor,H,1c1547d5b6f6009d
+1991-09-29,clubs,turkey,Sariyer SK,Gaziantepspor,H,234a68fbb083678a
+1991-09-29,clubs,turkey,Samsunspor,Genclerbirligi,A,ae9156800b369f56
+1991-09-29,clubs,turkey,Mke Ankaraguecue,Adana Demirspor,A,507b1759dca82a20
+1991-09-29,clubs,turkey,Konyaspor,Fenerbahçe,A,60810f5b599aa592
+1991-09-29,clubs,turkey,Genclerbirligi,Samsunspor,H,015743e659748b35
+1991-09-29,clubs,turkey,Gaziantepspor,Sariyer SK,A,8c2efdad726cc7f7
+1991-09-29,clubs,turkey,Fenerbahçe,Konyaspor,H,cdec96e18b6e5aa9
+1991-09-29,clubs,turkey,Bursaspor,Boluspor,A,7b7562c06b8a1f4a
+1991-09-29,clubs,turkey,Bakirkoeyspor,Trabzonspor,A,fcfb500cfbfb50ac
+1991-09-29,clubs,turkey,Adana Demirspor,Mke Ankaraguecue,H,dac6d1f94565f6c3
+1991-09-29,clubs,spain,Real Valladolid,Deportivo La Coruna,A,483cca08a44a67f8
+1991-09-29,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+1991-09-29,clubs,spain,Deportivo La Coruna,Real Valladolid,H,998b67da988e154f
+1991-09-29,clubs,spain,Cadiz CF,Albacete,A,bd65d0e716a72833
+1991-09-29,clubs,spain,Burgos CF,CD Tenerife,H,98f62f15cedf4343
+1991-09-29,clubs,spain,Athletic Club,CD Logrones,A,3bb43948b1939e13
+1991-09-29,clubs,spain,Albacete,Cadiz CF,H,c4e3d58523be237e
+1991-09-29,clubs,italy,US Foggia,Parma,H,06fa9faf4bdf34d5
+1991-09-29,clubs,italy,US Cremonese,Atalanta,H,6615ec7986778352
+1991-09-29,clubs,italy,Inter,Lazio,A,acd92853e730ad67
+1991-09-29,clubs,italy,Genoa,Milan,A,71bb1761b09d38c9
+1991-09-29,clubs,italy,Cagliari,Torino,H,2f332565ffb7a651
+1991-09-29,clubs,italy,Ascoli Calcio,Sampdoria,A,55fba681b4f8db29
+1991-09-29,clubs,italy,As Bari,Juventus FC,A,f13d9b6fa3b70646
+1991-09-29,clubs,italy,Acf Fiorentina,Roma,H,3fd67f300580973e
+1991-09-28,clubs,turkey,Aydinspor,Beşiktaş,A,f8fe0172eabbceaf
+1991-09-28,clubs,turkey,Altay Izmir,Galatasaray,H,3512008f1ede8764
+1991-09-28,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+1991-09-28,clubs,spain,Sevilla,Real Madrid,A,ef97e4a2ea8c284e
+1991-09-28,clubs,spain,Real Zaragoza,Real Oviedo,H,3aaf22a01a31d948
+1991-09-28,clubs,spain,Real Oviedo,Real Zaragoza,A,32ddc885bee8f483
+1991-09-28,clubs,spain,Atlético Madrid,Real Sociedad,A,1ef82b6cf3def52f
+1991-09-28,clubs,germany,Stuttgarter Kickers,Hansa Rostock,H,f3b31f125b7f2d6d
+1991-09-28,clubs,germany,MSV Duisburg,Dynamo Dresden,A,f27b2943fd2e8983
+1991-09-28,clubs,germany,Karlsruher SC,FC Schalke 04,A,29cc8ab90bcf2309
+1991-09-28,clubs,germany,Hansa Rostock,Stuttgarter Kickers,A,edef767088fcf0a1
+1991-09-28,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+1991-09-28,clubs,germany,Fortuna Duesseldorf,Werder Bremen,H,1194a6ceca28683d
+1991-09-28,clubs,germany,FC Schalke 04,Karlsruher SC,H,b3cb1e35d67cd10e
+1991-09-28,clubs,germany,Dynamo Dresden,MSV Duisburg,H,7f53e7db07511528
+1991-09-28,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+1991-09-28,clubs,france,Toulouse,Le Havre,H,b65339060b103baf
+1991-09-28,clubs,france,Sporting Toulon Var,Lille,H,81efc8044de13cc1
+1991-09-28,clubs,france,Saint-Étienne,As Nancy,H,3f47b14ab780ae8f
+1991-09-28,clubs,france,Rennes,PSG,H,3f73762ddb9ab63e
+1991-09-28,clubs,france,Nimes Olympique,Olympique Lyon,H,c100465ffa449fef
+1991-09-28,clubs,france,Nantes,FC Sochaux,A,1c47a877841daf6a
+1991-09-28,clubs,france,Lille,Sporting Toulon Var,A,974cd1198b072da2
+1991-09-28,clubs,france,Le Havre,Toulouse,A,dcaf867bea8510e3
+1991-09-28,clubs,france,FC Sochaux,Nantes,H,96a24f08840ded0b
+1991-09-28,clubs,france,FC Metz,As Cannes,H,31dceea6663d8e3c
+1991-09-28,clubs,france,As Nancy,Saint-Étienne,A,1637d0f871dc31d6
+1991-09-28,clubs,england,West Ham United,Nottingham Forest,A,c77255001a044529
+1991-09-28,clubs,england,Tottenham Hotspur,Manchester United,H,25a0d26910338323
+1991-09-28,clubs,england,Sheffield Wednesday,Liverpool,A,5052776f2d98140c
+1991-09-28,clubs,england,Sheffield United,Afc Wimbledon,H,a5931004d8ce1e58
+1991-09-28,clubs,england,Queens Park Rangers,Crystal Palace,A,46b23e07d173bd4c
+1991-09-28,clubs,england,Oldham Athletic,Manchester City,A,51e94651d4ecdc32
+1991-09-28,clubs,england,Notts County,Luton Town,A,2a7bf37996516cc5
+1991-09-28,clubs,england,Norwich City,Leeds United,H,a1caf3f1280705de
+1991-09-28,clubs,england,Luton Town,Notts County,H,f37652b686c5b674
+1991-09-28,clubs,england,Crystal Palace,Queens Park Rangers,H,a199ecbe76e72e92
+1991-09-28,clubs,england,Afc Wimbledon,Sheffield United,A,d863e9b57450bd14
+1991-09-27,clubs,germany,Sg Wattenscheid 09,1 FC Koeln,A,522825d3d612ed54
+1991-09-27,clubs,germany,Bochum,Bayer Leverkusen,H,f586ffaae049a797
+1991-09-27,clubs,germany,Bayer Leverkusen,Bochum,A,570bcf3e433ddfaa
+1991-09-27,clubs,germany,1 FC Nuernberg,Bayern München,H,2d772881db7ee61e
+1991-09-27,clubs,germany,1 FC Koeln,Sg Wattenscheid 09,H,636145dd661f95ad
+1991-09-27,clubs,france,Olympique Marseille,Auxerre,A,45f969945a0ae252
+1991-09-27,clubs,france,Auxerre,Olympique Marseille,H,d7af7b19f7f8def1
+1991-09-26,clubs,france,SM Caen,Monaco,H,e3ba7ed771d170c5
+1991-09-22,clubs,turkey,Trabzonspor,Bursaspor,A,1c1547d5b6f6009d
+1991-09-22,clubs,turkey,Sariyer SK,Samsunspor,A,234a68fbb083678a
+1991-09-22,clubs,turkey,Samsunspor,Sariyer SK,H,ae9156800b369f56
+1991-09-22,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+1991-09-22,clubs,turkey,Konyaspor,Galatasaray,A,60810f5b599aa592
+1991-09-22,clubs,turkey,Genclerbirligi,Altay Izmir,A,015743e659748b35
+1991-09-22,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1991-09-22,clubs,turkey,Fenerbahçe,Mke Ankaraguecue,A,cdec96e18b6e5aa9
+1991-09-22,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1991-09-22,clubs,turkey,Aydinspor,Boluspor,H,f8fe0172eabbceaf
+1991-09-22,clubs,turkey,Altay Izmir,Genclerbirligi,H,3512008f1ede8764
+1991-09-22,clubs,germany,MSV Duisburg,FC Schalke 04,H,f27b2943fd2e8983
+1991-09-22,clubs,germany,FC Schalke 04,MSV Duisburg,A,b3cb1e35d67cd10e
+1991-09-22,clubs,france,SM Caen,As Cannes,A,e3ba7ed771d170c5
+1991-09-21,clubs,turkey,Bakirkoeyspor,Adana Demirspor,H,fcfb500cfbfb50ac
+1991-09-21,clubs,turkey,Adana Demirspor,Bakirkoeyspor,A,dac6d1f94565f6c3
+1991-09-21,clubs,germany,Stuttgarter Kickers,1 FC Nuernberg,A,f3b31f125b7f2d6d
+1991-09-21,clubs,germany,Hansa Rostock,Werder Bremen,A,edef767088fcf0a1
+1991-09-21,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+1991-09-21,clubs,germany,Dynamo Dresden,Bayer Leverkusen,A,7f53e7db07511528
+1991-09-21,clubs,germany,Bayer Leverkusen,Dynamo Dresden,H,570bcf3e433ddfaa
+1991-09-21,clubs,germany,1 FC Nuernberg,Stuttgarter Kickers,H,2d772881db7ee61e
+1991-09-21,clubs,france,Toulouse,As Nancy,A,b65339060b103baf
+1991-09-21,clubs,france,Sporting Toulon Var,Olympique Lyon,A,81efc8044de13cc1
+1991-09-21,clubs,france,Saint-Étienne,Le Havre,A,3f47b14ab780ae8f
+1991-09-21,clubs,france,Rennes,Lille,A,3f73762ddb9ab63e
+1991-09-21,clubs,france,Olympique Marseille,Lens,H,45f969945a0ae252
+1991-09-21,clubs,france,Nimes Olympique,Monaco,A,c100465ffa449fef
+1991-09-21,clubs,france,Nantes,Auxerre,H,1c47a877841daf6a
+1991-09-21,clubs,france,Lille,Rennes,H,974cd1198b072da2
+1991-09-21,clubs,france,Le Havre,Saint-Étienne,H,dcaf867bea8510e3
+1991-09-21,clubs,france,FC Sochaux,Montpellier,A,96a24f08840ded0b
+1991-09-21,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1991-09-21,clubs,france,Auxerre,Nantes,A,d7af7b19f7f8def1
+1991-09-21,clubs,france,As Nancy,Toulouse,H,1637d0f871dc31d6
+1991-09-21,clubs,england,West Ham United,Manchester City,H,c77255001a044529
+1991-09-21,clubs,england,Tottenham Hotspur,Afc Wimbledon,A,25a0d26910338323
+1991-09-21,clubs,england,Sheffield Wednesday,Southampton,H,5052776f2d98140c
+1991-09-21,clubs,england,Sheffield United,Arsenal FC,A,a5931004d8ce1e58
+1991-09-21,clubs,england,Queens Park Rangers,Chelsea,H,46b23e07d173bd4c
+1991-09-21,clubs,england,Oldham Athletic,Crystal Palace,H,51e94651d4ecdc32
+1991-09-21,clubs,england,Notts County,Norwich City,H,2a7bf37996516cc5
+1991-09-21,clubs,england,Norwich City,Notts County,A,a1caf3f1280705de
+1991-09-21,clubs,england,Luton Town,Manchester United,A,f37652b686c5b674
+1991-09-21,clubs,england,Crystal Palace,Oldham Athletic,A,a199ecbe76e72e92
+1991-09-21,clubs,england,Afc Wimbledon,Tottenham Hotspur,H,d863e9b57450bd14
+1991-09-20,clubs,germany,Sg Wattenscheid 09,Bochum,H,522825d3d612ed54
+1991-09-20,clubs,germany,Karlsruher SC,Fortuna Duesseldorf,H,29cc8ab90bcf2309
+1991-09-20,clubs,germany,Fortuna Duesseldorf,Karlsruher SC,A,1194a6ceca28683d
+1991-09-20,clubs,germany,Borussia M'gladbach,1 FC Koeln,H,ece04803587fb1db
+1991-09-20,clubs,germany,Bochum,Sg Wattenscheid 09,A,f586ffaae049a797
+1991-09-20,clubs,germany,1 FC Koeln,Borussia M'gladbach,A,636145dd661f95ad
+1991-09-18,clubs,england,Sheffield Wednesday,Norwich City,A,5052776f2d98140c
+1991-09-18,clubs,england,Norwich City,Sheffield Wednesday,H,a1caf3f1280705de
+1991-09-18,clubs,england,Afc Wimbledon,Southampton,A,d863e9b57450bd14
+1991-09-18,clubs,UEFA EL,Öster,Olympique Lyon,A,0a2a03880c5320e1
+1991-09-18,clubs,UEFA EL,Vllaznia Shkodër,AEK Athens,H,bbb2a593abb2a88b
+1991-09-18,clubs,UEFA EL,Utrecht,Sturm Graz,A,4c9fc7806eac6807
+1991-09-18,clubs,UEFA EL,Tromsø,FC Wacker Innsbruck,A,da70186f773dc516
+1991-09-18,clubs,UEFA EL,Trabzonspor,Dinamo Zagreb,A,1c1547d5b6f6009d
+1991-09-18,clubs,UEFA EL,Torpedo Moskva,Hallescher FC,A,b92ad83d8fd3d092
+1991-09-18,clubs,UEFA EL,Sturm Graz,Utrecht,H,611f269792360fe8
+1991-09-18,clubs,UEFA EL,Sporting Gijon,Partizan,H,23692ccd7bf0969e
+1991-09-18,clubs,UEFA EL,Sporting CP,Dinamo Bucureşti,H,8dee6fc1aa3a07ce
+1991-09-18,clubs,UEFA EL,Spora Luxemburg,Eintracht Frankfurt,A,a3e510a89efe0785
+1991-09-18,clubs,UEFA EL,Spartak Moskva,Mp Mikkeli,A,302b836939dee09c
+1991-09-18,clubs,UEFA EL,Slovan Bratislava,Real Madrid,H,5a825ff1d36b30e2
+1991-09-18,clubs,UEFA EL,Slavia Sofia,Osasuna,H,a0c9d4905b35da1e
+1991-09-18,clubs,UEFA EL,Sigma Olomouc,Bangor FC,A,64648ab43d848de3
+1991-09-18,clubs,UEFA EL,SC Salgueiros,As Cannes,H,42e7d49e2a5aec69
+1991-09-18,clubs,UEFA EL,Rot Weiss Erfurt,Groningen,A,ca1396b8200cd807
+1991-09-18,clubs,UEFA EL,Real Oviedo,Genoa,H,32ddc885bee8f483
+1991-09-18,clubs,UEFA EL,Pecsi Mfc,Stuttgart,A,2d7fec802f8e1570
+1991-09-18,clubs,UEFA EL,Partizan,Sporting Gijon,A,f4f9bdfae92795bd
+1991-09-18,clubs,UEFA EL,PAOK,Mechelen,H,f7b8af3fa00ec36f
+1991-09-18,clubs,UEFA EL,Oerebro SK,Ajax,A,1e50fc25bce0e02b
+1991-09-18,clubs,UEFA EL,Neuchatel Xamax FCS,Floriana,H,f18c887462251b70
+1991-09-18,clubs,UEFA EL,Mp Mikkeli,Spartak Moskva,H,31b5e70a429a14c5
+1991-09-18,clubs,UEFA EL,Mechelen,PAOK,A,a1e5b338a4fe62a3
+1991-09-18,clubs,UEFA EL,Lausanne-Sport,Gent,A,dd7462b00afea2b6
+1991-09-18,clubs,UEFA EL,KR,Torino,H,cf6d3865e40134f6
+1991-09-18,clubs,UEFA EL,Inter,Boavista FC,A,acd92853e730ad67
+1991-09-18,clubs,UEFA EL,Ikast Fs,Auxerre,H,2843bce08baa2741
+1991-09-18,clubs,UEFA EL,Hamburger SV,Górnik Zabrze,H,0dad850772c36082
+1991-09-18,clubs,UEFA EL,Hallescher FC,Torpedo Moskva,H,91e61ab16fe5f1d8
+1991-09-18,clubs,UEFA EL,Górnik Zabrze,Hamburger SV,A,21ea6c6b03f396e0
+1991-09-18,clubs,UEFA EL,Groningen,Rot Weiss Erfurt,H,e8808b6119febfdf
+1991-09-18,clubs,UEFA EL,Gent,Lausanne-Sport,H,b53366287b3726f9
+1991-09-18,clubs,UEFA EL,Genoa,Real Oviedo,A,71bb1761b09d38c9
+1991-09-18,clubs,UEFA EL,Floriana,Neuchatel Xamax FCS,A,8fa0871052937e9d
+1991-09-18,clubs,UEFA EL,FCSB,Anorthosis,A,61f61d9c3b2878c0
+1991-09-18,clubs,UEFA EL,FC Wacker Innsbruck,Tromsø,H,beb9950e9c9fb0be
+1991-09-18,clubs,UEFA EL,FC Kuusysi,Liverpool,A,e7c4f0a54c1195a6
+1991-09-18,clubs,UEFA EL,Dunakanyar Vac FC,Dinamo Moskva,H,bb1e614011eee04f
+1991-09-18,clubs,UEFA EL,Dinamo Zagreb,Trabzonspor,H,4a4fac4b80fd2147
+1991-09-18,clubs,UEFA EL,Dinamo Moskva,Dunakanyar Vac FC,A,3d586b978b1f4093
+1991-09-18,clubs,UEFA EL,Dinamo Bucureşti,Sporting CP,A,3d047f8a1c462581
+1991-09-18,clubs,UEFA EL,Cork City,Bayern München,H,a83a21bbdcc276d5
+1991-09-18,clubs,UEFA EL,Celtic,Beerschot AC,H,5ff21c31a72bcce9
+1991-09-18,clubs,UEFA EL,CSKA Sofia,Parma,H,dac3a5dcc48cb13f
+1991-09-18,clubs,UEFA EL,Boavista FC,Inter,H,ae581823724356b5
+1991-09-18,clubs,UEFA EL,Beerschot AC,Celtic,A,0ee684d354f6441c
+1991-09-18,clubs,UEFA EL,Bangor FC,Sigma Olomouc,H,d79f6c5a4d53b129
+1991-09-18,clubs,UEFA EL,B 1903 Kobenhavn,Aberdeen,A,794fb51024b88e59
+1991-09-18,clubs,UEFA EL,Auxerre,Ikast Fs,A,d7af7b19f7f8def1
+1991-09-18,clubs,UEFA EL,Anorthosis,FCSB,H,e385626a3c41c00f
+1991-09-18,clubs,UEFA EL,Aberdeen,B 1903 Kobenhavn,H,39532e9287d35525
+1991-09-18,clubs,UEFA CL,Zagłębie Lubin,Brøndby,A,66af959a924485e0
+1991-09-18,clubs,UEFA CL,Union Luxembourg,Olympique Marseille,H,6909fd1558951503
+1991-09-18,clubs,UEFA CL,Rosenborg,Sampdoria,A,839e04def0cc0ebb
+1991-09-18,clubs,UEFA CL,Rangers,Sparta Praha,A,33cfe3facc380ec0
+1991-09-18,clubs,UEFA CL,Panathinaikos,Fram Reykjavik,A,f590bb2f39f34480
+1991-09-18,clubs,UEFA CL,PSV,Beşiktaş,A,4b6c2d05910d1733
+1991-09-18,clubs,UEFA CL,Olympique Marseille,Union Luxembourg,A,45f969945a0ae252
+1991-09-18,clubs,UEFA CL,KS Flamurtari Vlore,IFK Göteborg,A,51e1ceb4652e5c58
+1991-09-18,clubs,UEFA CL,IFK Göteborg,KS Flamurtari Vlore,H,dba59b9581effe9e
+1991-09-18,clubs,UEFA CL,Hansa Rostock,FC Barcelona,A,edef767088fcf0a1
+1991-09-18,clubs,UEFA CL,Hamrun Spartans,Benfica,H,52f95435f28a5ec1
+1991-09-18,clubs,UEFA CL,HJK,Dynamo Kyiv,H,64c5c8f59a86938d
+1991-09-18,clubs,UEFA CL,Grasshoppers,Anderlecht,A,52de0be8c9d9ae6d
+1991-09-18,clubs,UEFA CL,Fram Reykjavik,Panathinaikos,H,34744c3671a64f58
+1991-09-18,clubs,UEFA CL,FC Universitatea Craiova,Apollon,H,0c19fccf6c41bf65
+1991-09-18,clubs,UEFA CL,Dynamo Kyiv,HJK,A,6998da47fb409b76
+1991-09-18,clubs,UEFA CL,Dundalk FC,Budapest Honved,A,8d86caf909dcfe12
+1991-09-18,clubs,UEFA CL,Budapest Honved,Dundalk FC,H,a66cd8ed0f1d3eef
+1991-09-18,clubs,UEFA CL,Brøndby,Zagłębie Lubin,H,0791c7761ef197dc
+1991-09-18,clubs,UEFA CL,Austria Wien,Arsenal FC,A,ec0a842888b6374b
+1991-09-18,clubs,UEFA CL,Apollon,FC Universitatea Craiova,A,6e38d2d68a1f27a2
+1991-09-18,clubs,UEFA CL,Anderlecht,Grasshoppers,H,8e6ad73138ba2487
+1991-09-17,clubs,england,West Ham United,Crystal Palace,A,c77255001a044529
+1991-09-17,clubs,england,Sheffield United,Notts County,H,a5931004d8ce1e58
+1991-09-17,clubs,england,Queens Park Rangers,Luton Town,A,46b23e07d173bd4c
+1991-09-17,clubs,england,Notts County,Sheffield United,A,2a7bf37996516cc5
+1991-09-17,clubs,england,Luton Town,Queens Park Rangers,H,f37652b686c5b674
+1991-09-17,clubs,england,Crystal Palace,West Ham United,H,a199ecbe76e72e92
+1991-09-17,clubs,UEFA CL,Portadown,Crvena zvezda,A,ca526a3f25483643
+1991-09-17,clubs,UEFA CL,Etar Tarnovo,1 FC Kaiserslautern,A,eba1643fc6393f14
+1991-09-17,clubs,UEFA CL,Crvena zvezda,Portadown,H,60f41d4a1552df51
+1991-09-15,clubs,turkey,Sariyer SK,Altay Izmir,H,234a68fbb083678a
+1991-09-15,clubs,turkey,Mke Ankaraguecue,Konyaspor,A,507b1759dca82a20
+1991-09-15,clubs,turkey,Konyaspor,Mke Ankaraguecue,H,60810f5b599aa592
+1991-09-15,clubs,turkey,Gaziantepspor,Boluspor,A,8c2efdad726cc7f7
+1991-09-15,clubs,turkey,Fenerbahçe,Bakirkoeyspor,H,cdec96e18b6e5aa9
+1991-09-15,clubs,turkey,Bursaspor,Adana Demirspor,A,7b7562c06b8a1f4a
+1991-09-15,clubs,turkey,Bakirkoeyspor,Fenerbahçe,A,fcfb500cfbfb50ac
+1991-09-15,clubs,turkey,Altay Izmir,Sariyer SK,A,3512008f1ede8764
+1991-09-15,clubs,turkey,Adana Demirspor,Bursaspor,H,dac6d1f94565f6c3
+1991-09-15,clubs,spain,Sporting Gijon,Sevilla,A,23692ccd7bf0969e
+1991-09-15,clubs,spain,Sevilla,Sporting Gijon,H,ef97e4a2ea8c284e
+1991-09-15,clubs,spain,Real Valladolid,CD Logrones,H,483cca08a44a67f8
+1991-09-15,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+1991-09-15,clubs,spain,Deportivo La Coruna,Cadiz CF,A,998b67da988e154f
+1991-09-15,clubs,spain,Cadiz CF,Deportivo La Coruna,H,bd65d0e716a72833
+1991-09-15,clubs,spain,Atlético Madrid,Espanyol,H,1ef82b6cf3def52f
+1991-09-15,clubs,spain,Albacete,CD Tenerife,A,c4e3d58523be237e
+1991-09-15,clubs,italy,US Foggia,Cagliari,H,06fa9faf4bdf34d5
+1991-09-15,clubs,italy,US Foggia,Acf Fiorentina,A,06fa9faf4bdf34d5
+1991-09-15,clubs,italy,US Cremonese,Torino,H,6615ec7986778352
+1991-09-15,clubs,italy,US Cremonese,Parma,A,6615ec7986778352
+1991-09-15,clubs,italy,Inter,Sampdoria,A,acd92853e730ad67
+1991-09-15,clubs,italy,Inter,Hellas Verona,H,acd92853e730ad67
+1991-09-15,clubs,italy,Genoa,Roma,A,71bb1761b09d38c9
+1991-09-15,clubs,italy,Genoa,Ascoli Calcio,H,71bb1761b09d38c9
+1991-09-15,clubs,italy,Cagliari,US Foggia,A,2f332565ffb7a651
+1991-09-15,clubs,italy,Cagliari,Roma,H,2f332565ffb7a651
+1991-09-15,clubs,italy,Ascoli Calcio,Lazio,H,55fba681b4f8db29
+1991-09-15,clubs,italy,Ascoli Calcio,Genoa,A,55fba681b4f8db29
+1991-09-15,clubs,italy,As Bari,Sampdoria,H,f13d9b6fa3b70646
+1991-09-15,clubs,italy,As Bari,Hellas Verona,A,f13d9b6fa3b70646
+1991-09-15,clubs,italy,Acf Fiorentina,US Foggia,H,3fd67f300580973e
+1991-09-15,clubs,italy,Acf Fiorentina,Milan,A,3fd67f300580973e
+1991-09-14,clubs,turkey,Trabzonspor,Aydinspor,H,1c1547d5b6f6009d
+1991-09-14,clubs,turkey,Samsunspor,Beşiktaş,A,ae9156800b369f56
+1991-09-14,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+1991-09-14,clubs,turkey,Aydinspor,Trabzonspor,A,f8fe0172eabbceaf
+1991-09-14,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1991-09-14,clubs,spain,Real Oviedo,Real Sociedad,H,32ddc885bee8f483
+1991-09-14,clubs,spain,Burgos CF,Valencia,A,98f62f15cedf4343
+1991-09-14,clubs,spain,Athletic Club,Real Madrid,H,3bb43948b1939e13
+1991-09-14,clubs,germany,Stuttgarter Kickers,Werder Bremen,H,f3b31f125b7f2d6d
+1991-09-14,clubs,germany,Sg Wattenscheid 09,Dynamo Dresden,A,522825d3d612ed54
+1991-09-14,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+1991-09-14,clubs,germany,FC Schalke 04,Bayer Leverkusen,H,b3cb1e35d67cd10e
+1991-09-14,clubs,germany,Dynamo Dresden,Sg Wattenscheid 09,H,7f53e7db07511528
+1991-09-14,clubs,germany,Bayer Leverkusen,FC Schalke 04,A,570bcf3e433ddfaa
+1991-09-14,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,A,2d772881db7ee61e
+1991-09-14,clubs,germany,1 FC Koeln,Stuttgart,H,636145dd661f95ad
+1991-09-14,clubs,france,Toulouse,Montpellier,H,b65339060b103baf
+1991-09-14,clubs,france,Sporting Toulon Var,As Cannes,H,81efc8044de13cc1
+1991-09-14,clubs,france,SM Caen,As Nancy,H,e3ba7ed771d170c5
+1991-09-14,clubs,france,Rennes,Olympique Lyon,H,3f73762ddb9ab63e
+1991-09-14,clubs,france,Olympique Marseille,FC Sochaux,A,45f969945a0ae252
+1991-09-14,clubs,france,Nimes Olympique,Le Havre,H,c100465ffa449fef
+1991-09-14,clubs,france,Nantes,Lens,A,1c47a877841daf6a
+1991-09-14,clubs,france,Le Havre,Nimes Olympique,A,dcaf867bea8510e3
+1991-09-14,clubs,france,FC Sochaux,Olympique Marseille,H,96a24f08840ded0b
+1991-09-14,clubs,france,As Nancy,SM Caen,A,1637d0f871dc31d6
+1991-09-14,clubs,england,West Ham United,Norwich City,A,c77255001a044529
+1991-09-14,clubs,england,Tottenham Hotspur,Queens Park Rangers,H,25a0d26910338323
+1991-09-14,clubs,england,Sheffield Wednesday,Manchester City,A,5052776f2d98140c
+1991-09-14,clubs,england,Sheffield United,Everton,H,a5931004d8ce1e58
+1991-09-14,clubs,england,Queens Park Rangers,Tottenham Hotspur,A,46b23e07d173bd4c
+1991-09-14,clubs,england,Oldham Athletic,Luton Town,A,51e94651d4ecdc32
+1991-09-14,clubs,england,Notts County,Coventry City,A,2a7bf37996516cc5
+1991-09-14,clubs,england,Norwich City,West Ham United,H,a1caf3f1280705de
+1991-09-14,clubs,england,Luton Town,Oldham Athletic,H,f37652b686c5b674
+1991-09-14,clubs,england,Crystal Palace,Arsenal FC,H,a199ecbe76e72e92
+1991-09-14,clubs,england,Afc Wimbledon,Nottingham Forest,A,d863e9b57450bd14
+1991-09-13,clubs,germany,MSV Duisburg,Fortuna Duesseldorf,A,f27b2943fd2e8983
+1991-09-13,clubs,germany,Karlsruher SC,Hansa Rostock,A,29cc8ab90bcf2309
+1991-09-13,clubs,germany,Hansa Rostock,Karlsruher SC,H,edef767088fcf0a1
+1991-09-13,clubs,germany,Fortuna Duesseldorf,MSV Duisburg,H,1194a6ceca28683d
+1991-09-13,clubs,germany,Borussia M'gladbach,Bochum,A,ece04803587fb1db
+1991-09-13,clubs,germany,Bochum,Borussia M'gladbach,H,f586ffaae049a797
+1991-09-13,clubs,france,Lille,PSG,A,974cd1198b072da2
+1991-09-12,clubs,france,Saint-Étienne,Monaco,H,3f47b14ab780ae8f
+1991-09-12,clubs,france,FC Metz,Auxerre,H,31dceea6663d8e3c
+1991-09-12,clubs,france,Auxerre,FC Metz,A,d7af7b19f7f8def1
+1991-09-08,clubs,turkey,Trabzonspor,Gaziantepspor,A,1c1547d5b6f6009d
+1991-09-08,clubs,turkey,Sariyer SK,Genclerbirligi,A,234a68fbb083678a
+1991-09-08,clubs,turkey,Samsunspor,Boluspor,H,ae9156800b369f56
+1991-09-08,clubs,turkey,Konyaspor,Bakirkoeyspor,A,60810f5b599aa592
+1991-09-08,clubs,turkey,Genclerbirligi,Sariyer SK,H,015743e659748b35
+1991-09-08,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+1991-09-08,clubs,turkey,Fenerbahçe,Bursaspor,A,cdec96e18b6e5aa9
+1991-09-08,clubs,turkey,Bursaspor,Fenerbahçe,H,7b7562c06b8a1f4a
+1991-09-08,clubs,turkey,Bakirkoeyspor,Konyaspor,H,fcfb500cfbfb50ac
+1991-09-08,clubs,turkey,Aydinspor,Adana Demirspor,H,f8fe0172eabbceaf
+1991-09-08,clubs,turkey,Adana Demirspor,Aydinspor,A,dac6d1f94565f6c3
+1991-09-08,clubs,spain,Sporting Gijon,Athletic Club,H,23692ccd7bf0969e
+1991-09-08,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+1991-09-08,clubs,spain,Real Valladolid,Real Madrid,A,483cca08a44a67f8
+1991-09-08,clubs,spain,Real Oviedo,Espanyol,A,32ddc885bee8f483
+1991-09-08,clubs,spain,Espanyol,Real Oviedo,H,a5f4b83ebe727ff6
+1991-09-08,clubs,spain,Deportivo La Coruna,CD Tenerife,H,998b67da988e154f
+1991-09-08,clubs,spain,Cadiz CF,CD Logrones,A,bd65d0e716a72833
+1991-09-08,clubs,spain,Burgos CF,Osasuna,H,98f62f15cedf4343
+1991-09-08,clubs,spain,Atlético Madrid,Mallorca,A,1ef82b6cf3def52f
+1991-09-08,clubs,spain,Athletic Club,Sporting Gijon,A,3bb43948b1939e13
+1991-09-08,clubs,spain,Albacete,Valencia,H,c4e3d58523be237e
+1991-09-08,clubs,italy,US Foggia,Juventus FC,H,06fa9faf4bdf34d5
+1991-09-08,clubs,italy,US Cremonese,Napoli,H,6615ec7986778352
+1991-09-08,clubs,italy,Inter,Roma,A,acd92853e730ad67
+1991-09-08,clubs,italy,Genoa,Acf Fiorentina,A,71bb1761b09d38c9
+1991-09-08,clubs,italy,Cagliari,Milan,A,2f332565ffb7a651
+1991-09-08,clubs,italy,Ascoli Calcio,Atalanta,A,55fba681b4f8db29
+1991-09-08,clubs,italy,As Bari,Parma,A,f13d9b6fa3b70646
+1991-09-08,clubs,italy,Acf Fiorentina,Genoa,H,3fd67f300580973e
+1991-09-08,clubs,germany,MSV Duisburg,Hansa Rostock,H,f27b2943fd2e8983
+1991-09-08,clubs,germany,Hansa Rostock,MSV Duisburg,A,edef767088fcf0a1
+1991-09-08,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+1991-09-08,clubs,france,Olympique Marseille,Toulouse,H,45f969945a0ae252
+1991-09-07,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1991-09-07,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1991-09-07,clubs,spain,Sevilla,FC Barcelona,H,ef97e4a2ea8c284e
+1991-09-07,clubs,germany,Sg Wattenscheid 09,FC Schalke 04,H,522825d3d612ed54
+1991-09-07,clubs,germany,Karlsruher SC,Werder Bremen,H,29cc8ab90bcf2309
+1991-09-07,clubs,germany,Hamburger SV,1 FC Nuernberg,A,0dad850772c36082
+1991-09-07,clubs,germany,Fortuna Duesseldorf,Bayer Leverkusen,A,1194a6ceca28683d
+1991-09-07,clubs,germany,FC Schalke 04,Sg Wattenscheid 09,A,b3cb1e35d67cd10e
+1991-09-07,clubs,germany,Dynamo Dresden,Borussia M'gladbach,A,7f53e7db07511528
+1991-09-07,clubs,germany,Borussia M'gladbach,Dynamo Dresden,H,ece04803587fb1db
+1991-09-07,clubs,germany,Bochum,Stuttgart,A,f586ffaae049a797
+1991-09-07,clubs,germany,Bayer Leverkusen,Fortuna Duesseldorf,H,570bcf3e433ddfaa
+1991-09-07,clubs,germany,1 FC Nuernberg,Hamburger SV,H,2d772881db7ee61e
+1991-09-07,clubs,france,Sporting Toulon Var,Monaco,A,81efc8044de13cc1
+1991-09-07,clubs,france,Saint-Étienne,Nantes,A,3f47b14ab780ae8f
+1991-09-07,clubs,france,SM Caen,Montpellier,A,e3ba7ed771d170c5
+1991-09-07,clubs,france,Rennes,As Cannes,A,3f73762ddb9ab63e
+1991-09-07,clubs,france,Nimes Olympique,As Nancy,A,c100465ffa449fef
+1991-09-07,clubs,france,Nantes,Saint-Étienne,H,1c47a877841daf6a
+1991-09-07,clubs,france,Lille,FC Sochaux,H,974cd1198b072da2
+1991-09-07,clubs,france,Le Havre,FC Metz,H,dcaf867bea8510e3
+1991-09-07,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+1991-09-07,clubs,france,FC Metz,Le Havre,A,31dceea6663d8e3c
+1991-09-07,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+1991-09-07,clubs,france,As Nancy,Nimes Olympique,H,1637d0f871dc31d6
+1991-09-07,clubs,england,West Ham United,Chelsea,H,c77255001a044529
+1991-09-07,clubs,england,Tottenham Hotspur,Aston Villa,A,25a0d26910338323
+1991-09-07,clubs,england,Sheffield Wednesday,Nottingham Forest,H,5052776f2d98140c
+1991-09-07,clubs,england,Sheffield United,Oldham Athletic,A,a5931004d8ce1e58
+1991-09-07,clubs,england,Queens Park Rangers,Southampton,H,46b23e07d173bd4c
+1991-09-07,clubs,england,Oldham Athletic,Sheffield United,H,51e94651d4ecdc32
+1991-09-07,clubs,england,Notts County,Liverpool,H,2a7bf37996516cc5
+1991-09-07,clubs,england,Norwich City,Manchester United,A,a1caf3f1280705de
+1991-09-07,clubs,england,Luton Town,Afc Wimbledon,A,f37652b686c5b674
+1991-09-07,clubs,england,Crystal Palace,Everton,A,a199ecbe76e72e92
+1991-09-07,clubs,england,Afc Wimbledon,Luton Town,H,d863e9b57450bd14
+1991-09-06,clubs,germany,Stuttgarter Kickers,Eintracht Frankfurt,A,f3b31f125b7f2d6d
+1991-09-06,clubs,germany,1 FC Koeln,Borussia Dortmund,A,636145dd661f95ad
+1991-09-04,clubs,england,West Ham United,Queens Park Rangers,A,c77255001a044529
+1991-09-04,clubs,england,Queens Park Rangers,West Ham United,H,46b23e07d173bd4c
+1991-09-04,clubs,england,Luton Town,Southampton,H,f37652b686c5b674
+1991-09-04,clubs,england,Crystal Palace,Aston Villa,A,a199ecbe76e72e92
+1991-09-03,clubs,england,Sheffield Wednesday,Notts County,A,5052776f2d98140c
+1991-09-03,clubs,england,Sheffield United,Chelsea,H,a5931004d8ce1e58
+1991-09-03,clubs,england,Oldham Athletic,Coventry City,H,51e94651d4ecdc32
+1991-09-03,clubs,england,Notts County,Sheffield Wednesday,H,2a7bf37996516cc5
+1991-09-03,clubs,england,Norwich City,Everton,A,a1caf3f1280705de
+1991-09-03,clubs,england,Afc Wimbledon,Manchester United,H,d863e9b57450bd14
+1991-09-01,clubs,turkey,Trabzonspor,Samsunspor,H,1c1547d5b6f6009d
+1991-09-01,clubs,turkey,Samsunspor,Trabzonspor,A,ae9156800b369f56
+1991-09-01,clubs,turkey,Mke Ankaraguecue,Bakirkoeyspor,H,507b1759dca82a20
+1991-09-01,clubs,turkey,Konyaspor,Bursaspor,H,60810f5b599aa592
+1991-09-01,clubs,turkey,Genclerbirligi,Beşiktaş,A,015743e659748b35
+1991-09-01,clubs,turkey,Gaziantepspor,Adana Demirspor,A,8c2efdad726cc7f7
+1991-09-01,clubs,turkey,Fenerbahçe,Aydinspor,H,cdec96e18b6e5aa9
+1991-09-01,clubs,turkey,Bursaspor,Konyaspor,A,7b7562c06b8a1f4a
+1991-09-01,clubs,turkey,Bakirkoeyspor,Mke Ankaraguecue,A,fcfb500cfbfb50ac
+1991-09-01,clubs,turkey,Aydinspor,Fenerbahçe,A,f8fe0172eabbceaf
+1991-09-01,clubs,turkey,Altay Izmir,Boluspor,A,3512008f1ede8764
+1991-09-01,clubs,turkey,Adana Demirspor,Gaziantepspor,H,dac6d1f94565f6c3
+1991-09-01,clubs,spain,Sporting Gijon,Real Valladolid,A,23692ccd7bf0969e
+1991-09-01,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+1991-09-01,clubs,spain,Real Valladolid,Sporting Gijon,H,483cca08a44a67f8
+1991-09-01,clubs,spain,Real Oviedo,Mallorca,H,32ddc885bee8f483
+1991-09-01,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1991-09-01,clubs,spain,Burgos CF,Atlético Madrid,A,98f62f15cedf4343
+1991-09-01,clubs,spain,Atlético Madrid,Burgos CF,H,1ef82b6cf3def52f
+1991-09-01,clubs,spain,Albacete,Osasuna,A,c4e3d58523be237e
+1991-09-01,clubs,italy,US Foggia,Inter,A,06fa9faf4bdf34d5
+1991-09-01,clubs,italy,US Cremonese,Genoa,A,6615ec7986778352
+1991-09-01,clubs,italy,Inter,US Foggia,H,acd92853e730ad67
+1991-09-01,clubs,italy,Genoa,US Cremonese,H,71bb1761b09d38c9
+1991-09-01,clubs,italy,Cagliari,Sampdoria,H,2f332565ffb7a651
+1991-09-01,clubs,italy,Ascoli Calcio,Milan,H,55fba681b4f8db29
+1991-09-01,clubs,italy,As Bari,Torino,H,f13d9b6fa3b70646
+1991-09-01,clubs,italy,Acf Fiorentina,Juventus FC,A,3fd67f300580973e
+1991-08-31,clubs,turkey,Sariyer SK,Galatasaray,A,234a68fbb083678a
+1991-08-31,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+1991-08-31,clubs,spain,Deportivo La Coruna,Valencia,A,998b67da988e154f
+1991-08-31,clubs,spain,Cadiz CF,Real Madrid,H,bd65d0e716a72833
+1991-08-31,clubs,spain,Athletic Club,Sevilla,H,3bb43948b1939e13
+1991-08-31,clubs,germany,Stuttgarter Kickers,Karlsruher SC,H,f3b31f125b7f2d6d
+1991-08-31,clubs,germany,Karlsruher SC,Stuttgarter Kickers,A,29cc8ab90bcf2309
+1991-08-31,clubs,germany,Hansa Rostock,Bayer Leverkusen,H,edef767088fcf0a1
+1991-08-31,clubs,germany,Hamburger SV,Eintracht Frankfurt,H,0dad850772c36082
+1991-08-31,clubs,germany,Dynamo Dresden,Stuttgart,H,7f53e7db07511528
+1991-08-31,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1991-08-31,clubs,germany,Bayer Leverkusen,Hansa Rostock,A,570bcf3e433ddfaa
+1991-08-31,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,A,2d772881db7ee61e
+1991-08-31,clubs,germany,1 FC Koeln,Bayern München,H,636145dd661f95ad
+1991-08-31,clubs,england,West Ham United,Notts County,H,c77255001a044529
+1991-08-31,clubs,england,Tottenham Hotspur,Norwich City,A,25a0d26910338323
+1991-08-31,clubs,england,Sheffield Wednesday,Queens Park Rangers,H,5052776f2d98140c
+1991-08-31,clubs,england,Sheffield United,Crystal Palace,A,a5931004d8ce1e58
+1991-08-31,clubs,england,Queens Park Rangers,Sheffield Wednesday,A,46b23e07d173bd4c
+1991-08-31,clubs,england,Oldham Athletic,Nottingham Forest,A,51e94651d4ecdc32
+1991-08-31,clubs,england,Notts County,West Ham United,A,2a7bf37996516cc5
+1991-08-31,clubs,england,Norwich City,Tottenham Hotspur,H,a1caf3f1280705de
+1991-08-31,clubs,england,Luton Town,Chelsea,A,f37652b686c5b674
+1991-08-31,clubs,england,Crystal Palace,Sheffield United,H,a199ecbe76e72e92
+1991-08-31,clubs,england,Afc Wimbledon,Coventry City,A,d863e9b57450bd14
+1991-08-30,clubs,germany,Sg Wattenscheid 09,Fortuna Duesseldorf,A,522825d3d612ed54
+1991-08-30,clubs,germany,MSV Duisburg,Werder Bremen,A,f27b2943fd2e8983
+1991-08-30,clubs,germany,Fortuna Duesseldorf,Sg Wattenscheid 09,H,1194a6ceca28683d
+1991-08-30,clubs,germany,FC Schalke 04,Borussia M'gladbach,H,b3cb1e35d67cd10e
+1991-08-30,clubs,germany,Borussia M'gladbach,FC Schalke 04,A,ece04803587fb1db
+1991-08-29,clubs,france,FC Metz,Montpellier,H,31dceea6663d8e3c
+1991-08-28,clubs,germany,Stuttgarter Kickers,Hamburger SV,A,f3b31f125b7f2d6d
+1991-08-28,clubs,germany,Hamburger SV,Stuttgarter Kickers,H,0dad850772c36082
+1991-08-28,clubs,germany,Dynamo Dresden,Borussia Dortmund,A,7f53e7db07511528
+1991-08-28,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+1991-08-28,clubs,germany,1 FC Nuernberg,1 FC Koeln,H,2d772881db7ee61e
+1991-08-28,clubs,germany,1 FC Koeln,1 FC Nuernberg,A,636145dd661f95ad
+1991-08-28,clubs,france,Toulouse,Nantes,H,b65339060b103baf
+1991-08-28,clubs,france,Sporting Toulon Var,Olympique Marseille,H,81efc8044de13cc1
+1991-08-28,clubs,france,Saint-Étienne,Auxerre,H,3f47b14ab780ae8f
+1991-08-28,clubs,france,SM Caen,Le Havre,H,e3ba7ed771d170c5
+1991-08-28,clubs,france,Rennes,Lens,H,3f73762ddb9ab63e
+1991-08-28,clubs,france,Olympique Marseille,Sporting Toulon Var,A,45f969945a0ae252
+1991-08-28,clubs,france,Nimes Olympique,As Cannes,H,c100465ffa449fef
+1991-08-28,clubs,france,Nantes,Toulouse,A,1c47a877841daf6a
+1991-08-28,clubs,france,Lille,Olympique Lyon,H,974cd1198b072da2
+1991-08-28,clubs,france,Le Havre,SM Caen,A,dcaf867bea8510e3
+1991-08-28,clubs,france,FC Sochaux,Monaco,H,96a24f08840ded0b
+1991-08-28,clubs,france,Auxerre,Saint-Étienne,A,d7af7b19f7f8def1
+1991-08-28,clubs,france,As Nancy,PSG,A,1637d0f871dc31d6
+1991-08-28,clubs,england,West Ham United,Aston Villa,H,c77255001a044529
+1991-08-28,clubs,england,Tottenham Hotspur,Nottingham Forest,A,25a0d26910338323
+1991-08-28,clubs,england,Sheffield Wednesday,Everton,H,5052776f2d98140c
+1991-08-28,clubs,england,Sheffield United,Coventry City,A,a5931004d8ce1e58
+1991-08-28,clubs,england,Oldham Athletic,Manchester United,A,51e94651d4ecdc32
+1991-08-28,clubs,england,Notts County,Chelsea,A,2a7bf37996516cc5
+1991-08-28,clubs,england,Norwich City,Manchester City,H,a1caf3f1280705de
+1991-08-27,clubs,germany,Sg Wattenscheid 09,Hansa Rostock,H,522825d3d612ed54
+1991-08-27,clubs,germany,MSV Duisburg,Karlsruher SC,H,f27b2943fd2e8983
+1991-08-27,clubs,germany,Karlsruher SC,MSV Duisburg,A,29cc8ab90bcf2309
+1991-08-27,clubs,germany,Hansa Rostock,Sg Wattenscheid 09,A,edef767088fcf0a1
+1991-08-27,clubs,germany,Fortuna Duesseldorf,Borussia M'gladbach,A,1194a6ceca28683d
+1991-08-27,clubs,germany,FC Schalke 04,Stuttgart,A,b3cb1e35d67cd10e
+1991-08-27,clubs,germany,Borussia M'gladbach,Fortuna Duesseldorf,H,ece04803587fb1db
+1991-08-27,clubs,germany,Bayer Leverkusen,Werder Bremen,H,570bcf3e433ddfaa
+1991-08-27,clubs,england,Queens Park Rangers,Liverpool,A,46b23e07d173bd4c
+1991-08-27,clubs,england,Luton Town,Arsenal FC,A,f37652b686c5b674
+1991-08-27,clubs,england,Crystal Palace,Afc Wimbledon,H,a199ecbe76e72e92
+1991-08-27,clubs,england,Afc Wimbledon,Crystal Palace,A,d863e9b57450bd14
+1991-08-25,clubs,germany,Bochum,1 FC Nuernberg,H,f586ffaae049a797
+1991-08-25,clubs,germany,1 FC Nuernberg,Bochum,A,2d772881db7ee61e
+1991-08-24,clubs,germany,Sg Wattenscheid 09,Werder Bremen,A,522825d3d612ed54
+1991-08-24,clubs,germany,Karlsruher SC,Bayer Leverkusen,H,29cc8ab90bcf2309
+1991-08-24,clubs,germany,Hansa Rostock,Borussia M'gladbach,H,edef767088fcf0a1
+1991-08-24,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+1991-08-24,clubs,germany,Fortuna Duesseldorf,Stuttgart,H,1194a6ceca28683d
+1991-08-24,clubs,germany,FC Schalke 04,Borussia Dortmund,H,b3cb1e35d67cd10e
+1991-08-24,clubs,germany,Borussia M'gladbach,Hansa Rostock,A,ece04803587fb1db
+1991-08-24,clubs,germany,Bayer Leverkusen,Karlsruher SC,A,570bcf3e433ddfaa
+1991-08-24,clubs,germany,1 FC Koeln,Eintracht Frankfurt,H,636145dd661f95ad
+1991-08-24,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+1991-08-24,clubs,france,Sporting Toulon Var,As Nancy,A,81efc8044de13cc1
+1991-08-24,clubs,france,SM Caen,Olympique Lyon,A,e3ba7ed771d170c5
+1991-08-24,clubs,france,Rennes,Montpellier,A,3f73762ddb9ab63e
+1991-08-24,clubs,france,Olympique Marseille,Nimes Olympique,H,45f969945a0ae252
+1991-08-24,clubs,france,Nimes Olympique,Olympique Marseille,A,c100465ffa449fef
+1991-08-24,clubs,france,Nantes,FC Metz,H,1c47a877841daf6a
+1991-08-24,clubs,france,Lille,Monaco,A,974cd1198b072da2
+1991-08-24,clubs,france,Le Havre,FC Sochaux,H,dcaf867bea8510e3
+1991-08-24,clubs,france,FC Sochaux,Le Havre,A,96a24f08840ded0b
+1991-08-24,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1991-08-24,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+1991-08-24,clubs,france,As Nancy,Sporting Toulon Var,H,1637d0f871dc31d6
+1991-08-24,clubs,england,West Ham United,Afc Wimbledon,A,c77255001a044529
+1991-08-24,clubs,england,Tottenham Hotspur,Chelsea,H,25a0d26910338323
+1991-08-24,clubs,england,Sheffield Wednesday,Leeds United,A,5052776f2d98140c
+1991-08-24,clubs,england,Sheffield United,Southampton,H,a5931004d8ce1e58
+1991-08-24,clubs,england,Queens Park Rangers,Coventry City,H,46b23e07d173bd4c
+1991-08-24,clubs,england,Oldham Athletic,Norwich City,H,51e94651d4ecdc32
+1991-08-24,clubs,england,Notts County,Nottingham Forest,H,2a7bf37996516cc5
+1991-08-24,clubs,england,Norwich City,Oldham Athletic,A,a1caf3f1280705de
+1991-08-24,clubs,england,Luton Town,Liverpool,H,f37652b686c5b674
+1991-08-24,clubs,england,Crystal Palace,Manchester City,A,a199ecbe76e72e92
+1991-08-24,clubs,england,Afc Wimbledon,West Ham United,H,d863e9b57450bd14
+1991-08-23,clubs,germany,Dynamo Dresden,Bayern München,H,7f53e7db07511528
+1991-08-23,clubs,france,Saint-Étienne,Lens,A,3f47b14ab780ae8f
+1991-08-21,clubs,germany,Stuttgarter Kickers,1 FC Kaiserslautern,A,f3b31f125b7f2d6d
+1991-08-21,clubs,germany,Sg Wattenscheid 09,Karlsruher SC,H,522825d3d612ed54
+1991-08-21,clubs,germany,MSV Duisburg,Bayer Leverkusen,A,f27b2943fd2e8983
+1991-08-21,clubs,germany,Karlsruher SC,Sg Wattenscheid 09,A,29cc8ab90bcf2309
+1991-08-21,clubs,germany,Hansa Rostock,Stuttgart,A,edef767088fcf0a1
+1991-08-21,clubs,germany,Hamburger SV,1 FC Koeln,H,0dad850772c36082
+1991-08-21,clubs,germany,Bochum,Eintracht Frankfurt,A,f586ffaae049a797
+1991-08-21,clubs,germany,Bayer Leverkusen,MSV Duisburg,H,570bcf3e433ddfaa
+1991-08-21,clubs,germany,1 FC Koeln,Hamburger SV,A,636145dd661f95ad
+1991-08-21,clubs,england,Queens Park Rangers,Norwich City,H,46b23e07d173bd4c
+1991-08-21,clubs,england,Oldham Athletic,Chelsea,H,51e94651d4ecdc32
+1991-08-21,clubs,england,Norwich City,Queens Park Rangers,A,a1caf3f1280705de
+1991-08-21,clubs,england,Luton Town,Coventry City,A,f37652b686c5b674
+1991-08-20,clubs,germany,Fortuna Duesseldorf,Borussia Dortmund,A,1194a6ceca28683d
+1991-08-20,clubs,germany,FC Schalke 04,Bayern München,A,b3cb1e35d67cd10e
+1991-08-20,clubs,germany,Dynamo Dresden,1 FC Nuernberg,A,7f53e7db07511528
+1991-08-20,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+1991-08-20,clubs,germany,1 FC Nuernberg,Dynamo Dresden,H,2d772881db7ee61e
+1991-08-20,clubs,england,West Ham United,Sheffield United,A,c77255001a044529
+1991-08-20,clubs,england,Sheffield United,West Ham United,H,a5931004d8ce1e58
+1991-08-20,clubs,england,Notts County,Southampton,H,2a7bf37996516cc5
+1991-08-18,clubs,france,SM Caen,Olympique Marseille,H,e3ba7ed771d170c5
+1991-08-18,clubs,france,Olympique Marseille,SM Caen,A,45f969945a0ae252
+1991-08-17,clubs,france,Toulouse,Lens,H,b65339060b103baf
+1991-08-17,clubs,france,Sporting Toulon Var,Le Havre,H,81efc8044de13cc1
+1991-08-17,clubs,france,Saint-Étienne,FC Metz,A,3f47b14ab780ae8f
+1991-08-17,clubs,france,Rennes,As Nancy,H,3f73762ddb9ab63e
+1991-08-17,clubs,france,Nimes Olympique,Nantes,H,c100465ffa449fef
+1991-08-17,clubs,france,Nantes,Nimes Olympique,A,1c47a877841daf6a
+1991-08-17,clubs,france,Lille,Montpellier,H,974cd1198b072da2
+1991-08-17,clubs,france,Le Havre,Sporting Toulon Var,A,dcaf867bea8510e3
+1991-08-17,clubs,france,FC Sochaux,Auxerre,H,96a24f08840ded0b
+1991-08-17,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+1991-08-17,clubs,france,Auxerre,FC Sochaux,A,d7af7b19f7f8def1
+1991-08-17,clubs,france,As Nancy,Rennes,A,1637d0f871dc31d6
+1991-08-17,clubs,england,West Ham United,Luton Town,H,c77255001a044529
+1991-08-17,clubs,england,Tottenham Hotspur,Southampton,A,25a0d26910338323
+1991-08-17,clubs,england,Sheffield Wednesday,Aston Villa,H,5052776f2d98140c
+1991-08-17,clubs,england,Sheffield United,Norwich City,A,a5931004d8ce1e58
+1991-08-17,clubs,england,Queens Park Rangers,Arsenal FC,A,46b23e07d173bd4c
+1991-08-17,clubs,england,Oldham Athletic,Liverpool,A,51e94651d4ecdc32
+1991-08-17,clubs,england,Notts County,Manchester United,A,2a7bf37996516cc5
+1991-08-17,clubs,england,Norwich City,Sheffield United,H,a1caf3f1280705de
+1991-08-17,clubs,england,Luton Town,West Ham United,A,f37652b686c5b674
+1991-08-17,clubs,england,Afc Wimbledon,Chelsea,A,d863e9b57450bd14
+1991-08-14,clubs,germany,Stuttgarter Kickers,Bayer Leverkusen,H,f3b31f125b7f2d6d
+1991-08-14,clubs,germany,Hansa Rostock,Borussia Dortmund,H,edef767088fcf0a1
+1991-08-14,clubs,germany,Fortuna Duesseldorf,Bayern München,H,1194a6ceca28683d
+1991-08-14,clubs,germany,FC Schalke 04,1 FC Nuernberg,H,b3cb1e35d67cd10e
+1991-08-14,clubs,germany,Bayer Leverkusen,Stuttgarter Kickers,A,570bcf3e433ddfaa
+1991-08-14,clubs,germany,1 FC Nuernberg,FC Schalke 04,A,2d772881db7ee61e
+1991-08-14,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,H,636145dd661f95ad
+1991-08-13,clubs,germany,Sg Wattenscheid 09,MSV Duisburg,A,522825d3d612ed54
+1991-08-13,clubs,germany,MSV Duisburg,Sg Wattenscheid 09,H,f27b2943fd2e8983
+1991-08-13,clubs,germany,Karlsruher SC,Borussia M'gladbach,H,29cc8ab90bcf2309
+1991-08-13,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+1991-08-13,clubs,germany,Dynamo Dresden,Eintracht Frankfurt,H,7f53e7db07511528
+1991-08-13,clubs,germany,Borussia M'gladbach,Karlsruher SC,A,ece04803587fb1db
+1991-08-13,clubs,germany,Bochum,Hamburger SV,H,f586ffaae049a797
+1991-08-10,clubs,germany,Stuttgarter Kickers,1 FC Koeln,A,f3b31f125b7f2d6d
+1991-08-10,clubs,germany,Karlsruher SC,Stuttgart,A,29cc8ab90bcf2309
+1991-08-10,clubs,germany,Hansa Rostock,Bayern München,A,edef767088fcf0a1
+1991-08-10,clubs,germany,Fortuna Duesseldorf,1 FC Nuernberg,A,1194a6ceca28683d
+1991-08-10,clubs,germany,FC Schalke 04,Eintracht Frankfurt,A,b3cb1e35d67cd10e
+1991-08-10,clubs,germany,Bochum,1 FC Kaiserslautern,A,f586ffaae049a797
+1991-08-10,clubs,germany,1 FC Nuernberg,Fortuna Duesseldorf,H,2d772881db7ee61e
+1991-08-10,clubs,germany,1 FC Koeln,Stuttgarter Kickers,H,636145dd661f95ad
+1991-08-10,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+1991-08-10,clubs,france,Sporting Toulon Var,Montpellier,A,81efc8044de13cc1
+1991-08-10,clubs,france,Saint-Étienne,Toulouse,H,3f47b14ab780ae8f
+1991-08-10,clubs,france,SM Caen,Nantes,A,e3ba7ed771d170c5
+1991-08-10,clubs,france,Rennes,Le Havre,A,3f73762ddb9ab63e
+1991-08-10,clubs,france,Nimes Olympique,Auxerre,A,c100465ffa449fef
+1991-08-10,clubs,france,Nantes,SM Caen,H,1c47a877841daf6a
+1991-08-10,clubs,france,Lille,As Cannes,A,974cd1198b072da2
+1991-08-10,clubs,france,Le Havre,Rennes,H,dcaf867bea8510e3
+1991-08-10,clubs,france,FC Sochaux,Lens,A,96a24f08840ded0b
+1991-08-10,clubs,france,FC Metz,As Nancy,A,31dceea6663d8e3c
+1991-08-10,clubs,france,Auxerre,Nimes Olympique,H,d7af7b19f7f8def1
+1991-08-10,clubs,france,As Nancy,FC Metz,H,1637d0f871dc31d6
+1991-08-09,clubs,germany,Sg Wattenscheid 09,Bayer Leverkusen,H,522825d3d612ed54
+1991-08-09,clubs,germany,MSV Duisburg,Borussia M'gladbach,A,f27b2943fd2e8983
+1991-08-09,clubs,germany,Hamburger SV,Dynamo Dresden,H,0dad850772c36082
+1991-08-09,clubs,germany,Dynamo Dresden,Hamburger SV,A,7f53e7db07511528
+1991-08-09,clubs,germany,Borussia M'gladbach,MSV Duisburg,H,ece04803587fb1db
+1991-08-09,clubs,germany,Bayer Leverkusen,Sg Wattenscheid 09,A,570bcf3e433ddfaa
+1991-08-09,clubs,france,Olympique Marseille,PSG,H,45f969945a0ae252
+1991-08-03,clubs,germany,Stuttgarter Kickers,Sg Wattenscheid 09,H,f3b31f125b7f2d6d
+1991-08-03,clubs,germany,Sg Wattenscheid 09,Stuttgarter Kickers,A,522825d3d612ed54
+1991-08-03,clubs,germany,Karlsruher SC,Borussia Dortmund,H,29cc8ab90bcf2309
+1991-08-03,clubs,germany,Hansa Rostock,1 FC Nuernberg,H,edef767088fcf0a1
+1991-08-03,clubs,germany,Hamburger SV,FC Schalke 04,A,0dad850772c36082
+1991-08-03,clubs,germany,Fortuna Duesseldorf,Eintracht Frankfurt,H,1194a6ceca28683d
+1991-08-03,clubs,germany,FC Schalke 04,Hamburger SV,H,b3cb1e35d67cd10e
+1991-08-03,clubs,germany,Dynamo Dresden,1 FC Kaiserslautern,H,7f53e7db07511528
+1991-08-03,clubs,germany,1 FC Nuernberg,Hansa Rostock,A,2d772881db7ee61e
+1991-08-03,clubs,france,Toulouse,FC Metz,A,b65339060b103baf
+1991-08-03,clubs,france,Sporting Toulon Var,Nantes,H,81efc8044de13cc1
+1991-08-03,clubs,france,Saint-Étienne,FC Sochaux,A,3f47b14ab780ae8f
+1991-08-03,clubs,france,SM Caen,Auxerre,H,e3ba7ed771d170c5
+1991-08-03,clubs,france,Rennes,Olympique Marseille,H,3f73762ddb9ab63e
+1991-08-03,clubs,france,Olympique Marseille,Rennes,A,45f969945a0ae252
+1991-08-03,clubs,france,Nimes Olympique,Lens,H,c100465ffa449fef
+1991-08-03,clubs,france,Nantes,Sporting Toulon Var,A,1c47a877841daf6a
+1991-08-03,clubs,france,Lille,As Nancy,H,974cd1198b072da2
+1991-08-03,clubs,france,Le Havre,PSG,A,dcaf867bea8510e3
+1991-08-03,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+1991-08-03,clubs,france,FC Metz,Toulouse,H,31dceea6663d8e3c
+1991-08-03,clubs,france,Auxerre,SM Caen,A,d7af7b19f7f8def1
+1991-08-03,clubs,france,As Nancy,Lille,A,1637d0f871dc31d6
+1991-08-02,clubs,germany,MSV Duisburg,Stuttgart,H,f27b2943fd2e8983
+1991-08-02,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,A,ece04803587fb1db
+1991-08-02,clubs,germany,Bochum,1 FC Koeln,H,f586ffaae049a797
+1991-08-02,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,H,570bcf3e433ddfaa
+1991-08-02,clubs,germany,1 FC Koeln,Bochum,A,636145dd661f95ad
+1991-07-31,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+1991-07-31,clubs,france,Sporting Toulon Var,Auxerre,A,81efc8044de13cc1
+1991-07-31,clubs,france,Saint-Étienne,Nimes Olympique,H,3f47b14ab780ae8f
+1991-07-31,clubs,france,SM Caen,Lens,A,e3ba7ed771d170c5
+1991-07-31,clubs,france,Rennes,Monaco,A,3f73762ddb9ab63e
+1991-07-31,clubs,france,Nimes Olympique,Saint-Étienne,A,c100465ffa449fef
+1991-07-31,clubs,france,Nantes,Lille,H,1c47a877841daf6a
+1991-07-31,clubs,france,Lille,Nantes,A,974cd1198b072da2
+1991-07-31,clubs,france,Le Havre,As Cannes,H,dcaf867bea8510e3
+1991-07-31,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+1991-07-31,clubs,france,FC Metz,Olympique Marseille,A,31dceea6663d8e3c
+1991-07-31,clubs,france,Auxerre,Sporting Toulon Var,H,d7af7b19f7f8def1
+1991-07-31,clubs,france,As Nancy,Olympique Lyon,H,1637d0f871dc31d6
+1991-07-27,clubs,france,Toulouse,Nimes Olympique,A,b65339060b103baf
+1991-07-27,clubs,france,Sporting Toulon Var,Lens,H,81efc8044de13cc1
+1991-07-27,clubs,france,Saint-Étienne,SM Caen,A,3f47b14ab780ae8f
+1991-07-27,clubs,france,SM Caen,Saint-Étienne,H,e3ba7ed771d170c5
+1991-07-27,clubs,france,Nimes Olympique,Toulouse,H,c100465ffa449fef
+1991-07-27,clubs,france,Lille,Le Havre,H,974cd1198b072da2
+1991-07-27,clubs,france,Le Havre,Lille,A,dcaf867bea8510e3
+1991-07-27,clubs,france,FC Sochaux,FC Metz,A,96a24f08840ded0b
+1991-07-27,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+1991-07-27,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+1991-07-27,clubs,france,As Nancy,Monaco,A,1637d0f871dc31d6
+1991-07-26,clubs,france,Rennes,Nantes,H,3f73762ddb9ab63e
+1991-07-26,clubs,france,Nantes,Rennes,A,1c47a877841daf6a
+1991-07-20,clubs,france,Toulouse,SM Caen,H,b65339060b103baf
+1991-07-20,clubs,france,Sporting Toulon Var,Saint-Étienne,A,81efc8044de13cc1
+1991-07-20,clubs,france,Saint-Étienne,Sporting Toulon Var,H,3f47b14ab780ae8f
+1991-07-20,clubs,france,SM Caen,Toulouse,A,e3ba7ed771d170c5
+1991-07-20,clubs,france,Rennes,Auxerre,A,3f73762ddb9ab63e
+1991-07-20,clubs,france,Nimes Olympique,FC Sochaux,A,c100465ffa449fef
+1991-07-20,clubs,france,Nantes,PSG,H,1c47a877841daf6a
+1991-07-20,clubs,france,Lille,Olympique Marseille,A,974cd1198b072da2
+1991-07-20,clubs,france,Le Havre,Olympique Lyon,H,dcaf867bea8510e3
+1991-07-20,clubs,france,FC Sochaux,Nimes Olympique,H,96a24f08840ded0b
+1991-07-20,clubs,france,FC Metz,Lens,A,31dceea6663d8e3c
+1991-07-20,clubs,france,Auxerre,Rennes,H,d7af7b19f7f8def1
+1991-07-20,clubs,france,As Nancy,As Cannes,H,1637d0f871dc31d6
+1991-06-15,clubs,germany,St. Pauli,Borussia Dortmund,A,82fc6a02a95ce1ab
+1991-06-15,clubs,germany,Sg Wattenscheid 09,1 FC Nuernberg,H,522825d3d612ed54
+1991-06-15,clubs,germany,Karlsruher SC,Hamburger SV,A,29cc8ab90bcf2309
+1991-06-15,clubs,germany,KSC Uerdingen 05,Bayern München,A,f384aa7bd4494e08
+1991-06-15,clubs,germany,Hertha BSC Berlin,Bayer Leverkusen,H,ab41d274d5082610
+1991-06-15,clubs,germany,Hamburger SV,Karlsruher SC,H,0dad850772c36082
+1991-06-15,clubs,germany,Fortuna Duesseldorf,Borussia M'gladbach,A,1194a6ceca28683d
+1991-06-15,clubs,germany,Borussia M'gladbach,Fortuna Duesseldorf,H,ece04803587fb1db
+1991-06-15,clubs,germany,Borussia Dortmund,St. Pauli,H,d5da04739b66c434
+1991-06-15,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+1991-06-15,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,A,570bcf3e433ddfaa
+1991-06-15,clubs,germany,1 FC Nuernberg,Sg Wattenscheid 09,A,2d772881db7ee61e
+1991-06-15,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,H,636145dd661f95ad
+1991-06-09,clubs,spain,Sporting Gijon,Valencia,A,23692ccd7bf0969e
+1991-06-09,clubs,spain,Real Zaragoza,Cadiz CF,A,3aaf22a01a31d948
+1991-06-09,clubs,spain,Real Valladolid,Athletic Club,H,483cca08a44a67f8
+1991-06-09,clubs,spain,Real Oviedo,Cd Castellon,H,32ddc885bee8f483
+1991-06-09,clubs,spain,Real Betis,Osasuna,H,e806e84eefcce3ca
+1991-06-09,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+1991-06-09,clubs,spain,Cd Castellon,Real Oviedo,A,7ad4eb165b395ff2
+1991-06-09,clubs,spain,Cadiz CF,Real Zaragoza,H,bd65d0e716a72833
+1991-06-09,clubs,spain,Burgos CF,CD Tenerife,H,98f62f15cedf4343
+1991-06-09,clubs,spain,Athletic Club,Real Valladolid,A,3bb43948b1939e13
+1991-06-08,clubs,spain,Sevilla,CD Logrones,A,ef97e4a2ea8c284e
+1991-06-08,clubs,germany,St. Pauli,Eintracht Frankfurt,H,82fc6a02a95ce1ab
+1991-06-08,clubs,germany,Sg Wattenscheid 09,Bochum,A,522825d3d612ed54
+1991-06-08,clubs,germany,Karlsruher SC,1 FC Koeln,H,29cc8ab90bcf2309
+1991-06-08,clubs,germany,KSC Uerdingen 05,Hertha BSC Berlin,H,f384aa7bd4494e08
+1991-06-08,clubs,germany,Hertha BSC Berlin,KSC Uerdingen 05,A,ab41d274d5082610
+1991-06-08,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+1991-06-08,clubs,germany,Fortuna Duesseldorf,Werder Bremen,H,1194a6ceca28683d
+1991-06-08,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+1991-06-08,clubs,germany,Borussia Dortmund,Bayer Leverkusen,A,d5da04739b66c434
+1991-06-08,clubs,germany,Bochum,Sg Wattenscheid 09,H,f586ffaae049a797
+1991-06-08,clubs,germany,Bayer Leverkusen,Borussia Dortmund,H,570bcf3e433ddfaa
+1991-06-08,clubs,germany,1 FC Nuernberg,Bayern München,H,2d772881db7ee61e
+1991-06-08,clubs,germany,1 FC Koeln,Karlsruher SC,A,636145dd661f95ad
+1991-06-02,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+1991-06-02,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+1991-06-02,clubs,spain,Real Zaragoza,Burgos CF,H,3aaf22a01a31d948
+1991-06-02,clubs,spain,Real Valladolid,CD Tenerife,A,483cca08a44a67f8
+1991-06-02,clubs,spain,Real Oviedo,FC Barcelona,A,32ddc885bee8f483
+1991-06-02,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1991-06-02,clubs,spain,Espanyol,Sporting Gijon,A,a5f4b83ebe727ff6
+1991-06-02,clubs,spain,Cd Castellon,CD Logrones,H,7ad4eb165b395ff2
+1991-06-02,clubs,spain,Cadiz CF,Mallorca,A,bd65d0e716a72833
+1991-06-02,clubs,spain,Burgos CF,Real Zaragoza,A,98f62f15cedf4343
+1991-06-02,clubs,spain,Athletic Club,Real Betis,H,3bb43948b1939e13
+1991-06-01,clubs,germany,St. Pauli,Hamburger SV,A,82fc6a02a95ce1ab
+1991-06-01,clubs,germany,Sg Wattenscheid 09,Bayern München,H,522825d3d612ed54
+1991-06-01,clubs,germany,Karlsruher SC,Borussia M'gladbach,A,29cc8ab90bcf2309
+1991-06-01,clubs,germany,Hertha BSC Berlin,1 FC Nuernberg,H,ab41d274d5082610
+1991-06-01,clubs,germany,Hamburger SV,St. Pauli,H,0dad850772c36082
+1991-06-01,clubs,germany,Borussia M'gladbach,Karlsruher SC,H,ece04803587fb1db
+1991-06-01,clubs,germany,1 FC Nuernberg,Hertha BSC Berlin,A,2d772881db7ee61e
+1991-06-01,clubs,germany,1 FC Koeln,Stuttgart,H,636145dd661f95ad
+1991-05-31,clubs,germany,KSC Uerdingen 05,Borussia Dortmund,A,f384aa7bd4494e08
+1991-05-31,clubs,germany,Fortuna Duesseldorf,Bochum,H,1194a6ceca28683d
+1991-05-31,clubs,germany,Borussia Dortmund,KSC Uerdingen 05,H,d5da04739b66c434
+1991-05-31,clubs,germany,Bochum,Fortuna Duesseldorf,A,f586ffaae049a797
+1991-05-30,clubs,germany,Bayer Leverkusen,Eintracht Frankfurt,A,570bcf3e433ddfaa
+1991-05-26,clubs,spain,Sevilla,Cadiz CF,A,ef97e4a2ea8c284e
+1991-05-26,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+1991-05-26,clubs,spain,Real Valladolid,Burgos CF,H,483cca08a44a67f8
+1991-05-26,clubs,spain,Real Oviedo,Atlético Madrid,H,32ddc885bee8f483
+1991-05-26,clubs,spain,Real Betis,CD Tenerife,H,e806e84eefcce3ca
+1991-05-26,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+1991-05-26,clubs,spain,Cd Castellon,Real Sociedad,A,7ad4eb165b395ff2
+1991-05-26,clubs,spain,Cadiz CF,Sevilla,H,bd65d0e716a72833
+1991-05-26,clubs,spain,Burgos CF,Real Valladolid,A,98f62f15cedf4343
+1991-05-26,clubs,italy,Pisa SC,Roma,H,54543eb2a91e90d5
+1991-05-26,clubs,italy,Lecce,Inter,H,a89b8409c1616393
+1991-05-26,clubs,italy,Juventus FC,Genoa,A,db9819040c115be3
+1991-05-26,clubs,italy,Genoa,Juventus FC,H,71bb1761b09d38c9
+1991-05-26,clubs,italy,As Bari,Cagliari,A,f13d9b6fa3b70646
+1991-05-26,clubs,italy,Acf Fiorentina,Ac Cesena,A,3fd67f300580973e
+1991-05-26,clubs,italy,Ac Cesena,Acf Fiorentina,H,b3226beb90ae2c02
+1991-05-25,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+1991-05-25,clubs,spain,Athletic Club,Valencia,A,3bb43948b1939e13
+1991-05-25,clubs,germany,St. Pauli,1 FC Koeln,H,82fc6a02a95ce1ab
+1991-05-25,clubs,germany,Sg Wattenscheid 09,Fortuna Duesseldorf,H,522825d3d612ed54
+1991-05-25,clubs,germany,Karlsruher SC,Werder Bremen,H,29cc8ab90bcf2309
+1991-05-25,clubs,germany,Hertha BSC Berlin,Bayern München,A,ab41d274d5082610
+1991-05-25,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+1991-05-25,clubs,germany,Fortuna Duesseldorf,Sg Wattenscheid 09,A,1194a6ceca28683d
+1991-05-25,clubs,germany,Borussia M'gladbach,Stuttgart,A,ece04803587fb1db
+1991-05-25,clubs,germany,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+1991-05-25,clubs,germany,1 FC Koeln,St. Pauli,A,636145dd661f95ad
+1991-05-24,clubs,germany,KSC Uerdingen 05,Eintracht Frankfurt,H,f384aa7bd4494e08
+1991-05-24,clubs,germany,Borussia Dortmund,1 FC Nuernberg,A,d5da04739b66c434
+1991-05-24,clubs,germany,Bochum,1 FC Kaiserslautern,A,f586ffaae049a797
+1991-05-24,clubs,germany,1 FC Nuernberg,Borussia Dortmund,H,2d772881db7ee61e
+1991-05-24,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+1991-05-24,clubs,france,Sporting Toulon Var,Monaco,H,81efc8044de13cc1
+1991-05-24,clubs,france,Saint-Étienne,Rennes,A,3f47b14ab780ae8f
+1991-05-24,clubs,france,SM Caen,Nantes,H,e3ba7ed771d170c5
+1991-05-24,clubs,france,Rennes,Saint-Étienne,H,3f73762ddb9ab63e
+1991-05-24,clubs,france,Nantes,SM Caen,A,1c47a877841daf6a
+1991-05-24,clubs,france,Lille,FC Metz,H,974cd1198b072da2
+1991-05-24,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+1991-05-24,clubs,france,FC Sochaux,Brest,A,96a24f08840ded0b
+1991-05-24,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+1991-05-24,clubs,france,Brest,FC Sochaux,H,637a68f0a5a87285
+1991-05-24,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+1991-05-24,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+1991-05-22,clubs,france,Nice,Olympique Marseille,H,37fff448d1b95903
+1991-05-20,clubs,england,Tottenham Hotspur,Manchester United,A,25a0d26910338323
+1991-05-19,clubs,turkey,Zeytinburnuspor,Adanaspor,A,864d755cf7aaf5f3
+1991-05-19,clubs,turkey,Trabzonspor,Beşiktaş,H,1c1547d5b6f6009d
+1991-05-19,clubs,turkey,Sariyer SK,Karsiyaka SK,A,234a68fbb083678a
+1991-05-19,clubs,turkey,Konyaspor,Bakirkoeyspor,A,60810f5b599aa592
+1991-05-19,clubs,turkey,Karsiyaka SK,Sariyer SK,H,966ee1ae2abdf7bc
+1991-05-19,clubs,turkey,Genclerbirligi,Boluspor,H,015743e659748b35
+1991-05-19,clubs,turkey,Bakirkoeyspor,Konyaspor,H,fcfb500cfbfb50ac
+1991-05-19,clubs,turkey,Aydinspor,Galatasaray,A,f8fe0172eabbceaf
+1991-05-19,clubs,turkey,Adanaspor,Zeytinburnuspor,H,68aa0c41e6ebb1bf
+1991-05-19,clubs,spain,Sporting Gijon,Real Oviedo,H,23692ccd7bf0969e
+1991-05-19,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+1991-05-19,clubs,spain,Real Zaragoza,Sevilla,A,3aaf22a01a31d948
+1991-05-19,clubs,spain,Real Valladolid,Real Betis,H,483cca08a44a67f8
+1991-05-19,clubs,spain,Real Oviedo,Sporting Gijon,A,32ddc885bee8f483
+1991-05-19,clubs,spain,Real Betis,Real Valladolid,A,e806e84eefcce3ca
+1991-05-19,clubs,spain,Espanyol,Athletic Club,A,a5f4b83ebe727ff6
+1991-05-19,clubs,spain,Cd Castellon,Cadiz CF,H,7ad4eb165b395ff2
+1991-05-19,clubs,spain,Cadiz CF,Cd Castellon,A,bd65d0e716a72833
+1991-05-19,clubs,spain,Burgos CF,Mallorca,H,98f62f15cedf4343
+1991-05-19,clubs,spain,Athletic Club,Espanyol,H,3bb43948b1939e13
+1991-05-19,clubs,italy,Pisa SC,Juventus FC,A,54543eb2a91e90d5
+1991-05-19,clubs,italy,Lecce,Sampdoria,A,a89b8409c1616393
+1991-05-19,clubs,italy,Juventus FC,Pisa SC,H,db9819040c115be3
+1991-05-19,clubs,italy,Genoa,Atalanta,A,71bb1761b09d38c9
+1991-05-19,clubs,italy,As Bari,Milan,H,f13d9b6fa3b70646
+1991-05-19,clubs,italy,Acf Fiorentina,Torino,H,3fd67f300580973e
+1991-05-19,clubs,italy,Ac Cesena,Parma,A,b3226beb90ae2c02
+1991-05-18,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+1991-05-18,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+1991-05-18,clubs,turkey,Fenerbahçe,Gaziantepspor,H,cdec96e18b6e5aa9
+1991-05-18,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+1991-05-18,clubs,germany,St. Pauli,Borussia M'gladbach,A,82fc6a02a95ce1ab
+1991-05-18,clubs,germany,Sg Wattenscheid 09,Hertha BSC Berlin,A,522825d3d612ed54
+1991-05-18,clubs,germany,Karlsruher SC,Bochum,A,29cc8ab90bcf2309
+1991-05-18,clubs,germany,KSC Uerdingen 05,Hamburger SV,A,f384aa7bd4494e08
+1991-05-18,clubs,germany,Hertha BSC Berlin,Sg Wattenscheid 09,H,ab41d274d5082610
+1991-05-18,clubs,germany,Hamburger SV,KSC Uerdingen 05,H,0dad850772c36082
+1991-05-18,clubs,germany,Fortuna Duesseldorf,1 FC Kaiserslautern,H,1194a6ceca28683d
+1991-05-18,clubs,germany,Borussia M'gladbach,St. Pauli,H,ece04803587fb1db
+1991-05-18,clubs,germany,Bochum,Karlsruher SC,H,f586ffaae049a797
+1991-05-18,clubs,germany,Bayer Leverkusen,1 FC Koeln,A,570bcf3e433ddfaa
+1991-05-18,clubs,germany,1 FC Koeln,Bayer Leverkusen,H,636145dd661f95ad
+1991-05-17,clubs,germany,Borussia Dortmund,Bayern München,H,d5da04739b66c434
+1991-05-17,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,A,2d772881db7ee61e
+1991-05-17,clubs,france,Toulouse,Montpellier,H,b65339060b103baf
+1991-05-17,clubs,france,Sporting Toulon Var,As Cannes,A,81efc8044de13cc1
+1991-05-17,clubs,france,Saint-Étienne,FC Sochaux,H,3f47b14ab780ae8f
+1991-05-17,clubs,france,SM Caen,FC Metz,A,e3ba7ed771d170c5
+1991-05-17,clubs,france,Rennes,Monaco,A,3f73762ddb9ab63e
+1991-05-17,clubs,france,Nice,Girondins Bordeaux,A,37fff448d1b95903
+1991-05-17,clubs,france,Nantes,Olympique Lyon,H,1c47a877841daf6a
+1991-05-17,clubs,france,Lille,As Nancy,H,974cd1198b072da2
+1991-05-17,clubs,france,Girondins Bordeaux,Nice,H,a890d5fcea13fd8f
+1991-05-17,clubs,france,FC Sochaux,Saint-Étienne,A,96a24f08840ded0b
+1991-05-17,clubs,france,FC Metz,SM Caen,H,31dceea6663d8e3c
+1991-05-17,clubs,france,Brest,PSG,A,637a68f0a5a87285
+1991-05-17,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+1991-05-17,clubs,france,As Nancy,Lille,A,1637d0f871dc31d6
+1991-05-12,clubs,turkey,Zeytinburnuspor,Bakirkoeyspor,H,864d755cf7aaf5f3
+1991-05-12,clubs,turkey,Trabzonspor,Sariyer SK,A,1c1547d5b6f6009d
+1991-05-12,clubs,turkey,Sariyer SK,Trabzonspor,H,234a68fbb083678a
+1991-05-12,clubs,turkey,Mke Ankaraguecue,Karsiyaka SK,H,507b1759dca82a20
+1991-05-12,clubs,turkey,Konyaspor,Bursaspor,H,60810f5b599aa592
+1991-05-12,clubs,turkey,Karsiyaka SK,Mke Ankaraguecue,A,966ee1ae2abdf7bc
+1991-05-12,clubs,turkey,Genclerbirligi,Aydinspor,A,015743e659748b35
+1991-05-12,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+1991-05-12,clubs,turkey,Bursaspor,Konyaspor,A,7b7562c06b8a1f4a
+1991-05-12,clubs,turkey,Bakirkoeyspor,Zeytinburnuspor,A,fcfb500cfbfb50ac
+1991-05-12,clubs,turkey,Aydinspor,Genclerbirligi,H,f8fe0172eabbceaf
+1991-05-12,clubs,turkey,Adanaspor,Boluspor,A,68aa0c41e6ebb1bf
+1991-05-12,clubs,spain,Sevilla,Mallorca,A,ef97e4a2ea8c284e
+1991-05-12,clubs,spain,Real Zaragoza,Cd Castellon,H,3aaf22a01a31d948
+1991-05-12,clubs,spain,Real Valladolid,Valencia,A,483cca08a44a67f8
+1991-05-12,clubs,spain,Real Oviedo,Osasuna,H,32ddc885bee8f483
+1991-05-12,clubs,spain,Real Betis,Burgos CF,H,e806e84eefcce3ca
+1991-05-12,clubs,spain,Espanyol,CD Tenerife,H,a5f4b83ebe727ff6
+1991-05-12,clubs,spain,Cd Castellon,Real Zaragoza,A,7ad4eb165b395ff2
+1991-05-12,clubs,spain,Burgos CF,Real Betis,A,98f62f15cedf4343
+1991-05-12,clubs,italy,Pisa SC,As Bari,H,54543eb2a91e90d5
+1991-05-12,clubs,italy,Lecce,Parma,H,a89b8409c1616393
+1991-05-12,clubs,italy,Juventus FC,Napoli,A,db9819040c115be3
+1991-05-12,clubs,italy,Genoa,Inter,H,71bb1761b09d38c9
+1991-05-12,clubs,italy,As Bari,Pisa SC,A,f13d9b6fa3b70646
+1991-05-12,clubs,italy,Acf Fiorentina,Lazio,A,3fd67f300580973e
+1991-05-12,clubs,italy,Ac Cesena,Atalanta,H,b3226beb90ae2c02
+1991-05-11,clubs,turkey,Fenerbahçe,Beşiktaş,H,cdec96e18b6e5aa9
+1991-05-11,clubs,spain,Sporting Gijon,CD Logrones,A,23692ccd7bf0969e
+1991-05-11,clubs,spain,Cadiz CF,FC Barcelona,H,bd65d0e716a72833
+1991-05-11,clubs,spain,Athletic Club,Real Madrid,A,3bb43948b1939e13
+1991-05-11,clubs,germany,St. Pauli,Werder Bremen,H,82fc6a02a95ce1ab
+1991-05-11,clubs,germany,Sg Wattenscheid 09,1 FC Kaiserslautern,H,522825d3d612ed54
+1991-05-11,clubs,germany,KSC Uerdingen 05,1 FC Koeln,H,f384aa7bd4494e08
+1991-05-11,clubs,germany,Hertha BSC Berlin,Borussia Dortmund,H,ab41d274d5082610
+1991-05-11,clubs,germany,Hamburger SV,1 FC Nuernberg,A,0dad850772c36082
+1991-05-11,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,A,d5da04739b66c434
+1991-05-11,clubs,germany,1 FC Nuernberg,Hamburger SV,H,2d772881db7ee61e
+1991-05-11,clubs,germany,1 FC Koeln,KSC Uerdingen 05,A,636145dd661f95ad
+1991-05-11,clubs,england,Tottenham Hotspur,Liverpool,A,25a0d26910338323
+1991-05-11,clubs,england,Sunderland AFC,Manchester City,A,1c0494cfc987fbe2
+1991-05-11,clubs,england,Southampton,Afc Wimbledon,H,ed356bce98d1f09f
+1991-05-11,clubs,england,Sheffield United,Norwich City,H,a5931004d8ce1e58
+1991-05-11,clubs,england,Queens Park Rangers,Everton,H,46b23e07d173bd4c
+1991-05-11,clubs,england,Norwich City,Sheffield United,A,a1caf3f1280705de
+1991-05-11,clubs,england,Luton Town,Derby County,H,f37652b686c5b674
+1991-05-11,clubs,england,Derby County,Luton Town,A,7d9bae45012f92c8
+1991-05-11,clubs,england,Crystal Palace,Manchester United,H,a199ecbe76e72e92
+1991-05-11,clubs,england,Aston Villa,Chelsea,H,442f0a0a1ac2f06a
+1991-05-11,clubs,england,Afc Wimbledon,Southampton,A,d863e9b57450bd14
+1991-05-10,clubs,germany,Karlsruher SC,Fortuna Duesseldorf,H,29cc8ab90bcf2309
+1991-05-10,clubs,germany,Fortuna Duesseldorf,Karlsruher SC,A,1194a6ceca28683d
+1991-05-10,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,A,ece04803587fb1db
+1991-05-10,clubs,germany,Bochum,Stuttgart,A,f586ffaae049a797
+1991-05-10,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,H,570bcf3e433ddfaa
+1991-05-10,clubs,france,Toulouse,Sporting Toulon Var,A,b65339060b103baf
+1991-05-10,clubs,france,Sporting Toulon Var,Toulouse,H,81efc8044de13cc1
+1991-05-10,clubs,france,Saint-Étienne,Brest,A,3f47b14ab780ae8f
+1991-05-10,clubs,france,SM Caen,Lille,H,e3ba7ed771d170c5
+1991-05-10,clubs,france,Rennes,As Cannes,H,3f73762ddb9ab63e
+1991-05-10,clubs,france,Nice,Nantes,H,37fff448d1b95903
+1991-05-10,clubs,france,Nantes,Nice,A,1c47a877841daf6a
+1991-05-10,clubs,france,Lille,SM Caen,A,974cd1198b072da2
+1991-05-10,clubs,france,Girondins Bordeaux,Auxerre,A,a890d5fcea13fd8f
+1991-05-10,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+1991-05-10,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1991-05-10,clubs,france,Brest,Saint-Étienne,H,637a68f0a5a87285
+1991-05-10,clubs,france,Auxerre,Girondins Bordeaux,H,d7af7b19f7f8def1
+1991-05-10,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+1991-05-08,clubs,england,Sheffield United,Leeds United,A,a5931004d8ce1e58
+1991-05-08,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1991-05-08,clubs,england,Derby County,Everton,H,7d9bae45012f92c8
+1991-05-08,clubs,england,Aston Villa,Norwich City,H,442f0a0a1ac2f06a
+1991-05-05,clubs,turkey,Zeytinburnuspor,Bursaspor,A,864d755cf7aaf5f3
+1991-05-05,clubs,turkey,Sariyer SK,Beşiktaş,A,234a68fbb083678a
+1991-05-05,clubs,turkey,Konyaspor,Karsiyaka SK,A,60810f5b599aa592
+1991-05-05,clubs,turkey,Karsiyaka SK,Konyaspor,H,966ee1ae2abdf7bc
+1991-05-05,clubs,turkey,Genclerbirligi,Gaziantepspor,H,015743e659748b35
+1991-05-05,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+1991-05-05,clubs,turkey,Bursaspor,Zeytinburnuspor,H,7b7562c06b8a1f4a
+1991-05-05,clubs,turkey,Bakirkoeyspor,Boluspor,H,fcfb500cfbfb50ac
+1991-05-05,clubs,turkey,Aydinspor,Adanaspor,A,f8fe0172eabbceaf
+1991-05-05,clubs,turkey,Adanaspor,Aydinspor,H,68aa0c41e6ebb1bf
+1991-05-05,clubs,spain,Sporting Gijon,Real Sociedad,H,23692ccd7bf0969e
+1991-05-05,clubs,spain,Sevilla,Burgos CF,A,ef97e4a2ea8c284e
+1991-05-05,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1991-05-05,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+1991-05-05,clubs,spain,Real Oviedo,Athletic Club,A,32ddc885bee8f483
+1991-05-05,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+1991-05-05,clubs,spain,Cd Castellon,Mallorca,H,7ad4eb165b395ff2
+1991-05-05,clubs,spain,Cadiz CF,Atlético Madrid,A,bd65d0e716a72833
+1991-05-05,clubs,spain,Burgos CF,Sevilla,H,98f62f15cedf4343
+1991-05-05,clubs,spain,Athletic Club,Real Oviedo,H,3bb43948b1939e13
+1991-05-05,clubs,italy,Pisa SC,Lazio,H,54543eb2a91e90d5
+1991-05-05,clubs,italy,Lecce,As Bari,A,a89b8409c1616393
+1991-05-05,clubs,italy,Juventus FC,Milan,H,db9819040c115be3
+1991-05-05,clubs,italy,Genoa,Cagliari,H,71bb1761b09d38c9
+1991-05-05,clubs,italy,As Bari,Lecce,H,f13d9b6fa3b70646
+1991-05-05,clubs,italy,Acf Fiorentina,Bologna,A,3fd67f300580973e
+1991-05-05,clubs,italy,Ac Cesena,Napoli,A,b3226beb90ae2c02
+1991-05-05,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+1991-05-04,clubs,turkey,Trabzonspor,Mke Ankaraguecue,H,1c1547d5b6f6009d
+1991-05-04,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+1991-05-04,clubs,turkey,Fenerbahçe,Galatasaray,A,cdec96e18b6e5aa9
+1991-05-04,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+1991-05-04,clubs,germany,Sg Wattenscheid 09,Borussia Dortmund,A,522825d3d612ed54
+1991-05-04,clubs,germany,KSC Uerdingen 05,Borussia M'gladbach,A,f384aa7bd4494e08
+1991-05-04,clubs,germany,Hertha BSC Berlin,Eintracht Frankfurt,A,ab41d274d5082610
+1991-05-04,clubs,germany,Fortuna Duesseldorf,Stuttgart,H,1194a6ceca28683d
+1991-05-04,clubs,germany,Borussia M'gladbach,KSC Uerdingen 05,H,ece04803587fb1db
+1991-05-04,clubs,germany,Borussia Dortmund,Sg Wattenscheid 09,H,d5da04739b66c434
+1991-05-04,clubs,germany,Bayer Leverkusen,Werder Bremen,A,570bcf3e433ddfaa
+1991-05-04,clubs,germany,1 FC Nuernberg,1 FC Koeln,A,2d772881db7ee61e
+1991-05-04,clubs,germany,1 FC Koeln,1 FC Nuernberg,H,636145dd661f95ad
+1991-05-04,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+1991-05-04,clubs,france,Sporting Toulon Var,Olympique Marseille,A,81efc8044de13cc1
+1991-05-04,clubs,france,Saint-Étienne,PSG,H,3f47b14ab780ae8f
+1991-05-04,clubs,france,SM Caen,Nice,H,e3ba7ed771d170c5
+1991-05-04,clubs,france,Rennes,Toulouse,A,3f73762ddb9ab63e
+1991-05-04,clubs,france,Nice,SM Caen,A,37fff448d1b95903
+1991-05-04,clubs,france,Nantes,Auxerre,H,1c47a877841daf6a
+1991-05-04,clubs,france,Lille,Olympique Lyon,H,974cd1198b072da2
+1991-05-04,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+1991-05-04,clubs,france,FC Sochaux,FC Metz,A,96a24f08840ded0b
+1991-05-04,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+1991-05-04,clubs,france,Brest,Monaco,A,637a68f0a5a87285
+1991-05-04,clubs,france,Auxerre,Nantes,A,d7af7b19f7f8def1
+1991-05-04,clubs,england,Tottenham Hotspur,Nottingham Forest,H,25a0d26910338323
+1991-05-04,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+1991-05-04,clubs,england,Southampton,Derby County,A,ed356bce98d1f09f
+1991-05-04,clubs,england,Sheffield United,Coventry City,A,a5931004d8ce1e58
+1991-05-04,clubs,england,Queens Park Rangers,Norwich City,A,46b23e07d173bd4c
+1991-05-04,clubs,england,Norwich City,Queens Park Rangers,H,a1caf3f1280705de
+1991-05-04,clubs,england,Luton Town,Everton,A,f37652b686c5b674
+1991-05-04,clubs,england,Derby County,Southampton,H,7d9bae45012f92c8
+1991-05-04,clubs,england,Crystal Palace,Afc Wimbledon,A,a199ecbe76e72e92
+1991-05-04,clubs,england,Aston Villa,Leeds United,A,442f0a0a1ac2f06a
+1991-05-04,clubs,england,Afc Wimbledon,Crystal Palace,H,d863e9b57450bd14
+1991-05-03,clubs,germany,St. Pauli,Bochum,A,82fc6a02a95ce1ab
+1991-05-03,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,A,29cc8ab90bcf2309
+1991-05-03,clubs,germany,Bochum,St. Pauli,H,f586ffaae049a797
+1991-05-03,clubs,france,As Nancy,As Cannes,A,1637d0f871dc31d6
+1991-05-01,clubs,france,Brest,Olympique Marseille,H,637a68f0a5a87285
+1991-04-28,clubs,spain,Sporting Gijon,Cadiz CF,A,23692ccd7bf0969e
+1991-04-28,clubs,spain,Sevilla,Cd Castellon,H,ef97e4a2ea8c284e
+1991-04-28,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+1991-04-28,clubs,spain,Real Valladolid,Real Madrid,A,483cca08a44a67f8
+1991-04-28,clubs,spain,Real Oviedo,CD Tenerife,H,32ddc885bee8f483
+1991-04-28,clubs,spain,Real Betis,Espanyol,A,e806e84eefcce3ca
+1991-04-28,clubs,spain,Espanyol,Real Betis,H,a5f4b83ebe727ff6
+1991-04-28,clubs,spain,Cd Castellon,Sevilla,A,7ad4eb165b395ff2
+1991-04-28,clubs,spain,Cadiz CF,Sporting Gijon,H,bd65d0e716a72833
+1991-04-28,clubs,spain,Burgos CF,Valencia,A,98f62f15cedf4343
+1991-04-28,clubs,spain,Athletic Club,CD Logrones,A,3bb43948b1939e13
+1991-04-26,clubs,germany,Hertha BSC Berlin,Hamburger SV,H,ab41d274d5082610
+1991-04-26,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+1991-04-24,clubs,england,Tottenham Hotspur,Everton,H,25a0d26910338323
+1991-04-24,clubs,england,Norwich City,Nottingham Forest,A,a1caf3f1280705de
+1991-04-24,clubs,UEFA EL,Sporting CP,Inter,A,8dee6fc1aa3a07ce
+1991-04-24,clubs,UEFA EL,Brøndby,Roma,A,0791c7761ef197dc
+1991-04-24,clubs,UEFA CL,Spartak Moskva,Olympique Marseille,A,302b836939dee09c
+1991-04-24,clubs,UEFA CL,Crvena zvezda,Bayern München,H,60f41d4a1552df51
+1991-04-23,clubs,england,Sunderland AFC,Afc Wimbledon,H,1c0494cfc987fbe2
+1991-04-23,clubs,england,Queens Park Rangers,Arsenal FC,A,46b23e07d173bd4c
+1991-04-23,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1991-04-23,clubs,england,Crystal Palace,Liverpool,A,a199ecbe76e72e92
+1991-04-23,clubs,england,Afc Wimbledon,Sunderland AFC,A,d863e9b57450bd14
+1991-04-21,clubs,turkey,Trabzonspor,Konyaspor,A,1c1547d5b6f6009d
+1991-04-21,clubs,turkey,Sariyer SK,Mke Ankaraguecue,A,234a68fbb083678a
+1991-04-21,clubs,turkey,Mke Ankaraguecue,Sariyer SK,H,507b1759dca82a20
+1991-04-21,clubs,turkey,Konyaspor,Trabzonspor,H,60810f5b599aa592
+1991-04-21,clubs,turkey,Genclerbirligi,Fenerbahçe,A,015743e659748b35
+1991-04-21,clubs,turkey,Gaziantepspor,Adanaspor,H,8c2efdad726cc7f7
+1991-04-21,clubs,turkey,Fenerbahçe,Genclerbirligi,H,cdec96e18b6e5aa9
+1991-04-21,clubs,turkey,Bursaspor,Boluspor,A,7b7562c06b8a1f4a
+1991-04-21,clubs,turkey,Bakirkoeyspor,Aydinspor,A,fcfb500cfbfb50ac
+1991-04-21,clubs,turkey,Aydinspor,Bakirkoeyspor,H,f8fe0172eabbceaf
+1991-04-21,clubs,turkey,Adanaspor,Gaziantepspor,A,68aa0c41e6ebb1bf
+1991-04-21,clubs,spain,Sporting Gijon,Real Zaragoza,H,23692ccd7bf0969e
+1991-04-21,clubs,spain,Real Zaragoza,Sporting Gijon,A,3aaf22a01a31d948
+1991-04-21,clubs,spain,Real Valladolid,Real Oviedo,H,483cca08a44a67f8
+1991-04-21,clubs,spain,Real Oviedo,Real Valladolid,A,32ddc885bee8f483
+1991-04-21,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+1991-04-21,clubs,spain,Cd Castellon,Burgos CF,A,7ad4eb165b395ff2
+1991-04-21,clubs,spain,Cadiz CF,Osasuna,A,bd65d0e716a72833
+1991-04-21,clubs,spain,Burgos CF,Cd Castellon,H,98f62f15cedf4343
+1991-04-21,clubs,italy,Pisa SC,Torino,A,54543eb2a91e90d5
+1991-04-21,clubs,italy,Lecce,Bologna,H,a89b8409c1616393
+1991-04-21,clubs,italy,Juventus FC,Cagliari,A,db9819040c115be3
+1991-04-21,clubs,italy,Genoa,Ac Cesena,A,71bb1761b09d38c9
+1991-04-21,clubs,italy,As Bari,Sampdoria,A,f13d9b6fa3b70646
+1991-04-21,clubs,italy,Acf Fiorentina,Inter,H,3fd67f300580973e
+1991-04-21,clubs,italy,Ac Cesena,Genoa,H,b3226beb90ae2c02
+1991-04-20,clubs,turkey,Zeytinburnuspor,Karsiyaka SK,H,864d755cf7aaf5f3
+1991-04-20,clubs,turkey,Karsiyaka SK,Zeytinburnuspor,A,966ee1ae2abdf7bc
+1991-04-20,clubs,spain,Sevilla,FC Barcelona,A,ef97e4a2ea8c284e
+1991-04-20,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca
+1991-04-20,clubs,spain,Athletic Club,Real Sociedad,H,3bb43948b1939e13
+1991-04-20,clubs,germany,St. Pauli,Fortuna Duesseldorf,H,82fc6a02a95ce1ab
+1991-04-20,clubs,germany,KSC Uerdingen 05,Werder Bremen,H,f384aa7bd4494e08
+1991-04-20,clubs,germany,Fortuna Duesseldorf,St. Pauli,A,1194a6ceca28683d
+1991-04-20,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,A,ece04803587fb1db
+1991-04-20,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,H,d5da04739b66c434
+1991-04-20,clubs,germany,Bochum,Bayer Leverkusen,A,f586ffaae049a797
+1991-04-20,clubs,germany,Bayer Leverkusen,Bochum,H,570bcf3e433ddfaa
+1991-04-20,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,H,2d772881db7ee61e
+1991-04-20,clubs,germany,1 FC Koeln,Bayern München,A,636145dd661f95ad
+1991-04-20,clubs,france,Toulouse,PSG,A,b65339060b103baf
+1991-04-20,clubs,france,Sporting Toulon Var,Girondins Bordeaux,H,81efc8044de13cc1
+1991-04-20,clubs,france,Saint-Étienne,As Nancy,A,3f47b14ab780ae8f
+1991-04-20,clubs,france,SM Caen,Olympique Lyon,A,e3ba7ed771d170c5
+1991-04-20,clubs,france,Nice,Lille,H,37fff448d1b95903
+1991-04-20,clubs,france,Nantes,Montpellier,A,1c47a877841daf6a
+1991-04-20,clubs,france,Lille,Nice,A,974cd1198b072da2
+1991-04-20,clubs,france,Girondins Bordeaux,Sporting Toulon Var,A,a890d5fcea13fd8f
+1991-04-20,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+1991-04-20,clubs,france,Brest,As Cannes,H,637a68f0a5a87285
+1991-04-20,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+1991-04-20,clubs,france,As Nancy,Saint-Étienne,H,1637d0f871dc31d6
+1991-04-20,clubs,england,Tottenham Hotspur,Sheffield United,A,25a0d26910338323
+1991-04-20,clubs,england,Sunderland AFC,Luton Town,A,1c0494cfc987fbe2
+1991-04-20,clubs,england,Sheffield United,Tottenham Hotspur,H,a5931004d8ce1e58
+1991-04-20,clubs,england,Norwich City,Liverpool,A,a1caf3f1280705de
+1991-04-20,clubs,england,Luton Town,Sunderland AFC,H,f37652b686c5b674
+1991-04-20,clubs,england,Derby County,Manchester City,A,7d9bae45012f92c8
+1991-04-20,clubs,england,Crystal Palace,Everton,H,a199ecbe76e72e92
+1991-04-20,clubs,england,Afc Wimbledon,Aston Villa,A,d863e9b57450bd14
+1991-04-19,clubs,germany,Sg Wattenscheid 09,Karlsruher SC,H,522825d3d612ed54
+1991-04-19,clubs,germany,Karlsruher SC,Sg Wattenscheid 09,A,29cc8ab90bcf2309
+1991-04-19,clubs,france,Rennes,Olympique Marseille,H,3f73762ddb9ab63e
+1991-04-19,clubs,france,FC Sochaux,Monaco,H,96a24f08840ded0b
+1991-04-17,clubs,germany,St. Pauli,1 FC Kaiserslautern,A,82fc6a02a95ce1ab
+1991-04-17,clubs,germany,Hertha BSC Berlin,1 FC Koeln,A,ab41d274d5082610
+1991-04-17,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+1991-04-17,clubs,germany,Fortuna Duesseldorf,Bayer Leverkusen,H,1194a6ceca28683d
+1991-04-17,clubs,germany,Borussia Dortmund,Hamburger SV,A,d5da04739b66c434
+1991-04-17,clubs,germany,Bayer Leverkusen,Fortuna Duesseldorf,A,570bcf3e433ddfaa
+1991-04-17,clubs,germany,1 FC Nuernberg,Werder Bremen,A,2d772881db7ee61e
+1991-04-17,clubs,germany,1 FC Koeln,Hertha BSC Berlin,H,636145dd661f95ad
+1991-04-17,clubs,england,Tottenham Hotspur,Crystal Palace,A,25a0d26910338323
+1991-04-17,clubs,england,Queens Park Rangers,Leeds United,H,46b23e07d173bd4c
+1991-04-17,clubs,england,Norwich City,Chelsea,H,a1caf3f1280705de
+1991-04-17,clubs,england,Crystal Palace,Tottenham Hotspur,H,a199ecbe76e72e92
+1991-04-16,clubs,germany,Sg Wattenscheid 09,Eintracht Frankfurt,A,522825d3d612ed54
+1991-04-16,clubs,germany,Karlsruher SC,Stuttgart,H,29cc8ab90bcf2309
+1991-04-16,clubs,germany,KSC Uerdingen 05,Bochum,A,f384aa7bd4494e08
+1991-04-16,clubs,germany,Borussia M'gladbach,Bayern München,H,ece04803587fb1db
+1991-04-16,clubs,germany,Bochum,KSC Uerdingen 05,H,f586ffaae049a797
+1991-04-16,clubs,england,Derby County,Manchester United,A,7d9bae45012f92c8
+1991-04-14,clubs,spain,Sporting Gijon,Mallorca,A,23692ccd7bf0969e
+1991-04-14,clubs,spain,Real Zaragoza,Osasuna,H,3aaf22a01a31d948
+1991-04-14,clubs,spain,Real Valladolid,CD Logrones,A,483cca08a44a67f8
+1991-04-14,clubs,spain,Real Oviedo,Real Betis,H,32ddc885bee8f483
+1991-04-14,clubs,spain,Real Betis,Real Oviedo,A,e806e84eefcce3ca
+1991-04-14,clubs,spain,Espanyol,Burgos CF,H,a5f4b83ebe727ff6
+1991-04-14,clubs,spain,Cd Castellon,FC Barcelona,H,7ad4eb165b395ff2
+1991-04-14,clubs,spain,Cadiz CF,Athletic Club,H,bd65d0e716a72833
+1991-04-14,clubs,spain,Burgos CF,Espanyol,A,98f62f15cedf4343
+1991-04-14,clubs,spain,Athletic Club,Cadiz CF,A,3bb43948b1939e13
+1991-04-14,clubs,italy,Pisa SC,Milan,H,54543eb2a91e90d5
+1991-04-14,clubs,italy,Lecce,Cagliari,A,a89b8409c1616393
+1991-04-14,clubs,italy,Juventus FC,Torino,H,db9819040c115be3
+1991-04-14,clubs,italy,Genoa,Lazio,H,71bb1761b09d38c9
+1991-04-14,clubs,italy,As Bari,Acf Fiorentina,H,f13d9b6fa3b70646
+1991-04-14,clubs,italy,Acf Fiorentina,As Bari,A,3fd67f300580973e
+1991-04-14,clubs,italy,Ac Cesena,Inter,A,b3226beb90ae2c02
+1991-04-13,clubs,spain,Sevilla,Atlético Madrid,H,ef97e4a2ea8c284e
+1991-04-13,clubs,germany,KSC Uerdingen 05,Fortuna Duesseldorf,H,f384aa7bd4494e08
+1991-04-13,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+1991-04-13,clubs,germany,Fortuna Duesseldorf,KSC Uerdingen 05,A,1194a6ceca28683d
+1991-04-13,clubs,germany,Borussia Dortmund,1 FC Koeln,H,d5da04739b66c434
+1991-04-13,clubs,germany,Bochum,1 FC Nuernberg,A,f586ffaae049a797
+1991-04-13,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,H,570bcf3e433ddfaa
+1991-04-13,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+1991-04-13,clubs,germany,1 FC Koeln,Borussia Dortmund,A,636145dd661f95ad
+1991-04-13,clubs,france,Toulouse,Brest,H,b65339060b103baf
+1991-04-13,clubs,france,Sporting Toulon Var,Olympique Lyon,A,81efc8044de13cc1
+1991-04-13,clubs,france,Saint-Étienne,Monaco,A,3f47b14ab780ae8f
+1991-04-13,clubs,france,SM Caen,Montpellier,H,e3ba7ed771d170c5
+1991-04-13,clubs,france,Rennes,Girondins Bordeaux,A,3f73762ddb9ab63e
+1991-04-13,clubs,france,Nice,FC Metz,A,37fff448d1b95903
+1991-04-13,clubs,france,Nantes,FC Sochaux,H,1c47a877841daf6a
+1991-04-13,clubs,france,Girondins Bordeaux,Rennes,H,a890d5fcea13fd8f
+1991-04-13,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1991-04-13,clubs,france,FC Metz,Nice,H,31dceea6663d8e3c
+1991-04-13,clubs,france,Brest,Toulouse,A,637a68f0a5a87285
+1991-04-13,clubs,france,As Nancy,Olympique Marseille,A,1637d0f871dc31d6
+1991-04-13,clubs,england,Sunderland AFC,Southampton,A,1c0494cfc987fbe2
+1991-04-13,clubs,england,Sheffield United,Queens Park Rangers,A,a5931004d8ce1e58
+1991-04-13,clubs,england,Queens Park Rangers,Sheffield United,H,46b23e07d173bd4c
+1991-04-13,clubs,england,Luton Town,Afc Wimbledon,H,f37652b686c5b674
+1991-04-13,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1991-04-13,clubs,england,Crystal Palace,Aston Villa,H,a199ecbe76e72e92
+1991-04-13,clubs,england,Afc Wimbledon,Luton Town,A,d863e9b57450bd14
+1991-04-12,clubs,germany,St. Pauli,Karlsruher SC,H,82fc6a02a95ce1ab
+1991-04-12,clubs,germany,Sg Wattenscheid 09,Stuttgart,H,522825d3d612ed54
+1991-04-12,clubs,germany,Karlsruher SC,St. Pauli,A,29cc8ab90bcf2309
+1991-04-12,clubs,germany,Hertha BSC Berlin,Borussia M'gladbach,H,ab41d274d5082610
+1991-04-12,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,A,ece04803587fb1db
+1991-04-12,clubs,france,Lille,Auxerre,H,974cd1198b072da2
+1991-04-12,clubs,france,Auxerre,Lille,A,d7af7b19f7f8def1
+1991-04-10,clubs,england,Tottenham Hotspur,Norwich City,A,25a0d26910338323
+1991-04-10,clubs,england,Queens Park Rangers,Aston Villa,H,46b23e07d173bd4c
+1991-04-10,clubs,england,Norwich City,Tottenham Hotspur,H,a1caf3f1280705de
+1991-04-10,clubs,england,Derby County,Nottingham Forest,A,7d9bae45012f92c8
+1991-04-10,clubs,england,Afc Wimbledon,Everton,A,d863e9b57450bd14
+1991-04-10,clubs,UEFA EL,Sporting CP,Inter,H,8dee6fc1aa3a07ce
+1991-04-10,clubs,UEFA EL,Brøndby,Roma,H,0791c7761ef197dc
+1991-04-10,clubs,UEFA CL,Spartak Moskva,Olympique Marseille,H,302b836939dee09c
+1991-04-10,clubs,UEFA CL,Crvena zvezda,Bayern München,A,60f41d4a1552df51
+1991-04-07,clubs,turkey,Zeytinburnuspor,Trabzonspor,A,864d755cf7aaf5f3
+1991-04-07,clubs,turkey,Trabzonspor,Zeytinburnuspor,H,1c1547d5b6f6009d
+1991-04-07,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+1991-04-07,clubs,turkey,Karsiyaka SK,Boluspor,H,966ee1ae2abdf7bc
+1991-04-07,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+1991-04-07,clubs,turkey,Gaziantepspor,Bakirkoeyspor,A,8c2efdad726cc7f7
+1991-04-07,clubs,turkey,Fenerbahçe,Adanaspor,A,cdec96e18b6e5aa9
+1991-04-07,clubs,turkey,Bursaspor,Aydinspor,H,7b7562c06b8a1f4a
+1991-04-07,clubs,turkey,Bakirkoeyspor,Gaziantepspor,H,fcfb500cfbfb50ac
+1991-04-07,clubs,turkey,Aydinspor,Bursaspor,A,f8fe0172eabbceaf
+1991-04-07,clubs,turkey,Adanaspor,Fenerbahçe,H,68aa0c41e6ebb1bf
+1991-04-07,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1991-04-07,clubs,spain,Real Valladolid,Real Sociedad,H,483cca08a44a67f8
+1991-04-07,clubs,spain,Real Oviedo,Valencia,A,32ddc885bee8f483
+1991-04-07,clubs,spain,Real Betis,CD Logrones,H,e806e84eefcce3ca
+1991-04-07,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+1991-04-07,clubs,spain,Cd Castellon,Atlético Madrid,A,7ad4eb165b395ff2
+1991-04-07,clubs,spain,Cadiz CF,CD Tenerife,A,bd65d0e716a72833
+1991-04-07,clubs,spain,Athletic Club,Real Zaragoza,H,3bb43948b1939e13
+1991-04-07,clubs,italy,Pisa SC,Ac Cesena,A,54543eb2a91e90d5
+1991-04-07,clubs,italy,Lecce,Milan,H,a89b8409c1616393
+1991-04-07,clubs,italy,Juventus FC,Acf Fiorentina,A,db9819040c115be3
+1991-04-07,clubs,italy,Genoa,Parma,A,71bb1761b09d38c9
+1991-04-07,clubs,italy,As Bari,Inter,A,f13d9b6fa3b70646
+1991-04-07,clubs,italy,Acf Fiorentina,Juventus FC,H,3fd67f300580973e
+1991-04-07,clubs,italy,Ac Cesena,Pisa SC,H,b3226beb90ae2c02
+1991-04-06,clubs,turkey,Sariyer SK,Konyaspor,H,234a68fbb083678a
+1991-04-06,clubs,turkey,Konyaspor,Sariyer SK,A,60810f5b599aa592
+1991-04-06,clubs,spain,Sporting Gijon,Sevilla,H,23692ccd7bf0969e
+1991-04-06,clubs,spain,Sevilla,Sporting Gijon,A,ef97e4a2ea8c284e
+1991-04-06,clubs,spain,Burgos CF,FC Barcelona,H,98f62f15cedf4343
+1991-04-06,clubs,germany,St. Pauli,Stuttgart,A,82fc6a02a95ce1ab
+1991-04-06,clubs,germany,Sg Wattenscheid 09,Hamburger SV,A,522825d3d612ed54
+1991-04-06,clubs,germany,KSC Uerdingen 05,1 FC Kaiserslautern,A,f384aa7bd4494e08
+1991-04-06,clubs,germany,Hamburger SV,Sg Wattenscheid 09,H,0dad850772c36082
+1991-04-06,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+1991-04-06,clubs,germany,Borussia Dortmund,Borussia M'gladbach,A,d5da04739b66c434
+1991-04-06,clubs,germany,Bochum,Bayern München,H,f586ffaae049a797
+1991-04-06,clubs,germany,1 FC Koeln,Eintracht Frankfurt,H,636145dd661f95ad
+1991-04-06,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+1991-04-06,clubs,france,Sporting Toulon Var,FC Metz,H,81efc8044de13cc1
+1991-04-06,clubs,france,Saint-Étienne,Toulouse,H,3f47b14ab780ae8f
+1991-04-06,clubs,france,SM Caen,Auxerre,A,e3ba7ed771d170c5
+1991-04-06,clubs,france,Rennes,Nantes,H,3f73762ddb9ab63e
+1991-04-06,clubs,france,Nice,Olympique Lyon,H,37fff448d1b95903
+1991-04-06,clubs,france,Nantes,Rennes,A,1c47a877841daf6a
+1991-04-06,clubs,france,Lille,Montpellier,A,974cd1198b072da2
+1991-04-06,clubs,france,Girondins Bordeaux,As Nancy,A,a890d5fcea13fd8f
+1991-04-06,clubs,france,FC Sochaux,As Cannes,H,96a24f08840ded0b
+1991-04-06,clubs,france,FC Metz,Sporting Toulon Var,A,31dceea6663d8e3c
+1991-04-06,clubs,france,Auxerre,SM Caen,H,d7af7b19f7f8def1
+1991-04-06,clubs,france,As Nancy,Girondins Bordeaux,H,1637d0f871dc31d6
+1991-04-06,clubs,england,Tottenham Hotspur,Southampton,H,25a0d26910338323
+1991-04-06,clubs,england,Sunderland AFC,Queens Park Rangers,H,1c0494cfc987fbe2
+1991-04-06,clubs,england,Sheffield United,Arsenal FC,H,a5931004d8ce1e58
+1991-04-06,clubs,england,Queens Park Rangers,Sunderland AFC,A,46b23e07d173bd4c
+1991-04-06,clubs,england,Norwich City,Coventry City,H,a1caf3f1280705de
+1991-04-06,clubs,england,Luton Town,Chelsea,A,f37652b686c5b674
+1991-04-06,clubs,england,Afc Wimbledon,Leeds United,H,d863e9b57450bd14
+1991-04-05,clubs,germany,Karlsruher SC,Bayer Leverkusen,H,29cc8ab90bcf2309
+1991-04-05,clubs,germany,Hertha BSC Berlin,Werder Bremen,A,ab41d274d5082610
+1991-04-05,clubs,germany,Fortuna Duesseldorf,1 FC Nuernberg,H,1194a6ceca28683d
+1991-04-05,clubs,germany,Bayer Leverkusen,Karlsruher SC,A,570bcf3e433ddfaa
+1991-04-05,clubs,germany,1 FC Nuernberg,Fortuna Duesseldorf,A,2d772881db7ee61e
+1991-04-03,clubs,germany,St. Pauli,Sg Wattenscheid 09,A,82fc6a02a95ce1ab
+1991-04-03,clubs,germany,Sg Wattenscheid 09,St. Pauli,H,522825d3d612ed54
+1991-04-03,clubs,germany,Hamburger SV,1 FC Koeln,H,0dad850772c36082
+1991-04-03,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,A,ece04803587fb1db
+1991-04-03,clubs,germany,1 FC Koeln,Hamburger SV,A,636145dd661f95ad
+1991-04-02,clubs,germany,Karlsruher SC,KSC Uerdingen 05,A,29cc8ab90bcf2309
+1991-04-02,clubs,germany,KSC Uerdingen 05,Karlsruher SC,H,f384aa7bd4494e08
+1991-04-02,clubs,germany,Hertha BSC Berlin,Bochum,H,ab41d274d5082610
+1991-04-02,clubs,germany,Fortuna Duesseldorf,Bayern München,A,1194a6ceca28683d
+1991-04-02,clubs,germany,Borussia Dortmund,Werder Bremen,H,d5da04739b66c434
+1991-04-02,clubs,germany,Bochum,Hertha BSC Berlin,A,f586ffaae049a797
+1991-04-02,clubs,germany,Bayer Leverkusen,Stuttgart,H,570bcf3e433ddfaa
+1991-04-02,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,H,2d772881db7ee61e
+1991-04-02,clubs,england,Sunderland AFC,Leeds United,A,1c0494cfc987fbe2
+1991-04-02,clubs,england,Afc Wimbledon,Manchester United,A,d863e9b57450bd14
+1991-04-01,clubs,england,Tottenham Hotspur,Luton Town,A,25a0d26910338323
+1991-04-01,clubs,england,Sheffield United,Nottingham Forest,A,a5931004d8ce1e58
+1991-04-01,clubs,england,Queens Park Rangers,Derby County,H,46b23e07d173bd4c
+1991-04-01,clubs,england,Norwich City,Everton,A,a1caf3f1280705de
+1991-04-01,clubs,england,Luton Town,Tottenham Hotspur,H,f37652b686c5b674
+1991-04-01,clubs,england,Derby County,Queens Park Rangers,A,7d9bae45012f92c8
+1991-04-01,clubs,england,Crystal Palace,Manchester City,H,a199ecbe76e72e92
+1991-03-31,clubs,turkey,Zeytinburnuspor,Sariyer SK,H,864d755cf7aaf5f3
+1991-03-31,clubs,turkey,Trabzonspor,Boluspor,A,1c1547d5b6f6009d
+1991-03-31,clubs,turkey,Sariyer SK,Zeytinburnuspor,A,234a68fbb083678a
+1991-03-31,clubs,turkey,Mke Ankaraguecue,Konyaspor,A,507b1759dca82a20
+1991-03-31,clubs,turkey,Konyaspor,Mke Ankaraguecue,H,60810f5b599aa592
+1991-03-31,clubs,turkey,Karsiyaka SK,Aydinspor,A,966ee1ae2abdf7bc
+1991-03-31,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+1991-03-31,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+1991-03-31,clubs,turkey,Fenerbahçe,Bakirkoeyspor,H,cdec96e18b6e5aa9
+1991-03-31,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+1991-03-31,clubs,turkey,Bakirkoeyspor,Fenerbahçe,A,fcfb500cfbfb50ac
+1991-03-31,clubs,turkey,Aydinspor,Karsiyaka SK,H,f8fe0172eabbceaf
+1991-03-31,clubs,spain,Sporting Gijon,Cd Castellon,A,23692ccd7bf0969e
+1991-03-31,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+1991-03-31,clubs,spain,Real Zaragoza,CD Tenerife,H,3aaf22a01a31d948
+1991-03-31,clubs,spain,Real Valladolid,Cadiz CF,A,483cca08a44a67f8
+1991-03-31,clubs,spain,Real Oviedo,Espanyol,H,32ddc885bee8f483
+1991-03-31,clubs,spain,Real Betis,Real Sociedad,A,e806e84eefcce3ca
+1991-03-31,clubs,spain,Espanyol,Real Oviedo,A,a5f4b83ebe727ff6
+1991-03-31,clubs,spain,Cd Castellon,Sporting Gijon,H,7ad4eb165b395ff2
+1991-03-31,clubs,spain,Cadiz CF,Real Valladolid,H,bd65d0e716a72833
+1991-03-31,clubs,spain,Burgos CF,Real Madrid,A,98f62f15cedf4343
+1991-03-31,clubs,spain,Athletic Club,Mallorca,A,3bb43948b1939e13
+1991-03-30,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+1991-03-30,clubs,italy,Pisa SC,Atalanta,H,54543eb2a91e90d5
+1991-03-30,clubs,italy,Lecce,Acf Fiorentina,H,a89b8409c1616393
+1991-03-30,clubs,italy,Juventus FC,As Bari,H,db9819040c115be3
+1991-03-30,clubs,italy,Genoa,Sampdoria,H,71bb1761b09d38c9
+1991-03-30,clubs,italy,As Bari,Juventus FC,A,f13d9b6fa3b70646
+1991-03-30,clubs,italy,Acf Fiorentina,Lecce,A,3fd67f300580973e
+1991-03-30,clubs,italy,Ac Cesena,Lazio,A,b3226beb90ae2c02
+1991-03-30,clubs,england,Tottenham Hotspur,Coventry City,H,25a0d26910338323
+1991-03-30,clubs,england,Sunderland AFC,Crystal Palace,H,1c0494cfc987fbe2
+1991-03-30,clubs,england,Sheffield United,Luton Town,H,a5931004d8ce1e58
+1991-03-30,clubs,england,Queens Park Rangers,Liverpool,A,46b23e07d173bd4c
+1991-03-30,clubs,england,Norwich City,Manchester United,H,a1caf3f1280705de
+1991-03-30,clubs,england,Luton Town,Sheffield United,A,f37652b686c5b674
+1991-03-30,clubs,england,Derby County,Arsenal FC,H,7d9bae45012f92c8
+1991-03-30,clubs,england,Crystal Palace,Sunderland AFC,A,a199ecbe76e72e92
+1991-03-30,clubs,england,Afc Wimbledon,Nottingham Forest,H,d863e9b57450bd14
+1991-03-26,clubs,france,Saint-Étienne,Olympique Lyon,A,3f47b14ab780ae8f
+1991-03-24,clubs,turkey,Zeytinburnuspor,Mke Ankaraguecue,A,864d755cf7aaf5f3
+1991-03-24,clubs,turkey,Trabzonspor,Aydinspor,H,1c1547d5b6f6009d
+1991-03-24,clubs,turkey,Sariyer SK,Boluspor,H,234a68fbb083678a
+1991-03-24,clubs,turkey,Mke Ankaraguecue,Zeytinburnuspor,H,507b1759dca82a20
+1991-03-24,clubs,turkey,Karsiyaka SK,Gaziantepspor,H,966ee1ae2abdf7bc
+1991-03-24,clubs,turkey,Genclerbirligi,Adanaspor,A,015743e659748b35
+1991-03-24,clubs,turkey,Gaziantepspor,Karsiyaka SK,A,8c2efdad726cc7f7
+1991-03-24,clubs,turkey,Fenerbahçe,Bursaspor,A,cdec96e18b6e5aa9
+1991-03-24,clubs,turkey,Bursaspor,Fenerbahçe,H,7b7562c06b8a1f4a
+1991-03-24,clubs,turkey,Bakirkoeyspor,Galatasaray,H,fcfb500cfbfb50ac
+1991-03-24,clubs,turkey,Aydinspor,Trabzonspor,A,f8fe0172eabbceaf
+1991-03-24,clubs,turkey,Adanaspor,Genclerbirligi,H,68aa0c41e6ebb1bf
+1991-03-24,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+1991-03-24,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+1991-03-24,clubs,spain,Real Zaragoza,Real Valladolid,A,3aaf22a01a31d948
+1991-03-24,clubs,spain,Real Valladolid,Real Zaragoza,H,483cca08a44a67f8
+1991-03-24,clubs,spain,Real Oviedo,Real Madrid,A,32ddc885bee8f483
+1991-03-24,clubs,spain,Real Betis,Cadiz CF,H,e806e84eefcce3ca
+1991-03-24,clubs,spain,Espanyol,CD Logrones,H,a5f4b83ebe727ff6
+1991-03-24,clubs,spain,Cd Castellon,Osasuna,A,7ad4eb165b395ff2
+1991-03-24,clubs,spain,Cadiz CF,Real Betis,A,bd65d0e716a72833
+1991-03-24,clubs,spain,Athletic Club,Sevilla,H,3bb43948b1939e13
+1991-03-24,clubs,italy,Pisa SC,Parma,A,54543eb2a91e90d5
+1991-03-24,clubs,italy,Lecce,Ac Cesena,A,a89b8409c1616393
+1991-03-24,clubs,italy,Juventus FC,Roma,A,db9819040c115be3
+1991-03-24,clubs,italy,Genoa,Torino,A,71bb1761b09d38c9
+1991-03-24,clubs,italy,As Bari,Bologna,H,f13d9b6fa3b70646
+1991-03-24,clubs,italy,Acf Fiorentina,Cagliari,H,3fd67f300580973e
+1991-03-24,clubs,italy,Ac Cesena,Lecce,H,b3226beb90ae2c02
+1991-03-23,clubs,turkey,Konyaspor,Beşiktaş,A,60810f5b599aa592
+1991-03-23,clubs,spain,Burgos CF,Atlético Madrid,H,98f62f15cedf4343
+1991-03-23,clubs,germany,St. Pauli,Bayer Leverkusen,H,82fc6a02a95ce1ab
+1991-03-23,clubs,germany,Sg Wattenscheid 09,1 FC Koeln,A,522825d3d612ed54
+1991-03-23,clubs,germany,Karlsruher SC,1 FC Nuernberg,H,29cc8ab90bcf2309
+1991-03-23,clubs,germany,Hertha BSC Berlin,Fortuna Duesseldorf,A,ab41d274d5082610
+1991-03-23,clubs,germany,Fortuna Duesseldorf,Hertha BSC Berlin,H,1194a6ceca28683d
+1991-03-23,clubs,germany,Borussia Dortmund,Bochum,A,d5da04739b66c434
+1991-03-23,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1991-03-23,clubs,germany,Bayer Leverkusen,St. Pauli,A,570bcf3e433ddfaa
+1991-03-23,clubs,germany,1 FC Nuernberg,Karlsruher SC,A,2d772881db7ee61e
+1991-03-23,clubs,germany,1 FC Koeln,Sg Wattenscheid 09,H,636145dd661f95ad
+1991-03-23,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+1991-03-23,clubs,france,Sporting Toulon Var,Nantes,A,81efc8044de13cc1
+1991-03-23,clubs,france,Saint-Étienne,As Cannes,A,3f47b14ab780ae8f
+1991-03-23,clubs,france,SM Caen,Rennes,H,e3ba7ed771d170c5
+1991-03-23,clubs,france,Rennes,SM Caen,A,3f73762ddb9ab63e
+1991-03-23,clubs,france,Nantes,Sporting Toulon Var,H,1c47a877841daf6a
+1991-03-23,clubs,france,Lille,PSG,H,974cd1198b072da2
+1991-03-23,clubs,france,Girondins Bordeaux,Brest,H,a890d5fcea13fd8f
+1991-03-23,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+1991-03-23,clubs,france,FC Metz,Montpellier,H,31dceea6663d8e3c
+1991-03-23,clubs,france,Brest,Girondins Bordeaux,A,637a68f0a5a87285
+1991-03-23,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+1991-03-23,clubs,england,Tottenham Hotspur,Queens Park Rangers,H,25a0d26910338323
+1991-03-23,clubs,england,Sunderland AFC,Aston Villa,H,1c0494cfc987fbe2
+1991-03-23,clubs,england,Sheffield United,Afc Wimbledon,A,a5931004d8ce1e58
+1991-03-23,clubs,england,Queens Park Rangers,Tottenham Hotspur,A,46b23e07d173bd4c
+1991-03-23,clubs,england,Norwich City,Arsenal FC,H,a1caf3f1280705de
+1991-03-23,clubs,england,Luton Town,Manchester United,A,f37652b686c5b674
+1991-03-23,clubs,england,Derby County,Liverpool,H,7d9bae45012f92c8
+1991-03-23,clubs,england,Crystal Palace,Leeds United,A,a199ecbe76e72e92
+1991-03-23,clubs,england,Afc Wimbledon,Sheffield United,H,d863e9b57450bd14
+1991-03-22,clubs,germany,KSC Uerdingen 05,Stuttgart,A,f384aa7bd4494e08
+1991-03-22,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+1991-03-22,clubs,germany,Borussia M'gladbach,Hamburger SV,H,ece04803587fb1db
+1991-03-22,clubs,france,Nice,As Nancy,H,37fff448d1b95903
+1991-03-22,clubs,france,As Nancy,Nice,A,1637d0f871dc31d6
+1991-03-20,clubs,UEFA EL,Torpedo Moskva,Brøndby,H,b92ad83d8fd3d092
+1991-03-20,clubs,UEFA EL,Sporting CP,Bologna,H,8dee6fc1aa3a07ce
+1991-03-20,clubs,UEFA EL,Brøndby,Torpedo Moskva,A,0791c7761ef197dc
+1991-03-20,clubs,UEFA EL,Anderlecht,Roma,H,8e6ad73138ba2487
+1991-03-20,clubs,UEFA CL,Spartak Moskva,Real Madrid,A,302b836939dee09c
+1991-03-20,clubs,UEFA CL,Porto,Bayern München,H,322ab9c19994c276
+1991-03-20,clubs,UEFA CL,Dynamo Dresden,Crvena zvezda,H,7f53e7db07511528
+1991-03-20,clubs,UEFA CL,Crvena zvezda,Dynamo Dresden,A,60f41d4a1552df51
+1991-03-19,clubs,germany,Karlsruher SC,Hamburger SV,H,29cc8ab90bcf2309
+1991-03-19,clubs,germany,Hertha BSC Berlin,Bayer Leverkusen,A,ab41d274d5082610
+1991-03-19,clubs,germany,Hamburger SV,Karlsruher SC,A,0dad850772c36082
+1991-03-19,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,H,570bcf3e433ddfaa
+1991-03-19,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,A,636145dd661f95ad
+1991-03-17,clubs,turkey,Trabzonspor,Gaziantepspor,A,1c1547d5b6f6009d
+1991-03-17,clubs,turkey,Sariyer SK,Aydinspor,A,234a68fbb083678a
+1991-03-17,clubs,turkey,Mke Ankaraguecue,Boluspor,A,507b1759dca82a20
+1991-03-17,clubs,turkey,Genclerbirligi,Bakirkoeyspor,H,015743e659748b35
+1991-03-17,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+1991-03-17,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+1991-03-17,clubs,turkey,Bakirkoeyspor,Genclerbirligi,A,fcfb500cfbfb50ac
+1991-03-17,clubs,turkey,Aydinspor,Sariyer SK,H,f8fe0172eabbceaf
+1991-03-17,clubs,turkey,Adanaspor,Beşiktaş,H,68aa0c41e6ebb1bf
+1991-03-17,clubs,spain,Sporting Gijon,Atlético Madrid,A,23692ccd7bf0969e
+1991-03-17,clubs,spain,Sevilla,CD Tenerife,H,ef97e4a2ea8c284e
+1991-03-17,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+1991-03-17,clubs,spain,Real Valladolid,Mallorca,A,483cca08a44a67f8
+1991-03-17,clubs,spain,Real Oviedo,Burgos CF,H,32ddc885bee8f483
+1991-03-17,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+1991-03-17,clubs,spain,Espanyol,Real Sociedad,A,a5f4b83ebe727ff6
+1991-03-17,clubs,spain,Cadiz CF,Valencia,H,bd65d0e716a72833
+1991-03-17,clubs,spain,Burgos CF,Real Oviedo,A,98f62f15cedf4343
+1991-03-17,clubs,italy,Pisa SC,Sampdoria,H,54543eb2a91e90d5
+1991-03-17,clubs,italy,Lecce,Torino,H,a89b8409c1616393
+1991-03-17,clubs,italy,Juventus FC,Bologna,H,db9819040c115be3
+1991-03-17,clubs,italy,Genoa,Acf Fiorentina,H,71bb1761b09d38c9
+1991-03-17,clubs,italy,As Bari,Napoli,A,f13d9b6fa3b70646
+1991-03-17,clubs,italy,Acf Fiorentina,Genoa,A,3fd67f300580973e
+1991-03-17,clubs,italy,Ac Cesena,Roma,H,b3226beb90ae2c02
+1991-03-16,clubs,turkey,Zeytinburnuspor,Konyaspor,H,864d755cf7aaf5f3
+1991-03-16,clubs,turkey,Konyaspor,Zeytinburnuspor,A,60810f5b599aa592
+1991-03-16,clubs,turkey,Karsiyaka SK,Fenerbahçe,A,966ee1ae2abdf7bc
+1991-03-16,clubs,turkey,Fenerbahçe,Karsiyaka SK,H,cdec96e18b6e5aa9
+1991-03-16,clubs,spain,Cd Castellon,Athletic Club,H,7ad4eb165b395ff2
+1991-03-16,clubs,spain,Athletic Club,Cd Castellon,A,3bb43948b1939e13
+1991-03-16,clubs,germany,St. Pauli,KSC Uerdingen 05,A,82fc6a02a95ce1ab
+1991-03-16,clubs,germany,KSC Uerdingen 05,St. Pauli,H,f384aa7bd4494e08
+1991-03-16,clubs,germany,Hertha BSC Berlin,1 FC Kaiserslautern,H,ab41d274d5082610
+1991-03-16,clubs,germany,Fortuna Duesseldorf,Borussia Dortmund,A,1194a6ceca28683d
+1991-03-16,clubs,germany,Borussia M'gladbach,1 FC Koeln,A,ece04803587fb1db
+1991-03-16,clubs,germany,Borussia Dortmund,Fortuna Duesseldorf,H,d5da04739b66c434
+1991-03-16,clubs,germany,Bochum,Eintracht Frankfurt,A,f586ffaae049a797
+1991-03-16,clubs,germany,1 FC Nuernberg,Stuttgart,H,2d772881db7ee61e
+1991-03-16,clubs,germany,1 FC Koeln,Borussia M'gladbach,H,636145dd661f95ad
+1991-03-16,clubs,france,Toulouse,FC Sochaux,A,b65339060b103baf
+1991-03-16,clubs,france,Sporting Toulon Var,SM Caen,H,81efc8044de13cc1
+1991-03-16,clubs,france,SM Caen,Sporting Toulon Var,A,e3ba7ed771d170c5
+1991-03-16,clubs,france,Rennes,Lille,H,3f73762ddb9ab63e
+1991-03-16,clubs,france,Nantes,Brest,A,1c47a877841daf6a
+1991-03-16,clubs,france,Lille,Rennes,A,974cd1198b072da2
+1991-03-16,clubs,france,Girondins Bordeaux,PSG,A,a890d5fcea13fd8f
+1991-03-16,clubs,france,FC Sochaux,Toulouse,H,96a24f08840ded0b
+1991-03-16,clubs,france,Brest,Nantes,H,637a68f0a5a87285
+1991-03-16,clubs,england,Tottenham Hotspur,Aston Villa,A,25a0d26910338323
+1991-03-16,clubs,england,Sunderland AFC,Liverpool,A,1c0494cfc987fbe2
+1991-03-16,clubs,england,Sheffield United,Chelsea,H,a5931004d8ce1e58
+1991-03-16,clubs,england,Queens Park Rangers,Coventry City,H,46b23e07d173bd4c
+1991-03-16,clubs,england,Norwich City,Luton Town,A,a1caf3f1280705de
+1991-03-16,clubs,england,Luton Town,Norwich City,H,f37652b686c5b674
+1991-03-16,clubs,england,Derby County,Crystal Palace,A,7d9bae45012f92c8
+1991-03-16,clubs,england,Crystal Palace,Derby County,H,a199ecbe76e72e92
+1991-03-16,clubs,england,Afc Wimbledon,Manchester City,A,d863e9b57450bd14
+1991-03-15,clubs,germany,Sg Wattenscheid 09,Bayer Leverkusen,H,522825d3d612ed54
+1991-03-15,clubs,germany,Karlsruher SC,Bayern München,A,29cc8ab90bcf2309
+1991-03-15,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+1991-03-15,clubs,germany,Bayer Leverkusen,Sg Wattenscheid 09,A,570bcf3e433ddfaa
+1991-03-15,clubs,france,Saint-Étienne,Olympique Marseille,H,3f47b14ab780ae8f
+1991-03-15,clubs,france,Nice,Auxerre,A,37fff448d1b95903
+1991-03-15,clubs,france,FC Metz,As Nancy,A,31dceea6663d8e3c
+1991-03-15,clubs,france,Auxerre,Nice,H,d7af7b19f7f8def1
+1991-03-15,clubs,france,As Nancy,FC Metz,H,1637d0f871dc31d6
+1991-03-13,clubs,england,Luton Town,Coventry City,A,f37652b686c5b674
+1991-03-12,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+1991-03-12,clubs,france,FC Metz,Brest,H,31dceea6663d8e3c
+1991-03-12,clubs,france,Brest,FC Metz,A,637a68f0a5a87285
+1991-03-12,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+1991-03-10,clubs,turkey,Zeytinburnuspor,Beşiktaş,A,864d755cf7aaf5f3
+1991-03-10,clubs,turkey,Mke Ankaraguecue,Aydinspor,H,507b1759dca82a20
+1991-03-10,clubs,turkey,Konyaspor,Boluspor,H,60810f5b599aa592
+1991-03-10,clubs,turkey,Karsiyaka SK,Galatasaray,H,966ee1ae2abdf7bc
+1991-03-10,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+1991-03-10,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+1991-03-10,clubs,turkey,Bakirkoeyspor,Adanaspor,H,fcfb500cfbfb50ac
+1991-03-10,clubs,turkey,Aydinspor,Mke Ankaraguecue,A,f8fe0172eabbceaf
+1991-03-10,clubs,turkey,Adanaspor,Bakirkoeyspor,A,68aa0c41e6ebb1bf
+1991-03-10,clubs,spain,Sporting Gijon,Burgos CF,A,23692ccd7bf0969e
+1991-03-10,clubs,spain,Sevilla,Real Valladolid,A,ef97e4a2ea8c284e
+1991-03-10,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+1991-03-10,clubs,spain,Real Valladolid,Sevilla,H,483cca08a44a67f8
+1991-03-10,clubs,spain,Real Oviedo,CD Logrones,H,32ddc885bee8f483
+1991-03-10,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+1991-03-10,clubs,spain,Espanyol,Cadiz CF,H,a5f4b83ebe727ff6
+1991-03-10,clubs,spain,Cd Castellon,CD Tenerife,A,7ad4eb165b395ff2
+1991-03-10,clubs,spain,Cadiz CF,Espanyol,A,bd65d0e716a72833
+1991-03-10,clubs,spain,Burgos CF,Sporting Gijon,H,98f62f15cedf4343
+1991-03-10,clubs,spain,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+1991-03-10,clubs,italy,Pisa SC,Cagliari,A,54543eb2a91e90d5
+1991-03-10,clubs,italy,Lecce,Atalanta,A,a89b8409c1616393
+1991-03-10,clubs,italy,Juventus FC,Inter,A,db9819040c115be3
+1991-03-10,clubs,italy,Genoa,Bologna,A,71bb1761b09d38c9
+1991-03-10,clubs,italy,As Bari,Lazio,H,f13d9b6fa3b70646
+1991-03-10,clubs,italy,Acf Fiorentina,Napoli,H,3fd67f300580973e
+1991-03-10,clubs,italy,Ac Cesena,Torino,A,b3226beb90ae2c02
+1991-03-09,clubs,turkey,Trabzonspor,Fenerbahçe,H,1c1547d5b6f6009d
+1991-03-09,clubs,turkey,Sariyer SK,Gaziantepspor,H,234a68fbb083678a
+1991-03-09,clubs,turkey,Gaziantepspor,Sariyer SK,A,8c2efdad726cc7f7
+1991-03-09,clubs,germany,Sg Wattenscheid 09,Borussia M'gladbach,A,522825d3d612ed54
+1991-03-09,clubs,germany,Karlsruher SC,Hertha BSC Berlin,H,29cc8ab90bcf2309
+1991-03-09,clubs,germany,KSC Uerdingen 05,Bayer Leverkusen,A,f384aa7bd4494e08
+1991-03-09,clubs,germany,Hertha BSC Berlin,Karlsruher SC,A,ab41d274d5082610
+1991-03-09,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+1991-03-09,clubs,germany,Fortuna Duesseldorf,Eintracht Frankfurt,H,1194a6ceca28683d
+1991-03-09,clubs,germany,Borussia M'gladbach,Sg Wattenscheid 09,H,ece04803587fb1db
+1991-03-09,clubs,germany,Borussia Dortmund,1 FC Kaiserslautern,A,d5da04739b66c434
+1991-03-09,clubs,germany,Bochum,Hamburger SV,H,f586ffaae049a797
+1991-03-09,clubs,germany,Bayer Leverkusen,KSC Uerdingen 05,H,570bcf3e433ddfaa
+1991-03-09,clubs,england,Sunderland AFC,Sheffield United,H,1c0494cfc987fbe2
+1991-03-09,clubs,england,Sheffield United,Sunderland AFC,A,a5931004d8ce1e58
+1991-03-09,clubs,england,Luton Town,Aston Villa,A,f37652b686c5b674
+1991-03-09,clubs,england,Crystal Palace,Southampton,H,a199ecbe76e72e92
+1991-03-08,clubs,germany,St. Pauli,1 FC Nuernberg,H,82fc6a02a95ce1ab
+1991-03-08,clubs,germany,1 FC Nuernberg,St. Pauli,A,2d772881db7ee61e
+1991-03-08,clubs,germany,1 FC Koeln,Werder Bremen,A,636145dd661f95ad
+1991-03-06,clubs,UEFA EL,Torpedo Moskva,Brøndby,A,b92ad83d8fd3d092
+1991-03-06,clubs,UEFA EL,Sporting CP,Bologna,A,8dee6fc1aa3a07ce
+1991-03-06,clubs,UEFA EL,Brøndby,Torpedo Moskva,H,0791c7761ef197dc
+1991-03-06,clubs,UEFA EL,Anderlecht,Roma,A,8e6ad73138ba2487
+1991-03-06,clubs,UEFA CL,Spartak Moskva,Real Madrid,H,302b836939dee09c
+1991-03-06,clubs,UEFA CL,Porto,Bayern München,A,322ab9c19994c276
+1991-03-06,clubs,UEFA CL,Dynamo Dresden,Crvena zvezda,A,7f53e7db07511528
+1991-03-06,clubs,UEFA CL,Crvena zvezda,Dynamo Dresden,H,60f41d4a1552df51
+1991-03-05,clubs,germany,St. Pauli,Hertha BSC Berlin,H,82fc6a02a95ce1ab
+1991-03-05,clubs,germany,Hertha BSC Berlin,St. Pauli,A,ab41d274d5082610
+1991-03-05,clubs,france,SM Caen,As Nancy,A,e3ba7ed771d170c5
+1991-03-05,clubs,france,Nice,FC Sochaux,A,37fff448d1b95903
+1991-03-05,clubs,france,FC Sochaux,Nice,H,96a24f08840ded0b
+1991-03-05,clubs,france,As Nancy,SM Caen,H,1637d0f871dc31d6
+1991-03-05,clubs,england,Luton Town,Manchester City,A,f37652b686c5b674
+1991-03-03,clubs,turkey,Zeytinburnuspor,Boluspor,A,864d755cf7aaf5f3
+1991-03-03,clubs,turkey,Sariyer SK,Fenerbahçe,A,234a68fbb083678a
+1991-03-03,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+1991-03-03,clubs,turkey,Konyaspor,Aydinspor,A,60810f5b599aa592
+1991-03-03,clubs,turkey,Karsiyaka SK,Genclerbirligi,A,966ee1ae2abdf7bc
+1991-03-03,clubs,turkey,Genclerbirligi,Karsiyaka SK,H,015743e659748b35
+1991-03-03,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+1991-03-03,clubs,turkey,Bakirkoeyspor,Beşiktaş,H,fcfb500cfbfb50ac
+1991-03-03,clubs,turkey,Aydinspor,Konyaspor,H,f8fe0172eabbceaf
+1991-03-03,clubs,spain,Sporting Gijon,Osasuna,H,23692ccd7bf0969e
+1991-03-03,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+1991-03-03,clubs,spain,Real Valladolid,Cd Castellon,A,483cca08a44a67f8
+1991-03-03,clubs,spain,Real Oviedo,Real Sociedad,A,32ddc885bee8f483
+1991-03-03,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1991-03-03,clubs,spain,Cd Castellon,Real Valladolid,H,7ad4eb165b395ff2
+1991-03-03,clubs,spain,Burgos CF,CD Logrones,A,98f62f15cedf4343
+1991-03-03,clubs,spain,Athletic Club,Atlético Madrid,A,3bb43948b1939e13
+1991-03-03,clubs,italy,Pisa SC,Inter,H,54543eb2a91e90d5
+1991-03-03,clubs,italy,Lecce,Roma,H,a89b8409c1616393
+1991-03-03,clubs,italy,Juventus FC,Lazio,A,db9819040c115be3
+1991-03-03,clubs,italy,Genoa,As Bari,H,71bb1761b09d38c9
+1991-03-03,clubs,italy,As Bari,Genoa,A,f13d9b6fa3b70646
+1991-03-03,clubs,italy,Acf Fiorentina,Parma,A,3fd67f300580973e
+1991-03-03,clubs,italy,Ac Cesena,Bologna,H,b3226beb90ae2c02
+1991-03-03,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+1991-03-02,clubs,turkey,Trabzonspor,Galatasaray,A,1c1547d5b6f6009d
+1991-03-02,clubs,turkey,Bursaspor,Adanaspor,A,7b7562c06b8a1f4a
+1991-03-02,clubs,turkey,Adanaspor,Bursaspor,H,68aa0c41e6ebb1bf
+1991-03-02,clubs,spain,Sevilla,Real Betis,H,ef97e4a2ea8c284e
+1991-03-02,clubs,spain,Real Betis,Sevilla,A,e806e84eefcce3ca
+1991-03-02,clubs,spain,Cadiz CF,Real Madrid,H,bd65d0e716a72833
+1991-03-02,clubs,germany,St. Pauli,Bayern München,A,82fc6a02a95ce1ab
+1991-03-02,clubs,germany,Karlsruher SC,Borussia Dortmund,A,29cc8ab90bcf2309
+1991-03-02,clubs,germany,Hertha BSC Berlin,Stuttgart,H,ab41d274d5082610
+1991-03-02,clubs,germany,Hamburger SV,Fortuna Duesseldorf,H,0dad850772c36082
+1991-03-02,clubs,germany,Fortuna Duesseldorf,Hamburger SV,A,1194a6ceca28683d
+1991-03-02,clubs,germany,Borussia Dortmund,Karlsruher SC,H,d5da04739b66c434
+1991-03-02,clubs,germany,Bochum,1 FC Koeln,A,f586ffaae049a797
+1991-03-02,clubs,germany,Bayer Leverkusen,1 FC Nuernberg,A,570bcf3e433ddfaa
+1991-03-02,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,H,2d772881db7ee61e
+1991-03-02,clubs,germany,1 FC Koeln,Bochum,H,636145dd661f95ad
+1991-03-02,clubs,france,Toulouse,As Cannes,H,b65339060b103baf
+1991-03-02,clubs,france,Sporting Toulon Var,Auxerre,A,81efc8044de13cc1
+1991-03-02,clubs,france,Saint-Étienne,Girondins Bordeaux,A,3f47b14ab780ae8f
+1991-03-02,clubs,france,SM Caen,Brest,H,e3ba7ed771d170c5
+1991-03-02,clubs,france,Rennes,FC Metz,A,3f73762ddb9ab63e
+1991-03-02,clubs,france,Nantes,PSG,H,1c47a877841daf6a
+1991-03-02,clubs,france,Lille,FC Sochaux,H,974cd1198b072da2
+1991-03-02,clubs,france,Girondins Bordeaux,Saint-Étienne,H,a890d5fcea13fd8f
+1991-03-02,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+1991-03-02,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+1991-03-02,clubs,france,Brest,SM Caen,A,637a68f0a5a87285
+1991-03-02,clubs,france,Auxerre,Sporting Toulon Var,H,d7af7b19f7f8def1
+1991-03-02,clubs,france,As Nancy,Olympique Lyon,A,1637d0f871dc31d6
+1991-03-02,clubs,england,Tottenham Hotspur,Chelsea,H,25a0d26910338323
+1991-03-02,clubs,england,Sunderland AFC,Derby County,A,1c0494cfc987fbe2
+1991-03-02,clubs,england,Sheffield United,Aston Villa,H,a5931004d8ce1e58
+1991-03-02,clubs,england,Queens Park Rangers,Manchester City,H,46b23e07d173bd4c
+1991-03-02,clubs,england,Norwich City,Afc Wimbledon,A,a1caf3f1280705de
+1991-03-02,clubs,england,Luton Town,Nottingham Forest,H,f37652b686c5b674
+1991-03-02,clubs,england,Derby County,Sunderland AFC,H,7d9bae45012f92c8
+1991-03-02,clubs,england,Crystal Palace,Coventry City,A,a199ecbe76e72e92
+1991-03-02,clubs,england,Afc Wimbledon,Norwich City,H,d863e9b57450bd14
+1991-03-01,clubs,germany,Sg Wattenscheid 09,KSC Uerdingen 05,H,522825d3d612ed54
+1991-03-01,clubs,germany,KSC Uerdingen 05,Sg Wattenscheid 09,A,f384aa7bd4494e08
+1991-03-01,clubs,france,Nice,Montpellier,H,37fff448d1b95903
+1991-02-27,clubs,spain,Real Oviedo,Athletic Club,H,32ddc885bee8f483
+1991-02-27,clubs,spain,Athletic Club,Real Oviedo,A,3bb43948b1939e13
+1991-02-27,clubs,germany,Fortuna Duesseldorf,1 FC Koeln,H,1194a6ceca28683d
+1991-02-27,clubs,germany,1 FC Koeln,Fortuna Duesseldorf,A,636145dd661f95ad
+1991-02-27,clubs,france,Sporting Toulon Var,Lille,A,81efc8044de13cc1
+1991-02-27,clubs,france,Nantes,As Nancy,H,1c47a877841daf6a
+1991-02-27,clubs,france,Lille,Sporting Toulon Var,H,974cd1198b072da2
+1991-02-27,clubs,france,Brest,Olympique Lyon,H,637a68f0a5a87285
+1991-02-27,clubs,france,As Nancy,Nantes,A,1637d0f871dc31d6
+1991-02-26,clubs,germany,Sg Wattenscheid 09,Werder Bremen,A,522825d3d612ed54
+1991-02-26,clubs,germany,Karlsruher SC,Eintracht Frankfurt,H,29cc8ab90bcf2309
+1991-02-26,clubs,england,Sheffield United,Manchester United,H,a5931004d8ce1e58
+1991-02-24,clubs,turkey,Zeytinburnuspor,Aydinspor,H,864d755cf7aaf5f3
+1991-02-24,clubs,turkey,Trabzonspor,Genclerbirligi,H,1c1547d5b6f6009d
+1991-02-24,clubs,turkey,Sariyer SK,Galatasaray,H,234a68fbb083678a
+1991-02-24,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+1991-02-24,clubs,turkey,Konyaspor,Gaziantepspor,H,60810f5b599aa592
+1991-02-24,clubs,turkey,Genclerbirligi,Trabzonspor,A,015743e659748b35
+1991-02-24,clubs,turkey,Gaziantepspor,Konyaspor,A,8c2efdad726cc7f7
+1991-02-24,clubs,turkey,Bursaspor,Bakirkoeyspor,H,7b7562c06b8a1f4a
+1991-02-24,clubs,turkey,Bakirkoeyspor,Bursaspor,A,fcfb500cfbfb50ac
+1991-02-24,clubs,turkey,Aydinspor,Zeytinburnuspor,A,f8fe0172eabbceaf
+1991-02-24,clubs,spain,Sporting Gijon,Athletic Club,A,23692ccd7bf0969e
+1991-02-24,clubs,spain,Real Zaragoza,Real Madrid,A,3aaf22a01a31d948
+1991-02-24,clubs,spain,Real Valladolid,FC Barcelona,H,483cca08a44a67f8
+1991-02-24,clubs,spain,Real Oviedo,Cadiz CF,H,32ddc885bee8f483
+1991-02-24,clubs,spain,Real Betis,Cd Castellon,H,e806e84eefcce3ca
+1991-02-24,clubs,spain,Espanyol,Mallorca,H,a5f4b83ebe727ff6
+1991-02-24,clubs,spain,Cd Castellon,Real Betis,A,7ad4eb165b395ff2
+1991-02-24,clubs,spain,Cadiz CF,Real Oviedo,A,bd65d0e716a72833
+1991-02-24,clubs,spain,Burgos CF,Osasuna,H,98f62f15cedf4343
+1991-02-24,clubs,spain,Athletic Club,Sporting Gijon,H,3bb43948b1939e13
+1991-02-24,clubs,italy,Lecce,Juventus FC,A,a89b8409c1616393
+1991-02-24,clubs,italy,Juventus FC,Lecce,H,db9819040c115be3
+1991-02-24,clubs,italy,Genoa,Napoli,A,71bb1761b09d38c9
+1991-02-24,clubs,italy,As Bari,Ac Cesena,H,f13d9b6fa3b70646
+1991-02-24,clubs,italy,Acf Fiorentina,Pisa SC,H,3fd67f300580973e
+1991-02-24,clubs,italy,Ac Cesena,As Bari,A,b3226beb90ae2c02
+1991-02-24,clubs,france,Toulouse,As Nancy,A,b65339060b103baf
+1991-02-24,clubs,france,Sporting Toulon Var,Nice,H,81efc8044de13cc1
+1991-02-24,clubs,france,Saint-Étienne,Nantes,H,3f47b14ab780ae8f
+1991-02-24,clubs,france,SM Caen,Monaco,A,e3ba7ed771d170c5
+1991-02-24,clubs,france,Rennes,Olympique Lyon,H,3f73762ddb9ab63e
+1991-02-24,clubs,france,Nice,Sporting Toulon Var,A,37fff448d1b95903
+1991-02-24,clubs,france,Nantes,Saint-Étienne,A,1c47a877841daf6a
+1991-02-24,clubs,france,Lille,Brest,A,974cd1198b072da2
+1991-02-24,clubs,france,Girondins Bordeaux,FC Sochaux,A,a890d5fcea13fd8f
+1991-02-24,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+1991-02-24,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1991-02-24,clubs,france,Brest,Lille,H,637a68f0a5a87285
+1991-02-24,clubs,france,As Nancy,Toulouse,H,1637d0f871dc31d6
+1991-02-23,clubs,turkey,Karsiyaka SK,Adanaspor,H,966ee1ae2abdf7bc
+1991-02-23,clubs,turkey,Adanaspor,Karsiyaka SK,A,68aa0c41e6ebb1bf
+1991-02-23,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+1991-02-23,clubs,germany,KSC Uerdingen 05,1 FC Nuernberg,H,f384aa7bd4494e08
+1991-02-23,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+1991-02-23,clubs,germany,Borussia M'gladbach,Bochum,A,ece04803587fb1db
+1991-02-23,clubs,germany,Borussia Dortmund,Stuttgart,A,d5da04739b66c434
+1991-02-23,clubs,germany,Bochum,Borussia M'gladbach,H,f586ffaae049a797
+1991-02-23,clubs,germany,Bayer Leverkusen,Bayern München,H,570bcf3e433ddfaa
+1991-02-23,clubs,germany,1 FC Nuernberg,KSC Uerdingen 05,A,2d772881db7ee61e
+1991-02-23,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+1991-02-23,clubs,england,Tottenham Hotspur,Afc Wimbledon,A,25a0d26910338323
+1991-02-23,clubs,england,Sunderland AFC,Coventry City,A,1c0494cfc987fbe2
+1991-02-23,clubs,england,Sheffield United,Everton,A,a5931004d8ce1e58
+1991-02-23,clubs,england,Queens Park Rangers,Southampton,H,46b23e07d173bd4c
+1991-02-23,clubs,england,Norwich City,Derby County,A,a1caf3f1280705de
+1991-02-23,clubs,england,Luton Town,Liverpool,H,f37652b686c5b674
+1991-02-23,clubs,england,Derby County,Norwich City,H,7d9bae45012f92c8
+1991-02-23,clubs,england,Crystal Palace,Arsenal FC,A,a199ecbe76e72e92
+1991-02-23,clubs,england,Afc Wimbledon,Tottenham Hotspur,H,d863e9b57450bd14
+1991-02-20,clubs,turkey,Zeytinburnuspor,Galatasaray,A,864d755cf7aaf5f3
+1991-02-20,clubs,turkey,Sariyer SK,Bakirkoeyspor,A,234a68fbb083678a
+1991-02-20,clubs,turkey,Bakirkoeyspor,Sariyer SK,H,fcfb500cfbfb50ac
+1991-02-17,clubs,turkey,Zeytinburnuspor,Gaziantepspor,A,864d755cf7aaf5f3
+1991-02-17,clubs,turkey,Trabzonspor,Adanaspor,A,1c1547d5b6f6009d
+1991-02-17,clubs,turkey,Sariyer SK,Genclerbirligi,A,234a68fbb083678a
+1991-02-17,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1991-02-17,clubs,turkey,Karsiyaka SK,Bakirkoeyspor,A,966ee1ae2abdf7bc
+1991-02-17,clubs,turkey,Genclerbirligi,Sariyer SK,H,015743e659748b35
+1991-02-17,clubs,turkey,Gaziantepspor,Zeytinburnuspor,H,8c2efdad726cc7f7
+1991-02-17,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+1991-02-17,clubs,turkey,Bakirkoeyspor,Karsiyaka SK,H,fcfb500cfbfb50ac
+1991-02-17,clubs,turkey,Aydinspor,Boluspor,H,f8fe0172eabbceaf
+1991-02-17,clubs,turkey,Adanaspor,Trabzonspor,H,68aa0c41e6ebb1bf
+1991-02-17,clubs,italy,Lecce,Genoa,H,a89b8409c1616393
+1991-02-17,clubs,italy,Juventus FC,Sampdoria,A,db9819040c115be3
+1991-02-17,clubs,italy,Genoa,Lecce,A,71bb1761b09d38c9
+1991-02-17,clubs,italy,As Bari,Parma,A,f13d9b6fa3b70646
+1991-02-17,clubs,italy,Acf Fiorentina,Atalanta,A,3fd67f300580973e
+1991-02-17,clubs,italy,Ac Cesena,Cagliari,H,b3226beb90ae2c02
+1991-02-16,clubs,turkey,Konyaspor,Fenerbahçe,A,60810f5b599aa592
+1991-02-16,clubs,germany,Sg Wattenscheid 09,1 FC Nuernberg,A,522825d3d612ed54
+1991-02-16,clubs,germany,1 FC Nuernberg,Sg Wattenscheid 09,H,2d772881db7ee61e
+1991-02-16,clubs,england,Sunderland AFC,Nottingham Forest,H,1c0494cfc987fbe2
+1991-02-16,clubs,england,Queens Park Rangers,Crystal Palace,A,46b23e07d173bd4c
+1991-02-16,clubs,england,Crystal Palace,Queens Park Rangers,H,a199ecbe76e72e92
+1991-02-16,clubs,england,Afc Wimbledon,Chelsea,A,d863e9b57450bd14
+1991-02-13,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+1991-02-13,clubs,france,SM Caen,PSG,H,e3ba7ed771d170c5
+1991-02-13,clubs,france,Rennes,Montpellier,A,3f73762ddb9ab63e
+1991-02-13,clubs,france,Nice,Monaco,A,37fff448d1b95903
+1991-02-13,clubs,france,Girondins Bordeaux,As Cannes,H,a890d5fcea13fd8f
+1991-02-10,clubs,turkey,Zeytinburnuspor,Fenerbahçe,H,864d755cf7aaf5f3
+1991-02-10,clubs,turkey,Trabzonspor,Bakirkoeyspor,H,1c1547d5b6f6009d
+1991-02-10,clubs,turkey,Sariyer SK,Adanaspor,H,234a68fbb083678a
+1991-02-10,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+1991-02-10,clubs,turkey,Karsiyaka SK,Bursaspor,H,966ee1ae2abdf7bc
+1991-02-10,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+1991-02-10,clubs,turkey,Gaziantepspor,Boluspor,A,8c2efdad726cc7f7
+1991-02-10,clubs,turkey,Bursaspor,Karsiyaka SK,A,7b7562c06b8a1f4a
+1991-02-10,clubs,turkey,Bakirkoeyspor,Trabzonspor,A,fcfb500cfbfb50ac
+1991-02-10,clubs,turkey,Adanaspor,Sariyer SK,A,68aa0c41e6ebb1bf
+1991-02-10,clubs,spain,Sporting Gijon,CD Tenerife,H,23692ccd7bf0969e
+1991-02-10,clubs,spain,Sevilla,Espanyol,H,ef97e4a2ea8c284e
+1991-02-10,clubs,spain,Real Zaragoza,Real Oviedo,H,3aaf22a01a31d948
+1991-02-10,clubs,spain,Real Valladolid,Atlético Madrid,A,483cca08a44a67f8
+1991-02-10,clubs,spain,Real Oviedo,Real Zaragoza,A,32ddc885bee8f483
+1991-02-10,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+1991-02-10,clubs,spain,Espanyol,Sevilla,A,a5f4b83ebe727ff6
+1991-02-10,clubs,spain,Cd Castellon,Valencia,H,7ad4eb165b395ff2
+1991-02-10,clubs,spain,Cadiz CF,CD Logrones,H,bd65d0e716a72833
+1991-02-10,clubs,spain,Burgos CF,Real Sociedad,A,98f62f15cedf4343
+1991-02-10,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+1991-02-10,clubs,italy,Juventus FC,Ac Cesena,H,db9819040c115be3
+1991-02-10,clubs,italy,Genoa,Pisa SC,H,71bb1761b09d38c9
+1991-02-10,clubs,italy,As Bari,Roma,H,f13d9b6fa3b70646
+1991-02-10,clubs,italy,Acf Fiorentina,Milan,H,3fd67f300580973e
+1991-02-10,clubs,italy,Ac Cesena,Juventus FC,A,b3226beb90ae2c02
+1991-02-10,clubs,france,Toulouse,Girondins Bordeaux,H,b65339060b103baf
+1991-02-10,clubs,france,Saint-Étienne,Lille,H,3f47b14ab780ae8f
+1991-02-10,clubs,france,Rennes,Auxerre,H,3f73762ddb9ab63e
+1991-02-10,clubs,france,Nantes,As Cannes,A,1c47a877841daf6a
+1991-02-10,clubs,france,Lille,Saint-Étienne,A,974cd1198b072da2
+1991-02-10,clubs,france,Girondins Bordeaux,Toulouse,A,a890d5fcea13fd8f
+1991-02-10,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+1991-02-09,clubs,turkey,Konyaspor,Galatasaray,H,60810f5b599aa592
+1991-02-09,clubs,turkey,Aydinspor,Beşiktaş,A,f8fe0172eabbceaf
+1991-02-09,clubs,spain,Athletic Club,Osasuna,A,3bb43948b1939e13
+1991-02-09,clubs,france,FC Metz,Monaco,A,31dceea6663d8e3c
+1991-02-08,clubs,france,Sporting Toulon Var,Montpellier,H,81efc8044de13cc1
+1991-02-04,clubs,turkey,Trabzonspor,Bursaspor,A,1c1547d5b6f6009d
+1991-02-04,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1991-02-03,clubs,turkey,Mke Ankaraguecue,Adanaspor,A,507b1759dca82a20
+1991-02-03,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+1991-02-03,clubs,turkey,Karsiyaka SK,Beşiktaş,H,966ee1ae2abdf7bc
+1991-02-03,clubs,turkey,Genclerbirligi,Konyaspor,H,015743e659748b35
+1991-02-03,clubs,turkey,Gaziantepspor,Aydinspor,H,8c2efdad726cc7f7
+1991-02-03,clubs,turkey,Aydinspor,Gaziantepspor,A,f8fe0172eabbceaf
+1991-02-03,clubs,turkey,Adanaspor,Mke Ankaraguecue,H,68aa0c41e6ebb1bf
+1991-02-03,clubs,spain,Sporting Gijon,Real Valladolid,A,23692ccd7bf0969e
+1991-02-03,clubs,spain,Sevilla,Real Madrid,A,ef97e4a2ea8c284e
+1991-02-03,clubs,spain,Real Zaragoza,CD Logrones,A,3aaf22a01a31d948
+1991-02-03,clubs,spain,Real Valladolid,Sporting Gijon,H,483cca08a44a67f8
+1991-02-03,clubs,spain,Real Oviedo,Mallorca,H,32ddc885bee8f483
+1991-02-03,clubs,spain,Real Betis,Atlético Madrid,H,e806e84eefcce3ca
+1991-02-03,clubs,spain,Espanyol,Cd Castellon,H,a5f4b83ebe727ff6
+1991-02-03,clubs,spain,Cd Castellon,Espanyol,A,7ad4eb165b395ff2
+1991-02-03,clubs,spain,Cadiz CF,Real Sociedad,A,bd65d0e716a72833
+1991-02-03,clubs,spain,Burgos CF,Athletic Club,H,98f62f15cedf4343
+1991-02-03,clubs,spain,Athletic Club,Burgos CF,A,3bb43948b1939e13
+1991-02-03,clubs,italy,Lecce,Pisa SC,H,a89b8409c1616393
+1991-02-03,clubs,italy,Juventus FC,Atalanta,A,db9819040c115be3
+1991-02-03,clubs,italy,Genoa,Roma,A,71bb1761b09d38c9
+1991-02-03,clubs,italy,As Bari,Torino,A,f13d9b6fa3b70646
+1991-02-03,clubs,italy,Acf Fiorentina,Sampdoria,A,3fd67f300580973e
+1991-02-03,clubs,italy,Ac Cesena,Milan,A,b3226beb90ae2c02
+1991-02-03,clubs,france,Toulouse,Nantes,A,b65339060b103baf
+1991-02-03,clubs,france,Sporting Toulon Var,FC Sochaux,H,81efc8044de13cc1
+1991-02-03,clubs,france,Rennes,Nice,A,3f73762ddb9ab63e
+1991-02-03,clubs,france,Nice,Rennes,H,37fff448d1b95903
+1991-02-03,clubs,france,Nantes,Toulouse,H,1c47a877841daf6a
+1991-02-03,clubs,france,Lille,Monaco,H,974cd1198b072da2
+1991-02-03,clubs,france,FC Sochaux,Sporting Toulon Var,A,96a24f08840ded0b
+1991-02-03,clubs,france,FC Metz,As Cannes,H,31dceea6663d8e3c
+1991-02-03,clubs,france,Brest,Montpellier,A,637a68f0a5a87285
+1991-02-03,clubs,france,Auxerre,As Nancy,H,d7af7b19f7f8def1
+1991-02-03,clubs,france,As Nancy,Auxerre,A,1637d0f871dc31d6
+1991-02-02,clubs,france,Saint-Étienne,SM Caen,A,3f47b14ab780ae8f
+1991-02-02,clubs,france,SM Caen,Saint-Étienne,H,e3ba7ed771d170c5
+1991-02-02,clubs,england,Tottenham Hotspur,Leeds United,H,25a0d26910338323
+1991-02-02,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+1991-02-02,clubs,england,Sheffield United,Southampton,H,a5931004d8ce1e58
+1991-02-02,clubs,england,Queens Park Rangers,Luton Town,A,46b23e07d173bd4c
+1991-02-02,clubs,england,Norwich City,Manchester City,H,a1caf3f1280705de
+1991-02-02,clubs,england,Luton Town,Queens Park Rangers,H,f37652b686c5b674
+1991-02-02,clubs,england,Derby County,Aston Villa,A,7d9bae45012f92c8
+1991-02-02,clubs,england,Crystal Palace,Nottingham Forest,A,a199ecbe76e72e92
+1991-02-02,clubs,england,Afc Wimbledon,Coventry City,H,d863e9b57450bd14
+1991-02-01,clubs,france,Girondins Bordeaux,Olympique Marseille,H,a890d5fcea13fd8f
+1991-01-30,clubs,france,Nantes,Olympique Lyon,A,1c47a877841daf6a
+1991-01-30,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+1991-01-30,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+1991-01-27,clubs,turkey,Zeytinburnuspor,Genclerbirligi,H,864d755cf7aaf5f3
+1991-01-27,clubs,turkey,Trabzonspor,Karsiyaka SK,H,1c1547d5b6f6009d
+1991-01-27,clubs,turkey,Mke Ankaraguecue,Bakirkoeyspor,H,507b1759dca82a20
+1991-01-27,clubs,turkey,Konyaspor,Adanaspor,H,60810f5b599aa592
+1991-01-27,clubs,turkey,Karsiyaka SK,Trabzonspor,A,966ee1ae2abdf7bc
+1991-01-27,clubs,turkey,Genclerbirligi,Zeytinburnuspor,A,015743e659748b35
+1991-01-27,clubs,turkey,Gaziantepspor,Beşiktaş,A,8c2efdad726cc7f7
+1991-01-27,clubs,turkey,Bakirkoeyspor,Mke Ankaraguecue,A,fcfb500cfbfb50ac
+1991-01-27,clubs,turkey,Aydinspor,Fenerbahçe,H,f8fe0172eabbceaf
+1991-01-27,clubs,turkey,Adanaspor,Konyaspor,A,68aa0c41e6ebb1bf
+1991-01-27,clubs,spain,Sporting Gijon,Real Betis,H,23692ccd7bf0969e
+1991-01-27,clubs,spain,Sevilla,Real Oviedo,H,ef97e4a2ea8c284e
+1991-01-27,clubs,spain,Real Zaragoza,Real Sociedad,H,3aaf22a01a31d948
+1991-01-27,clubs,spain,Real Valladolid,Osasuna,A,483cca08a44a67f8
+1991-01-27,clubs,spain,Real Oviedo,Sevilla,A,32ddc885bee8f483
+1991-01-27,clubs,spain,Real Betis,Sporting Gijon,A,e806e84eefcce3ca
+1991-01-27,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1991-01-27,clubs,spain,Cd Castellon,Real Madrid,H,7ad4eb165b395ff2
+1991-01-27,clubs,spain,Cadiz CF,Burgos CF,H,bd65d0e716a72833
+1991-01-27,clubs,spain,Burgos CF,Cadiz CF,A,98f62f15cedf4343
+1991-01-27,clubs,spain,Athletic Club,CD Tenerife,H,3bb43948b1939e13
+1991-01-27,clubs,italy,Lecce,Napoli,A,a89b8409c1616393
+1991-01-27,clubs,italy,Juventus FC,Parma,H,db9819040c115be3
+1991-01-27,clubs,italy,Genoa,Milan,H,71bb1761b09d38c9
+1991-01-27,clubs,italy,As Bari,Atalanta,H,f13d9b6fa3b70646
+1991-01-27,clubs,italy,Acf Fiorentina,Roma,H,3fd67f300580973e
+1991-01-27,clubs,italy,Ac Cesena,Sampdoria,H,b3226beb90ae2c02
+1991-01-27,clubs,france,Sporting Toulon Var,Rennes,A,81efc8044de13cc1
+1991-01-27,clubs,france,Saint-Étienne,FC Metz,H,3f47b14ab780ae8f
+1991-01-27,clubs,france,Rennes,Sporting Toulon Var,H,3f73762ddb9ab63e
+1991-01-27,clubs,france,Nice,PSG,A,37fff448d1b95903
+1991-01-27,clubs,france,Nantes,Olympique Marseille,A,1c47a877841daf6a
+1991-01-27,clubs,france,Lille,As Cannes,A,974cd1198b072da2
+1991-01-27,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+1991-01-27,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+1991-01-27,clubs,france,FC Metz,Saint-Étienne,A,31dceea6663d8e3c
+1991-01-27,clubs,france,Brest,Auxerre,H,637a68f0a5a87285
+1991-01-27,clubs,france,Auxerre,Brest,A,d7af7b19f7f8def1
+1991-01-27,clubs,france,As Nancy,Montpellier,H,1637d0f871dc31d6
+1991-01-26,clubs,turkey,Sariyer SK,Bursaspor,H,234a68fbb083678a
+1991-01-26,clubs,turkey,Bursaspor,Sariyer SK,A,7b7562c06b8a1f4a
+1991-01-26,clubs,france,Toulouse,SM Caen,H,b65339060b103baf
+1991-01-26,clubs,france,SM Caen,Toulouse,A,e3ba7ed771d170c5
+1991-01-26,clubs,england,Sheffield United,Derby County,H,a5931004d8ce1e58
+1991-01-26,clubs,england,Derby County,Sheffield United,A,7d9bae45012f92c8
+1991-01-23,clubs,france,Sporting Toulon Var,Saint-Étienne,A,81efc8044de13cc1
+1991-01-23,clubs,france,Saint-Étienne,Sporting Toulon Var,H,3f47b14ab780ae8f
+1991-01-23,clubs,france,Nantes,FC Metz,A,1c47a877841daf6a
+1991-01-23,clubs,france,FC Sochaux,Montpellier,H,96a24f08840ded0b
+1991-01-23,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+1991-01-23,clubs,france,Brest,PSG,H,637a68f0a5a87285
+1991-01-20,clubs,spain,Sporting Gijon,Valencia,H,23692ccd7bf0969e
+1991-01-20,clubs,spain,Sevilla,CD Logrones,H,ef97e4a2ea8c284e
+1991-01-20,clubs,spain,Real Zaragoza,Cadiz CF,H,3aaf22a01a31d948
+1991-01-20,clubs,spain,Real Valladolid,Athletic Club,A,483cca08a44a67f8
+1991-01-20,clubs,spain,Real Oviedo,Cd Castellon,A,32ddc885bee8f483
+1991-01-20,clubs,spain,Real Betis,Osasuna,A,e806e84eefcce3ca
+1991-01-20,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+1991-01-20,clubs,spain,Cd Castellon,Real Oviedo,H,7ad4eb165b395ff2
+1991-01-20,clubs,spain,Cadiz CF,Real Zaragoza,A,bd65d0e716a72833
+1991-01-20,clubs,spain,Burgos CF,CD Tenerife,A,98f62f15cedf4343
+1991-01-20,clubs,spain,Athletic Club,Real Valladolid,H,3bb43948b1939e13
+1991-01-20,clubs,italy,Lecce,Inter,A,a89b8409c1616393
+1991-01-20,clubs,italy,Juventus FC,Genoa,H,db9819040c115be3
+1991-01-20,clubs,italy,Genoa,Juventus FC,A,71bb1761b09d38c9
+1991-01-20,clubs,italy,As Bari,Cagliari,H,f13d9b6fa3b70646
+1991-01-20,clubs,italy,Acf Fiorentina,Ac Cesena,H,3fd67f300580973e
+1991-01-20,clubs,france,Toulouse,FC Metz,A,b65339060b103baf
+1991-01-20,clubs,france,Sporting Toulon Var,As Nancy,H,81efc8044de13cc1
+1991-01-20,clubs,france,Saint-Étienne,Montpellier,A,3f47b14ab780ae8f
+1991-01-20,clubs,france,SM Caen,As Cannes,H,e3ba7ed771d170c5
+1991-01-20,clubs,france,Rennes,FC Sochaux,H,3f73762ddb9ab63e
+1991-01-20,clubs,france,Nice,Brest,H,37fff448d1b95903
+1991-01-20,clubs,france,Lille,Olympique Marseille,H,974cd1198b072da2
+1991-01-20,clubs,france,FC Sochaux,Rennes,A,96a24f08840ded0b
+1991-01-20,clubs,france,FC Metz,Toulouse,H,31dceea6663d8e3c
+1991-01-20,clubs,france,Brest,Nice,A,637a68f0a5a87285
+1991-01-20,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+1991-01-20,clubs,france,As Nancy,Sporting Toulon Var,A,1637d0f871dc31d6
+1991-01-20,clubs,england,Tottenham Hotspur,Derby County,A,25a0d26910338323
+1991-01-20,clubs,england,Derby County,Tottenham Hotspur,H,7d9bae45012f92c8
+1991-01-19,clubs,france,Nantes,Girondins Bordeaux,H,1c47a877841daf6a
+1991-01-19,clubs,france,Girondins Bordeaux,Nantes,A,a890d5fcea13fd8f
+1991-01-19,clubs,england,Sunderland AFC,Chelsea,H,1c0494cfc987fbe2
+1991-01-19,clubs,england,Sheffield United,Manchester City,A,a5931004d8ce1e58
+1991-01-19,clubs,england,Queens Park Rangers,Manchester United,H,46b23e07d173bd4c
+1991-01-19,clubs,england,Norwich City,Crystal Palace,A,a1caf3f1280705de
+1991-01-19,clubs,england,Luton Town,Leeds United,A,f37652b686c5b674
+1991-01-19,clubs,england,Crystal Palace,Norwich City,H,a199ecbe76e72e92
+1991-01-19,clubs,england,Afc Wimbledon,Liverpool,A,d863e9b57450bd14
+1991-01-13,clubs,spain,Sporting Gijon,Espanyol,A,23692ccd7bf0969e
+1991-01-13,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+1991-01-13,clubs,spain,Real Zaragoza,Burgos CF,A,3aaf22a01a31d948
+1991-01-13,clubs,spain,Real Valladolid,CD Tenerife,H,483cca08a44a67f8
+1991-01-13,clubs,spain,Real Oviedo,FC Barcelona,H,32ddc885bee8f483
+1991-01-13,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+1991-01-13,clubs,spain,Espanyol,Sporting Gijon,H,a5f4b83ebe727ff6
+1991-01-13,clubs,spain,Cd Castellon,CD Logrones,A,7ad4eb165b395ff2
+1991-01-13,clubs,spain,Cadiz CF,Mallorca,H,bd65d0e716a72833
+1991-01-13,clubs,spain,Burgos CF,Real Zaragoza,H,98f62f15cedf4343
+1991-01-13,clubs,spain,Athletic Club,Real Betis,A,3bb43948b1939e13
+1991-01-13,clubs,italy,Lecce,Sampdoria,H,a89b8409c1616393
+1991-01-13,clubs,italy,Juventus FC,Pisa SC,A,db9819040c115be3
+1991-01-13,clubs,italy,Genoa,Atalanta,H,71bb1761b09d38c9
+1991-01-13,clubs,italy,As Bari,Milan,A,f13d9b6fa3b70646
+1991-01-13,clubs,italy,Acf Fiorentina,Torino,A,3fd67f300580973e
+1991-01-13,clubs,france,Toulouse,Lille,H,b65339060b103baf
+1991-01-13,clubs,france,Sporting Toulon Var,Brest,A,81efc8044de13cc1
+1991-01-13,clubs,france,Saint-Étienne,Auxerre,H,3f47b14ab780ae8f
+1991-01-13,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+1991-01-13,clubs,france,Rennes,As Nancy,A,3f73762ddb9ab63e
+1991-01-13,clubs,france,Nice,As Cannes,A,37fff448d1b95903
+1991-01-13,clubs,france,Nantes,Monaco,A,1c47a877841daf6a
+1991-01-13,clubs,france,Lille,Toulouse,A,974cd1198b072da2
+1991-01-13,clubs,france,Girondins Bordeaux,FC Metz,H,a890d5fcea13fd8f
+1991-01-13,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+1991-01-13,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+1991-01-13,clubs,france,Brest,Sporting Toulon Var,H,637a68f0a5a87285
+1991-01-13,clubs,france,Auxerre,Saint-Étienne,A,d7af7b19f7f8def1
+1991-01-13,clubs,france,As Nancy,Rennes,H,1637d0f871dc31d6
+1991-01-12,clubs,england,Tottenham Hotspur,Arsenal FC,H,25a0d26910338323
+1991-01-12,clubs,england,Sunderland AFC,Manchester United,A,1c0494cfc987fbe2
+1991-01-12,clubs,england,Sheffield United,Crystal Palace,H,a5931004d8ce1e58
+1991-01-12,clubs,england,Queens Park Rangers,Chelsea,A,46b23e07d173bd4c
+1991-01-12,clubs,england,Norwich City,Leeds United,H,a1caf3f1280705de
+1991-01-12,clubs,england,Luton Town,Southampton,H,f37652b686c5b674
+1991-01-12,clubs,england,Derby County,Afc Wimbledon,A,7d9bae45012f92c8
+1991-01-12,clubs,england,Crystal Palace,Sheffield United,A,a199ecbe76e72e92
+1991-01-12,clubs,england,Afc Wimbledon,Derby County,H,d863e9b57450bd14
+1991-01-06,clubs,spain,Sporting Gijon,Real Madrid,H,23692ccd7bf0969e
+1991-01-06,clubs,spain,Sevilla,Cadiz CF,H,ef97e4a2ea8c284e
+1991-01-06,clubs,spain,Real Zaragoza,Mallorca,A,3aaf22a01a31d948
+1991-01-06,clubs,spain,Real Valladolid,Burgos CF,A,483cca08a44a67f8
+1991-01-06,clubs,spain,Real Oviedo,Atlético Madrid,A,32ddc885bee8f483
+1991-01-06,clubs,spain,Real Betis,CD Tenerife,A,e806e84eefcce3ca
+1991-01-06,clubs,spain,Espanyol,Osasuna,A,a5f4b83ebe727ff6
+1991-01-06,clubs,spain,Cd Castellon,Real Sociedad,H,7ad4eb165b395ff2
+1991-01-06,clubs,spain,Cadiz CF,Sevilla,A,bd65d0e716a72833
+1991-01-06,clubs,spain,Burgos CF,Real Valladolid,H,98f62f15cedf4343
+1991-01-06,clubs,italy,Lecce,Parma,A,a89b8409c1616393
+1991-01-06,clubs,italy,Juventus FC,Napoli,H,db9819040c115be3
+1991-01-06,clubs,italy,Genoa,Inter,A,71bb1761b09d38c9
+1991-01-06,clubs,italy,As Bari,Pisa SC,H,f13d9b6fa3b70646
+1991-01-06,clubs,italy,Acf Fiorentina,Lazio,H,3fd67f300580973e
+1991-01-05,clubs,spain,Athletic Club,Valencia,H,3bb43948b1939e13
+1991-01-02,clubs,england,Norwich City,Nottingham Forest,H,a1caf3f1280705de
+1991-01-01,clubs,england,Sunderland AFC,Southampton,H,1c0494cfc987fbe2
+1991-01-01,clubs,england,Sheffield United,Queens Park Rangers,H,a5931004d8ce1e58
+1991-01-01,clubs,england,Queens Park Rangers,Sheffield United,A,46b23e07d173bd4c
+1991-01-01,clubs,england,Luton Town,Afc Wimbledon,A,f37652b686c5b674
+1991-01-01,clubs,england,Derby County,Coventry City,H,7d9bae45012f92c8
+1991-01-01,clubs,england,Crystal Palace,Aston Villa,A,a199ecbe76e72e92
+1991-01-01,clubs,england,Afc Wimbledon,Luton Town,H,d863e9b57450bd14

@@ -1,0 +1,34 @@
+{
+  "format_version": "ordinal-card-v1",
+  "locale": "tr",
+  "max_candidates": 8,
+  "min_form5_abs": 15,
+  "min_form20_abs": 35,
+  "rank_move_min": 5,
+  "elo_thresholds": [
+    1800,
+    1900,
+    2000,
+    2100
+  ],
+  "max_age_days": {
+    "clubs": 14,
+    "nations": 60
+  },
+  "planner": {
+    "model": "SET_TO_STRONGEST_AVAILABLE",
+    "max_output_tokens": 5000,
+    "max_attempts": 2
+  },
+  "worker": {
+    "model": "SET_TO_LOW_COST_MODEL",
+    "max_output_tokens": 450,
+    "max_attempts": 2
+  },
+  "brand": {
+    "background": "#102D25",
+    "foreground": "#F4EFDF",
+    "accent": "#C3AA75"
+  },
+  "publication": "disabled"
+}

@@ -1,0 +1,59 @@
+Elo Atlas coach data
+
+Match-level manager names from the games table of dcaribou/transfermarkt-datasets (CC0).
+https://github.com/dcaribou/transfermarkt-datasets
+
+World Cup manager appearances: © 2023 Joshua C. Fjelstul, Ph.D., The Fjelstul World Cup Database.
+https://github.com/jfjelstul/worldcup
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Club tenures and coaching career facts from OpenFootballBase-Data, release data-1.26.0, Wikidata (CC0) and Wikipedia contributors (CC BY-SA 4.0).
+https://github.com/florentfougeres/OpenFootballBase-Data/releases/tag/data-1.26.0
+Coach profiles link to the underlying Wikipedia career page where available.
+Additional dated records for Turkey and Liverpool from TFF and Liverpool FC; individual URLs in /coaches.json.
+
+Modifications: selected senior men's World Cup appearances, standardized names, matched teams, joined to Elo Atlas archive fixtures, and grouped matches by coach. The adapted coach-data collection is shared under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Additional dated coaching spells were adapted from Wikidata head coach (P286) and team coached (P6087) statements with start and end qualifiers. Wikidata structured data is CC0. For year- and month-precision statements, only the interior interval is used.
+Club-colour facts are from OpenFootballBase / Wikidata. Additional home kit colours are adapted from the home kit fields of English Wikipedia club infoboxes, © Wikipedia contributors, CC BY-SA 4.0. Exact source revision for each kit in /club-colors.json: https://en.wikipedia.org/?oldid=REVISION . The displayed stripes are drawn by Elo Atlas.
+
+Team-specific head-coach spells: dates and names adapted from these English Wikipedia revisions, © Wikipedia contributors, CC BY-SA 4.0. Approximate months and years are restricted to their unambiguous interior.
+List of Aston Villa F.C. managers https://en.wikipedia.org/?oldid=1381817601
+List of Chelsea F.C. managers https://en.wikipedia.org/?oldid=1388368132
+List of Arsenal F.C. managers https://en.wikipedia.org/?oldid=1388547028
+List of FC Barcelona managers https://en.wikipedia.org/?oldid=1386455587
+List of Galatasaray S.K. managers https://en.wikipedia.org/?oldid=1376157334
+List of Inter Milan managers https://en.wikipedia.org/?oldid=1384887865
+List of Juventus FC managers https://en.wikipedia.org/?oldid=1343442860
+List of Leeds United F.C. managers https://en.wikipedia.org/?oldid=1358280782
+List of Leicester City F.C. managers https://en.wikipedia.org/?oldid=1385652475
+List of Liverpool F.C. managers https://en.wikipedia.org/?oldid=1388729249
+List of Manchester City F.C. managers https://en.wikipedia.org/?oldid=1386931263
+List of Manchester United F.C. managers https://en.wikipedia.org/?oldid=1387203565
+List of Newcastle United F.C. managers https://en.wikipedia.org/?oldid=1367893411
+List of Real Madrid CF managers https://en.wikipedia.org/?oldid=1384761415
+List of Southampton F.C. managers https://en.wikipedia.org/?oldid=1388373582
+Kosovo: covered match dates cross-checked against https://kickoffscore.com/teams/1111/kosovo/managers and https://www.koha.net/en/sport/franco-foda-trajneri-i-ri-i-kosoves
+
+2026 supplements: match-level World Cup coach assignments were adapted from Wikipedia contributors' 2026 FIFA World Cup squads (CC BY-SA 4.0). Club and national coach spells draw on dated league appointment tables, team lists and the primary or contemporary sources linked on each source row. The two CSV inputs are verified-coach-matches-2026.csv and verified-coach-spells-2026.csv. Elo Atlas matched club identities, reconciled documented interim spells and withheld ambiguous transfers. The adapted coach data is shared under CC BY-SA 4.0.
+https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads
+https://en.wikipedia.org/wiki/List_of_current_national_association_football_team_managers
+
+
+Additional 2026 match-day coaches: UEFA official Full Time Reports and Cornerflick match lineups (https://cornerflick.com/data, CC BY 4.0). Source URLs are retained with each match record in verified-coach-matches-2026.csv.
+
+Historical match-day coaches: official UEFA match line-ups. Match links are
+stored in verified-coach-matches-historical.csv. Club tenure dates were also
+adapted from the following CC BY-SA 4.0 Wikipedia revisions (© contributors).
+Only dated spells and the unambiguous interior of approximate date ranges
+are used for fixture attribution.
+Fenerbahçe https://tr.wikipedia.org/?oldid=38701001
+Beşiktaş https://tr.wikipedia.org/?oldid=38708468
+Trabzonspor https://tr.wikipedia.org/?oldid=38267420
+Everton https://en.wikipedia.org/?oldid=1384276318
+Tottenham Hotspur https://en.wikipedia.org/?oldid=1381036016
+Coventry City https://en.wikipedia.org/?oldid=1369181138
+Real Sociedad https://en.wikipedia.org/?oldid=1379524193
+Valencia https://en.wikipedia.org/?oldid=1388698335
+Nantes https://fr.wikipedia.org/?oldid=241745188

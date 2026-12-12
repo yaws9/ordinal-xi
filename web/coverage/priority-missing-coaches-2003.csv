@@ -1,0 +1,2768 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2003-12-28,clubs,england,Wolverhampton Wanderers,Leeds United,H,4db9e3c88c6cd252
+2003-12-28,clubs,england,Tottenham Hotspur,Charlton Athletic,H,25a0d26910338323
+2003-12-28,clubs,england,Portsmouth FC,Chelsea,A,0e414e2940b2e00f
+2003-12-28,clubs,england,Charlton Athletic,Tottenham Hotspur,A,f6e2879beeb66a51
+2003-12-28,clubs,england,Bolton Wanderers,Leicester City,H,cb1c90722e604be3
+2003-12-28,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+2003-12-28,clubs,england,Birmingham City,Everton,A,8844a67a774f7f08
+2003-12-26,clubs,england,Wolverhampton Wanderers,Arsenal FC,A,4db9e3c88c6cd252
+2003-12-26,clubs,england,Tottenham Hotspur,Portsmouth FC,A,25a0d26910338323
+2003-12-26,clubs,england,Portsmouth FC,Tottenham Hotspur,H,0e414e2940b2e00f
+2003-12-26,clubs,england,Charlton Athletic,Chelsea,H,f6e2879beeb66a51
+2003-12-26,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+2003-12-26,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+2003-12-26,clubs,england,Birmingham City,Manchester City,H,8844a67a774f7f08
+2003-12-21,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+2003-12-21,clubs,turkey,Mke Ankaraguecue,Akcaabat Sebatspor,H,507b1759dca82a20
+2003-12-21,clubs,turkey,Malatyaspor,Fenerbahçe,H,14ce8fc919d0ec21
+2003-12-21,clubs,turkey,Konyaspor,Istanbulspor,A,60810f5b599aa592
+2003-12-21,clubs,turkey,Istanbulspor,Konyaspor,H,f2e2226035fd4f9b
+2003-12-21,clubs,turkey,Gaziantepspor,Diyarbakirspor,A,8c2efdad726cc7f7
+2003-12-21,clubs,turkey,Diyarbakirspor,Gaziantepspor,H,3829e93988345711
+2003-12-21,clubs,turkey,Denizlispor,Adanaspor,H,c3fcaa907edfdea1
+2003-12-21,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+2003-12-21,clubs,turkey,Akcaabat Sebatspor,Mke Ankaraguecue,A,41a56f147d42e247
+2003-12-21,clubs,turkey,Adanaspor,Denizlispor,A,68aa0c41e6ebb1bf
+2003-12-21,clubs,spain,Villarreal,Real Betis,A,8aa52fc18a48caea
+2003-12-21,clubs,spain,Real Murcia,Malaga CF,H,2eda2d1fff0ab166
+2003-12-21,clubs,spain,Mallorca,Real Madrid,H,8c73dae68966f7e1
+2003-12-21,clubs,spain,Malaga CF,Real Murcia,A,910a80f25c09dd58
+2003-12-21,clubs,spain,Espanyol,Deportivo La Coruna,A,a5f4b83ebe727ff6
+2003-12-21,clubs,spain,Deportivo La Coruna,Espanyol,H,998b67da988e154f
+2003-12-21,clubs,spain,Celta de Vigo,FC Barcelona,A,12b31b4dfb4f7b0d
+2003-12-21,clubs,spain,Albacete,Athletic Club,H,c4e3d58523be237e
+2003-12-21,clubs,italy,Udinese,Milan,A,4e278bbd0184dafa
+2003-12-21,clubs,italy,Sampdoria,Modena FC,H,ec3f12672909af1d
+2003-12-21,clubs,italy,Modena FC,Sampdoria,A,ba1616bc286822d6
+2003-12-21,clubs,italy,Lecce,Juventus FC,H,a89b8409c1616393
+2003-12-21,clubs,italy,Inter,Lazio,A,acd92853e730ad67
+2003-12-21,clubs,italy,Brescia Calcio,Ac Perugia Calcio,A,98b8dd97b3243184
+2003-12-21,clubs,italy,Bologna,AC Siena,A,6f8799f9a814f326
+2003-12-21,clubs,italy,Ac Perugia Calcio,Brescia Calcio,H,5a259d9a9a4b5e38
+2003-12-21,clubs,italy,AC Siena,Bologna,H,d56df66c0b1cc750
+2003-12-21,clubs,england,Tottenham Hotspur,Manchester United,H,25a0d26910338323
+2003-12-21,clubs,england,Portsmouth FC,Southampton,A,0e414e2940b2e00f
+2003-12-20,clubs,turkey,Rizespor,Beşiktaş,A,53b531a39a4c94bc
+2003-12-20,clubs,turkey,Elazigspor,Galatasaray,H,c1addbed29447c4d
+2003-12-20,clubs,spain,Real Valladolid,Real Sociedad,A,483cca08a44a67f8
+2003-12-20,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+2003-12-20,clubs,spain,Atlético Madrid,Racing Santander,H,1ef82b6cf3def52f
+2003-12-20,clubs,italy,Reggina Calcio,Parma,A,48c3eac51ea31e73
+2003-12-20,clubs,italy,Empoli,Roma,H,a41dcbdf856bdb5a
+2003-12-20,clubs,france,Strasbourg,Montpellier,H,989ee598a807eef9
+2003-12-20,clubs,france,Olympique Marseille,Toulouse,H,45f969945a0ae252
+2003-12-20,clubs,france,Nantes,Auxerre,H,1c47a877841daf6a
+2003-12-20,clubs,france,Montpellier,Strasbourg,A,443d7ac653a37171
+2003-12-20,clubs,france,Lens,AC Ajaccio,A,b6cd71cad93bcccc
+2003-12-20,clubs,france,Le Mans FC,FC Sochaux,H,2dac03f1e7b1fb21
+2003-12-20,clubs,france,Girondins Bordeaux,FC Metz,H,a890d5fcea13fd8f
+2003-12-20,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+2003-12-20,clubs,france,EA Guingamp,Nice,A,0596b760ff526dda
+2003-12-20,clubs,france,Auxerre,Nantes,A,d7af7b19f7f8def1
+2003-12-20,clubs,france,AC Ajaccio,Lens,H,ec0766c771a3e41f
+2003-12-20,clubs,england,Charlton Athletic,Newcastle United,H,f6e2879beeb66a51
+2003-12-20,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+2003-12-20,clubs,england,Blackburn Rovers,Aston Villa,H,177b934add30b0cc
+2003-12-17,clubs,germany,Wolfsburg,FC Schalke 04,A,193e6f3a65c9e26d
+2003-12-17,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,H,2e26dc66c06de224
+2003-12-17,clubs,germany,Borussia M'gladbach,TSV 1860 Muenchen,A,ece04803587fb1db
+2003-12-17,clubs,germany,Bochum,Hannover 96,A,f586ffaae049a797
+2003-12-17,clubs,germany,Bayer Leverkusen,Stuttgart,A,570bcf3e433ddfaa
+2003-12-16,clubs,germany,Hansa Rostock,Werder Bremen,A,edef767088fcf0a1
+2003-12-16,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+2003-12-16,clubs,germany,1 FC Koeln,Hertha BSC Berlin,H,636145dd661f95ad
+2003-12-14,clubs,turkey,Samsunspor,Rizespor,A,ae9156800b369f56
+2003-12-14,clubs,turkey,Rizespor,Samsunspor,H,53b531a39a4c94bc
+2003-12-14,clubs,turkey,Mke Ankaraguecue,Adanaspor,A,507b1759dca82a20
+2003-12-14,clubs,turkey,Malatyaspor,Konyaspor,A,14ce8fc919d0ec21
+2003-12-14,clubs,turkey,Konyaspor,Malatyaspor,H,60810f5b599aa592
+2003-12-14,clubs,turkey,Diyarbakirspor,Bursaspor,A,3829e93988345711
+2003-12-14,clubs,turkey,Bursaspor,Diyarbakirspor,H,7b7562c06b8a1f4a
+2003-12-14,clubs,turkey,Adanaspor,Mke Ankaraguecue,H,68aa0c41e6ebb1bf
+2003-12-14,clubs,spain,Real Valladolid,Real Murcia,H,483cca08a44a67f8
+2003-12-14,clubs,spain,Real Murcia,Real Valladolid,A,2eda2d1fff0ab166
+2003-12-14,clubs,spain,Racing Santander,Osasuna,H,9f3dd6df9820a704
+2003-12-14,clubs,spain,Mallorca,Malaga CF,A,8c73dae68966f7e1
+2003-12-14,clubs,spain,Malaga CF,Mallorca,H,910a80f25c09dd58
+2003-12-14,clubs,spain,Deportivo La Coruna,Real Madrid,A,998b67da988e154f
+2003-12-14,clubs,spain,Albacete,Real Zaragoza,A,c4e3d58523be237e
+2003-12-14,clubs,italy,Reggina Calcio,Chievo Verona,H,48c3eac51ea31e73
+2003-12-14,clubs,italy,Modena FC,Roma,A,ba1616bc286822d6
+2003-12-14,clubs,italy,Inter,Bologna,A,acd92853e730ad67
+2003-12-14,clubs,italy,Empoli,Brescia Calcio,A,a41dcbdf856bdb5a
+2003-12-14,clubs,italy,Brescia Calcio,Empoli,H,98b8dd97b3243184
+2003-12-14,clubs,italy,Bologna,Inter,H,6f8799f9a814f326
+2003-12-14,clubs,germany,Wolfsburg,Hannover 96,H,193e6f3a65c9e26d
+2003-12-14,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+2003-12-14,clubs,france,Strasbourg,Monaco,A,989ee598a807eef9
+2003-12-14,clubs,england,Wolverhampton Wanderers,Aston Villa,A,4db9e3c88c6cd252
+2003-12-14,clubs,england,Blackburn Rovers,Arsenal FC,A,177b934add30b0cc
+2003-12-13,clubs,turkey,Istanbulspor,Genclerbirligi,A,f2e2226035fd4f9b
+2003-12-13,clubs,turkey,Gaziantepspor,Elazigspor,H,8c2efdad726cc7f7
+2003-12-13,clubs,turkey,Elazigspor,Gaziantepspor,A,c1addbed29447c4d
+2003-12-13,clubs,turkey,Denizlispor,Fenerbahçe,A,c3fcaa907edfdea1
+2003-12-13,clubs,turkey,Akcaabat Sebatspor,Beşiktaş,H,41a56f147d42e247
+2003-12-13,clubs,spain,Villarreal,Real Sociedad,H,8aa52fc18a48caea
+2003-12-13,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+2003-12-13,clubs,spain,Celta de Vigo,Atlético Madrid,H,12b31b4dfb4f7b0d
+2003-12-13,clubs,spain,Atlético Madrid,Celta de Vigo,A,1ef82b6cf3def52f
+2003-12-13,clubs,italy,Udinese,Lecce,H,4e278bbd0184dafa
+2003-12-13,clubs,italy,Sampdoria,Ac Perugia Calcio,A,ec3f12672909af1d
+2003-12-13,clubs,italy,Lecce,Udinese,A,a89b8409c1616393
+2003-12-13,clubs,italy,Ac Perugia Calcio,Sampdoria,H,5a259d9a9a4b5e38
+2003-12-13,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,A,2e26dc66c06de224
+2003-12-13,clubs,germany,Hansa Rostock,1 FC Koeln,H,edef767088fcf0a1
+2003-12-13,clubs,germany,Hamburger SV,Freiburg,H,0dad850772c36082
+2003-12-13,clubs,germany,Bochum,Eintracht Frankfurt,H,f586ffaae049a797
+2003-12-13,clubs,germany,Bayer Leverkusen,Werder Bremen,H,570bcf3e433ddfaa
+2003-12-13,clubs,germany,1 FC Koeln,Hansa Rostock,A,636145dd661f95ad
+2003-12-13,clubs,france,Nantes,EA Guingamp,A,1c47a877841daf6a
+2003-12-13,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+2003-12-13,clubs,france,Le Mans FC,Lille,A,2dac03f1e7b1fb21
+2003-12-13,clubs,france,Girondins Bordeaux,PSG,A,a890d5fcea13fd8f
+2003-12-13,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+2003-12-13,clubs,france,EA Guingamp,Nantes,H,0596b760ff526dda
+2003-12-13,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+2003-12-13,clubs,france,AC Ajaccio,FC Sochaux,A,ec0766c771a3e41f
+2003-12-13,clubs,england,Tottenham Hotspur,Newcastle United,A,25a0d26910338323
+2003-12-13,clubs,england,Portsmouth FC,Everton,H,0e414e2940b2e00f
+2003-12-13,clubs,england,Charlton Athletic,Middlesbrough FC,A,f6e2879beeb66a51
+2003-12-13,clubs,england,Bolton Wanderers,Chelsea,A,cb1c90722e604be3
+2003-12-13,clubs,england,Birmingham City,Leicester City,A,8844a67a774f7f08
+2003-12-10,clubs,UEFA CL,Lokomotiv Moskva,Arsenal FC,A,c7321805359be74e
+2003-12-10,clubs,UEFA CL,Inter,Dynamo Kyiv,A,acd92853e730ad67
+2003-12-10,clubs,UEFA CL,Deportivo La Coruna,PSV,A,998b67da988e154f
+2003-12-10,clubs,UEFA CL,Celtic,Olympique Lyon,A,5ff21c31a72bcce9
+2003-12-10,clubs,UEFA CL,Anderlecht,Bayern München,A,8e6ad73138ba2487
+2003-12-09,clubs,UEFA CL,Rangers,Panathinaikos,H,33cfe3facc380ec0
+2003-12-09,clubs,UEFA CL,Porto,Real Madrid,A,322ab9c19994c276
+2003-12-09,clubs,UEFA CL,Partizan,Olympique Marseille,H,f4f9bdfae92795bd
+2003-12-09,clubs,UEFA CL,Panathinaikos,Rangers,A,f590bb2f39f34480
+2003-12-09,clubs,UEFA CL,Olympique Marseille,Partizan,A,45f969945a0ae252
+2003-12-09,clubs,UEFA CL,Celta de Vigo,Milan,A,12b31b4dfb4f7b0d
+2003-12-07,clubs,turkey,Rizespor,Bursaspor,H,53b531a39a4c94bc
+2003-12-07,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+2003-12-07,clubs,turkey,Malatyaspor,Genclerbirligi,H,14ce8fc919d0ec21
+2003-12-07,clubs,turkey,Konyaspor,Denizlispor,A,60810f5b599aa592
+2003-12-07,clubs,turkey,Denizlispor,Konyaspor,H,c3fcaa907edfdea1
+2003-12-07,clubs,turkey,Bursaspor,Rizespor,A,7b7562c06b8a1f4a
+2003-12-07,clubs,spain,Villarreal,Real Murcia,A,8aa52fc18a48caea
+2003-12-07,clubs,spain,Real Valladolid,Mallorca,A,483cca08a44a67f8
+2003-12-07,clubs,spain,Real Murcia,Villarreal,H,2eda2d1fff0ab166
+2003-12-07,clubs,spain,Racing Santander,Albacete,A,9f3dd6df9820a704
+2003-12-07,clubs,spain,Mallorca,Real Valladolid,H,8c73dae68966f7e1
+2003-12-07,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+2003-12-07,clubs,spain,Atlético Madrid,Espanyol,H,1ef82b6cf3def52f
+2003-12-07,clubs,spain,Albacete,Racing Santander,H,c4e3d58523be237e
+2003-12-07,clubs,italy,Udinese,Reggina Calcio,H,4e278bbd0184dafa
+2003-12-07,clubs,italy,Sampdoria,AC Siena,H,ec3f12672909af1d
+2003-12-07,clubs,italy,Reggina Calcio,Udinese,A,48c3eac51ea31e73
+2003-12-07,clubs,italy,Modena FC,Brescia Calcio,H,ba1616bc286822d6
+2003-12-07,clubs,italy,Lecce,Parma,H,a89b8409c1616393
+2003-12-07,clubs,italy,Inter,Ac Perugia Calcio,H,acd92853e730ad67
+2003-12-07,clubs,italy,Brescia Calcio,Modena FC,A,98b8dd97b3243184
+2003-12-07,clubs,italy,Bologna,Ancona Calcio,H,6f8799f9a814f326
+2003-12-07,clubs,italy,Ac Perugia Calcio,Inter,A,5a259d9a9a4b5e38
+2003-12-07,clubs,italy,AC Siena,Sampdoria,A,d56df66c0b1cc750
+2003-12-07,clubs,germany,Borussia M'gladbach,FC Schalke 04,A,ece04803587fb1db
+2003-12-07,clubs,germany,Bayer Leverkusen,1 FC Koeln,A,570bcf3e433ddfaa
+2003-12-07,clubs,germany,1 FC Koeln,Bayer Leverkusen,H,636145dd661f95ad
+2003-12-07,clubs,france,Montpellier,Nice,A,443d7ac653a37171
+2003-12-07,clubs,france,Le Mans FC,EA Guingamp,H,2dac03f1e7b1fb21
+2003-12-07,clubs,france,EA Guingamp,Le Mans FC,A,0596b760ff526dda
+2003-12-07,clubs,england,Charlton Athletic,Southampton,A,f6e2879beeb66a51
+2003-12-06,clubs,turkey,Trabzonspor,Gaziantepspor,H,1c1547d5b6f6009d
+2003-12-06,clubs,turkey,Samsunspor,Akcaabat Sebatspor,H,ae9156800b369f56
+2003-12-06,clubs,turkey,Istanbulspor,Galatasaray,H,f2e2226035fd4f9b
+2003-12-06,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+2003-12-06,clubs,turkey,Elazigspor,Diyarbakirspor,A,c1addbed29447c4d
+2003-12-06,clubs,turkey,Diyarbakirspor,Elazigspor,H,3829e93988345711
+2003-12-06,clubs,turkey,Akcaabat Sebatspor,Samsunspor,A,41a56f147d42e247
+2003-12-06,clubs,spain,Malaga CF,Deportivo La Coruna,A,910a80f25c09dd58
+2003-12-06,clubs,spain,Deportivo La Coruna,Malaga CF,H,998b67da988e154f
+2003-12-06,clubs,spain,Celta de Vigo,Osasuna,A,12b31b4dfb4f7b0d
+2003-12-06,clubs,italy,Empoli,Milan,H,a41dcbdf856bdb5a
+2003-12-06,clubs,germany,Wolfsburg,1 FC Kaiserslautern,H,193e6f3a65c9e26d
+2003-12-06,clubs,germany,TSV 1860 Muenchen,Hansa Rostock,H,2e26dc66c06de224
+2003-12-06,clubs,germany,Hansa Rostock,TSV 1860 Muenchen,A,edef767088fcf0a1
+2003-12-06,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+2003-12-06,clubs,germany,Bochum,Freiburg,A,f586ffaae049a797
+2003-12-06,clubs,france,Strasbourg,SC Bastia,H,989ee598a807eef9
+2003-12-06,clubs,france,Nantes,Toulouse,H,1c47a877841daf6a
+2003-12-06,clubs,france,Lens,FC Sochaux,H,b6cd71cad93bcccc
+2003-12-06,clubs,france,Girondins Bordeaux,Lille,H,a890d5fcea13fd8f
+2003-12-06,clubs,france,Auxerre,AC Ajaccio,A,d7af7b19f7f8def1
+2003-12-06,clubs,france,AC Ajaccio,Auxerre,H,ec0766c771a3e41f
+2003-12-06,clubs,england,Wolverhampton Wanderers,Tottenham Hotspur,A,4db9e3c88c6cd252
+2003-12-06,clubs,england,Tottenham Hotspur,Wolverhampton Wanderers,H,25a0d26910338323
+2003-12-06,clubs,england,Portsmouth FC,Middlesbrough FC,A,0e414e2940b2e00f
+2003-12-06,clubs,england,Bolton Wanderers,Fulham,A,cb1c90722e604be3
+2003-12-06,clubs,england,Blackburn Rovers,Birmingham City,A,177b934add30b0cc
+2003-12-06,clubs,england,Birmingham City,Blackburn Rovers,H,8844a67a774f7f08
+2003-12-05,clubs,turkey,Adanaspor,Beşiktaş,A,68aa0c41e6ebb1bf
+2003-12-05,clubs,france,Olympique Marseille,Monaco,H,45f969945a0ae252
+2003-12-05,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+2003-12-04,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2003-12-03,clubs,spain,Villarreal,Mallorca,H,8aa52fc18a48caea
+2003-12-03,clubs,spain,Real Valladolid,Deportivo La Coruna,H,483cca08a44a67f8
+2003-12-03,clubs,spain,Real Murcia,Real Betis,A,2eda2d1fff0ab166
+2003-12-03,clubs,spain,Mallorca,Villarreal,A,8c73dae68966f7e1
+2003-12-03,clubs,spain,Malaga CF,FC Barcelona,H,910a80f25c09dd58
+2003-12-03,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+2003-12-03,clubs,spain,Deportivo La Coruna,Real Valladolid,A,998b67da988e154f
+2003-12-03,clubs,spain,Celta de Vigo,Albacete,H,12b31b4dfb4f7b0d
+2003-12-03,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+2003-12-03,clubs,spain,Albacete,Celta de Vigo,A,c4e3d58523be237e
+2003-12-03,clubs,france,Strasbourg,PSG,A,989ee598a807eef9
+2003-12-03,clubs,france,Nantes,Lille,A,1c47a877841daf6a
+2003-12-03,clubs,france,Lens,Toulouse,A,b6cd71cad93bcccc
+2003-12-03,clubs,france,Le Mans FC,Auxerre,A,2dac03f1e7b1fb21
+2003-12-03,clubs,france,EA Guingamp,AC Ajaccio,H,0596b760ff526dda
+2003-12-03,clubs,france,Auxerre,Le Mans FC,H,d7af7b19f7f8def1
+2003-12-03,clubs,france,AC Ajaccio,EA Guingamp,A,ec0766c771a3e41f
+2003-11-30,clubs,turkey,Samsunspor,Adanaspor,A,ae9156800b369f56
+2003-11-30,clubs,turkey,Istanbulspor,Gaziantepspor,A,f2e2226035fd4f9b
+2003-11-30,clubs,turkey,Gaziantepspor,Istanbulspor,H,8c2efdad726cc7f7
+2003-11-30,clubs,turkey,Denizlispor,Genclerbirligi,A,c3fcaa907edfdea1
+2003-11-30,clubs,turkey,Adanaspor,Samsunspor,H,68aa0c41e6ebb1bf
+2003-11-30,clubs,spain,Villarreal,Deportivo La Coruna,A,8aa52fc18a48caea
+2003-11-30,clubs,spain,Real Valladolid,FC Barcelona,A,483cca08a44a67f8
+2003-11-30,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+2003-11-30,clubs,spain,Mallorca,Real Betis,H,8c73dae68966f7e1
+2003-11-30,clubs,spain,Espanyol,Albacete,A,a5f4b83ebe727ff6
+2003-11-30,clubs,spain,Deportivo La Coruna,Villarreal,H,998b67da988e154f
+2003-11-30,clubs,spain,Celta de Vigo,Sevilla,A,12b31b4dfb4f7b0d
+2003-11-30,clubs,spain,Albacete,Espanyol,H,c4e3d58523be237e
+2003-11-30,clubs,italy,Udinese,Brescia Calcio,A,4e278bbd0184dafa
+2003-11-30,clubs,italy,Sampdoria,Ancona Calcio,H,ec3f12672909af1d
+2003-11-30,clubs,italy,Reggina Calcio,Bologna,H,48c3eac51ea31e73
+2003-11-30,clubs,italy,Modena FC,Milan,A,ba1616bc286822d6
+2003-11-30,clubs,italy,Lecce,Roma,A,a89b8409c1616393
+2003-11-30,clubs,italy,Empoli,Ac Perugia Calcio,A,a41dcbdf856bdb5a
+2003-11-30,clubs,italy,Brescia Calcio,Udinese,H,98b8dd97b3243184
+2003-11-30,clubs,italy,Bologna,Reggina Calcio,A,6f8799f9a814f326
+2003-11-30,clubs,italy,Ac Perugia Calcio,Empoli,H,5a259d9a9a4b5e38
+2003-11-30,clubs,germany,Hansa Rostock,Borussia Dortmund,H,edef767088fcf0a1
+2003-11-30,clubs,france,Olympique Marseille,PSG,H,45f969945a0ae252
+2003-11-30,clubs,france,Lens,EA Guingamp,H,b6cd71cad93bcccc
+2003-11-30,clubs,france,Girondins Bordeaux,SC Bastia,H,a890d5fcea13fd8f
+2003-11-30,clubs,france,EA Guingamp,Lens,A,0596b760ff526dda
+2003-11-30,clubs,france,Auxerre,FC Sochaux,A,d7af7b19f7f8def1
+2003-11-30,clubs,england,Birmingham City,Liverpool,A,8844a67a774f7f08
+2003-11-29,clubs,turkey,Trabzonspor,Diyarbakirspor,A,1c1547d5b6f6009d
+2003-11-29,clubs,turkey,Rizespor,Akcaabat Sebatspor,A,53b531a39a4c94bc
+2003-11-29,clubs,turkey,Mke Ankaraguecue,Konyaspor,A,507b1759dca82a20
+2003-11-29,clubs,turkey,Konyaspor,Mke Ankaraguecue,H,60810f5b599aa592
+2003-11-29,clubs,turkey,Elazigspor,Bursaspor,H,c1addbed29447c4d
+2003-11-29,clubs,turkey,Diyarbakirspor,Trabzonspor,H,3829e93988345711
+2003-11-29,clubs,turkey,Bursaspor,Elazigspor,A,7b7562c06b8a1f4a
+2003-11-29,clubs,turkey,Akcaabat Sebatspor,Rizespor,H,41a56f147d42e247
+2003-11-29,clubs,spain,Real Murcia,Real Sociedad,H,2eda2d1fff0ab166
+2003-11-29,clubs,spain,Malaga CF,Atlético Madrid,A,910a80f25c09dd58
+2003-11-29,clubs,spain,Atlético Madrid,Malaga CF,H,1ef82b6cf3def52f
+2003-11-29,clubs,italy,Inter,Juventus FC,A,acd92853e730ad67
+2003-11-29,clubs,italy,AC Siena,Lazio,H,d56df66c0b1cc750
+2003-11-29,clubs,germany,Wolfsburg,Eintracht Frankfurt,A,193e6f3a65c9e26d
+2003-11-29,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,A,2e26dc66c06de224
+2003-11-29,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2003-11-29,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,H,ece04803587fb1db
+2003-11-29,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+2003-11-29,clubs,germany,Bayer Leverkusen,TSV 1860 Muenchen,H,570bcf3e433ddfaa
+2003-11-29,clubs,germany,1 FC Koeln,Bayern München,A,636145dd661f95ad
+2003-11-29,clubs,france,Strasbourg,Lille,H,989ee598a807eef9
+2003-11-29,clubs,france,Nantes,Monaco,H,1c47a877841daf6a
+2003-11-29,clubs,france,Montpellier,Le Mans FC,A,443d7ac653a37171
+2003-11-29,clubs,france,Le Mans FC,Montpellier,H,2dac03f1e7b1fb21
+2003-11-29,clubs,france,FC Metz,Nice,A,31dceea6663d8e3c
+2003-11-29,clubs,france,AC Ajaccio,Toulouse,H,ec0766c771a3e41f
+2003-11-29,clubs,england,Wolverhampton Wanderers,Newcastle United,H,4db9e3c88c6cd252
+2003-11-29,clubs,england,Tottenham Hotspur,Blackburn Rovers,A,25a0d26910338323
+2003-11-29,clubs,england,Portsmouth FC,Leicester City,H,0e414e2940b2e00f
+2003-11-29,clubs,england,Charlton Athletic,Leeds United,H,f6e2879beeb66a51
+2003-11-29,clubs,england,Bolton Wanderers,Everton,H,cb1c90722e604be3
+2003-11-29,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+2003-11-28,clubs,turkey,Malatyaspor,Galatasaray,A,14ce8fc919d0ec21
+2003-11-27,clubs,UEFA EL,Villarreal,Torpedo Moskva,A,8aa52fc18a48caea
+2003-11-27,clubs,UEFA EL,Torpedo Moskva,Villarreal,H,b92ad83d8fd3d092
+2003-11-27,clubs,UEFA EL,Teplice,Feyenoord,H,1eb8f618d53c89b8
+2003-11-27,clubs,UEFA EL,Sporting CP,Genclerbirligi,H,8dee6fc1aa3a07ce
+2003-11-27,clubs,UEFA EL,Spartak Moskva,Dinamo Bucureşti,A,302b836939dee09c
+2003-11-27,clubs,UEFA EL,Salzburg,Parma,A,27108673e530744a
+2003-11-27,clubs,UEFA EL,Rosenborg,Crvena zvezda,A,839e04def0cc0ebb
+2003-11-27,clubs,UEFA EL,Panionios Gss,FC Barcelona,A,2a430a35de6b2e3f
+2003-11-27,clubs,UEFA EL,Molde,Benfica,H,f741f37b8d106e08
+2003-11-27,clubs,UEFA EL,Mallorca,København,H,8c73dae68966f7e1
+2003-11-27,clubs,UEFA EL,Maccabi Haifa,Valencia,H,fc8b22f5254b2ab2
+2003-11-27,clubs,UEFA EL,Levski Sofia,Slavia Praha,H,9d30034c2a0948c6
+2003-11-27,clubs,UEFA EL,Lens,Gaziantepspor,H,b6cd71cad93bcccc
+2003-11-27,clubs,UEFA EL,København,Mallorca,A,13555809ab935b53
+2003-11-27,clubs,UEFA EL,Hearts,Girondins Bordeaux,H,c86386cee80a8ac1
+2003-11-27,clubs,UEFA EL,Groclin Dyskobolia,Manchester City,H,2681206fb867d2eb
+2003-11-27,clubs,UEFA EL,Girondins Bordeaux,Hearts,A,a890d5fcea13fd8f
+2003-11-27,clubs,UEFA EL,Gaziantepspor,Lens,A,8c2efdad726cc7f7
+2003-11-27,clubs,UEFA EL,Dnipro Dnipropetrovsk,Dinamo Zagreb,H,06be2b20961c2c07
+2003-11-27,clubs,UEFA EL,Dinamo Zagreb,Dnipro Dnipropetrovsk,A,4a4fac4b80fd2147
+2003-11-27,clubs,UEFA EL,Dinamo Bucureşti,Spartak Moskva,H,3d047f8a1c462581
+2003-11-27,clubs,UEFA EL,Crvena zvezda,Rosenborg,H,60f41d4a1552df51
+2003-11-27,clubs,UEFA EL,Auxerre,Utrecht,H,d7af7b19f7f8def1
+2003-11-27,clubs,UEFA EL,Aris,Ac Perugia Calcio,H,4c6589d723287c72
+2003-11-27,clubs,UEFA EL,Ac Perugia Calcio,Aris,A,5a259d9a9a4b5e38
+2003-11-26,clubs,UEFA CL,Rangers,Stuttgart,A,33cfe3facc380ec0
+2003-11-26,clubs,UEFA CL,Porto,Partizan,H,322ab9c19994c276
+2003-11-26,clubs,UEFA CL,Partizan,Porto,A,f4f9bdfae92795bd
+2003-11-26,clubs,UEFA CL,Panathinaikos,Manchester United,H,f590bb2f39f34480
+2003-11-26,clubs,UEFA CL,Olympique Marseille,Real Madrid,H,45f969945a0ae252
+2003-11-26,clubs,UEFA CL,Celta de Vigo,Club Brugge,H,12b31b4dfb4f7b0d
+2003-11-25,clubs,UEFA CL,Lokomotiv Moskva,Dynamo Kyiv,H,c7321805359be74e
+2003-11-25,clubs,UEFA CL,Inter,Arsenal FC,H,acd92853e730ad67
+2003-11-25,clubs,UEFA CL,Deportivo La Coruna,AEK Athens,H,998b67da988e154f
+2003-11-25,clubs,UEFA CL,Celtic,Bayern München,H,5ff21c31a72bcce9
+2003-11-25,clubs,UEFA CL,Anderlecht,Olympique Lyon,H,8e6ad73138ba2487
+2003-11-24,clubs,england,Portsmouth FC,Fulham,A,0e414e2940b2e00f
+2003-11-23,clubs,turkey,Trabzonspor,Elazigspor,H,1c1547d5b6f6009d
+2003-11-23,clubs,turkey,Samsunspor,Fenerbahçe,H,ae9156800b369f56
+2003-11-23,clubs,turkey,Rizespor,Adanaspor,H,53b531a39a4c94bc
+2003-11-23,clubs,turkey,Istanbulspor,Diyarbakirspor,H,f2e2226035fd4f9b
+2003-11-23,clubs,turkey,Elazigspor,Trabzonspor,A,c1addbed29447c4d
+2003-11-23,clubs,turkey,Diyarbakirspor,Istanbulspor,A,3829e93988345711
+2003-11-23,clubs,turkey,Bursaspor,Akcaabat Sebatspor,H,7b7562c06b8a1f4a
+2003-11-23,clubs,turkey,Akcaabat Sebatspor,Bursaspor,A,41a56f147d42e247
+2003-11-23,clubs,turkey,Adanaspor,Rizespor,A,68aa0c41e6ebb1bf
+2003-11-23,clubs,spain,Real Valladolid,Atlético Madrid,H,483cca08a44a67f8
+2003-11-23,clubs,spain,Real Murcia,Valencia,H,2eda2d1fff0ab166
+2003-11-23,clubs,spain,Racing Santander,Real Zaragoza,H,9f3dd6df9820a704
+2003-11-23,clubs,spain,Malaga CF,Osasuna,H,910a80f25c09dd58
+2003-11-23,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+2003-11-23,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+2003-11-23,clubs,spain,Atlético Madrid,Real Valladolid,A,1ef82b6cf3def52f
+2003-11-23,clubs,spain,Albacete,Real Madrid,A,c4e3d58523be237e
+2003-11-23,clubs,italy,Udinese,AC Siena,H,4e278bbd0184dafa
+2003-11-23,clubs,italy,Sampdoria,Lecce,A,ec3f12672909af1d
+2003-11-23,clubs,italy,Lecce,Sampdoria,H,a89b8409c1616393
+2003-11-23,clubs,italy,Empoli,Parma,H,a41dcbdf856bdb5a
+2003-11-23,clubs,italy,Brescia Calcio,Ancona Calcio,A,98b8dd97b3243184
+2003-11-23,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+2003-11-23,clubs,italy,Ac Perugia Calcio,Lazio,A,5a259d9a9a4b5e38
+2003-11-23,clubs,italy,AC Siena,Udinese,A,d56df66c0b1cc750
+2003-11-23,clubs,england,Tottenham Hotspur,Aston Villa,H,25a0d26910338323
+2003-11-22,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+2003-11-22,clubs,turkey,Malatyaspor,Gaziantepspor,H,14ce8fc919d0ec21
+2003-11-22,clubs,turkey,Konyaspor,Beşiktaş,A,60810f5b599aa592
+2003-11-22,clubs,turkey,Gaziantepspor,Malatyaspor,A,8c2efdad726cc7f7
+2003-11-22,clubs,turkey,Denizlispor,Galatasaray,H,c3fcaa907edfdea1
+2003-11-22,clubs,spain,Villarreal,FC Barcelona,H,8aa52fc18a48caea
+2003-11-22,clubs,spain,Mallorca,Real Sociedad,A,8c73dae68966f7e1
+2003-11-22,clubs,spain,Deportivo La Coruna,Real Betis,A,998b67da988e154f
+2003-11-22,clubs,italy,Reggina Calcio,Inter,A,48c3eac51ea31e73
+2003-11-22,clubs,italy,Modena FC,Juventus FC,H,ba1616bc286822d6
+2003-11-22,clubs,italy,Inter,Reggina Calcio,H,acd92853e730ad67
+2003-11-22,clubs,germany,Wolfsburg,Borussia M'gladbach,H,193e6f3a65c9e26d
+2003-11-22,clubs,germany,TSV 1860 Muenchen,Bayern München,H,2e26dc66c06de224
+2003-11-22,clubs,germany,Hansa Rostock,FC Schalke 04,A,edef767088fcf0a1
+2003-11-22,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+2003-11-22,clubs,germany,Borussia M'gladbach,Wolfsburg,A,ece04803587fb1db
+2003-11-22,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+2003-11-22,clubs,germany,Bayer Leverkusen,Borussia Dortmund,A,570bcf3e433ddfaa
+2003-11-22,clubs,germany,1 FC Koeln,Hamburger SV,H,636145dd661f95ad
+2003-11-22,clubs,france,Olympique Marseille,Lille,A,45f969945a0ae252
+2003-11-22,clubs,france,Nantes,SC Bastia,A,1c47a877841daf6a
+2003-11-22,clubs,france,Montpellier,AC Ajaccio,H,443d7ac653a37171
+2003-11-22,clubs,france,Lens,Monaco,A,b6cd71cad93bcccc
+2003-11-22,clubs,france,Le Mans FC,Toulouse,A,2dac03f1e7b1fb21
+2003-11-22,clubs,france,Girondins Bordeaux,Rennes,H,a890d5fcea13fd8f
+2003-11-22,clubs,france,FC Metz,Auxerre,H,31dceea6663d8e3c
+2003-11-22,clubs,france,EA Guingamp,FC Sochaux,H,0596b760ff526dda
+2003-11-22,clubs,france,Auxerre,FC Metz,A,d7af7b19f7f8def1
+2003-11-22,clubs,france,AC Ajaccio,Montpellier,A,ec0766c771a3e41f
+2003-11-22,clubs,england,Wolverhampton Wanderers,Everton,A,4db9e3c88c6cd252
+2003-11-22,clubs,england,Charlton Athletic,Leicester City,A,f6e2879beeb66a51
+2003-11-22,clubs,england,Bolton Wanderers,Leeds United,A,cb1c90722e604be3
+2003-11-22,clubs,england,Blackburn Rovers,Manchester United,A,177b934add30b0cc
+2003-11-22,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08
+2003-11-21,clubs,france,Strasbourg,Olympique Lyon,A,989ee598a807eef9
+2003-11-10,clubs,england,Blackburn Rovers,Everton,H,177b934add30b0cc
+2003-11-09,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+2003-11-09,clubs,turkey,Malatyaspor,Diyarbakirspor,A,14ce8fc919d0ec21
+2003-11-09,clubs,turkey,Istanbulspor,Elazigspor,A,f2e2226035fd4f9b
+2003-11-09,clubs,turkey,Gaziantepspor,Denizlispor,H,8c2efdad726cc7f7
+2003-11-09,clubs,turkey,Elazigspor,Istanbulspor,H,c1addbed29447c4d
+2003-11-09,clubs,turkey,Diyarbakirspor,Malatyaspor,H,3829e93988345711
+2003-11-09,clubs,turkey,Denizlispor,Gaziantepspor,A,c3fcaa907edfdea1
+2003-11-09,clubs,spain,Villarreal,Atlético Madrid,A,8aa52fc18a48caea
+2003-11-09,clubs,spain,Real Valladolid,Osasuna,A,483cca08a44a67f8
+2003-11-09,clubs,spain,Real Murcia,Mallorca,A,2eda2d1fff0ab166
+2003-11-09,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+2003-11-09,clubs,spain,Mallorca,Real Murcia,H,8c73dae68966f7e1
+2003-11-09,clubs,spain,Malaga CF,Albacete,A,910a80f25c09dd58
+2003-11-09,clubs,spain,Atlético Madrid,Villarreal,H,1ef82b6cf3def52f
+2003-11-09,clubs,spain,Albacete,Malaga CF,H,c4e3d58523be237e
+2003-11-09,clubs,italy,Udinese,Juventus FC,A,4e278bbd0184dafa
+2003-11-09,clubs,italy,Reggina Calcio,Modena FC,H,48c3eac51ea31e73
+2003-11-09,clubs,italy,Modena FC,Reggina Calcio,A,ba1616bc286822d6
+2003-11-09,clubs,italy,Lecce,Ac Perugia Calcio,A,a89b8409c1616393
+2003-11-09,clubs,italy,Inter,Ancona Calcio,H,acd92853e730ad67
+2003-11-09,clubs,italy,Ac Perugia Calcio,Lecce,H,5a259d9a9a4b5e38
+2003-11-09,clubs,italy,AC Siena,Chievo Verona,H,d56df66c0b1cc750
+2003-11-09,clubs,germany,Bayer Leverkusen,FC Schalke 04,H,570bcf3e433ddfaa
+2003-11-09,clubs,france,Strasbourg,Girondins Bordeaux,H,989ee598a807eef9
+2003-11-09,clubs,france,Olympique Marseille,Olympique Lyon,H,45f969945a0ae252
+2003-11-09,clubs,france,Montpellier,Lens,A,443d7ac653a37171
+2003-11-09,clubs,france,Lens,Montpellier,H,b6cd71cad93bcccc
+2003-11-09,clubs,france,Girondins Bordeaux,Strasbourg,A,a890d5fcea13fd8f
+2003-11-09,clubs,france,EA Guingamp,Auxerre,A,0596b760ff526dda
+2003-11-09,clubs,france,Auxerre,EA Guingamp,H,d7af7b19f7f8def1
+2003-11-09,clubs,france,AC Ajaccio,Monaco,H,ec0766c771a3e41f
+2003-11-08,clubs,turkey,Samsunspor,Konyaspor,A,ae9156800b369f56
+2003-11-08,clubs,turkey,Konyaspor,Samsunspor,H,60810f5b599aa592
+2003-11-08,clubs,turkey,Akcaabat Sebatspor,Adanaspor,A,41a56f147d42e247
+2003-11-08,clubs,turkey,Adanaspor,Akcaabat Sebatspor,H,68aa0c41e6ebb1bf
+2003-11-08,clubs,spain,Espanyol,Athletic Club,A,a5f4b83ebe727ff6
+2003-11-08,clubs,spain,Deportivo La Coruna,Real Sociedad,H,998b67da988e154f
+2003-11-08,clubs,spain,Celta de Vigo,Real Zaragoza,A,12b31b4dfb4f7b0d
+2003-11-08,clubs,italy,Sampdoria,Empoli,H,ec3f12672909af1d
+2003-11-08,clubs,italy,Empoli,Sampdoria,A,a41dcbdf856bdb5a
+2003-11-08,clubs,italy,Brescia Calcio,Bologna,H,98b8dd97b3243184
+2003-11-08,clubs,italy,Bologna,Brescia Calcio,A,6f8799f9a814f326
+2003-11-08,clubs,germany,Wolfsburg,Freiburg,A,193e6f3a65c9e26d
+2003-11-08,clubs,germany,TSV 1860 Muenchen,Hamburger SV,A,2e26dc66c06de224
+2003-11-08,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,H,edef767088fcf0a1
+2003-11-08,clubs,germany,Hamburger SV,TSV 1860 Muenchen,H,0dad850772c36082
+2003-11-08,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,A,ece04803587fb1db
+2003-11-08,clubs,germany,Bochum,1 FC Koeln,H,f586ffaae049a797
+2003-11-08,clubs,germany,1 FC Koeln,Bochum,A,636145dd661f95ad
+2003-11-08,clubs,france,Nantes,PSG,H,1c47a877841daf6a
+2003-11-08,clubs,france,Le Mans FC,FC Metz,H,2dac03f1e7b1fb21
+2003-11-08,clubs,france,FC Metz,Le Mans FC,A,31dceea6663d8e3c
+2003-11-08,clubs,england,Wolverhampton Wanderers,Birmingham City,H,4db9e3c88c6cd252
+2003-11-08,clubs,england,Tottenham Hotspur,Arsenal FC,A,25a0d26910338323
+2003-11-08,clubs,england,Portsmouth FC,Leeds United,H,0e414e2940b2e00f
+2003-11-08,clubs,england,Charlton Athletic,Fulham,H,f6e2879beeb66a51
+2003-11-08,clubs,england,Bolton Wanderers,Southampton,H,cb1c90722e604be3
+2003-11-08,clubs,england,Birmingham City,Wolverhampton Wanderers,A,8844a67a774f7f08
+2003-11-07,clubs,turkey,Trabzonspor,Bursaspor,H,1c1547d5b6f6009d
+2003-11-06,clubs,UEFA EL,Wisla Krakow,Vålerenga,A,442617a8e5b2e92f
+2003-11-06,clubs,UEFA EL,Vålerenga,Wisla Krakow,H,8fad1c65772c2b7f
+2003-11-06,clubs,UEFA EL,Villarreal,Torpedo Moskva,H,8aa52fc18a48caea
+2003-11-06,clubs,UEFA EL,Torpedo Moskva,Villarreal,A,b92ad83d8fd3d092
+2003-11-06,clubs,UEFA EL,Teplice,Feyenoord,A,1eb8f618d53c89b8
+2003-11-06,clubs,UEFA EL,Sporting CP,Genclerbirligi,A,8dee6fc1aa3a07ce
+2003-11-06,clubs,UEFA EL,Spartak Moskva,Dinamo Bucureşti,H,302b836939dee09c
+2003-11-06,clubs,UEFA EL,Salzburg,Parma,H,27108673e530744a
+2003-11-06,clubs,UEFA EL,Rosenborg,Crvena zvezda,H,839e04def0cc0ebb
+2003-11-06,clubs,UEFA EL,Panionios Gss,FC Barcelona,H,2a430a35de6b2e3f
+2003-11-06,clubs,UEFA EL,Molde,Benfica,A,f741f37b8d106e08
+2003-11-06,clubs,UEFA EL,Mallorca,København,A,8c73dae68966f7e1
+2003-11-06,clubs,UEFA EL,Maccabi Haifa,Valencia,A,fc8b22f5254b2ab2
+2003-11-06,clubs,UEFA EL,Levski Sofia,Slavia Praha,A,9d30034c2a0948c6
+2003-11-06,clubs,UEFA EL,Lens,Gaziantepspor,A,b6cd71cad93bcccc
+2003-11-06,clubs,UEFA EL,København,Mallorca,H,13555809ab935b53
+2003-11-06,clubs,UEFA EL,Hearts,Girondins Bordeaux,A,c86386cee80a8ac1
+2003-11-06,clubs,UEFA EL,Groclin Dyskobolia,Manchester City,A,2681206fb867d2eb
+2003-11-06,clubs,UEFA EL,Girondins Bordeaux,Hearts,H,a890d5fcea13fd8f
+2003-11-06,clubs,UEFA EL,Gaziantepspor,Lens,H,8c2efdad726cc7f7
+2003-11-06,clubs,UEFA EL,Dnipro Dnipropetrovsk,Dinamo Zagreb,A,06be2b20961c2c07
+2003-11-06,clubs,UEFA EL,Dinamo Zagreb,Dnipro Dnipropetrovsk,H,4a4fac4b80fd2147
+2003-11-06,clubs,UEFA EL,Dinamo Bucureşti,Spartak Moskva,A,3d047f8a1c462581
+2003-11-06,clubs,UEFA EL,Crvena zvezda,Rosenborg,A,60f41d4a1552df51
+2003-11-06,clubs,UEFA EL,Auxerre,Utrecht,A,d7af7b19f7f8def1
+2003-11-06,clubs,UEFA EL,Aris,Ac Perugia Calcio,A,4c6589d723287c72
+2003-11-06,clubs,UEFA EL,Ac Perugia Calcio,Aris,H,5a259d9a9a4b5e38
+2003-11-05,clubs,UEFA CL,Lokomotiv Moskva,Inter,A,c7321805359be74e
+2003-11-05,clubs,UEFA CL,Inter,Lokomotiv Moskva,H,acd92853e730ad67
+2003-11-05,clubs,UEFA CL,Deportivo La Coruna,Monaco,A,998b67da988e154f
+2003-11-05,clubs,UEFA CL,Celtic,Anderlecht,H,5ff21c31a72bcce9
+2003-11-05,clubs,UEFA CL,Anderlecht,Celtic,A,8e6ad73138ba2487
+2003-11-04,clubs,UEFA CL,Rangers,Manchester United,A,33cfe3facc380ec0
+2003-11-04,clubs,UEFA CL,Porto,Olympique Marseille,H,322ab9c19994c276
+2003-11-04,clubs,UEFA CL,Partizan,Real Madrid,H,f4f9bdfae92795bd
+2003-11-04,clubs,UEFA CL,Panathinaikos,Stuttgart,H,f590bb2f39f34480
+2003-11-04,clubs,UEFA CL,Olympique Marseille,Porto,A,45f969945a0ae252
+2003-11-04,clubs,UEFA CL,Celta de Vigo,Ajax,H,12b31b4dfb4f7b0d
+2003-11-03,clubs,england,Charlton Athletic,Birmingham City,A,f6e2879beeb66a51
+2003-11-03,clubs,england,Birmingham City,Charlton Athletic,H,8844a67a774f7f08
+2003-11-02,clubs,turkey,Rizespor,Konyaspor,H,53b531a39a4c94bc
+2003-11-02,clubs,turkey,Malatyaspor,Elazigspor,H,14ce8fc919d0ec21
+2003-11-02,clubs,turkey,Konyaspor,Rizespor,A,60810f5b599aa592
+2003-11-02,clubs,turkey,Elazigspor,Malatyaspor,A,c1addbed29447c4d
+2003-11-02,clubs,turkey,Akcaabat Sebatspor,Fenerbahçe,H,41a56f147d42e247
+2003-11-02,clubs,turkey,Adanaspor,Bursaspor,A,68aa0c41e6ebb1bf
+2003-11-02,clubs,spain,Villarreal,Osasuna,H,8aa52fc18a48caea
+2003-11-02,clubs,spain,Real Valladolid,Albacete,H,483cca08a44a67f8
+2003-11-02,clubs,spain,Mallorca,Valencia,H,8c73dae68966f7e1
+2003-11-02,clubs,spain,Malaga CF,Sevilla,H,910a80f25c09dd58
+2003-11-02,clubs,spain,Espanyol,Real Zaragoza,H,a5f4b83ebe727ff6
+2003-11-02,clubs,spain,Atlético Madrid,Real Betis,A,1ef82b6cf3def52f
+2003-11-02,clubs,spain,Albacete,Real Valladolid,A,c4e3d58523be237e
+2003-11-02,clubs,italy,Sampdoria,Bologna,A,ec3f12672909af1d
+2003-11-02,clubs,italy,Reggina Calcio,Roma,A,48c3eac51ea31e73
+2003-11-02,clubs,italy,Modena FC,Ac Perugia Calcio,H,ba1616bc286822d6
+2003-11-02,clubs,italy,Lecce,Empoli,H,a89b8409c1616393
+2003-11-02,clubs,italy,Inter,Chievo Verona,A,acd92853e730ad67
+2003-11-02,clubs,italy,Empoli,Lecce,A,a41dcbdf856bdb5a
+2003-11-02,clubs,italy,Brescia Calcio,Parma,H,98b8dd97b3243184
+2003-11-02,clubs,italy,Bologna,Sampdoria,H,6f8799f9a814f326
+2003-11-02,clubs,italy,Ac Perugia Calcio,Modena FC,A,5a259d9a9a4b5e38
+2003-11-02,clubs,italy,AC Siena,Ancona Calcio,A,d56df66c0b1cc750
+2003-11-02,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+2003-11-02,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,A,570bcf3e433ddfaa
+2003-11-02,clubs,france,Lens,PSG,A,b6cd71cad93bcccc
+2003-11-02,clubs,england,Blackburn Rovers,Leicester City,A,177b934add30b0cc
+2003-11-01,clubs,turkey,Trabzonspor,Istanbulspor,A,1c1547d5b6f6009d
+2003-11-01,clubs,turkey,Samsunspor,Genclerbirligi,H,ae9156800b369f56
+2003-11-01,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,H,507b1759dca82a20
+2003-11-01,clubs,turkey,Istanbulspor,Trabzonspor,H,f2e2226035fd4f9b
+2003-11-01,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,A,8c2efdad726cc7f7
+2003-11-01,clubs,turkey,Diyarbakirspor,Denizlispor,A,3829e93988345711
+2003-11-01,clubs,turkey,Denizlispor,Diyarbakirspor,H,c3fcaa907edfdea1
+2003-11-01,clubs,spain,Real Murcia,Deportivo La Coruna,H,2eda2d1fff0ab166
+2003-11-01,clubs,spain,Racing Santander,Celta de Vigo,A,9f3dd6df9820a704
+2003-11-01,clubs,spain,Deportivo La Coruna,Real Murcia,A,998b67da988e154f
+2003-11-01,clubs,spain,Celta de Vigo,Racing Santander,H,12b31b4dfb4f7b0d
+2003-11-01,clubs,italy,Udinese,Lazio,H,4e278bbd0184dafa
+2003-11-01,clubs,germany,Wolfsburg,Hertha BSC Berlin,H,193e6f3a65c9e26d
+2003-11-01,clubs,germany,TSV 1860 Muenchen,Bochum,H,2e26dc66c06de224
+2003-11-01,clubs,germany,Hansa Rostock,Borussia M'gladbach,A,edef767088fcf0a1
+2003-11-01,clubs,germany,Borussia M'gladbach,Hansa Rostock,H,ece04803587fb1db
+2003-11-01,clubs,germany,Bochum,TSV 1860 Muenchen,A,f586ffaae049a797
+2003-11-01,clubs,germany,1 FC Koeln,Hannover 96,H,636145dd661f95ad
+2003-11-01,clubs,france,Strasbourg,Rennes,A,989ee598a807eef9
+2003-11-01,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+2003-11-01,clubs,france,Nantes,Montpellier,A,1c47a877841daf6a
+2003-11-01,clubs,france,Montpellier,Nantes,H,443d7ac653a37171
+2003-11-01,clubs,france,Le Mans FC,Monaco,A,2dac03f1e7b1fb21
+2003-11-01,clubs,france,Girondins Bordeaux,Olympique Marseille,H,a890d5fcea13fd8f
+2003-11-01,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+2003-11-01,clubs,france,EA Guingamp,Lille,A,0596b760ff526dda
+2003-11-01,clubs,france,Auxerre,Toulouse,A,d7af7b19f7f8def1
+2003-11-01,clubs,france,AC Ajaccio,SC Bastia,A,ec0766c771a3e41f
+2003-11-01,clubs,england,Wolverhampton Wanderers,Middlesbrough FC,A,4db9e3c88c6cd252
+2003-11-01,clubs,england,Tottenham Hotspur,Bolton Wanderers,H,25a0d26910338323
+2003-11-01,clubs,england,Portsmouth FC,Manchester United,A,0e414e2940b2e00f
+2003-11-01,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+2003-10-30,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+2003-10-29,clubs,spain,Villarreal,Albacete,A,8aa52fc18a48caea
+2003-10-29,clubs,spain,Real Valladolid,Sevilla,A,483cca08a44a67f8
+2003-10-29,clubs,spain,Real Murcia,FC Barcelona,A,2eda2d1fff0ab166
+2003-10-29,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+2003-10-29,clubs,spain,Mallorca,Deportivo La Coruna,A,8c73dae68966f7e1
+2003-10-29,clubs,spain,Malaga CF,Athletic Club,A,910a80f25c09dd58
+2003-10-29,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+2003-10-29,clubs,spain,Deportivo La Coruna,Mallorca,H,998b67da988e154f
+2003-10-29,clubs,spain,Celta de Vigo,Valencia,A,12b31b4dfb4f7b0d
+2003-10-29,clubs,spain,Albacete,Villarreal,H,c4e3d58523be237e
+2003-10-26,clubs,turkey,Rizespor,Genclerbirligi,A,53b531a39a4c94bc
+2003-10-26,clubs,turkey,Konyaspor,Akcaabat Sebatspor,H,60810f5b599aa592
+2003-10-26,clubs,turkey,Istanbulspor,Bursaspor,H,f2e2226035fd4f9b
+2003-10-26,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+2003-10-26,clubs,turkey,Akcaabat Sebatspor,Konyaspor,A,41a56f147d42e247
+2003-10-26,clubs,spain,Villarreal,Sevilla,H,8aa52fc18a48caea
+2003-10-26,clubs,spain,Real Valladolid,Athletic Club,H,483cca08a44a67f8
+2003-10-26,clubs,spain,Real Murcia,Atlético Madrid,H,2eda2d1fff0ab166
+2003-10-26,clubs,spain,Mallorca,FC Barcelona,H,8c73dae68966f7e1
+2003-10-26,clubs,spain,Espanyol,Celta de Vigo,H,a5f4b83ebe727ff6
+2003-10-26,clubs,spain,Celta de Vigo,Espanyol,A,12b31b4dfb4f7b0d
+2003-10-26,clubs,spain,Atlético Madrid,Real Murcia,A,1ef82b6cf3def52f
+2003-10-26,clubs,spain,Albacete,Real Betis,A,c4e3d58523be237e
+2003-10-26,clubs,italy,Udinese,Ac Perugia Calcio,A,4e278bbd0184dafa
+2003-10-26,clubs,italy,Sampdoria,Milan,H,ec3f12672909af1d
+2003-10-26,clubs,italy,Reggina Calcio,Ancona Calcio,H,48c3eac51ea31e73
+2003-10-26,clubs,italy,Modena FC,Parma,A,ba1616bc286822d6
+2003-10-26,clubs,italy,Inter,Roma,H,acd92853e730ad67
+2003-10-26,clubs,italy,Brescia Calcio,Juventus FC,A,98b8dd97b3243184
+2003-10-26,clubs,italy,Bologna,Lazio,A,6f8799f9a814f326
+2003-10-26,clubs,italy,Ac Perugia Calcio,Udinese,H,5a259d9a9a4b5e38
+2003-10-26,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,A,ece04803587fb1db
+2003-10-26,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+2003-10-26,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,H,570bcf3e433ddfaa
+2003-10-26,clubs,england,Tottenham Hotspur,Middlesbrough FC,H,25a0d26910338323
+2003-10-26,clubs,england,Charlton Athletic,Arsenal FC,H,f6e2879beeb66a51
+2003-10-25,clubs,turkey,Trabzonspor,Malatyaspor,H,1c1547d5b6f6009d
+2003-10-25,clubs,turkey,Samsunspor,Galatasaray,A,ae9156800b369f56
+2003-10-25,clubs,turkey,Mke Ankaraguecue,Diyarbakirspor,A,507b1759dca82a20
+2003-10-25,clubs,turkey,Malatyaspor,Trabzonspor,A,14ce8fc919d0ec21
+2003-10-25,clubs,turkey,Elazigspor,Denizlispor,H,c1addbed29447c4d
+2003-10-25,clubs,turkey,Diyarbakirspor,Mke Ankaraguecue,H,3829e93988345711
+2003-10-25,clubs,turkey,Denizlispor,Elazigspor,A,c3fcaa907edfdea1
+2003-10-25,clubs,spain,Racing Santander,Real Madrid,A,9f3dd6df9820a704
+2003-10-25,clubs,spain,Malaga CF,Real Zaragoza,H,910a80f25c09dd58
+2003-10-25,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+2003-10-25,clubs,italy,Lecce,AC Siena,A,a89b8409c1616393
+2003-10-25,clubs,italy,Empoli,Chievo Verona,H,a41dcbdf856bdb5a
+2003-10-25,clubs,italy,AC Siena,Lecce,H,d56df66c0b1cc750
+2003-10-25,clubs,germany,Wolfsburg,Stuttgart,A,193e6f3a65c9e26d
+2003-10-25,clubs,germany,TSV 1860 Muenchen,Hannover 96,A,2e26dc66c06de224
+2003-10-25,clubs,germany,Hansa Rostock,Hertha BSC Berlin,H,edef767088fcf0a1
+2003-10-25,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+2003-10-25,clubs,germany,1 FC Koeln,Eintracht Frankfurt,A,636145dd661f95ad
+2003-10-25,clubs,france,Strasbourg,FC Metz,H,989ee598a807eef9
+2003-10-25,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+2003-10-25,clubs,france,Nantes,Olympique Lyon,H,1c47a877841daf6a
+2003-10-25,clubs,france,Montpellier,Auxerre,A,443d7ac653a37171
+2003-10-25,clubs,france,Lens,Lille,H,b6cd71cad93bcccc
+2003-10-25,clubs,france,Le Mans FC,SC Bastia,H,2dac03f1e7b1fb21
+2003-10-25,clubs,france,Girondins Bordeaux,Nice,A,a890d5fcea13fd8f
+2003-10-25,clubs,france,FC Metz,Strasbourg,A,31dceea6663d8e3c
+2003-10-25,clubs,france,EA Guingamp,Toulouse,H,0596b760ff526dda
+2003-10-25,clubs,france,Auxerre,Montpellier,H,d7af7b19f7f8def1
+2003-10-25,clubs,france,AC Ajaccio,PSG,H,ec0766c771a3e41f
+2003-10-25,clubs,england,Wolverhampton Wanderers,Leicester City,H,4db9e3c88c6cd252
+2003-10-25,clubs,england,Portsmouth FC,Newcastle United,A,0e414e2940b2e00f
+2003-10-25,clubs,england,Bolton Wanderers,Birmingham City,H,cb1c90722e604be3
+2003-10-25,clubs,england,Blackburn Rovers,Southampton,A,177b934add30b0cc
+2003-10-25,clubs,england,Birmingham City,Bolton Wanderers,A,8844a67a774f7f08
+2003-10-24,clubs,turkey,Adanaspor,Fenerbahçe,A,68aa0c41e6ebb1bf
+2003-10-22,clubs,UEFA CL,Rangers,Manchester United,H,33cfe3facc380ec0
+2003-10-22,clubs,UEFA CL,Porto,Olympique Marseille,A,322ab9c19994c276
+2003-10-22,clubs,UEFA CL,Partizan,Real Madrid,A,f4f9bdfae92795bd
+2003-10-22,clubs,UEFA CL,Panathinaikos,Stuttgart,A,f590bb2f39f34480
+2003-10-22,clubs,UEFA CL,Olympique Marseille,Porto,H,45f969945a0ae252
+2003-10-22,clubs,UEFA CL,Celta de Vigo,Ajax,A,12b31b4dfb4f7b0d
+2003-10-21,clubs,UEFA CL,Lokomotiv Moskva,Inter,H,c7321805359be74e
+2003-10-21,clubs,UEFA CL,Inter,Lokomotiv Moskva,A,acd92853e730ad67
+2003-10-21,clubs,UEFA CL,Deportivo La Coruna,Monaco,H,998b67da988e154f
+2003-10-21,clubs,UEFA CL,Celtic,Anderlecht,A,5ff21c31a72bcce9
+2003-10-21,clubs,UEFA CL,Anderlecht,Celtic,H,8e6ad73138ba2487
+2003-10-20,clubs,england,Charlton Athletic,Blackburn Rovers,A,f6e2879beeb66a51
+2003-10-20,clubs,england,Blackburn Rovers,Charlton Athletic,H,177b934add30b0cc
+2003-10-19,clubs,turkey,Trabzonspor,Denizlispor,A,1c1547d5b6f6009d
+2003-10-19,clubs,turkey,Samsunspor,Gaziantepspor,H,ae9156800b369f56
+2003-10-19,clubs,turkey,Malatyaspor,Istanbulspor,H,14ce8fc919d0ec21
+2003-10-19,clubs,turkey,Istanbulspor,Malatyaspor,A,f2e2226035fd4f9b
+2003-10-19,clubs,turkey,Gaziantepspor,Samsunspor,A,8c2efdad726cc7f7
+2003-10-19,clubs,turkey,Denizlispor,Trabzonspor,H,c3fcaa907edfdea1
+2003-10-19,clubs,turkey,Akcaabat Sebatspor,Genclerbirligi,H,41a56f147d42e247
+2003-10-19,clubs,spain,Villarreal,Athletic Club,A,8aa52fc18a48caea
+2003-10-19,clubs,spain,Real Valladolid,Real Zaragoza,A,483cca08a44a67f8
+2003-10-19,clubs,spain,Real Murcia,Osasuna,A,2eda2d1fff0ab166
+2003-10-19,clubs,spain,Racing Santander,Malaga CF,H,9f3dd6df9820a704
+2003-10-19,clubs,spain,Mallorca,Atlético Madrid,A,8c73dae68966f7e1
+2003-10-19,clubs,spain,Malaga CF,Racing Santander,A,910a80f25c09dd58
+2003-10-19,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+2003-10-19,clubs,spain,Atlético Madrid,Mallorca,H,1ef82b6cf3def52f
+2003-10-19,clubs,italy,Udinese,Empoli,H,4e278bbd0184dafa
+2003-10-19,clubs,italy,Sampdoria,Chievo Verona,A,ec3f12672909af1d
+2003-10-19,clubs,italy,Reggina Calcio,AC Siena,H,48c3eac51ea31e73
+2003-10-19,clubs,italy,Modena FC,Lecce,H,ba1616bc286822d6
+2003-10-19,clubs,italy,Lecce,Modena FC,A,a89b8409c1616393
+2003-10-19,clubs,italy,Empoli,Udinese,A,a41dcbdf856bdb5a
+2003-10-19,clubs,italy,Bologna,Ac Perugia Calcio,H,6f8799f9a814f326
+2003-10-19,clubs,italy,Ac Perugia Calcio,Bologna,A,5a259d9a9a4b5e38
+2003-10-19,clubs,italy,AC Siena,Reggina Calcio,A,d56df66c0b1cc750
+2003-10-19,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+2003-10-19,clubs,germany,Bochum,FC Schalke 04,A,f586ffaae049a797
+2003-10-19,clubs,england,Tottenham Hotspur,Leicester City,A,25a0d26910338323
+2003-10-19,clubs,england,Birmingham City,Aston Villa,H,8844a67a774f7f08
+2003-10-18,clubs,turkey,Mke Ankaraguecue,Elazigspor,H,507b1759dca82a20
+2003-10-18,clubs,turkey,Konyaspor,Adanaspor,A,60810f5b599aa592
+2003-10-18,clubs,turkey,Elazigspor,Mke Ankaraguecue,A,c1addbed29447c4d
+2003-10-18,clubs,turkey,Diyarbakirspor,Beşiktaş,A,3829e93988345711
+2003-10-18,clubs,turkey,Adanaspor,Konyaspor,H,68aa0c41e6ebb1bf
+2003-10-18,clubs,spain,Deportivo La Coruna,FC Barcelona,A,998b67da988e154f
+2003-10-18,clubs,spain,Celta de Vigo,Real Madrid,H,12b31b4dfb4f7b0d
+2003-10-18,clubs,spain,Albacete,Real Sociedad,H,c4e3d58523be237e
+2003-10-18,clubs,italy,Inter,Brescia Calcio,A,acd92853e730ad67
+2003-10-18,clubs,italy,Brescia Calcio,Inter,H,98b8dd97b3243184
+2003-10-18,clubs,germany,Wolfsburg,Hansa Rostock,H,193e6f3a65c9e26d
+2003-10-18,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,H,2e26dc66c06de224
+2003-10-18,clubs,germany,Hansa Rostock,Wolfsburg,A,edef767088fcf0a1
+2003-10-18,clubs,germany,Borussia M'gladbach,Bayern München,H,ece04803587fb1db
+2003-10-18,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,A,570bcf3e433ddfaa
+2003-10-18,clubs,germany,1 FC Koeln,Freiburg,H,636145dd661f95ad
+2003-10-18,clubs,france,Nantes,FC Metz,A,1c47a877841daf6a
+2003-10-18,clubs,france,Montpellier,EA Guingamp,H,443d7ac653a37171
+2003-10-18,clubs,france,Lens,SC Bastia,A,b6cd71cad93bcccc
+2003-10-18,clubs,france,Le Mans FC,PSG,A,2dac03f1e7b1fb21
+2003-10-18,clubs,france,Girondins Bordeaux,Toulouse,H,a890d5fcea13fd8f
+2003-10-18,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+2003-10-18,clubs,france,EA Guingamp,Montpellier,A,0596b760ff526dda
+2003-10-18,clubs,france,Auxerre,Monaco,A,d7af7b19f7f8def1
+2003-10-18,clubs,france,AC Ajaccio,Lille,A,ec0766c771a3e41f
+2003-10-18,clubs,england,Wolverhampton Wanderers,Fulham,A,4db9e3c88c6cd252
+2003-10-18,clubs,england,Portsmouth FC,Liverpool,H,0e414e2940b2e00f
+2003-10-18,clubs,england,Bolton Wanderers,Manchester City,A,cb1c90722e604be3
+2003-10-17,clubs,turkey,Rizespor,Galatasaray,H,53b531a39a4c94bc
+2003-10-17,clubs,france,Strasbourg,Olympique Marseille,H,989ee598a807eef9
+2003-10-17,clubs,france,Olympique Marseille,Strasbourg,A,45f969945a0ae252
+2003-10-15,clubs,UEFA EL,Žilina,Utrecht,H,76aa3214291be598
+2003-10-15,clubs,UEFA EL,Željezničar,Hearts,H,8d2c3a0a92c12f25
+2003-10-15,clubs,UEFA EL,Zimbru,Aris,A,362e777c72069396
+2003-10-15,clubs,UEFA EL,Wisla Krakow,NEC Nijmegen,A,442617a8e5b2e92f
+2003-10-15,clubs,UEFA EL,Vålerenga,Grazer AK,A,8fad1c65772c2b7f
+2003-10-15,clubs,UEFA EL,Villarreal,Trabzonspor,A,8aa52fc18a48caea
+2003-10-15,clubs,UEFA EL,Viktoria Zizkov,Brøndby,H,04b820ea24fa6ac4
+2003-10-15,clubs,UEFA EL,Vardar Skopje,Roma,H,8a3a7ae1a704023b
+2003-10-15,clubs,UEFA EL,Varaždin,Debrecen,A,a8fd1b6bd31de04f
+2003-10-15,clubs,UEFA EL,Uniao Leiria,Molde,A,30516689159a41bb
+2003-10-15,clubs,UEFA EL,Udinese,Salzburg,H,4e278bbd0184dafa
+2003-10-15,clubs,UEFA EL,Trabzonspor,Villarreal,H,1c1547d5b6f6009d
+2003-10-15,clubs,UEFA EL,Teplice,1 FC Kaiserslautern,H,1eb8f618d53c89b8
+2003-10-15,clubs,UEFA EL,Sporting Lokeren,Manchester City,H,930aad383d0d5f08
+2003-10-15,clubs,UEFA EL,Sporting CP,Malmö FF,A,8dee6fc1aa3a07ce
+2003-10-15,clubs,UEFA EL,Spartak Moskva,Esbjerg Fb,A,302b836939dee09c
+2003-10-15,clubs,UEFA EL,Shakhtar Donetsk,Dinamo Bucureşti,H,339d7e950a19cf99
+2003-10-15,clubs,UEFA EL,Sartid Smederevo,Slavia Praha,A,3fa07c3b92270a34
+2003-10-15,clubs,UEFA EL,Salzburg,Udinese,A,27108673e530744a
+2003-10-15,clubs,UEFA EL,Rosenborg,FK Ventspils,H,839e04def0cc0ebb
+2003-10-15,clubs,UEFA EL,Raa Louvieroise,Benfica,A,9f8374631106a6dd
+2003-10-15,clubs,UEFA EL,Panionios Gss,Nordsjælland,A,2a430a35de6b2e3f
+2003-10-15,clubs,UEFA EL,Olimpija,Liverpool,A,46987507449139f8
+2003-10-15,clubs,UEFA EL,Odense Bk,Crvena zvezda,A,c39dcee128c93ca8
+2003-10-15,clubs,UEFA EL,Nordsjælland,Panionios Gss,H,3851c8b76a19326f
+2003-10-15,clubs,UEFA EL,Nk Kamen Ingrad Velika,FC Schalke 04,A,040a7ca2fdb2a4f3
+2003-10-15,clubs,UEFA EL,Neuchatel Xamax FCS,Auxerre,H,f18c887462251b70
+2003-10-15,clubs,UEFA EL,Mypa Kouvola,FC Sochaux,A,08544b6c57365c33
+2003-10-15,clubs,UEFA EL,Molde,Uniao Leiria,H,f741f37b8d106e08
+2003-10-15,clubs,UEFA EL,Malmö FF,Sporting CP,H,da07fb8120185a5c
+2003-10-15,clubs,UEFA EL,Mallorca,APOEL,H,8c73dae68966f7e1
+2003-10-15,clubs,UEFA EL,Malatyaspor,Basel,A,14ce8fc919d0ec21
+2003-10-15,clubs,UEFA EL,Maccabi Haifa,Celje,A,fc8b22f5254b2ab2
+2003-10-15,clubs,UEFA EL,MTK,Dinamo Zagreb,H,e6358c6ac34735b2
+2003-10-15,clubs,UEFA EL,Lyn Oslo,PAOK,H,0747f823799cc7f1
+2003-10-15,clubs,UEFA EL,Levski Sofia,Hapoel Ramat Gan,H,9d30034c2a0948c6
+2003-10-15,clubs,UEFA EL,Lens,Cementarnica SKopje,H,b6cd71cad93bcccc
+2003-10-15,clubs,UEFA EL,Hearts,Željezničar,A,c86386cee80a8ac1
+2003-10-15,clubs,UEFA EL,Hapoel Ramat Gan,Levski Sofia,A,b1335d25e4ac1ed8
+2003-10-15,clubs,UEFA EL,Hamburger SV,Dnipro Dnipropetrovsk,A,0dad850772c36082
+2003-10-15,clubs,UEFA EL,Groclin Dyskobolia,Hertha BSC Berlin,H,2681206fb867d2eb
+2003-10-15,clubs,UEFA EL,Grazer AK,Vålerenga,H,0b4bc600dea33039
+2003-10-15,clubs,UEFA EL,Grasshoppers,Hajduk Split,A,52de0be8c9d9ae6d
+2003-10-15,clubs,UEFA EL,Girondins Bordeaux,FC Petrzalka Akademia,A,a890d5fcea13fd8f
+2003-10-15,clubs,UEFA EL,Gaziantepspor,Hapoel Tel Aviv,A,8c2efdad726cc7f7
+2003-10-15,clubs,UEFA EL,FK Ventspils,Rosenborg,A,1652af0abb57a437
+2003-10-15,clubs,UEFA EL,FK Puchov,FC Barcelona,A,3dba5d0e2a0b0a17
+2003-10-15,clubs,UEFA EL,FC Petrzalka Akademia,Girondins Bordeaux,H,8b771e406c2455db
+2003-10-15,clubs,UEFA EL,FC Metalurh Donetsk,Parma,A,e251a6f5d42c0286
+2003-10-15,clubs,UEFA EL,FC Kaernten,Feyenoord,H,affa2c8ea17af2af
+2003-10-15,clubs,UEFA EL,Esbjerg Fb,Spartak Moskva,H,d75d9b82c7327b86
+2003-10-15,clubs,UEFA EL,Dundee,Ac Perugia Calcio,A,f9eac41ce7ebf3b6
+2003-10-15,clubs,UEFA EL,Dnipro Dnipropetrovsk,Hamburger SV,H,06be2b20961c2c07
+2003-10-15,clubs,UEFA EL,Dinamo Zagreb,MTK,A,4a4fac4b80fd2147
+2003-10-15,clubs,UEFA EL,Dinamo Bucureşti,Shakhtar Donetsk,A,3d047f8a1c462581
+2003-10-15,clubs,UEFA EL,Crvena zvezda,Odense Bk,H,60f41d4a1552df51
+2003-10-15,clubs,UEFA EL,Cementarnica SKopje,Lens,A,77f861b144e7d0aa
+2003-10-15,clubs,UEFA EL,Blackburn Rovers,Genclerbirligi,H,177b934add30b0cc
+2003-10-15,clubs,UEFA EL,Auxerre,Neuchatel Xamax FCS,A,d7af7b19f7f8def1
+2003-10-15,clubs,UEFA EL,Aris,Zimbru,H,4c6589d723287c72
+2003-10-15,clubs,UEFA EL,Ac Perugia Calcio,Dundee,H,5a259d9a9a4b5e38
+2003-10-15,clubs,UEFA EL,APOEL,Mallorca,A,bd6e385088e4ef02
+2003-10-15,clubs,UEFA EL,AIK,Valencia,A,1d411c62cce52ffe
+2003-10-14,clubs,england,Birmingham City,Chelsea,H,8844a67a774f7f08
+2003-10-05,clubs,turkey,Trabzonspor,Mke Ankaraguecue,H,1c1547d5b6f6009d
+2003-10-05,clubs,turkey,Samsunspor,Diyarbakirspor,A,ae9156800b369f56
+2003-10-05,clubs,turkey,Rizespor,Gaziantepspor,A,53b531a39a4c94bc
+2003-10-05,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+2003-10-05,clubs,turkey,Gaziantepspor,Rizespor,H,8c2efdad726cc7f7
+2003-10-05,clubs,turkey,Elazigspor,Beşiktaş,H,c1addbed29447c4d
+2003-10-05,clubs,turkey,Diyarbakirspor,Samsunspor,H,3829e93988345711
+2003-10-05,clubs,spain,Real Valladolid,Racing Santander,H,483cca08a44a67f8
+2003-10-05,clubs,spain,Real Murcia,Albacete,H,2eda2d1fff0ab166
+2003-10-05,clubs,spain,Racing Santander,Real Valladolid,A,9f3dd6df9820a704
+2003-10-05,clubs,spain,Mallorca,Osasuna,H,8c73dae68966f7e1
+2003-10-05,clubs,spain,Malaga CF,Celta de Vigo,H,910a80f25c09dd58
+2003-10-05,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+2003-10-05,clubs,spain,Celta de Vigo,Malaga CF,A,12b31b4dfb4f7b0d
+2003-10-05,clubs,spain,Albacete,Real Murcia,A,c4e3d58523be237e
+2003-10-05,clubs,italy,Udinese,Ancona Calcio,A,4e278bbd0184dafa
+2003-10-05,clubs,italy,Sampdoria,Parma,A,ec3f12672909af1d
+2003-10-05,clubs,italy,Reggina Calcio,Ac Perugia Calcio,A,48c3eac51ea31e73
+2003-10-05,clubs,italy,Modena FC,Empoli,A,ba1616bc286822d6
+2003-10-05,clubs,italy,Lecce,Brescia Calcio,H,a89b8409c1616393
+2003-10-05,clubs,italy,Inter,Milan,H,acd92853e730ad67
+2003-10-05,clubs,italy,Empoli,Modena FC,H,a41dcbdf856bdb5a
+2003-10-05,clubs,italy,Brescia Calcio,Lecce,A,98b8dd97b3243184
+2003-10-05,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+2003-10-05,clubs,italy,Ac Perugia Calcio,Reggina Calcio,H,5a259d9a9a4b5e38
+2003-10-05,clubs,italy,AC Siena,Roma,H,d56df66c0b1cc750
+2003-10-05,clubs,germany,Wolfsburg,Werder Bremen,A,193e6f3a65c9e26d
+2003-10-05,clubs,germany,Hansa Rostock,Bayer Leverkusen,A,edef767088fcf0a1
+2003-10-05,clubs,germany,Bayer Leverkusen,Hansa Rostock,H,570bcf3e433ddfaa
+2003-10-05,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+2003-10-05,clubs,england,Bolton Wanderers,Aston Villa,A,cb1c90722e604be3
+2003-10-04,clubs,turkey,Malatyaspor,Bursaspor,H,14ce8fc919d0ec21
+2003-10-04,clubs,turkey,Istanbulspor,Denizlispor,H,f2e2226035fd4f9b
+2003-10-04,clubs,turkey,Denizlispor,Istanbulspor,A,c3fcaa907edfdea1
+2003-10-04,clubs,turkey,Akcaabat Sebatspor,Galatasaray,A,41a56f147d42e247
+2003-10-04,clubs,turkey,Adanaspor,Genclerbirligi,A,68aa0c41e6ebb1bf
+2003-10-04,clubs,spain,Villarreal,Real Zaragoza,H,8aa52fc18a48caea
+2003-10-04,clubs,spain,Deportivo La Coruna,Atlético Madrid,H,998b67da988e154f
+2003-10-04,clubs,spain,Atlético Madrid,Deportivo La Coruna,A,1ef82b6cf3def52f
+2003-10-04,clubs,germany,TSV 1860 Muenchen,Freiburg,A,2e26dc66c06de224
+2003-10-04,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+2003-10-04,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+2003-10-04,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+2003-10-04,clubs,germany,1 FC Koeln,Stuttgart,A,636145dd661f95ad
+2003-10-04,clubs,france,Strasbourg,Nice,A,989ee598a807eef9
+2003-10-04,clubs,france,Nantes,Rennes,H,1c47a877841daf6a
+2003-10-04,clubs,france,Montpellier,Toulouse,A,443d7ac653a37171
+2003-10-04,clubs,france,Lens,FC Metz,H,b6cd71cad93bcccc
+2003-10-04,clubs,france,Le Mans FC,Girondins Bordeaux,H,2dac03f1e7b1fb21
+2003-10-04,clubs,france,Girondins Bordeaux,Le Mans FC,A,a890d5fcea13fd8f
+2003-10-04,clubs,france,FC Metz,Lens,A,31dceea6663d8e3c
+2003-10-04,clubs,france,EA Guingamp,Monaco,H,0596b760ff526dda
+2003-10-04,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+2003-10-04,clubs,france,AC Ajaccio,Olympique Lyon,H,ec0766c771a3e41f
+2003-10-04,clubs,england,Wolverhampton Wanderers,Manchester City,H,4db9e3c88c6cd252
+2003-10-04,clubs,england,Tottenham Hotspur,Everton,H,25a0d26910338323
+2003-10-04,clubs,england,Portsmouth FC,Charlton Athletic,H,0e414e2940b2e00f
+2003-10-04,clubs,england,Charlton Athletic,Portsmouth FC,A,f6e2879beeb66a51
+2003-10-04,clubs,england,Blackburn Rovers,Leeds United,A,177b934add30b0cc
+2003-10-04,clubs,england,Birmingham City,Manchester United,A,8844a67a774f7f08
+2003-10-03,clubs,turkey,Konyaspor,Fenerbahçe,H,60810f5b599aa592
+2003-10-01,clubs,UEFA CL,Rangers,Panathinaikos,A,33cfe3facc380ec0
+2003-10-01,clubs,UEFA CL,Porto,Real Madrid,H,322ab9c19994c276
+2003-10-01,clubs,UEFA CL,Partizan,Olympique Marseille,A,f4f9bdfae92795bd
+2003-10-01,clubs,UEFA CL,Panathinaikos,Rangers,H,f590bb2f39f34480
+2003-10-01,clubs,UEFA CL,Olympique Marseille,Partizan,H,45f969945a0ae252
+2003-10-01,clubs,UEFA CL,Celta de Vigo,Milan,H,12b31b4dfb4f7b0d
+2003-09-30,clubs,UEFA CL,Lokomotiv Moskva,Arsenal FC,H,c7321805359be74e
+2003-09-30,clubs,UEFA CL,Inter,Dynamo Kyiv,H,acd92853e730ad67
+2003-09-30,clubs,UEFA CL,Deportivo La Coruna,PSV,H,998b67da988e154f
+2003-09-30,clubs,UEFA CL,Celtic,Olympique Lyon,H,5ff21c31a72bcce9
+2003-09-30,clubs,UEFA CL,Anderlecht,Bayern München,H,8e6ad73138ba2487
+2003-09-28,clubs,turkey,Trabzonspor,Beşiktaş,A,1c1547d5b6f6009d
+2003-09-28,clubs,turkey,Rizespor,Diyarbakirspor,H,53b531a39a4c94bc
+2003-09-28,clubs,turkey,Malatyaspor,Denizlispor,A,14ce8fc919d0ec21
+2003-09-28,clubs,turkey,Gaziantepspor,Akcaabat Sebatspor,A,8c2efdad726cc7f7
+2003-09-28,clubs,turkey,Diyarbakirspor,Rizespor,A,3829e93988345711
+2003-09-28,clubs,turkey,Denizlispor,Malatyaspor,H,c3fcaa907edfdea1
+2003-09-28,clubs,turkey,Akcaabat Sebatspor,Gaziantepspor,H,41a56f147d42e247
+2003-09-28,clubs,spain,Villarreal,Racing Santander,A,8aa52fc18a48caea
+2003-09-28,clubs,spain,Real Murcia,Sevilla,A,2eda2d1fff0ab166
+2003-09-28,clubs,spain,Racing Santander,Villarreal,H,9f3dd6df9820a704
+2003-09-28,clubs,spain,Mallorca,Albacete,A,8c73dae68966f7e1
+2003-09-28,clubs,spain,Malaga CF,Espanyol,A,910a80f25c09dd58
+2003-09-28,clubs,spain,Espanyol,Malaga CF,H,a5f4b83ebe727ff6
+2003-09-28,clubs,spain,Atlético Madrid,FC Barcelona,H,1ef82b6cf3def52f
+2003-09-28,clubs,spain,Albacete,Mallorca,H,c4e3d58523be237e
+2003-09-28,clubs,italy,Sampdoria,Brescia Calcio,H,ec3f12672909af1d
+2003-09-28,clubs,italy,Modena FC,Bologna,H,ba1616bc286822d6
+2003-09-28,clubs,italy,Lecce,Milan,A,a89b8409c1616393
+2003-09-28,clubs,italy,Empoli,Lazio,H,a41dcbdf856bdb5a
+2003-09-28,clubs,italy,Brescia Calcio,Sampdoria,A,98b8dd97b3243184
+2003-09-28,clubs,italy,Bologna,Modena FC,A,6f8799f9a814f326
+2003-09-28,clubs,italy,Ancona Calcio,Roma,A,fc48c821843d1704
+2003-09-28,clubs,italy,Ac Perugia Calcio,Chievo Verona,A,5a259d9a9a4b5e38
+2003-09-28,clubs,italy,AC Siena,Parma,A,d56df66c0b1cc750
+2003-09-28,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+2003-09-28,clubs,france,Strasbourg,Nantes,H,989ee598a807eef9
+2003-09-28,clubs,france,Nantes,Strasbourg,A,1c47a877841daf6a
+2003-09-28,clubs,france,Girondins Bordeaux,AC Ajaccio,H,a890d5fcea13fd8f
+2003-09-28,clubs,france,AC Ajaccio,Girondins Bordeaux,A,ec0766c771a3e41f
+2003-09-28,clubs,england,Tottenham Hotspur,Manchester City,A,25a0d26910338323
+2003-09-28,clubs,england,Charlton Athletic,Liverpool,H,f6e2879beeb66a51
+2003-09-28,clubs,england,Blackburn Rovers,Fulham,H,177b934add30b0cc
+2003-09-27,clubs,turkey,Samsunspor,Elazigspor,H,ae9156800b369f56
+2003-09-27,clubs,turkey,Mke Ankaraguecue,Istanbulspor,H,507b1759dca82a20
+2003-09-27,clubs,turkey,Konyaspor,Bursaspor,A,60810f5b599aa592
+2003-09-27,clubs,turkey,Istanbulspor,Mke Ankaraguecue,A,f2e2226035fd4f9b
+2003-09-27,clubs,turkey,Elazigspor,Samsunspor,A,c1addbed29447c4d
+2003-09-27,clubs,spain,Real Valladolid,Celta de Vigo,A,483cca08a44a67f8
+2003-09-27,clubs,spain,Deportivo La Coruna,Osasuna,A,998b67da988e154f
+2003-09-27,clubs,spain,Celta de Vigo,Real Valladolid,H,12b31b4dfb4f7b0d
+2003-09-27,clubs,italy,Udinese,Inter,H,4e278bbd0184dafa
+2003-09-27,clubs,italy,Reggina Calcio,Juventus FC,H,48c3eac51ea31e73
+2003-09-27,clubs,italy,Inter,Udinese,A,acd92853e730ad67
+2003-09-27,clubs,germany,Wolfsburg,Bayer Leverkusen,H,193e6f3a65c9e26d
+2003-09-27,clubs,germany,TSV 1860 Muenchen,Stuttgart,H,2e26dc66c06de224
+2003-09-27,clubs,germany,Hansa Rostock,Bayern München,H,edef767088fcf0a1
+2003-09-27,clubs,germany,Borussia M'gladbach,Bochum,H,ece04803587fb1db
+2003-09-27,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+2003-09-27,clubs,germany,Bayer Leverkusen,Wolfsburg,A,570bcf3e433ddfaa
+2003-09-27,clubs,germany,1 FC Koeln,Werder Bremen,H,636145dd661f95ad
+2003-09-27,clubs,france,Olympique Marseille,Nice,H,45f969945a0ae252
+2003-09-27,clubs,france,Montpellier,Lille,A,443d7ac653a37171
+2003-09-27,clubs,france,Lens,Olympique Lyon,A,b6cd71cad93bcccc
+2003-09-27,clubs,france,Le Mans FC,Rennes,A,2dac03f1e7b1fb21
+2003-09-27,clubs,france,FC Metz,EA Guingamp,H,31dceea6663d8e3c
+2003-09-27,clubs,france,EA Guingamp,FC Metz,A,0596b760ff526dda
+2003-09-27,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+2003-09-27,clubs,england,Wolverhampton Wanderers,Bolton Wanderers,A,4db9e3c88c6cd252
+2003-09-27,clubs,england,Portsmouth FC,Birmingham City,A,0e414e2940b2e00f
+2003-09-27,clubs,england,Bolton Wanderers,Wolverhampton Wanderers,H,cb1c90722e604be3
+2003-09-27,clubs,england,Birmingham City,Portsmouth FC,H,8844a67a774f7f08
+2003-09-26,clubs,turkey,Adanaspor,Galatasaray,H,68aa0c41e6ebb1bf
+2003-09-24,clubs,UEFA EL,Žilina,Utrecht,A,76aa3214291be598
+2003-09-24,clubs,UEFA EL,Željezničar,Hearts,A,8d2c3a0a92c12f25
+2003-09-24,clubs,UEFA EL,Zimbru,Aris,H,362e777c72069396
+2003-09-24,clubs,UEFA EL,Wisla Krakow,NEC Nijmegen,H,442617a8e5b2e92f
+2003-09-24,clubs,UEFA EL,Vålerenga,Grazer AK,H,8fad1c65772c2b7f
+2003-09-24,clubs,UEFA EL,Villarreal,Trabzonspor,H,8aa52fc18a48caea
+2003-09-24,clubs,UEFA EL,Viktoria Zizkov,Brøndby,A,04b820ea24fa6ac4
+2003-09-24,clubs,UEFA EL,Vardar Skopje,Roma,A,8a3a7ae1a704023b
+2003-09-24,clubs,UEFA EL,Varaždin,Debrecen,H,a8fd1b6bd31de04f
+2003-09-24,clubs,UEFA EL,Uniao Leiria,Molde,H,30516689159a41bb
+2003-09-24,clubs,UEFA EL,Udinese,Salzburg,A,4e278bbd0184dafa
+2003-09-24,clubs,UEFA EL,Trabzonspor,Villarreal,A,1c1547d5b6f6009d
+2003-09-24,clubs,UEFA EL,Torpedo Moskva,CSKA Sofia,A,b92ad83d8fd3d092
+2003-09-24,clubs,UEFA EL,Teplice,1 FC Kaiserslautern,A,1eb8f618d53c89b8
+2003-09-24,clubs,UEFA EL,Sporting Lokeren,Manchester City,A,930aad383d0d5f08
+2003-09-24,clubs,UEFA EL,Sporting CP,Malmö FF,H,8dee6fc1aa3a07ce
+2003-09-24,clubs,UEFA EL,Spartak Moskva,Esbjerg Fb,H,302b836939dee09c
+2003-09-24,clubs,UEFA EL,Shakhtar Donetsk,Dinamo Bucureşti,A,339d7e950a19cf99
+2003-09-24,clubs,UEFA EL,Sartid Smederevo,Slavia Praha,H,3fa07c3b92270a34
+2003-09-24,clubs,UEFA EL,Salzburg,Udinese,H,27108673e530744a
+2003-09-24,clubs,UEFA EL,Rosenborg,FK Ventspils,A,839e04def0cc0ebb
+2003-09-24,clubs,UEFA EL,Raa Louvieroise,Benfica,H,9f8374631106a6dd
+2003-09-24,clubs,UEFA EL,Panionios Gss,Nordsjælland,H,2a430a35de6b2e3f
+2003-09-24,clubs,UEFA EL,Olimpija,Liverpool,H,46987507449139f8
+2003-09-24,clubs,UEFA EL,Odense Bk,Crvena zvezda,H,c39dcee128c93ca8
+2003-09-24,clubs,UEFA EL,Nordsjælland,Panionios Gss,A,3851c8b76a19326f
+2003-09-24,clubs,UEFA EL,Nk Kamen Ingrad Velika,FC Schalke 04,H,040a7ca2fdb2a4f3
+2003-09-24,clubs,UEFA EL,Neuchatel Xamax FCS,Auxerre,A,f18c887462251b70
+2003-09-24,clubs,UEFA EL,Mypa Kouvola,FC Sochaux,H,08544b6c57365c33
+2003-09-24,clubs,UEFA EL,Molde,Uniao Leiria,A,f741f37b8d106e08
+2003-09-24,clubs,UEFA EL,Malmö FF,Sporting CP,A,da07fb8120185a5c
+2003-09-24,clubs,UEFA EL,Mallorca,APOEL,A,8c73dae68966f7e1
+2003-09-24,clubs,UEFA EL,Malatyaspor,Basel,H,14ce8fc919d0ec21
+2003-09-24,clubs,UEFA EL,Maccabi Haifa,Celje,H,fc8b22f5254b2ab2
+2003-09-24,clubs,UEFA EL,MTK,Dinamo Zagreb,A,e6358c6ac34735b2
+2003-09-24,clubs,UEFA EL,Lyn Oslo,PAOK,A,0747f823799cc7f1
+2003-09-24,clubs,UEFA EL,Levski Sofia,Hapoel Ramat Gan,A,9d30034c2a0948c6
+2003-09-24,clubs,UEFA EL,Lens,Cementarnica SKopje,A,b6cd71cad93bcccc
+2003-09-24,clubs,UEFA EL,København,Ferencváros,A,13555809ab935b53
+2003-09-24,clubs,UEFA EL,Hearts,Željezničar,H,c86386cee80a8ac1
+2003-09-24,clubs,UEFA EL,Hapoel Ramat Gan,Levski Sofia,H,b1335d25e4ac1ed8
+2003-09-24,clubs,UEFA EL,Hamburger SV,Dnipro Dnipropetrovsk,H,0dad850772c36082
+2003-09-24,clubs,UEFA EL,Groclin Dyskobolia,Hertha BSC Berlin,A,2681206fb867d2eb
+2003-09-24,clubs,UEFA EL,Grazer AK,Vålerenga,A,0b4bc600dea33039
+2003-09-24,clubs,UEFA EL,Grasshoppers,Hajduk Split,H,52de0be8c9d9ae6d
+2003-09-24,clubs,UEFA EL,Girondins Bordeaux,FC Petrzalka Akademia,H,a890d5fcea13fd8f
+2003-09-24,clubs,UEFA EL,Gaziantepspor,Hapoel Tel Aviv,H,8c2efdad726cc7f7
+2003-09-24,clubs,UEFA EL,Ferencváros,København,H,91eb5999f9cb9483
+2003-09-24,clubs,UEFA EL,FK Ventspils,Rosenborg,H,1652af0abb57a437
+2003-09-24,clubs,UEFA EL,FK Puchov,FC Barcelona,H,3dba5d0e2a0b0a17
+2003-09-24,clubs,UEFA EL,FC Petrzalka Akademia,Girondins Bordeaux,A,8b771e406c2455db
+2003-09-24,clubs,UEFA EL,FC Metalurh Donetsk,Parma,H,e251a6f5d42c0286
+2003-09-24,clubs,UEFA EL,FC Kaernten,Feyenoord,A,affa2c8ea17af2af
+2003-09-24,clubs,UEFA EL,Esbjerg Fb,Spartak Moskva,A,d75d9b82c7327b86
+2003-09-24,clubs,UEFA EL,Dundee,Ac Perugia Calcio,H,f9eac41ce7ebf3b6
+2003-09-24,clubs,UEFA EL,Dnipro Dnipropetrovsk,Hamburger SV,A,06be2b20961c2c07
+2003-09-24,clubs,UEFA EL,Dinamo Zagreb,MTK,H,4a4fac4b80fd2147
+2003-09-24,clubs,UEFA EL,Dinamo Bucureşti,Shakhtar Donetsk,H,3d047f8a1c462581
+2003-09-24,clubs,UEFA EL,Crvena zvezda,Odense Bk,A,60f41d4a1552df51
+2003-09-24,clubs,UEFA EL,Cementarnica SKopje,Lens,H,77f861b144e7d0aa
+2003-09-24,clubs,UEFA EL,CSKA Sofia,Torpedo Moskva,H,dac3a5dcc48cb13f
+2003-09-24,clubs,UEFA EL,Blackburn Rovers,Genclerbirligi,A,177b934add30b0cc
+2003-09-24,clubs,UEFA EL,Auxerre,Neuchatel Xamax FCS,H,d7af7b19f7f8def1
+2003-09-24,clubs,UEFA EL,Aris,Zimbru,A,4c6589d723287c72
+2003-09-24,clubs,UEFA EL,Ac Perugia Calcio,Dundee,A,5a259d9a9a4b5e38
+2003-09-24,clubs,UEFA EL,APOEL,Mallorca,H,bd6e385088e4ef02
+2003-09-24,clubs,UEFA EL,AIK,Valencia,H,1d411c62cce52ffe
+2003-09-21,clubs,turkey,Rizespor,Elazigspor,A,53b531a39a4c94bc
+2003-09-21,clubs,turkey,Elazigspor,Rizespor,H,c1addbed29447c4d
+2003-09-21,clubs,turkey,Diyarbakirspor,Akcaabat Sebatspor,H,3829e93988345711
+2003-09-21,clubs,turkey,Denizlispor,Bursaspor,H,c3fcaa907edfdea1
+2003-09-21,clubs,turkey,Akcaabat Sebatspor,Diyarbakirspor,A,41a56f147d42e247
+2003-09-21,clubs,spain,Villarreal,Celta de Vigo,H,8aa52fc18a48caea
+2003-09-21,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+2003-09-21,clubs,spain,Real Murcia,Athletic Club,H,2eda2d1fff0ab166
+2003-09-21,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+2003-09-21,clubs,spain,Mallorca,Sevilla,H,8c73dae68966f7e1
+2003-09-21,clubs,spain,Malaga CF,Real Madrid,H,910a80f25c09dd58
+2003-09-21,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+2003-09-21,clubs,spain,Deportivo La Coruna,Albacete,H,998b67da988e154f
+2003-09-21,clubs,spain,Celta de Vigo,Villarreal,A,12b31b4dfb4f7b0d
+2003-09-21,clubs,spain,Albacete,Deportivo La Coruna,A,c4e3d58523be237e
+2003-09-21,clubs,italy,Udinese,Bologna,A,4e278bbd0184dafa
+2003-09-21,clubs,italy,Sampdoria,Inter,A,ec3f12672909af1d
+2003-09-21,clubs,italy,Reggina Calcio,Brescia Calcio,A,48c3eac51ea31e73
+2003-09-21,clubs,italy,Lecce,Chievo Verona,H,a89b8409c1616393
+2003-09-21,clubs,italy,Inter,Sampdoria,H,acd92853e730ad67
+2003-09-21,clubs,italy,Brescia Calcio,Reggina Calcio,H,98b8dd97b3243184
+2003-09-21,clubs,italy,Bologna,Udinese,H,6f8799f9a814f326
+2003-09-21,clubs,italy,Ac Perugia Calcio,Milan,H,5a259d9a9a4b5e38
+2003-09-21,clubs,germany,Hansa Rostock,Hamburger SV,A,edef767088fcf0a1
+2003-09-21,clubs,germany,Hamburger SV,Hansa Rostock,H,0dad850772c36082
+2003-09-21,clubs,france,Olympique Marseille,Nantes,A,45f969945a0ae252
+2003-09-21,clubs,france,Nantes,Olympique Marseille,H,1c47a877841daf6a
+2003-09-21,clubs,france,Montpellier,Monaco,H,443d7ac653a37171
+2003-09-21,clubs,france,Le Mans FC,Olympique Lyon,H,2dac03f1e7b1fb21
+2003-09-20,clubs,turkey,Mke Ankaraguecue,Malatyaspor,A,507b1759dca82a20
+2003-09-20,clubs,turkey,Malatyaspor,Mke Ankaraguecue,H,14ce8fc919d0ec21
+2003-09-20,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+2003-09-20,clubs,turkey,Istanbulspor,Beşiktaş,H,f2e2226035fd4f9b
+2003-09-20,clubs,turkey,Gaziantepspor,Adanaspor,H,8c2efdad726cc7f7
+2003-09-20,clubs,turkey,Adanaspor,Gaziantepspor,A,68aa0c41e6ebb1bf
+2003-09-20,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+2003-09-20,clubs,italy,Modena FC,Ancona Calcio,A,ba1616bc286822d6
+2003-09-20,clubs,italy,Empoli,AC Siena,A,a41dcbdf856bdb5a
+2003-09-20,clubs,italy,Ancona Calcio,Modena FC,H,fc48c821843d1704
+2003-09-20,clubs,italy,AC Siena,Empoli,H,d56df66c0b1cc750
+2003-09-20,clubs,germany,Wolfsburg,1 FC Koeln,A,193e6f3a65c9e26d
+2003-09-20,clubs,germany,TSV 1860 Muenchen,Werder Bremen,A,2e26dc66c06de224
+2003-09-20,clubs,germany,Borussia M'gladbach,Hannover 96,A,ece04803587fb1db
+2003-09-20,clubs,germany,Bochum,Hertha BSC Berlin,H,f586ffaae049a797
+2003-09-20,clubs,germany,Bayer Leverkusen,Bayern München,A,570bcf3e433ddfaa
+2003-09-20,clubs,germany,1 FC Koeln,Wolfsburg,H,636145dd661f95ad
+2003-09-20,clubs,france,Strasbourg,FC Sochaux,A,989ee598a807eef9
+2003-09-20,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+2003-09-20,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+2003-09-20,clubs,france,FC Metz,Toulouse,A,31dceea6663d8e3c
+2003-09-20,clubs,france,EA Guingamp,PSG,H,0596b760ff526dda
+2003-09-20,clubs,france,Auxerre,SC Bastia,H,d7af7b19f7f8def1
+2003-09-20,clubs,france,AC Ajaccio,Rennes,H,ec0766c771a3e41f
+2003-09-20,clubs,england,Wolverhampton Wanderers,Chelsea,H,4db9e3c88c6cd252
+2003-09-20,clubs,england,Tottenham Hotspur,Southampton,H,25a0d26910338323
+2003-09-20,clubs,england,Portsmouth FC,Blackburn Rovers,H,0e414e2940b2e00f
+2003-09-20,clubs,england,Charlton Athletic,Aston Villa,A,f6e2879beeb66a51
+2003-09-20,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2003-09-20,clubs,england,Blackburn Rovers,Portsmouth FC,A,177b934add30b0cc
+2003-09-20,clubs,england,Birmingham City,Leeds United,A,8844a67a774f7f08
+2003-09-19,clubs,turkey,Trabzonspor,Samsunspor,H,1c1547d5b6f6009d
+2003-09-19,clubs,turkey,Samsunspor,Trabzonspor,A,ae9156800b369f56
+2003-09-17,clubs,UEFA CL,Lokomotiv Moskva,Dynamo Kyiv,A,c7321805359be74e
+2003-09-17,clubs,UEFA CL,Inter,Arsenal FC,A,acd92853e730ad67
+2003-09-17,clubs,UEFA CL,Deportivo La Coruna,AEK Athens,A,998b67da988e154f
+2003-09-17,clubs,UEFA CL,Celtic,Bayern München,A,5ff21c31a72bcce9
+2003-09-17,clubs,UEFA CL,Anderlecht,Olympique Lyon,A,8e6ad73138ba2487
+2003-09-16,clubs,UEFA CL,Rangers,Stuttgart,H,33cfe3facc380ec0
+2003-09-16,clubs,UEFA CL,Porto,Partizan,A,322ab9c19994c276
+2003-09-16,clubs,UEFA CL,Partizan,Porto,H,f4f9bdfae92795bd
+2003-09-16,clubs,UEFA CL,Panathinaikos,Manchester United,A,f590bb2f39f34480
+2003-09-16,clubs,UEFA CL,Olympique Marseille,Real Madrid,A,45f969945a0ae252
+2003-09-16,clubs,UEFA CL,Celta de Vigo,Club Brugge,A,12b31b4dfb4f7b0d
+2003-09-14,clubs,turkey,Mke Ankaraguecue,Denizlispor,H,507b1759dca82a20
+2003-09-14,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+2003-09-14,clubs,turkey,Elazigspor,Akcaabat Sebatspor,A,c1addbed29447c4d
+2003-09-14,clubs,turkey,Denizlispor,Mke Ankaraguecue,A,c3fcaa907edfdea1
+2003-09-14,clubs,turkey,Akcaabat Sebatspor,Elazigspor,H,41a56f147d42e247
+2003-09-14,clubs,spain,Villarreal,Espanyol,A,8aa52fc18a48caea
+2003-09-14,clubs,spain,Real Murcia,Real Zaragoza,A,2eda2d1fff0ab166
+2003-09-14,clubs,spain,Mallorca,Athletic Club,A,8c73dae68966f7e1
+2003-09-14,clubs,spain,Malaga CF,Valencia,A,910a80f25c09dd58
+2003-09-14,clubs,spain,Espanyol,Villarreal,H,a5f4b83ebe727ff6
+2003-09-14,clubs,spain,Atlético Madrid,Osasuna,A,1ef82b6cf3def52f
+2003-09-14,clubs,spain,Albacete,FC Barcelona,H,c4e3d58523be237e
+2003-09-14,clubs,italy,Udinese,Modena FC,A,4e278bbd0184dafa
+2003-09-14,clubs,italy,Reggina Calcio,Empoli,A,48c3eac51ea31e73
+2003-09-14,clubs,italy,Modena FC,Udinese,H,ba1616bc286822d6
+2003-09-14,clubs,italy,Lecce,Ancona Calcio,H,a89b8409c1616393
+2003-09-14,clubs,italy,Inter,AC Siena,A,acd92853e730ad67
+2003-09-14,clubs,italy,Empoli,Reggina Calcio,H,a41dcbdf856bdb5a
+2003-09-14,clubs,italy,Brescia Calcio,Roma,A,98b8dd97b3243184
+2003-09-14,clubs,italy,Ancona Calcio,Lecce,A,fc48c821843d1704
+2003-09-14,clubs,italy,Ac Perugia Calcio,Parma,A,5a259d9a9a4b5e38
+2003-09-14,clubs,italy,AC Siena,Inter,H,d56df66c0b1cc750
+2003-09-14,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,H,ece04803587fb1db
+2003-09-14,clubs,england,Birmingham City,Fulham,H,8844a67a774f7f08
+2003-09-13,clubs,turkey,Trabzonspor,Rizespor,A,1c1547d5b6f6009d
+2003-09-13,clubs,turkey,Samsunspor,Istanbulspor,H,ae9156800b369f56
+2003-09-13,clubs,turkey,Rizespor,Trabzonspor,H,53b531a39a4c94bc
+2003-09-13,clubs,turkey,Konyaspor,Galatasaray,H,60810f5b599aa592
+2003-09-13,clubs,turkey,Istanbulspor,Samsunspor,A,f2e2226035fd4f9b
+2003-09-13,clubs,turkey,Diyarbakirspor,Adanaspor,A,3829e93988345711
+2003-09-13,clubs,turkey,Adanaspor,Diyarbakirspor,H,68aa0c41e6ebb1bf
+2003-09-13,clubs,spain,Real Valladolid,Real Madrid,A,483cca08a44a67f8
+2003-09-13,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+2003-09-13,clubs,spain,Deportivo La Coruna,Sevilla,A,998b67da988e154f
+2003-09-13,clubs,spain,Celta de Vigo,Real Betis,H,12b31b4dfb4f7b0d
+2003-09-13,clubs,italy,Sampdoria,Lazio,H,ec3f12672909af1d
+2003-09-13,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+2003-09-13,clubs,germany,Wolfsburg,Bayern München,H,193e6f3a65c9e26d
+2003-09-13,clubs,germany,TSV 1860 Muenchen,1 FC Koeln,H,2e26dc66c06de224
+2003-09-13,clubs,germany,Hansa Rostock,Bochum,H,edef767088fcf0a1
+2003-09-13,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+2003-09-13,clubs,germany,Bochum,Hansa Rostock,A,f586ffaae049a797
+2003-09-13,clubs,germany,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+2003-09-13,clubs,germany,1 FC Koeln,TSV 1860 Muenchen,A,636145dd661f95ad
+2003-09-13,clubs,france,Strasbourg,AC Ajaccio,H,989ee598a807eef9
+2003-09-13,clubs,france,Olympique Marseille,Le Mans FC,H,45f969945a0ae252
+2003-09-13,clubs,france,Nantes,Nice,A,1c47a877841daf6a
+2003-09-13,clubs,france,Montpellier,FC Metz,A,443d7ac653a37171
+2003-09-13,clubs,france,Lens,Rennes,A,b6cd71cad93bcccc
+2003-09-13,clubs,france,Le Mans FC,Olympique Marseille,A,2dac03f1e7b1fb21
+2003-09-13,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+2003-09-13,clubs,france,FC Metz,Montpellier,H,31dceea6663d8e3c
+2003-09-13,clubs,france,EA Guingamp,SC Bastia,A,0596b760ff526dda
+2003-09-13,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+2003-09-13,clubs,france,AC Ajaccio,Strasbourg,A,ec0766c771a3e41f
+2003-09-13,clubs,england,Wolverhampton Wanderers,Southampton,A,4db9e3c88c6cd252
+2003-09-13,clubs,england,Tottenham Hotspur,Chelsea,A,25a0d26910338323
+2003-09-13,clubs,england,Portsmouth FC,Arsenal FC,A,0e414e2940b2e00f
+2003-09-13,clubs,england,Charlton Athletic,Manchester United,H,f6e2879beeb66a51
+2003-09-13,clubs,england,Bolton Wanderers,Middlesbrough FC,H,cb1c90722e604be3
+2003-09-13,clubs,england,Blackburn Rovers,Liverpool,H,177b934add30b0cc
+2003-09-12,clubs,turkey,Malatyaspor,Beşiktaş,A,14ce8fc919d0ec21
+2003-09-03,clubs,spain,Real Valladolid,Malaga CF,H,483cca08a44a67f8
+2003-09-03,clubs,spain,Real Murcia,Racing Santander,H,2eda2d1fff0ab166
+2003-09-03,clubs,spain,Racing Santander,Real Murcia,A,9f3dd6df9820a704
+2003-09-03,clubs,spain,Mallorca,Real Zaragoza,H,8c73dae68966f7e1
+2003-09-03,clubs,spain,Malaga CF,Real Valladolid,A,910a80f25c09dd58
+2003-09-03,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+2003-09-03,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+2003-09-03,clubs,spain,Atlético Madrid,Albacete,H,1ef82b6cf3def52f
+2003-09-03,clubs,spain,Albacete,Atlético Madrid,A,c4e3d58523be237e
+2003-09-02,clubs,spain,Villarreal,Real Madrid,H,8aa52fc18a48caea
+2003-09-02,clubs,spain,Celta de Vigo,Real Sociedad,A,12b31b4dfb4f7b0d
+2003-09-01,clubs,italy,Ancona Calcio,Milan,H,fc48c821843d1704
+2003-08-31,clubs,turkey,Rizespor,Istanbulspor,A,53b531a39a4c94bc
+2003-08-31,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+2003-08-31,clubs,turkey,Istanbulspor,Rizespor,H,f2e2226035fd4f9b
+2003-08-31,clubs,turkey,Akcaabat Sebatspor,Trabzonspor,A,41a56f147d42e247
+2003-08-31,clubs,spain,Real Murcia,Celta de Vigo,A,2eda2d1fff0ab166
+2003-08-31,clubs,spain,Racing Santander,Mallorca,H,9f3dd6df9820a704
+2003-08-31,clubs,spain,Mallorca,Racing Santander,A,8c73dae68966f7e1
+2003-08-31,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+2003-08-31,clubs,spain,Celta de Vigo,Real Murcia,H,12b31b4dfb4f7b0d
+2003-08-31,clubs,spain,Atlético Madrid,Sevilla,A,1ef82b6cf3def52f
+2003-08-31,clubs,italy,Udinese,Roma,H,4e278bbd0184dafa
+2003-08-31,clubs,italy,Modena FC,Inter,A,ba1616bc286822d6
+2003-08-31,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+2003-08-31,clubs,italy,Inter,Modena FC,H,acd92853e730ad67
+2003-08-31,clubs,italy,Empoli,Juventus FC,A,a41dcbdf856bdb5a
+2003-08-31,clubs,italy,Brescia Calcio,Chievo Verona,H,98b8dd97b3243184
+2003-08-31,clubs,italy,Bologna,Parma,H,6f8799f9a814f326
+2003-08-31,clubs,italy,Ac Perugia Calcio,AC Siena,H,5a259d9a9a4b5e38
+2003-08-31,clubs,italy,AC Siena,Ac Perugia Calcio,A,d56df66c0b1cc750
+2003-08-31,clubs,france,Olympique Marseille,AC Ajaccio,A,45f969945a0ae252
+2003-08-31,clubs,france,Lens,Nice,H,b6cd71cad93bcccc
+2003-08-31,clubs,france,FC Metz,Monaco,A,31dceea6663d8e3c
+2003-08-31,clubs,france,AC Ajaccio,Olympique Marseille,H,ec0766c771a3e41f
+2003-08-30,clubs,turkey,Samsunspor,Malatyaspor,A,ae9156800b369f56
+2003-08-30,clubs,turkey,Malatyaspor,Samsunspor,H,14ce8fc919d0ec21
+2003-08-30,clubs,turkey,Konyaspor,Gaziantepspor,A,60810f5b599aa592
+2003-08-30,clubs,turkey,Gaziantepspor,Konyaspor,H,8c2efdad726cc7f7
+2003-08-30,clubs,turkey,Elazigspor,Adanaspor,H,c1addbed29447c4d
+2003-08-30,clubs,turkey,Diyarbakirspor,Fenerbahçe,H,3829e93988345711
+2003-08-30,clubs,turkey,Adanaspor,Elazigspor,A,68aa0c41e6ebb1bf
+2003-08-30,clubs,spain,Villarreal,Malaga CF,A,8aa52fc18a48caea
+2003-08-30,clubs,spain,Real Valladolid,Valencia,A,483cca08a44a67f8
+2003-08-30,clubs,spain,Malaga CF,Villarreal,H,910a80f25c09dd58
+2003-08-30,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+2003-08-30,clubs,spain,Albacete,Osasuna,H,c4e3d58523be237e
+2003-08-30,clubs,italy,Sampdoria,Reggina Calcio,A,ec3f12672909af1d
+2003-08-30,clubs,italy,Reggina Calcio,Sampdoria,H,48c3eac51ea31e73
+2003-08-30,clubs,france,Strasbourg,Le Mans FC,A,989ee598a807eef9
+2003-08-30,clubs,france,Nantes,Girondins Bordeaux,H,1c47a877841daf6a
+2003-08-30,clubs,france,Montpellier,PSG,H,443d7ac653a37171
+2003-08-30,clubs,france,Le Mans FC,Strasbourg,H,2dac03f1e7b1fb21
+2003-08-30,clubs,france,Girondins Bordeaux,Nantes,A,a890d5fcea13fd8f
+2003-08-30,clubs,france,EA Guingamp,Olympique Lyon,H,0596b760ff526dda
+2003-08-30,clubs,france,Auxerre,Rennes,H,d7af7b19f7f8def1
+2003-08-30,clubs,england,Wolverhampton Wanderers,Portsmouth FC,H,4db9e3c88c6cd252
+2003-08-30,clubs,england,Tottenham Hotspur,Fulham,H,25a0d26910338323
+2003-08-30,clubs,england,Portsmouth FC,Wolverhampton Wanderers,A,0e414e2940b2e00f
+2003-08-30,clubs,england,Charlton Athletic,Bolton Wanderers,A,f6e2879beeb66a51
+2003-08-30,clubs,england,Bolton Wanderers,Charlton Athletic,H,cb1c90722e604be3
+2003-08-30,clubs,england,Blackburn Rovers,Chelsea,A,177b934add30b0cc
+2003-08-30,clubs,england,Birmingham City,Newcastle United,A,8844a67a774f7f08
+2003-08-29,clubs,turkey,Denizlispor,Beşiktaş,H,c3fcaa907edfdea1
+2003-08-28,clubs,UEFA EL,Željezničar,Anorthosis,A,8d2c3a0a92c12f25
+2003-08-28,clubs,UEFA EL,Zimbru,PFC Litex Lovech,H,362e777c72069396
+2003-08-28,clubs,UEFA EL,Young Boys,Mypa Kouvola,H,f684f8becfff40e1
+2003-08-28,clubs,UEFA EL,Wisla Plock,FK Ventspils,H,ec07453a46e3120a
+2003-08-28,clubs,UEFA EL,Vllaznia Shkodër,Dundee,A,bbb2a593abb2a88b
+2003-08-28,clubs,UEFA EL,Viktoria Zizkov,FC Zhenis Astana,A,04b820ea24fa6ac4
+2003-08-28,clubs,UEFA EL,Varaždin,Levadia Maardu,H,a8fd1b6bd31de04f
+2003-08-28,clubs,UEFA EL,Valletta FC,Neuchatel Xamax FCS,A,38cb42b90696062d
+2003-08-28,clubs,UEFA EL,Vaduz,Dnipro Dnipropetrovsk,A,a12a7d5000f74c8b
+2003-08-28,clubs,UEFA EL,Urartu,Hapoel Tel Aviv,H,1d4ec9a33bc3da1c
+2003-08-28,clubs,UEFA EL,Uniao Leiria,Coleraine,H,30516689159a41bb
+2003-08-28,clubs,UEFA EL,Umf Grindavik,FC Kaernten,H,7b507ff8289f5a4d
+2003-08-28,clubs,UEFA EL,Torpedo Moskva,Domagnano,A,b92ad83d8fd3d092
+2003-08-28,clubs,UEFA EL,Torpedo Kutaisi,Lens,H,0ad4ac452166c708
+2003-08-28,clubs,UEFA EL,The New Saints,Manchester City,H,f4a5bd98c8690d69
+2003-08-28,clubs,UEFA EL,Sporting Lokeren,Dinamo City,H,930aad383d0d5f08
+2003-08-28,clubs,UEFA EL,Sioni Bolnisi,FK Puchov,H,70ad6e783baa0468
+2003-08-28,clubs,UEFA EL,Shirak,Nordsjælland,H,2ce816555e9598cb
+2003-08-28,clubs,UEFA EL,Sartid Smederevo,Sarajevo,H,3fa07c3b92270a34
+2003-08-28,clubs,UEFA EL,Sarajevo,Sartid Smederevo,A,9074550599cf836c
+2003-08-28,clubs,UEFA EL,Portadown,Malmö FF,H,ca526a3f25483643
+2003-08-28,clubs,UEFA EL,PFC Litex Lovech,Zimbru,A,c7d0318edae1d0ae
+2003-08-28,clubs,UEFA EL,Olimpija,Shelbourne,A,46987507449139f8
+2003-08-28,clubs,UEFA EL,Odense Bk,FC Tvmk,A,c39dcee128c93ca8
+2003-08-28,clubs,UEFA EL,Nordsjælland,Shirak,A,3851c8b76a19326f
+2003-08-28,clubs,UEFA EL,Nk Kamen Ingrad Velika,Etzella Ettelbruck,H,040a7ca2fdb2a4f3
+2003-08-28,clubs,UEFA EL,Nistru Otaci,Crvena zvezda,H,7641d1ca2f68e6fe
+2003-08-28,clubs,UEFA EL,Neuchatel Xamax FCS,Valletta FC,H,f18c887462251b70
+2003-08-28,clubs,UEFA EL,NSÍ,Lyn Oslo,A,4ed2c32f53f2e09c
+2003-08-28,clubs,UEFA EL,Mypa Kouvola,Young Boys,A,08544b6c57365c33
+2003-08-28,clubs,UEFA EL,Molde,KÍ,A,f741f37b8d106e08
+2003-08-28,clubs,UEFA EL,Malmö FF,Portadown,A,da07fb8120185a5c
+2003-08-28,clubs,UEFA EL,Maccabi Haifa,Cwmbran Town,H,fc8b22f5254b2ab2
+2003-08-28,clubs,UEFA EL,Lyn Oslo,NSÍ,H,0747f823799cc7f1
+2003-08-28,clubs,UEFA EL,Levski Sofia,Atyrau,H,9d30034c2a0948c6
+2003-08-28,clubs,UEFA EL,Levadia Maardu,Varaždin,A,c95de3ad97129050
+2003-08-28,clubs,UEFA EL,Lens,Torpedo Kutaisi,A,b6cd71cad93bcccc
+2003-08-28,clubs,UEFA EL,KÍ,Molde,H,48ce3f4edcd7f163
+2003-08-28,clubs,UEFA EL,Groclin Dyskobolia,FK Atlantas,A,2681206fb867d2eb
+2003-08-28,clubs,UEFA EL,GKS Katowice,Cementarnica SKopje,H,f1670c104e550513
+2003-08-28,clubs,UEFA EL,Fylkir Reykjavik,AIK,H,d92b7cb0a6bedf19
+2003-08-28,clubs,UEFA EL,Ferencváros,Birkirkara FC,H,91eb5999f9cb9483
+2003-08-28,clubs,UEFA EL,FK Ventspils,Wisla Plock,A,1652af0abb57a437
+2003-08-28,clubs,UEFA EL,FK Puchov,Sioni Bolnisi,A,3dba5d0e2a0b0a17
+2003-08-28,clubs,UEFA EL,FK Liepajas Metalurgs,Dinamo Bucureşti,H,24372eebbca7e57d
+2003-08-28,clubs,UEFA EL,FK Ekranas,Debrecen,A,21f0e2e112ef2baf
+2003-08-28,clubs,UEFA EL,FK Belasica,Celje,H,7ca3df50ce60796f
+2003-08-28,clubs,UEFA EL,FK Atlantas,Groclin Dyskobolia,H,02aae2ca99d5fe3e
+2003-08-28,clubs,UEFA EL,FC Zhenis Astana,Viktoria Zizkov,H,a0f88da45ca7be64
+2003-08-28,clubs,UEFA EL,FC Tvmk,Odense Bk,H,dc10694e4a0d996c
+2003-08-28,clubs,UEFA EL,FC Santa Coloma,Esbjerg Fb,H,8cf17f72ad755991
+2003-08-28,clubs,UEFA EL,FC Petrzalka Akademia,F91 Dudelange,A,8b771e406c2455db
+2003-08-28,clubs,UEFA EL,FC Kaernten,Umf Grindavik,A,affa2c8ea17af2af
+2003-08-28,clubs,UEFA EL,Etzella Ettelbruck,Nk Kamen Ingrad Velika,A,fe4a05bed647c9e0
+2003-08-28,clubs,UEFA EL,Esbjerg Fb,FC Santa Coloma,A,d75d9b82c7327b86
+2003-08-28,clubs,UEFA EL,Dundee,Vllaznia Shkodër,H,f9eac41ce7ebf3b6
+2003-08-28,clubs,UEFA EL,Domagnano,Torpedo Moskva,H,fcc836e2050ece14
+2003-08-28,clubs,UEFA EL,Dnipro Dnipropetrovsk,Vaduz,H,06be2b20961c2c07
+2003-08-28,clubs,UEFA EL,Dinamo Minsk,Brøndby,H,b4872b5d265e5814
+2003-08-28,clubs,UEFA EL,Dinamo City,Sporting Lokeren,A,561430cdaa68b0be
+2003-08-28,clubs,UEFA EL,Dinamo Bucureşti,FK Liepajas Metalurgs,A,3d047f8a1c462581
+2003-08-28,clubs,UEFA EL,Cwmbran Town,Maccabi Haifa,A,1bd21933a85c8bb4
+2003-08-28,clubs,UEFA EL,Crvena zvezda,Nistru Otaci,A,60f41d4a1552df51
+2003-08-28,clubs,UEFA EL,Coleraine,Uniao Leiria,A,52de85e692adcf00
+2003-08-28,clubs,UEFA EL,Cementarnica SKopje,GKS Katowice,A,77f861b144e7d0aa
+2003-08-28,clubs,UEFA EL,Birkirkara FC,Ferencváros,A,13476a5edae6d820
+2003-08-28,clubs,UEFA EL,Atyrau,Levski Sofia,A,d54a4871a5cfbcb5
+2003-08-28,clubs,UEFA EL,Anorthosis,Željezničar,H,e385626a3c41c00f
+2003-08-28,clubs,UEFA EL,APOEL,Derry City,A,bd6e385088e4ef02
+2003-08-28,clubs,UEFA EL,AIK,Fylkir Reykjavik,A,1d411c62cce52ffe
+2003-08-27,clubs,germany,Hansa Rostock,Hannover 96,A,edef767088fcf0a1
+2003-08-27,clubs,england,Wolverhampton Wanderers,Manchester United,A,4db9e3c88c6cd252
+2003-08-27,clubs,england,Tottenham Hotspur,Liverpool,A,25a0d26910338323
+2003-08-27,clubs,UEFA CL,Shakhtar Donetsk,Lokomotiv Moskva,A,339d7e950a19cf99
+2003-08-27,clubs,UEFA CL,Rangers,København,A,33cfe3facc380ec0
+2003-08-27,clubs,UEFA CL,Olympique Marseille,Austria Wien,H,45f969945a0ae252
+2003-08-27,clubs,UEFA CL,MTK,Celtic,A,e6358c6ac34735b2
+2003-08-27,clubs,UEFA CL,Lokomotiv Moskva,Shakhtar Donetsk,H,c7321805359be74e
+2003-08-27,clubs,UEFA CL,København,Rangers,H,13555809ab935b53
+2003-08-27,clubs,UEFA CL,Grazer AK,Ajax,A,0b4bc600dea33039
+2003-08-27,clubs,UEFA CL,Grasshoppers,AEK Athens,A,52de0be8c9d9ae6d
+2003-08-27,clubs,UEFA CL,Dinamo Zagreb,Dynamo Kyiv,H,4a4fac4b80fd2147
+2003-08-27,clubs,UEFA CL,Celtic,MTK,H,5ff21c31a72bcce9
+2003-08-27,clubs,UEFA CL,Celta de Vigo,Slavia Praha,A,12b31b4dfb4f7b0d
+2003-08-27,clubs,UEFA CL,CSKA Sofia,Galatasaray,H,dac3a5dcc48cb13f
+2003-08-26,clubs,england,Portsmouth FC,Bolton Wanderers,H,0e414e2940b2e00f
+2003-08-26,clubs,england,Charlton Athletic,Everton,H,f6e2879beeb66a51
+2003-08-26,clubs,england,Bolton Wanderers,Portsmouth FC,A,cb1c90722e604be3
+2003-08-26,clubs,UEFA CL,Žilina,Chelsea,A,76aa3214291be598
+2003-08-26,clubs,UEFA CL,Wisla Krakow,Anderlecht,H,442617a8e5b2e92f
+2003-08-26,clubs,UEFA CL,Vardar Skopje,Sparta Praha,A,8a3a7ae1a704023b
+2003-08-26,clubs,UEFA CL,Rosenborg,Deportivo La Coruna,A,839e04def0cc0ebb
+2003-08-26,clubs,UEFA CL,Deportivo La Coruna,Rosenborg,H,998b67da988e154f
+2003-08-26,clubs,UEFA CL,Anderlecht,Wisla Krakow,A,8e6ad73138ba2487
+2003-08-25,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2003-08-24,clubs,turkey,Samsunspor,Denizlispor,H,ae9156800b369f56
+2003-08-24,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+2003-08-24,clubs,turkey,Konyaspor,Diyarbakirspor,H,60810f5b599aa592
+2003-08-24,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+2003-08-24,clubs,turkey,Diyarbakirspor,Konyaspor,A,3829e93988345711
+2003-08-24,clubs,turkey,Denizlispor,Samsunspor,A,c3fcaa907edfdea1
+2003-08-24,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+2003-08-23,clubs,turkey,Rizespor,Malatyaspor,H,53b531a39a4c94bc
+2003-08-23,clubs,turkey,Malatyaspor,Rizespor,A,14ce8fc919d0ec21
+2003-08-23,clubs,turkey,Istanbulspor,Akcaabat Sebatspor,A,f2e2226035fd4f9b
+2003-08-23,clubs,turkey,Elazigspor,Fenerbahçe,A,c1addbed29447c4d
+2003-08-23,clubs,turkey,Akcaabat Sebatspor,Istanbulspor,H,41a56f147d42e247
+2003-08-23,clubs,turkey,Adanaspor,Trabzonspor,H,68aa0c41e6ebb1bf
+2003-08-23,clubs,germany,Wolfsburg,TSV 1860 Muenchen,A,193e6f3a65c9e26d
+2003-08-23,clubs,germany,TSV 1860 Muenchen,Wolfsburg,H,2e26dc66c06de224
+2003-08-23,clubs,germany,Borussia M'gladbach,Freiburg,A,ece04803587fb1db
+2003-08-23,clubs,germany,Bochum,Bayer Leverkusen,H,f586ffaae049a797
+2003-08-23,clubs,germany,Bayer Leverkusen,Bochum,A,570bcf3e433ddfaa
+2003-08-23,clubs,germany,1 FC Koeln,Borussia Dortmund,H,636145dd661f95ad
+2003-08-23,clubs,france,Strasbourg,Lens,H,989ee598a807eef9
+2003-08-23,clubs,france,Olympique Marseille,FC Sochaux,H,45f969945a0ae252
+2003-08-23,clubs,france,Nantes,Le Mans FC,H,1c47a877841daf6a
+2003-08-23,clubs,france,Montpellier,SC Bastia,A,443d7ac653a37171
+2003-08-23,clubs,france,Lens,Strasbourg,A,b6cd71cad93bcccc
+2003-08-23,clubs,france,Le Mans FC,Nantes,A,2dac03f1e7b1fb21
+2003-08-23,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+2003-08-23,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+2003-08-23,clubs,france,EA Guingamp,Rennes,A,0596b760ff526dda
+2003-08-23,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+2003-08-23,clubs,france,AC Ajaccio,Nice,A,ec0766c771a3e41f
+2003-08-23,clubs,england,Wolverhampton Wanderers,Charlton Athletic,H,4db9e3c88c6cd252
+2003-08-23,clubs,england,Tottenham Hotspur,Leeds United,H,25a0d26910338323
+2003-08-23,clubs,england,Portsmouth FC,Manchester City,A,0e414e2940b2e00f
+2003-08-23,clubs,england,Charlton Athletic,Wolverhampton Wanderers,A,f6e2879beeb66a51
+2003-08-23,clubs,england,Bolton Wanderers,Blackburn Rovers,H,cb1c90722e604be3
+2003-08-23,clubs,england,Blackburn Rovers,Bolton Wanderers,A,177b934add30b0cc
+2003-08-23,clubs,england,Birmingham City,Southampton,A,8844a67a774f7f08
+2003-08-17,clubs,turkey,Malatyaspor,Akcaabat Sebatspor,H,14ce8fc919d0ec21
+2003-08-17,clubs,turkey,Konyaspor,Elazigspor,A,60810f5b599aa592
+2003-08-17,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+2003-08-17,clubs,turkey,Elazigspor,Konyaspor,H,c1addbed29447c4d
+2003-08-17,clubs,turkey,Diyarbakirspor,Genclerbirligi,H,3829e93988345711
+2003-08-17,clubs,turkey,Akcaabat Sebatspor,Malatyaspor,A,41a56f147d42e247
+2003-08-17,clubs,germany,Wolfsburg,Hamburger SV,H,193e6f3a65c9e26d
+2003-08-17,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+2003-08-17,clubs,germany,1 FC Koeln,FC Schalke 04,A,636145dd661f95ad
+2003-08-17,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+2003-08-17,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+2003-08-17,clubs,england,Charlton Athletic,Manchester City,H,f6e2879beeb66a51
+2003-08-16,clubs,turkey,Samsunspor,Mke Ankaraguecue,A,ae9156800b369f56
+2003-08-16,clubs,turkey,Rizespor,Denizlispor,A,53b531a39a4c94bc
+2003-08-16,clubs,turkey,Mke Ankaraguecue,Samsunspor,H,507b1759dca82a20
+2003-08-16,clubs,turkey,Istanbulspor,Adanaspor,H,f2e2226035fd4f9b
+2003-08-16,clubs,turkey,Denizlispor,Rizespor,H,c3fcaa907edfdea1
+2003-08-16,clubs,turkey,Adanaspor,Istanbulspor,A,68aa0c41e6ebb1bf
+2003-08-16,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,A,2e26dc66c06de224
+2003-08-16,clubs,germany,Hansa Rostock,Eintracht Frankfurt,H,edef767088fcf0a1
+2003-08-16,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+2003-08-16,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+2003-08-16,clubs,germany,Bayer Leverkusen,Hannover 96,H,570bcf3e433ddfaa
+2003-08-16,clubs,france,Strasbourg,Auxerre,A,989ee598a807eef9
+2003-08-16,clubs,france,Nantes,AC Ajaccio,A,1c47a877841daf6a
+2003-08-16,clubs,france,Montpellier,Olympique Lyon,H,443d7ac653a37171
+2003-08-16,clubs,france,Le Mans FC,Nice,H,2dac03f1e7b1fb21
+2003-08-16,clubs,france,Girondins Bordeaux,EA Guingamp,A,a890d5fcea13fd8f
+2003-08-16,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+2003-08-16,clubs,france,EA Guingamp,Girondins Bordeaux,H,0596b760ff526dda
+2003-08-16,clubs,france,Auxerre,Strasbourg,H,d7af7b19f7f8def1
+2003-08-16,clubs,france,AC Ajaccio,Nantes,H,ec0766c771a3e41f
+2003-08-16,clubs,england,Wolverhampton Wanderers,Blackburn Rovers,A,4db9e3c88c6cd252
+2003-08-16,clubs,england,Tottenham Hotspur,Birmingham City,A,25a0d26910338323
+2003-08-16,clubs,england,Portsmouth FC,Aston Villa,H,0e414e2940b2e00f
+2003-08-16,clubs,england,Bolton Wanderers,Manchester United,A,cb1c90722e604be3
+2003-08-16,clubs,england,Blackburn Rovers,Wolverhampton Wanderers,H,177b934add30b0cc
+2003-08-16,clubs,england,Birmingham City,Tottenham Hotspur,H,8844a67a774f7f08
+2003-08-14,clubs,UEFA EL,Željezničar,Anorthosis,H,8d2c3a0a92c12f25
+2003-08-14,clubs,UEFA EL,Zimbru,PFC Litex Lovech,A,362e777c72069396
+2003-08-14,clubs,UEFA EL,Young Boys,Mypa Kouvola,A,f684f8becfff40e1
+2003-08-14,clubs,UEFA EL,Wisla Plock,FK Ventspils,A,ec07453a46e3120a
+2003-08-14,clubs,UEFA EL,Vllaznia Shkodër,Dundee,H,bbb2a593abb2a88b
+2003-08-14,clubs,UEFA EL,Viktoria Zizkov,FC Zhenis Astana,H,04b820ea24fa6ac4
+2003-08-14,clubs,UEFA EL,Varaždin,Levadia Maardu,A,a8fd1b6bd31de04f
+2003-08-14,clubs,UEFA EL,Valletta FC,Neuchatel Xamax FCS,H,38cb42b90696062d
+2003-08-14,clubs,UEFA EL,Vaduz,Dnipro Dnipropetrovsk,H,a12a7d5000f74c8b
+2003-08-14,clubs,UEFA EL,Urartu,Hapoel Tel Aviv,A,1d4ec9a33bc3da1c
+2003-08-14,clubs,UEFA EL,Uniao Leiria,Coleraine,A,30516689159a41bb
+2003-08-14,clubs,UEFA EL,Umf Grindavik,FC Kaernten,A,7b507ff8289f5a4d
+2003-08-14,clubs,UEFA EL,Torpedo Moskva,Domagnano,H,b92ad83d8fd3d092
+2003-08-14,clubs,UEFA EL,Torpedo Kutaisi,Lens,A,0ad4ac452166c708
+2003-08-14,clubs,UEFA EL,The New Saints,Manchester City,A,f4a5bd98c8690d69
+2003-08-14,clubs,UEFA EL,Sporting Lokeren,Dinamo City,A,930aad383d0d5f08
+2003-08-14,clubs,UEFA EL,Sioni Bolnisi,FK Puchov,A,70ad6e783baa0468
+2003-08-14,clubs,UEFA EL,Shirak,Nordsjælland,A,2ce816555e9598cb
+2003-08-14,clubs,UEFA EL,Sartid Smederevo,Sarajevo,A,3fa07c3b92270a34
+2003-08-14,clubs,UEFA EL,Sarajevo,Sartid Smederevo,H,9074550599cf836c
+2003-08-14,clubs,UEFA EL,Portadown,Malmö FF,A,ca526a3f25483643
+2003-08-14,clubs,UEFA EL,PFC Litex Lovech,Zimbru,H,c7d0318edae1d0ae
+2003-08-14,clubs,UEFA EL,Olimpija,Shelbourne,H,46987507449139f8
+2003-08-14,clubs,UEFA EL,Odense Bk,FC Tvmk,H,c39dcee128c93ca8
+2003-08-14,clubs,UEFA EL,Nordsjælland,Shirak,H,3851c8b76a19326f
+2003-08-14,clubs,UEFA EL,Nk Kamen Ingrad Velika,Etzella Ettelbruck,A,040a7ca2fdb2a4f3
+2003-08-14,clubs,UEFA EL,Nistru Otaci,Crvena zvezda,A,7641d1ca2f68e6fe
+2003-08-14,clubs,UEFA EL,Neuchatel Xamax FCS,Valletta FC,A,f18c887462251b70
+2003-08-14,clubs,UEFA EL,NSÍ,Lyn Oslo,H,4ed2c32f53f2e09c
+2003-08-14,clubs,UEFA EL,Mypa Kouvola,Young Boys,H,08544b6c57365c33
+2003-08-14,clubs,UEFA EL,Molde,KÍ,H,f741f37b8d106e08
+2003-08-14,clubs,UEFA EL,Malmö FF,Portadown,H,da07fb8120185a5c
+2003-08-14,clubs,UEFA EL,Maccabi Haifa,Cwmbran Town,A,fc8b22f5254b2ab2
+2003-08-14,clubs,UEFA EL,Lyn Oslo,NSÍ,A,0747f823799cc7f1
+2003-08-14,clubs,UEFA EL,Levski Sofia,Atyrau,A,9d30034c2a0948c6
+2003-08-14,clubs,UEFA EL,Levadia Maardu,Varaždin,H,c95de3ad97129050
+2003-08-14,clubs,UEFA EL,Lens,Torpedo Kutaisi,H,b6cd71cad93bcccc
+2003-08-14,clubs,UEFA EL,KÍ,Molde,A,48ce3f4edcd7f163
+2003-08-14,clubs,UEFA EL,Groclin Dyskobolia,FK Atlantas,H,2681206fb867d2eb
+2003-08-14,clubs,UEFA EL,GKS Katowice,Cementarnica SKopje,A,f1670c104e550513
+2003-08-14,clubs,UEFA EL,Fylkir Reykjavik,AIK,A,d92b7cb0a6bedf19
+2003-08-14,clubs,UEFA EL,Ferencváros,Birkirkara FC,A,91eb5999f9cb9483
+2003-08-14,clubs,UEFA EL,FK Ventspils,Wisla Plock,H,1652af0abb57a437
+2003-08-14,clubs,UEFA EL,FK Puchov,Sioni Bolnisi,H,3dba5d0e2a0b0a17
+2003-08-14,clubs,UEFA EL,FK Liepajas Metalurgs,Dinamo Bucureşti,A,24372eebbca7e57d
+2003-08-14,clubs,UEFA EL,FK Ekranas,Debrecen,H,21f0e2e112ef2baf
+2003-08-14,clubs,UEFA EL,FK Belasica,Celje,A,7ca3df50ce60796f
+2003-08-14,clubs,UEFA EL,FK Atlantas,Groclin Dyskobolia,A,02aae2ca99d5fe3e
+2003-08-14,clubs,UEFA EL,FC Zhenis Astana,Viktoria Zizkov,A,a0f88da45ca7be64
+2003-08-14,clubs,UEFA EL,FC Tvmk,Odense Bk,A,dc10694e4a0d996c
+2003-08-14,clubs,UEFA EL,FC Santa Coloma,Esbjerg Fb,A,8cf17f72ad755991
+2003-08-14,clubs,UEFA EL,FC Petrzalka Akademia,F91 Dudelange,H,8b771e406c2455db
+2003-08-14,clubs,UEFA EL,FC Kaernten,Umf Grindavik,H,affa2c8ea17af2af
+2003-08-14,clubs,UEFA EL,Etzella Ettelbruck,Nk Kamen Ingrad Velika,H,fe4a05bed647c9e0
+2003-08-14,clubs,UEFA EL,Esbjerg Fb,FC Santa Coloma,H,d75d9b82c7327b86
+2003-08-14,clubs,UEFA EL,Dundee,Vllaznia Shkodër,A,f9eac41ce7ebf3b6
+2003-08-14,clubs,UEFA EL,Domagnano,Torpedo Moskva,A,fcc836e2050ece14
+2003-08-14,clubs,UEFA EL,Dnipro Dnipropetrovsk,Vaduz,A,06be2b20961c2c07
+2003-08-14,clubs,UEFA EL,Dinamo Minsk,Brøndby,A,b4872b5d265e5814
+2003-08-14,clubs,UEFA EL,Dinamo City,Sporting Lokeren,H,561430cdaa68b0be
+2003-08-14,clubs,UEFA EL,Dinamo Bucureşti,FK Liepajas Metalurgs,H,3d047f8a1c462581
+2003-08-14,clubs,UEFA EL,Cwmbran Town,Maccabi Haifa,H,1bd21933a85c8bb4
+2003-08-14,clubs,UEFA EL,Crvena zvezda,Nistru Otaci,H,60f41d4a1552df51
+2003-08-14,clubs,UEFA EL,Coleraine,Uniao Leiria,H,52de85e692adcf00
+2003-08-14,clubs,UEFA EL,Cementarnica SKopje,GKS Katowice,H,77f861b144e7d0aa
+2003-08-14,clubs,UEFA EL,Birkirkara FC,Ferencváros,H,13476a5edae6d820
+2003-08-14,clubs,UEFA EL,Atyrau,Levski Sofia,H,d54a4871a5cfbcb5
+2003-08-14,clubs,UEFA EL,APOEL,Derry City,H,bd6e385088e4ef02
+2003-08-14,clubs,UEFA EL,AIK,Fylkir Reykjavik,H,1d411c62cce52ffe
+2003-08-13,clubs,UEFA CL,Žilina,Chelsea,H,76aa3214291be598
+2003-08-13,clubs,UEFA CL,Wisla Krakow,Anderlecht,A,442617a8e5b2e92f
+2003-08-13,clubs,UEFA CL,Vardar Skopje,Sparta Praha,H,8a3a7ae1a704023b
+2003-08-13,clubs,UEFA CL,Shakhtar Donetsk,Lokomotiv Moskva,H,339d7e950a19cf99
+2003-08-13,clubs,UEFA CL,Rosenborg,Deportivo La Coruna,H,839e04def0cc0ebb
+2003-08-13,clubs,UEFA CL,Rangers,København,H,33cfe3facc380ec0
+2003-08-13,clubs,UEFA CL,Partizan,Newcastle United,H,f4f9bdfae92795bd
+2003-08-13,clubs,UEFA CL,Olympique Marseille,Austria Wien,A,45f969945a0ae252
+2003-08-13,clubs,UEFA CL,MTK,Celtic,H,e6358c6ac34735b2
+2003-08-13,clubs,UEFA CL,Lokomotiv Moskva,Shakhtar Donetsk,A,c7321805359be74e
+2003-08-13,clubs,UEFA CL,København,Rangers,A,13555809ab935b53
+2003-08-13,clubs,UEFA CL,Grasshoppers,AEK Athens,H,52de0be8c9d9ae6d
+2003-08-13,clubs,UEFA CL,Deportivo La Coruna,Rosenborg,A,998b67da988e154f
+2003-08-13,clubs,UEFA CL,Celtic,MTK,A,5ff21c31a72bcce9
+2003-08-13,clubs,UEFA CL,CSKA Sofia,Galatasaray,A,dac3a5dcc48cb13f
+2003-08-13,clubs,UEFA CL,Anderlecht,Wisla Krakow,H,8e6ad73138ba2487
+2003-08-12,clubs,UEFA CL,Grazer AK,Ajax,H,0b4bc600dea33039
+2003-08-12,clubs,UEFA CL,Dinamo Zagreb,Dynamo Kyiv,A,4a4fac4b80fd2147
+2003-08-12,clubs,UEFA CL,Celta de Vigo,Slavia Praha,H,12b31b4dfb4f7b0d
+2003-08-10,clubs,turkey,Rizespor,Mke Ankaraguecue,H,53b531a39a4c94bc
+2003-08-10,clubs,turkey,Mke Ankaraguecue,Rizespor,A,507b1759dca82a20
+2003-08-10,clubs,turkey,Malatyaspor,Adanaspor,A,14ce8fc919d0ec21
+2003-08-10,clubs,turkey,Istanbulspor,Fenerbahçe,A,f2e2226035fd4f9b
+2003-08-10,clubs,turkey,Denizlispor,Akcaabat Sebatspor,A,c3fcaa907edfdea1
+2003-08-10,clubs,turkey,Akcaabat Sebatspor,Denizlispor,H,41a56f147d42e247
+2003-08-10,clubs,turkey,Adanaspor,Malatyaspor,H,68aa0c41e6ebb1bf
+2003-08-10,clubs,germany,Bayer Leverkusen,Eintracht Frankfurt,A,570bcf3e433ddfaa
+2003-08-09,clubs,turkey,Konyaspor,Trabzonspor,H,60810f5b599aa592
+2003-08-09,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+2003-08-09,clubs,turkey,Elazigspor,Genclerbirligi,A,c1addbed29447c4d
+2003-08-09,clubs,turkey,Diyarbakirspor,Galatasaray,A,3829e93988345711
+2003-08-09,clubs,germany,Wolfsburg,Borussia Dortmund,A,193e6f3a65c9e26d
+2003-08-09,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,H,2e26dc66c06de224
+2003-08-09,clubs,germany,Hansa Rostock,Freiburg,A,edef767088fcf0a1
+2003-08-09,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+2003-08-09,clubs,germany,Borussia M'gladbach,Werder Bremen,A,ece04803587fb1db
+2003-08-09,clubs,germany,Bochum,Hamburger SV,H,f586ffaae049a797
+2003-08-09,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,H,636145dd661f95ad
+2003-08-09,clubs,france,Strasbourg,EA Guingamp,H,989ee598a807eef9
+2003-08-09,clubs,france,Nantes,Lens,H,1c47a877841daf6a
+2003-08-09,clubs,france,Montpellier,Girondins Bordeaux,A,443d7ac653a37171
+2003-08-09,clubs,france,Lens,Nantes,A,b6cd71cad93bcccc
+2003-08-09,clubs,france,Le Mans FC,AC Ajaccio,H,2dac03f1e7b1fb21
+2003-08-09,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+2003-08-09,clubs,france,FC Metz,SC Bastia,A,31dceea6663d8e3c
+2003-08-09,clubs,france,EA Guingamp,Strasbourg,A,0596b760ff526dda
+2003-08-09,clubs,france,AC Ajaccio,Le Mans FC,A,ec0766c771a3e41f
+2003-08-08,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+2003-08-08,clubs,france,Olympique Marseille,Auxerre,H,45f969945a0ae252
+2003-08-08,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+2003-08-06,clubs,UEFA CL,Žilina,Maccabi Tel Aviv,A,76aa3214291be598
+2003-08-06,clubs,UEFA CL,Vardar Skopje,CSKA Moskva,H,8a3a7ae1a704023b
+2003-08-06,clubs,UEFA CL,Tirana,Grazer AK,A,6ea8413e427a4501
+2003-08-06,clubs,UEFA CL,Sliema Wanderers,København,H,5688d3a781ae9a47
+2003-08-06,clubs,UEFA CL,Shakhtar Donetsk,Sheriff,H,339d7e950a19cf99
+2003-08-06,clubs,UEFA CL,Rosenborg,Bohemians,H,839e04def0cc0ebb
+2003-08-06,clubs,UEFA CL,Rapid Bucureşti,Anderlecht,A,e711c72c81a1a714
+2003-08-06,clubs,UEFA CL,Pyunik,CSKA Sofia,A,cb1fa8599186a55c
+2003-08-06,clubs,UEFA CL,Maribor,Dinamo Zagreb,A,08803b56fb2ed427
+2003-08-06,clubs,UEFA CL,København,Sliema Wanderers,A,13555809ab935b53
+2003-08-06,clubs,UEFA CL,Grazer AK,Tirana,H,0b4bc600dea33039
+2003-08-06,clubs,UEFA CL,Fbk Kaunas,Celtic,A,663131d09b023a06
+2003-08-06,clubs,UEFA CL,Dinamo Zagreb,Maribor,H,4a4fac4b80fd2147
+2003-08-06,clubs,UEFA CL,Celtic,Fbk Kaunas,H,5ff21c31a72bcce9
+2003-08-06,clubs,UEFA CL,CSKA Sofia,Pyunik,H,dac3a5dcc48cb13f
+2003-08-06,clubs,UEFA CL,CSKA Moskva,Vardar Skopje,A,e67085300493e4e9
+2003-08-06,clubs,UEFA CL,Bohemians,Rosenborg,A,3de4bf4a171884fb
+2003-08-06,clubs,UEFA CL,Anderlecht,Rapid Bucureşti,H,8e6ad73138ba2487
+2003-08-03,clubs,germany,Hansa Rostock,Stuttgart,H,edef767088fcf0a1
+2003-08-03,clubs,germany,Borussia M'gladbach,1 FC Koeln,H,ece04803587fb1db
+2003-08-03,clubs,germany,1 FC Koeln,Borussia M'gladbach,A,636145dd661f95ad
+2003-08-02,clubs,germany,Wolfsburg,Bochum,H,193e6f3a65c9e26d
+2003-08-02,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,A,2e26dc66c06de224
+2003-08-02,clubs,germany,Hamburger SV,Hannover 96,H,0dad850772c36082
+2003-08-02,clubs,germany,Bochum,Wolfsburg,A,f586ffaae049a797
+2003-08-02,clubs,germany,Bayer Leverkusen,Freiburg,H,570bcf3e433ddfaa
+2003-08-02,clubs,france,Strasbourg,Toulouse,A,989ee598a807eef9
+2003-08-02,clubs,france,Olympique Marseille,EA Guingamp,A,45f969945a0ae252
+2003-08-02,clubs,france,Nantes,FC Sochaux,A,1c47a877841daf6a
+2003-08-02,clubs,france,Montpellier,Rennes,H,443d7ac653a37171
+2003-08-02,clubs,france,Lens,Le Mans FC,H,b6cd71cad93bcccc
+2003-08-02,clubs,france,Le Mans FC,Lens,A,2dac03f1e7b1fb21
+2003-08-02,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+2003-08-02,clubs,france,FC Metz,AC Ajaccio,H,31dceea6663d8e3c
+2003-08-02,clubs,france,EA Guingamp,Olympique Marseille,H,0596b760ff526dda
+2003-08-02,clubs,france,Auxerre,Nice,H,d7af7b19f7f8def1
+2003-08-02,clubs,france,AC Ajaccio,FC Metz,A,ec0766c771a3e41f
+2003-07-30,clubs,UEFA CL,Vardar Skopje,CSKA Moskva,A,8a3a7ae1a704023b
+2003-07-30,clubs,UEFA CL,Tirana,Grazer AK,H,6ea8413e427a4501
+2003-07-30,clubs,UEFA CL,Shakhtar Donetsk,Sheriff,A,339d7e950a19cf99
+2003-07-30,clubs,UEFA CL,Rosenborg,Bohemians,A,839e04def0cc0ebb
+2003-07-30,clubs,UEFA CL,Rapid Bucureşti,Anderlecht,H,e711c72c81a1a714
+2003-07-30,clubs,UEFA CL,Pyunik,CSKA Sofia,H,cb1fa8599186a55c
+2003-07-30,clubs,UEFA CL,Partizan,Djurgården,H,f4f9bdfae92795bd
+2003-07-30,clubs,UEFA CL,Maribor,Dinamo Zagreb,H,08803b56fb2ed427
+2003-07-30,clubs,UEFA CL,MTK,HJK,H,e6358c6ac34735b2
+2003-07-30,clubs,UEFA CL,HJK,MTK,A,64c5c8f59a86938d
+2003-07-30,clubs,UEFA CL,Grazer AK,Tirana,A,0b4bc600dea33039
+2003-07-30,clubs,UEFA CL,Fbk Kaunas,Celtic,H,663131d09b023a06
+2003-07-30,clubs,UEFA CL,Djurgården,Partizan,A,42f3994b19fdb64b
+2003-07-30,clubs,UEFA CL,Dinamo Zagreb,Maribor,A,4a4fac4b80fd2147
+2003-07-30,clubs,UEFA CL,Celtic,Fbk Kaunas,A,5ff21c31a72bcce9
+2003-07-30,clubs,UEFA CL,CSKA Sofia,Pyunik,A,dac3a5dcc48cb13f
+2003-07-30,clubs,UEFA CL,CSKA Moskva,Vardar Skopje,H,e67085300493e4e9
+2003-07-30,clubs,UEFA CL,Bohemians,Rosenborg,H,3de4bf4a171884fb
+2003-07-30,clubs,UEFA CL,Anderlecht,Rapid Bucureşti,A,8e6ad73138ba2487
+2003-07-23,clubs,UEFA CL,Sheriff,Flora,A,4008a3f8e6287676
+2003-07-23,clubs,UEFA CL,HJK,Glentoran,H,64c5c8f59a86938d
+2003-07-23,clubs,UEFA CL,HB,Fbk Kaunas,A,c3ff27d7bb5edd6a
+2003-07-23,clubs,UEFA CL,Glentoran,HJK,A,ad051445c146d300
+2003-07-23,clubs,UEFA CL,Fbk Kaunas,HB,H,663131d09b023a06
+2003-07-16,clubs,UEFA CL,Tirana,Dinamo Tbilisi,A,6ea8413e427a4501
+2003-07-16,clubs,UEFA CL,Sheriff,Flora,H,4008a3f8e6287676
+2003-07-16,clubs,UEFA CL,HJK,Glentoran,A,64c5c8f59a86938d
+2003-07-16,clubs,UEFA CL,HB,Fbk Kaunas,H,c3ff27d7bb5edd6a
+2003-07-16,clubs,UEFA CL,Glentoran,HJK,H,ad051445c146d300
+2003-07-16,clubs,UEFA CL,Fbk Kaunas,HB,A,663131d09b023a06
+2003-07-16,clubs,UEFA CL,Dinamo Tbilisi,Tirana,H,d2f7e54219e2ab37
+2003-06-22,clubs,spain,Villarreal,Real Betis,H,8aa52fc18a48caea
+2003-06-22,clubs,spain,Celta de Vigo,FC Barcelona,A,12b31b4dfb4f7b0d
+2003-06-22,clubs,spain,Atlético Madrid,Real Sociedad,A,1ef82b6cf3def52f
+2003-06-21,clubs,spain,Recreativo Huelva,Rayo Vallecano,A,23335756b4034a7f
+2003-06-21,clubs,spain,Real Valladolid,Deportivo Alavés,A,483cca08a44a67f8
+2003-06-21,clubs,spain,Rayo Vallecano,Recreativo Huelva,H,8642602af03ae69f
+2003-06-21,clubs,spain,Racing Santander,Osasuna,H,9f3dd6df9820a704
+2003-06-21,clubs,spain,Mallorca,Malaga CF,H,8c73dae68966f7e1
+2003-06-21,clubs,spain,Malaga CF,Mallorca,A,910a80f25c09dd58
+2003-06-21,clubs,spain,Espanyol,Deportivo La Coruna,A,a5f4b83ebe727ff6
+2003-06-21,clubs,spain,Deportivo La Coruna,Espanyol,H,998b67da988e154f
+2003-06-21,clubs,spain,Deportivo Alavés,Real Valladolid,H,f4d7f7b76713f15e
+2003-06-15,clubs,spain,Villarreal,Espanyol,A,8aa52fc18a48caea
+2003-06-15,clubs,spain,Recreativo Huelva,Mallorca,H,23335756b4034a7f
+2003-06-15,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+2003-06-15,clubs,spain,Mallorca,Recreativo Huelva,A,8c73dae68966f7e1
+2003-06-15,clubs,spain,Malaga CF,Sevilla,H,910a80f25c09dd58
+2003-06-15,clubs,spain,Espanyol,Villarreal,H,a5f4b83ebe727ff6
+2003-06-15,clubs,spain,Deportivo La Coruna,Athletic Club,A,998b67da988e154f
+2003-06-15,clubs,spain,Deportivo Alavés,Osasuna,A,f4d7f7b76713f15e
+2003-06-15,clubs,spain,Celta de Vigo,Real Sociedad,H,12b31b4dfb4f7b0d
+2003-06-15,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+2003-06-14,clubs,spain,Real Valladolid,Rayo Vallecano,H,483cca08a44a67f8
+2003-06-14,clubs,spain,Rayo Vallecano,Real Valladolid,A,8642602af03ae69f
+2003-06-01,clubs,spain,Villarreal,Athletic Club,H,8aa52fc18a48caea
+2003-06-01,clubs,spain,Recreativo Huelva,Sevilla,A,23335756b4034a7f
+2003-06-01,clubs,spain,Real Valladolid,Osasuna,H,483cca08a44a67f8
+2003-06-01,clubs,spain,Rayo Vallecano,Mallorca,A,8642602af03ae69f
+2003-06-01,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+2003-06-01,clubs,spain,Mallorca,Rayo Vallecano,H,8c73dae68966f7e1
+2003-06-01,clubs,spain,Malaga CF,FC Barcelona,A,910a80f25c09dd58
+2003-06-01,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+2003-06-01,clubs,spain,Deportivo La Coruna,Atlético Madrid,H,998b67da988e154f
+2003-06-01,clubs,spain,Deportivo Alavés,Real Betis,H,f4d7f7b76713f15e
+2003-06-01,clubs,spain,Atlético Madrid,Deportivo La Coruna,A,1ef82b6cf3def52f
+2003-05-31,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+2003-05-31,clubs,turkey,Mke Ankaraguecue,Denizlispor,H,507b1759dca82a20
+2003-05-31,clubs,turkey,Malatyaspor,Trabzonspor,A,14ce8fc919d0ec21
+2003-05-31,clubs,turkey,Kocaelispor,Adanaspor,H,23e6e8e445631142
+2003-05-31,clubs,turkey,Istanbulspor,Altay Izmir,H,f2e2226035fd4f9b
+2003-05-31,clubs,turkey,Göztepe,Fenerbahçe,H,eb1ebbbc20b41e20
+2003-05-31,clubs,turkey,Elazigspor,Diyarbakirspor,A,c1addbed29447c4d
+2003-05-31,clubs,turkey,Diyarbakirspor,Elazigspor,H,3829e93988345711
+2003-05-31,clubs,turkey,Denizlispor,Mke Ankaraguecue,A,c3fcaa907edfdea1
+2003-05-31,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+2003-05-31,clubs,turkey,Altay Izmir,Istanbulspor,A,3512008f1ede8764
+2003-05-31,clubs,turkey,Adanaspor,Kocaelispor,A,68aa0c41e6ebb1bf
+2003-05-31,clubs,spain,Celta de Vigo,Real Madrid,A,12b31b4dfb4f7b0d
+2003-05-30,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+2003-05-25,clubs,turkey,Samsunspor,Genclerbirligi,A,ae9156800b369f56
+2003-05-25,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+2003-05-25,clubs,turkey,Malatyaspor,Göztepe,H,14ce8fc919d0ec21
+2003-05-25,clubs,turkey,Kocaelispor,Altay Izmir,A,23e6e8e445631142
+2003-05-25,clubs,turkey,Istanbulspor,Elazigspor,A,f2e2226035fd4f9b
+2003-05-25,clubs,turkey,Göztepe,Malatyaspor,A,eb1ebbbc20b41e20
+2003-05-25,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+2003-05-25,clubs,turkey,Elazigspor,Istanbulspor,H,c1addbed29447c4d
+2003-05-25,clubs,turkey,Diyarbakirspor,Fenerbahçe,A,3829e93988345711
+2003-05-25,clubs,turkey,Denizlispor,Trabzonspor,H,c3fcaa907edfdea1
+2003-05-25,clubs,turkey,Bursaspor,Adanaspor,A,7b7562c06b8a1f4a
+2003-05-25,clubs,turkey,Altay Izmir,Kocaelispor,H,3512008f1ede8764
+2003-05-25,clubs,turkey,Adanaspor,Bursaspor,H,68aa0c41e6ebb1bf
+2003-05-25,clubs,spain,Recreativo Huelva,FC Barcelona,H,23335756b4034a7f
+2003-05-25,clubs,spain,Real Valladolid,Real Betis,A,483cca08a44a67f8
+2003-05-25,clubs,spain,Mallorca,Sevilla,H,8c73dae68966f7e1
+2003-05-25,clubs,spain,Malaga CF,Real Sociedad,H,910a80f25c09dd58
+2003-05-25,clubs,spain,Espanyol,Deportivo Alavés,H,a5f4b83ebe727ff6
+2003-05-25,clubs,spain,Deportivo Alavés,Espanyol,A,f4d7f7b76713f15e
+2003-05-24,clubs,spain,Villarreal,Atlético Madrid,A,8aa52fc18a48caea
+2003-05-24,clubs,spain,Rayo Vallecano,Osasuna,H,8642602af03ae69f
+2003-05-24,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+2003-05-24,clubs,spain,Deportivo La Coruna,Celta de Vigo,A,998b67da988e154f
+2003-05-24,clubs,spain,Celta de Vigo,Deportivo La Coruna,H,12b31b4dfb4f7b0d
+2003-05-24,clubs,spain,Atlético Madrid,Villarreal,H,1ef82b6cf3def52f
+2003-05-24,clubs,italy,Udinese,Lazio,H,4e278bbd0184dafa
+2003-05-24,clubs,italy,Torino,Como,A,ed9b716a31c6b817
+2003-05-24,clubs,italy,Reggina Calcio,Bologna,A,48c3eac51ea31e73
+2003-05-24,clubs,italy,Piacenza Calcio,Milan,H,e5205ba2a0882c73
+2003-05-24,clubs,italy,Modena FC,Brescia Calcio,A,ba1616bc286822d6
+2003-05-24,clubs,italy,Inter,Ac Perugia Calcio,H,acd92853e730ad67
+2003-05-24,clubs,italy,Empoli,Parma,H,a41dcbdf856bdb5a
+2003-05-24,clubs,italy,Como,Torino,H,4acf860b96b3f6f2
+2003-05-24,clubs,italy,Brescia Calcio,Modena FC,H,98b8dd97b3243184
+2003-05-24,clubs,italy,Bologna,Reggina Calcio,H,6f8799f9a814f326
+2003-05-24,clubs,italy,Atalanta,Roma,A,b5a25b171e55ad02
+2003-05-24,clubs,italy,Ac Perugia Calcio,Inter,A,5a259d9a9a4b5e38
+2003-05-24,clubs,germany,Wolfsburg,Stuttgart,A,193e6f3a65c9e26d
+2003-05-24,clubs,germany,TSV 1860 Muenchen,Bochum,H,2e26dc66c06de224
+2003-05-24,clubs,germany,Hansa Rostock,Hamburger SV,A,edef767088fcf0a1
+2003-05-24,clubs,germany,Hamburger SV,Hansa Rostock,H,0dad850772c36082
+2003-05-24,clubs,germany,FC Schalke 04,Bayern München,H,b3cb1e35d67cd10e
+2003-05-24,clubs,germany,Energie Cottbus,Borussia Dortmund,A,48ed0687ee7d3601
+2003-05-24,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+2003-05-24,clubs,germany,Bochum,TSV 1860 Muenchen,A,f586ffaae049a797
+2003-05-24,clubs,germany,Bayer Leverkusen,1 FC Nuernberg,A,570bcf3e433ddfaa
+2003-05-24,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,H,2d772881db7ee61e
+2003-05-24,clubs,france,Olympique Marseille,Nantes,A,45f969945a0ae252
+2003-05-24,clubs,france,Nantes,Olympique Marseille,H,1c47a877841daf6a
+2003-05-24,clubs,france,Montpellier,Rennes,A,443d7ac653a37171
+2003-05-24,clubs,france,Lens,SC Bastia,H,b6cd71cad93bcccc
+2003-05-24,clubs,france,Girondins Bordeaux,Lille,H,a890d5fcea13fd8f
+2003-05-24,clubs,france,Estac Troyes,Monaco,A,8cfca02a985fede3
+2003-05-24,clubs,france,EA Guingamp,Olympique Lyon,A,0596b760ff526dda
+2003-05-24,clubs,france,CS Sedan,FC Sochaux,A,b8993cad60f5b619
+2003-05-24,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+2003-05-24,clubs,france,AC Ajaccio,Strasbourg,H,ec0766c771a3e41f
+2003-05-21,clubs,UEFA EL,Porto,Celtic,A,322ab9c19994c276
+2003-05-21,clubs,UEFA EL,Celtic,Porto,H,5ff21c31a72bcce9
+2003-05-20,clubs,france,Olympique Marseille,CS Sedan,H,45f969945a0ae252
+2003-05-20,clubs,france,Nantes,Estac Troyes,A,1c47a877841daf6a
+2003-05-20,clubs,france,Montpellier,Olympique Lyon,H,443d7ac653a37171
+2003-05-20,clubs,france,Lens,Le Havre,A,b6cd71cad93bcccc
+2003-05-20,clubs,france,Girondins Bordeaux,Nice,A,a890d5fcea13fd8f
+2003-05-20,clubs,france,Estac Troyes,Nantes,H,8cfca02a985fede3
+2003-05-20,clubs,france,EA Guingamp,Monaco,H,0596b760ff526dda
+2003-05-20,clubs,france,CS Sedan,Olympique Marseille,A,b8993cad60f5b619
+2003-05-20,clubs,france,Auxerre,Strasbourg,A,d7af7b19f7f8def1
+2003-05-20,clubs,france,AC Ajaccio,Lille,A,ec0766c771a3e41f
+2003-05-18,clubs,spain,Villarreal,Celta de Vigo,H,8aa52fc18a48caea
+2003-05-18,clubs,spain,Recreativo Huelva,Real Sociedad,A,23335756b4034a7f
+2003-05-18,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+2003-05-18,clubs,spain,Rayo Vallecano,Sevilla,A,8642602af03ae69f
+2003-05-18,clubs,spain,Mallorca,FC Barcelona,A,8c73dae68966f7e1
+2003-05-18,clubs,spain,Malaga CF,Real Madrid,A,910a80f25c09dd58
+2003-05-18,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+2003-05-18,clubs,spain,Deportivo Alavés,Athletic Club,H,f4d7f7b76713f15e
+2003-05-18,clubs,spain,Celta de Vigo,Villarreal,A,12b31b4dfb4f7b0d
+2003-05-17,clubs,turkey,Samsunspor,Adanaspor,H,ae9156800b369f56
+2003-05-17,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+2003-05-17,clubs,turkey,Malatyaspor,Diyarbakirspor,A,14ce8fc919d0ec21
+2003-05-17,clubs,turkey,Kocaelispor,Elazigspor,H,23e6e8e445631142
+2003-05-17,clubs,turkey,Istanbulspor,Fenerbahçe,H,f2e2226035fd4f9b
+2003-05-17,clubs,turkey,Göztepe,Denizlispor,H,eb1ebbbc20b41e20
+2003-05-17,clubs,turkey,Elazigspor,Kocaelispor,A,c1addbed29447c4d
+2003-05-17,clubs,turkey,Diyarbakirspor,Malatyaspor,H,3829e93988345711
+2003-05-17,clubs,turkey,Denizlispor,Göztepe,A,c3fcaa907edfdea1
+2003-05-17,clubs,turkey,Bursaspor,Altay Izmir,H,7b7562c06b8a1f4a
+2003-05-17,clubs,turkey,Altay Izmir,Bursaspor,A,3512008f1ede8764
+2003-05-17,clubs,turkey,Adanaspor,Samsunspor,A,68aa0c41e6ebb1bf
+2003-05-17,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+2003-05-17,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+2003-05-17,clubs,spain,Atlético Madrid,Racing Santander,A,1ef82b6cf3def52f
+2003-05-17,clubs,italy,Udinese,Ac Perugia Calcio,A,4e278bbd0184dafa
+2003-05-17,clubs,italy,Torino,Empoli,H,ed9b716a31c6b817
+2003-05-17,clubs,italy,Reggina Calcio,Juventus FC,H,48c3eac51ea31e73
+2003-05-17,clubs,italy,Piacenza Calcio,Parma,A,e5205ba2a0882c73
+2003-05-17,clubs,italy,Modena FC,Inter,H,ba1616bc286822d6
+2003-05-17,clubs,italy,Inter,Modena FC,A,acd92853e730ad67
+2003-05-17,clubs,italy,Empoli,Torino,A,a41dcbdf856bdb5a
+2003-05-17,clubs,italy,Como,Atalanta,A,4acf860b96b3f6f2
+2003-05-17,clubs,italy,Brescia Calcio,Lazio,A,98b8dd97b3243184
+2003-05-17,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+2003-05-17,clubs,italy,Atalanta,Como,H,b5a25b171e55ad02
+2003-05-17,clubs,italy,Ac Perugia Calcio,Udinese,H,5a259d9a9a4b5e38
+2003-05-17,clubs,germany,Wolfsburg,Hertha BSC Berlin,H,193e6f3a65c9e26d
+2003-05-17,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,A,2e26dc66c06de224
+2003-05-17,clubs,germany,Hansa Rostock,Arminia Bielefeld,H,edef767088fcf0a1
+2003-05-17,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+2003-05-17,clubs,germany,FC Schalke 04,Werder Bremen,A,b3cb1e35d67cd10e
+2003-05-17,clubs,germany,Energie Cottbus,1 FC Nuernberg,H,48ed0687ee7d3601
+2003-05-17,clubs,germany,Borussia M'gladbach,Hannover 96,A,ece04803587fb1db
+2003-05-17,clubs,germany,Bochum,Hamburger SV,H,f586ffaae049a797
+2003-05-17,clubs,germany,Bayer Leverkusen,TSV 1860 Muenchen,H,570bcf3e433ddfaa
+2003-05-17,clubs,germany,1 FC Nuernberg,Energie Cottbus,A,2d772881db7ee61e
+2003-05-16,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+2003-05-13,clubs,UEFA CL,Inter,Milan,H,acd92853e730ad67
+2003-05-11,clubs,turkey,Samsunspor,Altay Izmir,A,ae9156800b369f56
+2003-05-11,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+2003-05-11,clubs,turkey,Malatyaspor,Istanbulspor,H,14ce8fc919d0ec21
+2003-05-11,clubs,turkey,Istanbulspor,Malatyaspor,A,f2e2226035fd4f9b
+2003-05-11,clubs,turkey,Göztepe,Gaziantepspor,A,eb1ebbbc20b41e20
+2003-05-11,clubs,turkey,Gaziantepspor,Göztepe,H,8c2efdad726cc7f7
+2003-05-11,clubs,turkey,Elazigspor,Bursaspor,H,c1addbed29447c4d
+2003-05-11,clubs,turkey,Diyarbakirspor,Denizlispor,A,3829e93988345711
+2003-05-11,clubs,turkey,Denizlispor,Diyarbakirspor,H,c3fcaa907edfdea1
+2003-05-11,clubs,turkey,Bursaspor,Elazigspor,A,7b7562c06b8a1f4a
+2003-05-11,clubs,turkey,Altay Izmir,Samsunspor,H,3512008f1ede8764
+2003-05-11,clubs,spain,Villarreal,Valencia,A,8aa52fc18a48caea
+2003-05-11,clubs,spain,Rayo Vallecano,Real Betis,H,8642602af03ae69f
+2003-05-11,clubs,spain,Racing Santander,Celta de Vigo,A,9f3dd6df9820a704
+2003-05-11,clubs,spain,Mallorca,Real Sociedad,H,8c73dae68966f7e1
+2003-05-11,clubs,spain,Celta de Vigo,Racing Santander,H,12b31b4dfb4f7b0d
+2003-05-11,clubs,germany,FC Schalke 04,Hannover 96,H,b3cb1e35d67cd10e
+2003-05-11,clubs,germany,Bochum,Arminia Bielefeld,A,f586ffaae049a797
+2003-05-11,clubs,england,West Bromwich Albion,Newcastle United,H,bb5f2dde4d524fbe
+2003-05-11,clubs,england,Tottenham Hotspur,Blackburn Rovers,H,25a0d26910338323
+2003-05-11,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+2003-05-11,clubs,england,Charlton Athletic,Fulham,H,f6e2879beeb66a51
+2003-05-11,clubs,england,Bolton Wanderers,Middlesbrough FC,H,cb1c90722e604be3
+2003-05-11,clubs,england,Blackburn Rovers,Tottenham Hotspur,A,177b934add30b0cc
+2003-05-11,clubs,england,Birmingham City,West Ham United,H,8844a67a774f7f08
+2003-05-11,clubs,england,Aston Villa,Leeds United,A,442f0a0a1ac2f06a
+2003-05-10,clubs,turkey,Adanaspor,Beşiktaş,H,68aa0c41e6ebb1bf
+2003-05-10,clubs,spain,Recreativo Huelva,Real Madrid,H,23335756b4034a7f
+2003-05-10,clubs,spain,Real Valladolid,Athletic Club,A,483cca08a44a67f8
+2003-05-10,clubs,spain,Malaga CF,Deportivo La Coruna,H,910a80f25c09dd58
+2003-05-10,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+2003-05-10,clubs,spain,Deportivo La Coruna,Malaga CF,A,998b67da988e154f
+2003-05-10,clubs,spain,Deportivo Alavés,Atlético Madrid,A,f4d7f7b76713f15e
+2003-05-10,clubs,spain,Atlético Madrid,Deportivo Alavés,H,1ef82b6cf3def52f
+2003-05-10,clubs,italy,Udinese,Modena FC,H,4e278bbd0184dafa
+2003-05-10,clubs,italy,Torino,Roma,A,ed9b716a31c6b817
+2003-05-10,clubs,italy,Reggina Calcio,Piacenza Calcio,A,48c3eac51ea31e73
+2003-05-10,clubs,italy,Piacenza Calcio,Reggina Calcio,H,e5205ba2a0882c73
+2003-05-10,clubs,italy,Modena FC,Udinese,A,ba1616bc286822d6
+2003-05-10,clubs,italy,Inter,Parma,H,acd92853e730ad67
+2003-05-10,clubs,italy,Empoli,Atalanta,H,a41dcbdf856bdb5a
+2003-05-10,clubs,italy,Como,Chievo Verona,H,4acf860b96b3f6f2
+2003-05-10,clubs,italy,Brescia Calcio,Milan,H,98b8dd97b3243184
+2003-05-10,clubs,italy,Bologna,Lazio,H,6f8799f9a814f326
+2003-05-10,clubs,italy,Atalanta,Empoli,A,b5a25b171e55ad02
+2003-05-10,clubs,italy,Ac Perugia Calcio,Juventus FC,A,5a259d9a9a4b5e38
+2003-05-10,clubs,germany,Wolfsburg,1 FC Kaiserslautern,H,193e6f3a65c9e26d
+2003-05-10,clubs,germany,TSV 1860 Muenchen,Energie Cottbus,H,2e26dc66c06de224
+2003-05-10,clubs,germany,Hansa Rostock,Borussia M'gladbach,A,edef767088fcf0a1
+2003-05-10,clubs,germany,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+2003-05-10,clubs,germany,Energie Cottbus,TSV 1860 Muenchen,A,48ed0687ee7d3601
+2003-05-10,clubs,germany,Borussia M'gladbach,Hansa Rostock,H,ece04803587fb1db
+2003-05-10,clubs,germany,Bayer Leverkusen,Hamburger SV,A,570bcf3e433ddfaa
+2003-05-10,clubs,germany,1 FC Nuernberg,Borussia Dortmund,A,2d772881db7ee61e
+2003-05-10,clubs,france,Olympique Marseille,FC Sochaux,A,45f969945a0ae252
+2003-05-10,clubs,france,Nantes,EA Guingamp,H,1c47a877841daf6a
+2003-05-10,clubs,france,Montpellier,Monaco,A,443d7ac653a37171
+2003-05-10,clubs,france,Lens,Estac Troyes,H,b6cd71cad93bcccc
+2003-05-10,clubs,france,Girondins Bordeaux,Le Havre,H,a890d5fcea13fd8f
+2003-05-10,clubs,france,Estac Troyes,Lens,A,8cfca02a985fede3
+2003-05-10,clubs,france,EA Guingamp,Nantes,A,0596b760ff526dda
+2003-05-10,clubs,france,CS Sedan,SC Bastia,H,b8993cad60f5b619
+2003-05-10,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+2003-05-10,clubs,france,AC Ajaccio,Nice,H,ec0766c771a3e41f
+2003-05-09,clubs,turkey,Kocaelispor,Fenerbahçe,A,23e6e8e445631142
+2003-05-07,clubs,UEFA CL,Inter,Milan,A,acd92853e730ad67
+2003-05-04,clubs,turkey,Mke Ankaraguecue,Göztepe,A,507b1759dca82a20
+2003-05-04,clubs,turkey,Malatyaspor,Kocaelispor,A,14ce8fc919d0ec21
+2003-05-04,clubs,turkey,Kocaelispor,Malatyaspor,H,23e6e8e445631142
+2003-05-04,clubs,turkey,Göztepe,Mke Ankaraguecue,H,eb1ebbbc20b41e20
+2003-05-04,clubs,turkey,Gaziantepspor,Diyarbakirspor,A,8c2efdad726cc7f7
+2003-05-04,clubs,turkey,Diyarbakirspor,Gaziantepspor,H,3829e93988345711
+2003-05-04,clubs,spain,Villarreal,Malaga CF,H,8aa52fc18a48caea
+2003-05-04,clubs,spain,Recreativo Huelva,Deportivo La Coruna,A,23335756b4034a7f
+2003-05-04,clubs,spain,Real Valladolid,Atlético Madrid,H,483cca08a44a67f8
+2003-05-04,clubs,spain,Rayo Vallecano,FC Barcelona,A,8642602af03ae69f
+2003-05-04,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+2003-05-04,clubs,spain,Malaga CF,Villarreal,A,910a80f25c09dd58
+2003-05-04,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+2003-05-04,clubs,spain,Deportivo La Coruna,Recreativo Huelva,H,998b67da988e154f
+2003-05-04,clubs,spain,Deportivo Alavés,Celta de Vigo,H,f4d7f7b76713f15e
+2003-05-04,clubs,spain,Celta de Vigo,Deportivo Alavés,A,12b31b4dfb4f7b0d
+2003-05-04,clubs,spain,Atlético Madrid,Real Valladolid,A,1ef82b6cf3def52f
+2003-05-04,clubs,italy,Udinese,Torino,A,4e278bbd0184dafa
+2003-05-04,clubs,italy,Torino,Udinese,H,ed9b716a31c6b817
+2003-05-04,clubs,italy,Reggina Calcio,Roma,H,48c3eac51ea31e73
+2003-05-04,clubs,italy,Piacenza Calcio,Chievo Verona,A,e5205ba2a0882c73
+2003-05-04,clubs,italy,Modena FC,Empoli,H,ba1616bc286822d6
+2003-05-04,clubs,italy,Inter,Atalanta,A,acd92853e730ad67
+2003-05-04,clubs,italy,Empoli,Modena FC,A,a41dcbdf856bdb5a
+2003-05-04,clubs,italy,Como,Milan,A,4acf860b96b3f6f2
+2003-05-04,clubs,italy,Brescia Calcio,Ac Perugia Calcio,A,98b8dd97b3243184
+2003-05-04,clubs,italy,Bologna,Parma,A,6f8799f9a814f326
+2003-05-04,clubs,italy,Atalanta,Inter,H,b5a25b171e55ad02
+2003-05-04,clubs,italy,Ac Perugia Calcio,Brescia Calcio,H,5a259d9a9a4b5e38
+2003-05-04,clubs,germany,Hansa Rostock,FC Schalke 04,H,edef767088fcf0a1
+2003-05-04,clubs,germany,FC Schalke 04,Hansa Rostock,A,b3cb1e35d67cd10e
+2003-05-04,clubs,germany,Bayer Leverkusen,Arminia Bielefeld,H,570bcf3e433ddfaa
+2003-05-03,clubs,turkey,Samsunspor,Elazigspor,H,ae9156800b369f56
+2003-05-03,clubs,turkey,Istanbulspor,Denizlispor,H,f2e2226035fd4f9b
+2003-05-03,clubs,turkey,Elazigspor,Samsunspor,A,c1addbed29447c4d
+2003-05-03,clubs,turkey,Denizlispor,Istanbulspor,A,c3fcaa907edfdea1
+2003-05-03,clubs,turkey,Bursaspor,Fenerbahçe,H,7b7562c06b8a1f4a
+2003-05-03,clubs,turkey,Altay Izmir,Beşiktaş,A,3512008f1ede8764
+2003-05-03,clubs,turkey,Adanaspor,Genclerbirligi,A,68aa0c41e6ebb1bf
+2003-05-03,clubs,spain,Mallorca,Real Madrid,A,8c73dae68966f7e1
+2003-05-03,clubs,germany,Wolfsburg,Borussia Dortmund,A,193e6f3a65c9e26d
+2003-05-03,clubs,germany,TSV 1860 Muenchen,1 FC Nuernberg,A,2e26dc66c06de224
+2003-05-03,clubs,germany,Hamburger SV,Energie Cottbus,A,0dad850772c36082
+2003-05-03,clubs,germany,Energie Cottbus,Hamburger SV,H,48ed0687ee7d3601
+2003-05-03,clubs,germany,Borussia M'gladbach,Bochum,A,ece04803587fb1db
+2003-05-03,clubs,germany,Bochum,Borussia M'gladbach,H,f586ffaae049a797
+2003-05-03,clubs,germany,1 FC Nuernberg,TSV 1860 Muenchen,H,2d772881db7ee61e
+2003-05-03,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+2003-05-03,clubs,france,Nantes,Montpellier,A,1c47a877841daf6a
+2003-05-03,clubs,france,Montpellier,Nantes,H,443d7ac653a37171
+2003-05-03,clubs,france,Lens,EA Guingamp,A,b6cd71cad93bcccc
+2003-05-03,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+2003-05-03,clubs,france,Estac Troyes,FC Sochaux,H,8cfca02a985fede3
+2003-05-03,clubs,france,EA Guingamp,Lens,H,0596b760ff526dda
+2003-05-03,clubs,france,CS Sedan,Nice,A,b8993cad60f5b619
+2003-05-03,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+2003-05-03,clubs,france,AC Ajaccio,Le Havre,A,ec0766c771a3e41f
+2003-05-03,clubs,england,West Bromwich Albion,Blackburn Rovers,A,bb5f2dde4d524fbe
+2003-05-03,clubs,england,Tottenham Hotspur,Middlesbrough FC,A,25a0d26910338323
+2003-05-03,clubs,england,Sunderland AFC,Aston Villa,A,1c0494cfc987fbe2
+2003-05-03,clubs,england,Charlton Athletic,Manchester United,A,f6e2879beeb66a51
+2003-05-03,clubs,england,Bolton Wanderers,Southampton,A,cb1c90722e604be3
+2003-05-03,clubs,england,Blackburn Rovers,West Bromwich Albion,H,177b934add30b0cc
+2003-05-03,clubs,england,Birmingham City,Newcastle United,A,8844a67a774f7f08
+2003-05-03,clubs,england,Aston Villa,Sunderland AFC,H,442f0a0a1ac2f06a
+2003-04-27,clubs,turkey,Malatyaspor,Bursaspor,H,14ce8fc919d0ec21
+2003-04-27,clubs,turkey,Istanbulspor,Gaziantepspor,A,f2e2226035fd4f9b
+2003-04-27,clubs,turkey,Göztepe,Trabzonspor,A,eb1ebbbc20b41e20
+2003-04-27,clubs,turkey,Gaziantepspor,Istanbulspor,H,8c2efdad726cc7f7
+2003-04-27,clubs,turkey,Bursaspor,Malatyaspor,A,7b7562c06b8a1f4a
+2003-04-27,clubs,turkey,Altay Izmir,Genclerbirligi,H,3512008f1ede8764
+2003-04-27,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+2003-04-27,clubs,spain,Villarreal,Recreativo Huelva,A,8aa52fc18a48caea
+2003-04-27,clubs,spain,Recreativo Huelva,Villarreal,H,23335756b4034a7f
+2003-04-27,clubs,spain,Real Valladolid,Celta de Vigo,A,483cca08a44a67f8
+2003-04-27,clubs,spain,Rayo Vallecano,Espanyol,H,8642602af03ae69f
+2003-04-27,clubs,spain,Racing Santander,Malaga CF,A,9f3dd6df9820a704
+2003-04-27,clubs,spain,Mallorca,Deportivo La Coruna,H,8c73dae68966f7e1
+2003-04-27,clubs,spain,Malaga CF,Racing Santander,H,910a80f25c09dd58
+2003-04-27,clubs,spain,Espanyol,Rayo Vallecano,A,a5f4b83ebe727ff6
+2003-04-27,clubs,spain,Deportivo La Coruna,Mallorca,A,998b67da988e154f
+2003-04-27,clubs,spain,Deportivo Alavés,Valencia,A,f4d7f7b76713f15e
+2003-04-27,clubs,spain,Celta de Vigo,Real Valladolid,H,12b31b4dfb4f7b0d
+2003-04-27,clubs,italy,Udinese,Empoli,A,4e278bbd0184dafa
+2003-04-27,clubs,italy,Reggina Calcio,Parma,H,48c3eac51ea31e73
+2003-04-27,clubs,italy,Piacenza Calcio,Ac Perugia Calcio,H,e5205ba2a0882c73
+2003-04-27,clubs,italy,Modena FC,Como,A,ba1616bc286822d6
+2003-04-27,clubs,italy,Inter,Lazio,H,acd92853e730ad67
+2003-04-27,clubs,italy,Empoli,Udinese,H,a41dcbdf856bdb5a
+2003-04-27,clubs,italy,Como,Modena FC,H,4acf860b96b3f6f2
+2003-04-27,clubs,italy,Brescia Calcio,Juventus FC,A,98b8dd97b3243184
+2003-04-27,clubs,italy,Bologna,Chievo Verona,H,6f8799f9a814f326
+2003-04-27,clubs,italy,Ac Perugia Calcio,Piacenza Calcio,A,5a259d9a9a4b5e38
+2003-04-27,clubs,germany,Energie Cottbus,Arminia Bielefeld,A,48ed0687ee7d3601
+2003-04-27,clubs,england,Tottenham Hotspur,Manchester United,H,25a0d26910338323
+2003-04-26,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+2003-04-26,clubs,turkey,Mke Ankaraguecue,Diyarbakirspor,H,507b1759dca82a20
+2003-04-26,clubs,turkey,Kocaelispor,Denizlispor,A,23e6e8e445631142
+2003-04-26,clubs,turkey,Elazigspor,Beşiktaş,H,c1addbed29447c4d
+2003-04-26,clubs,turkey,Diyarbakirspor,Mke Ankaraguecue,A,3829e93988345711
+2003-04-26,clubs,turkey,Denizlispor,Kocaelispor,H,c3fcaa907edfdea1
+2003-04-26,clubs,spain,Atlético Madrid,Osasuna,H,1ef82b6cf3def52f
+2003-04-26,clubs,italy,Torino,Atalanta,A,ed9b716a31c6b817
+2003-04-26,clubs,italy,Atalanta,Torino,H,b5a25b171e55ad02
+2003-04-26,clubs,germany,Wolfsburg,Bayern München,H,193e6f3a65c9e26d
+2003-04-26,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,H,2e26dc66c06de224
+2003-04-26,clubs,germany,Hansa Rostock,Stuttgart,A,edef767088fcf0a1
+2003-04-26,clubs,germany,Hamburger SV,1 FC Nuernberg,H,0dad850772c36082
+2003-04-26,clubs,germany,FC Schalke 04,Bochum,H,b3cb1e35d67cd10e
+2003-04-26,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+2003-04-26,clubs,germany,Bochum,FC Schalke 04,A,f586ffaae049a797
+2003-04-26,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,A,570bcf3e433ddfaa
+2003-04-26,clubs,germany,1 FC Nuernberg,Hamburger SV,A,2d772881db7ee61e
+2003-04-26,clubs,england,West Bromwich Albion,Liverpool,H,bb5f2dde4d524fbe
+2003-04-26,clubs,england,Sunderland AFC,Newcastle United,H,1c0494cfc987fbe2
+2003-04-26,clubs,england,Charlton Athletic,Southampton,H,f6e2879beeb66a51
+2003-04-26,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+2003-04-26,clubs,england,Blackburn Rovers,Leeds United,A,177b934add30b0cc
+2003-04-26,clubs,england,Birmingham City,Middlesbrough FC,H,8844a67a774f7f08
+2003-04-24,clubs,UEFA EL,Porto,Lazio,A,322ab9c19994c276
+2003-04-24,clubs,UEFA EL,Celtic,Boavista FC,A,5ff21c31a72bcce9
+2003-04-24,clubs,UEFA EL,Boavista FC,Celtic,H,ae581823724356b5
+2003-04-22,clubs,UEFA CL,Inter,Valencia,A,acd92853e730ad67
+2003-04-21,clubs,england,West Bromwich Albion,Tottenham Hotspur,H,bb5f2dde4d524fbe
+2003-04-21,clubs,england,Tottenham Hotspur,West Bromwich Albion,A,25a0d26910338323
+2003-04-21,clubs,england,Sunderland AFC,Manchester City,A,1c0494cfc987fbe2
+2003-04-21,clubs,england,Charlton Athletic,Liverpool,A,f6e2879beeb66a51
+2003-04-21,clubs,england,Bolton Wanderers,Blackburn Rovers,A,cb1c90722e604be3
+2003-04-21,clubs,england,Blackburn Rovers,Bolton Wanderers,H,177b934add30b0cc
+2003-04-21,clubs,england,Birmingham City,Southampton,H,8844a67a774f7f08
+2003-04-20,clubs,turkey,Kocaelispor,Gaziantepspor,H,23e6e8e445631142
+2003-04-20,clubs,turkey,Gaziantepspor,Kocaelispor,A,8c2efdad726cc7f7
+2003-04-20,clubs,turkey,Denizlispor,Bursaspor,A,c3fcaa907edfdea1
+2003-04-20,clubs,turkey,Bursaspor,Denizlispor,H,7b7562c06b8a1f4a
+2003-04-20,clubs,turkey,Altay Izmir,Adanaspor,A,3512008f1ede8764
+2003-04-20,clubs,turkey,Adanaspor,Altay Izmir,H,68aa0c41e6ebb1bf
+2003-04-20,clubs,spain,Recreativo Huelva,Racing Santander,A,23335756b4034a7f
+2003-04-20,clubs,spain,Rayo Vallecano,Real Sociedad,A,8642602af03ae69f
+2003-04-20,clubs,spain,Racing Santander,Recreativo Huelva,H,9f3dd6df9820a704
+2003-04-20,clubs,spain,Malaga CF,Deportivo Alavés,A,910a80f25c09dd58
+2003-04-20,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+2003-04-20,clubs,spain,Deportivo La Coruna,Sevilla,H,998b67da988e154f
+2003-04-20,clubs,spain,Deportivo Alavés,Malaga CF,H,f4d7f7b76713f15e
+2003-04-20,clubs,spain,Celta de Vigo,Osasuna,A,12b31b4dfb4f7b0d
+2003-04-20,clubs,spain,Atlético Madrid,Real Betis,A,1ef82b6cf3def52f
+2003-04-20,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+2003-04-20,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+2003-04-20,clubs,germany,Bayer Leverkusen,FC Schalke 04,H,570bcf3e433ddfaa
+2003-04-20,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+2003-04-20,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+2003-04-19,clubs,turkey,Samsunspor,Malatyaspor,H,ae9156800b369f56
+2003-04-19,clubs,turkey,Mke Ankaraguecue,Istanbulspor,A,507b1759dca82a20
+2003-04-19,clubs,turkey,Malatyaspor,Samsunspor,A,14ce8fc919d0ec21
+2003-04-19,clubs,turkey,Istanbulspor,Mke Ankaraguecue,H,f2e2226035fd4f9b
+2003-04-19,clubs,turkey,Elazigspor,Genclerbirligi,A,c1addbed29447c4d
+2003-04-19,clubs,turkey,Diyarbakirspor,Trabzonspor,H,3829e93988345711
+2003-04-19,clubs,spain,Villarreal,Mallorca,H,8aa52fc18a48caea
+2003-04-19,clubs,spain,Real Valladolid,Valencia,H,483cca08a44a67f8
+2003-04-19,clubs,spain,Mallorca,Villarreal,A,8c73dae68966f7e1
+2003-04-19,clubs,italy,Udinese,Como,H,4e278bbd0184dafa
+2003-04-19,clubs,italy,Torino,Parma,A,ed9b716a31c6b817
+2003-04-19,clubs,italy,Reggina Calcio,Chievo Verona,A,48c3eac51ea31e73
+2003-04-19,clubs,italy,Piacenza Calcio,Lazio,A,e5205ba2a0882c73
+2003-04-19,clubs,italy,Modena FC,Bologna,H,ba1616bc286822d6
+2003-04-19,clubs,italy,Inter,Brescia Calcio,A,acd92853e730ad67
+2003-04-19,clubs,italy,Empoli,Milan,A,a41dcbdf856bdb5a
+2003-04-19,clubs,italy,Como,Udinese,A,4acf860b96b3f6f2
+2003-04-19,clubs,italy,Brescia Calcio,Inter,H,98b8dd97b3243184
+2003-04-19,clubs,italy,Bologna,Modena FC,A,6f8799f9a814f326
+2003-04-19,clubs,italy,Atalanta,Ac Perugia Calcio,A,b5a25b171e55ad02
+2003-04-19,clubs,italy,Ac Perugia Calcio,Atalanta,H,5a259d9a9a4b5e38
+2003-04-19,clubs,germany,Wolfsburg,Werder Bremen,A,193e6f3a65c9e26d
+2003-04-19,clubs,germany,TSV 1860 Muenchen,Hamburger SV,H,2e26dc66c06de224
+2003-04-19,clubs,germany,Hansa Rostock,Hertha BSC Berlin,H,edef767088fcf0a1
+2003-04-19,clubs,germany,Hamburger SV,TSV 1860 Muenchen,A,0dad850772c36082
+2003-04-19,clubs,germany,Energie Cottbus,Borussia M'gladbach,H,48ed0687ee7d3601
+2003-04-19,clubs,germany,Borussia M'gladbach,Energie Cottbus,A,ece04803587fb1db
+2003-04-19,clubs,germany,1 FC Nuernberg,Arminia Bielefeld,H,2d772881db7ee61e
+2003-04-19,clubs,france,Nantes,PSG,H,1c47a877841daf6a
+2003-04-19,clubs,france,Montpellier,SC Bastia,A,443d7ac653a37171
+2003-04-19,clubs,france,Girondins Bordeaux,AC Ajaccio,A,a890d5fcea13fd8f
+2003-04-19,clubs,france,Estac Troyes,CS Sedan,A,8cfca02a985fede3
+2003-04-19,clubs,france,EA Guingamp,FC Sochaux,A,0596b760ff526dda
+2003-04-19,clubs,france,CS Sedan,Estac Troyes,H,b8993cad60f5b619
+2003-04-19,clubs,france,Auxerre,Le Havre,H,d7af7b19f7f8def1
+2003-04-19,clubs,france,AC Ajaccio,Girondins Bordeaux,H,ec0766c771a3e41f
+2003-04-19,clubs,england,West Bromwich Albion,Sunderland AFC,A,bb5f2dde4d524fbe
+2003-04-19,clubs,england,Sunderland AFC,West Bromwich Albion,H,1c0494cfc987fbe2
+2003-04-19,clubs,england,Charlton Athletic,Birmingham City,H,f6e2879beeb66a51
+2003-04-19,clubs,england,Bolton Wanderers,West Ham United,H,cb1c90722e604be3
+2003-04-19,clubs,england,Blackburn Rovers,Manchester United,A,177b934add30b0cc
+2003-04-19,clubs,england,Birmingham City,Charlton Athletic,A,8844a67a774f7f08
+2003-04-18,clubs,turkey,Göztepe,Galatasaray,H,eb1ebbbc20b41e20
+2003-04-18,clubs,england,Tottenham Hotspur,Manchester City,H,25a0d26910338323
+2003-04-16,clubs,turkey,Diyarbakirspor,Beşiktaş,H,3829e93988345711
+2003-04-16,clubs,turkey,Denizlispor,Fenerbahçe,H,c3fcaa907edfdea1
+2003-04-13,clubs,turkey,Mke Ankaraguecue,Kocaelispor,H,507b1759dca82a20
+2003-04-13,clubs,turkey,Kocaelispor,Mke Ankaraguecue,A,23e6e8e445631142
+2003-04-13,clubs,turkey,Istanbulspor,Trabzonspor,A,f2e2226035fd4f9b
+2003-04-13,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+2003-04-13,clubs,turkey,Elazigspor,Adanaspor,H,c1addbed29447c4d
+2003-04-13,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+2003-04-13,clubs,turkey,Adanaspor,Elazigspor,A,68aa0c41e6ebb1bf
+2003-04-13,clubs,spain,Recreativo Huelva,Deportivo Alavés,H,23335756b4034a7f
+2003-04-13,clubs,spain,Real Valladolid,Malaga CF,A,483cca08a44a67f8
+2003-04-13,clubs,spain,Rayo Vallecano,Athletic Club,H,8642602af03ae69f
+2003-04-13,clubs,spain,Racing Santander,Mallorca,A,9f3dd6df9820a704
+2003-04-13,clubs,spain,Mallorca,Racing Santander,H,8c73dae68966f7e1
+2003-04-13,clubs,spain,Malaga CF,Real Valladolid,H,910a80f25c09dd58
+2003-04-13,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+2003-04-13,clubs,spain,Deportivo Alavés,Recreativo Huelva,A,f4d7f7b76713f15e
+2003-04-13,clubs,spain,Celta de Vigo,Real Betis,H,12b31b4dfb4f7b0d
+2003-04-13,clubs,spain,Atlético Madrid,Espanyol,H,1ef82b6cf3def52f
+2003-04-13,clubs,italy,Udinese,Brescia Calcio,H,4e278bbd0184dafa
+2003-04-13,clubs,italy,Torino,Piacenza Calcio,H,ed9b716a31c6b817
+2003-04-13,clubs,italy,Reggina Calcio,Atalanta,A,48c3eac51ea31e73
+2003-04-13,clubs,italy,Piacenza Calcio,Torino,A,e5205ba2a0882c73
+2003-04-13,clubs,italy,Modena FC,Lazio,H,ba1616bc286822d6
+2003-04-13,clubs,italy,Empoli,Chievo Verona,H,a41dcbdf856bdb5a
+2003-04-13,clubs,italy,Brescia Calcio,Udinese,A,98b8dd97b3243184
+2003-04-13,clubs,italy,Bologna,Juventus FC,H,6f8799f9a814f326
+2003-04-13,clubs,italy,Atalanta,Reggina Calcio,H,b5a25b171e55ad02
+2003-04-13,clubs,germany,Wolfsburg,Hannover 96,H,193e6f3a65c9e26d
+2003-04-13,clubs,germany,FC Schalke 04,Energie Cottbus,H,b3cb1e35d67cd10e
+2003-04-13,clubs,germany,Energie Cottbus,FC Schalke 04,A,48ed0687ee7d3601
+2003-04-12,clubs,turkey,Samsunspor,Denizlispor,A,ae9156800b369f56
+2003-04-12,clubs,turkey,Malatyaspor,Beşiktaş,H,14ce8fc919d0ec21
+2003-04-12,clubs,turkey,Göztepe,Diyarbakirspor,H,eb1ebbbc20b41e20
+2003-04-12,clubs,turkey,Diyarbakirspor,Göztepe,A,3829e93988345711
+2003-04-12,clubs,turkey,Denizlispor,Samsunspor,H,c3fcaa907edfdea1
+2003-04-12,clubs,spain,Villarreal,Sevilla,A,8aa52fc18a48caea
+2003-04-12,clubs,spain,Deportivo La Coruna,FC Barcelona,A,998b67da988e154f
+2003-04-12,clubs,italy,Inter,Milan,H,acd92853e730ad67
+2003-04-12,clubs,italy,Como,Ac Perugia Calcio,H,4acf860b96b3f6f2
+2003-04-12,clubs,italy,Ac Perugia Calcio,Como,A,5a259d9a9a4b5e38
+2003-04-12,clubs,germany,TSV 1860 Muenchen,Arminia Bielefeld,A,2e26dc66c06de224
+2003-04-12,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,A,edef767088fcf0a1
+2003-04-12,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+2003-04-12,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,H,ece04803587fb1db
+2003-04-12,clubs,germany,Bochum,Hertha BSC Berlin,A,f586ffaae049a797
+2003-04-12,clubs,germany,Bayer Leverkusen,Stuttgart,A,570bcf3e433ddfaa
+2003-04-12,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,A,2d772881db7ee61e
+2003-04-12,clubs,france,Olympique Marseille,Estac Troyes,A,45f969945a0ae252
+2003-04-12,clubs,france,Nantes,Strasbourg,A,1c47a877841daf6a
+2003-04-12,clubs,france,Montpellier,FC Sochaux,H,443d7ac653a37171
+2003-04-12,clubs,france,Lens,PSG,A,b6cd71cad93bcccc
+2003-04-12,clubs,france,Estac Troyes,Olympique Marseille,H,8cfca02a985fede3
+2003-04-12,clubs,france,EA Guingamp,SC Bastia,H,0596b760ff526dda
+2003-04-12,clubs,france,CS Sedan,Lille,A,b8993cad60f5b619
+2003-04-12,clubs,france,Auxerre,Nice,A,d7af7b19f7f8def1
+2003-04-12,clubs,france,AC Ajaccio,Monaco,H,ec0766c771a3e41f
+2003-04-12,clubs,england,West Bromwich Albion,Everton,H,bb5f2dde4d524fbe
+2003-04-12,clubs,england,Tottenham Hotspur,Leeds United,A,25a0d26910338323
+2003-04-12,clubs,england,Sunderland AFC,Birmingham City,A,1c0494cfc987fbe2
+2003-04-12,clubs,england,Fulham,Liverpool,A,7af53c867a8e37e0
+2003-04-12,clubs,england,Charlton Athletic,Blackburn Rovers,A,f6e2879beeb66a51
+2003-04-12,clubs,england,Bolton Wanderers,Chelsea,A,cb1c90722e604be3
+2003-04-12,clubs,england,Blackburn Rovers,Charlton Athletic,H,177b934add30b0cc
+2003-04-12,clubs,england,Birmingham City,Sunderland AFC,H,8844a67a774f7f08
+2003-04-11,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+2003-04-11,clubs,france,Girondins Bordeaux,Olympique Lyon,H,a890d5fcea13fd8f
+2003-04-10,clubs,UEFA EL,Porto,Lazio,H,322ab9c19994c276
+2003-04-10,clubs,UEFA EL,Celtic,Boavista FC,H,5ff21c31a72bcce9
+2003-04-10,clubs,UEFA EL,Boavista FC,Celtic,A,ae581823724356b5
+2003-04-09,clubs,UEFA CL,Inter,Valencia,H,acd92853e730ad67
+2003-04-08,clubs,france,CS Sedan,Auxerre,A,b8993cad60f5b619
+2003-04-08,clubs,france,Auxerre,CS Sedan,H,d7af7b19f7f8def1
+2003-04-07,clubs,england,Fulham,Blackburn Rovers,H,7af53c867a8e37e0
+2003-04-07,clubs,england,Blackburn Rovers,Fulham,A,177b934add30b0cc
+2003-04-06,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+2003-04-06,clubs,turkey,Istanbulspor,Göztepe,H,f2e2226035fd4f9b
+2003-04-06,clubs,turkey,Göztepe,Istanbulspor,A,eb1ebbbc20b41e20
+2003-04-06,clubs,turkey,Elazigspor,Altay Izmir,A,c1addbed29447c4d
+2003-04-06,clubs,turkey,Diyarbakirspor,Galatasaray,H,3829e93988345711
+2003-04-06,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+2003-04-06,clubs,turkey,Altay Izmir,Elazigspor,H,3512008f1ede8764
+2003-04-06,clubs,turkey,Adanaspor,Fenerbahçe,H,68aa0c41e6ebb1bf
+2003-04-06,clubs,spain,Recreativo Huelva,Real Valladolid,A,23335756b4034a7f
+2003-04-06,clubs,spain,Real Valladolid,Recreativo Huelva,H,483cca08a44a67f8
+2003-04-06,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2003-04-06,clubs,spain,Mallorca,Deportivo Alavés,A,8c73dae68966f7e1
+2003-04-06,clubs,spain,Malaga CF,Osasuna,A,910a80f25c09dd58
+2003-04-06,clubs,spain,Deportivo La Coruna,Real Sociedad,H,998b67da988e154f
+2003-04-06,clubs,spain,Deportivo Alavés,Mallorca,H,f4d7f7b76713f15e
+2003-04-06,clubs,spain,Atlético Madrid,Athletic Club,A,1ef82b6cf3def52f
+2003-04-06,clubs,italy,Udinese,Chievo Verona,A,4e278bbd0184dafa
+2003-04-06,clubs,italy,Reggina Calcio,Empoli,H,48c3eac51ea31e73
+2003-04-06,clubs,italy,Piacenza Calcio,Modena FC,H,e5205ba2a0882c73
+2003-04-06,clubs,italy,Modena FC,Piacenza Calcio,A,ba1616bc286822d6
+2003-04-06,clubs,italy,Inter,Roma,H,acd92853e730ad67
+2003-04-06,clubs,italy,Empoli,Reggina Calcio,A,a41dcbdf856bdb5a
+2003-04-06,clubs,italy,Como,Lazio,A,4acf860b96b3f6f2
+2003-04-06,clubs,italy,Brescia Calcio,Atalanta,H,98b8dd97b3243184
+2003-04-06,clubs,italy,Bologna,Ac Perugia Calcio,A,6f8799f9a814f326
+2003-04-06,clubs,italy,Atalanta,Brescia Calcio,A,b5a25b171e55ad02
+2003-04-06,clubs,italy,Ac Perugia Calcio,Bologna,H,5a259d9a9a4b5e38
+2003-04-06,clubs,germany,Wolfsburg,Hansa Rostock,A,193e6f3a65c9e26d
+2003-04-06,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,H,2e26dc66c06de224
+2003-04-06,clubs,germany,Hansa Rostock,Wolfsburg,H,edef767088fcf0a1
+2003-04-06,clubs,germany,Borussia M'gladbach,TSV 1860 Muenchen,A,ece04803587fb1db
+2003-04-05,clubs,turkey,Samsunspor,Gaziantepspor,H,ae9156800b369f56
+2003-04-05,clubs,turkey,Malatyaspor,Genclerbirligi,A,14ce8fc919d0ec21
+2003-04-05,clubs,turkey,Kocaelispor,Trabzonspor,H,23e6e8e445631142
+2003-04-05,clubs,turkey,Gaziantepspor,Samsunspor,A,8c2efdad726cc7f7
+2003-04-05,clubs,turkey,Denizlispor,Beşiktaş,A,c3fcaa907edfdea1
+2003-04-05,clubs,spain,Villarreal,FC Barcelona,H,8aa52fc18a48caea
+2003-04-05,clubs,spain,Rayo Vallecano,Real Madrid,A,8642602af03ae69f
+2003-04-05,clubs,spain,Espanyol,Celta de Vigo,H,a5f4b83ebe727ff6
+2003-04-05,clubs,spain,Celta de Vigo,Espanyol,A,12b31b4dfb4f7b0d
+2003-04-05,clubs,italy,Torino,Juventus FC,A,ed9b716a31c6b817
+2003-04-05,clubs,germany,Hamburger SV,Arminia Bielefeld,H,0dad850772c36082
+2003-04-05,clubs,germany,FC Schalke 04,1 FC Nuernberg,A,b3cb1e35d67cd10e
+2003-04-05,clubs,germany,Energie Cottbus,Stuttgart,H,48ed0687ee7d3601
+2003-04-05,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+2003-04-05,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,H,570bcf3e433ddfaa
+2003-04-05,clubs,germany,1 FC Nuernberg,FC Schalke 04,H,2d772881db7ee61e
+2003-04-05,clubs,france,Olympique Marseille,EA Guingamp,H,45f969945a0ae252
+2003-04-05,clubs,france,Nantes,Lille,H,1c47a877841daf6a
+2003-04-05,clubs,france,Montpellier,CS Sedan,A,443d7ac653a37171
+2003-04-05,clubs,france,Lens,Strasbourg,H,b6cd71cad93bcccc
+2003-04-05,clubs,france,Girondins Bordeaux,Rennes,A,a890d5fcea13fd8f
+2003-04-05,clubs,france,Estac Troyes,SC Bastia,A,8cfca02a985fede3
+2003-04-05,clubs,france,EA Guingamp,Olympique Marseille,A,0596b760ff526dda
+2003-04-05,clubs,france,CS Sedan,Montpellier,H,b8993cad60f5b619
+2003-04-05,clubs,france,Auxerre,AC Ajaccio,H,d7af7b19f7f8def1
+2003-04-05,clubs,france,AC Ajaccio,Auxerre,A,ec0766c771a3e41f
+2003-04-05,clubs,england,West Bromwich Albion,Middlesbrough FC,A,bb5f2dde4d524fbe
+2003-04-05,clubs,england,Tottenham Hotspur,Birmingham City,H,25a0d26910338323
+2003-04-05,clubs,england,Sunderland AFC,Chelsea,H,1c0494cfc987fbe2
+2003-04-05,clubs,england,Charlton Athletic,Leeds United,H,f6e2879beeb66a51
+2003-04-05,clubs,england,Bolton Wanderers,Manchester City,H,cb1c90722e604be3
+2003-04-05,clubs,england,Birmingham City,Tottenham Hotspur,A,8844a67a774f7f08
+2003-03-24,clubs,england,Tottenham Hotspur,Bolton Wanderers,A,25a0d26910338323
+2003-03-24,clubs,england,Bolton Wanderers,Tottenham Hotspur,H,cb1c90722e604be3
+2003-03-23,clubs,turkey,Kocaelispor,Göztepe,A,23e6e8e445631142
+2003-03-23,clubs,turkey,Göztepe,Kocaelispor,H,eb1ebbbc20b41e20
+2003-03-23,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+2003-03-23,clubs,turkey,Elazigspor,Galatasaray,A,c1addbed29447c4d
+2003-03-23,clubs,turkey,Denizlispor,Genclerbirligi,H,c3fcaa907edfdea1
+2003-03-23,clubs,turkey,Bursaspor,Trabzonspor,A,7b7562c06b8a1f4a
+2003-03-23,clubs,spain,Villarreal,Real Sociedad,A,8aa52fc18a48caea
+2003-03-23,clubs,spain,Recreativo Huelva,Osasuna,H,23335756b4034a7f
+2003-03-23,clubs,spain,Real Valladolid,Mallorca,A,483cca08a44a67f8
+2003-03-23,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+2003-03-23,clubs,spain,Mallorca,Real Valladolid,H,8c73dae68966f7e1
+2003-03-23,clubs,spain,Malaga CF,Real Betis,H,910a80f25c09dd58
+2003-03-23,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+2003-03-23,clubs,spain,Deportivo La Coruna,Real Madrid,A,998b67da988e154f
+2003-03-23,clubs,spain,Deportivo Alavés,Sevilla,A,f4d7f7b76713f15e
+2003-03-23,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+2003-03-23,clubs,italy,Udinese,Inter,H,4e278bbd0184dafa
+2003-03-23,clubs,italy,Torino,Ac Perugia Calcio,H,ed9b716a31c6b817
+2003-03-23,clubs,italy,Piacenza Calcio,Roma,A,e5205ba2a0882c73
+2003-03-23,clubs,italy,Inter,Udinese,A,acd92853e730ad67
+2003-03-23,clubs,italy,Empoli,Brescia Calcio,H,a41dcbdf856bdb5a
+2003-03-23,clubs,italy,Como,Bologna,H,4acf860b96b3f6f2
+2003-03-23,clubs,italy,Brescia Calcio,Empoli,A,98b8dd97b3243184
+2003-03-23,clubs,italy,Bologna,Como,A,6f8799f9a814f326
+2003-03-23,clubs,italy,Atalanta,Chievo Verona,H,b5a25b171e55ad02
+2003-03-23,clubs,italy,Ac Perugia Calcio,Torino,A,5a259d9a9a4b5e38
+2003-03-23,clubs,germany,Energie Cottbus,Hertha BSC Berlin,A,48ed0687ee7d3601
+2003-03-23,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+2003-03-22,clubs,turkey,Samsunspor,Mke Ankaraguecue,A,ae9156800b369f56
+2003-03-22,clubs,turkey,Mke Ankaraguecue,Samsunspor,H,507b1759dca82a20
+2003-03-22,clubs,turkey,Malatyaspor,Adanaspor,H,14ce8fc919d0ec21
+2003-03-22,clubs,turkey,Istanbulspor,Diyarbakirspor,A,f2e2226035fd4f9b
+2003-03-22,clubs,turkey,Diyarbakirspor,Istanbulspor,H,3829e93988345711
+2003-03-22,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+2003-03-22,clubs,turkey,Adanaspor,Malatyaspor,A,68aa0c41e6ebb1bf
+2003-03-22,clubs,spain,Rayo Vallecano,Atlético Madrid,H,8642602af03ae69f
+2003-03-22,clubs,spain,Atlético Madrid,Rayo Vallecano,A,1ef82b6cf3def52f
+2003-03-22,clubs,italy,Reggina Calcio,Modena FC,A,48c3eac51ea31e73
+2003-03-22,clubs,italy,Modena FC,Reggina Calcio,H,ba1616bc286822d6
+2003-03-22,clubs,germany,Wolfsburg,Bochum,H,193e6f3a65c9e26d
+2003-03-22,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,A,2e26dc66c06de224
+2003-03-22,clubs,germany,Hansa Rostock,Bayern München,A,edef767088fcf0a1
+2003-03-22,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+2003-03-22,clubs,germany,FC Schalke 04,TSV 1860 Muenchen,H,b3cb1e35d67cd10e
+2003-03-22,clubs,germany,Borussia M'gladbach,Hamburger SV,H,ece04803587fb1db
+2003-03-22,clubs,germany,Bochum,Wolfsburg,A,f586ffaae049a797
+2003-03-22,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,A,570bcf3e433ddfaa
+2003-03-22,clubs,france,Olympique Marseille,Montpellier,A,45f969945a0ae252
+2003-03-22,clubs,france,Nantes,Girondins Bordeaux,A,1c47a877841daf6a
+2003-03-22,clubs,france,Montpellier,Olympique Marseille,H,443d7ac653a37171
+2003-03-22,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+2003-03-22,clubs,france,Girondins Bordeaux,Nantes,H,a890d5fcea13fd8f
+2003-03-22,clubs,france,Estac Troyes,EA Guingamp,A,8cfca02a985fede3
+2003-03-22,clubs,france,EA Guingamp,Estac Troyes,H,0596b760ff526dda
+2003-03-22,clubs,france,CS Sedan,PSG,A,b8993cad60f5b619
+2003-03-22,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+2003-03-22,clubs,france,AC Ajaccio,Rennes,H,ec0766c771a3e41f
+2003-03-22,clubs,england,West Bromwich Albion,Birmingham City,A,bb5f2dde4d524fbe
+2003-03-22,clubs,england,Sunderland AFC,West Ham United,A,1c0494cfc987fbe2
+2003-03-22,clubs,england,Fulham,Manchester United,A,7af53c867a8e37e0
+2003-03-22,clubs,england,Charlton Athletic,Middlesbrough FC,A,f6e2879beeb66a51
+2003-03-22,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+2003-03-22,clubs,england,Birmingham City,West Bromwich Albion,H,8844a67a774f7f08
+2003-03-20,clubs,UEFA EL,Porto,Panathinaikos,A,322ab9c19994c276
+2003-03-20,clubs,UEFA EL,Celtic,Liverpool,A,5ff21c31a72bcce9
+2003-03-19,clubs,turkey,Kocaelispor,Bursaspor,H,23e6e8e445631142
+2003-03-19,clubs,turkey,Gaziantepspor,Elazigspor,H,8c2efdad726cc7f7
+2003-03-19,clubs,turkey,Elazigspor,Gaziantepspor,A,c1addbed29447c4d
+2003-03-19,clubs,turkey,Denizlispor,Galatasaray,A,c3fcaa907edfdea1
+2003-03-19,clubs,turkey,Bursaspor,Kocaelispor,A,7b7562c06b8a1f4a
+2003-03-19,clubs,france,Girondins Bordeaux,Strasbourg,A,a890d5fcea13fd8f
+2003-03-19,clubs,UEFA CL,Inter,Bayer Leverkusen,A,acd92853e730ad67
+2003-03-19,clubs,UEFA CL,Bayer Leverkusen,Inter,H,570bcf3e433ddfaa
+2003-03-18,clubs,france,EA Guingamp,Lille,H,0596b760ff526dda
+2003-03-18,clubs,UEFA CL,Lokomotiv Moskva,Real Madrid,H,c7321805359be74e
+2003-03-18,clubs,UEFA CL,Deportivo La Coruna,Manchester United,H,998b67da988e154f
+2003-03-16,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+2003-03-16,clubs,turkey,Malatyaspor,Altay Izmir,A,14ce8fc919d0ec21
+2003-03-16,clubs,turkey,Kocaelispor,Diyarbakirspor,H,23e6e8e445631142
+2003-03-16,clubs,turkey,Göztepe,Bursaspor,A,eb1ebbbc20b41e20
+2003-03-16,clubs,turkey,Diyarbakirspor,Kocaelispor,A,3829e93988345711
+2003-03-16,clubs,turkey,Bursaspor,Göztepe,H,7b7562c06b8a1f4a
+2003-03-16,clubs,turkey,Altay Izmir,Malatyaspor,H,3512008f1ede8764
+2003-03-16,clubs,spain,Recreativo Huelva,Real Betis,A,23335756b4034a7f
+2003-03-16,clubs,spain,Real Valladolid,Sevilla,H,483cca08a44a67f8
+2003-03-16,clubs,spain,Mallorca,Osasuna,A,8c73dae68966f7e1
+2003-03-16,clubs,spain,Malaga CF,Espanyol,A,910a80f25c09dd58
+2003-03-16,clubs,spain,Espanyol,Malaga CF,H,a5f4b83ebe727ff6
+2003-03-16,clubs,spain,Deportivo Alavés,FC Barcelona,H,f4d7f7b76713f15e
+2003-03-16,clubs,spain,Celta de Vigo,Atlético Madrid,A,12b31b4dfb4f7b0d
+2003-03-16,clubs,spain,Atlético Madrid,Celta de Vigo,H,1ef82b6cf3def52f
+2003-03-16,clubs,italy,Udinese,Bologna,A,4e278bbd0184dafa
+2003-03-16,clubs,italy,Torino,Brescia Calcio,A,ed9b716a31c6b817
+2003-03-16,clubs,italy,Piacenza Calcio,Atalanta,H,e5205ba2a0882c73
+2003-03-16,clubs,italy,Inter,Como,H,acd92853e730ad67
+2003-03-16,clubs,italy,Empoli,Lazio,A,a41dcbdf856bdb5a
+2003-03-16,clubs,italy,Como,Inter,A,4acf860b96b3f6f2
+2003-03-16,clubs,italy,Brescia Calcio,Torino,H,98b8dd97b3243184
+2003-03-16,clubs,italy,Bologna,Udinese,H,6f8799f9a814f326
+2003-03-16,clubs,italy,Atalanta,Piacenza Calcio,A,b5a25b171e55ad02
+2003-03-16,clubs,italy,Ac Perugia Calcio,Roma,H,5a259d9a9a4b5e38
+2003-03-16,clubs,germany,TSV 1860 Muenchen,Stuttgart,H,2e26dc66c06de224
+2003-03-16,clubs,germany,1 FC Nuernberg,Hertha BSC Berlin,H,2d772881db7ee61e
+2003-03-16,clubs,england,West Bromwich Albion,Chelsea,H,bb5f2dde4d524fbe
+2003-03-16,clubs,england,Tottenham Hotspur,Liverpool,H,25a0d26910338323
+2003-03-16,clubs,england,Birmingham City,Manchester City,A,8844a67a774f7f08
+2003-03-15,clubs,turkey,Samsunspor,Trabzonspor,H,ae9156800b369f56
+2003-03-15,clubs,turkey,Istanbulspor,Galatasaray,H,f2e2226035fd4f9b
+2003-03-15,clubs,turkey,Elazigspor,Fenerbahçe,H,c1addbed29447c4d
+2003-03-15,clubs,turkey,Denizlispor,Adanaspor,A,c3fcaa907edfdea1
+2003-03-15,clubs,turkey,Adanaspor,Denizlispor,H,68aa0c41e6ebb1bf
+2003-03-15,clubs,spain,Villarreal,Real Madrid,H,8aa52fc18a48caea
+2003-03-15,clubs,spain,Rayo Vallecano,Deportivo La Coruna,A,8642602af03ae69f
+2003-03-15,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+2003-03-15,clubs,spain,Deportivo La Coruna,Rayo Vallecano,H,998b67da988e154f
+2003-03-15,clubs,italy,Reggina Calcio,Milan,H,48c3eac51ea31e73
+2003-03-15,clubs,italy,Modena FC,Juventus FC,A,ba1616bc286822d6
+2003-03-15,clubs,germany,Wolfsburg,Bayer Leverkusen,A,193e6f3a65c9e26d
+2003-03-15,clubs,germany,Hansa Rostock,Werder Bremen,H,edef767088fcf0a1
+2003-03-15,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+2003-03-15,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+2003-03-15,clubs,germany,Energie Cottbus,1 FC Kaiserslautern,H,48ed0687ee7d3601
+2003-03-15,clubs,germany,Borussia M'gladbach,Arminia Bielefeld,A,ece04803587fb1db
+2003-03-15,clubs,germany,Bochum,Bayern München,H,f586ffaae049a797
+2003-03-15,clubs,germany,Bayer Leverkusen,Wolfsburg,H,570bcf3e433ddfaa
+2003-03-15,clubs,england,Sunderland AFC,Bolton Wanderers,H,1c0494cfc987fbe2
+2003-03-15,clubs,england,Fulham,Southampton,H,7af53c867a8e37e0
+2003-03-15,clubs,england,Charlton Athletic,Newcastle United,H,f6e2879beeb66a51
+2003-03-15,clubs,england,Bolton Wanderers,Sunderland AFC,A,cb1c90722e604be3
+2003-03-15,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+2003-03-14,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+2003-03-14,clubs,france,Nantes,Lens,A,1c47a877841daf6a
+2003-03-14,clubs,france,Montpellier,Lille,A,443d7ac653a37171
+2003-03-14,clubs,france,Lens,Nantes,H,b6cd71cad93bcccc
+2003-03-14,clubs,france,AC Ajaccio,FC Sochaux,A,ec0766c771a3e41f
+2003-03-13,clubs,UEFA EL,Porto,Panathinaikos,H,322ab9c19994c276
+2003-03-13,clubs,UEFA EL,Malaga CF,Boavista FC,H,910a80f25c09dd58
+2003-03-13,clubs,UEFA EL,Celtic,Liverpool,H,5ff21c31a72bcce9
+2003-03-13,clubs,UEFA EL,Boavista FC,Malaga CF,A,ae581823724356b5
+2003-03-12,clubs,UEFA CL,Lokomotiv Moskva,Borussia Dortmund,A,c7321805359be74e
+2003-03-12,clubs,UEFA CL,Deportivo La Coruna,Juventus FC,A,998b67da988e154f
+2003-03-11,clubs,UEFA CL,Inter,Newcastle United,H,acd92853e730ad67
+2003-03-11,clubs,UEFA CL,Bayer Leverkusen,FC Barcelona,A,570bcf3e433ddfaa
+2003-03-09,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+2003-03-09,clubs,turkey,Kocaelispor,Istanbulspor,A,23e6e8e445631142
+2003-03-09,clubs,turkey,Istanbulspor,Kocaelispor,H,f2e2226035fd4f9b
+2003-03-09,clubs,turkey,Diyarbakirspor,Bursaspor,H,3829e93988345711
+2003-03-09,clubs,turkey,Bursaspor,Diyarbakirspor,A,7b7562c06b8a1f4a
+2003-03-09,clubs,spain,Recreativo Huelva,Espanyol,H,23335756b4034a7f
+2003-03-09,clubs,spain,Rayo Vallecano,Celta de Vigo,H,8642602af03ae69f
+2003-03-09,clubs,spain,Mallorca,Real Betis,H,8c73dae68966f7e1
+2003-03-09,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+2003-03-09,clubs,spain,Espanyol,Recreativo Huelva,A,a5f4b83ebe727ff6
+2003-03-09,clubs,spain,Deportivo Alavés,Real Sociedad,A,f4d7f7b76713f15e
+2003-03-09,clubs,spain,Celta de Vigo,Rayo Vallecano,A,12b31b4dfb4f7b0d
+2003-03-09,clubs,italy,Udinese,Juventus FC,H,4e278bbd0184dafa
+2003-03-09,clubs,italy,Torino,Reggina Calcio,H,ed9b716a31c6b817
+2003-03-09,clubs,italy,Reggina Calcio,Torino,A,48c3eac51ea31e73
+2003-03-09,clubs,italy,Piacenza Calcio,Empoli,A,e5205ba2a0882c73
+2003-03-09,clubs,italy,Modena FC,Ac Perugia Calcio,H,ba1616bc286822d6
+2003-03-09,clubs,italy,Empoli,Piacenza Calcio,H,a41dcbdf856bdb5a
+2003-03-09,clubs,italy,Como,Brescia Calcio,H,4acf860b96b3f6f2
+2003-03-09,clubs,italy,Brescia Calcio,Como,A,98b8dd97b3243184
+2003-03-09,clubs,italy,Atalanta,Parma,H,b5a25b171e55ad02
+2003-03-09,clubs,italy,Ac Perugia Calcio,Modena FC,A,5a259d9a9a4b5e38
+2003-03-09,clubs,germany,Hansa Rostock,Hannover 96,A,edef767088fcf0a1
+2003-03-09,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,A,2d772881db7ee61e
+2003-03-09,clubs,france,Olympique Marseille,PSG,H,45f969945a0ae252
+2003-03-08,clubs,turkey,Samsunspor,Göztepe,A,ae9156800b369f56
+2003-03-08,clubs,turkey,Malatyaspor,Elazigspor,H,14ce8fc919d0ec21
+2003-03-08,clubs,turkey,Göztepe,Samsunspor,H,eb1ebbbc20b41e20
+2003-03-08,clubs,turkey,Elazigspor,Malatyaspor,A,c1addbed29447c4d
+2003-03-08,clubs,turkey,Denizlispor,Altay Izmir,H,c3fcaa907edfdea1
+2003-03-08,clubs,turkey,Altay Izmir,Denizlispor,A,3512008f1ede8764
+2003-03-08,clubs,spain,Villarreal,Deportivo La Coruna,A,8aa52fc18a48caea
+2003-03-08,clubs,spain,Real Valladolid,FC Barcelona,A,483cca08a44a67f8
+2003-03-08,clubs,spain,Racing Santander,Real Madrid,A,9f3dd6df9820a704
+2003-03-08,clubs,spain,Deportivo La Coruna,Villarreal,H,998b67da988e154f
+2003-03-08,clubs,spain,Atlético Madrid,Valencia,A,1ef82b6cf3def52f
+2003-03-08,clubs,italy,Inter,Bologna,A,acd92853e730ad67
+2003-03-08,clubs,italy,Bologna,Inter,H,6f8799f9a814f326
+2003-03-08,clubs,germany,Wolfsburg,Energie Cottbus,H,193e6f3a65c9e26d
+2003-03-08,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,A,2e26dc66c06de224
+2003-03-08,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+2003-03-08,clubs,germany,FC Schalke 04,Arminia Bielefeld,H,b3cb1e35d67cd10e
+2003-03-08,clubs,germany,Energie Cottbus,Wolfsburg,A,48ed0687ee7d3601
+2003-03-08,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+2003-03-08,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+2003-03-08,clubs,germany,Bayer Leverkusen,Bayern München,A,570bcf3e433ddfaa
+2003-03-08,clubs,france,Nantes,Le Havre,H,1c47a877841daf6a
+2003-03-08,clubs,france,Montpellier,Estac Troyes,A,443d7ac653a37171
+2003-03-08,clubs,france,Lens,Nice,H,b6cd71cad93bcccc
+2003-03-08,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+2003-03-08,clubs,france,Estac Troyes,Montpellier,H,8cfca02a985fede3
+2003-03-08,clubs,france,EA Guingamp,CS Sedan,A,0596b760ff526dda
+2003-03-08,clubs,france,CS Sedan,EA Guingamp,H,b8993cad60f5b619
+2003-03-08,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+2003-03-08,clubs,france,AC Ajaccio,Olympique Lyon,A,ec0766c771a3e41f
+2003-03-08,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+2003-03-07,clubs,turkey,Gaziantepspor,Adanaspor,H,8c2efdad726cc7f7
+2003-03-07,clubs,turkey,Adanaspor,Gaziantepspor,A,68aa0c41e6ebb1bf
+2003-03-03,clubs,england,Birmingham City,Aston Villa,A,8844a67a774f7f08
+2003-03-02,clubs,turkey,Samsunspor,Diyarbakirspor,H,ae9156800b369f56
+2003-03-02,clubs,turkey,Mke Ankaraguecue,Adanaspor,A,507b1759dca82a20
+2003-03-02,clubs,turkey,Göztepe,Beşiktaş,A,eb1ebbbc20b41e20
+2003-03-02,clubs,turkey,Elazigspor,Denizlispor,H,c1addbed29447c4d
+2003-03-02,clubs,turkey,Diyarbakirspor,Samsunspor,A,3829e93988345711
+2003-03-02,clubs,turkey,Denizlispor,Elazigspor,A,c3fcaa907edfdea1
+2003-03-02,clubs,turkey,Adanaspor,Mke Ankaraguecue,H,68aa0c41e6ebb1bf
+2003-03-02,clubs,spain,Villarreal,Rayo Vallecano,H,8aa52fc18a48caea
+2003-03-02,clubs,spain,Real Valladolid,Real Sociedad,H,483cca08a44a67f8
+2003-03-02,clubs,spain,Rayo Vallecano,Villarreal,A,8642602af03ae69f
+2003-03-02,clubs,spain,Racing Santander,Deportivo La Coruna,H,9f3dd6df9820a704
+2003-03-02,clubs,spain,Malaga CF,Atlético Madrid,A,910a80f25c09dd58
+2003-03-02,clubs,spain,Deportivo La Coruna,Racing Santander,A,998b67da988e154f
+2003-03-02,clubs,spain,Celta de Vigo,Valencia,H,12b31b4dfb4f7b0d
+2003-03-02,clubs,spain,Atlético Madrid,Malaga CF,H,1ef82b6cf3def52f
+2003-03-02,clubs,italy,Udinese,Reggina Calcio,A,4e278bbd0184dafa
+2003-03-02,clubs,italy,Torino,Chievo Verona,A,ed9b716a31c6b817
+2003-03-02,clubs,italy,Reggina Calcio,Udinese,H,48c3eac51ea31e73
+2003-03-02,clubs,italy,Piacenza Calcio,Como,H,e5205ba2a0882c73
+2003-03-02,clubs,italy,Inter,Juventus FC,A,acd92853e730ad67
+2003-03-02,clubs,italy,Empoli,Roma,A,a41dcbdf856bdb5a
+2003-03-02,clubs,italy,Como,Piacenza Calcio,A,4acf860b96b3f6f2
+2003-03-02,clubs,italy,Atalanta,Milan,A,b5a25b171e55ad02
+2003-03-02,clubs,italy,Ac Perugia Calcio,Lazio,H,5a259d9a9a4b5e38
+2003-03-02,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+2003-03-02,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+2003-03-02,clubs,england,Charlton Athletic,Arsenal FC,A,f6e2879beeb66a51
+2003-03-01,clubs,turkey,Kocaelispor,Galatasaray,H,23e6e8e445631142
+2003-03-01,clubs,turkey,Istanbulspor,Bursaspor,A,f2e2226035fd4f9b
+2003-03-01,clubs,turkey,Gaziantepspor,Altay Izmir,A,8c2efdad726cc7f7
+2003-03-01,clubs,turkey,Bursaspor,Istanbulspor,H,7b7562c06b8a1f4a
+2003-03-01,clubs,turkey,Altay Izmir,Gaziantepspor,H,3512008f1ede8764
+2003-03-01,clubs,spain,Recreativo Huelva,Athletic Club,A,23335756b4034a7f
+2003-03-01,clubs,spain,Mallorca,Espanyol,A,8c73dae68966f7e1
+2003-03-01,clubs,spain,Espanyol,Mallorca,H,a5f4b83ebe727ff6
+2003-03-01,clubs,spain,Deportivo Alavés,Real Madrid,H,f4d7f7b76713f15e
+2003-03-01,clubs,italy,Modena FC,Parma,A,ba1616bc286822d6
+2003-03-01,clubs,italy,Brescia Calcio,Bologna,H,98b8dd97b3243184
+2003-03-01,clubs,italy,Bologna,Brescia Calcio,A,6f8799f9a814f326
+2003-03-01,clubs,germany,Wolfsburg,1 FC Nuernberg,A,193e6f3a65c9e26d
+2003-03-01,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,H,2e26dc66c06de224
+2003-03-01,clubs,germany,Hansa Rostock,Borussia Dortmund,A,edef767088fcf0a1
+2003-03-01,clubs,germany,FC Schalke 04,Borussia M'gladbach,A,b3cb1e35d67cd10e
+2003-03-01,clubs,germany,Energie Cottbus,Bayern München,H,48ed0687ee7d3601
+2003-03-01,clubs,germany,Borussia M'gladbach,FC Schalke 04,H,ece04803587fb1db
+2003-03-01,clubs,germany,Bochum,Hannover 96,H,f586ffaae049a797
+2003-03-01,clubs,germany,Bayer Leverkusen,Werder Bremen,H,570bcf3e433ddfaa
+2003-03-01,clubs,germany,1 FC Nuernberg,Wolfsburg,H,2d772881db7ee61e
+2003-03-01,clubs,france,Olympique Marseille,Strasbourg,A,45f969945a0ae252
+2003-03-01,clubs,france,Montpellier,EA Guingamp,H,443d7ac653a37171
+2003-03-01,clubs,france,Lens,AC Ajaccio,A,b6cd71cad93bcccc
+2003-03-01,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+2003-03-01,clubs,france,Estac Troyes,PSG,A,8cfca02a985fede3
+2003-03-01,clubs,france,EA Guingamp,Montpellier,A,0596b760ff526dda
+2003-03-01,clubs,france,CS Sedan,Rennes,A,b8993cad60f5b619
+2003-03-01,clubs,france,AC Ajaccio,Lens,H,ec0766c771a3e41f
+2003-03-01,clubs,england,West Bromwich Albion,Southampton,A,bb5f2dde4d524fbe
+2003-03-01,clubs,england,Tottenham Hotspur,West Ham United,A,25a0d26910338323
+2003-03-01,clubs,england,Sunderland AFC,Fulham,A,1c0494cfc987fbe2
+2003-03-01,clubs,england,Fulham,Sunderland AFC,H,7af53c867a8e37e0
+2003-03-01,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2003-02-28,clubs,turkey,Malatyaspor,Fenerbahçe,A,14ce8fc919d0ec21
+2003-02-28,clubs,france,Nantes,Nice,A,1c47a877841daf6a
+2003-02-27,clubs,UEFA EL,Wisla Krakow,Lazio,H,442617a8e5b2e92f
+2003-02-27,clubs,UEFA EL,Porto,Denizlispor,A,322ab9c19994c276
+2003-02-27,clubs,UEFA EL,Malaga CF,AEK Athens,A,910a80f25c09dd58
+2003-02-27,clubs,UEFA EL,Denizlispor,Porto,H,c3fcaa907edfdea1
+2003-02-27,clubs,UEFA EL,Celtic,Stuttgart,A,5ff21c31a72bcce9
+2003-02-27,clubs,UEFA EL,Boavista FC,Hertha BSC Berlin,H,ae581823724356b5
+2003-02-27,clubs,UEFA EL,Auxerre,Liverpool,A,d7af7b19f7f8def1
+2003-02-27,clubs,UEFA EL,Anderlecht,Panathinaikos,H,8e6ad73138ba2487
+2003-02-26,clubs,UEFA CL,Inter,FC Barcelona,H,acd92853e730ad67
+2003-02-26,clubs,UEFA CL,Bayer Leverkusen,Newcastle United,A,570bcf3e433ddfaa
+2003-02-25,clubs,UEFA CL,Lokomotiv Moskva,Milan,H,c7321805359be74e
+2003-02-25,clubs,UEFA CL,Deportivo La Coruna,Basel,H,998b67da988e154f
+2003-02-24,clubs,england,Tottenham Hotspur,Fulham,H,25a0d26910338323
+2003-02-24,clubs,england,Fulham,Tottenham Hotspur,A,7af53c867a8e37e0
+2003-02-23,clubs,turkey,Samsunspor,Istanbulspor,A,ae9156800b369f56
+2003-02-23,clubs,turkey,Mke Ankaraguecue,Altay Izmir,H,507b1759dca82a20
+2003-02-23,clubs,turkey,Malatyaspor,Galatasaray,A,14ce8fc919d0ec21
+2003-02-23,clubs,turkey,Istanbulspor,Samsunspor,H,f2e2226035fd4f9b
+2003-02-23,clubs,turkey,Altay Izmir,Mke Ankaraguecue,A,3512008f1ede8764
+2003-02-23,clubs,spain,Villarreal,Racing Santander,H,8aa52fc18a48caea
+2003-02-23,clubs,spain,Recreativo Huelva,Atlético Madrid,H,23335756b4034a7f
+2003-02-23,clubs,spain,Rayo Vallecano,Valencia,H,8642602af03ae69f
+2003-02-23,clubs,spain,Racing Santander,Villarreal,A,9f3dd6df9820a704
+2003-02-23,clubs,spain,Mallorca,Athletic Club,H,8c73dae68966f7e1
+2003-02-23,clubs,spain,Malaga CF,Celta de Vigo,H,910a80f25c09dd58
+2003-02-23,clubs,spain,Espanyol,Sevilla,A,a5f4b83ebe727ff6
+2003-02-23,clubs,spain,Celta de Vigo,Malaga CF,A,12b31b4dfb4f7b0d
+2003-02-23,clubs,spain,Atlético Madrid,Recreativo Huelva,A,1ef82b6cf3def52f
+2003-02-23,clubs,italy,Udinese,Roma,H,4e278bbd0184dafa
+2003-02-23,clubs,italy,Reggina Calcio,Brescia Calcio,A,48c3eac51ea31e73
+2003-02-23,clubs,italy,Piacenza Calcio,Inter,A,e5205ba2a0882c73
+2003-02-23,clubs,italy,Modena FC,Chievo Verona,H,ba1616bc286822d6
+2003-02-23,clubs,italy,Inter,Piacenza Calcio,H,acd92853e730ad67
+2003-02-23,clubs,italy,Empoli,Bologna,A,a41dcbdf856bdb5a
+2003-02-23,clubs,italy,Brescia Calcio,Reggina Calcio,H,98b8dd97b3243184
+2003-02-23,clubs,italy,Bologna,Empoli,H,6f8799f9a814f326
+2003-02-23,clubs,italy,Atalanta,Lazio,A,b5a25b171e55ad02
+2003-02-23,clubs,italy,Ac Perugia Calcio,Parma,H,5a259d9a9a4b5e38
+2003-02-23,clubs,germany,Borussia M'gladbach,Stuttgart,A,ece04803587fb1db
+2003-02-23,clubs,france,Auxerre,Monaco,A,d7af7b19f7f8def1
+2003-02-23,clubs,england,West Bromwich Albion,West Ham United,H,bb5f2dde4d524fbe
+2003-02-23,clubs,england,Birmingham City,Liverpool,H,8844a67a774f7f08
+2003-02-22,clubs,turkey,Göztepe,Genclerbirligi,H,eb1ebbbc20b41e20
+2003-02-22,clubs,turkey,Adanaspor,Trabzonspor,A,68aa0c41e6ebb1bf
+2003-02-22,clubs,spain,Real Valladolid,Real Madrid,A,483cca08a44a67f8
+2003-02-22,clubs,spain,Deportivo La Coruna,Deportivo Alavés,H,998b67da988e154f
+2003-02-22,clubs,spain,Deportivo Alavés,Deportivo La Coruna,A,f4d7f7b76713f15e
+2003-02-22,clubs,italy,Torino,Milan,H,ed9b716a31c6b817
+2003-02-22,clubs,italy,Como,Juventus FC,H,4acf860b96b3f6f2
+2003-02-22,clubs,germany,Wolfsburg,TSV 1860 Muenchen,H,193e6f3a65c9e26d
+2003-02-22,clubs,germany,TSV 1860 Muenchen,Wolfsburg,A,2e26dc66c06de224
+2003-02-22,clubs,germany,Hansa Rostock,Bochum,H,edef767088fcf0a1
+2003-02-22,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+2003-02-22,clubs,germany,FC Schalke 04,Borussia Dortmund,H,b3cb1e35d67cd10e
+2003-02-22,clubs,germany,Energie Cottbus,Werder Bremen,A,48ed0687ee7d3601
+2003-02-22,clubs,germany,Bochum,Hansa Rostock,A,f586ffaae049a797
+2003-02-22,clubs,germany,Bayer Leverkusen,Hannover 96,A,570bcf3e433ddfaa
+2003-02-22,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+2003-02-22,clubs,france,Olympique Marseille,Lille,H,45f969945a0ae252
+2003-02-22,clubs,france,Nantes,AC Ajaccio,H,1c47a877841daf6a
+2003-02-22,clubs,france,Montpellier,Lens,A,443d7ac653a37171
+2003-02-22,clubs,france,Lens,Montpellier,H,b6cd71cad93bcccc
+2003-02-22,clubs,france,Girondins Bordeaux,CS Sedan,A,a890d5fcea13fd8f
+2003-02-22,clubs,france,Estac Troyes,Strasbourg,H,8cfca02a985fede3
+2003-02-22,clubs,france,EA Guingamp,PSG,H,0596b760ff526dda
+2003-02-22,clubs,france,CS Sedan,Girondins Bordeaux,H,b8993cad60f5b619
+2003-02-22,clubs,france,AC Ajaccio,Nantes,A,ec0766c771a3e41f
+2003-02-22,clubs,england,Sunderland AFC,Middlesbrough FC,H,1c0494cfc987fbe2
+2003-02-22,clubs,england,Charlton Athletic,Aston Villa,H,f6e2879beeb66a51
+2003-02-22,clubs,england,Bolton Wanderers,Manchester United,H,cb1c90722e604be3
+2003-02-22,clubs,england,Blackburn Rovers,Chelsea,A,177b934add30b0cc
+2003-02-20,clubs,UEFA EL,Wisla Krakow,Lazio,A,442617a8e5b2e92f
+2003-02-20,clubs,UEFA EL,Porto,Denizlispor,H,322ab9c19994c276
+2003-02-20,clubs,UEFA EL,Malaga CF,AEK Athens,H,910a80f25c09dd58
+2003-02-20,clubs,UEFA EL,Denizlispor,Porto,A,c3fcaa907edfdea1
+2003-02-20,clubs,UEFA EL,Celtic,Stuttgart,H,5ff21c31a72bcce9
+2003-02-20,clubs,UEFA EL,Boavista FC,Hertha BSC Berlin,A,ae581823724356b5
+2003-02-20,clubs,UEFA EL,Auxerre,Liverpool,H,d7af7b19f7f8def1
+2003-02-20,clubs,UEFA EL,Anderlecht,Panathinaikos,A,8e6ad73138ba2487
+2003-02-19,clubs,germany,Wolfsburg,Borussia M'gladbach,A,193e6f3a65c9e26d
+2003-02-19,clubs,germany,Borussia M'gladbach,Wolfsburg,H,ece04803587fb1db
+2003-02-19,clubs,france,Estac Troyes,Lille,H,8cfca02a985fede3
+2003-02-19,clubs,england,West Bromwich Albion,Fulham,A,bb5f2dde4d524fbe
+2003-02-19,clubs,england,Fulham,West Bromwich Albion,H,7af53c867a8e37e0
+2003-02-19,clubs,UEFA CL,Lokomotiv Moskva,Milan,A,c7321805359be74e
+2003-02-19,clubs,UEFA CL,Deportivo La Coruna,Basel,A,998b67da988e154f
+2003-02-18,clubs,UEFA CL,Inter,FC Barcelona,A,acd92853e730ad67
+2003-02-18,clubs,UEFA CL,Bayer Leverkusen,Newcastle United,H,570bcf3e433ddfaa
+2003-02-16,clubs,turkey,Mke Ankaraguecue,Elazigspor,A,507b1759dca82a20
+2003-02-16,clubs,turkey,Istanbulspor,Beşiktaş,A,f2e2226035fd4f9b
+2003-02-16,clubs,turkey,Göztepe,Adanaspor,A,eb1ebbbc20b41e20
+2003-02-16,clubs,turkey,Elazigspor,Mke Ankaraguecue,H,c1addbed29447c4d
+2003-02-16,clubs,turkey,Diyarbakirspor,Genclerbirligi,A,3829e93988345711
+2003-02-16,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+2003-02-16,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+2003-02-16,clubs,turkey,Adanaspor,Göztepe,H,68aa0c41e6ebb1bf
+2003-02-16,clubs,spain,Villarreal,Deportivo Alavés,A,8aa52fc18a48caea
+2003-02-16,clubs,spain,Recreativo Huelva,Celta de Vigo,A,23335756b4034a7f
+2003-02-16,clubs,spain,Rayo Vallecano,Racing Santander,A,8642602af03ae69f
+2003-02-16,clubs,spain,Racing Santander,Rayo Vallecano,H,9f3dd6df9820a704
+2003-02-16,clubs,spain,Mallorca,Atlético Madrid,A,8c73dae68966f7e1
+2003-02-16,clubs,spain,Deportivo Alavés,Villarreal,H,f4d7f7b76713f15e
+2003-02-16,clubs,spain,Celta de Vigo,Recreativo Huelva,H,12b31b4dfb4f7b0d
+2003-02-16,clubs,spain,Atlético Madrid,Mallorca,H,1ef82b6cf3def52f
+2003-02-16,clubs,italy,Udinese,Atalanta,A,4e278bbd0184dafa
+2003-02-16,clubs,italy,Torino,Modena FC,H,ed9b716a31c6b817
+2003-02-16,clubs,italy,Reggina Calcio,Como,H,48c3eac51ea31e73
+2003-02-16,clubs,italy,Piacenza Calcio,Bologna,H,e5205ba2a0882c73
+2003-02-16,clubs,italy,Modena FC,Torino,A,ba1616bc286822d6
+2003-02-16,clubs,italy,Empoli,Ac Perugia Calcio,H,a41dcbdf856bdb5a
+2003-02-16,clubs,italy,Como,Reggina Calcio,A,4acf860b96b3f6f2
+2003-02-16,clubs,italy,Bologna,Piacenza Calcio,A,6f8799f9a814f326
+2003-02-16,clubs,italy,Atalanta,Udinese,H,b5a25b171e55ad02
+2003-02-16,clubs,italy,Ac Perugia Calcio,Empoli,A,5a259d9a9a4b5e38
+2003-02-16,clubs,germany,Energie Cottbus,Hannover 96,H,48ed0687ee7d3601
+2003-02-16,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,H,ece04803587fb1db
+2003-02-15,clubs,turkey,Samsunspor,Kocaelispor,H,ae9156800b369f56
+2003-02-15,clubs,turkey,Malatyaspor,Denizlispor,H,14ce8fc919d0ec21
+2003-02-15,clubs,turkey,Kocaelispor,Samsunspor,A,23e6e8e445631142
+2003-02-15,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+2003-02-15,clubs,turkey,Denizlispor,Malatyaspor,A,c3fcaa907edfdea1
+2003-02-15,clubs,spain,Real Valladolid,Deportivo La Coruna,H,483cca08a44a67f8
+2003-02-15,clubs,spain,Malaga CF,Valencia,A,910a80f25c09dd58
+2003-02-15,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+2003-02-15,clubs,spain,Deportivo La Coruna,Real Valladolid,A,998b67da988e154f
+2003-02-15,clubs,italy,Inter,Chievo Verona,A,acd92853e730ad67
+2003-02-15,clubs,italy,Brescia Calcio,Roma,A,98b8dd97b3243184
+2003-02-15,clubs,germany,Wolfsburg,Hamburger SV,A,193e6f3a65c9e26d
+2003-02-15,clubs,germany,TSV 1860 Muenchen,Bayern München,H,2e26dc66c06de224
+2003-02-15,clubs,germany,Hansa Rostock,Bayer Leverkusen,A,edef767088fcf0a1
+2003-02-15,clubs,germany,Hamburger SV,Wolfsburg,H,0dad850772c36082
+2003-02-15,clubs,germany,FC Schalke 04,Stuttgart,H,b3cb1e35d67cd10e
+2003-02-15,clubs,germany,Bochum,Borussia Dortmund,A,f586ffaae049a797
+2003-02-15,clubs,germany,Bayer Leverkusen,Hansa Rostock,H,570bcf3e433ddfaa
+2003-02-15,clubs,germany,1 FC Nuernberg,Werder Bremen,H,2d772881db7ee61e
+2003-02-15,clubs,france,Nantes,FC Sochaux,H,1c47a877841daf6a
+2003-02-09,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+2003-02-09,clubs,turkey,Istanbulspor,Genclerbirligi,H,f2e2226035fd4f9b
+2003-02-09,clubs,turkey,Elazigspor,Trabzonspor,A,c1addbed29447c4d
+2003-02-09,clubs,turkey,Diyarbakirspor,Adanaspor,H,3829e93988345711
+2003-02-09,clubs,turkey,Adanaspor,Diyarbakirspor,A,68aa0c41e6ebb1bf
+2003-02-09,clubs,spain,Recreativo Huelva,Valencia,H,23335756b4034a7f
+2003-02-09,clubs,spain,Rayo Vallecano,Malaga CF,H,8642602af03ae69f
+2003-02-09,clubs,spain,Racing Santander,Deportivo Alavés,H,9f3dd6df9820a704
+2003-02-09,clubs,spain,Mallorca,Celta de Vigo,H,8c73dae68966f7e1
+2003-02-09,clubs,spain,Malaga CF,Rayo Vallecano,A,910a80f25c09dd58
+2003-02-09,clubs,spain,Espanyol,Real Sociedad,A,a5f4b83ebe727ff6
+2003-02-09,clubs,spain,Deportivo La Coruna,Osasuna,H,998b67da988e154f
+2003-02-09,clubs,spain,Deportivo Alavés,Racing Santander,A,f4d7f7b76713f15e
+2003-02-09,clubs,spain,Celta de Vigo,Mallorca,A,12b31b4dfb4f7b0d
+2003-02-09,clubs,spain,Atlético Madrid,Sevilla,A,1ef82b6cf3def52f
+2003-02-09,clubs,italy,Torino,Lazio,A,ed9b716a31c6b817
+2003-02-09,clubs,italy,Reggina Calcio,Inter,A,48c3eac51ea31e73
+2003-02-09,clubs,italy,Modena FC,Roma,H,ba1616bc286822d6
+2003-02-09,clubs,italy,Inter,Reggina Calcio,H,acd92853e730ad67
+2003-02-09,clubs,italy,Como,Parma,H,4acf860b96b3f6f2
+2003-02-09,clubs,italy,Brescia Calcio,Chievo Verona,H,98b8dd97b3243184
+2003-02-09,clubs,italy,Bologna,Atalanta,H,6f8799f9a814f326
+2003-02-09,clubs,italy,Atalanta,Bologna,A,b5a25b171e55ad02
+2003-02-09,clubs,italy,Ac Perugia Calcio,Milan,H,5a259d9a9a4b5e38
+2003-02-09,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+2003-02-09,clubs,france,Nantes,Auxerre,A,1c47a877841daf6a
+2003-02-09,clubs,france,Auxerre,Nantes,H,d7af7b19f7f8def1
+2003-02-08,clubs,turkey,Samsunspor,Bursaspor,A,ae9156800b369f56
+2003-02-08,clubs,turkey,Malatyaspor,Gaziantepspor,A,14ce8fc919d0ec21
+2003-02-08,clubs,turkey,Kocaelispor,Beşiktaş,H,23e6e8e445631142
+2003-02-08,clubs,turkey,Göztepe,Altay Izmir,H,eb1ebbbc20b41e20
+2003-02-08,clubs,turkey,Gaziantepspor,Malatyaspor,H,8c2efdad726cc7f7
+2003-02-08,clubs,turkey,Bursaspor,Samsunspor,H,7b7562c06b8a1f4a
+2003-02-08,clubs,turkey,Altay Izmir,Göztepe,A,3512008f1ede8764
+2003-02-08,clubs,spain,Villarreal,Real Valladolid,H,8aa52fc18a48caea
+2003-02-08,clubs,spain,Real Valladolid,Villarreal,A,483cca08a44a67f8
+2003-02-08,clubs,italy,Udinese,Piacenza Calcio,H,4e278bbd0184dafa
+2003-02-08,clubs,italy,Piacenza Calcio,Udinese,A,e5205ba2a0882c73
+2003-02-08,clubs,italy,Empoli,Juventus FC,A,a41dcbdf856bdb5a
+2003-02-08,clubs,germany,Wolfsburg,Arminia Bielefeld,H,193e6f3a65c9e26d
+2003-02-08,clubs,germany,TSV 1860 Muenchen,Werder Bremen,A,2e26dc66c06de224
+2003-02-08,clubs,germany,Hansa Rostock,Energie Cottbus,H,edef767088fcf0a1
+2003-02-08,clubs,germany,FC Schalke 04,Hertha BSC Berlin,A,b3cb1e35d67cd10e
+2003-02-08,clubs,germany,Energie Cottbus,Hansa Rostock,A,48ed0687ee7d3601
+2003-02-08,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+2003-02-08,clubs,germany,Bochum,Bayer Leverkusen,H,f586ffaae049a797
+2003-02-08,clubs,germany,Bayer Leverkusen,Bochum,A,570bcf3e433ddfaa
+2003-02-08,clubs,germany,1 FC Nuernberg,Hannover 96,A,2d772881db7ee61e
+2003-02-08,clubs,france,Olympique Marseille,AC Ajaccio,A,45f969945a0ae252
+2003-02-08,clubs,france,Montpellier,PSG,A,443d7ac653a37171
+2003-02-08,clubs,france,Lens,Lille,A,b6cd71cad93bcccc
+2003-02-08,clubs,france,Girondins Bordeaux,SC Bastia,H,a890d5fcea13fd8f
+2003-02-08,clubs,france,Estac Troyes,Olympique Lyon,A,8cfca02a985fede3
+2003-02-08,clubs,france,EA Guingamp,Strasbourg,A,0596b760ff526dda
+2003-02-08,clubs,france,CS Sedan,Le Havre,A,b8993cad60f5b619
+2003-02-08,clubs,france,AC Ajaccio,Olympique Marseille,H,ec0766c771a3e41f
+2003-02-08,clubs,england,West Bromwich Albion,Bolton Wanderers,H,bb5f2dde4d524fbe
+2003-02-08,clubs,england,Tottenham Hotspur,Sunderland AFC,H,25a0d26910338323
+2003-02-08,clubs,england,Sunderland AFC,Tottenham Hotspur,A,1c0494cfc987fbe2
+2003-02-08,clubs,england,Fulham,Aston Villa,H,7af53c867a8e37e0
+2003-02-08,clubs,england,Charlton Athletic,Everton,H,f6e2879beeb66a51
+2003-02-08,clubs,england,Bolton Wanderers,West Bromwich Albion,A,cb1c90722e604be3
+2003-02-08,clubs,england,Blackburn Rovers,Southampton,H,177b934add30b0cc
+2003-02-08,clubs,england,Birmingham City,Chelsea,H,8844a67a774f7f08
+2003-02-05,clubs,france,Olympique Marseille,Le Havre,H,45f969945a0ae252
+2003-02-05,clubs,france,Nantes,Rennes,H,1c47a877841daf6a
+2003-02-05,clubs,france,Montpellier,Strasbourg,H,443d7ac653a37171
+2003-02-05,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+2003-02-05,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+2003-02-05,clubs,france,Estac Troyes,Nice,H,8cfca02a985fede3
+2003-02-05,clubs,france,CS Sedan,Auxerre,H,b8993cad60f5b619
+2003-02-05,clubs,france,Auxerre,CS Sedan,A,d7af7b19f7f8def1
+2003-02-04,clubs,england,Birmingham City,Manchester United,H,8844a67a774f7f08
+2003-02-02,clubs,turkey,Mke Ankaraguecue,Malatyaspor,A,507b1759dca82a20
+2003-02-02,clubs,turkey,Malatyaspor,Mke Ankaraguecue,H,14ce8fc919d0ec21
+2003-02-02,clubs,turkey,Göztepe,Elazigspor,A,eb1ebbbc20b41e20
+2003-02-02,clubs,turkey,Gaziantepspor,Denizlispor,A,8c2efdad726cc7f7
+2003-02-02,clubs,turkey,Elazigspor,Göztepe,H,c1addbed29447c4d
+2003-02-02,clubs,turkey,Denizlispor,Gaziantepspor,H,c3fcaa907edfdea1
+2003-02-02,clubs,spain,Villarreal,Osasuna,A,8aa52fc18a48caea
+2003-02-02,clubs,spain,Recreativo Huelva,Malaga CF,A,23335756b4034a7f
+2003-02-02,clubs,spain,Real Valladolid,Racing Santander,H,483cca08a44a67f8
+2003-02-02,clubs,spain,Rayo Vallecano,Deportivo Alavés,A,8642602af03ae69f
+2003-02-02,clubs,spain,Racing Santander,Real Valladolid,A,9f3dd6df9820a704
+2003-02-02,clubs,spain,Mallorca,Valencia,A,8c73dae68966f7e1
+2003-02-02,clubs,spain,Malaga CF,Recreativo Huelva,H,910a80f25c09dd58
+2003-02-02,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+2003-02-02,clubs,spain,Deportivo La Coruna,Real Betis,A,998b67da988e154f
+2003-02-02,clubs,spain,Deportivo Alavés,Rayo Vallecano,H,f4d7f7b76713f15e
+2003-02-02,clubs,spain,Celta de Vigo,Sevilla,H,12b31b4dfb4f7b0d
+2003-02-02,clubs,italy,Udinese,Parma,A,4e278bbd0184dafa
+2003-02-02,clubs,italy,Torino,Inter,H,ed9b716a31c6b817
+2003-02-02,clubs,italy,Reggina Calcio,Ac Perugia Calcio,H,48c3eac51ea31e73
+2003-02-02,clubs,italy,Modena FC,Milan,A,ba1616bc286822d6
+2003-02-02,clubs,italy,Inter,Torino,A,acd92853e730ad67
+2003-02-02,clubs,italy,Empoli,Como,H,a41dcbdf856bdb5a
+2003-02-02,clubs,italy,Como,Empoli,A,4acf860b96b3f6f2
+2003-02-02,clubs,italy,Atalanta,Juventus FC,H,b5a25b171e55ad02
+2003-02-02,clubs,italy,Ac Perugia Calcio,Reggina Calcio,A,5a259d9a9a4b5e38
+2003-02-02,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2003-02-02,clubs,germany,Bayer Leverkusen,Borussia Dortmund,A,570bcf3e433ddfaa
+2003-02-02,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+2003-02-02,clubs,france,Girondins Bordeaux,Olympique Marseille,H,a890d5fcea13fd8f
+2003-02-02,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+2003-02-01,clubs,spain,Atlético Madrid,FC Barcelona,H,1ef82b6cf3def52f
+2003-02-01,clubs,italy,Piacenza Calcio,Brescia Calcio,H,e5205ba2a0882c73
+2003-02-01,clubs,italy,Brescia Calcio,Piacenza Calcio,A,98b8dd97b3243184
+2003-02-01,clubs,italy,Bologna,Roma,A,6f8799f9a814f326
+2003-02-01,clubs,germany,TSV 1860 Muenchen,Hannover 96,H,2e26dc66c06de224
+2003-02-01,clubs,germany,Hansa Rostock,1 FC Nuernberg,A,edef767088fcf0a1
+2003-02-01,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,H,b3cb1e35d67cd10e
+2003-02-01,clubs,germany,Energie Cottbus,Bochum,H,48ed0687ee7d3601
+2003-02-01,clubs,germany,Bochum,Energie Cottbus,A,f586ffaae049a797
+2003-02-01,clubs,germany,1 FC Nuernberg,Hansa Rostock,H,2d772881db7ee61e
+2003-02-01,clubs,france,Nantes,Olympique Lyon,A,1c47a877841daf6a
+2003-02-01,clubs,france,Lens,Rennes,A,b6cd71cad93bcccc
+2003-02-01,clubs,france,Estac Troyes,Le Havre,A,8cfca02a985fede3
+2003-02-01,clubs,france,EA Guingamp,Nice,A,0596b760ff526dda
+2003-02-01,clubs,france,CS Sedan,Monaco,A,b8993cad60f5b619
+2003-02-01,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+2003-02-01,clubs,france,AC Ajaccio,SC Bastia,H,ec0766c771a3e41f
+2003-02-01,clubs,england,West Bromwich Albion,Manchester City,A,bb5f2dde4d524fbe
+2003-02-01,clubs,england,Tottenham Hotspur,Chelsea,A,25a0d26910338323
+2003-02-01,clubs,england,Sunderland AFC,Charlton Athletic,H,1c0494cfc987fbe2
+2003-02-01,clubs,england,Fulham,Arsenal FC,A,7af53c867a8e37e0
+2003-02-01,clubs,england,Charlton Athletic,Sunderland AFC,A,f6e2879beeb66a51
+2003-02-01,clubs,england,Bolton Wanderers,Birmingham City,H,cb1c90722e604be3
+2003-02-01,clubs,england,Birmingham City,Bolton Wanderers,A,8844a67a774f7f08
+2003-01-29,clubs,france,Nantes,Monaco,H,1c47a877841daf6a
+2003-01-29,clubs,france,Montpellier,AC Ajaccio,H,443d7ac653a37171
+2003-01-29,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+2003-01-29,clubs,france,Girondins Bordeaux,Estac Troyes,A,a890d5fcea13fd8f
+2003-01-29,clubs,france,Estac Troyes,Girondins Bordeaux,H,8cfca02a985fede3
+2003-01-29,clubs,france,EA Guingamp,Le Havre,H,0596b760ff526dda
+2003-01-29,clubs,france,CS Sedan,Strasbourg,H,b8993cad60f5b619
+2003-01-29,clubs,france,Auxerre,SC Bastia,A,d7af7b19f7f8def1
+2003-01-29,clubs,france,AC Ajaccio,Montpellier,A,ec0766c771a3e41f
+2003-01-29,clubs,england,West Bromwich Albion,Charlton Athletic,H,bb5f2dde4d524fbe
+2003-01-29,clubs,england,Tottenham Hotspur,Newcastle United,H,25a0d26910338323
+2003-01-29,clubs,england,Fulham,Manchester City,A,7af53c867a8e37e0
+2003-01-29,clubs,england,Charlton Athletic,West Bromwich Albion,A,f6e2879beeb66a51
+2003-01-29,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+2003-01-28,clubs,turkey,Mke Ankaraguecue,Denizlispor,A,507b1759dca82a20
+2003-01-28,clubs,turkey,Denizlispor,Mke Ankaraguecue,H,c3fcaa907edfdea1
+2003-01-28,clubs,france,Olympique Marseille,Nice,H,45f969945a0ae252
+2003-01-28,clubs,england,Sunderland AFC,Southampton,H,1c0494cfc987fbe2
+2003-01-28,clubs,england,Bolton Wanderers,Everton,H,cb1c90722e604be3
+2003-01-26,clubs,spain,Villarreal,Real Betis,A,8aa52fc18a48caea
+2003-01-26,clubs,spain,Recreativo Huelva,Rayo Vallecano,H,23335756b4034a7f
+2003-01-26,clubs,spain,Real Valladolid,Deportivo Alavés,H,483cca08a44a67f8
+2003-01-26,clubs,spain,Rayo Vallecano,Recreativo Huelva,A,8642602af03ae69f
+2003-01-26,clubs,spain,Racing Santander,Osasuna,A,9f3dd6df9820a704
+2003-01-26,clubs,spain,Mallorca,Malaga CF,A,8c73dae68966f7e1
+2003-01-26,clubs,spain,Malaga CF,Mallorca,H,910a80f25c09dd58
+2003-01-26,clubs,spain,Espanyol,Deportivo La Coruna,H,a5f4b83ebe727ff6
+2003-01-26,clubs,spain,Deportivo La Coruna,Espanyol,A,998b67da988e154f
+2003-01-26,clubs,spain,Deportivo Alavés,Real Valladolid,A,f4d7f7b76713f15e
+2003-01-26,clubs,spain,Celta de Vigo,FC Barcelona,H,12b31b4dfb4f7b0d
+2003-01-26,clubs,italy,Udinese,Milan,H,4e278bbd0184dafa
+2003-01-26,clubs,italy,Torino,Bologna,A,ed9b716a31c6b817
+2003-01-26,clubs,italy,Reggina Calcio,Lazio,A,48c3eac51ea31e73
+2003-01-26,clubs,italy,Piacenza Calcio,Juventus FC,A,e5205ba2a0882c73
+2003-01-26,clubs,italy,Inter,Empoli,H,acd92853e730ad67
+2003-01-26,clubs,italy,Empoli,Inter,A,a41dcbdf856bdb5a
+2003-01-26,clubs,italy,Brescia Calcio,Parma,H,98b8dd97b3243184
+2003-01-26,clubs,italy,Bologna,Torino,H,6f8799f9a814f326
+2003-01-26,clubs,italy,Ac Perugia Calcio,Chievo Verona,H,5a259d9a9a4b5e38
+2003-01-26,clubs,germany,Energie Cottbus,Bayer Leverkusen,A,48ed0687ee7d3601
+2003-01-26,clubs,germany,Borussia M'gladbach,Bayern München,A,ece04803587fb1db
+2003-01-26,clubs,germany,Bayer Leverkusen,Energie Cottbus,H,570bcf3e433ddfaa
+2003-01-25,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+2003-01-25,clubs,italy,Modena FC,Atalanta,H,ba1616bc286822d6
+2003-01-25,clubs,italy,Como,Roma,H,4acf860b96b3f6f2
+2003-01-25,clubs,italy,Atalanta,Modena FC,A,b5a25b171e55ad02
+2003-01-25,clubs,germany,Wolfsburg,FC Schalke 04,H,193e6f3a65c9e26d
+2003-01-25,clubs,germany,TSV 1860 Muenchen,Hansa Rostock,A,2e26dc66c06de224
+2003-01-25,clubs,germany,Hansa Rostock,TSV 1860 Muenchen,H,edef767088fcf0a1
+2003-01-25,clubs,germany,Hamburger SV,Hannover 96,A,0dad850772c36082
+2003-01-25,clubs,germany,FC Schalke 04,Wolfsburg,A,b3cb1e35d67cd10e
+2003-01-25,clubs,germany,Bochum,1 FC Nuernberg,H,f586ffaae049a797
+2003-01-25,clubs,germany,1 FC Nuernberg,Bochum,A,2d772881db7ee61e
+2003-01-22,clubs,france,Nantes,CS Sedan,H,1c47a877841daf6a
+2003-01-22,clubs,france,Montpellier,Le Havre,A,443d7ac653a37171
+2003-01-22,clubs,france,Lens,Monaco,A,b6cd71cad93bcccc
+2003-01-22,clubs,france,Girondins Bordeaux,EA Guingamp,H,a890d5fcea13fd8f
+2003-01-22,clubs,france,Estac Troyes,AC Ajaccio,A,8cfca02a985fede3
+2003-01-22,clubs,france,EA Guingamp,Girondins Bordeaux,A,0596b760ff526dda
+2003-01-22,clubs,france,CS Sedan,Nantes,A,b8993cad60f5b619
+2003-01-22,clubs,france,AC Ajaccio,Estac Troyes,H,ec0766c771a3e41f
+2003-01-22,clubs,england,Charlton Athletic,West Ham United,H,f6e2879beeb66a51
+2003-01-22,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2003-01-21,clubs,france,Olympique Marseille,Auxerre,A,45f969945a0ae252
+2003-01-21,clubs,france,Auxerre,Olympique Marseille,H,d7af7b19f7f8def1
+2003-01-19,clubs,spain,Villarreal,Espanyol,H,8aa52fc18a48caea
+2003-01-19,clubs,spain,Recreativo Huelva,Mallorca,A,23335756b4034a7f
+2003-01-19,clubs,spain,Real Valladolid,Rayo Vallecano,A,483cca08a44a67f8
+2003-01-19,clubs,spain,Rayo Vallecano,Real Valladolid,H,8642602af03ae69f
+2003-01-19,clubs,spain,Racing Santander,Real Betis,H,9f3dd6df9820a704
+2003-01-19,clubs,spain,Mallorca,Recreativo Huelva,H,8c73dae68966f7e1
+2003-01-19,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+2003-01-19,clubs,spain,Espanyol,Villarreal,A,a5f4b83ebe727ff6
+2003-01-19,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+2003-01-19,clubs,spain,Deportivo Alavés,Osasuna,H,f4d7f7b76713f15e
+2003-01-19,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+2003-01-19,clubs,italy,Udinese,Lazio,A,4e278bbd0184dafa
+2003-01-19,clubs,italy,Torino,Como,H,ed9b716a31c6b817
+2003-01-19,clubs,italy,Piacenza Calcio,Milan,A,e5205ba2a0882c73
+2003-01-19,clubs,italy,Modena FC,Brescia Calcio,H,ba1616bc286822d6
+2003-01-19,clubs,italy,Inter,Ac Perugia Calcio,A,acd92853e730ad67
+2003-01-19,clubs,italy,Como,Torino,A,4acf860b96b3f6f2
+2003-01-19,clubs,italy,Brescia Calcio,Modena FC,A,98b8dd97b3243184
+2003-01-19,clubs,italy,Atalanta,Roma,H,b5a25b171e55ad02
+2003-01-19,clubs,italy,Ac Perugia Calcio,Inter,H,5a259d9a9a4b5e38
+2003-01-19,clubs,england,Fulham,Middlesbrough FC,H,7af53c867a8e37e0
+2003-01-18,clubs,spain,Celta de Vigo,Real Sociedad,A,12b31b4dfb4f7b0d
+2003-01-18,clubs,italy,Reggina Calcio,Bologna,H,48c3eac51ea31e73
+2003-01-18,clubs,italy,Empoli,Parma,A,a41dcbdf856bdb5a
+2003-01-18,clubs,italy,Bologna,Reggina Calcio,A,6f8799f9a814f326
+2003-01-18,clubs,france,Montpellier,Auxerre,H,443d7ac653a37171
+2003-01-18,clubs,france,Lens,CS Sedan,H,b6cd71cad93bcccc
+2003-01-18,clubs,france,CS Sedan,Lens,A,b8993cad60f5b619
+2003-01-18,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+2003-01-18,clubs,england,West Bromwich Albion,Leeds United,A,bb5f2dde4d524fbe
+2003-01-18,clubs,england,Tottenham Hotspur,Aston Villa,A,25a0d26910338323
+2003-01-18,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+2003-01-18,clubs,england,Charlton Athletic,Bolton Wanderers,H,f6e2879beeb66a51
+2003-01-18,clubs,england,Bolton Wanderers,Charlton Athletic,A,cb1c90722e604be3
+2003-01-18,clubs,england,Blackburn Rovers,Birmingham City,H,177b934add30b0cc
+2003-01-18,clubs,england,Birmingham City,Blackburn Rovers,A,8844a67a774f7f08
+2003-01-15,clubs,france,Montpellier,Nice,H,443d7ac653a37171
+2003-01-15,clubs,france,EA Guingamp,Auxerre,H,0596b760ff526dda
+2003-01-15,clubs,france,CS Sedan,AC Ajaccio,H,b8993cad60f5b619
+2003-01-15,clubs,france,Auxerre,EA Guingamp,A,d7af7b19f7f8def1
+2003-01-15,clubs,france,AC Ajaccio,CS Sedan,A,ec0766c771a3e41f
+2003-01-14,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+2003-01-12,clubs,spain,Villarreal,Athletic Club,A,8aa52fc18a48caea
+2003-01-12,clubs,spain,Recreativo Huelva,Sevilla,H,23335756b4034a7f
+2003-01-12,clubs,spain,Real Valladolid,Osasuna,A,483cca08a44a67f8
+2003-01-12,clubs,spain,Rayo Vallecano,Mallorca,H,8642602af03ae69f
+2003-01-12,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+2003-01-12,clubs,spain,Mallorca,Rayo Vallecano,A,8c73dae68966f7e1
+2003-01-12,clubs,spain,Malaga CF,FC Barcelona,H,910a80f25c09dd58
+2003-01-12,clubs,spain,Espanyol,Racing Santander,H,a5f4b83ebe727ff6
+2003-01-12,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+2003-01-12,clubs,spain,Deportivo Alavés,Real Betis,A,f4d7f7b76713f15e
+2003-01-12,clubs,spain,Atlético Madrid,Deportivo La Coruna,H,1ef82b6cf3def52f
+2003-01-12,clubs,italy,Udinese,Ac Perugia Calcio,H,4e278bbd0184dafa
+2003-01-12,clubs,italy,Reggina Calcio,Juventus FC,A,48c3eac51ea31e73
+2003-01-12,clubs,italy,Piacenza Calcio,Parma,H,e5205ba2a0882c73
+2003-01-12,clubs,italy,Modena FC,Inter,A,ba1616bc286822d6
+2003-01-12,clubs,italy,Inter,Modena FC,H,acd92853e730ad67
+2003-01-12,clubs,italy,Como,Atalanta,H,4acf860b96b3f6f2
+2003-01-12,clubs,italy,Bologna,Milan,H,6f8799f9a814f326
+2003-01-12,clubs,italy,Atalanta,Como,A,b5a25b171e55ad02
+2003-01-12,clubs,italy,Ac Perugia Calcio,Udinese,A,5a259d9a9a4b5e38
+2003-01-12,clubs,england,Tottenham Hotspur,Everton,H,25a0d26910338323
+2003-01-12,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08
+2003-01-11,clubs,spain,Celta de Vigo,Real Madrid,H,12b31b4dfb4f7b0d
+2003-01-11,clubs,italy,Torino,Empoli,A,ed9b716a31c6b817
+2003-01-11,clubs,italy,Empoli,Torino,H,a41dcbdf856bdb5a
+2003-01-11,clubs,italy,Brescia Calcio,Lazio,H,98b8dd97b3243184
+2003-01-11,clubs,france,Montpellier,Girondins Bordeaux,A,443d7ac653a37171
+2003-01-11,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+2003-01-11,clubs,france,Estac Troyes,Auxerre,A,8cfca02a985fede3
+2003-01-11,clubs,france,EA Guingamp,Rennes,A,0596b760ff526dda
+2003-01-11,clubs,france,Auxerre,Estac Troyes,H,d7af7b19f7f8def1
+2003-01-11,clubs,france,AC Ajaccio,PSG,H,ec0766c771a3e41f
+2003-01-11,clubs,england,West Bromwich Albion,Manchester United,H,bb5f2dde4d524fbe
+2003-01-11,clubs,england,Sunderland AFC,Blackburn Rovers,H,1c0494cfc987fbe2
+2003-01-11,clubs,england,Fulham,Bolton Wanderers,A,7af53c867a8e37e0
+2003-01-11,clubs,england,Charlton Athletic,Chelsea,A,f6e2879beeb66a51
+2003-01-11,clubs,england,Bolton Wanderers,Fulham,H,cb1c90722e604be3
+2003-01-11,clubs,england,Blackburn Rovers,Sunderland AFC,A,177b934add30b0cc
+2003-01-10,clubs,france,Olympique Marseille,Olympique Lyon,A,45f969945a0ae252
+2003-01-06,clubs,italy,Torino,Atalanta,H,ed9b716a31c6b817
+2003-01-06,clubs,italy,Atalanta,Torino,A,b5a25b171e55ad02
+2003-01-05,clubs,spain,Villarreal,Atlético Madrid,H,8aa52fc18a48caea
+2003-01-05,clubs,spain,Recreativo Huelva,FC Barcelona,A,23335756b4034a7f
+2003-01-05,clubs,spain,Mallorca,Sevilla,A,8c73dae68966f7e1
+2003-01-05,clubs,spain,Malaga CF,Real Sociedad,A,910a80f25c09dd58
+2003-01-05,clubs,spain,Espanyol,Deportivo Alavés,A,a5f4b83ebe727ff6
+2003-01-05,clubs,spain,Deportivo Alavés,Espanyol,H,f4d7f7b76713f15e
+2003-01-05,clubs,spain,Atlético Madrid,Villarreal,A,1ef82b6cf3def52f
+2003-01-04,clubs,spain,Real Valladolid,Real Betis,H,483cca08a44a67f8
+2003-01-04,clubs,spain,Rayo Vallecano,Osasuna,A,8642602af03ae69f
+2003-01-04,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+2003-01-04,clubs,spain,Deportivo La Coruna,Celta de Vigo,H,998b67da988e154f
+2003-01-04,clubs,spain,Celta de Vigo,Deportivo La Coruna,A,12b31b4dfb4f7b0d
+2003-01-01,clubs,england,Tottenham Hotspur,Southampton,A,25a0d26910338323
+2003-01-01,clubs,england,Sunderland AFC,Manchester United,A,1c0494cfc987fbe2
+2003-01-01,clubs,england,Manchester United,Sunderland AFC,H,bbc299fe9fafd944
+2003-01-01,clubs,england,Bolton Wanderers,Aston Villa,A,cb1c90722e604be3
+2003-01-01,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+2003-01-01,clubs,england,Birmingham City,Leeds United,A,8844a67a774f7f08

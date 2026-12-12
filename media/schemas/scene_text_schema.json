@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "task_id",
+    "scene_id",
+    "headline",
+    "narration"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "scene_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "headline": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "narration": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 650
+    }
+  }
+}

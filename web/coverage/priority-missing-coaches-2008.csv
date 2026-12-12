@@ -1,0 +1,2544 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2008-12-30,clubs,england,Hull City,Aston Villa,H,a4759438a26f783b
+2008-12-28,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+2008-12-28,clubs,england,Portsmouth FC,Arsenal FC,A,0e414e2940b2e00f
+2008-12-28,clubs,england,Bolton Wanderers,Wigan Athletic,H,cb1c90722e604be3
+2008-12-28,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2008-12-26,clubs,england,Sunderland AFC,Blackburn Rovers,H,1c0494cfc987fbe2
+2008-12-26,clubs,england,Portsmouth FC,West Ham United,H,0e414e2940b2e00f
+2008-12-26,clubs,england,Hull City,Manchester City,A,a4759438a26f783b
+2008-12-26,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+2008-12-26,clubs,england,Blackburn Rovers,Sunderland AFC,A,177b934add30b0cc
+2008-12-21,clubs,turkey,Sivasspor,Genclerbirligi,A,e07ffe741a58fbf2
+2008-12-21,clubs,turkey,Osmanlispor FK,Antalyaspor,A,2b596f06b7272507
+2008-12-21,clubs,turkey,Mke Ankaraguecue,Denizlispor,A,507b1759dca82a20
+2008-12-21,clubs,turkey,Genclerbirligi,Sivasspor,H,015743e659748b35
+2008-12-21,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+2008-12-21,clubs,turkey,Denizlispor,Mke Ankaraguecue,H,c3fcaa907edfdea1
+2008-12-21,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+2008-12-21,clubs,turkey,Beşiktaş,Galatasaray,A,300d2235840cd74a
+2008-12-21,clubs,turkey,Antalyaspor,Osmanlispor FK,H,0f331d8ff8f7030c
+2008-12-21,clubs,spain,Ud Almeria,Sporting Gijon,A,296e2c94712aa312
+2008-12-21,clubs,spain,Sporting Gijon,Ud Almeria,H,23692ccd7bf0969e
+2008-12-21,clubs,spain,Recreativo Huelva,Deportivo La Coruna,A,23335756b4034a7f
+2008-12-21,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+2008-12-21,clubs,spain,Racing Santander,Malaga CF,H,9f3dd6df9820a704
+2008-12-21,clubs,spain,Osasuna,Getafe,H,d510ea77dea6daf2
+2008-12-21,clubs,spain,Malaga CF,Racing Santander,A,910a80f25c09dd58
+2008-12-21,clubs,spain,Getafe,Osasuna,A,c360238071a645bb
+2008-12-21,clubs,spain,Deportivo La Coruna,Recreativo Huelva,H,998b67da988e154f
+2008-12-21,clubs,spain,CD Numancia,Real Valladolid,H,36977a32ae507aea
+2008-12-21,clubs,italy,Torino,Napoli,H,ed9b716a31c6b817
+2008-12-21,clubs,italy,Reggina Calcio,Cagliari,A,48c3eac51ea31e73
+2008-12-21,clubs,italy,Lecce,Bologna,H,a89b8409c1616393
+2008-12-21,clubs,italy,Chievo Verona,Genoa,H,0dd0a7efca1c74ee
+2008-12-21,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+2008-12-21,clubs,france,As Nancy,Olympique Marseille,A,1637d0f871dc31d6
+2008-12-20,clubs,turkey,Kocaelispor,İstanbul Başakşehir,A,23e6e8e445631142
+2008-12-20,clubs,turkey,Kayserispor,Hacettepe,A,bfd9e59bc01380b6
+2008-12-20,clubs,turkey,Hacettepe,Kayserispor,H,38f813ccbb8afee3
+2008-12-20,clubs,turkey,Eskisehirspor,Trabzonspor,A,5be531bc6f520119
+2008-12-20,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+2008-12-20,clubs,italy,US Palermo,Lazio,A,5cb8cfe5b39d2262
+2008-12-20,clubs,italy,Lazio,US Palermo,H,a3a101a6432a7b04
+2008-12-20,clubs,italy,Inter,AC Siena,A,acd92853e730ad67
+2008-12-20,clubs,france,Toulouse,Nice,H,b65339060b103baf
+2008-12-20,clubs,france,SM Caen,Olympique Lyon,H,e3ba7ed771d170c5
+2008-12-20,clubs,france,Le Havre,Lille,A,dcaf867bea8510e3
+2008-12-20,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+2008-12-20,clubs,france,FC Lorient,Rennes,H,66e77091ce76b967
+2008-12-20,clubs,france,Auxerre,Saint-Étienne,A,d7af7b19f7f8def1
+2008-12-20,clubs,england,Sunderland AFC,Hull City,A,1c0494cfc987fbe2
+2008-12-20,clubs,england,Portsmouth FC,Bolton Wanderers,A,0e414e2940b2e00f
+2008-12-20,clubs,england,Hull City,Sunderland AFC,H,a4759438a26f783b
+2008-12-20,clubs,england,Bolton Wanderers,Portsmouth FC,H,cb1c90722e604be3
+2008-12-20,clubs,england,Blackburn Rovers,Stoke City,H,177b934add30b0cc
+2008-12-19,clubs,turkey,Konyaspor,Fenerbahçe,H,60810f5b599aa592
+2008-12-18,clubs,UEFA EL,Standard Liège,Stuttgart,A,f779f2d1e24efa7f
+2008-12-18,clubs,UEFA EL,Racing Santander,Manchester City,H,9f3dd6df9820a704
+2008-12-18,clubs,UEFA EL,NEC Nijmegen,Udinese,H,f4fbf926cabe825f
+2008-12-18,clubs,UEFA EL,Metalist Kharkov,Benfica,A,eef966d3ce9e3692
+2008-12-17,clubs,UEFA EL,Portsmouth FC,Heerenveen,H,0e414e2940b2e00f
+2008-12-17,clubs,UEFA EL,Heerenveen,Portsmouth FC,A,76fe9e070ba5ef91
+2008-12-17,clubs,UEFA EL,Hamburger SV,Aston Villa,H,0dad850772c36082
+2008-12-17,clubs,UEFA EL,Feyenoord,Lech Poznań,H,950a3dac343fe1d9
+2008-12-17,clubs,UEFA EL,Deportivo La Coruna,As Nancy,H,998b67da988e154f
+2008-12-17,clubs,UEFA EL,Club Brugge,København,H,5e38d613966d61f3
+2008-12-17,clubs,UEFA EL,As Nancy,Deportivo La Coruna,A,1637d0f871dc31d6
+2008-12-14,clubs,turkey,Osmanlispor FK,Denizlispor,H,2b596f06b7272507
+2008-12-14,clubs,turkey,Konyaspor,Eskisehirspor,A,60810f5b599aa592
+2008-12-14,clubs,turkey,Kocaelispor,Gaziantepspor,H,23e6e8e445631142
+2008-12-14,clubs,turkey,Gaziantepspor,Kocaelispor,A,8c2efdad726cc7f7
+2008-12-14,clubs,turkey,Eskisehirspor,Konyaspor,H,5be531bc6f520119
+2008-12-14,clubs,turkey,Denizlispor,Osmanlispor FK,A,c3fcaa907edfdea1
+2008-12-14,clubs,turkey,Antalyaspor,Fenerbahçe,A,0f331d8ff8f7030c
+2008-12-14,clubs,spain,Ud Almeria,Racing Santander,H,296e2c94712aa312
+2008-12-14,clubs,spain,Sporting Gijon,Athletic Club,A,23692ccd7bf0969e
+2008-12-14,clubs,spain,Recreativo Huelva,Osasuna,H,23335756b4034a7f
+2008-12-14,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+2008-12-14,clubs,spain,Racing Santander,Ud Almeria,A,9f3dd6df9820a704
+2008-12-14,clubs,spain,Osasuna,Recreativo Huelva,A,d510ea77dea6daf2
+2008-12-14,clubs,spain,Malaga CF,CD Numancia,H,910a80f25c09dd58
+2008-12-14,clubs,spain,Getafe,Mallorca,H,c360238071a645bb
+2008-12-14,clubs,spain,Deportivo La Coruna,Real Valladolid,A,998b67da988e154f
+2008-12-14,clubs,spain,CD Numancia,Malaga CF,A,36977a32ae507aea
+2008-12-14,clubs,italy,US Palermo,AC Siena,H,5cb8cfe5b39d2262
+2008-12-14,clubs,italy,Reggina Calcio,Sampdoria,H,48c3eac51ea31e73
+2008-12-14,clubs,italy,Lazio,Udinese,A,a3a101a6432a7b04
+2008-12-14,clubs,italy,Inter,Chievo Verona,H,acd92853e730ad67
+2008-12-14,clubs,italy,Chievo Verona,Inter,A,0dd0a7efca1c74ee
+2008-12-14,clubs,germany,FC Schalke 04,Hoffenheim,A,b3cb1e35d67cd10e
+2008-12-14,clubs,france,Le Havre,FC Lorient,H,dcaf867bea8510e3
+2008-12-14,clubs,france,FC Lorient,Le Havre,A,66e77091ce76b967
+2008-12-14,clubs,england,Portsmouth FC,Newcastle United,H,0e414e2940b2e00f
+2008-12-13,clubs,turkey,Sivasspor,Hacettepe,H,e07ffe741a58fbf2
+2008-12-13,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+2008-12-13,clubs,turkey,Kayserispor,İstanbul Başakşehir,H,bfd9e59bc01380b6
+2008-12-13,clubs,turkey,Hacettepe,Sivasspor,A,38f813ccbb8afee3
+2008-12-13,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+2008-12-13,clubs,turkey,Beşiktaş,Mke Ankaraguecue,H,300d2235840cd74a
+2008-12-13,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+2008-12-13,clubs,italy,Torino,Bologna,A,ed9b716a31c6b817
+2008-12-13,clubs,italy,Lecce,Napoli,A,a89b8409c1616393
+2008-12-13,clubs,germany,Hamburger SV,Eintracht Frankfurt,H,0dad850772c36082
+2008-12-13,clubs,germany,Energie Cottbus,Bayer Leverkusen,A,48ed0687ee7d3601
+2008-12-13,clubs,germany,Arminia Bielefeld,Hannover 96,A,0c8b655f25d1fccc
+2008-12-13,clubs,france,Toulouse,Saint-Étienne,H,b65339060b103baf
+2008-12-13,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+2008-12-13,clubs,france,Girondins Bordeaux,Le Mans FC,A,a890d5fcea13fd8f
+2008-12-13,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+2008-12-13,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+2008-12-13,clubs,france,As Nancy,Grenoble Foot 38,H,1637d0f871dc31d6
+2008-12-13,clubs,england,Sunderland AFC,West Bromwich Albion,H,1c0494cfc987fbe2
+2008-12-13,clubs,england,Hull City,Liverpool,A,a4759438a26f783b
+2008-12-13,clubs,england,Bolton Wanderers,Aston Villa,A,cb1c90722e604be3
+2008-12-13,clubs,england,Blackburn Rovers,Wigan Athletic,A,177b934add30b0cc
+2008-12-12,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+2008-12-12,clubs,germany,Borussia M'gladbach,Borussia Dortmund,A,ece04803587fb1db
+2008-12-12,clubs,germany,Borussia Dortmund,Borussia M'gladbach,H,d5da04739b66c434
+2008-12-07,clubs,turkey,Sivasspor,İstanbul Başakşehir,A,e07ffe741a58fbf2
+2008-12-07,clubs,turkey,Mke Ankaraguecue,Galatasaray,H,507b1759dca82a20
+2008-12-07,clubs,turkey,Konyaspor,Bursaspor,H,60810f5b599aa592
+2008-12-07,clubs,turkey,Kocaelispor,Trabzonspor,A,23e6e8e445631142
+2008-12-07,clubs,turkey,Bursaspor,Konyaspor,A,7b7562c06b8a1f4a
+2008-12-07,clubs,spain,Ud Almeria,CD Numancia,A,296e2c94712aa312
+2008-12-07,clubs,spain,Recreativo Huelva,Mallorca,A,23335756b4034a7f
+2008-12-07,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+2008-12-07,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+2008-12-07,clubs,spain,Osasuna,Real Valladolid,H,d510ea77dea6daf2
+2008-12-07,clubs,spain,Malaga CF,Deportivo La Coruna,A,910a80f25c09dd58
+2008-12-07,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+2008-12-07,clubs,spain,Deportivo La Coruna,Malaga CF,H,998b67da988e154f
+2008-12-07,clubs,spain,CD Numancia,Ud Almeria,H,36977a32ae507aea
+2008-12-07,clubs,italy,US Palermo,Cagliari,A,5cb8cfe5b39d2262
+2008-12-07,clubs,italy,Torino,Acf Fiorentina,H,ed9b716a31c6b817
+2008-12-07,clubs,italy,Reggina Calcio,Bologna,H,48c3eac51ea31e73
+2008-12-07,clubs,italy,Lecce,Juventus FC,H,a89b8409c1616393
+2008-12-07,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+2008-12-07,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+2008-12-07,clubs,france,FC Lorient,As Nancy,H,66e77091ce76b967
+2008-12-07,clubs,france,Auxerre,Grenoble Foot 38,A,d7af7b19f7f8def1
+2008-12-07,clubs,france,As Nancy,FC Lorient,A,1637d0f871dc31d6
+2008-12-07,clubs,england,Portsmouth FC,West Bromwich Albion,A,0e414e2940b2e00f
+2008-12-06,clubs,turkey,Osmanlispor FK,Beşiktaş,A,2b596f06b7272507
+2008-12-06,clubs,turkey,Kayserispor,Gaziantepspor,A,bfd9e59bc01380b6
+2008-12-06,clubs,turkey,Hacettepe,Genclerbirligi,H,38f813ccbb8afee3
+2008-12-06,clubs,turkey,Genclerbirligi,Hacettepe,A,015743e659748b35
+2008-12-06,clubs,turkey,Gaziantepspor,Kayserispor,H,8c2efdad726cc7f7
+2008-12-06,clubs,turkey,Eskisehirspor,Antalyaspor,A,5be531bc6f520119
+2008-12-06,clubs,turkey,Beşiktaş,Osmanlispor FK,H,300d2235840cd74a
+2008-12-06,clubs,turkey,Antalyaspor,Eskisehirspor,H,0f331d8ff8f7030c
+2008-12-06,clubs,spain,Sporting Gijon,Atlético Madrid,H,23692ccd7bf0969e
+2008-12-06,clubs,spain,Getafe,Villarreal,A,c360238071a645bb
+2008-12-06,clubs,italy,Lazio,Inter,H,a3a101a6432a7b04
+2008-12-06,clubs,italy,Inter,Lazio,A,acd92853e730ad67
+2008-12-06,clubs,italy,Chievo Verona,Roma,H,0dd0a7efca1c74ee
+2008-12-06,clubs,germany,FC Schalke 04,Hertha BSC Berlin,H,b3cb1e35d67cd10e
+2008-12-06,clubs,germany,Energie Cottbus,Stuttgart,H,48ed0687ee7d3601
+2008-12-06,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+2008-12-06,clubs,germany,Borussia Dortmund,Arminia Bielefeld,A,d5da04739b66c434
+2008-12-06,clubs,germany,Arminia Bielefeld,Borussia Dortmund,H,0c8b655f25d1fccc
+2008-12-06,clubs,france,Toulouse,Lille,A,b65339060b103baf
+2008-12-06,clubs,france,SM Caen,Rennes,H,e3ba7ed771d170c5
+2008-12-06,clubs,france,Le Havre,Saint-Étienne,A,dcaf867bea8510e3
+2008-12-06,clubs,england,Sunderland AFC,Manchester United,A,1c0494cfc987fbe2
+2008-12-06,clubs,england,Hull City,Middlesbrough FC,H,a4759438a26f783b
+2008-12-06,clubs,england,Bolton Wanderers,Chelsea,H,cb1c90722e604be3
+2008-12-06,clubs,england,Blackburn Rovers,Liverpool,H,177b934add30b0cc
+2008-12-05,clubs,turkey,Denizlispor,Fenerbahçe,H,c3fcaa907edfdea1
+2008-12-05,clubs,france,Girondins Bordeaux,Valenciennes FC,H,a890d5fcea13fd8f
+2008-12-04,clubs,UEFA EL,Žilina,Aston Villa,A,76aa3214291be598
+2008-12-04,clubs,UEFA EL,Sporting Braga,Heerenveen,A,22f7a813ad20fc8a
+2008-12-04,clubs,UEFA EL,Portsmouth FC,Wolfsburg,A,0e414e2940b2e00f
+2008-12-04,clubs,UEFA EL,Heerenveen,Sporting Braga,H,76fe9e070ba5ef91
+2008-12-04,clubs,UEFA EL,Hamburger SV,Slavia Praha,A,0dad850772c36082
+2008-12-04,clubs,UEFA EL,Deportivo La Coruna,Lech Poznań,A,998b67da988e154f
+2008-12-04,clubs,UEFA EL,Club Brugge,Valencia,A,5e38d613966d61f3
+2008-12-04,clubs,UEFA EL,CSKA Moskva,As Nancy,A,e67085300493e4e9
+2008-12-04,clubs,UEFA EL,As Nancy,CSKA Moskva,H,1637d0f871dc31d6
+2008-12-03,clubs,UEFA EL,Standard Liège,Sampdoria,H,f779f2d1e24efa7f
+2008-12-03,clubs,UEFA EL,NEC Nijmegen,Spartak Moskva,A,f4fbf926cabe825f
+2008-12-03,clubs,UEFA EL,Metalist Kharkov,Olympiakos Piraeus,H,eef966d3ce9e3692
+2008-12-03,clubs,UEFA EL,FC Schalke 04,FC Twente,A,b3cb1e35d67cd10e
+2008-12-03,clubs,UEFA EL,Dinamo Zagreb,Udinese,A,4a4fac4b80fd2147
+2008-11-30,clubs,turkey,Konyaspor,Kocaelispor,A,60810f5b599aa592
+2008-11-30,clubs,turkey,Kocaelispor,Konyaspor,H,23e6e8e445631142
+2008-11-30,clubs,turkey,Hacettepe,Galatasaray,A,38f813ccbb8afee3
+2008-11-30,clubs,turkey,Genclerbirligi,İstanbul Başakşehir,H,015743e659748b35
+2008-11-30,clubs,turkey,Bursaspor,Antalyaspor,H,7b7562c06b8a1f4a
+2008-11-30,clubs,turkey,Antalyaspor,Bursaspor,A,0f331d8ff8f7030c
+2008-11-30,clubs,spain,Ud Almeria,Deportivo La Coruna,H,296e2c94712aa312
+2008-11-30,clubs,spain,Sporting Gijon,Espanyol,A,23692ccd7bf0969e
+2008-11-30,clubs,spain,Recreativo Huelva,Villarreal,H,23335756b4034a7f
+2008-11-30,clubs,spain,Real Betis,Valencia,A,e806e84eefcce3ca
+2008-11-30,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+2008-11-30,clubs,spain,Osasuna,Malaga CF,A,d510ea77dea6daf2
+2008-11-30,clubs,spain,Malaga CF,Osasuna,H,910a80f25c09dd58
+2008-11-30,clubs,spain,Espanyol,Sporting Gijon,H,a5f4b83ebe727ff6
+2008-11-30,clubs,spain,Deportivo La Coruna,Ud Almeria,A,998b67da988e154f
+2008-11-30,clubs,spain,CD Numancia,Athletic Club,A,36977a32ae507aea
+2008-11-30,clubs,italy,US Palermo,Milan,H,5cb8cfe5b39d2262
+2008-11-30,clubs,italy,Torino,AC Siena,A,ed9b716a31c6b817
+2008-11-30,clubs,italy,Lazio,Atalanta,A,a3a101a6432a7b04
+2008-11-30,clubs,italy,Inter,Napoli,H,acd92853e730ad67
+2008-11-30,clubs,italy,Chievo Verona,Udinese,A,0dd0a7efca1c74ee
+2008-11-30,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+2008-11-30,clubs,germany,FC Schalke 04,Stuttgart,A,b3cb1e35d67cd10e
+2008-11-30,clubs,germany,Borussia Dortmund,Wolfsburg,H,d5da04739b66c434
+2008-11-30,clubs,france,Toulouse,Olympique Marseille,H,b65339060b103baf
+2008-11-30,clubs,france,As Nancy,Saint-Étienne,H,1637d0f871dc31d6
+2008-11-30,clubs,england,Portsmouth FC,Blackburn Rovers,H,0e414e2940b2e00f
+2008-11-30,clubs,england,Blackburn Rovers,Portsmouth FC,A,177b934add30b0cc
+2008-11-29,clubs,turkey,Sivasspor,Gaziantepspor,H,e07ffe741a58fbf2
+2008-11-29,clubs,turkey,Osmanlispor FK,Mke Ankaraguecue,H,2b596f06b7272507
+2008-11-29,clubs,turkey,Mke Ankaraguecue,Osmanlispor FK,A,507b1759dca82a20
+2008-11-29,clubs,turkey,Gaziantepspor,Sivasspor,A,8c2efdad726cc7f7
+2008-11-29,clubs,turkey,Eskisehirspor,Denizlispor,H,5be531bc6f520119
+2008-11-29,clubs,turkey,Denizlispor,Eskisehirspor,A,c3fcaa907edfdea1
+2008-11-29,clubs,turkey,Beşiktaş,Fenerbahçe,A,300d2235840cd74a
+2008-11-29,clubs,spain,Getafe,Real Madrid,H,c360238071a645bb
+2008-11-29,clubs,italy,Reggina Calcio,Juventus FC,A,48c3eac51ea31e73
+2008-11-29,clubs,italy,Lecce,Calcio Catania,A,a89b8409c1616393
+2008-11-29,clubs,germany,Energie Cottbus,Borussia M'gladbach,A,48ed0687ee7d3601
+2008-11-29,clubs,germany,Borussia M'gladbach,Energie Cottbus,H,ece04803587fb1db
+2008-11-29,clubs,germany,Arminia Bielefeld,Hoffenheim,A,0c8b655f25d1fccc
+2008-11-29,clubs,france,SM Caen,Le Mans FC,A,e3ba7ed771d170c5
+2008-11-29,clubs,france,Le Havre,Nantes,H,dcaf867bea8510e3
+2008-11-29,clubs,france,Girondins Bordeaux,FC Sochaux,A,a890d5fcea13fd8f
+2008-11-29,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+2008-11-29,clubs,france,FC Lorient,Lille,A,66e77091ce76b967
+2008-11-29,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+2008-11-29,clubs,england,Sunderland AFC,Bolton Wanderers,H,1c0494cfc987fbe2
+2008-11-29,clubs,england,Hull City,Stoke City,A,a4759438a26f783b
+2008-11-29,clubs,england,Bolton Wanderers,Sunderland AFC,A,cb1c90722e604be3
+2008-11-28,clubs,turkey,Kayserispor,Trabzonspor,H,bfd9e59bc01380b6
+2008-11-27,clubs,UEFA EL,Žilina,Slavia Praha,H,76aa3214291be598
+2008-11-27,clubs,UEFA EL,Standard Liège,Partizan,A,f779f2d1e24efa7f
+2008-11-27,clubs,UEFA EL,Sporting Braga,Wolfsburg,H,22f7a813ad20fc8a
+2008-11-27,clubs,UEFA EL,Racing Santander,PSG,A,9f3dd6df9820a704
+2008-11-27,clubs,UEFA EL,Portsmouth FC,Milan,H,0e414e2940b2e00f
+2008-11-27,clubs,UEFA EL,NEC Nijmegen,Tottenham Hotspur,H,f4fbf926cabe825f
+2008-11-27,clubs,UEFA EL,Metalist Kharkov,Galatasaray,A,eef966d3ce9e3692
+2008-11-27,clubs,UEFA EL,Hamburger SV,Ajax,H,0dad850772c36082
+2008-11-27,clubs,UEFA EL,Feyenoord,Deportivo La Coruna,A,950a3dac343fe1d9
+2008-11-27,clubs,UEFA EL,FC Schalke 04,Manchester City,H,b3cb1e35d67cd10e
+2008-11-27,clubs,UEFA EL,Dinamo Zagreb,Spartak Moskva,H,4a4fac4b80fd2147
+2008-11-27,clubs,UEFA EL,Deportivo La Coruna,Feyenoord,H,998b67da988e154f
+2008-11-27,clubs,UEFA EL,Club Brugge,Saint-Étienne,H,5e38d613966d61f3
+2008-11-27,clubs,UEFA EL,CSKA Moskva,Lech Poznań,H,e67085300493e4e9
+2008-11-23,clubs,turkey,Sivasspor,Trabzonspor,A,e07ffe741a58fbf2
+2008-11-23,clubs,turkey,Konyaspor,Kayserispor,H,60810f5b599aa592
+2008-11-23,clubs,turkey,Kayserispor,Konyaspor,A,bfd9e59bc01380b6
+2008-11-23,clubs,turkey,Hacettepe,İstanbul Başakşehir,A,38f813ccbb8afee3
+2008-11-23,clubs,turkey,Eskisehirspor,Beşiktaş,A,5be531bc6f520119
+2008-11-23,clubs,turkey,Denizlispor,Bursaspor,H,c3fcaa907edfdea1
+2008-11-23,clubs,turkey,Bursaspor,Denizlispor,A,7b7562c06b8a1f4a
+2008-11-23,clubs,turkey,Beşiktaş,Eskisehirspor,H,300d2235840cd74a
+2008-11-23,clubs,spain,Ud Almeria,Osasuna,A,296e2c94712aa312
+2008-11-23,clubs,spain,Sporting Gijon,Real Betis,H,23692ccd7bf0969e
+2008-11-23,clubs,spain,Real Betis,Sporting Gijon,A,e806e84eefcce3ca
+2008-11-23,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+2008-11-23,clubs,spain,Osasuna,Ud Almeria,H,d510ea77dea6daf2
+2008-11-23,clubs,spain,Malaga CF,Mallorca,A,910a80f25c09dd58
+2008-11-23,clubs,spain,Getafe,FC Barcelona,A,c360238071a645bb
+2008-11-23,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+2008-11-23,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+2008-11-23,clubs,spain,CD Numancia,Atlético Madrid,H,36977a32ae507aea
+2008-11-23,clubs,italy,US Palermo,Bologna,A,5cb8cfe5b39d2262
+2008-11-23,clubs,italy,Torino,Milan,H,ed9b716a31c6b817
+2008-11-23,clubs,italy,Reggina Calcio,Atalanta,H,48c3eac51ea31e73
+2008-11-23,clubs,italy,Lecce,Roma,H,a89b8409c1616393
+2008-11-23,clubs,italy,Lazio,Genoa,H,a3a101a6432a7b04
+2008-11-23,clubs,italy,Chievo Verona,AC Siena,H,0dd0a7efca1c74ee
+2008-11-23,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2008-11-23,clubs,france,As Nancy,Nantes,A,1637d0f871dc31d6
+2008-11-23,clubs,england,Sunderland AFC,West Ham United,H,1c0494cfc987fbe2
+2008-11-23,clubs,england,Blackburn Rovers,Tottenham Hotspur,A,177b934add30b0cc
+2008-11-22,clubs,turkey,Osmanlispor FK,Galatasaray,H,2b596f06b7272507
+2008-11-22,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+2008-11-22,clubs,turkey,Kocaelispor,Antalyaspor,A,23e6e8e445631142
+2008-11-22,clubs,turkey,Genclerbirligi,Gaziantepspor,A,015743e659748b35
+2008-11-22,clubs,turkey,Gaziantepspor,Genclerbirligi,H,8c2efdad726cc7f7
+2008-11-22,clubs,turkey,Antalyaspor,Kocaelispor,H,0f331d8ff8f7030c
+2008-11-22,clubs,spain,Recreativo Huelva,Real Madrid,A,23335756b4034a7f
+2008-11-22,clubs,italy,Inter,Juventus FC,H,acd92853e730ad67
+2008-11-22,clubs,germany,Stuttgart,Wolfsburg,A,b51c28406af491db
+2008-11-22,clubs,germany,FC Schalke 04,Borussia M'gladbach,H,b3cb1e35d67cd10e
+2008-11-22,clubs,germany,Energie Cottbus,Bayern München,A,48ed0687ee7d3601
+2008-11-22,clubs,germany,Borussia M'gladbach,FC Schalke 04,A,ece04803587fb1db
+2008-11-22,clubs,germany,Arminia Bielefeld,Bayer Leverkusen,H,0c8b655f25d1fccc
+2008-11-22,clubs,france,Toulouse,FC Lorient,A,b65339060b103baf
+2008-11-22,clubs,france,SM Caen,Auxerre,H,e3ba7ed771d170c5
+2008-11-22,clubs,france,Le Havre,Grenoble Foot 38,A,dcaf867bea8510e3
+2008-11-22,clubs,france,Girondins Bordeaux,Rennes,H,a890d5fcea13fd8f
+2008-11-22,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+2008-11-22,clubs,france,FC Lorient,Toulouse,H,66e77091ce76b967
+2008-11-22,clubs,france,Auxerre,SM Caen,A,d7af7b19f7f8def1
+2008-11-22,clubs,england,Portsmouth FC,Hull City,H,0e414e2940b2e00f
+2008-11-22,clubs,england,Hull City,Portsmouth FC,A,a4759438a26f783b
+2008-11-22,clubs,england,Bolton Wanderers,Middlesbrough FC,A,cb1c90722e604be3
+2008-11-21,clubs,germany,Borussia Dortmund,Karlsruher SC,A,d5da04739b66c434
+2008-11-16,clubs,turkey,Sivasspor,Konyaspor,H,e07ffe741a58fbf2
+2008-11-16,clubs,turkey,Mke Ankaraguecue,Eskisehirspor,A,507b1759dca82a20
+2008-11-16,clubs,turkey,Konyaspor,Sivasspor,A,60810f5b599aa592
+2008-11-16,clubs,turkey,Kayserispor,Antalyaspor,H,bfd9e59bc01380b6
+2008-11-16,clubs,turkey,Hacettepe,Gaziantepspor,H,38f813ccbb8afee3
+2008-11-16,clubs,turkey,Gaziantepspor,Hacettepe,A,8c2efdad726cc7f7
+2008-11-16,clubs,turkey,Eskisehirspor,Mke Ankaraguecue,H,5be531bc6f520119
+2008-11-16,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+2008-11-16,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+2008-11-16,clubs,turkey,Antalyaspor,Kayserispor,A,0f331d8ff8f7030c
+2008-11-16,clubs,spain,Ud Almeria,Mallorca,H,296e2c94712aa312
+2008-11-16,clubs,spain,Recreativo Huelva,FC Barcelona,H,23335756b4034a7f
+2008-11-16,clubs,spain,Real Betis,Racing Santander,H,e806e84eefcce3ca
+2008-11-16,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+2008-11-16,clubs,spain,Osasuna,Athletic Club,A,d510ea77dea6daf2
+2008-11-16,clubs,spain,Malaga CF,Villarreal,H,910a80f25c09dd58
+2008-11-16,clubs,spain,Getafe,Sevilla,H,c360238071a645bb
+2008-11-16,clubs,spain,Espanyol,CD Numancia,H,a5f4b83ebe727ff6
+2008-11-16,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+2008-11-16,clubs,spain,CD Numancia,Espanyol,A,36977a32ae507aea
+2008-11-16,clubs,italy,Torino,Calcio Catania,A,ed9b716a31c6b817
+2008-11-16,clubs,italy,Reggina Calcio,Udinese,A,48c3eac51ea31e73
+2008-11-16,clubs,italy,Lecce,Sampdoria,A,a89b8409c1616393
+2008-11-16,clubs,italy,Lazio,Roma,A,a3a101a6432a7b04
+2008-11-16,clubs,italy,Chievo Verona,Milan,A,0dd0a7efca1c74ee
+2008-11-16,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+2008-11-16,clubs,england,Hull City,Manchester City,H,a4759438a26f783b
+2008-11-15,clubs,turkey,Osmanlispor FK,Fenerbahçe,A,2b596f06b7272507
+2008-11-15,clubs,turkey,Kocaelispor,Denizlispor,H,23e6e8e445631142
+2008-11-15,clubs,turkey,Denizlispor,Kocaelispor,A,c3fcaa907edfdea1
+2008-11-15,clubs,spain,Sporting Gijon,Valencia,A,23692ccd7bf0969e
+2008-11-15,clubs,italy,US Palermo,Inter,H,5cb8cfe5b39d2262
+2008-11-15,clubs,italy,Inter,US Palermo,A,acd92853e730ad67
+2008-11-15,clubs,germany,Stuttgart,Arminia Bielefeld,H,b51c28406af491db
+2008-11-15,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+2008-11-15,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+2008-11-15,clubs,germany,Energie Cottbus,Karlsruher SC,H,48ed0687ee7d3601
+2008-11-15,clubs,germany,Borussia M'gladbach,Bayern München,H,ece04803587fb1db
+2008-11-15,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,H,d5da04739b66c434
+2008-11-15,clubs,germany,Arminia Bielefeld,Stuttgart,A,0c8b655f25d1fccc
+2008-11-15,clubs,france,Toulouse,Grenoble Foot 38,H,b65339060b103baf
+2008-11-15,clubs,france,SM Caen,As Nancy,A,e3ba7ed771d170c5
+2008-11-15,clubs,france,Le Havre,PSG,H,dcaf867bea8510e3
+2008-11-15,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+2008-11-15,clubs,france,FC Lorient,Olympique Marseille,A,66e77091ce76b967
+2008-11-15,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+2008-11-15,clubs,france,As Nancy,SM Caen,H,1637d0f871dc31d6
+2008-11-15,clubs,england,Sunderland AFC,Blackburn Rovers,A,1c0494cfc987fbe2
+2008-11-15,clubs,england,Portsmouth FC,West Ham United,A,0e414e2940b2e00f
+2008-11-15,clubs,england,Bolton Wanderers,Liverpool,H,cb1c90722e604be3
+2008-11-15,clubs,england,Blackburn Rovers,Sunderland AFC,H,177b934add30b0cc
+2008-11-14,clubs,turkey,Genclerbirligi,Trabzonspor,H,015743e659748b35
+2008-11-09,clubs,turkey,Sivasspor,Antalyaspor,A,e07ffe741a58fbf2
+2008-11-09,clubs,turkey,Osmanlispor FK,Eskisehirspor,H,2b596f06b7272507
+2008-11-09,clubs,turkey,Konyaspor,Genclerbirligi,H,60810f5b599aa592
+2008-11-09,clubs,turkey,Kayserispor,Denizlispor,A,bfd9e59bc01380b6
+2008-11-09,clubs,turkey,Genclerbirligi,Konyaspor,A,015743e659748b35
+2008-11-09,clubs,turkey,Gaziantepspor,İstanbul Başakşehir,H,8c2efdad726cc7f7
+2008-11-09,clubs,turkey,Eskisehirspor,Osmanlispor FK,A,5be531bc6f520119
+2008-11-09,clubs,turkey,Denizlispor,Kayserispor,H,c3fcaa907edfdea1
+2008-11-09,clubs,turkey,Antalyaspor,Sivasspor,H,0f331d8ff8f7030c
+2008-11-09,clubs,spain,Ud Almeria,Villarreal,A,296e2c94712aa312
+2008-11-09,clubs,spain,Sporting Gijon,Racing Santander,A,23692ccd7bf0969e
+2008-11-09,clubs,spain,Recreativo Huelva,Sevilla,A,23335756b4034a7f
+2008-11-09,clubs,spain,Real Betis,CD Numancia,A,e806e84eefcce3ca
+2008-11-09,clubs,spain,Racing Santander,Sporting Gijon,H,9f3dd6df9820a704
+2008-11-09,clubs,spain,Osasuna,Atlético Madrid,H,d510ea77dea6daf2
+2008-11-09,clubs,spain,Getafe,Valencia,H,c360238071a645bb
+2008-11-09,clubs,spain,Espanyol,Deportivo La Coruna,A,a5f4b83ebe727ff6
+2008-11-09,clubs,spain,Deportivo La Coruna,Espanyol,H,998b67da988e154f
+2008-11-09,clubs,spain,CD Numancia,Real Betis,H,36977a32ae507aea
+2008-11-09,clubs,italy,Reggina Calcio,Genoa,A,48c3eac51ea31e73
+2008-11-09,clubs,italy,Lecce,Milan,H,a89b8409c1616393
+2008-11-09,clubs,italy,Lazio,AC Siena,H,a3a101a6432a7b04
+2008-11-09,clubs,italy,Inter,Udinese,H,acd92853e730ad67
+2008-11-09,clubs,italy,Chievo Verona,Juventus FC,H,0dd0a7efca1c74ee
+2008-11-09,clubs,germany,Stuttgart,Eintracht Frankfurt,A,b51c28406af491db
+2008-11-09,clubs,germany,FC Schalke 04,Bayern München,H,b3cb1e35d67cd10e
+2008-11-09,clubs,france,As Nancy,Valenciennes FC,A,1637d0f871dc31d6
+2008-11-09,clubs,england,Blackburn Rovers,Chelsea,H,177b934add30b0cc
+2008-11-08,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+2008-11-08,clubs,turkey,Hacettepe,Trabzonspor,A,38f813ccbb8afee3
+2008-11-08,clubs,turkey,Bursaspor,Mke Ankaraguecue,A,7b7562c06b8a1f4a
+2008-11-08,clubs,spain,Malaga CF,Real Madrid,A,910a80f25c09dd58
+2008-11-08,clubs,italy,US Palermo,Torino,A,5cb8cfe5b39d2262
+2008-11-08,clubs,italy,Torino,US Palermo,H,ed9b716a31c6b817
+2008-11-08,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+2008-11-08,clubs,germany,Energie Cottbus,Wolfsburg,A,48ed0687ee7d3601
+2008-11-08,clubs,germany,Borussia M'gladbach,Arminia Bielefeld,A,ece04803587fb1db
+2008-11-08,clubs,germany,Borussia Dortmund,Hamburger SV,A,d5da04739b66c434
+2008-11-08,clubs,germany,Arminia Bielefeld,Borussia M'gladbach,H,0c8b655f25d1fccc
+2008-11-08,clubs,france,Toulouse,Nantes,A,b65339060b103baf
+2008-11-08,clubs,france,SM Caen,Le Havre,H,e3ba7ed771d170c5
+2008-11-08,clubs,france,Le Havre,SM Caen,A,dcaf867bea8510e3
+2008-11-08,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+2008-11-08,clubs,france,FC Sochaux,Le Mans FC,H,96a24f08840ded0b
+2008-11-08,clubs,france,FC Lorient,Nice,H,66e77091ce76b967
+2008-11-08,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+2008-11-08,clubs,england,Sunderland AFC,Portsmouth FC,H,1c0494cfc987fbe2
+2008-11-08,clubs,england,Portsmouth FC,Sunderland AFC,A,0e414e2940b2e00f
+2008-11-08,clubs,england,Hull City,Bolton Wanderers,H,a4759438a26f783b
+2008-11-08,clubs,england,Bolton Wanderers,Hull City,A,cb1c90722e604be3
+2008-11-07,clubs,turkey,Kocaelispor,Beşiktaş,A,23e6e8e445631142
+2008-11-07,clubs,turkey,Beşiktaş,Kocaelispor,H,300d2235840cd74a
+2008-11-06,clubs,UEFA EL,Žilina,Ajax,A,76aa3214291be598
+2008-11-06,clubs,UEFA EL,Stuttgart,Partizan,H,b51c28406af491db
+2008-11-06,clubs,UEFA EL,Standard Liège,Sevilla,H,f779f2d1e24efa7f
+2008-11-06,clubs,UEFA EL,Sporting Braga,Milan,A,22f7a813ad20fc8a
+2008-11-06,clubs,UEFA EL,Racing Santander,FC Schalke 04,H,9f3dd6df9820a704
+2008-11-06,clubs,UEFA EL,Metalist Kharkov,Hertha BSC Berlin,H,eef966d3ce9e3692
+2008-11-06,clubs,UEFA EL,Heerenveen,Wolfsburg,A,76fe9e070ba5ef91
+2008-11-06,clubs,UEFA EL,Feyenoord,CSKA Moskva,H,950a3dac343fe1d9
+2008-11-06,clubs,UEFA EL,FC Schalke 04,Racing Santander,A,b3cb1e35d67cd10e
+2008-11-06,clubs,UEFA EL,Dinamo Zagreb,Tottenham Hotspur,A,4a4fac4b80fd2147
+2008-11-06,clubs,UEFA EL,CSKA Moskva,Feyenoord,A,e67085300493e4e9
+2008-11-06,clubs,UEFA EL,As Nancy,Lech Poznań,A,1637d0f871dc31d6
+2008-11-02,clubs,turkey,Sivasspor,Denizlispor,H,e07ffe741a58fbf2
+2008-11-02,clubs,turkey,Osmanlispor FK,Bursaspor,A,2b596f06b7272507
+2008-11-02,clubs,turkey,Mke Ankaraguecue,Kocaelispor,A,507b1759dca82a20
+2008-11-02,clubs,turkey,Kocaelispor,Mke Ankaraguecue,H,23e6e8e445631142
+2008-11-02,clubs,turkey,Kayserispor,Beşiktaş,H,bfd9e59bc01380b6
+2008-11-02,clubs,turkey,Genclerbirligi,Antalyaspor,H,015743e659748b35
+2008-11-02,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+2008-11-02,clubs,turkey,Denizlispor,Sivasspor,A,c3fcaa907edfdea1
+2008-11-02,clubs,turkey,Bursaspor,Osmanlispor FK,H,7b7562c06b8a1f4a
+2008-11-02,clubs,turkey,Beşiktaş,Kayserispor,A,300d2235840cd74a
+2008-11-02,clubs,turkey,Antalyaspor,Genclerbirligi,A,0f331d8ff8f7030c
+2008-11-02,clubs,spain,Ud Almeria,Real Madrid,H,296e2c94712aa312
+2008-11-02,clubs,spain,Sporting Gijon,CD Numancia,H,23692ccd7bf0969e
+2008-11-02,clubs,spain,Recreativo Huelva,Getafe,H,23335756b4034a7f
+2008-11-02,clubs,spain,Real Betis,Deportivo La Coruna,H,e806e84eefcce3ca
+2008-11-02,clubs,spain,Osasuna,Espanyol,A,d510ea77dea6daf2
+2008-11-02,clubs,spain,Getafe,Recreativo Huelva,A,c360238071a645bb
+2008-11-02,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+2008-11-02,clubs,spain,Deportivo La Coruna,Real Betis,A,998b67da988e154f
+2008-11-02,clubs,spain,CD Numancia,Sporting Gijon,A,36977a32ae507aea
+2008-11-02,clubs,italy,US Palermo,Chievo Verona,H,5cb8cfe5b39d2262
+2008-11-02,clubs,italy,Torino,Sampdoria,A,ed9b716a31c6b817
+2008-11-02,clubs,italy,Lecce,Atalanta,A,a89b8409c1616393
+2008-11-02,clubs,italy,Lazio,Calcio Catania,H,a3a101a6432a7b04
+2008-11-02,clubs,italy,Chievo Verona,US Palermo,A,0dd0a7efca1c74ee
+2008-11-02,clubs,italy,Bologna,Cagliari,A,6f8799f9a814f326
+2008-11-02,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,H,ece04803587fb1db
+2008-11-02,clubs,germany,Borussia Dortmund,Bochum,H,d5da04739b66c434
+2008-11-02,clubs,france,Le Havre,Monaco,H,dcaf867bea8510e3
+2008-11-02,clubs,france,FC Sochaux,Rennes,A,96a24f08840ded0b
+2008-11-02,clubs,england,Bolton Wanderers,Manchester City,H,cb1c90722e604be3
+2008-11-01,clubs,turkey,Konyaspor,Hacettepe,A,60810f5b599aa592
+2008-11-01,clubs,turkey,Hacettepe,Konyaspor,H,38f813ccbb8afee3
+2008-11-01,clubs,turkey,Eskisehirspor,Fenerbahçe,H,5be531bc6f520119
+2008-11-01,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+2008-11-01,clubs,spain,Malaga CF,FC Barcelona,H,910a80f25c09dd58
+2008-11-01,clubs,italy,Reggina Calcio,Inter,H,48c3eac51ea31e73
+2008-11-01,clubs,italy,Inter,Reggina Calcio,A,acd92853e730ad67
+2008-11-01,clubs,germany,Stuttgart,1 FC Koeln,H,b51c28406af491db
+2008-11-01,clubs,germany,Hamburger SV,Hannover 96,A,0dad850772c36082
+2008-11-01,clubs,germany,FC Schalke 04,Energie Cottbus,A,b3cb1e35d67cd10e
+2008-11-01,clubs,germany,Energie Cottbus,FC Schalke 04,H,48ed0687ee7d3601
+2008-11-01,clubs,germany,Arminia Bielefeld,Bayern München,A,0c8b655f25d1fccc
+2008-11-01,clubs,france,Toulouse,SM Caen,H,b65339060b103baf
+2008-11-01,clubs,france,SM Caen,Toulouse,A,e3ba7ed771d170c5
+2008-11-01,clubs,france,Girondins Bordeaux,As Nancy,A,a890d5fcea13fd8f
+2008-11-01,clubs,france,FC Lorient,Grenoble Foot 38,H,66e77091ce76b967
+2008-11-01,clubs,france,Auxerre,Valenciennes FC,H,d7af7b19f7f8def1
+2008-11-01,clubs,france,As Nancy,Girondins Bordeaux,H,1637d0f871dc31d6
+2008-11-01,clubs,england,Sunderland AFC,Chelsea,A,1c0494cfc987fbe2
+2008-11-01,clubs,england,Portsmouth FC,Wigan Athletic,H,0e414e2940b2e00f
+2008-11-01,clubs,england,Hull City,Manchester United,A,a4759438a26f783b
+2008-11-01,clubs,england,Blackburn Rovers,West Bromwich Albion,A,177b934add30b0cc
+2008-10-29,clubs,italy,US Palermo,Lecce,A,5cb8cfe5b39d2262
+2008-10-29,clubs,italy,Torino,Atalanta,H,ed9b716a31c6b817
+2008-10-29,clubs,italy,Reggina Calcio,Napoli,A,48c3eac51ea31e73
+2008-10-29,clubs,italy,Lecce,US Palermo,H,a89b8409c1616393
+2008-10-29,clubs,italy,Lazio,Chievo Verona,A,a3a101a6432a7b04
+2008-10-29,clubs,italy,Inter,Acf Fiorentina,A,acd92853e730ad67
+2008-10-29,clubs,italy,Chievo Verona,Lazio,H,0dd0a7efca1c74ee
+2008-10-29,clubs,italy,Bologna,Juventus FC,H,6f8799f9a814f326
+2008-10-29,clubs,germany,Stuttgart,Hamburger SV,A,b51c28406af491db
+2008-10-29,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+2008-10-29,clubs,germany,Borussia Dortmund,1 FC Koeln,A,d5da04739b66c434
+2008-10-29,clubs,france,Toulouse,PSG,A,b65339060b103baf
+2008-10-29,clubs,france,SM Caen,Nice,H,e3ba7ed771d170c5
+2008-10-29,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+2008-10-29,clubs,france,FC Lorient,Saint-Étienne,A,66e77091ce76b967
+2008-10-29,clubs,france,Auxerre,Le Mans FC,A,d7af7b19f7f8def1
+2008-10-29,clubs,france,As Nancy,Monaco,A,1637d0f871dc31d6
+2008-10-29,clubs,england,Sunderland AFC,Stoke City,A,1c0494cfc987fbe2
+2008-10-29,clubs,england,Portsmouth FC,Liverpool,A,0e414e2940b2e00f
+2008-10-29,clubs,england,Hull City,Chelsea,H,a4759438a26f783b
+2008-10-29,clubs,england,Bolton Wanderers,Everton,H,cb1c90722e604be3
+2008-10-29,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+2008-10-28,clubs,germany,FC Schalke 04,Karlsruher SC,A,b3cb1e35d67cd10e
+2008-10-28,clubs,germany,Energie Cottbus,Arminia Bielefeld,A,48ed0687ee7d3601
+2008-10-28,clubs,germany,Borussia M'gladbach,Wolfsburg,A,ece04803587fb1db
+2008-10-28,clubs,germany,Arminia Bielefeld,Energie Cottbus,H,0c8b655f25d1fccc
+2008-10-28,clubs,france,Le Havre,Girondins Bordeaux,A,dcaf867bea8510e3
+2008-10-28,clubs,france,Girondins Bordeaux,Le Havre,H,a890d5fcea13fd8f
+2008-10-26,clubs,turkey,Mke Ankaraguecue,Kayserispor,H,507b1759dca82a20
+2008-10-26,clubs,turkey,Konyaspor,İstanbul Başakşehir,H,60810f5b599aa592
+2008-10-26,clubs,turkey,Kayserispor,Mke Ankaraguecue,A,bfd9e59bc01380b6
+2008-10-26,clubs,turkey,Hacettepe,Antalyaspor,A,38f813ccbb8afee3
+2008-10-26,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+2008-10-26,clubs,turkey,Eskisehirspor,Galatasaray,H,5be531bc6f520119
+2008-10-26,clubs,turkey,Antalyaspor,Hacettepe,H,0f331d8ff8f7030c
+2008-10-26,clubs,spain,Sporting Gijon,Deportivo La Coruna,A,23692ccd7bf0969e
+2008-10-26,clubs,spain,Recreativo Huelva,Valencia,H,23335756b4034a7f
+2008-10-26,clubs,spain,Racing Santander,CD Numancia,A,9f3dd6df9820a704
+2008-10-26,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+2008-10-26,clubs,spain,Getafe,Real Valladolid,H,c360238071a645bb
+2008-10-26,clubs,spain,Deportivo La Coruna,Sporting Gijon,H,998b67da988e154f
+2008-10-26,clubs,spain,CD Numancia,Racing Santander,H,36977a32ae507aea
+2008-10-26,clubs,italy,US Palermo,Acf Fiorentina,H,5cb8cfe5b39d2262
+2008-10-26,clubs,italy,Reggina Calcio,Lecce,H,48c3eac51ea31e73
+2008-10-26,clubs,italy,Lecce,Reggina Calcio,A,a89b8409c1616393
+2008-10-26,clubs,italy,Lazio,Napoli,H,a3a101a6432a7b04
+2008-10-26,clubs,italy,Inter,Genoa,H,acd92853e730ad67
+2008-10-26,clubs,italy,Chievo Verona,Cagliari,A,0dd0a7efca1c74ee
+2008-10-26,clubs,italy,Bologna,Sampdoria,A,6f8799f9a814f326
+2008-10-26,clubs,germany,Stuttgart,Bochum,H,b51c28406af491db
+2008-10-26,clubs,germany,Hamburger SV,Hoffenheim,A,0dad850772c36082
+2008-10-26,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,H,d5da04739b66c434
+2008-10-26,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+2008-10-26,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+2008-10-26,clubs,england,Portsmouth FC,Fulham,H,0e414e2940b2e00f
+2008-10-26,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+2008-10-25,clubs,turkey,Osmanlispor FK,Kocaelispor,H,2b596f06b7272507
+2008-10-25,clubs,turkey,Kocaelispor,Osmanlispor FK,A,23e6e8e445631142
+2008-10-25,clubs,turkey,Genclerbirligi,Denizlispor,A,015743e659748b35
+2008-10-25,clubs,turkey,Denizlispor,Genclerbirligi,H,c3fcaa907edfdea1
+2008-10-25,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+2008-10-25,clubs,spain,Ud Almeria,FC Barcelona,A,296e2c94712aa312
+2008-10-25,clubs,spain,Real Betis,Osasuna,A,e806e84eefcce3ca
+2008-10-25,clubs,spain,Osasuna,Real Betis,H,d510ea77dea6daf2
+2008-10-25,clubs,italy,Torino,Juventus FC,A,ed9b716a31c6b817
+2008-10-25,clubs,germany,FC Schalke 04,Arminia Bielefeld,H,b3cb1e35d67cd10e
+2008-10-25,clubs,germany,Energie Cottbus,Eintracht Frankfurt,H,48ed0687ee7d3601
+2008-10-25,clubs,germany,Borussia M'gladbach,Karlsruher SC,H,ece04803587fb1db
+2008-10-25,clubs,germany,Arminia Bielefeld,FC Schalke 04,A,0c8b655f25d1fccc
+2008-10-25,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+2008-10-25,clubs,france,SM Caen,Lille,A,e3ba7ed771d170c5
+2008-10-25,clubs,france,Le Havre,Valenciennes FC,H,dcaf867bea8510e3
+2008-10-25,clubs,france,Girondins Bordeaux,Nice,A,a890d5fcea13fd8f
+2008-10-25,clubs,france,FC Lorient,Nantes,H,66e77091ce76b967
+2008-10-25,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+2008-10-25,clubs,england,Sunderland AFC,Newcastle United,H,1c0494cfc987fbe2
+2008-10-25,clubs,england,Hull City,West Bromwich Albion,A,a4759438a26f783b
+2008-10-25,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+2008-10-24,clubs,turkey,Sivasspor,Beşiktaş,A,e07ffe741a58fbf2
+2008-10-24,clubs,turkey,Beşiktaş,Sivasspor,H,300d2235840cd74a
+2008-10-23,clubs,UEFA EL,Žilina,Hamburger SV,H,76aa3214291be598
+2008-10-23,clubs,UEFA EL,Tottenham Hotspur,Udinese,A,25a0d26910338323
+2008-10-23,clubs,UEFA EL,Stuttgart,Sevilla,A,b51c28406af491db
+2008-10-23,clubs,UEFA EL,Sporting Braga,Portsmouth FC,H,22f7a813ad20fc8a
+2008-10-23,clubs,UEFA EL,Racing Santander,FC Twente,A,9f3dd6df9820a704
+2008-10-23,clubs,UEFA EL,Portsmouth FC,Sporting Braga,A,0e414e2940b2e00f
+2008-10-23,clubs,UEFA EL,NEC Nijmegen,Dinamo Zagreb,A,f4fbf926cabe825f
+2008-10-23,clubs,UEFA EL,Heerenveen,Milan,H,76fe9e070ba5ef91
+2008-10-23,clubs,UEFA EL,Hamburger SV,Žilina,A,0dad850772c36082
+2008-10-23,clubs,UEFA EL,Feyenoord,As Nancy,A,950a3dac343fe1d9
+2008-10-23,clubs,UEFA EL,FC Schalke 04,PSG,H,b3cb1e35d67cd10e
+2008-10-23,clubs,UEFA EL,Dinamo Zagreb,NEC Nijmegen,H,4a4fac4b80fd2147
+2008-10-23,clubs,UEFA EL,Deportivo La Coruna,CSKA Moskva,A,998b67da988e154f
+2008-10-23,clubs,UEFA EL,Club Brugge,Rosenborg,A,5e38d613966d61f3
+2008-10-23,clubs,UEFA EL,CSKA Moskva,Deportivo La Coruna,H,e67085300493e4e9
+2008-10-23,clubs,UEFA EL,As Nancy,Feyenoord,H,1637d0f871dc31d6
+2008-10-19,clubs,turkey,Sivasspor,Mke Ankaraguecue,H,e07ffe741a58fbf2
+2008-10-19,clubs,turkey,Osmanlispor FK,Kayserispor,A,2b596f06b7272507
+2008-10-19,clubs,turkey,Mke Ankaraguecue,Sivasspor,A,507b1759dca82a20
+2008-10-19,clubs,turkey,Konyaspor,Gaziantepspor,A,60810f5b599aa592
+2008-10-19,clubs,turkey,Kayserispor,Osmanlispor FK,H,bfd9e59bc01380b6
+2008-10-19,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+2008-10-19,clubs,turkey,Gaziantepspor,Konyaspor,H,8c2efdad726cc7f7
+2008-10-19,clubs,turkey,Beşiktaş,Genclerbirligi,A,300d2235840cd74a
+2008-10-19,clubs,spain,Ud Almeria,Sevilla,H,296e2c94712aa312
+2008-10-19,clubs,spain,Sporting Gijon,Osasuna,H,23692ccd7bf0969e
+2008-10-19,clubs,spain,Recreativo Huelva,Real Valladolid,A,23335756b4034a7f
+2008-10-19,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+2008-10-19,clubs,spain,Racing Santander,Deportivo La Coruna,H,9f3dd6df9820a704
+2008-10-19,clubs,spain,Osasuna,Sporting Gijon,A,d510ea77dea6daf2
+2008-10-19,clubs,spain,Malaga CF,Getafe,H,910a80f25c09dd58
+2008-10-19,clubs,spain,Getafe,Malaga CF,A,c360238071a645bb
+2008-10-19,clubs,spain,Deportivo La Coruna,Racing Santander,A,998b67da988e154f
+2008-10-19,clubs,spain,CD Numancia,Valencia,A,36977a32ae507aea
+2008-10-19,clubs,italy,US Palermo,Calcio Catania,A,5cb8cfe5b39d2262
+2008-10-19,clubs,italy,Torino,Cagliari,H,ed9b716a31c6b817
+2008-10-19,clubs,italy,Lecce,Udinese,H,a89b8409c1616393
+2008-10-19,clubs,italy,Lazio,Bologna,A,a3a101a6432a7b04
+2008-10-19,clubs,italy,Inter,Roma,A,acd92853e730ad67
+2008-10-19,clubs,italy,Chievo Verona,Atalanta,H,0dd0a7efca1c74ee
+2008-10-19,clubs,italy,Bologna,Lazio,H,6f8799f9a814f326
+2008-10-19,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+2008-10-19,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+2008-10-19,clubs,france,Auxerre,Rennes,H,d7af7b19f7f8def1
+2008-10-19,clubs,france,As Nancy,Le Mans FC,A,1637d0f871dc31d6
+2008-10-19,clubs,england,Tottenham Hotspur,Stoke City,A,25a0d26910338323
+2008-10-19,clubs,england,Hull City,West Ham United,H,a4759438a26f783b
+2008-10-18,clubs,turkey,Kocaelispor,Fenerbahçe,H,23e6e8e445631142
+2008-10-18,clubs,turkey,Hacettepe,Denizlispor,H,38f813ccbb8afee3
+2008-10-18,clubs,turkey,Eskisehirspor,Bursaspor,A,5be531bc6f520119
+2008-10-18,clubs,turkey,Denizlispor,Hacettepe,A,c3fcaa907edfdea1
+2008-10-18,clubs,turkey,Bursaspor,Eskisehirspor,H,7b7562c06b8a1f4a
+2008-10-18,clubs,turkey,Antalyaspor,İstanbul Başakşehir,A,0f331d8ff8f7030c
+2008-10-18,clubs,italy,Reggina Calcio,Acf Fiorentina,A,48c3eac51ea31e73
+2008-10-18,clubs,germany,Stuttgart,Hertha BSC Berlin,A,b51c28406af491db
+2008-10-18,clubs,germany,Energie Cottbus,1 FC Koeln,A,48ed0687ee7d3601
+2008-10-18,clubs,germany,Borussia Dortmund,Werder Bremen,A,d5da04739b66c434
+2008-10-18,clubs,germany,Arminia Bielefeld,Wolfsburg,A,0c8b655f25d1fccc
+2008-10-18,clubs,france,Toulouse,Girondins Bordeaux,A,b65339060b103baf
+2008-10-18,clubs,france,SM Caen,Grenoble Foot 38,H,e3ba7ed771d170c5
+2008-10-18,clubs,france,Le Havre,FC Sochaux,A,dcaf867bea8510e3
+2008-10-18,clubs,france,Girondins Bordeaux,Toulouse,H,a890d5fcea13fd8f
+2008-10-18,clubs,france,FC Sochaux,Le Havre,H,96a24f08840ded0b
+2008-10-18,clubs,france,FC Lorient,PSG,A,66e77091ce76b967
+2008-10-18,clubs,england,Sunderland AFC,Fulham,A,1c0494cfc987fbe2
+2008-10-18,clubs,england,Portsmouth FC,Aston Villa,A,0e414e2940b2e00f
+2008-10-18,clubs,england,Bolton Wanderers,Blackburn Rovers,H,cb1c90722e604be3
+2008-10-18,clubs,england,Blackburn Rovers,Bolton Wanderers,A,177b934add30b0cc
+2008-10-17,clubs,germany,Borussia M'gladbach,Bochum,A,ece04803587fb1db
+2008-10-06,clubs,turkey,Hacettepe,Beşiktaş,A,38f813ccbb8afee3
+2008-10-06,clubs,turkey,Beşiktaş,Hacettepe,H,300d2235840cd74a
+2008-10-05,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+2008-10-05,clubs,turkey,Kocaelispor,Eskisehirspor,A,23e6e8e445631142
+2008-10-05,clubs,turkey,Kayserispor,Fenerbahçe,A,bfd9e59bc01380b6
+2008-10-05,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+2008-10-05,clubs,turkey,Eskisehirspor,Kocaelispor,H,5be531bc6f520119
+2008-10-05,clubs,turkey,Denizlispor,İstanbul Başakşehir,H,c3fcaa907edfdea1
+2008-10-05,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+2008-10-05,clubs,spain,Ud Almeria,Getafe,A,296e2c94712aa312
+2008-10-05,clubs,spain,Sporting Gijon,Mallorca,A,23692ccd7bf0969e
+2008-10-05,clubs,spain,Recreativo Huelva,Malaga CF,H,23335756b4034a7f
+2008-10-05,clubs,spain,Racing Santander,Osasuna,A,9f3dd6df9820a704
+2008-10-05,clubs,spain,Osasuna,Racing Santander,H,d510ea77dea6daf2
+2008-10-05,clubs,spain,Malaga CF,Recreativo Huelva,A,910a80f25c09dd58
+2008-10-05,clubs,spain,Getafe,Ud Almeria,H,c360238071a645bb
+2008-10-05,clubs,spain,Deportivo La Coruna,CD Numancia,H,998b67da988e154f
+2008-10-05,clubs,spain,CD Numancia,Deportivo La Coruna,A,36977a32ae507aea
+2008-10-05,clubs,italy,US Palermo,Juventus FC,A,5cb8cfe5b39d2262
+2008-10-05,clubs,italy,Torino,Udinese,A,ed9b716a31c6b817
+2008-10-05,clubs,italy,Reggina Calcio,Calcio Catania,H,48c3eac51ea31e73
+2008-10-05,clubs,italy,Chievo Verona,Acf Fiorentina,H,0dd0a7efca1c74ee
+2008-10-05,clubs,germany,Hamburger SV,Energie Cottbus,A,0dad850772c36082
+2008-10-05,clubs,germany,FC Schalke 04,Wolfsburg,H,b3cb1e35d67cd10e
+2008-10-05,clubs,germany,Energie Cottbus,Hamburger SV,H,48ed0687ee7d3601
+2008-10-05,clubs,germany,Borussia Dortmund,Hannover 96,H,d5da04739b66c434
+2008-10-05,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+2008-10-05,clubs,england,Tottenham Hotspur,Hull City,H,25a0d26910338323
+2008-10-05,clubs,england,Portsmouth FC,Stoke City,H,0e414e2940b2e00f
+2008-10-05,clubs,england,Hull City,Tottenham Hotspur,A,a4759438a26f783b
+2008-10-05,clubs,england,Bolton Wanderers,West Ham United,A,cb1c90722e604be3
+2008-10-04,clubs,turkey,Sivasspor,Osmanlispor FK,A,e07ffe741a58fbf2
+2008-10-04,clubs,turkey,Osmanlispor FK,Sivasspor,H,2b596f06b7272507
+2008-10-04,clubs,turkey,Konyaspor,Trabzonspor,H,60810f5b599aa592
+2008-10-04,clubs,turkey,Gaziantepspor,Antalyaspor,A,8c2efdad726cc7f7
+2008-10-04,clubs,turkey,Antalyaspor,Gaziantepspor,H,0f331d8ff8f7030c
+2008-10-04,clubs,spain,Real Betis,Villarreal,A,e806e84eefcce3ca
+2008-10-04,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+2008-10-04,clubs,italy,Lazio,Lecce,H,a3a101a6432a7b04
+2008-10-04,clubs,italy,Inter,Bologna,H,acd92853e730ad67
+2008-10-04,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+2008-10-04,clubs,germany,Stuttgart,Werder Bremen,H,b51c28406af491db
+2008-10-04,clubs,germany,Borussia M'gladbach,1 FC Koeln,H,ece04803587fb1db
+2008-10-04,clubs,france,Toulouse,Auxerre,H,b65339060b103baf
+2008-10-04,clubs,france,SM Caen,Olympique Marseille,A,e3ba7ed771d170c5
+2008-10-04,clubs,france,Le Havre,Le Mans FC,H,dcaf867bea8510e3
+2008-10-04,clubs,france,Girondins Bordeaux,FC Lorient,A,a890d5fcea13fd8f
+2008-10-04,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+2008-10-04,clubs,france,FC Lorient,Girondins Bordeaux,H,66e77091ce76b967
+2008-10-04,clubs,france,Auxerre,Toulouse,A,d7af7b19f7f8def1
+2008-10-04,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+2008-10-04,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+2008-10-03,clubs,germany,Arminia Bielefeld,Karlsruher SC,H,0c8b655f25d1fccc
+2008-10-02,clubs,UEFA EL,Žilina,Levski Sofia,A,76aa3214291be598
+2008-10-02,clubs,UEFA EL,Zürich,Milan,H,46473448f259731e
+2008-10-02,clubs,UEFA EL,Young Boys,Club Brugge,A,f684f8becfff40e1
+2008-10-02,clubs,UEFA EL,Wisla Krakow,Tottenham Hotspur,H,442617a8e5b2e92f
+2008-10-02,clubs,UEFA EL,Vitória Guimarães,Portsmouth FC,H,e2722c3009f7f0a9
+2008-10-02,clubs,UEFA EL,Vitoria Setubal,Heerenveen,A,b5362d04e01eb03a
+2008-10-02,clubs,UEFA EL,Tottenham Hotspur,Wisla Krakow,A,25a0d26910338323
+2008-10-02,clubs,UEFA EL,Stuttgart,Cherno more Varna,H,b51c28406af491db
+2008-10-02,clubs,UEFA EL,Standard Liège,Everton,H,f779f2d1e24efa7f
+2008-10-02,clubs,UEFA EL,Sporting Braga,FC Petrzalka Akademia,A,22f7a813ad20fc8a
+2008-10-02,clubs,UEFA EL,Salzburg,Sevilla,H,27108673e530744a
+2008-10-02,clubs,UEFA EL,Rapid Bucureşti,Wolfsburg,H,e711c72c81a1a714
+2008-10-02,clubs,UEFA EL,Racing Santander,FC Honka,A,9f3dd6df9820a704
+2008-10-02,clubs,UEFA EL,Portsmouth FC,Vitória Guimarães,A,0e414e2940b2e00f
+2008-10-02,clubs,UEFA EL,PFC Litex Lovech,Aston Villa,A,c7d0318edae1d0ae
+2008-10-02,clubs,UEFA EL,Omonia Nicosia,Manchester City,A,af37f7ccc36d78cf
+2008-10-02,clubs,UEFA EL,Nordsjælland,Olympiakos Piraeus,A,3851c8b76a19326f
+2008-10-02,clubs,UEFA EL,NEC Nijmegen,Dinamo Bucureşti,A,f4fbf926cabe825f
+2008-10-02,clubs,UEFA EL,Motherwell,As Nancy,H,27dcca90496ed6ad
+2008-10-02,clubs,UEFA EL,Metalist Kharkov,Beşiktaş,H,eef966d3ce9e3692
+2008-10-02,clubs,UEFA EL,Levski Sofia,Žilina,H,9d30034c2a0948c6
+2008-10-02,clubs,UEFA EL,Kayserispor,PSG,A,bfd9e59bc01380b6
+2008-10-02,clubs,UEFA EL,Kalmar Ff,Feyenoord,H,46037b11ad671fba
+2008-10-02,clubs,UEFA EL,Heerenveen,Vitoria Setubal,H,76fe9e070ba5ef91
+2008-10-02,clubs,UEFA EL,Hapoel Tel Aviv,Saint-Étienne,A,9217d3c4aee93e1a
+2008-10-02,clubs,UEFA EL,Hamburger SV,FC Unirea Valahorum Urziceni,A,0dad850772c36082
+2008-10-02,clubs,UEFA EL,Feyenoord,Kalmar Ff,A,950a3dac343fe1d9
+2008-10-02,clubs,UEFA EL,Fbk Kaunas,Sampdoria,H,663131d09b023a06
+2008-10-02,clubs,UEFA EL,FK Moskva,København,A,a0c909e456ce71b9
+2008-10-02,clubs,UEFA EL,FC Vaslui,Slavia Praha,H,a13f5e2bba403134
+2008-10-02,clubs,UEFA EL,FC Unirea Valahorum Urziceni,Hamburger SV,H,29b86fc4f47fe272
+2008-10-02,clubs,UEFA EL,FC Timisoara,Partizan,A,82570616f161bfe9
+2008-10-02,clubs,UEFA EL,FC Schalke 04,APOEL,H,b3cb1e35d67cd10e
+2008-10-02,clubs,UEFA EL,FC Petrzalka Akademia,Sporting Braga,H,8b771e406c2455db
+2008-10-02,clubs,UEFA EL,Dinamo Zagreb,Sparta Praha,A,4a4fac4b80fd2147
+2008-10-02,clubs,UEFA EL,Dinamo Bucureşti,NEC Nijmegen,H,3d047f8a1c462581
+2008-10-02,clubs,UEFA EL,Club Brugge,Young Boys,H,5e38d613966d61f3
+2008-10-02,clubs,UEFA EL,Cherno more Varna,Stuttgart,A,e853e388e0951799
+2008-10-02,clubs,UEFA EL,CS Maritimo,Valencia,A,164450610d19dc41
+2008-10-02,clubs,UEFA EL,Brøndby,Rosenborg,A,0791c7761ef197dc
+2008-10-02,clubs,UEFA EL,Borac Cacak,Ajax,A,9b51b4d8d742f275
+2008-10-02,clubs,UEFA EL,Beşiktaş,Metalist Kharkov,A,300d2235840cd74a
+2008-10-02,clubs,UEFA EL,Baník Ostrava,Spartak Moskva,A,db6c68c76261420d
+2008-10-02,clubs,UEFA EL,Austria Wien,Lech Poznań,A,ec0a842888b6374b
+2008-10-02,clubs,UEFA EL,As Nancy,Motherwell,A,1637d0f871dc31d6
+2008-10-02,clubs,UEFA EL,APOEL,FC Schalke 04,A,bd6e385088e4ef02
+2008-10-02,clubs,UEFA EL,AC Bellinzona,Galatasaray,A,2bcee7fb9dff9701
+2008-09-30,clubs,UEFA EL,St Patrick's Athletic,Hertha BSC Berlin,H,ab89c0b35d4f8bfb
+2008-09-30,clubs,UEFA EL,Slaven Koprivnica,CSKA Moskva,A,5c15da4f4b1efd7b
+2008-09-30,clubs,UEFA EL,CSKA Moskva,Slaven Koprivnica,H,e67085300493e4e9
+2008-09-28,clubs,turkey,Mke Ankaraguecue,Hacettepe,A,507b1759dca82a20
+2008-09-28,clubs,turkey,Konyaspor,Galatasaray,A,60810f5b599aa592
+2008-09-28,clubs,turkey,Kayserispor,Eskisehirspor,H,bfd9e59bc01380b6
+2008-09-28,clubs,turkey,Hacettepe,Mke Ankaraguecue,H,38f813ccbb8afee3
+2008-09-28,clubs,turkey,Gaziantepspor,Denizlispor,H,8c2efdad726cc7f7
+2008-09-28,clubs,turkey,Eskisehirspor,Kayserispor,A,5be531bc6f520119
+2008-09-28,clubs,turkey,Denizlispor,Gaziantepspor,A,c3fcaa907edfdea1
+2008-09-28,clubs,spain,Ud Almeria,Recreativo Huelva,H,296e2c94712aa312
+2008-09-28,clubs,spain,Recreativo Huelva,Ud Almeria,A,23335756b4034a7f
+2008-09-28,clubs,spain,Racing Santander,Mallorca,H,9f3dd6df9820a704
+2008-09-28,clubs,spain,Osasuna,CD Numancia,A,d510ea77dea6daf2
+2008-09-28,clubs,spain,Malaga CF,Real Valladolid,H,910a80f25c09dd58
+2008-09-28,clubs,spain,Getafe,Athletic Club,A,c360238071a645bb
+2008-09-28,clubs,spain,Deportivo La Coruna,Valencia,A,998b67da988e154f
+2008-09-28,clubs,spain,CD Numancia,Osasuna,H,36977a32ae507aea
+2008-09-28,clubs,italy,US Palermo,Reggina Calcio,H,5cb8cfe5b39d2262
+2008-09-28,clubs,italy,Torino,Lazio,H,ed9b716a31c6b817
+2008-09-28,clubs,italy,Reggina Calcio,US Palermo,A,48c3eac51ea31e73
+2008-09-28,clubs,italy,Lecce,Cagliari,H,a89b8409c1616393
+2008-09-28,clubs,italy,Lazio,Torino,A,a3a101a6432a7b04
+2008-09-28,clubs,italy,Inter,Milan,A,acd92853e730ad67
+2008-09-28,clubs,italy,Chievo Verona,Calcio Catania,A,0dd0a7efca1c74ee
+2008-09-28,clubs,italy,Bologna,Napoli,H,6f8799f9a814f326
+2008-09-28,clubs,germany,Arminia Bielefeld,Eintracht Frankfurt,A,0c8b655f25d1fccc
+2008-09-28,clubs,france,Toulouse,Valenciennes FC,A,b65339060b103baf
+2008-09-28,clubs,france,Girondins Bordeaux,Saint-Étienne,H,a890d5fcea13fd8f
+2008-09-28,clubs,england,Tottenham Hotspur,Portsmouth FC,A,25a0d26910338323
+2008-09-28,clubs,england,Portsmouth FC,Tottenham Hotspur,H,0e414e2940b2e00f
+2008-09-27,clubs,turkey,Osmanlispor FK,Genclerbirligi,A,2b596f06b7272507
+2008-09-27,clubs,turkey,Kocaelispor,Bursaspor,H,23e6e8e445631142
+2008-09-27,clubs,turkey,Genclerbirligi,Osmanlispor FK,H,015743e659748b35
+2008-09-27,clubs,turkey,Bursaspor,Kocaelispor,A,7b7562c06b8a1f4a
+2008-09-27,clubs,turkey,Beşiktaş,İstanbul Başakşehir,A,300d2235840cd74a
+2008-09-27,clubs,turkey,Antalyaspor,Trabzonspor,A,0f331d8ff8f7030c
+2008-09-27,clubs,spain,Sporting Gijon,Villarreal,H,23692ccd7bf0969e
+2008-09-27,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca
+2008-09-27,clubs,germany,Stuttgart,Borussia Dortmund,A,b51c28406af491db
+2008-09-27,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+2008-09-27,clubs,germany,Energie Cottbus,Hertha BSC Berlin,A,48ed0687ee7d3601
+2008-09-27,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+2008-09-27,clubs,germany,Borussia Dortmund,Stuttgart,H,d5da04739b66c434
+2008-09-27,clubs,france,SM Caen,Nantes,H,e3ba7ed771d170c5
+2008-09-27,clubs,france,Le Havre,Auxerre,A,dcaf867bea8510e3
+2008-09-27,clubs,france,FC Sochaux,FC Lorient,H,96a24f08840ded0b
+2008-09-27,clubs,france,FC Lorient,FC Sochaux,A,66e77091ce76b967
+2008-09-27,clubs,france,Auxerre,Le Havre,H,d7af7b19f7f8def1
+2008-09-27,clubs,france,As Nancy,Olympique Lyon,A,1637d0f871dc31d6
+2008-09-27,clubs,england,Sunderland AFC,Aston Villa,A,1c0494cfc987fbe2
+2008-09-27,clubs,england,Hull City,Arsenal FC,A,a4759438a26f783b
+2008-09-27,clubs,england,Bolton Wanderers,Manchester United,A,cb1c90722e604be3
+2008-09-27,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+2008-09-26,clubs,turkey,Sivasspor,Fenerbahçe,H,e07ffe741a58fbf2
+2008-09-26,clubs,germany,FC Schalke 04,1 FC Koeln,A,b3cb1e35d67cd10e
+2008-09-25,clubs,spain,Ud Almeria,Real Valladolid,A,296e2c94712aa312
+2008-09-25,clubs,spain,Recreativo Huelva,Athletic Club,H,23335756b4034a7f
+2008-09-25,clubs,spain,Malaga CF,Valencia,H,910a80f25c09dd58
+2008-09-25,clubs,spain,CD Numancia,Mallorca,A,36977a32ae507aea
+2008-09-24,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+2008-09-24,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+2008-09-24,clubs,spain,Racing Santander,Villarreal,A,9f3dd6df9820a704
+2008-09-24,clubs,spain,Osasuna,Deportivo La Coruna,H,d510ea77dea6daf2
+2008-09-24,clubs,spain,Getafe,Atlético Madrid,H,c360238071a645bb
+2008-09-24,clubs,spain,Deportivo La Coruna,Osasuna,A,998b67da988e154f
+2008-09-24,clubs,italy,US Palermo,Napoli,A,5cb8cfe5b39d2262
+2008-09-24,clubs,italy,Torino,Chievo Verona,A,ed9b716a31c6b817
+2008-09-24,clubs,italy,Reggina Calcio,Milan,H,48c3eac51ea31e73
+2008-09-24,clubs,italy,Lecce,Inter,A,a89b8409c1616393
+2008-09-24,clubs,italy,Lazio,Acf Fiorentina,H,a3a101a6432a7b04
+2008-09-24,clubs,italy,Inter,Lecce,H,acd92853e730ad67
+2008-09-24,clubs,italy,Chievo Verona,Torino,H,0dd0a7efca1c74ee
+2008-09-24,clubs,italy,Bologna,Udinese,H,6f8799f9a814f326
+2008-09-21,clubs,turkey,Osmanlispor FK,Hacettepe,H,2b596f06b7272507
+2008-09-21,clubs,turkey,Konyaspor,Antalyaspor,A,60810f5b599aa592
+2008-09-21,clubs,turkey,Kocaelispor,Galatasaray,H,23e6e8e445631142
+2008-09-21,clubs,turkey,Kayserispor,Bursaspor,A,bfd9e59bc01380b6
+2008-09-21,clubs,turkey,Hacettepe,Osmanlispor FK,A,38f813ccbb8afee3
+2008-09-21,clubs,turkey,Gaziantepspor,Beşiktaş,A,8c2efdad726cc7f7
+2008-09-21,clubs,turkey,Bursaspor,Kayserispor,H,7b7562c06b8a1f4a
+2008-09-21,clubs,turkey,Beşiktaş,Gaziantepspor,H,300d2235840cd74a
+2008-09-21,clubs,turkey,Antalyaspor,Konyaspor,H,0f331d8ff8f7030c
+2008-09-21,clubs,spain,Ud Almeria,Malaga CF,H,296e2c94712aa312
+2008-09-21,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+2008-09-21,clubs,spain,Real Betis,Sevilla,H,e806e84eefcce3ca
+2008-09-21,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+2008-09-21,clubs,spain,Osasuna,Valencia,A,d510ea77dea6daf2
+2008-09-21,clubs,spain,Malaga CF,Ud Almeria,A,910a80f25c09dd58
+2008-09-21,clubs,spain,Deportivo La Coruna,Mallorca,H,998b67da988e154f
+2008-09-21,clubs,spain,CD Numancia,Villarreal,H,36977a32ae507aea
+2008-09-21,clubs,italy,US Palermo,Genoa,H,5cb8cfe5b39d2262
+2008-09-21,clubs,italy,Torino,Inter,H,ed9b716a31c6b817
+2008-09-21,clubs,italy,Lecce,AC Siena,H,a89b8409c1616393
+2008-09-21,clubs,italy,Lazio,Milan,A,a3a101a6432a7b04
+2008-09-21,clubs,italy,Inter,Torino,A,acd92853e730ad67
+2008-09-21,clubs,italy,Chievo Verona,Sampdoria,A,0dd0a7efca1c74ee
+2008-09-21,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+2008-09-21,clubs,germany,Stuttgart,Karlsruher SC,H,b51c28406af491db
+2008-09-21,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+2008-09-21,clubs,germany,Borussia Dortmund,Hoffenheim,A,d5da04739b66c434
+2008-09-21,clubs,france,As Nancy,Rennes,H,1637d0f871dc31d6
+2008-09-21,clubs,england,Tottenham Hotspur,Wigan Athletic,H,25a0d26910338323
+2008-09-21,clubs,england,Portsmouth FC,Manchester City,A,0e414e2940b2e00f
+2008-09-21,clubs,england,Hull City,Everton,H,a4759438a26f783b
+2008-09-20,clubs,turkey,Sivasspor,Eskisehirspor,A,e07ffe741a58fbf2
+2008-09-20,clubs,turkey,Mke Ankaraguecue,İstanbul Başakşehir,H,507b1759dca82a20
+2008-09-20,clubs,turkey,Genclerbirligi,Fenerbahçe,A,015743e659748b35
+2008-09-20,clubs,turkey,Eskisehirspor,Sivasspor,H,5be531bc6f520119
+2008-09-20,clubs,spain,Recreativo Huelva,Atlético Madrid,A,23335756b4034a7f
+2008-09-20,clubs,spain,Getafe,Espanyol,A,c360238071a645bb
+2008-09-20,clubs,italy,Reggina Calcio,Roma,A,48c3eac51ea31e73
+2008-09-20,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+2008-09-20,clubs,germany,Energie Cottbus,Bochum,H,48ed0687ee7d3601
+2008-09-20,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,H,ece04803587fb1db
+2008-09-20,clubs,germany,Arminia Bielefeld,1 FC Koeln,H,0c8b655f25d1fccc
+2008-09-20,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+2008-09-20,clubs,france,SM Caen,FC Lorient,A,e3ba7ed771d170c5
+2008-09-20,clubs,france,Le Havre,Olympique Lyon,H,dcaf867bea8510e3
+2008-09-20,clubs,france,Girondins Bordeaux,Grenoble Foot 38,A,a890d5fcea13fd8f
+2008-09-20,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+2008-09-20,clubs,france,FC Lorient,SM Caen,H,66e77091ce76b967
+2008-09-20,clubs,france,Auxerre,Lille,A,d7af7b19f7f8def1
+2008-09-20,clubs,england,Sunderland AFC,Middlesbrough FC,H,1c0494cfc987fbe2
+2008-09-20,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+2008-09-20,clubs,england,Blackburn Rovers,Fulham,H,177b934add30b0cc
+2008-09-19,clubs,turkey,Denizlispor,Trabzonspor,H,c3fcaa907edfdea1
+2008-09-18,clubs,UEFA EL,Žilina,Levski Sofia,H,76aa3214291be598
+2008-09-18,clubs,UEFA EL,Zürich,Milan,A,46473448f259731e
+2008-09-18,clubs,UEFA EL,Young Boys,Club Brugge,H,f684f8becfff40e1
+2008-09-18,clubs,UEFA EL,Wisla Krakow,Tottenham Hotspur,A,442617a8e5b2e92f
+2008-09-18,clubs,UEFA EL,Vitória Guimarães,Portsmouth FC,A,e2722c3009f7f0a9
+2008-09-18,clubs,UEFA EL,Vitoria Setubal,Heerenveen,H,b5362d04e01eb03a
+2008-09-18,clubs,UEFA EL,Tottenham Hotspur,Wisla Krakow,H,25a0d26910338323
+2008-09-18,clubs,UEFA EL,Stuttgart,Cherno more Varna,A,b51c28406af491db
+2008-09-18,clubs,UEFA EL,Standard Liège,Everton,A,f779f2d1e24efa7f
+2008-09-18,clubs,UEFA EL,Sporting Braga,FC Petrzalka Akademia,H,22f7a813ad20fc8a
+2008-09-18,clubs,UEFA EL,Slaven Koprivnica,CSKA Moskva,H,5c15da4f4b1efd7b
+2008-09-18,clubs,UEFA EL,Salzburg,Sevilla,A,27108673e530744a
+2008-09-18,clubs,UEFA EL,Rapid Bucureşti,Wolfsburg,A,e711c72c81a1a714
+2008-09-18,clubs,UEFA EL,Racing Santander,FC Honka,H,9f3dd6df9820a704
+2008-09-18,clubs,UEFA EL,Portsmouth FC,Vitória Guimarães,H,0e414e2940b2e00f
+2008-09-18,clubs,UEFA EL,PFC Litex Lovech,Aston Villa,H,c7d0318edae1d0ae
+2008-09-18,clubs,UEFA EL,Omonia Nicosia,Manchester City,H,af37f7ccc36d78cf
+2008-09-18,clubs,UEFA EL,NEC Nijmegen,Dinamo Bucureşti,H,f4fbf926cabe825f
+2008-09-18,clubs,UEFA EL,Motherwell,As Nancy,A,27dcca90496ed6ad
+2008-09-18,clubs,UEFA EL,Metalist Kharkov,Beşiktaş,A,eef966d3ce9e3692
+2008-09-18,clubs,UEFA EL,Levski Sofia,Žilina,A,9d30034c2a0948c6
+2008-09-18,clubs,UEFA EL,Kayserispor,PSG,H,bfd9e59bc01380b6
+2008-09-18,clubs,UEFA EL,Kalmar Ff,Feyenoord,A,46037b11ad671fba
+2008-09-18,clubs,UEFA EL,Heerenveen,Vitoria Setubal,A,76fe9e070ba5ef91
+2008-09-18,clubs,UEFA EL,Hapoel Tel Aviv,Saint-Étienne,H,9217d3c4aee93e1a
+2008-09-18,clubs,UEFA EL,Hamburger SV,FC Unirea Valahorum Urziceni,H,0dad850772c36082
+2008-09-18,clubs,UEFA EL,Feyenoord,Kalmar Ff,H,950a3dac343fe1d9
+2008-09-18,clubs,UEFA EL,Fbk Kaunas,Sampdoria,A,663131d09b023a06
+2008-09-18,clubs,UEFA EL,FK Moskva,København,H,a0c909e456ce71b9
+2008-09-18,clubs,UEFA EL,FC Vaslui,Slavia Praha,A,a13f5e2bba403134
+2008-09-18,clubs,UEFA EL,FC Unirea Valahorum Urziceni,Hamburger SV,A,29b86fc4f47fe272
+2008-09-18,clubs,UEFA EL,FC Timisoara,Partizan,H,82570616f161bfe9
+2008-09-18,clubs,UEFA EL,FC Petrzalka Akademia,Sporting Braga,A,8b771e406c2455db
+2008-09-18,clubs,UEFA EL,Dinamo Zagreb,Sparta Praha,H,4a4fac4b80fd2147
+2008-09-18,clubs,UEFA EL,Dinamo Bucureşti,NEC Nijmegen,A,3d047f8a1c462581
+2008-09-18,clubs,UEFA EL,Deportivo La Coruna,Brann,A,998b67da988e154f
+2008-09-18,clubs,UEFA EL,Club Brugge,Young Boys,A,5e38d613966d61f3
+2008-09-18,clubs,UEFA EL,Cherno more Varna,Stuttgart,H,e853e388e0951799
+2008-09-18,clubs,UEFA EL,CSKA Moskva,Slaven Koprivnica,A,e67085300493e4e9
+2008-09-18,clubs,UEFA EL,CS Maritimo,Valencia,H,164450610d19dc41
+2008-09-18,clubs,UEFA EL,Brøndby,Rosenborg,H,0791c7761ef197dc
+2008-09-18,clubs,UEFA EL,Brann,Deportivo La Coruna,H,d6b2ee10f151060a
+2008-09-18,clubs,UEFA EL,Borussia Dortmund,Udinese,H,d5da04739b66c434
+2008-09-18,clubs,UEFA EL,Borac Cacak,Ajax,H,9b51b4d8d742f275
+2008-09-18,clubs,UEFA EL,Beşiktaş,Metalist Kharkov,H,300d2235840cd74a
+2008-09-18,clubs,UEFA EL,Baník Ostrava,Spartak Moskva,H,db6c68c76261420d
+2008-09-18,clubs,UEFA EL,Austria Wien,Lech Poznań,H,ec0a842888b6374b
+2008-09-18,clubs,UEFA EL,As Nancy,Motherwell,H,1637d0f871dc31d6
+2008-09-18,clubs,UEFA EL,AC Bellinzona,Galatasaray,H,2bcee7fb9dff9701
+2008-09-16,clubs,UEFA EL,St Patrick's Athletic,Hertha BSC Berlin,A,ab89c0b35d4f8bfb
+2008-09-16,clubs,UEFA EL,Nordsjælland,Olympiakos Piraeus,H,3851c8b76a19326f
+2008-09-16,clubs,UEFA EL,FC Schalke 04,APOEL,A,b3cb1e35d67cd10e
+2008-09-16,clubs,UEFA EL,APOEL,FC Schalke 04,H,bd6e385088e4ef02
+2008-09-15,clubs,england,Tottenham Hotspur,Aston Villa,H,25a0d26910338323
+2008-09-14,clubs,turkey,Sivasspor,Bursaspor,H,e07ffe741a58fbf2
+2008-09-14,clubs,turkey,Osmanlispor FK,İstanbul Başakşehir,A,2b596f06b7272507
+2008-09-14,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+2008-09-14,clubs,turkey,Genclerbirligi,Eskisehirspor,H,015743e659748b35
+2008-09-14,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+2008-09-14,clubs,turkey,Eskisehirspor,Genclerbirligi,A,5be531bc6f520119
+2008-09-14,clubs,turkey,Bursaspor,Sivasspor,A,7b7562c06b8a1f4a
+2008-09-14,clubs,turkey,Beşiktaş,Trabzonspor,A,300d2235840cd74a
+2008-09-14,clubs,spain,Ud Almeria,Valencia,H,296e2c94712aa312
+2008-09-14,clubs,spain,Recreativo Huelva,Espanyol,H,23335756b4034a7f
+2008-09-14,clubs,spain,Real Betis,Getafe,A,e806e84eefcce3ca
+2008-09-14,clubs,spain,Osasuna,Mallorca,A,d510ea77dea6daf2
+2008-09-14,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+2008-09-14,clubs,spain,Getafe,Real Betis,H,c360238071a645bb
+2008-09-14,clubs,spain,Deportivo La Coruna,Villarreal,A,998b67da988e154f
+2008-09-14,clubs,spain,CD Numancia,Real Madrid,A,36977a32ae507aea
+2008-09-14,clubs,italy,Torino,Reggina Calcio,A,ed9b716a31c6b817
+2008-09-14,clubs,italy,Reggina Calcio,Torino,H,48c3eac51ea31e73
+2008-09-14,clubs,italy,Lecce,Chievo Verona,H,a89b8409c1616393
+2008-09-14,clubs,italy,Lazio,Sampdoria,H,a3a101a6432a7b04
+2008-09-14,clubs,italy,Chievo Verona,Lecce,A,0dd0a7efca1c74ee
+2008-09-14,clubs,italy,Bologna,Atalanta,H,6f8799f9a814f326
+2008-09-14,clubs,germany,Borussia M'gladbach,Hannover 96,A,ece04803587fb1db
+2008-09-14,clubs,germany,Arminia Bielefeld,Bochum,A,0c8b655f25d1fccc
+2008-09-14,clubs,france,SM Caen,Saint-Étienne,H,e3ba7ed771d170c5
+2008-09-14,clubs,france,FC Sochaux,Lille,H,96a24f08840ded0b
+2008-09-13,clubs,turkey,Konyaspor,Denizlispor,H,60810f5b599aa592
+2008-09-13,clubs,turkey,Kocaelispor,Kayserispor,A,23e6e8e445631142
+2008-09-13,clubs,turkey,Kayserispor,Kocaelispor,H,bfd9e59bc01380b6
+2008-09-13,clubs,turkey,Hacettepe,Fenerbahçe,H,38f813ccbb8afee3
+2008-09-13,clubs,turkey,Denizlispor,Konyaspor,A,c3fcaa907edfdea1
+2008-09-13,clubs,turkey,Antalyaspor,Galatasaray,A,0f331d8ff8f7030c
+2008-09-13,clubs,spain,Sporting Gijon,Sevilla,A,23692ccd7bf0969e
+2008-09-13,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+2008-09-13,clubs,italy,US Palermo,Roma,H,5cb8cfe5b39d2262
+2008-09-13,clubs,italy,Inter,Calcio Catania,H,acd92853e730ad67
+2008-09-13,clubs,germany,Stuttgart,Hoffenheim,A,b51c28406af491db
+2008-09-13,clubs,germany,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+2008-09-13,clubs,germany,FC Schalke 04,Borussia Dortmund,A,b3cb1e35d67cd10e
+2008-09-13,clubs,germany,Energie Cottbus,Werder Bremen,A,48ed0687ee7d3601
+2008-09-13,clubs,germany,Borussia Dortmund,FC Schalke 04,H,d5da04739b66c434
+2008-09-13,clubs,france,Toulouse,Le Mans FC,A,b65339060b103baf
+2008-09-13,clubs,france,Le Havre,Rennes,A,dcaf867bea8510e3
+2008-09-13,clubs,france,Girondins Bordeaux,Olympique Marseille,H,a890d5fcea13fd8f
+2008-09-13,clubs,france,FC Lorient,Monaco,A,66e77091ce76b967
+2008-09-13,clubs,france,Auxerre,As Nancy,H,d7af7b19f7f8def1
+2008-09-13,clubs,france,As Nancy,Auxerre,A,1637d0f871dc31d6
+2008-09-13,clubs,england,Sunderland AFC,Wigan Athletic,A,1c0494cfc987fbe2
+2008-09-13,clubs,england,Portsmouth FC,Middlesbrough FC,H,0e414e2940b2e00f
+2008-09-13,clubs,england,Hull City,Newcastle United,A,a4759438a26f783b
+2008-09-13,clubs,england,Bolton Wanderers,Fulham,A,cb1c90722e604be3
+2008-09-13,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+2008-09-01,clubs,turkey,Konyaspor,Beşiktaş,A,60810f5b599aa592
+2008-09-01,clubs,turkey,Beşiktaş,Konyaspor,H,300d2235840cd74a
+2008-08-31,clubs,turkey,Kayserispor,Galatasaray,H,bfd9e59bc01380b6
+2008-08-31,clubs,turkey,Hacettepe,Eskisehirspor,A,38f813ccbb8afee3
+2008-08-31,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+2008-08-31,clubs,turkey,Eskisehirspor,Hacettepe,H,5be531bc6f520119
+2008-08-31,clubs,turkey,Denizlispor,Antalyaspor,H,c3fcaa907edfdea1
+2008-08-31,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+2008-08-31,clubs,turkey,Antalyaspor,Denizlispor,A,0f331d8ff8f7030c
+2008-08-31,clubs,spain,Ud Almeria,Athletic Club,A,296e2c94712aa312
+2008-08-31,clubs,spain,Sporting Gijon,Getafe,H,23692ccd7bf0969e
+2008-08-31,clubs,spain,Recreativo Huelva,Real Betis,A,23335756b4034a7f
+2008-08-31,clubs,spain,Real Betis,Recreativo Huelva,H,e806e84eefcce3ca
+2008-08-31,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2008-08-31,clubs,spain,Osasuna,Villarreal,H,d510ea77dea6daf2
+2008-08-31,clubs,spain,Malaga CF,Atlético Madrid,A,910a80f25c09dd58
+2008-08-31,clubs,spain,Getafe,Sporting Gijon,A,c360238071a645bb
+2008-08-31,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+2008-08-31,clubs,spain,CD Numancia,FC Barcelona,H,36977a32ae507aea
+2008-08-31,clubs,italy,Torino,Lecce,H,ed9b716a31c6b817
+2008-08-31,clubs,italy,Reggina Calcio,Chievo Verona,A,48c3eac51ea31e73
+2008-08-31,clubs,italy,Lecce,Torino,A,a89b8409c1616393
+2008-08-31,clubs,italy,Lazio,Cagliari,A,a3a101a6432a7b04
+2008-08-31,clubs,italy,Chievo Verona,Reggina Calcio,H,0dd0a7efca1c74ee
+2008-08-31,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+2008-08-31,clubs,germany,Stuttgart,Hannover 96,H,b51c28406af491db
+2008-08-31,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+2008-08-31,clubs,france,Girondins Bordeaux,Lille,A,a890d5fcea13fd8f
+2008-08-31,clubs,england,Tottenham Hotspur,Chelsea,A,25a0d26910338323
+2008-08-31,clubs,england,Sunderland AFC,Manchester City,H,1c0494cfc987fbe2
+2008-08-30,clubs,turkey,Sivasspor,Kocaelispor,A,e07ffe741a58fbf2
+2008-08-30,clubs,turkey,Osmanlispor FK,Gaziantepspor,H,2b596f06b7272507
+2008-08-30,clubs,turkey,Kocaelispor,Sivasspor,H,23e6e8e445631142
+2008-08-30,clubs,turkey,Gaziantepspor,Osmanlispor FK,A,8c2efdad726cc7f7
+2008-08-30,clubs,italy,US Palermo,Udinese,A,5cb8cfe5b39d2262
+2008-08-30,clubs,italy,Inter,Sampdoria,A,acd92853e730ad67
+2008-08-30,clubs,germany,Hamburger SV,Arminia Bielefeld,A,0dad850772c36082
+2008-08-30,clubs,germany,FC Schalke 04,Bochum,H,b3cb1e35d67cd10e
+2008-08-30,clubs,germany,Energie Cottbus,Borussia Dortmund,H,48ed0687ee7d3601
+2008-08-30,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+2008-08-30,clubs,germany,Borussia Dortmund,Energie Cottbus,A,d5da04739b66c434
+2008-08-30,clubs,germany,Arminia Bielefeld,Hamburger SV,H,0c8b655f25d1fccc
+2008-08-30,clubs,france,SM Caen,PSG,H,e3ba7ed771d170c5
+2008-08-30,clubs,france,Le Havre,As Nancy,A,dcaf867bea8510e3
+2008-08-30,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+2008-08-30,clubs,france,FC Lorient,Auxerre,H,66e77091ce76b967
+2008-08-30,clubs,france,Auxerre,FC Lorient,A,d7af7b19f7f8def1
+2008-08-30,clubs,france,As Nancy,Le Havre,H,1637d0f871dc31d6
+2008-08-30,clubs,england,West Ham United,Blackburn Rovers,H,c77255001a044529
+2008-08-30,clubs,england,Portsmouth FC,Everton,A,0e414e2940b2e00f
+2008-08-30,clubs,england,Hull City,Wigan Athletic,H,a4759438a26f783b
+2008-08-30,clubs,england,Bolton Wanderers,West Bromwich Albion,H,cb1c90722e604be3
+2008-08-30,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+2008-08-29,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+2008-08-28,clubs,UEFA EL,Žilina,Slovan Liberec,H,76aa3214291be598
+2008-08-28,clubs,UEFA EL,Široki Brijeg,Beşiktaş,A,41d8f9bcb49dae44
+2008-08-28,clubs,UEFA EL,Young Boys,Debrecen,A,f684f8becfff40e1
+2008-08-28,clubs,UEFA EL,Wit Georgia,Austria Wien,A,28c178f6239f92e8
+2008-08-28,clubs,UEFA EL,Vojvodina,Hapoel Tel Aviv,A,0e296585a78efbef
+2008-08-28,clubs,UEFA EL,Vllaznia Shkodër,Napoli,A,bbb2a593abb2a88b
+2008-08-28,clubs,UEFA EL,Sūduva,Salzburg,A,7ea99e6f916d9ad9
+2008-08-28,clubs,UEFA EL,Stuttgart,Győri ETO,A,b51c28406af491db
+2008-08-28,clubs,UEFA EL,Stabaek If,Rennes,A,b9a826ec322abf81
+2008-08-28,clubs,UEFA EL,St Patrick's Athletic,Elfsborg,H,ab89c0b35d4f8bfb
+2008-08-28,clubs,UEFA EL,Sporting Braga,Zrinjski,A,22f7a813ad20fc8a
+2008-08-28,clubs,UEFA EL,Slovan Liberec,Žilina,A,1fa729c9af42663e
+2008-08-28,clubs,UEFA EL,Slaven Koprivnica,Aris,H,5c15da4f4b1efd7b
+2008-08-28,clubs,UEFA EL,Salzburg,Sūduva,H,27108673e530744a
+2008-08-28,clubs,UEFA EL,PFC Litex Lovech,Ironi Kiryat Shmona,A,c7d0318edae1d0ae
+2008-08-28,clubs,UEFA EL,Omonia Nicosia,AEK Athens,H,af37f7ccc36d78cf
+2008-08-28,clubs,UEFA EL,Lillestroem SK,København,H,7d658f100b84d7f3
+2008-08-28,clubs,UEFA EL,Kalmar Ff,Gent,H,46037b11ad671fba
+2008-08-28,clubs,UEFA EL,Ironi Kiryat Shmona,PFC Litex Lovech,H,bdb8a2dcf1876f05
+2008-08-28,clubs,UEFA EL,Interblock Ljubljana,Hertha BSC Berlin,A,4c142c550aee0b4a
+2008-08-28,clubs,UEFA EL,Hapoel Tel Aviv,Vojvodina,H,9217d3c4aee93e1a
+2008-08-28,clubs,UEFA EL,Hajduk Split,Deportivo La Coruna,H,c777cd223b90b9de
+2008-08-28,clubs,UEFA EL,Győri ETO,Stuttgart,H,61338994f78b5be6
+2008-08-28,clubs,UEFA EL,Grasshoppers,Lech Poznań,H,52de0be8c9d9ae6d
+2008-08-28,clubs,UEFA EL,Gent,Kalmar Ff,A,b53366287b3726f9
+2008-08-28,clubs,UEFA EL,FK Moskva,Legia Warszawa,H,a0c909e456ce71b9
+2008-08-28,clubs,UEFA EL,FK Liepajas Metalurgs,FC Vaslui,A,24372eebbca7e57d
+2008-08-28,clubs,UEFA EL,FH,Aston Villa,A,9119affc645da5f4
+2008-08-28,clubs,UEFA EL,FC Vaslui,FK Liepajas Metalurgs,H,a13f5e2bba403134
+2008-08-28,clubs,UEFA EL,Dnipro Dnipropetrovsk,AC Bellinzona,A,06be2b20961c2c07
+2008-08-28,clubs,UEFA EL,Djurgården,Rosenborg,A,42f3994b19fdb64b
+2008-08-28,clubs,UEFA EL,Deportivo La Coruna,Hajduk Split,A,998b67da988e154f
+2008-08-28,clubs,UEFA EL,Cherno more Varna,Maccabi Netanya,H,e853e388e0951799
+2008-08-28,clubs,UEFA EL,Brøndby,Haka,H,0791c7761ef197dc
+2008-08-28,clubs,UEFA EL,Beşiktaş,Široki Brijeg,H,300d2235840cd74a
+2008-08-28,clubs,UEFA EL,Austria Wien,Wit Georgia,H,ec0a842888b6374b
+2008-08-28,clubs,UEFA EL,Aris,Slaven Koprivnica,A,4c6589d723287c72
+2008-08-28,clubs,UEFA EL,APOEL,Crvena zvezda,A,bd6e385088e4ef02
+2008-08-28,clubs,UEFA EL,AEK Athens,Omonia Nicosia,A,d3b80b14d90643e3
+2008-08-28,clubs,UEFA EL,AC Bellinzona,Dnipro Dnipropetrovsk,H,2bcee7fb9dff9701
+2008-08-26,clubs,UEFA EL,Queen Of The South,Nordsjælland,A,eda9ecead2db2596
+2008-08-26,clubs,UEFA EL,Nordsjælland,Queen Of The South,H,3851c8b76a19326f
+2008-08-26,clubs,UEFA EL,Lokomotiv Sofia,Borac Cacak,H,6d4765a2b5c07b2c
+2008-08-26,clubs,UEFA EL,Borac Cacak,Lokomotiv Sofia,A,9b51b4d8d742f275
+2008-08-25,clubs,england,Portsmouth FC,Manchester United,H,0e414e2940b2e00f
+2008-08-24,clubs,turkey,Osmanlispor FK,Trabzonspor,A,2b596f06b7272507
+2008-08-24,clubs,turkey,Mke Ankaraguecue,Konyaspor,A,507b1759dca82a20
+2008-08-24,clubs,turkey,Konyaspor,Mke Ankaraguecue,H,60810f5b599aa592
+2008-08-24,clubs,turkey,Kocaelispor,Genclerbirligi,A,23e6e8e445631142
+2008-08-24,clubs,turkey,Genclerbirligi,Kocaelispor,H,015743e659748b35
+2008-08-24,clubs,turkey,Beşiktaş,Antalyaspor,A,300d2235840cd74a
+2008-08-24,clubs,turkey,Antalyaspor,Beşiktaş,H,0f331d8ff8f7030c
+2008-08-24,clubs,france,Girondins Bordeaux,Nantes,H,a890d5fcea13fd8f
+2008-08-24,clubs,france,Auxerre,Nice,H,d7af7b19f7f8def1
+2008-08-24,clubs,england,West Ham United,Manchester City,A,c77255001a044529
+2008-08-23,clubs,turkey,Sivasspor,Kayserispor,H,e07ffe741a58fbf2
+2008-08-23,clubs,turkey,Kayserispor,Sivasspor,A,bfd9e59bc01380b6
+2008-08-23,clubs,turkey,Hacettepe,Bursaspor,H,38f813ccbb8afee3
+2008-08-23,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+2008-08-23,clubs,turkey,Eskisehirspor,İstanbul Başakşehir,A,5be531bc6f520119
+2008-08-23,clubs,turkey,Denizlispor,Galatasaray,A,c3fcaa907edfdea1
+2008-08-23,clubs,turkey,Bursaspor,Hacettepe,A,7b7562c06b8a1f4a
+2008-08-23,clubs,germany,Stuttgart,Bayer Leverkusen,H,b51c28406af491db
+2008-08-23,clubs,germany,Hamburger SV,Karlsruher SC,H,0dad850772c36082
+2008-08-23,clubs,germany,FC Schalke 04,Werder Bremen,A,b3cb1e35d67cd10e
+2008-08-23,clubs,germany,Borussia M'gladbach,Hoffenheim,A,ece04803587fb1db
+2008-08-23,clubs,germany,Borussia Dortmund,Bayern München,H,d5da04739b66c434
+2008-08-23,clubs,germany,Arminia Bielefeld,Hertha BSC Berlin,A,0c8b655f25d1fccc
+2008-08-23,clubs,france,Toulouse,As Nancy,A,b65339060b103baf
+2008-08-23,clubs,france,SM Caen,Monaco,A,e3ba7ed771d170c5
+2008-08-23,clubs,france,Le Havre,Olympique Marseille,H,dcaf867bea8510e3
+2008-08-23,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+2008-08-23,clubs,france,FC Lorient,Valenciennes FC,A,66e77091ce76b967
+2008-08-23,clubs,france,As Nancy,Toulouse,H,1637d0f871dc31d6
+2008-08-23,clubs,england,Tottenham Hotspur,Sunderland AFC,H,25a0d26910338323
+2008-08-23,clubs,england,Sunderland AFC,Tottenham Hotspur,A,1c0494cfc987fbe2
+2008-08-23,clubs,england,Hull City,Blackburn Rovers,A,a4759438a26f783b
+2008-08-23,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2008-08-23,clubs,england,Blackburn Rovers,Hull City,H,177b934add30b0cc
+2008-08-22,clubs,germany,Energie Cottbus,Hannover 96,A,48ed0687ee7d3601
+2008-08-17,clubs,germany,Stuttgart,Borussia M'gladbach,A,b51c28406af491db
+2008-08-17,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+2008-08-17,clubs,france,FC Lorient,Olympique Lyon,H,66e77091ce76b967
+2008-08-17,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+2008-08-17,clubs,england,Portsmouth FC,Chelsea,A,0e414e2940b2e00f
+2008-08-16,clubs,germany,FC Schalke 04,Hannover 96,H,b3cb1e35d67cd10e
+2008-08-16,clubs,germany,Energie Cottbus,Hoffenheim,H,48ed0687ee7d3601
+2008-08-16,clubs,germany,Borussia Dortmund,Bayer Leverkusen,A,d5da04739b66c434
+2008-08-16,clubs,germany,Arminia Bielefeld,Werder Bremen,H,0c8b655f25d1fccc
+2008-08-16,clubs,france,Toulouse,Le Havre,H,b65339060b103baf
+2008-08-16,clubs,france,SM Caen,Valenciennes FC,H,e3ba7ed771d170c5
+2008-08-16,clubs,france,Le Havre,Toulouse,A,dcaf867bea8510e3
+2008-08-16,clubs,france,Girondins Bordeaux,PSG,A,a890d5fcea13fd8f
+2008-08-16,clubs,france,FC Sochaux,Saint-Étienne,A,96a24f08840ded0b
+2008-08-16,clubs,france,As Nancy,Nice,A,1637d0f871dc31d6
+2008-08-16,clubs,england,West Ham United,Wigan Athletic,H,c77255001a044529
+2008-08-16,clubs,england,Tottenham Hotspur,Middlesbrough FC,A,25a0d26910338323
+2008-08-16,clubs,england,Sunderland AFC,Liverpool,H,1c0494cfc987fbe2
+2008-08-16,clubs,england,Hull City,Fulham,H,a4759438a26f783b
+2008-08-16,clubs,england,Bolton Wanderers,Stoke City,H,cb1c90722e604be3
+2008-08-16,clubs,england,Blackburn Rovers,Everton,A,177b934add30b0cc
+2008-08-15,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+2008-08-14,clubs,UEFA EL,Žilina,Slovan Liberec,A,76aa3214291be598
+2008-08-14,clubs,UEFA EL,Široki Brijeg,Beşiktaş,H,41d8f9bcb49dae44
+2008-08-14,clubs,UEFA EL,Zürich,Sturm Graz,H,46473448f259731e
+2008-08-14,clubs,UEFA EL,Young Boys,Debrecen,H,f684f8becfff40e1
+2008-08-14,clubs,UEFA EL,Vojvodina,Hapoel Tel Aviv,H,0e296585a78efbef
+2008-08-14,clubs,UEFA EL,Vllaznia Shkodër,Napoli,H,bbb2a593abb2a88b
+2008-08-14,clubs,UEFA EL,Sūduva,Salzburg,H,7ea99e6f916d9ad9
+2008-08-14,clubs,UEFA EL,Stuttgart,Győri ETO,H,b51c28406af491db
+2008-08-14,clubs,UEFA EL,Stabaek If,Rennes,H,b9a826ec322abf81
+2008-08-14,clubs,UEFA EL,St Patrick's Athletic,Elfsborg,A,ab89c0b35d4f8bfb
+2008-08-14,clubs,UEFA EL,Sporting Braga,Zrinjski,H,22f7a813ad20fc8a
+2008-08-14,clubs,UEFA EL,Slovan Liberec,Žilina,H,1fa729c9af42663e
+2008-08-14,clubs,UEFA EL,Slaven Koprivnica,Aris,A,5c15da4f4b1efd7b
+2008-08-14,clubs,UEFA EL,Salzburg,Sūduva,A,27108673e530744a
+2008-08-14,clubs,UEFA EL,Queen Of The South,Nordsjælland,H,eda9ecead2db2596
+2008-08-14,clubs,UEFA EL,PFC Litex Lovech,Ironi Kiryat Shmona,H,c7d0318edae1d0ae
+2008-08-14,clubs,UEFA EL,Omonia Nicosia,AEK Athens,A,af37f7ccc36d78cf
+2008-08-14,clubs,UEFA EL,Nordsjælland,Queen Of The South,A,3851c8b76a19326f
+2008-08-14,clubs,UEFA EL,Lokomotiv Sofia,Borac Cacak,A,6d4765a2b5c07b2c
+2008-08-14,clubs,UEFA EL,Lillestroem SK,København,A,7d658f100b84d7f3
+2008-08-14,clubs,UEFA EL,Kalmar Ff,Gent,A,46037b11ad671fba
+2008-08-14,clubs,UEFA EL,Ironi Kiryat Shmona,PFC Litex Lovech,A,bdb8a2dcf1876f05
+2008-08-14,clubs,UEFA EL,Interblock Ljubljana,Hertha BSC Berlin,H,4c142c550aee0b4a
+2008-08-14,clubs,UEFA EL,Hapoel Tel Aviv,Vojvodina,A,9217d3c4aee93e1a
+2008-08-14,clubs,UEFA EL,Hajduk Split,Deportivo La Coruna,A,c777cd223b90b9de
+2008-08-14,clubs,UEFA EL,Győri ETO,Stuttgart,A,61338994f78b5be6
+2008-08-14,clubs,UEFA EL,Grasshoppers,Lech Poznań,A,52de0be8c9d9ae6d
+2008-08-14,clubs,UEFA EL,Gent,Kalmar Ff,H,b53366287b3726f9
+2008-08-14,clubs,UEFA EL,FK Moskva,Legia Warszawa,A,a0c909e456ce71b9
+2008-08-14,clubs,UEFA EL,FK Liepajas Metalurgs,FC Vaslui,H,24372eebbca7e57d
+2008-08-14,clubs,UEFA EL,FH,Aston Villa,H,9119affc645da5f4
+2008-08-14,clubs,UEFA EL,FC Vaslui,FK Liepajas Metalurgs,A,a13f5e2bba403134
+2008-08-14,clubs,UEFA EL,Dnipro Dnipropetrovsk,AC Bellinzona,H,06be2b20961c2c07
+2008-08-14,clubs,UEFA EL,Djurgården,Rosenborg,H,42f3994b19fdb64b
+2008-08-14,clubs,UEFA EL,Deportivo La Coruna,Hajduk Split,H,998b67da988e154f
+2008-08-14,clubs,UEFA EL,Cherno more Varna,Maccabi Netanya,A,e853e388e0951799
+2008-08-14,clubs,UEFA EL,Brøndby,Haka,A,0791c7761ef197dc
+2008-08-14,clubs,UEFA EL,Borac Cacak,Lokomotiv Sofia,H,9b51b4d8d742f275
+2008-08-14,clubs,UEFA EL,Beşiktaş,Široki Brijeg,A,300d2235840cd74a
+2008-08-14,clubs,UEFA EL,Aris,Slaven Koprivnica,H,4c6589d723287c72
+2008-08-14,clubs,UEFA EL,APOEL,Crvena zvezda,H,bd6e385088e4ef02
+2008-08-14,clubs,UEFA EL,AEK Athens,Omonia Nicosia,H,d3b80b14d90643e3
+2008-08-14,clubs,UEFA EL,AC Bellinzona,Dnipro Dnipropetrovsk,A,2bcee7fb9dff9701
+2008-08-10,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+2008-08-09,clubs,france,SM Caen,Girondins Bordeaux,A,e3ba7ed771d170c5
+2008-08-09,clubs,france,Le Havre,Nice,H,dcaf867bea8510e3
+2008-08-09,clubs,france,Girondins Bordeaux,SM Caen,H,a890d5fcea13fd8f
+2008-08-09,clubs,france,FC Sochaux,Grenoble Foot 38,H,96a24f08840ded0b
+2008-08-09,clubs,france,FC Lorient,Le Mans FC,A,66e77091ce76b967
+2008-08-09,clubs,france,Auxerre,Nantes,H,d7af7b19f7f8def1
+2008-08-09,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+2008-07-31,clubs,UEFA EL,Žilina,Partizan Minsk,H,76aa3214291be598
+2008-07-31,clubs,UEFA EL,Široki Brijeg,Partizani Tirana,A,41d8f9bcb49dae44
+2008-07-31,clubs,UEFA EL,ÍA,FC Honka,H,96fc05123dea8811
+2008-07-31,clubs,UEFA EL,Wit Georgia,Spartak Trnava,H,28c178f6239f92e8
+2008-07-31,clubs,UEFA EL,Vojvodina,AZAL PFK Baku,A,0e296585a78efbef
+2008-07-31,clubs,UEFA EL,Vllaznia Shkodër,Koper,H,bbb2a593abb2a88b
+2008-07-31,clubs,UEFA EL,Vaduz,Zrinjski,A,a12a7d5000f74c8b
+2008-07-31,clubs,UEFA EL,Urartu,Salzburg,H,1d4ec9a33bc3da1c
+2008-07-31,clubs,UEFA EL,Ue Sant Julia,Cherno more Varna,H,6e0f50ead69d3c2f
+2008-07-31,clubs,UEFA EL,The New Saints,Sūduva,H,f4a5bd98c8690d69
+2008-07-31,clubs,UEFA EL,Sūduva,The New Saints,A,7ea99e6f916d9ad9
+2008-07-31,clubs,UEFA EL,St Patrick's Athletic,Rfsolimps Riga,H,ab89c0b35d4f8bfb
+2008-07-31,clubs,UEFA EL,Spartak Trnava,Wit Georgia,A,8441a7a8b92b68d6
+2008-07-31,clubs,UEFA EL,Slaven Koprivnica,Marsaxlokk,H,5c15da4f4b1efd7b
+2008-07-31,clubs,UEFA EL,Salzburg,Urartu,A,27108673e530744a
+2008-07-31,clubs,UEFA EL,Rfsolimps Riga,St Patrick's Athletic,A,831674618721af77
+2008-07-31,clubs,UEFA EL,Racing FC Union Luxemburg,Kalmar Ff,A,875b9ff97210331c
+2008-07-31,clubs,UEFA EL,Pelister,APOEL,A,1f40ac960a826a9d
+2008-07-31,clubs,UEFA EL,Partizani Tirana,Široki Brijeg,H,fd2bf445430a065d
+2008-07-31,clubs,UEFA EL,Partizan Minsk,Žilina,A,fa68b3688d2f6911
+2008-07-31,clubs,UEFA EL,Omonia Nicosia,Milano Kumanovo,A,af37f7ccc36d78cf
+2008-07-31,clubs,UEFA EL,Nistru Otaci,Hertha BSC Berlin,H,7641d1ca2f68e6fe
+2008-07-31,clubs,UEFA EL,Milano Kumanovo,Omonia Nicosia,H,e0602231d8b9efd4
+2008-07-31,clubs,UEFA EL,Marsaxlokk,Slaven Koprivnica,A,3665eb9766fd6fda
+2008-07-31,clubs,UEFA EL,Koper,Vllaznia Shkodër,A,27f88e3709e4d838
+2008-07-31,clubs,UEFA EL,Khazar Lankaran,Lech Poznań,A,0c0de9f5f0e965da
+2008-07-31,clubs,UEFA EL,Kalmar Ff,Racing FC Union Luxemburg,H,46037b11ad671fba
+2008-07-31,clubs,UEFA EL,Juvenes / Dogana,Hapoel Tel Aviv,H,59852d7bf37aaef1
+2008-07-31,clubs,UEFA EL,Ironi Kiryat Shmona,FK Mogren Budva,A,bdb8a2dcf1876f05
+2008-07-31,clubs,UEFA EL,Interblock Ljubljana,FK Zeta,H,4c142c550aee0b4a
+2008-07-31,clubs,UEFA EL,Hapoel Tel Aviv,Juvenes / Dogana,A,9217d3c4aee93e1a
+2008-07-31,clubs,UEFA EL,Hajduk Split,Birkirkara FC,A,c777cd223b90b9de
+2008-07-31,clubs,UEFA EL,Győri ETO,FC Zestafoni,A,61338994f78b5be6
+2008-07-31,clubs,UEFA EL,Glentoran,FK Liepajas Metalurgs,A,ad051445c146d300
+2008-07-31,clubs,UEFA EL,Flora,Djurgården,H,cab8d84f5f3df7e0
+2008-07-31,clubs,UEFA EL,FK Zeta,Interblock Ljubljana,A,ea034b663eb81c97
+2008-07-31,clubs,UEFA EL,FK Vetra,Viking,A,6fda3dadbe7a6af3
+2008-07-31,clubs,UEFA EL,FK Mogren Budva,Ironi Kiryat Shmona,H,126915067afdf53b
+2008-07-31,clubs,UEFA EL,FK Liepajas Metalurgs,Glentoran,H,24372eebbca7e57d
+2008-07-31,clubs,UEFA EL,FH,CS Grevenmacher,A,9119affc645da5f4
+2008-07-31,clubs,UEFA EL,FC Zestafoni,Győri ETO,H,edaad564414f2596
+2008-07-31,clubs,UEFA EL,FC Shakhter Karagandy,Debrecen,A,acf8e74ee6f35640
+2008-07-31,clubs,UEFA EL,FC Ararat,AC Bellinzona,A,1cf7b9a985751744
+2008-07-31,clubs,UEFA EL,EB / Streymur,Manchester City,A,49c0e0560aa80e5d
+2008-07-31,clubs,UEFA EL,Djurgården,Flora,A,42f3994b19fdb64b
+2008-07-31,clubs,UEFA EL,Dacia Chisinu,Borac Cacak,A,5a5fa128f50a4696
+2008-07-31,clubs,UEFA EL,Cork City,Haka,A,a83a21bbdcc276d5
+2008-07-31,clubs,UEFA EL,Cliftonville,København,A,7574f0d6022e2c07
+2008-07-31,clubs,UEFA EL,Cherno more Varna,Ue Sant Julia,A,e853e388e0951799
+2008-07-31,clubs,UEFA EL,CS Grevenmacher,FH,H,a4cb51e1edbbcfb7
+2008-07-31,clubs,UEFA EL,Brøndby,B36,A,0791c7761ef197dc
+2008-07-31,clubs,UEFA EL,Borac Cacak,Dacia Chisinu,H,9b51b4d8d742f275
+2008-07-31,clubs,UEFA EL,Birkirkara FC,Hajduk Split,H,13476a5edae6d820
+2008-07-31,clubs,UEFA EL,Bangor City,Midtjylland,A,73aa16054f8ec561
+2008-07-31,clubs,UEFA EL,B36,Brøndby,H,bd8fb3265acb9629
+2008-07-31,clubs,UEFA EL,Austria Wien,Tobyl Kostanay,H,ec0a842888b6374b
+2008-07-31,clubs,UEFA EL,AZAL PFK Baku,Vojvodina,H,059dc35242458c8c
+2008-07-31,clubs,UEFA EL,APOEL,Pelister,H,bd6e385088e4ef02
+2008-07-31,clubs,UEFA EL,AC Bellinzona,FC Ararat,H,2bcee7fb9dff9701
+2008-07-29,clubs,UEFA EL,Nordsjælland,FC Tvmk,H,3851c8b76a19326f
+2008-07-29,clubs,UEFA EL,FC Tvmk,Nordsjælland,A,dc10694e4a0d996c
+2008-07-17,clubs,UEFA EL,Žilina,Partizan Minsk,A,76aa3214291be598
+2008-07-17,clubs,UEFA EL,Široki Brijeg,Partizani Tirana,H,41d8f9bcb49dae44
+2008-07-17,clubs,UEFA EL,ÍA,FC Honka,A,96fc05123dea8811
+2008-07-17,clubs,UEFA EL,Wit Georgia,Spartak Trnava,A,28c178f6239f92e8
+2008-07-17,clubs,UEFA EL,Vojvodina,AZAL PFK Baku,H,0e296585a78efbef
+2008-07-17,clubs,UEFA EL,Vllaznia Shkodër,Koper,A,bbb2a593abb2a88b
+2008-07-17,clubs,UEFA EL,Vaduz,Zrinjski,H,a12a7d5000f74c8b
+2008-07-17,clubs,UEFA EL,Urartu,Salzburg,A,1d4ec9a33bc3da1c
+2008-07-17,clubs,UEFA EL,Ue Sant Julia,Cherno more Varna,A,6e0f50ead69d3c2f
+2008-07-17,clubs,UEFA EL,The New Saints,Sūduva,A,f4a5bd98c8690d69
+2008-07-17,clubs,UEFA EL,Sūduva,The New Saints,H,7ea99e6f916d9ad9
+2008-07-17,clubs,UEFA EL,St Patrick's Athletic,Rfsolimps Riga,A,ab89c0b35d4f8bfb
+2008-07-17,clubs,UEFA EL,Spartak Trnava,Wit Georgia,H,8441a7a8b92b68d6
+2008-07-17,clubs,UEFA EL,Slaven Koprivnica,Marsaxlokk,A,5c15da4f4b1efd7b
+2008-07-17,clubs,UEFA EL,Salzburg,Urartu,H,27108673e530744a
+2008-07-17,clubs,UEFA EL,Rfsolimps Riga,St Patrick's Athletic,H,831674618721af77
+2008-07-17,clubs,UEFA EL,Racing FC Union Luxemburg,Kalmar Ff,H,875b9ff97210331c
+2008-07-17,clubs,UEFA EL,Pelister,APOEL,H,1f40ac960a826a9d
+2008-07-17,clubs,UEFA EL,Partizani Tirana,Široki Brijeg,A,fd2bf445430a065d
+2008-07-17,clubs,UEFA EL,Partizan Minsk,Žilina,H,fa68b3688d2f6911
+2008-07-17,clubs,UEFA EL,Omonia Nicosia,Milano Kumanovo,H,af37f7ccc36d78cf
+2008-07-17,clubs,UEFA EL,Nordsjælland,FC Tvmk,A,3851c8b76a19326f
+2008-07-17,clubs,UEFA EL,Nistru Otaci,Hertha BSC Berlin,A,7641d1ca2f68e6fe
+2008-07-17,clubs,UEFA EL,Milano Kumanovo,Omonia Nicosia,A,e0602231d8b9efd4
+2008-07-17,clubs,UEFA EL,Marsaxlokk,Slaven Koprivnica,H,3665eb9766fd6fda
+2008-07-17,clubs,UEFA EL,Koper,Vllaznia Shkodër,H,27f88e3709e4d838
+2008-07-17,clubs,UEFA EL,Khazar Lankaran,Lech Poznań,H,0c0de9f5f0e965da
+2008-07-17,clubs,UEFA EL,Kalmar Ff,Racing FC Union Luxemburg,A,46037b11ad671fba
+2008-07-17,clubs,UEFA EL,Juvenes / Dogana,Hapoel Tel Aviv,A,59852d7bf37aaef1
+2008-07-17,clubs,UEFA EL,Ironi Kiryat Shmona,FK Mogren Budva,H,bdb8a2dcf1876f05
+2008-07-17,clubs,UEFA EL,Interblock Ljubljana,FK Zeta,A,4c142c550aee0b4a
+2008-07-17,clubs,UEFA EL,Hapoel Tel Aviv,Juvenes / Dogana,H,9217d3c4aee93e1a
+2008-07-17,clubs,UEFA EL,Hajduk Split,Birkirkara FC,H,c777cd223b90b9de
+2008-07-17,clubs,UEFA EL,Győri ETO,FC Zestafoni,H,61338994f78b5be6
+2008-07-17,clubs,UEFA EL,Glentoran,FK Liepajas Metalurgs,H,ad051445c146d300
+2008-07-17,clubs,UEFA EL,Flora,Djurgården,A,cab8d84f5f3df7e0
+2008-07-17,clubs,UEFA EL,FK Zeta,Interblock Ljubljana,H,ea034b663eb81c97
+2008-07-17,clubs,UEFA EL,FK Vetra,Viking,H,6fda3dadbe7a6af3
+2008-07-17,clubs,UEFA EL,FK Mogren Budva,Ironi Kiryat Shmona,A,126915067afdf53b
+2008-07-17,clubs,UEFA EL,FK Liepajas Metalurgs,Glentoran,A,24372eebbca7e57d
+2008-07-17,clubs,UEFA EL,FH,CS Grevenmacher,H,9119affc645da5f4
+2008-07-17,clubs,UEFA EL,FC Zestafoni,Győri ETO,A,edaad564414f2596
+2008-07-17,clubs,UEFA EL,FC Tvmk,Nordsjælland,H,dc10694e4a0d996c
+2008-07-17,clubs,UEFA EL,FC Shakhter Karagandy,Debrecen,H,acf8e74ee6f35640
+2008-07-17,clubs,UEFA EL,FC Ararat,AC Bellinzona,H,1cf7b9a985751744
+2008-07-17,clubs,UEFA EL,EB / Streymur,Manchester City,H,49c0e0560aa80e5d
+2008-07-17,clubs,UEFA EL,Djurgården,Flora,H,42f3994b19fdb64b
+2008-07-17,clubs,UEFA EL,Dacia Chisinu,Borac Cacak,H,5a5fa128f50a4696
+2008-07-17,clubs,UEFA EL,Cork City,Haka,H,a83a21bbdcc276d5
+2008-07-17,clubs,UEFA EL,Cliftonville,København,H,7574f0d6022e2c07
+2008-07-17,clubs,UEFA EL,Cherno more Varna,Ue Sant Julia,H,e853e388e0951799
+2008-07-17,clubs,UEFA EL,CS Grevenmacher,FH,A,a4cb51e1edbbcfb7
+2008-07-17,clubs,UEFA EL,Brøndby,B36,H,0791c7761ef197dc
+2008-07-17,clubs,UEFA EL,Borac Cacak,Dacia Chisinu,A,9b51b4d8d742f275
+2008-07-17,clubs,UEFA EL,Birkirkara FC,Hajduk Split,A,13476a5edae6d820
+2008-07-17,clubs,UEFA EL,Bangor City,Midtjylland,H,73aa16054f8ec561
+2008-07-17,clubs,UEFA EL,B36,Brøndby,A,bd8fb3265acb9629
+2008-07-17,clubs,UEFA EL,Austria Wien,Tobyl Kostanay,A,ec0a842888b6374b
+2008-07-17,clubs,UEFA EL,AZAL PFK Baku,Vojvodina,A,059dc35242458c8c
+2008-07-17,clubs,UEFA EL,APOEL,Pelister,A,bd6e385088e4ef02
+2008-07-17,clubs,UEFA EL,AC Bellinzona,FC Ararat,A,2bcee7fb9dff9701
+2008-05-18,clubs,spain,Recreativo Huelva,Real Valladolid,H,23335756b4034a7f
+2008-05-18,clubs,spain,Real Zaragoza,Mallorca,A,3aaf22a01a31d948
+2008-05-18,clubs,spain,Real Betis,Getafe,A,e806e84eefcce3ca
+2008-05-18,clubs,spain,Racing Santander,Osasuna,H,9f3dd6df9820a704
+2008-05-18,clubs,spain,Osasuna,Racing Santander,A,d510ea77dea6daf2
+2008-05-18,clubs,spain,Levante Ud,Real Madrid,A,3e9acec3e96c5fc5
+2008-05-18,clubs,spain,Getafe,Real Betis,H,c360238071a645bb
+2008-05-18,clubs,spain,Espanyol,Ud Almeria,H,a5f4b83ebe727ff6
+2008-05-18,clubs,spain,Deportivo La Coruna,Villarreal,H,998b67da988e154f
+2008-05-18,clubs,italy,US Palermo,AC Siena,A,5cb8cfe5b39d2262
+2008-05-18,clubs,italy,Torino,Acf Fiorentina,H,ed9b716a31c6b817
+2008-05-18,clubs,italy,Reggina Calcio,Cagliari,A,48c3eac51ea31e73
+2008-05-18,clubs,italy,Parma,Inter,H,2b8e14b5da096260
+2008-05-18,clubs,italy,Lazio,Napoli,H,a3a101a6432a7b04
+2008-05-18,clubs,italy,As Livorno,Empoli,A,7538009d93ee0bad
+2008-05-18,clubs,italy,AC Siena,US Palermo,H,d56df66c0b1cc750
+2008-05-17,clubs,spain,Real Murcia,FC Barcelona,H,2eda2d1fff0ab166
+2008-05-17,clubs,germany,Stuttgart,Arminia Bielefeld,H,b51c28406af491db
+2008-05-17,clubs,germany,MSV Duisburg,Eintracht Frankfurt,A,f27b2943fd2e8983
+2008-05-17,clubs,germany,Hansa Rostock,Bochum,A,edef767088fcf0a1
+2008-05-17,clubs,germany,Hamburger SV,Karlsruher SC,H,0dad850772c36082
+2008-05-17,clubs,germany,FC Schalke 04,1 FC Nuernberg,A,b3cb1e35d67cd10e
+2008-05-17,clubs,germany,Energie Cottbus,Hannover 96,A,48ed0687ee7d3601
+2008-05-17,clubs,germany,Borussia Dortmund,Wolfsburg,H,d5da04739b66c434
+2008-05-17,clubs,germany,Bayer Leverkusen,Werder Bremen,H,570bcf3e433ddfaa
+2008-05-17,clubs,germany,Arminia Bielefeld,Stuttgart,A,0c8b655f25d1fccc
+2008-05-17,clubs,germany,1 FC Nuernberg,FC Schalke 04,H,2d772881db7ee61e
+2008-05-17,clubs,france,Toulouse,Valenciennes FC,H,b65339060b103baf
+2008-05-17,clubs,france,Strasbourg,Olympique Marseille,A,989ee598a807eef9
+2008-05-17,clubs,france,SM Caen,Nice,A,e3ba7ed771d170c5
+2008-05-17,clubs,france,Olympique Lyon,Auxerre,A,68b0af9d16efc74c
+2008-05-17,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+2008-05-17,clubs,france,Le Mans FC,FC Metz,A,2dac03f1e7b1fb21
+2008-05-17,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+2008-05-17,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+2008-05-17,clubs,france,FC Metz,Le Mans FC,H,31dceea6663d8e3c
+2008-05-17,clubs,france,FC Lorient,Lille,H,66e77091ce76b967
+2008-05-17,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+2008-05-17,clubs,france,As Nancy,Rennes,H,1637d0f871dc31d6
+2008-05-14,clubs,UEFA EL,Zenit,Rangers,H,5d5d2bfa8962df8a
+2008-05-14,clubs,UEFA EL,Rangers,Zenit,A,33cfe3facc380ec0
+2008-05-11,clubs,spain,Recreativo Huelva,Ud Almeria,A,23335756b4034a7f
+2008-05-11,clubs,spain,Real Zaragoza,Real Madrid,H,3aaf22a01a31d948
+2008-05-11,clubs,spain,Real Murcia,Osasuna,A,2eda2d1fff0ab166
+2008-05-11,clubs,spain,Real Betis,Sevilla,H,e806e84eefcce3ca
+2008-05-11,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+2008-05-11,clubs,spain,Osasuna,Real Murcia,H,d510ea77dea6daf2
+2008-05-11,clubs,spain,Levante Ud,Valencia,H,3e9acec3e96c5fc5
+2008-05-11,clubs,spain,Getafe,Real Valladolid,A,c360238071a645bb
+2008-05-11,clubs,spain,Espanyol,Villarreal,A,a5f4b83ebe727ff6
+2008-05-11,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+2008-05-11,clubs,italy,US Palermo,Sampdoria,H,5cb8cfe5b39d2262
+2008-05-11,clubs,italy,Torino,As Livorno,A,ed9b716a31c6b817
+2008-05-11,clubs,italy,Reggina Calcio,Empoli,H,48c3eac51ea31e73
+2008-05-11,clubs,italy,Lazio,Genoa,A,a3a101a6432a7b04
+2008-05-11,clubs,italy,As Livorno,Torino,H,7538009d93ee0bad
+2008-05-11,clubs,italy,AC Siena,Inter,A,d56df66c0b1cc750
+2008-05-11,clubs,england,West Ham United,Aston Villa,H,c77255001a044529
+2008-05-11,clubs,england,Tottenham Hotspur,Liverpool,H,25a0d26910338323
+2008-05-11,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+2008-05-11,clubs,england,Reading FC,Derby County,A,74f8f8040e872c60
+2008-05-11,clubs,england,Portsmouth FC,Fulham,H,0e414e2940b2e00f
+2008-05-11,clubs,england,Derby County,Reading FC,H,7d9bae45012f92c8
+2008-05-11,clubs,england,Bolton Wanderers,Chelsea,A,cb1c90722e604be3
+2008-05-11,clubs,england,Blackburn Rovers,Birmingham City,A,177b934add30b0cc
+2008-05-11,clubs,england,Birmingham City,Blackburn Rovers,H,8844a67a774f7f08
+2008-05-10,clubs,turkey,Sivasspor,Genclerbirligi,A,e07ffe741a58fbf2
+2008-05-10,clubs,turkey,Rizespor,Denizlispor,A,53b531a39a4c94bc
+2008-05-10,clubs,turkey,Osmanlispor FK,Bursaspor,H,2b596f06b7272507
+2008-05-10,clubs,turkey,Mke Ankaraguecue,Kayserispor,A,507b1759dca82a20
+2008-05-10,clubs,turkey,Manisaspor,Beşiktaş,A,b4f9f0e50fe7de98
+2008-05-10,clubs,turkey,Konyaspor,Kasımpaşa,A,60810f5b599aa592
+2008-05-10,clubs,turkey,Kayserispor,Mke Ankaraguecue,H,bfd9e59bc01380b6
+2008-05-10,clubs,turkey,Kasımpaşa,Konyaspor,H,5e6fbfcf926baabb
+2008-05-10,clubs,turkey,Hacettepe,Galatasaray,A,38f813ccbb8afee3
+2008-05-10,clubs,turkey,Genclerbirligi,Sivasspor,H,015743e659748b35
+2008-05-10,clubs,turkey,Gaziantepspor,İstanbul Başakşehir,H,8c2efdad726cc7f7
+2008-05-10,clubs,turkey,Denizlispor,Rizespor,H,c3fcaa907edfdea1
+2008-05-10,clubs,turkey,Bursaspor,Osmanlispor FK,A,7b7562c06b8a1f4a
+2008-05-10,clubs,turkey,Beşiktaş,Manisaspor,H,300d2235840cd74a
+2008-05-10,clubs,germany,Stuttgart,Wolfsburg,A,b51c28406af491db
+2008-05-10,clubs,germany,MSV Duisburg,Bayern München,H,f27b2943fd2e8983
+2008-05-10,clubs,germany,Hansa Rostock,Bayer Leverkusen,H,edef767088fcf0a1
+2008-05-10,clubs,germany,Hamburger SV,Energie Cottbus,A,0dad850772c36082
+2008-05-10,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+2008-05-10,clubs,germany,Energie Cottbus,Hamburger SV,H,48ed0687ee7d3601
+2008-05-10,clubs,germany,Borussia Dortmund,Arminia Bielefeld,A,d5da04739b66c434
+2008-05-10,clubs,germany,Bayer Leverkusen,Hansa Rostock,A,570bcf3e433ddfaa
+2008-05-10,clubs,germany,Arminia Bielefeld,Borussia Dortmund,H,0c8b655f25d1fccc
+2008-05-10,clubs,germany,1 FC Nuernberg,Hertha BSC Berlin,A,2d772881db7ee61e
+2008-05-10,clubs,france,Toulouse,Rennes,A,b65339060b103baf
+2008-05-10,clubs,france,Strasbourg,SM Caen,H,989ee598a807eef9
+2008-05-10,clubs,france,SM Caen,Strasbourg,A,e3ba7ed771d170c5
+2008-05-10,clubs,france,Olympique Lyon,As Nancy,H,68b0af9d16efc74c
+2008-05-10,clubs,france,Lens,Lille,A,b6cd71cad93bcccc
+2008-05-10,clubs,france,Le Mans FC,Olympique Marseille,H,2dac03f1e7b1fb21
+2008-05-10,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+2008-05-10,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+2008-05-10,clubs,france,FC Metz,FC Lorient,H,31dceea6663d8e3c
+2008-05-10,clubs,france,FC Lorient,FC Metz,A,66e77091ce76b967
+2008-05-10,clubs,france,Auxerre,Monaco,A,d7af7b19f7f8def1
+2008-05-10,clubs,france,As Nancy,Olympique Lyon,A,1637d0f871dc31d6
+2008-05-08,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+2008-05-07,clubs,spain,Recreativo Huelva,Villarreal,H,23335756b4034a7f
+2008-05-07,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+2008-05-07,clubs,spain,Real Murcia,Athletic Club,H,2eda2d1fff0ab166
+2008-05-07,clubs,spain,Real Betis,Real Valladolid,H,e806e84eefcce3ca
+2008-05-07,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2008-05-07,clubs,spain,Osasuna,Mallorca,A,d510ea77dea6daf2
+2008-05-07,clubs,spain,Levante Ud,Deportivo La Coruna,A,3e9acec3e96c5fc5
+2008-05-07,clubs,spain,Getafe,Ud Almeria,H,c360238071a645bb
+2008-05-07,clubs,spain,Deportivo La Coruna,Levante Ud,H,998b67da988e154f
+2008-05-07,clubs,germany,MSV Duisburg,1 FC Nuernberg,A,f27b2943fd2e8983
+2008-05-07,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2008-05-07,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,H,570bcf3e433ddfaa
+2008-05-07,clubs,germany,Arminia Bielefeld,Bayern München,A,0c8b655f25d1fccc
+2008-05-07,clubs,germany,1 FC Nuernberg,MSV Duisburg,H,2d772881db7ee61e
+2008-05-06,clubs,germany,Stuttgart,Borussia Dortmund,A,b51c28406af491db
+2008-05-06,clubs,germany,Hansa Rostock,Hannover 96,A,edef767088fcf0a1
+2008-05-06,clubs,germany,FC Schalke 04,Bochum,A,b3cb1e35d67cd10e
+2008-05-06,clubs,germany,Energie Cottbus,Karlsruher SC,A,48ed0687ee7d3601
+2008-05-06,clubs,germany,Borussia Dortmund,Stuttgart,H,d5da04739b66c434
+2008-05-04,clubs,turkey,Sivasspor,Galatasaray,H,e07ffe741a58fbf2
+2008-05-04,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+2008-05-04,clubs,turkey,Manisaspor,Kasımpaşa,H,b4f9f0e50fe7de98
+2008-05-04,clubs,turkey,Konyaspor,Gaziantepspor,H,60810f5b599aa592
+2008-05-04,clubs,turkey,Kayserispor,Bursaspor,A,bfd9e59bc01380b6
+2008-05-04,clubs,turkey,Kasımpaşa,Manisaspor,A,5e6fbfcf926baabb
+2008-05-04,clubs,turkey,Genclerbirligi,Fenerbahçe,A,015743e659748b35
+2008-05-04,clubs,turkey,Gaziantepspor,Konyaspor,A,8c2efdad726cc7f7
+2008-05-04,clubs,turkey,Bursaspor,Kayserispor,H,7b7562c06b8a1f4a
+2008-05-04,clubs,turkey,Beşiktaş,Mke Ankaraguecue,A,300d2235840cd74a
+2008-05-04,clubs,spain,Real Murcia,Racing Santander,A,2eda2d1fff0ab166
+2008-05-04,clubs,spain,Real Betis,Ud Almeria,A,e806e84eefcce3ca
+2008-05-04,clubs,spain,Racing Santander,Real Murcia,H,9f3dd6df9820a704
+2008-05-04,clubs,spain,Osasuna,Real Madrid,H,d510ea77dea6daf2
+2008-05-04,clubs,spain,Levante Ud,Espanyol,H,3e9acec3e96c5fc5
+2008-05-04,clubs,spain,Getafe,Villarreal,A,c360238071a645bb
+2008-05-04,clubs,spain,Espanyol,Levante Ud,A,a5f4b83ebe727ff6
+2008-05-04,clubs,italy,US Palermo,Lazio,A,5cb8cfe5b39d2262
+2008-05-04,clubs,italy,Torino,Napoli,H,ed9b716a31c6b817
+2008-05-04,clubs,italy,Reggina Calcio,Calcio Catania,A,48c3eac51ea31e73
+2008-05-04,clubs,italy,Lazio,US Palermo,H,a3a101a6432a7b04
+2008-05-04,clubs,italy,As Livorno,Atalanta,A,7538009d93ee0bad
+2008-05-04,clubs,italy,AC Siena,Juventus FC,H,d56df66c0b1cc750
+2008-05-04,clubs,germany,MSV Duisburg,Bayer Leverkusen,H,f27b2943fd2e8983
+2008-05-04,clubs,germany,Bayer Leverkusen,MSV Duisburg,A,570bcf3e433ddfaa
+2008-05-04,clubs,france,Girondins Bordeaux,Olympique Marseille,A,a890d5fcea13fd8f
+2008-05-03,clubs,turkey,Rizespor,Osmanlispor FK,H,53b531a39a4c94bc
+2008-05-03,clubs,turkey,Osmanlispor FK,Rizespor,A,2b596f06b7272507
+2008-05-03,clubs,turkey,Hacettepe,Denizlispor,H,38f813ccbb8afee3
+2008-05-03,clubs,turkey,Denizlispor,Hacettepe,A,c3fcaa907edfdea1
+2008-05-03,clubs,spain,Recreativo Huelva,Atlético Madrid,A,23335756b4034a7f
+2008-05-03,clubs,spain,Real Zaragoza,Deportivo La Coruna,H,3aaf22a01a31d948
+2008-05-03,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+2008-05-03,clubs,germany,Stuttgart,Eintracht Frankfurt,H,b51c28406af491db
+2008-05-03,clubs,germany,Hansa Rostock,Hamburger SV,H,edef767088fcf0a1
+2008-05-03,clubs,germany,Hamburger SV,Hansa Rostock,A,0dad850772c36082
+2008-05-03,clubs,germany,FC Schalke 04,Hannover 96,H,b3cb1e35d67cd10e
+2008-05-03,clubs,germany,Energie Cottbus,Werder Bremen,A,48ed0687ee7d3601
+2008-05-03,clubs,germany,Arminia Bielefeld,Bochum,H,0c8b655f25d1fccc
+2008-05-03,clubs,france,Toulouse,PSG,H,b65339060b103baf
+2008-05-03,clubs,france,Strasbourg,As Nancy,A,989ee598a807eef9
+2008-05-03,clubs,france,SM Caen,Rennes,H,e3ba7ed771d170c5
+2008-05-03,clubs,france,Olympique Lyon,Nice,A,68b0af9d16efc74c
+2008-05-03,clubs,france,Lens,Monaco,H,b6cd71cad93bcccc
+2008-05-03,clubs,france,Le Mans FC,FC Lorient,A,2dac03f1e7b1fb21
+2008-05-03,clubs,france,FC Sochaux,FC Metz,H,96a24f08840ded0b
+2008-05-03,clubs,france,FC Metz,FC Sochaux,A,31dceea6663d8e3c
+2008-05-03,clubs,france,FC Lorient,Le Mans FC,H,66e77091ce76b967
+2008-05-03,clubs,france,Auxerre,Valenciennes FC,H,d7af7b19f7f8def1
+2008-05-03,clubs,france,As Nancy,Strasbourg,H,1637d0f871dc31d6
+2008-05-03,clubs,england,West Ham United,Manchester United,A,c77255001a044529
+2008-05-03,clubs,england,Tottenham Hotspur,Reading FC,A,25a0d26910338323
+2008-05-03,clubs,england,Sunderland AFC,Bolton Wanderers,A,1c0494cfc987fbe2
+2008-05-03,clubs,england,Reading FC,Tottenham Hotspur,H,74f8f8040e872c60
+2008-05-03,clubs,england,Portsmouth FC,Middlesbrough FC,A,0e414e2940b2e00f
+2008-05-03,clubs,england,Derby County,Blackburn Rovers,A,7d9bae45012f92c8
+2008-05-03,clubs,england,Bolton Wanderers,Sunderland AFC,H,cb1c90722e604be3
+2008-05-03,clubs,england,Blackburn Rovers,Derby County,H,177b934add30b0cc
+2008-05-03,clubs,england,Birmingham City,Fulham,A,8844a67a774f7f08
+2008-05-02,clubs,germany,Borussia Dortmund,1 FC Nuernberg,H,d5da04739b66c434
+2008-05-02,clubs,germany,1 FC Nuernberg,Borussia Dortmund,A,2d772881db7ee61e
+2008-05-01,clubs,UEFA EL,Zenit,Bayern München,H,5d5d2bfa8962df8a
+2008-04-28,clubs,england,Derby County,Arsenal FC,H,7d9bae45012f92c8
+2008-04-27,clubs,spain,Recreativo Huelva,Levante Ud,H,23335756b4034a7f
+2008-04-27,clubs,spain,Real Zaragoza,Espanyol,A,3aaf22a01a31d948
+2008-04-27,clubs,spain,Real Betis,Villarreal,H,e806e84eefcce3ca
+2008-04-27,clubs,spain,Racing Santander,Mallorca,A,9f3dd6df9820a704
+2008-04-27,clubs,spain,Osasuna,Valencia,A,d510ea77dea6daf2
+2008-04-27,clubs,spain,Levante Ud,Recreativo Huelva,A,3e9acec3e96c5fc5
+2008-04-27,clubs,spain,Getafe,Atlético Madrid,H,c360238071a645bb
+2008-04-27,clubs,spain,Espanyol,Real Zaragoza,H,a5f4b83ebe727ff6
+2008-04-27,clubs,italy,US Palermo,Atalanta,H,5cb8cfe5b39d2262
+2008-04-27,clubs,italy,Torino,Roma,A,ed9b716a31c6b817
+2008-04-27,clubs,italy,Reggina Calcio,Parma,H,48c3eac51ea31e73
+2008-04-27,clubs,italy,Lazio,Juventus FC,A,a3a101a6432a7b04
+2008-04-27,clubs,italy,Cagliari,Inter,A,2f332565ffb7a651
+2008-04-27,clubs,italy,As Livorno,Milan,H,7538009d93ee0bad
+2008-04-27,clubs,italy,AC Siena,Napoli,A,d56df66c0b1cc750
+2008-04-27,clubs,germany,Stuttgart,Bayern München,A,b51c28406af491db
+2008-04-27,clubs,germany,Bayer Leverkusen,Wolfsburg,H,570bcf3e433ddfaa
+2008-04-27,clubs,france,As Nancy,Valenciennes FC,A,1637d0f871dc31d6
+2008-04-27,clubs,england,Portsmouth FC,Blackburn Rovers,H,0e414e2940b2e00f
+2008-04-27,clubs,england,Blackburn Rovers,Portsmouth FC,A,177b934add30b0cc
+2008-04-26,clubs,turkey,Sivasspor,Denizlispor,A,e07ffe741a58fbf2
+2008-04-26,clubs,turkey,Rizespor,Kayserispor,A,53b531a39a4c94bc
+2008-04-26,clubs,turkey,Osmanlispor FK,Hacettepe,H,2b596f06b7272507
+2008-04-26,clubs,turkey,Mke Ankaraguecue,Kasımpaşa,A,507b1759dca82a20
+2008-04-26,clubs,turkey,Manisaspor,Konyaspor,H,b4f9f0e50fe7de98
+2008-04-26,clubs,turkey,Konyaspor,Manisaspor,A,60810f5b599aa592
+2008-04-26,clubs,turkey,Kayserispor,Rizespor,H,bfd9e59bc01380b6
+2008-04-26,clubs,turkey,Kasımpaşa,Mke Ankaraguecue,H,5e6fbfcf926baabb
+2008-04-26,clubs,turkey,Hacettepe,Osmanlispor FK,A,38f813ccbb8afee3
+2008-04-26,clubs,turkey,Genclerbirligi,İstanbul Başakşehir,H,015743e659748b35
+2008-04-26,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+2008-04-26,clubs,turkey,Denizlispor,Sivasspor,H,c3fcaa907edfdea1
+2008-04-26,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+2008-04-26,clubs,turkey,Beşiktaş,Bursaspor,H,300d2235840cd74a
+2008-04-26,clubs,spain,Real Murcia,Sevilla,H,2eda2d1fff0ab166
+2008-04-26,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+2008-04-26,clubs,germany,MSV Duisburg,Bochum,A,f27b2943fd2e8983
+2008-04-26,clubs,germany,Hansa Rostock,Energie Cottbus,A,edef767088fcf0a1
+2008-04-26,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+2008-04-26,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+2008-04-26,clubs,germany,Energie Cottbus,Hansa Rostock,H,48ed0687ee7d3601
+2008-04-26,clubs,germany,Arminia Bielefeld,1 FC Nuernberg,A,0c8b655f25d1fccc
+2008-04-26,clubs,germany,1 FC Nuernberg,Arminia Bielefeld,H,2d772881db7ee61e
+2008-04-26,clubs,france,Toulouse,Lille,A,b65339060b103baf
+2008-04-26,clubs,france,Strasbourg,Rennes,A,989ee598a807eef9
+2008-04-26,clubs,france,SM Caen,Olympique Lyon,A,e3ba7ed771d170c5
+2008-04-26,clubs,france,Olympique Lyon,SM Caen,H,68b0af9d16efc74c
+2008-04-26,clubs,france,Lens,Le Mans FC,A,b6cd71cad93bcccc
+2008-04-26,clubs,france,Le Mans FC,Lens,H,2dac03f1e7b1fb21
+2008-04-26,clubs,france,Girondins Bordeaux,Nice,H,a890d5fcea13fd8f
+2008-04-26,clubs,france,FC Sochaux,FC Lorient,H,96a24f08840ded0b
+2008-04-26,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+2008-04-26,clubs,france,FC Lorient,FC Sochaux,A,66e77091ce76b967
+2008-04-26,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+2008-04-26,clubs,england,West Ham United,Newcastle United,H,c77255001a044529
+2008-04-26,clubs,england,Tottenham Hotspur,Bolton Wanderers,H,25a0d26910338323
+2008-04-26,clubs,england,Sunderland AFC,Middlesbrough FC,H,1c0494cfc987fbe2
+2008-04-26,clubs,england,Reading FC,Wigan Athletic,A,74f8f8040e872c60
+2008-04-26,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+2008-04-26,clubs,england,Birmingham City,Liverpool,H,8844a67a774f7f08
+2008-04-25,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,A,d5da04739b66c434
+2008-04-24,clubs,UEFA EL,Zenit,Bayern München,A,5d5d2bfa8962df8a
+2008-04-24,clubs,UEFA EL,Rangers,Acf Fiorentina,H,33cfe3facc380ec0
+2008-04-20,clubs,turkey,Rizespor,Beşiktaş,H,53b531a39a4c94bc
+2008-04-20,clubs,turkey,Kayserispor,Hacettepe,A,bfd9e59bc01380b6
+2008-04-20,clubs,turkey,Hacettepe,Kayserispor,H,38f813ccbb8afee3
+2008-04-20,clubs,turkey,Beşiktaş,Rizespor,A,300d2235840cd74a
+2008-04-20,clubs,spain,Real Murcia,Mallorca,H,2eda2d1fff0ab166
+2008-04-20,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+2008-04-20,clubs,spain,Osasuna,Deportivo La Coruna,H,d510ea77dea6daf2
+2008-04-20,clubs,spain,Levante Ud,Getafe,H,3e9acec3e96c5fc5
+2008-04-20,clubs,spain,Getafe,Levante Ud,A,c360238071a645bb
+2008-04-20,clubs,spain,Deportivo La Coruna,Osasuna,A,998b67da988e154f
+2008-04-20,clubs,italy,Torino,Inter,H,ed9b716a31c6b817
+2008-04-20,clubs,italy,Reggina Calcio,Milan,A,48c3eac51ea31e73
+2008-04-20,clubs,italy,Lazio,Calcio Catania,A,a3a101a6432a7b04
+2008-04-20,clubs,italy,Cagliari,Empoli,H,2f332565ffb7a651
+2008-04-20,clubs,italy,AC Siena,Genoa,H,d56df66c0b1cc750
+2008-04-20,clubs,germany,1 FC Nuernberg,Wolfsburg,H,2d772881db7ee61e
+2008-04-20,clubs,france,Toulouse,Girondins Bordeaux,H,b65339060b103baf
+2008-04-20,clubs,france,Girondins Bordeaux,Toulouse,A,a890d5fcea13fd8f
+2008-04-20,clubs,england,Sunderland AFC,Newcastle United,A,1c0494cfc987fbe2
+2008-04-20,clubs,england,Portsmouth FC,Manchester City,A,0e414e2940b2e00f
+2008-04-20,clubs,england,Birmingham City,Aston Villa,A,8844a67a774f7f08
+2008-04-19,clubs,turkey,Sivasspor,Osmanlispor FK,H,e07ffe741a58fbf2
+2008-04-19,clubs,turkey,Osmanlispor FK,Sivasspor,A,2b596f06b7272507
+2008-04-19,clubs,turkey,Mke Ankaraguecue,Konyaspor,H,507b1759dca82a20
+2008-04-19,clubs,turkey,Manisaspor,Gaziantepspor,A,b4f9f0e50fe7de98
+2008-04-19,clubs,turkey,Konyaspor,Mke Ankaraguecue,A,60810f5b599aa592
+2008-04-19,clubs,turkey,Kasımpaşa,Bursaspor,A,5e6fbfcf926baabb
+2008-04-19,clubs,turkey,Genclerbirligi,Trabzonspor,A,015743e659748b35
+2008-04-19,clubs,turkey,Gaziantepspor,Manisaspor,H,8c2efdad726cc7f7
+2008-04-19,clubs,turkey,Denizlispor,Fenerbahçe,A,c3fcaa907edfdea1
+2008-04-19,clubs,turkey,Bursaspor,Kasımpaşa,H,7b7562c06b8a1f4a
+2008-04-19,clubs,spain,Recreativo Huelva,Real Zaragoza,A,23335756b4034a7f
+2008-04-19,clubs,spain,Real Zaragoza,Recreativo Huelva,H,3aaf22a01a31d948
+2008-04-19,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+2008-04-19,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+2008-04-19,clubs,italy,US Palermo,Acf Fiorentina,A,5cb8cfe5b39d2262
+2008-04-19,clubs,italy,As Livorno,Roma,A,7538009d93ee0bad
+2008-04-19,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+2008-04-19,clubs,france,SM Caen,PSG,H,e3ba7ed771d170c5
+2008-04-19,clubs,france,Olympique Lyon,Strasbourg,A,68b0af9d16efc74c
+2008-04-19,clubs,france,Lens,FC Sochaux,H,b6cd71cad93bcccc
+2008-04-19,clubs,france,Le Mans FC,As Nancy,A,2dac03f1e7b1fb21
+2008-04-19,clubs,france,FC Sochaux,Lens,A,96a24f08840ded0b
+2008-04-19,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+2008-04-19,clubs,france,FC Lorient,Saint-Étienne,A,66e77091ce76b967
+2008-04-19,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+2008-04-19,clubs,france,As Nancy,Le Mans FC,H,1637d0f871dc31d6
+2008-04-19,clubs,england,West Ham United,Derby County,H,c77255001a044529
+2008-04-19,clubs,england,Tottenham Hotspur,Wigan Athletic,A,25a0d26910338323
+2008-04-19,clubs,england,Reading FC,Arsenal FC,A,74f8f8040e872c60
+2008-04-19,clubs,england,Derby County,West Ham United,A,7d9bae45012f92c8
+2008-04-19,clubs,england,Bolton Wanderers,Middlesbrough FC,A,cb1c90722e604be3
+2008-04-19,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+2008-04-16,clubs,germany,Stuttgart,1 FC Nuernberg,H,b51c28406af491db
+2008-04-16,clubs,germany,MSV Duisburg,Karlsruher SC,H,f27b2943fd2e8983
+2008-04-16,clubs,germany,Borussia Dortmund,Hannover 96,H,d5da04739b66c434
+2008-04-16,clubs,germany,Bayer Leverkusen,Arminia Bielefeld,A,570bcf3e433ddfaa
+2008-04-16,clubs,germany,Arminia Bielefeld,Bayer Leverkusen,H,0c8b655f25d1fccc
+2008-04-16,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+2008-04-15,clubs,germany,Hansa Rostock,Werder Bremen,H,edef767088fcf0a1
+2008-04-15,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+2008-04-15,clubs,germany,FC Schalke 04,Energie Cottbus,H,b3cb1e35d67cd10e
+2008-04-15,clubs,germany,Energie Cottbus,FC Schalke 04,A,48ed0687ee7d3601
+2008-04-13,clubs,turkey,Sivasspor,Kayserispor,A,e07ffe741a58fbf2
+2008-04-13,clubs,turkey,Rizespor,Kasımpaşa,A,53b531a39a4c94bc
+2008-04-13,clubs,turkey,Osmanlispor FK,Fenerbahçe,H,2b596f06b7272507
+2008-04-13,clubs,turkey,Mke Ankaraguecue,Manisaspor,A,507b1759dca82a20
+2008-04-13,clubs,turkey,Manisaspor,Mke Ankaraguecue,H,b4f9f0e50fe7de98
+2008-04-13,clubs,turkey,Konyaspor,Bursaspor,H,60810f5b599aa592
+2008-04-13,clubs,turkey,Kayserispor,Sivasspor,H,bfd9e59bc01380b6
+2008-04-13,clubs,turkey,Kasımpaşa,Rizespor,H,5e6fbfcf926baabb
+2008-04-13,clubs,turkey,Bursaspor,Konyaspor,A,7b7562c06b8a1f4a
+2008-04-13,clubs,spain,Real Zaragoza,Getafe,A,3aaf22a01a31d948
+2008-04-13,clubs,spain,Real Murcia,Real Madrid,A,2eda2d1fff0ab166
+2008-04-13,clubs,spain,Real Betis,Levante Ud,H,e806e84eefcce3ca
+2008-04-13,clubs,spain,Osasuna,Espanyol,A,d510ea77dea6daf2
+2008-04-13,clubs,spain,Levante Ud,Real Betis,A,3e9acec3e96c5fc5
+2008-04-13,clubs,spain,Getafe,Real Zaragoza,H,c360238071a645bb
+2008-04-13,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+2008-04-13,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+2008-04-13,clubs,italy,Torino,Genoa,A,ed9b716a31c6b817
+2008-04-13,clubs,italy,Reggina Calcio,Sampdoria,H,48c3eac51ea31e73
+2008-04-13,clubs,italy,Lazio,AC Siena,H,a3a101a6432a7b04
+2008-04-13,clubs,italy,Cagliari,As Livorno,A,2f332565ffb7a651
+2008-04-13,clubs,italy,As Livorno,Cagliari,H,7538009d93ee0bad
+2008-04-13,clubs,italy,AC Siena,Lazio,A,d56df66c0b1cc750
+2008-04-13,clubs,germany,Stuttgart,Bayer Leverkusen,A,b51c28406af491db
+2008-04-13,clubs,germany,Borussia Dortmund,Bayern München,A,d5da04739b66c434
+2008-04-13,clubs,germany,Bayer Leverkusen,Stuttgart,H,570bcf3e433ddfaa
+2008-04-13,clubs,france,SM Caen,Girondins Bordeaux,A,e3ba7ed771d170c5
+2008-04-13,clubs,france,Girondins Bordeaux,SM Caen,H,a890d5fcea13fd8f
+2008-04-13,clubs,england,Blackburn Rovers,Liverpool,A,177b934add30b0cc
+2008-04-12,clubs,turkey,Genclerbirligi,Gaziantepspor,H,015743e659748b35
+2008-04-12,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+2008-04-12,clubs,turkey,Denizlispor,İstanbul Başakşehir,H,c3fcaa907edfdea1
+2008-04-12,clubs,spain,Recreativo Huelva,FC Barcelona,H,23335756b4034a7f
+2008-04-12,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+2008-04-12,clubs,italy,US Palermo,Calcio Catania,H,5cb8cfe5b39d2262
+2008-04-12,clubs,germany,MSV Duisburg,Hamburger SV,A,f27b2943fd2e8983
+2008-04-12,clubs,germany,Hansa Rostock,Karlsruher SC,A,edef767088fcf0a1
+2008-04-12,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+2008-04-12,clubs,germany,FC Schalke 04,Werder Bremen,A,b3cb1e35d67cd10e
+2008-04-12,clubs,germany,Energie Cottbus,Arminia Bielefeld,H,48ed0687ee7d3601
+2008-04-12,clubs,germany,Arminia Bielefeld,Energie Cottbus,A,0c8b655f25d1fccc
+2008-04-12,clubs,france,Toulouse,Monaco,A,b65339060b103baf
+2008-04-12,clubs,france,Strasbourg,Valenciennes FC,A,989ee598a807eef9
+2008-04-12,clubs,france,Olympique Lyon,Rennes,H,68b0af9d16efc74c
+2008-04-12,clubs,france,Lens,FC Lorient,A,b6cd71cad93bcccc
+2008-04-12,clubs,france,Le Mans FC,Auxerre,H,2dac03f1e7b1fb21
+2008-04-12,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+2008-04-12,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+2008-04-12,clubs,france,FC Lorient,Lens,H,66e77091ce76b967
+2008-04-12,clubs,france,Auxerre,Le Mans FC,A,d7af7b19f7f8def1
+2008-04-12,clubs,france,As Nancy,Lille,A,1637d0f871dc31d6
+2008-04-12,clubs,england,West Ham United,Bolton Wanderers,A,c77255001a044529
+2008-04-12,clubs,england,Tottenham Hotspur,Middlesbrough FC,H,25a0d26910338323
+2008-04-12,clubs,england,Sunderland AFC,Manchester City,H,1c0494cfc987fbe2
+2008-04-12,clubs,england,Reading FC,Fulham,H,74f8f8040e872c60
+2008-04-12,clubs,england,Portsmouth FC,Newcastle United,H,0e414e2940b2e00f
+2008-04-12,clubs,england,Derby County,Aston Villa,H,7d9bae45012f92c8
+2008-04-12,clubs,england,Bolton Wanderers,West Ham United,H,cb1c90722e604be3
+2008-04-12,clubs,england,Birmingham City,Everton,H,8844a67a774f7f08
+2008-04-11,clubs,turkey,Hacettepe,Beşiktaş,A,38f813ccbb8afee3
+2008-04-11,clubs,turkey,Beşiktaş,Hacettepe,H,300d2235840cd74a
+2008-04-10,clubs,UEFA EL,Zenit,Bayer Leverkusen,H,5d5d2bfa8962df8a
+2008-04-10,clubs,UEFA EL,Rangers,Sporting CP,A,33cfe3facc380ec0
+2008-04-10,clubs,UEFA EL,PSV,Acf Fiorentina,H,4b6c2d05910d1733
+2008-04-10,clubs,UEFA EL,Getafe,Bayern München,H,c360238071a645bb
+2008-04-10,clubs,UEFA EL,Bayer Leverkusen,Zenit,A,570bcf3e433ddfaa
+2008-04-09,clubs,france,Lens,Saint-Étienne,A,b6cd71cad93bcccc
+2008-04-08,clubs,england,West Ham United,Portsmouth FC,H,c77255001a044529
+2008-04-08,clubs,england,Portsmouth FC,West Ham United,A,0e414e2940b2e00f
+2008-04-06,clubs,turkey,Sivasspor,Beşiktaş,H,e07ffe741a58fbf2
+2008-04-06,clubs,turkey,Rizespor,Konyaspor,H,53b531a39a4c94bc
+2008-04-06,clubs,turkey,Osmanlispor FK,İstanbul Başakşehir,A,2b596f06b7272507
+2008-04-06,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+2008-04-06,clubs,turkey,Manisaspor,Bursaspor,A,b4f9f0e50fe7de98
+2008-04-06,clubs,turkey,Konyaspor,Rizespor,A,60810f5b599aa592
+2008-04-06,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+2008-04-06,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+2008-04-06,clubs,turkey,Bursaspor,Manisaspor,H,7b7562c06b8a1f4a
+2008-04-06,clubs,turkey,Beşiktaş,Sivasspor,A,300d2235840cd74a
+2008-04-06,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+2008-04-06,clubs,spain,Real Murcia,Valencia,H,2eda2d1fff0ab166
+2008-04-06,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+2008-04-06,clubs,spain,Racing Santander,Deportivo La Coruna,H,9f3dd6df9820a704
+2008-04-06,clubs,spain,Levante Ud,Real Valladolid,H,3e9acec3e96c5fc5
+2008-04-06,clubs,spain,Getafe,FC Barcelona,A,c360238071a645bb
+2008-04-06,clubs,spain,Espanyol,Athletic Club,A,a5f4b83ebe727ff6
+2008-04-06,clubs,spain,Deportivo La Coruna,Racing Santander,A,998b67da988e154f
+2008-04-06,clubs,italy,US Palermo,Juventus FC,H,5cb8cfe5b39d2262
+2008-04-06,clubs,italy,Torino,Empoli,H,ed9b716a31c6b817
+2008-04-06,clubs,italy,Reggina Calcio,Acf Fiorentina,A,48c3eac51ea31e73
+2008-04-06,clubs,italy,Lazio,Parma,A,a3a101a6432a7b04
+2008-04-06,clubs,italy,As Livorno,Sampdoria,A,7538009d93ee0bad
+2008-04-06,clubs,italy,AC Siena,Udinese,H,d56df66c0b1cc750
+2008-04-06,clubs,germany,Borussia Dortmund,Bayer Leverkusen,H,d5da04739b66c434
+2008-04-06,clubs,germany,Bayer Leverkusen,Borussia Dortmund,A,570bcf3e433ddfaa
+2008-04-06,clubs,france,Olympique Lyon,Olympique Marseille,A,68b0af9d16efc74c
+2008-04-06,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+2008-04-06,clubs,england,Derby County,Everton,A,7d9bae45012f92c8
+2008-04-05,clubs,turkey,Kayserispor,Fenerbahçe,A,bfd9e59bc01380b6
+2008-04-05,clubs,turkey,Kasımpaşa,Hacettepe,A,5e6fbfcf926baabb
+2008-04-05,clubs,turkey,Hacettepe,Kasımpaşa,H,38f813ccbb8afee3
+2008-04-05,clubs,spain,Recreativo Huelva,Osasuna,A,23335756b4034a7f
+2008-04-05,clubs,spain,Osasuna,Recreativo Huelva,H,d510ea77dea6daf2
+2008-04-05,clubs,italy,Cagliari,Milan,A,2f332565ffb7a651
+2008-04-05,clubs,germany,Stuttgart,Hamburger SV,H,b51c28406af491db
+2008-04-05,clubs,germany,Hansa Rostock,FC Schalke 04,A,edef767088fcf0a1
+2008-04-05,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+2008-04-05,clubs,germany,FC Schalke 04,Hansa Rostock,H,b3cb1e35d67cd10e
+2008-04-05,clubs,germany,Arminia Bielefeld,Karlsruher SC,H,0c8b655f25d1fccc
+2008-04-05,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,A,2d772881db7ee61e
+2008-04-05,clubs,france,Toulouse,FC Lorient,H,b65339060b103baf
+2008-04-05,clubs,france,Strasbourg,Monaco,H,989ee598a807eef9
+2008-04-05,clubs,france,SM Caen,Valenciennes FC,H,e3ba7ed771d170c5
+2008-04-05,clubs,france,Lens,FC Metz,H,b6cd71cad93bcccc
+2008-04-05,clubs,france,Le Mans FC,Saint-Étienne,A,2dac03f1e7b1fb21
+2008-04-05,clubs,france,Girondins Bordeaux,Rennes,A,a890d5fcea13fd8f
+2008-04-05,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+2008-04-05,clubs,france,FC Metz,Lens,A,31dceea6663d8e3c
+2008-04-05,clubs,france,FC Lorient,Toulouse,A,66e77091ce76b967
+2008-04-05,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+2008-04-05,clubs,england,Tottenham Hotspur,Blackburn Rovers,A,25a0d26910338323
+2008-04-05,clubs,england,Sunderland AFC,Fulham,A,1c0494cfc987fbe2
+2008-04-05,clubs,england,Reading FC,Newcastle United,A,74f8f8040e872c60
+2008-04-05,clubs,england,Bolton Wanderers,Aston Villa,A,cb1c90722e604be3
+2008-04-05,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+2008-04-05,clubs,england,Birmingham City,Wigan Athletic,A,8844a67a774f7f08
+2008-04-04,clubs,turkey,Denizlispor,Trabzonspor,A,c3fcaa907edfdea1
+2008-04-04,clubs,germany,MSV Duisburg,Energie Cottbus,H,f27b2943fd2e8983
+2008-04-04,clubs,germany,Energie Cottbus,MSV Duisburg,A,48ed0687ee7d3601
+2008-04-03,clubs,UEFA EL,Zenit,Bayer Leverkusen,A,5d5d2bfa8962df8a
+2008-04-03,clubs,UEFA EL,Rangers,Sporting CP,H,33cfe3facc380ec0
+2008-04-03,clubs,UEFA EL,PSV,Acf Fiorentina,A,4b6c2d05910d1733
+2008-04-03,clubs,UEFA EL,Getafe,Bayern München,A,c360238071a645bb
+2008-04-03,clubs,UEFA EL,Bayer Leverkusen,Zenit,H,570bcf3e433ddfaa
+2008-04-02,clubs,france,Strasbourg,PSG,A,989ee598a807eef9
+2008-03-30,clubs,turkey,Sivasspor,Kasımpaşa,A,e07ffe741a58fbf2
+2008-03-30,clubs,turkey,Rizespor,Manisaspor,A,53b531a39a4c94bc
+2008-03-30,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+2008-03-30,clubs,turkey,Manisaspor,Rizespor,H,b4f9f0e50fe7de98
+2008-03-30,clubs,turkey,Konyaspor,Hacettepe,H,60810f5b599aa592
+2008-03-30,clubs,turkey,Kayserispor,İstanbul Başakşehir,H,bfd9e59bc01380b6
+2008-03-30,clubs,turkey,Kasımpaşa,Sivasspor,H,5e6fbfcf926baabb
+2008-03-30,clubs,turkey,Hacettepe,Konyaspor,A,38f813ccbb8afee3
+2008-03-30,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+2008-03-30,clubs,turkey,Bursaspor,Mke Ankaraguecue,A,7b7562c06b8a1f4a
+2008-03-30,clubs,spain,Recreativo Huelva,Athletic Club,H,23335756b4034a7f
+2008-03-30,clubs,spain,Real Zaragoza,Real Valladolid,A,3aaf22a01a31d948
+2008-03-30,clubs,spain,Real Murcia,Deportivo La Coruna,A,2eda2d1fff0ab166
+2008-03-30,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+2008-03-30,clubs,spain,Osasuna,Getafe,A,d510ea77dea6daf2
+2008-03-30,clubs,spain,Levante Ud,Ud Almeria,A,3e9acec3e96c5fc5
+2008-03-30,clubs,spain,Getafe,Osasuna,H,c360238071a645bb
+2008-03-30,clubs,spain,Espanyol,Racing Santander,H,a5f4b83ebe727ff6
+2008-03-30,clubs,spain,Deportivo La Coruna,Real Murcia,H,998b67da988e154f
+2008-03-30,clubs,italy,US Palermo,Napoli,A,5cb8cfe5b39d2262
+2008-03-30,clubs,italy,Torino,Calcio Catania,A,ed9b716a31c6b817
+2008-03-30,clubs,italy,Reggina Calcio,Genoa,A,48c3eac51ea31e73
+2008-03-30,clubs,italy,Empoli,Sampdoria,H,a41dcbdf856bdb5a
+2008-03-30,clubs,italy,Calcio Catania,Torino,H,95363c9b2a374fbe
+2008-03-30,clubs,italy,As Livorno,AC Siena,H,7538009d93ee0bad
+2008-03-30,clubs,italy,AC Siena,As Livorno,A,d56df66c0b1cc750
+2008-03-30,clubs,germany,Stuttgart,Hannover 96,A,b51c28406af491db
+2008-03-30,clubs,germany,Energie Cottbus,Hertha BSC Berlin,H,48ed0687ee7d3601
+2008-03-30,clubs,france,Toulouse,FC Metz,A,b65339060b103baf
+2008-03-30,clubs,france,SM Caen,Le Mans FC,A,e3ba7ed771d170c5
+2008-03-30,clubs,france,Olympique Lyon,Valenciennes FC,A,68b0af9d16efc74c
+2008-03-30,clubs,france,Le Mans FC,SM Caen,H,2dac03f1e7b1fb21
+2008-03-30,clubs,france,FC Sochaux,Nice,H,96a24f08840ded0b
+2008-03-30,clubs,france,FC Metz,Toulouse,H,31dceea6663d8e3c
+2008-03-30,clubs,france,FC Lorient,Olympique Marseille,H,66e77091ce76b967
+2008-03-30,clubs,france,Auxerre,Lille,A,d7af7b19f7f8def1
+2008-03-30,clubs,england,Tottenham Hotspur,Newcastle United,H,25a0d26910338323
+2008-03-29,clubs,turkey,Osmanlispor FK,Trabzonspor,H,2b596f06b7272507
+2008-03-29,clubs,turkey,Genclerbirligi,Denizlispor,A,015743e659748b35
+2008-03-29,clubs,turkey,Denizlispor,Genclerbirligi,H,c3fcaa907edfdea1
+2008-03-29,clubs,turkey,Beşiktaş,Fenerbahçe,H,300d2235840cd74a
+2008-03-29,clubs,spain,Real Betis,FC Barcelona,H,e806e84eefcce3ca
+2008-03-29,clubs,italy,Lazio,Inter,H,a3a101a6432a7b04
+2008-03-29,clubs,italy,Cagliari,Roma,H,2f332565ffb7a651
+2008-03-29,clubs,germany,MSV Duisburg,Werder Bremen,A,f27b2943fd2e8983
+2008-03-29,clubs,germany,Hamburger SV,Arminia Bielefeld,H,0dad850772c36082
+2008-03-29,clubs,germany,FC Schalke 04,Karlsruher SC,A,b3cb1e35d67cd10e
+2008-03-29,clubs,germany,Borussia Dortmund,Bochum,A,d5da04739b66c434
+2008-03-29,clubs,germany,Bayer Leverkusen,Eintracht Frankfurt,H,570bcf3e433ddfaa
+2008-03-29,clubs,germany,Arminia Bielefeld,Hamburger SV,A,0c8b655f25d1fccc
+2008-03-29,clubs,germany,1 FC Nuernberg,Bayern München,H,2d772881db7ee61e
+2008-03-29,clubs,france,Girondins Bordeaux,As Nancy,H,a890d5fcea13fd8f
+2008-03-29,clubs,france,As Nancy,Girondins Bordeaux,A,1637d0f871dc31d6
+2008-03-29,clubs,england,West Ham United,Sunderland AFC,A,c77255001a044529
+2008-03-29,clubs,england,Sunderland AFC,West Ham United,H,1c0494cfc987fbe2
+2008-03-29,clubs,england,Reading FC,Blackburn Rovers,H,74f8f8040e872c60
+2008-03-29,clubs,england,Portsmouth FC,Wigan Athletic,H,0e414e2940b2e00f
+2008-03-29,clubs,england,Derby County,Fulham,H,7d9bae45012f92c8
+2008-03-29,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+2008-03-29,clubs,england,Blackburn Rovers,Reading FC,A,177b934add30b0cc
+2008-03-29,clubs,england,Birmingham City,Manchester City,H,8844a67a774f7f08
+2008-03-28,clubs,germany,Hansa Rostock,Wolfsburg,H,edef767088fcf0a1
+2008-03-23,clubs,turkey,Sivasspor,Konyaspor,H,e07ffe741a58fbf2
+2008-03-23,clubs,turkey,Rizespor,Mke Ankaraguecue,H,53b531a39a4c94bc
+2008-03-23,clubs,turkey,Osmanlispor FK,Genclerbirligi,A,2b596f06b7272507
+2008-03-23,clubs,turkey,Mke Ankaraguecue,Rizespor,A,507b1759dca82a20
+2008-03-23,clubs,turkey,Konyaspor,Sivasspor,A,60810f5b599aa592
+2008-03-23,clubs,turkey,Kayserispor,Trabzonspor,A,bfd9e59bc01380b6
+2008-03-23,clubs,turkey,Genclerbirligi,Osmanlispor FK,H,015743e659748b35
+2008-03-23,clubs,turkey,Denizlispor,Galatasaray,A,c3fcaa907edfdea1
+2008-03-23,clubs,spain,Recreativo Huelva,Racing Santander,A,23335756b4034a7f
+2008-03-23,clubs,spain,Real Zaragoza,Ud Almeria,H,3aaf22a01a31d948
+2008-03-23,clubs,spain,Real Murcia,Espanyol,H,2eda2d1fff0ab166
+2008-03-23,clubs,spain,Real Betis,Osasuna,A,e806e84eefcce3ca
+2008-03-23,clubs,spain,Racing Santander,Recreativo Huelva,H,9f3dd6df9820a704
+2008-03-23,clubs,spain,Osasuna,Real Betis,H,d510ea77dea6daf2
+2008-03-23,clubs,spain,Levante Ud,Villarreal,H,3e9acec3e96c5fc5
+2008-03-23,clubs,spain,Getafe,Athletic Club,A,c360238071a645bb
+2008-03-23,clubs,spain,Espanyol,Real Murcia,A,a5f4b83ebe727ff6
+2008-03-23,clubs,germany,FC Schalke 04,Hertha BSC Berlin,A,b3cb1e35d67cd10e
+2008-03-23,clubs,germany,Arminia Bielefeld,Werder Bremen,H,0c8b655f25d1fccc
+2008-03-23,clubs,france,Olympique Lyon,PSG,H,68b0af9d16efc74c
+2008-03-23,clubs,france,Lens,Rennes,A,b6cd71cad93bcccc
+2008-03-22,clubs,turkey,Manisaspor,Hacettepe,A,b4f9f0e50fe7de98
+2008-03-22,clubs,turkey,Hacettepe,Manisaspor,H,38f813ccbb8afee3
+2008-03-22,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+2008-03-22,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+2008-03-22,clubs,turkey,Beşiktaş,İstanbul Başakşehir,A,300d2235840cd74a
+2008-03-22,clubs,spain,Deportivo La Coruna,Mallorca,A,998b67da988e154f
+2008-03-22,clubs,italy,US Palermo,Genoa,H,5cb8cfe5b39d2262
+2008-03-22,clubs,italy,Torino,Milan,H,ed9b716a31c6b817
+2008-03-22,clubs,italy,Reggina Calcio,Napoli,H,48c3eac51ea31e73
+2008-03-22,clubs,italy,Lazio,Acf Fiorentina,A,a3a101a6432a7b04
+2008-03-22,clubs,italy,Empoli,Roma,A,a41dcbdf856bdb5a
+2008-03-22,clubs,italy,Calcio Catania,Atalanta,A,95363c9b2a374fbe
+2008-03-22,clubs,italy,Cagliari,Sampdoria,A,2f332565ffb7a651
+2008-03-22,clubs,italy,As Livorno,Udinese,A,7538009d93ee0bad
+2008-03-22,clubs,italy,AC Siena,Parma,H,d56df66c0b1cc750
+2008-03-22,clubs,germany,Stuttgart,Hansa Rostock,H,b51c28406af491db
+2008-03-22,clubs,germany,MSV Duisburg,Hannover 96,H,f27b2943fd2e8983
+2008-03-22,clubs,germany,Hansa Rostock,Stuttgart,A,edef767088fcf0a1
+2008-03-22,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+2008-03-22,clubs,germany,Borussia Dortmund,Karlsruher SC,H,d5da04739b66c434
+2008-03-22,clubs,germany,Bayer Leverkusen,Bayern München,A,570bcf3e433ddfaa
+2008-03-22,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+2008-03-22,clubs,france,Toulouse,Le Mans FC,H,b65339060b103baf
+2008-03-22,clubs,france,Strasbourg,Lille,H,989ee598a807eef9
+2008-03-22,clubs,france,SM Caen,Monaco,H,e3ba7ed771d170c5
+2008-03-22,clubs,france,Le Mans FC,Toulouse,A,2dac03f1e7b1fb21
+2008-03-22,clubs,france,Girondins Bordeaux,Valenciennes FC,A,a890d5fcea13fd8f
+2008-03-22,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+2008-03-22,clubs,france,FC Metz,As Nancy,A,31dceea6663d8e3c
+2008-03-22,clubs,france,FC Lorient,Nice,A,66e77091ce76b967
+2008-03-22,clubs,france,Auxerre,Saint-Étienne,H,d7af7b19f7f8def1
+2008-03-22,clubs,france,As Nancy,FC Metz,H,1637d0f871dc31d6
+2008-03-22,clubs,england,West Ham United,Everton,A,c77255001a044529
+2008-03-22,clubs,england,Tottenham Hotspur,Portsmouth FC,H,25a0d26910338323
+2008-03-22,clubs,england,Sunderland AFC,Aston Villa,A,1c0494cfc987fbe2
+2008-03-22,clubs,england,Reading FC,Birmingham City,H,74f8f8040e872c60
+2008-03-22,clubs,england,Portsmouth FC,Tottenham Hotspur,A,0e414e2940b2e00f
+2008-03-22,clubs,england,Derby County,Middlesbrough FC,A,7d9bae45012f92c8
+2008-03-22,clubs,england,Bolton Wanderers,Manchester City,H,cb1c90722e604be3
+2008-03-22,clubs,england,Blackburn Rovers,Wigan Athletic,H,177b934add30b0cc
+2008-03-22,clubs,england,Birmingham City,Reading FC,A,8844a67a774f7f08
+2008-03-21,clubs,turkey,Kasımpaşa,Fenerbahçe,A,5e6fbfcf926baabb
+2008-03-20,clubs,germany,Energie Cottbus,Eintracht Frankfurt,A,48ed0687ee7d3601
+2008-03-19,clubs,italy,US Palermo,Parma,A,5cb8cfe5b39d2262
+2008-03-19,clubs,italy,Torino,Udinese,H,ed9b716a31c6b817
+2008-03-19,clubs,italy,Reggina Calcio,As Livorno,A,48c3eac51ea31e73
+2008-03-19,clubs,italy,Lazio,Roma,H,a3a101a6432a7b04
+2008-03-19,clubs,italy,Empoli,Juventus FC,H,a41dcbdf856bdb5a
+2008-03-19,clubs,italy,Calcio Catania,AC Siena,H,95363c9b2a374fbe
+2008-03-19,clubs,italy,Cagliari,Atalanta,H,2f332565ffb7a651
+2008-03-19,clubs,italy,As Livorno,Reggina Calcio,H,7538009d93ee0bad
+2008-03-19,clubs,italy,AC Siena,Calcio Catania,A,d56df66c0b1cc750
+2008-03-19,clubs,england,Tottenham Hotspur,Chelsea,H,25a0d26910338323
+2008-03-19,clubs,england,Bolton Wanderers,Manchester United,A,cb1c90722e604be3
+2008-03-17,clubs,england,Birmingham City,Newcastle United,H,8844a67a774f7f08
+2008-03-16,clubs,turkey,Mke Ankaraguecue,Hacettepe,H,507b1759dca82a20
+2008-03-16,clubs,turkey,Konyaspor,Fenerbahçe,H,60810f5b599aa592
+2008-03-16,clubs,turkey,Kasımpaşa,İstanbul Başakşehir,H,5e6fbfcf926baabb
+2008-03-16,clubs,turkey,Hacettepe,Mke Ankaraguecue,A,38f813ccbb8afee3
+2008-03-16,clubs,turkey,Gaziantepspor,Denizlispor,A,8c2efdad726cc7f7
+2008-03-16,clubs,turkey,Denizlispor,Gaziantepspor,H,c3fcaa907edfdea1
+2008-03-16,clubs,turkey,Beşiktaş,Trabzonspor,H,300d2235840cd74a
+2008-03-16,clubs,spain,Real Zaragoza,Villarreal,A,3aaf22a01a31d948
+2008-03-16,clubs,spain,Racing Santander,Getafe,A,9f3dd6df9820a704
+2008-03-16,clubs,spain,Osasuna,Real Valladolid,A,d510ea77dea6daf2
+2008-03-16,clubs,spain,Levante Ud,Atlético Madrid,A,3e9acec3e96c5fc5
+2008-03-16,clubs,spain,Getafe,Racing Santander,H,c360238071a645bb
+2008-03-16,clubs,spain,Espanyol,Mallorca,H,a5f4b83ebe727ff6
+2008-03-16,clubs,italy,US Palermo,Inter,A,5cb8cfe5b39d2262
+2008-03-16,clubs,italy,Torino,Cagliari,A,ed9b716a31c6b817
+2008-03-16,clubs,italy,Reggina Calcio,AC Siena,H,48c3eac51ea31e73
+2008-03-16,clubs,italy,Empoli,Atalanta,A,a41dcbdf856bdb5a
+2008-03-16,clubs,italy,Calcio Catania,Sampdoria,A,95363c9b2a374fbe
+2008-03-16,clubs,italy,Cagliari,Torino,H,2f332565ffb7a651
+2008-03-16,clubs,italy,As Livorno,Parma,H,7538009d93ee0bad
+2008-03-16,clubs,italy,AC Siena,Reggina Calcio,A,d56df66c0b1cc750
+2008-03-16,clubs,germany,Bayer Leverkusen,1 FC Nuernberg,H,570bcf3e433ddfaa
+2008-03-16,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,A,2d772881db7ee61e
+2008-03-16,clubs,france,Strasbourg,Girondins Bordeaux,A,989ee598a807eef9
+2008-03-16,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+2008-03-16,clubs,france,Girondins Bordeaux,Strasbourg,H,a890d5fcea13fd8f
+2008-03-16,clubs,england,Tottenham Hotspur,Manchester City,A,25a0d26910338323
+2008-03-16,clubs,england,Bolton Wanderers,Wigan Athletic,A,cb1c90722e604be3
+2008-03-15,clubs,turkey,Rizespor,Bursaspor,A,53b531a39a4c94bc
+2008-03-15,clubs,turkey,Osmanlispor FK,Galatasaray,H,2b596f06b7272507
+2008-03-15,clubs,turkey,Kayserispor,Genclerbirligi,H,bfd9e59bc01380b6
+2008-03-15,clubs,turkey,Genclerbirligi,Kayserispor,A,015743e659748b35
+2008-03-15,clubs,turkey,Bursaspor,Rizespor,H,7b7562c06b8a1f4a
+2008-03-15,clubs,spain,Recreativo Huelva,Real Murcia,H,23335756b4034a7f
+2008-03-15,clubs,spain,Real Murcia,Recreativo Huelva,A,2eda2d1fff0ab166
+2008-03-15,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+2008-03-15,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+2008-03-15,clubs,italy,Lazio,Udinese,A,a3a101a6432a7b04
+2008-03-15,clubs,germany,Stuttgart,Bochum,A,b51c28406af491db
+2008-03-15,clubs,germany,Hansa Rostock,Hertha BSC Berlin,H,edef767088fcf0a1
+2008-03-15,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+2008-03-15,clubs,germany,Energie Cottbus,Bayern München,H,48ed0687ee7d3601
+2008-03-15,clubs,germany,Borussia Dortmund,Hamburger SV,A,d5da04739b66c434
+2008-03-15,clubs,germany,Arminia Bielefeld,Hannover 96,A,0c8b655f25d1fccc
+2008-03-15,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+2008-03-15,clubs,france,SM Caen,Lille,A,e3ba7ed771d170c5
+2008-03-15,clubs,france,Olympique Lyon,Monaco,A,68b0af9d16efc74c
+2008-03-15,clubs,france,Le Mans FC,Rennes,H,2dac03f1e7b1fb21
+2008-03-15,clubs,france,FC Sochaux,As Nancy,H,96a24f08840ded0b
+2008-03-15,clubs,france,FC Metz,Nice,H,31dceea6663d8e3c
+2008-03-15,clubs,france,FC Lorient,Auxerre,H,66e77091ce76b967
+2008-03-15,clubs,france,Auxerre,FC Lorient,A,d7af7b19f7f8def1
+2008-03-15,clubs,france,As Nancy,FC Sochaux,A,1637d0f871dc31d6
+2008-03-15,clubs,england,West Ham United,Blackburn Rovers,H,c77255001a044529
+2008-03-15,clubs,england,Sunderland AFC,Chelsea,H,1c0494cfc987fbe2
+2008-03-15,clubs,england,Reading FC,Liverpool,A,74f8f8040e872c60
+2008-03-15,clubs,england,Portsmouth FC,Aston Villa,H,0e414e2940b2e00f
+2008-03-15,clubs,england,Derby County,Manchester United,H,7d9bae45012f92c8
+2008-03-15,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+2008-03-14,clubs,turkey,Sivasspor,Manisaspor,A,e07ffe741a58fbf2
+2008-03-14,clubs,turkey,Manisaspor,Sivasspor,H,b4f9f0e50fe7de98
+2008-03-14,clubs,germany,MSV Duisburg,FC Schalke 04,A,f27b2943fd2e8983
+2008-03-14,clubs,germany,FC Schalke 04,MSV Duisburg,H,b3cb1e35d67cd10e
+2008-03-13,clubs,UEFA EL,Rangers,Werder Bremen,A,33cfe3facc380ec0
+2008-03-13,clubs,UEFA EL,Bolton Wanderers,Sporting CP,A,cb1c90722e604be3
+2008-03-12,clubs,england,Portsmouth FC,Birmingham City,H,0e414e2940b2e00f
+2008-03-12,clubs,england,Derby County,Chelsea,A,7d9bae45012f92c8
+2008-03-12,clubs,england,Birmingham City,Portsmouth FC,A,8844a67a774f7f08
+2008-03-12,clubs,UEFA EL,Zenit,Olympique Marseille,H,5d5d2bfa8962df8a
+2008-03-12,clubs,UEFA EL,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+2008-03-12,clubs,UEFA EL,Getafe,Benfica,H,c360238071a645bb
+2008-03-12,clubs,UEFA EL,Benfica,Getafe,A,5aa509b27c251b38
+2008-03-12,clubs,UEFA EL,Bayer Leverkusen,Hamburger SV,A,570bcf3e433ddfaa
+2008-03-12,clubs,UEFA EL,Anderlecht,Bayern München,A,8e6ad73138ba2487
+2008-03-11,clubs,germany,Stuttgart,Energie Cottbus,A,b51c28406af491db
+2008-03-11,clubs,germany,Energie Cottbus,Stuttgart,H,48ed0687ee7d3601
+2008-03-11,clubs,france,Lens,Lille,H,b6cd71cad93bcccc
+2008-03-09,clubs,turkey,Sivasspor,Mke Ankaraguecue,H,e07ffe741a58fbf2
+2008-03-09,clubs,turkey,Rizespor,Gaziantepspor,A,53b531a39a4c94bc
+2008-03-09,clubs,turkey,Mke Ankaraguecue,Sivasspor,A,507b1759dca82a20
+2008-03-09,clubs,turkey,Manisaspor,Fenerbahçe,A,b4f9f0e50fe7de98
+2008-03-09,clubs,turkey,Kasımpaşa,Trabzonspor,A,5e6fbfcf926baabb
+2008-03-09,clubs,turkey,Hacettepe,Bursaspor,H,38f813ccbb8afee3
+2008-03-09,clubs,turkey,Gaziantepspor,Rizespor,H,8c2efdad726cc7f7
+2008-03-09,clubs,turkey,Bursaspor,Hacettepe,A,7b7562c06b8a1f4a
+2008-03-09,clubs,spain,Recreativo Huelva,Mallorca,A,23335756b4034a7f
+2008-03-09,clubs,spain,Real Murcia,Getafe,H,2eda2d1fff0ab166
+2008-03-09,clubs,spain,Real Betis,Racing Santander,A,e806e84eefcce3ca
+2008-03-09,clubs,spain,Racing Santander,Real Betis,H,9f3dd6df9820a704
+2008-03-09,clubs,spain,Osasuna,Ud Almeria,H,d510ea77dea6daf2
+2008-03-09,clubs,spain,Levante Ud,Sevilla,A,3e9acec3e96c5fc5
+2008-03-09,clubs,spain,Getafe,Real Murcia,A,c360238071a645bb
+2008-03-09,clubs,spain,Deportivo La Coruna,Valencia,A,998b67da988e154f
+2008-03-09,clubs,italy,Torino,Atalanta,H,ed9b716a31c6b817
+2008-03-09,clubs,italy,Parma,Sampdoria,H,2b8e14b5da096260
+2008-03-09,clubs,italy,Lazio,As Livorno,H,a3a101a6432a7b04
+2008-03-09,clubs,italy,Empoli,Milan,H,a41dcbdf856bdb5a
+2008-03-09,clubs,italy,Calcio Catania,Cagliari,H,95363c9b2a374fbe
+2008-03-09,clubs,italy,Cagliari,Calcio Catania,A,2f332565ffb7a651
+2008-03-09,clubs,italy,As Livorno,Lazio,A,7538009d93ee0bad
+2008-03-09,clubs,italy,AC Siena,Acf Fiorentina,H,d56df66c0b1cc750
+2008-03-09,clubs,germany,Hamburger SV,1 FC Nuernberg,A,0dad850772c36082
+2008-03-09,clubs,germany,Bayer Leverkusen,Hannover 96,H,570bcf3e433ddfaa
+2008-03-09,clubs,germany,1 FC Nuernberg,Hamburger SV,H,2d772881db7ee61e
+2008-03-09,clubs,france,Olympique Lyon,Girondins Bordeaux,H,68b0af9d16efc74c
+2008-03-09,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+2008-03-09,clubs,england,West Ham United,Tottenham Hotspur,A,c77255001a044529
+2008-03-09,clubs,england,Tottenham Hotspur,West Ham United,H,25a0d26910338323
+2008-03-09,clubs,england,Sunderland AFC,Everton,H,1c0494cfc987fbe2
+2008-03-08,clubs,turkey,Osmanlispor FK,Denizlispor,A,2b596f06b7272507
+2008-03-08,clubs,turkey,Konyaspor,İstanbul Başakşehir,A,60810f5b599aa592
+2008-03-08,clubs,turkey,Kayserispor,Galatasaray,A,bfd9e59bc01380b6
+2008-03-08,clubs,turkey,Denizlispor,Osmanlispor FK,H,c3fcaa907edfdea1
+2008-03-08,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+2008-03-08,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+2008-03-08,clubs,italy,US Palermo,Udinese,H,5cb8cfe5b39d2262
+2008-03-08,clubs,italy,Reggina Calcio,Inter,A,48c3eac51ea31e73
+2008-03-08,clubs,germany,Stuttgart,Werder Bremen,H,b51c28406af491db
+2008-03-08,clubs,germany,MSV Duisburg,Hansa Rostock,H,f27b2943fd2e8983
+2008-03-08,clubs,germany,Hansa Rostock,MSV Duisburg,A,edef767088fcf0a1
+2008-03-08,clubs,germany,FC Schalke 04,Arminia Bielefeld,A,b3cb1e35d67cd10e
+2008-03-08,clubs,germany,Energie Cottbus,Wolfsburg,A,48ed0687ee7d3601
+2008-03-08,clubs,germany,Arminia Bielefeld,FC Schalke 04,H,0c8b655f25d1fccc
+2008-03-08,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+2008-03-08,clubs,france,Strasbourg,FC Metz,H,989ee598a807eef9
+2008-03-08,clubs,france,SM Caen,FC Lorient,H,e3ba7ed771d170c5
+2008-03-08,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+2008-03-08,clubs,france,Le Mans FC,Nice,A,2dac03f1e7b1fb21
+2008-03-08,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+2008-03-08,clubs,france,FC Metz,Strasbourg,A,31dceea6663d8e3c
+2008-03-08,clubs,france,FC Lorient,SM Caen,A,66e77091ce76b967
+2008-03-08,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+2008-03-08,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+2008-03-08,clubs,england,Reading FC,Manchester City,H,74f8f8040e872c60
+2008-03-08,clubs,england,Blackburn Rovers,Fulham,H,177b934add30b0cc
+2008-03-07,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+2008-03-07,clubs,turkey,Beşiktaş,Genclerbirligi,A,300d2235840cd74a
+2008-03-07,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,H,d5da04739b66c434
+2008-03-06,clubs,UEFA EL,Zenit,Olympique Marseille,A,5d5d2bfa8962df8a
+2008-03-06,clubs,UEFA EL,Tottenham Hotspur,PSV,H,25a0d26910338323
+2008-03-06,clubs,UEFA EL,Rangers,Werder Bremen,H,33cfe3facc380ec0
+2008-03-06,clubs,UEFA EL,PSV,Tottenham Hotspur,A,4b6c2d05910d1733
+2008-03-06,clubs,UEFA EL,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+2008-03-06,clubs,UEFA EL,Getafe,Benfica,A,c360238071a645bb
+2008-03-06,clubs,UEFA EL,Bolton Wanderers,Sporting CP,H,cb1c90722e604be3
+2008-03-06,clubs,UEFA EL,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+2008-03-06,clubs,UEFA EL,Anderlecht,Bayern München,H,8e6ad73138ba2487
+2008-03-05,clubs,england,West Ham United,Liverpool,A,c77255001a044529
+2008-03-02,clubs,turkey,Sivasspor,Bursaspor,A,e07ffe741a58fbf2
+2008-03-02,clubs,turkey,Rizespor,Hacettepe,H,53b531a39a4c94bc
+2008-03-02,clubs,turkey,Osmanlispor FK,Gaziantepspor,H,2b596f06b7272507
+2008-03-02,clubs,turkey,Kayserispor,Denizlispor,H,bfd9e59bc01380b6
+2008-03-02,clubs,turkey,Hacettepe,Rizespor,A,38f813ccbb8afee3
+2008-03-02,clubs,turkey,Gaziantepspor,Osmanlispor FK,A,8c2efdad726cc7f7
+2008-03-02,clubs,turkey,Denizlispor,Kayserispor,A,c3fcaa907edfdea1
+2008-03-02,clubs,turkey,Bursaspor,Sivasspor,H,7b7562c06b8a1f4a
+2008-03-02,clubs,turkey,Beşiktaş,Galatasaray,H,300d2235840cd74a
+2008-03-02,clubs,spain,Real Zaragoza,Levante Ud,A,3aaf22a01a31d948
+2008-03-02,clubs,spain,Real Murcia,Real Betis,A,2eda2d1fff0ab166
+2008-03-02,clubs,spain,Real Betis,Real Murcia,H,e806e84eefcce3ca
+2008-03-02,clubs,spain,Racing Santander,Real Valladolid,A,9f3dd6df9820a704
+2008-03-02,clubs,spain,Osasuna,Villarreal,A,d510ea77dea6daf2
+2008-03-02,clubs,spain,Levante Ud,Real Zaragoza,H,3e9acec3e96c5fc5
+2008-03-02,clubs,spain,Getafe,Mallorca,H,c360238071a645bb
+2008-03-02,clubs,italy,US Palermo,Reggina Calcio,A,5cb8cfe5b39d2262
+2008-03-02,clubs,italy,Torino,Sampdoria,A,ed9b716a31c6b817
+2008-03-02,clubs,italy,Reggina Calcio,US Palermo,H,48c3eac51ea31e73
+2008-03-02,clubs,italy,Empoli,AC Siena,H,a41dcbdf856bdb5a
+2008-03-02,clubs,italy,Calcio Catania,As Livorno,A,95363c9b2a374fbe
+2008-03-02,clubs,italy,Cagliari,Genoa,H,2f332565ffb7a651
+2008-03-02,clubs,italy,As Livorno,Calcio Catania,H,7538009d93ee0bad
+2008-03-02,clubs,italy,AC Siena,Empoli,A,d56df66c0b1cc750
+2008-03-02,clubs,germany,Hamburger SV,Eintracht Frankfurt,H,0dad850772c36082
+2008-03-02,clubs,germany,Bayer Leverkusen,Bochum,A,570bcf3e433ddfaa
+2008-03-02,clubs,france,Girondins Bordeaux,PSG,H,a890d5fcea13fd8f
+2008-03-02,clubs,england,Portsmouth FC,Everton,A,0e414e2940b2e00f
+2008-03-02,clubs,england,Bolton Wanderers,Liverpool,H,cb1c90722e604be3
+2008-03-01,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+2008-03-01,clubs,turkey,Manisaspor,İstanbul Başakşehir,H,b4f9f0e50fe7de98
+2008-03-01,clubs,turkey,Kasımpaşa,Genclerbirligi,H,5e6fbfcf926baabb
+2008-03-01,clubs,turkey,Genclerbirligi,Kasımpaşa,A,015743e659748b35
+2008-03-01,clubs,spain,Recreativo Huelva,Real Madrid,H,23335756b4034a7f
+2008-03-01,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+2008-03-01,clubs,spain,Deportivo La Coruna,Sevilla,H,998b67da988e154f
+2008-03-01,clubs,italy,Parma,Roma,A,2b8e14b5da096260
+2008-03-01,clubs,italy,Lazio,Milan,A,a3a101a6432a7b04
+2008-03-01,clubs,germany,Hansa Rostock,Arminia Bielefeld,H,edef767088fcf0a1
+2008-03-01,clubs,germany,FC Schalke 04,Bayern München,H,b3cb1e35d67cd10e
+2008-03-01,clubs,germany,Borussia Dortmund,Werder Bremen,A,d5da04739b66c434
+2008-03-01,clubs,germany,Arminia Bielefeld,Hansa Rostock,A,0c8b655f25d1fccc
+2008-03-01,clubs,germany,1 FC Nuernberg,Hannover 96,A,2d772881db7ee61e
+2008-03-01,clubs,france,Toulouse,Lens,A,b65339060b103baf
+2008-03-01,clubs,france,Strasbourg,Le Mans FC,A,989ee598a807eef9
+2008-03-01,clubs,france,SM Caen,FC Metz,A,e3ba7ed771d170c5
+2008-03-01,clubs,france,Olympique Lyon,Lille,A,68b0af9d16efc74c
+2008-03-01,clubs,france,Lens,Toulouse,H,b6cd71cad93bcccc
+2008-03-01,clubs,france,Le Mans FC,Strasbourg,H,2dac03f1e7b1fb21
+2008-03-01,clubs,france,FC Sochaux,Rennes,H,96a24f08840ded0b
+2008-03-01,clubs,france,FC Metz,SM Caen,H,31dceea6663d8e3c
+2008-03-01,clubs,france,FC Lorient,As Nancy,H,66e77091ce76b967
+2008-03-01,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+2008-03-01,clubs,france,As Nancy,FC Lorient,A,1637d0f871dc31d6
+2008-03-01,clubs,england,West Ham United,Chelsea,H,c77255001a044529
+2008-03-01,clubs,england,Tottenham Hotspur,Birmingham City,A,25a0d26910338323
+2008-03-01,clubs,england,Sunderland AFC,Derby County,A,1c0494cfc987fbe2
+2008-03-01,clubs,england,Reading FC,Middlesbrough FC,A,74f8f8040e872c60
+2008-03-01,clubs,england,Derby County,Sunderland AFC,H,7d9bae45012f92c8
+2008-03-01,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+2008-03-01,clubs,england,Birmingham City,Tottenham Hotspur,H,8844a67a774f7f08
+2008-02-29,clubs,turkey,Konyaspor,Trabzonspor,H,60810f5b599aa592
+2008-02-29,clubs,germany,MSV Duisburg,Hertha BSC Berlin,A,f27b2943fd2e8983
+2008-02-27,clubs,italy,US Palermo,Empoli,H,5cb8cfe5b39d2262
+2008-02-27,clubs,italy,Reggina Calcio,Lazio,A,48c3eac51ea31e73
+2008-02-27,clubs,italy,Parma,Udinese,H,2b8e14b5da096260
+2008-02-27,clubs,italy,Lazio,Reggina Calcio,H,a3a101a6432a7b04
+2008-02-27,clubs,italy,Empoli,US Palermo,A,a41dcbdf856bdb5a
+2008-02-27,clubs,italy,Calcio Catania,Milan,H,95363c9b2a374fbe
+2008-02-27,clubs,italy,Cagliari,AC Siena,A,2f332565ffb7a651
+2008-02-27,clubs,italy,As Livorno,Acf Fiorentina,A,7538009d93ee0bad
+2008-02-27,clubs,italy,AC Siena,Cagliari,H,d56df66c0b1cc750
+2008-02-26,clubs,italy,Torino,Juventus FC,A,ed9b716a31c6b817
+2008-02-24,clubs,turkey,Sivasspor,Rizespor,H,e07ffe741a58fbf2
+2008-02-24,clubs,turkey,Rizespor,Sivasspor,A,53b531a39a4c94bc
+2008-02-24,clubs,turkey,Osmanlispor FK,Kayserispor,H,2b596f06b7272507
+2008-02-24,clubs,turkey,Mke Ankaraguecue,İstanbul Başakşehir,A,507b1759dca82a20
+2008-02-24,clubs,turkey,Manisaspor,Trabzonspor,A,b4f9f0e50fe7de98
+2008-02-24,clubs,turkey,Kayserispor,Osmanlispor FK,A,bfd9e59bc01380b6
+2008-02-24,clubs,turkey,Kasımpaşa,Galatasaray,A,5e6fbfcf926baabb
+2008-02-24,clubs,spain,Real Murcia,Real Valladolid,H,2eda2d1fff0ab166
+2008-02-24,clubs,spain,Real Betis,Mallorca,A,e806e84eefcce3ca
+2008-02-24,clubs,spain,Racing Santander,Ud Almeria,H,9f3dd6df9820a704
+2008-02-24,clubs,spain,Osasuna,Atlético Madrid,H,d510ea77dea6daf2
+2008-02-24,clubs,spain,Levante Ud,FC Barcelona,A,3e9acec3e96c5fc5
+2008-02-24,clubs,spain,Getafe,Real Madrid,A,c360238071a645bb
+2008-02-24,clubs,spain,Espanyol,Deportivo La Coruna,A,a5f4b83ebe727ff6
+2008-02-24,clubs,spain,Deportivo La Coruna,Espanyol,H,998b67da988e154f
+2008-02-24,clubs,italy,US Palermo,Milan,A,5cb8cfe5b39d2262
+2008-02-24,clubs,italy,Lazio,Cagliari,A,a3a101a6432a7b04
+2008-02-24,clubs,italy,Empoli,Calcio Catania,H,a41dcbdf856bdb5a
+2008-02-24,clubs,italy,Calcio Catania,Empoli,A,95363c9b2a374fbe
+2008-02-24,clubs,italy,Cagliari,Lazio,H,2f332565ffb7a651
+2008-02-24,clubs,italy,As Livorno,Napoli,H,7538009d93ee0bad
+2008-02-24,clubs,italy,AC Siena,Atalanta,A,d56df66c0b1cc750
+2008-02-24,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+2008-02-24,clubs,germany,Energie Cottbus,1 FC Nuernberg,A,48ed0687ee7d3601
+2008-02-24,clubs,germany,1 FC Nuernberg,Energie Cottbus,H,2d772881db7ee61e
+2008-02-24,clubs,france,Toulouse,Olympique Marseille,H,b65339060b103baf
+2008-02-24,clubs,france,Girondins Bordeaux,Lille,H,a890d5fcea13fd8f
+2008-02-24,clubs,england,Reading FC,Aston Villa,H,74f8f8040e872c60
+2008-02-24,clubs,england,Bolton Wanderers,Blackburn Rovers,A,cb1c90722e604be3
+2008-02-24,clubs,england,Blackburn Rovers,Bolton Wanderers,H,177b934add30b0cc
+2008-02-23,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+2008-02-23,clubs,turkey,Hacettepe,Gaziantepspor,A,38f813ccbb8afee3
+2008-02-23,clubs,turkey,Genclerbirligi,Konyaspor,H,015743e659748b35
+2008-02-23,clubs,turkey,Gaziantepspor,Hacettepe,H,8c2efdad726cc7f7
+2008-02-23,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+2008-02-23,clubs,spain,Recreativo Huelva,Valencia,A,23335756b4034a7f
+2008-02-23,clubs,spain,Real Zaragoza,Sevilla,A,3aaf22a01a31d948
+2008-02-23,clubs,italy,Torino,Parma,H,ed9b716a31c6b817
+2008-02-23,clubs,italy,Reggina Calcio,Juventus FC,H,48c3eac51ea31e73
+2008-02-23,clubs,italy,Parma,Torino,A,2b8e14b5da096260
+2008-02-23,clubs,germany,Stuttgart,Karlsruher SC,H,b51c28406af491db
+2008-02-23,clubs,germany,MSV Duisburg,Arminia Bielefeld,A,f27b2943fd2e8983
+2008-02-23,clubs,germany,Hansa Rostock,Borussia Dortmund,A,edef767088fcf0a1
+2008-02-23,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+2008-02-23,clubs,germany,Borussia Dortmund,Hansa Rostock,H,d5da04739b66c434
+2008-02-23,clubs,germany,Bayer Leverkusen,FC Schalke 04,H,570bcf3e433ddfaa
+2008-02-23,clubs,germany,Arminia Bielefeld,MSV Duisburg,H,0c8b655f25d1fccc
+2008-02-23,clubs,france,Strasbourg,FC Sochaux,H,989ee598a807eef9
+2008-02-23,clubs,france,SM Caen,Saint-Étienne,H,e3ba7ed771d170c5
+2008-02-23,clubs,france,Olympique Lyon,FC Metz,H,68b0af9d16efc74c
+2008-02-23,clubs,france,Lens,As Nancy,A,b6cd71cad93bcccc
+2008-02-23,clubs,france,Le Mans FC,Valenciennes FC,A,2dac03f1e7b1fb21
+2008-02-23,clubs,france,FC Sochaux,Strasbourg,A,96a24f08840ded0b
+2008-02-23,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+2008-02-23,clubs,france,FC Lorient,Rennes,A,66e77091ce76b967
+2008-02-23,clubs,france,Auxerre,Nice,A,d7af7b19f7f8def1
+2008-02-23,clubs,france,As Nancy,Lens,H,1637d0f871dc31d6
+2008-02-23,clubs,england,West Ham United,Fulham,A,c77255001a044529
+2008-02-23,clubs,england,Sunderland AFC,Portsmouth FC,A,1c0494cfc987fbe2
+2008-02-23,clubs,england,Portsmouth FC,Sunderland AFC,H,0e414e2940b2e00f
+2008-02-23,clubs,england,Derby County,Wigan Athletic,A,7d9bae45012f92c8
+2008-02-23,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08
+2008-02-22,clubs,turkey,Denizlispor,Beşiktaş,H,c3fcaa907edfdea1
+2008-02-22,clubs,turkey,Beşiktaş,Denizlispor,A,300d2235840cd74a
+2008-02-21,clubs,UEFA EL,Zürich,Hamburger SV,A,46473448f259731e
+2008-02-21,clubs,UEFA EL,Zenit,Villarreal,A,5d5d2bfa8962df8a
+2008-02-21,clubs,UEFA EL,Tottenham Hotspur,Slavia Praha,H,25a0d26910338323
+2008-02-21,clubs,UEFA EL,Sporting Braga,Werder Bremen,H,22f7a813ad20fc8a
+2008-02-21,clubs,UEFA EL,Spartak Moskva,Olympique Marseille,H,302b836939dee09c
+2008-02-21,clubs,UEFA EL,Rangers,Panathinaikos,A,33cfe3facc380ec0
+2008-02-21,clubs,UEFA EL,PSV,Helsingborgs If,A,4b6c2d05910d1733
+2008-02-21,clubs,UEFA EL,Hamburger SV,Zürich,H,0dad850772c36082
+2008-02-21,clubs,UEFA EL,Girondins Bordeaux,Anderlecht,H,a890d5fcea13fd8f
+2008-02-21,clubs,UEFA EL,Getafe,AEK Athens,H,c360238071a645bb
+2008-02-21,clubs,UEFA EL,Brann,Everton,A,d6b2ee10f151060a
+2008-02-21,clubs,UEFA EL,Bolton Wanderers,Atlético Madrid,A,cb1c90722e604be3
+2008-02-21,clubs,UEFA EL,Bayer Leverkusen,Galatasaray,H,570bcf3e433ddfaa
+2008-02-21,clubs,UEFA EL,Basel,Sporting CP,H,714997fe6a44e9ef
+2008-02-21,clubs,UEFA EL,Anderlecht,Girondins Bordeaux,A,8e6ad73138ba2487
+2008-02-21,clubs,UEFA EL,Aberdeen,Bayern München,A,39532e9287d35525
+2008-02-21,clubs,UEFA EL,AEK Athens,Getafe,A,d3b80b14d90643e3
+2008-02-21,clubs,UEFA EL,1 FC Nuernberg,Benfica,H,2d772881db7ee61e
+2008-02-18,clubs,turkey,Konyaspor,Galatasaray,H,60810f5b599aa592
+2008-02-17,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+2008-02-17,clubs,turkey,Manisaspor,Genclerbirligi,H,b4f9f0e50fe7de98
+2008-02-17,clubs,turkey,Kayserispor,Gaziantepspor,H,bfd9e59bc01380b6
+2008-02-17,clubs,turkey,Kasımpaşa,Denizlispor,H,5e6fbfcf926baabb
+2008-02-17,clubs,turkey,Genclerbirligi,Manisaspor,A,015743e659748b35
+2008-02-17,clubs,turkey,Gaziantepspor,Kayserispor,A,8c2efdad726cc7f7
+2008-02-17,clubs,turkey,Denizlispor,Kasımpaşa,A,c3fcaa907edfdea1
+2008-02-17,clubs,spain,Recreativo Huelva,Deportivo La Coruna,H,23335756b4034a7f
+2008-02-17,clubs,spain,Real Murcia,Ud Almeria,A,2eda2d1fff0ab166
+2008-02-17,clubs,spain,Racing Santander,Villarreal,A,9f3dd6df9820a704
+2008-02-17,clubs,spain,Osasuna,Levante Ud,A,d510ea77dea6daf2
+2008-02-17,clubs,spain,Levante Ud,Osasuna,H,3e9acec3e96c5fc5
+2008-02-17,clubs,spain,Getafe,Valencia,H,c360238071a645bb
+2008-02-17,clubs,spain,Deportivo La Coruna,Recreativo Huelva,A,998b67da988e154f
+2008-02-17,clubs,italy,US Palermo,Cagliari,H,5cb8cfe5b39d2262
+2008-02-17,clubs,italy,Torino,AC Siena,A,ed9b716a31c6b817
+2008-02-17,clubs,italy,Reggina Calcio,Udinese,H,48c3eac51ea31e73
+2008-02-17,clubs,italy,Lazio,Atalanta,H,a3a101a6432a7b04
+2008-02-17,clubs,italy,Empoli,Napoli,A,a41dcbdf856bdb5a
+2008-02-17,clubs,italy,Calcio Catania,Acf Fiorentina,A,95363c9b2a374fbe
+2008-02-17,clubs,italy,Cagliari,US Palermo,A,2f332565ffb7a651
+2008-02-17,clubs,italy,AC Siena,Torino,H,d56df66c0b1cc750
+2008-02-17,clubs,germany,Hamburger SV,Bochum,H,0dad850772c36082
+2008-02-17,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+2008-02-16,clubs,turkey,Sivasspor,Hacettepe,A,e07ffe741a58fbf2
+2008-02-16,clubs,turkey,Osmanlispor FK,Beşiktaş,A,2b596f06b7272507
+2008-02-16,clubs,turkey,Hacettepe,Sivasspor,H,38f813ccbb8afee3
+2008-02-16,clubs,turkey,Bursaspor,İstanbul Başakşehir,H,7b7562c06b8a1f4a
+2008-02-16,clubs,turkey,Beşiktaş,Osmanlispor FK,H,300d2235840cd74a
+2008-02-16,clubs,spain,Real Zaragoza,FC Barcelona,H,3aaf22a01a31d948
+2008-02-16,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca
+2008-02-16,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+2008-02-16,clubs,italy,Parma,Milan,H,2b8e14b5da096260
+2008-02-16,clubs,italy,As Livorno,Inter,A,7538009d93ee0bad
+2008-02-16,clubs,germany,Stuttgart,MSV Duisburg,A,b51c28406af491db
+2008-02-16,clubs,germany,MSV Duisburg,Stuttgart,H,f27b2943fd2e8983
+2008-02-16,clubs,germany,Hansa Rostock,Eintracht Frankfurt,H,edef767088fcf0a1
+2008-02-16,clubs,germany,Energie Cottbus,Borussia Dortmund,H,48ed0687ee7d3601
+2008-02-16,clubs,germany,Borussia Dortmund,Energie Cottbus,A,d5da04739b66c434
+2008-02-16,clubs,germany,Bayer Leverkusen,Karlsruher SC,A,570bcf3e433ddfaa
+2008-02-16,clubs,germany,Arminia Bielefeld,Hertha BSC Berlin,A,0c8b655f25d1fccc
+2008-02-16,clubs,germany,1 FC Nuernberg,Werder Bremen,A,2d772881db7ee61e
+2008-02-16,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+2008-02-16,clubs,france,Strasbourg,FC Lorient,A,989ee598a807eef9
+2008-02-16,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+2008-02-16,clubs,france,Olympique Lyon,Le Mans FC,A,68b0af9d16efc74c
+2008-02-16,clubs,france,Lens,Nice,H,b6cd71cad93bcccc
+2008-02-16,clubs,france,Le Mans FC,Olympique Lyon,H,2dac03f1e7b1fb21
+2008-02-16,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+2008-02-16,clubs,france,FC Metz,Valenciennes FC,H,31dceea6663d8e3c
+2008-02-16,clubs,france,FC Lorient,Strasbourg,H,66e77091ce76b967
+2008-02-16,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+2008-02-16,clubs,france,As Nancy,Saint-Étienne,A,1637d0f871dc31d6
+2008-02-15,clubs,turkey,Rizespor,Fenerbahçe,H,53b531a39a4c94bc
+2008-02-15,clubs,germany,FC Schalke 04,Wolfsburg,H,b3cb1e35d67cd10e
+2008-02-14,clubs,UEFA EL,Zürich,Hamburger SV,H,46473448f259731e
+2008-02-14,clubs,UEFA EL,Tottenham Hotspur,Slavia Praha,A,25a0d26910338323
+2008-02-14,clubs,UEFA EL,Hamburger SV,Zürich,A,0dad850772c36082
+2008-02-14,clubs,UEFA EL,Bolton Wanderers,Atlético Madrid,H,cb1c90722e604be3
+2008-02-14,clubs,UEFA EL,Aberdeen,Bayern München,H,39532e9287d35525
+2008-02-14,clubs,UEFA EL,1 FC Nuernberg,Benfica,A,2d772881db7ee61e
+2008-02-13,clubs,italy,As Livorno,Milan,A,7538009d93ee0bad
+2008-02-13,clubs,UEFA EL,Zenit,Villarreal,H,5d5d2bfa8962df8a
+2008-02-13,clubs,UEFA EL,Sporting Braga,Werder Bremen,A,22f7a813ad20fc8a
+2008-02-13,clubs,UEFA EL,Spartak Moskva,Olympique Marseille,A,302b836939dee09c
+2008-02-13,clubs,UEFA EL,Rangers,Panathinaikos,H,33cfe3facc380ec0
+2008-02-13,clubs,UEFA EL,PSV,Helsingborgs If,H,4b6c2d05910d1733
+2008-02-13,clubs,UEFA EL,Girondins Bordeaux,Anderlecht,A,a890d5fcea13fd8f
+2008-02-13,clubs,UEFA EL,Getafe,AEK Athens,A,c360238071a645bb
+2008-02-13,clubs,UEFA EL,Brann,Everton,H,d6b2ee10f151060a
+2008-02-13,clubs,UEFA EL,Bayer Leverkusen,Galatasaray,A,570bcf3e433ddfaa
+2008-02-13,clubs,UEFA EL,Basel,Sporting CP,A,714997fe6a44e9ef
+2008-02-13,clubs,UEFA EL,Anderlecht,Girondins Bordeaux,H,8e6ad73138ba2487
+2008-02-13,clubs,UEFA EL,AEK Athens,Getafe,H,d3b80b14d90643e3
+2008-02-11,clubs,england,Blackburn Rovers,Arsenal FC,A,177b934add30b0cc
+2008-02-10,clubs,turkey,Sivasspor,Gaziantepspor,A,e07ffe741a58fbf2
+2008-02-10,clubs,turkey,Osmanlispor FK,Kasımpaşa,H,2b596f06b7272507
+2008-02-10,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+2008-02-10,clubs,turkey,Konyaspor,Denizlispor,A,60810f5b599aa592
+2008-02-10,clubs,turkey,Kasımpaşa,Osmanlispor FK,A,5e6fbfcf926baabb
+2008-02-10,clubs,turkey,Hacettepe,Fenerbahçe,A,38f813ccbb8afee3
+2008-02-10,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,H,015743e659748b35
+2008-02-10,clubs,turkey,Gaziantepspor,Sivasspor,H,8c2efdad726cc7f7
+2008-02-10,clubs,turkey,Denizlispor,Konyaspor,H,c3fcaa907edfdea1
+2008-02-10,clubs,turkey,Bursaspor,Trabzonspor,A,7b7562c06b8a1f4a
+2008-02-10,clubs,spain,Recreativo Huelva,Espanyol,A,23335756b4034a7f
+2008-02-10,clubs,spain,Real Zaragoza,Osasuna,A,3aaf22a01a31d948
+2008-02-10,clubs,spain,Real Betis,Valencia,A,e806e84eefcce3ca
+2008-02-10,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+2008-02-10,clubs,spain,Osasuna,Real Zaragoza,H,d510ea77dea6daf2
+2008-02-10,clubs,spain,Levante Ud,Athletic Club,A,3e9acec3e96c5fc5
+2008-02-10,clubs,spain,Espanyol,Recreativo Huelva,H,a5f4b83ebe727ff6
+2008-02-10,clubs,italy,US Palermo,Torino,A,5cb8cfe5b39d2262
+2008-02-10,clubs,italy,Torino,US Palermo,H,ed9b716a31c6b817
+2008-02-10,clubs,italy,Parma,Cagliari,A,2b8e14b5da096260
+2008-02-10,clubs,italy,Lazio,Empoli,A,a3a101a6432a7b04
+2008-02-10,clubs,italy,Empoli,Lazio,H,a41dcbdf856bdb5a
+2008-02-10,clubs,italy,Calcio Catania,Inter,H,95363c9b2a374fbe
+2008-02-10,clubs,italy,Cagliari,Parma,H,2f332565ffb7a651
+2008-02-10,clubs,italy,As Livorno,Genoa,H,7538009d93ee0bad
+2008-02-10,clubs,italy,AC Siena,Milan,A,d56df66c0b1cc750
+2008-02-10,clubs,germany,FC Schalke 04,Borussia Dortmund,A,b3cb1e35d67cd10e
+2008-02-10,clubs,germany,Borussia Dortmund,FC Schalke 04,H,d5da04739b66c434
+2008-02-10,clubs,france,SM Caen,Lens,H,e3ba7ed771d170c5
+2008-02-10,clubs,france,Lens,SM Caen,A,b6cd71cad93bcccc
+2008-02-09,clubs,turkey,Rizespor,İstanbul Başakşehir,A,53b531a39a4c94bc
+2008-02-09,clubs,turkey,Manisaspor,Galatasaray,A,b4f9f0e50fe7de98
+2008-02-09,clubs,turkey,Kayserispor,Beşiktaş,H,bfd9e59bc01380b6
+2008-02-09,clubs,turkey,Beşiktaş,Kayserispor,A,300d2235840cd74a
+2008-02-09,clubs,spain,Real Murcia,Villarreal,H,2eda2d1fff0ab166
+2008-02-09,clubs,spain,Getafe,Deportivo La Coruna,A,c360238071a645bb
+2008-02-09,clubs,spain,Deportivo La Coruna,Getafe,H,998b67da988e154f
+2008-02-09,clubs,italy,Reggina Calcio,Roma,A,48c3eac51ea31e73
+2008-02-09,clubs,germany,Stuttgart,Hertha BSC Berlin,H,b51c28406af491db
+2008-02-09,clubs,germany,MSV Duisburg,Wolfsburg,A,f27b2943fd2e8983
+2008-02-09,clubs,germany,Hansa Rostock,1 FC Nuernberg,A,edef767088fcf0a1
+2008-02-09,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+2008-02-09,clubs,germany,Energie Cottbus,Bochum,A,48ed0687ee7d3601
+2008-02-09,clubs,germany,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+2008-02-09,clubs,germany,1 FC Nuernberg,Hansa Rostock,H,2d772881db7ee61e
+2008-02-09,clubs,france,Toulouse,As Nancy,A,b65339060b103baf
+2008-02-09,clubs,france,Strasbourg,Saint-Étienne,H,989ee598a807eef9
+2008-02-09,clubs,france,Olympique Lyon,FC Sochaux,H,68b0af9d16efc74c
+2008-02-09,clubs,france,Le Mans FC,PSG,A,2dac03f1e7b1fb21
+2008-02-09,clubs,france,Girondins Bordeaux,FC Metz,H,a890d5fcea13fd8f
+2008-02-09,clubs,france,FC Sochaux,Olympique Lyon,A,96a24f08840ded0b
+2008-02-09,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+2008-02-09,clubs,france,FC Lorient,Valenciennes FC,A,66e77091ce76b967
+2008-02-09,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+2008-02-09,clubs,france,As Nancy,Toulouse,H,1637d0f871dc31d6
+2008-02-09,clubs,england,West Ham United,Birmingham City,H,c77255001a044529
+2008-02-09,clubs,england,Tottenham Hotspur,Derby County,A,25a0d26910338323
+2008-02-09,clubs,england,Sunderland AFC,Wigan Athletic,H,1c0494cfc987fbe2
+2008-02-09,clubs,england,Reading FC,Everton,A,74f8f8040e872c60
+2008-02-09,clubs,england,Portsmouth FC,Bolton Wanderers,A,0e414e2940b2e00f
+2008-02-09,clubs,england,Derby County,Tottenham Hotspur,H,7d9bae45012f92c8
+2008-02-09,clubs,england,Bolton Wanderers,Portsmouth FC,H,cb1c90722e604be3
+2008-02-09,clubs,england,Birmingham City,West Ham United,A,8844a67a774f7f08
+2008-02-08,clubs,germany,Arminia Bielefeld,Eintracht Frankfurt,A,0c8b655f25d1fccc
+2008-02-03,clubs,spain,Recreativo Huelva,Sevilla,H,23335756b4034a7f
+2008-02-03,clubs,spain,Real Zaragoza,Athletic Club,H,3aaf22a01a31d948
+2008-02-03,clubs,spain,Real Murcia,Atlético Madrid,A,2eda2d1fff0ab166
+2008-02-03,clubs,spain,Racing Santander,Levante Ud,A,9f3dd6df9820a704
+2008-02-03,clubs,spain,Osasuna,FC Barcelona,A,d510ea77dea6daf2
+2008-02-03,clubs,spain,Levante Ud,Racing Santander,H,3e9acec3e96c5fc5
+2008-02-03,clubs,spain,Getafe,Espanyol,H,c360238071a645bb
+2008-02-03,clubs,spain,Espanyol,Getafe,A,a5f4b83ebe727ff6
+2008-02-03,clubs,italy,Torino,Reggina Calcio,A,ed9b716a31c6b817
+2008-02-03,clubs,italy,Reggina Calcio,Torino,H,48c3eac51ea31e73
+2008-02-03,clubs,italy,Parma,Atalanta,H,2b8e14b5da096260
+2008-02-03,clubs,italy,Lazio,Sampdoria,H,a3a101a6432a7b04
+2008-02-03,clubs,italy,Empoli,Inter,A,a41dcbdf856bdb5a
+2008-02-03,clubs,italy,Calcio Catania,Genoa,A,95363c9b2a374fbe
+2008-02-03,clubs,italy,Cagliari,Juventus FC,A,2f332565ffb7a651
+2008-02-03,clubs,italy,AC Siena,Roma,H,d56df66c0b1cc750
+2008-02-03,clubs,germany,Stuttgart,FC Schalke 04,A,b51c28406af491db
+2008-02-03,clubs,germany,FC Schalke 04,Stuttgart,H,b3cb1e35d67cd10e
+2008-02-02,clubs,spain,Real Betis,Deportivo La Coruna,H,e806e84eefcce3ca
+2008-02-02,clubs,spain,Deportivo La Coruna,Real Betis,A,998b67da988e154f
+2008-02-02,clubs,italy,US Palermo,As Livorno,H,5cb8cfe5b39d2262
+2008-02-02,clubs,italy,As Livorno,US Palermo,A,7538009d93ee0bad
+2008-02-02,clubs,germany,MSV Duisburg,Borussia Dortmund,H,f27b2943fd2e8983
+2008-02-02,clubs,germany,Hamburger SV,Hannover 96,H,0dad850772c36082
+2008-02-02,clubs,germany,Energie Cottbus,Bayer Leverkusen,H,48ed0687ee7d3601
+2008-02-02,clubs,germany,Borussia Dortmund,MSV Duisburg,A,d5da04739b66c434
+2008-02-02,clubs,germany,Bayer Leverkusen,Energie Cottbus,A,570bcf3e433ddfaa
+2008-02-02,clubs,germany,Arminia Bielefeld,Wolfsburg,H,0c8b655f25d1fccc
+2008-02-02,clubs,germany,1 FC Nuernberg,Karlsruher SC,A,2d772881db7ee61e
+2008-02-02,clubs,england,West Ham United,Wigan Athletic,A,c77255001a044529
+2008-02-02,clubs,england,Tottenham Hotspur,Manchester United,H,25a0d26910338323
+2008-02-02,clubs,england,Sunderland AFC,Liverpool,A,1c0494cfc987fbe2
+2008-02-02,clubs,england,Reading FC,Bolton Wanderers,H,74f8f8040e872c60
+2008-02-02,clubs,england,Portsmouth FC,Chelsea,H,0e414e2940b2e00f
+2008-02-02,clubs,england,Derby County,Birmingham City,A,7d9bae45012f92c8
+2008-02-02,clubs,england,Bolton Wanderers,Reading FC,A,cb1c90722e604be3
+2008-02-02,clubs,england,Blackburn Rovers,Everton,H,177b934add30b0cc
+2008-02-02,clubs,england,Birmingham City,Derby County,H,8844a67a774f7f08
+2008-02-01,clubs,germany,Hansa Rostock,Bayern München,H,edef767088fcf0a1
+2008-01-30,clubs,italy,Reggina Calcio,Milan,H,48c3eac51ea31e73
+2008-01-30,clubs,england,West Ham United,Liverpool,H,c77255001a044529
+2008-01-30,clubs,england,Tottenham Hotspur,Everton,A,25a0d26910338323
+2008-01-30,clubs,england,Reading FC,Chelsea,A,74f8f8040e872c60
+2008-01-30,clubs,england,Portsmouth FC,Manchester United,A,0e414e2940b2e00f
+2008-01-30,clubs,england,Derby County,Manchester City,H,7d9bae45012f92c8
+2008-01-29,clubs,england,Sunderland AFC,Birmingham City,H,1c0494cfc987fbe2
+2008-01-29,clubs,england,Bolton Wanderers,Fulham,H,cb1c90722e604be3
+2008-01-29,clubs,england,Birmingham City,Sunderland AFC,A,8844a67a774f7f08
+2008-01-28,clubs,turkey,Rizespor,Trabzonspor,H,53b531a39a4c94bc
+2008-01-28,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+2008-01-28,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+2008-01-27,clubs,turkey,Sivasspor,Fenerbahçe,H,e07ffe741a58fbf2
+2008-01-27,clubs,turkey,Osmanlispor FK,Konyaspor,A,2b596f06b7272507
+2008-01-27,clubs,turkey,Mke Ankaraguecue,Galatasaray,H,507b1759dca82a20
+2008-01-27,clubs,turkey,Manisaspor,Denizlispor,H,b4f9f0e50fe7de98
+2008-01-27,clubs,turkey,Konyaspor,Osmanlispor FK,H,60810f5b599aa592
+2008-01-27,clubs,turkey,Kayserispor,Kasımpaşa,A,bfd9e59bc01380b6
+2008-01-27,clubs,turkey,Kasımpaşa,Kayserispor,H,5e6fbfcf926baabb
+2008-01-27,clubs,turkey,Denizlispor,Manisaspor,A,c3fcaa907edfdea1
+2008-01-27,clubs,spain,Recreativo Huelva,Getafe,H,23335756b4034a7f
+2008-01-27,clubs,spain,Real Zaragoza,Racing Santander,A,3aaf22a01a31d948
+2008-01-27,clubs,spain,Real Murcia,Levante Ud,H,2eda2d1fff0ab166
+2008-01-27,clubs,spain,Real Betis,Espanyol,A,e806e84eefcce3ca
+2008-01-27,clubs,spain,Racing Santander,Real Zaragoza,H,9f3dd6df9820a704
+2008-01-27,clubs,spain,Levante Ud,Real Murcia,A,3e9acec3e96c5fc5
+2008-01-27,clubs,spain,Getafe,Recreativo Huelva,A,c360238071a645bb
+2008-01-27,clubs,spain,Espanyol,Real Betis,H,a5f4b83ebe727ff6
+2008-01-27,clubs,spain,Deportivo La Coruna,Real Valladolid,H,998b67da988e154f
+2008-01-27,clubs,italy,Torino,Lazio,H,ed9b716a31c6b817
+2008-01-27,clubs,italy,Reggina Calcio,Atalanta,A,48c3eac51ea31e73
+2008-01-27,clubs,italy,Parma,Calcio Catania,A,2b8e14b5da096260
+2008-01-27,clubs,italy,Lazio,Torino,A,a3a101a6432a7b04
+2008-01-27,clubs,italy,Empoli,Acf Fiorentina,H,a41dcbdf856bdb5a
+2008-01-27,clubs,italy,Calcio Catania,Parma,H,95363c9b2a374fbe
+2008-01-27,clubs,italy,Cagliari,Napoli,H,2f332565ffb7a651
+2008-01-27,clubs,italy,As Livorno,Juventus FC,H,7538009d93ee0bad
+2008-01-27,clubs,france,Olympique Lyon,Saint-Étienne,A,68b0af9d16efc74c
+2008-01-27,clubs,france,Girondins Bordeaux,FC Lorient,A,a890d5fcea13fd8f
+2008-01-27,clubs,france,FC Lorient,Girondins Bordeaux,H,66e77091ce76b967
+2008-01-26,clubs,turkey,Hacettepe,İstanbul Başakşehir,H,38f813ccbb8afee3
+2008-01-26,clubs,turkey,Gaziantepspor,Beşiktaş,A,8c2efdad726cc7f7
+2008-01-26,clubs,turkey,Beşiktaş,Gaziantepspor,H,300d2235840cd74a
+2008-01-26,clubs,spain,Osasuna,Sevilla,A,d510ea77dea6daf2
+2008-01-26,clubs,italy,US Palermo,Roma,A,5cb8cfe5b39d2262
+2008-01-26,clubs,italy,AC Siena,Sampdoria,A,d56df66c0b1cc750
+2008-01-26,clubs,france,Toulouse,Nice,H,b65339060b103baf
+2008-01-26,clubs,france,Strasbourg,Lens,A,989ee598a807eef9
+2008-01-26,clubs,france,SM Caen,Olympique Marseille,A,e3ba7ed771d170c5
+2008-01-26,clubs,france,Lens,Strasbourg,H,b6cd71cad93bcccc
+2008-01-26,clubs,france,Le Mans FC,Monaco,H,2dac03f1e7b1fb21
+2008-01-26,clubs,france,FC Sochaux,Valenciennes FC,H,96a24f08840ded0b
+2008-01-26,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+2008-01-26,clubs,france,Auxerre,As Nancy,H,d7af7b19f7f8def1
+2008-01-26,clubs,france,As Nancy,Auxerre,A,1637d0f871dc31d6
+2008-01-26,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+2008-01-24,clubs,france,Girondins Bordeaux,Saint-Étienne,H,a890d5fcea13fd8f
+2008-01-23,clubs,france,Toulouse,Strasbourg,A,b65339060b103baf
+2008-01-23,clubs,france,Strasbourg,Toulouse,H,989ee598a807eef9
+2008-01-23,clubs,france,SM Caen,Auxerre,H,e3ba7ed771d170c5
+2008-01-23,clubs,france,Olympique Lyon,FC Lorient,H,68b0af9d16efc74c
+2008-01-23,clubs,france,Lens,Valenciennes FC,A,b6cd71cad93bcccc
+2008-01-23,clubs,france,Le Mans FC,Lille,A,2dac03f1e7b1fb21
+2008-01-23,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+2008-01-23,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+2008-01-23,clubs,france,FC Lorient,Olympique Lyon,A,66e77091ce76b967
+2008-01-23,clubs,france,Auxerre,SM Caen,A,d7af7b19f7f8def1
+2008-01-23,clubs,france,As Nancy,Olympique Marseille,H,1637d0f871dc31d6
+2008-01-20,clubs,turkey,Rizespor,Genclerbirligi,A,53b531a39a4c94bc
+2008-01-20,clubs,turkey,Osmanlispor FK,Manisaspor,H,2b596f06b7272507
+2008-01-20,clubs,turkey,Mke Ankaraguecue,Denizlispor,A,507b1759dca82a20
+2008-01-20,clubs,turkey,Manisaspor,Osmanlispor FK,A,b4f9f0e50fe7de98
+2008-01-20,clubs,turkey,Konyaspor,Kayserispor,A,60810f5b599aa592
+2008-01-20,clubs,turkey,Kayserispor,Konyaspor,H,bfd9e59bc01380b6
+2008-01-20,clubs,turkey,Genclerbirligi,Rizespor,H,015743e659748b35
+2008-01-20,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+2008-01-20,clubs,turkey,Denizlispor,Mke Ankaraguecue,H,c3fcaa907edfdea1
+2008-01-20,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+2008-01-20,clubs,spain,Recreativo Huelva,Real Betis,A,23335756b4034a7f
+2008-01-20,clubs,spain,Real Zaragoza,Real Murcia,H,3aaf22a01a31d948
+2008-01-20,clubs,spain,Real Murcia,Real Zaragoza,A,2eda2d1fff0ab166
+2008-01-20,clubs,spain,Real Betis,Recreativo Huelva,H,e806e84eefcce3ca
+2008-01-20,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+2008-01-20,clubs,spain,Osasuna,Athletic Club,H,d510ea77dea6daf2
+2008-01-20,clubs,spain,Levante Ud,Mallorca,H,3e9acec3e96c5fc5
+2008-01-20,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+2008-01-20,clubs,spain,Deportivo La Coruna,Ud Almeria,A,998b67da988e154f
+2008-01-20,clubs,italy,US Palermo,AC Siena,H,5cb8cfe5b39d2262
+2008-01-20,clubs,italy,Reggina Calcio,Cagliari,H,48c3eac51ea31e73
+2008-01-20,clubs,italy,Parma,Inter,A,2b8e14b5da096260
+2008-01-20,clubs,italy,Lazio,Napoli,A,a3a101a6432a7b04
+2008-01-20,clubs,italy,Empoli,As Livorno,A,a41dcbdf856bdb5a
+2008-01-20,clubs,italy,Calcio Catania,Roma,A,95363c9b2a374fbe
+2008-01-20,clubs,italy,Cagliari,Reggina Calcio,A,2f332565ffb7a651
+2008-01-20,clubs,italy,As Livorno,Empoli,H,7538009d93ee0bad
+2008-01-20,clubs,italy,AC Siena,US Palermo,A,d56df66c0b1cc750
+2008-01-20,clubs,france,Olympique Lyon,Lens,A,68b0af9d16efc74c
+2008-01-20,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+2008-01-20,clubs,france,As Nancy,Nice,A,1637d0f871dc31d6
+2008-01-20,clubs,england,West Ham United,Manchester City,A,c77255001a044529
+2008-01-19,clubs,turkey,Sivasspor,İstanbul Başakşehir,A,e07ffe741a58fbf2
+2008-01-19,clubs,turkey,Kasımpaşa,Beşiktaş,A,5e6fbfcf926baabb
+2008-01-19,clubs,turkey,Hacettepe,Trabzonspor,A,38f813ccbb8afee3
+2008-01-19,clubs,turkey,Beşiktaş,Kasımpaşa,H,300d2235840cd74a
+2008-01-19,clubs,spain,Getafe,Sevilla,H,c360238071a645bb
+2008-01-19,clubs,italy,Torino,Acf Fiorentina,A,ed9b716a31c6b817
+2008-01-19,clubs,france,Toulouse,SM Caen,H,b65339060b103baf
+2008-01-19,clubs,france,Strasbourg,Auxerre,A,989ee598a807eef9
+2008-01-19,clubs,france,SM Caen,Toulouse,A,e3ba7ed771d170c5
+2008-01-19,clubs,france,Le Mans FC,Girondins Bordeaux,H,2dac03f1e7b1fb21
+2008-01-19,clubs,france,Girondins Bordeaux,Le Mans FC,A,a890d5fcea13fd8f
+2008-01-19,clubs,france,FC Sochaux,Lille,H,96a24f08840ded0b
+2008-01-19,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+2008-01-19,clubs,france,FC Lorient,PSG,H,66e77091ce76b967
+2008-01-19,clubs,france,Auxerre,Strasbourg,H,d7af7b19f7f8def1
+2008-01-19,clubs,england,Tottenham Hotspur,Sunderland AFC,H,25a0d26910338323
+2008-01-19,clubs,england,Sunderland AFC,Tottenham Hotspur,A,1c0494cfc987fbe2
+2008-01-19,clubs,england,Reading FC,Manchester United,H,74f8f8040e872c60
+2008-01-19,clubs,england,Portsmouth FC,Derby County,H,0e414e2940b2e00f
+2008-01-19,clubs,england,Derby County,Portsmouth FC,A,7d9bae45012f92c8
+2008-01-19,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2008-01-19,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+2008-01-19,clubs,england,Birmingham City,Chelsea,H,8844a67a774f7f08
+2008-01-13,clubs,turkey,Sivasspor,Trabzonspor,H,e07ffe741a58fbf2
+2008-01-13,clubs,turkey,Osmanlispor FK,Mke Ankaraguecue,A,2b596f06b7272507
+2008-01-13,clubs,turkey,Mke Ankaraguecue,Osmanlispor FK,H,507b1759dca82a20
+2008-01-13,clubs,turkey,Manisaspor,Kayserispor,H,b4f9f0e50fe7de98
+2008-01-13,clubs,turkey,Kayserispor,Manisaspor,A,bfd9e59bc01380b6
+2008-01-13,clubs,turkey,Denizlispor,Bursaspor,A,c3fcaa907edfdea1
+2008-01-13,clubs,turkey,Bursaspor,Denizlispor,H,7b7562c06b8a1f4a
+2008-01-13,clubs,spain,Recreativo Huelva,Real Valladolid,A,23335756b4034a7f
+2008-01-13,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+2008-01-13,clubs,spain,Real Betis,Getafe,H,e806e84eefcce3ca
+2008-01-13,clubs,spain,Racing Santander,Osasuna,A,9f3dd6df9820a704
+2008-01-13,clubs,spain,Osasuna,Racing Santander,H,d510ea77dea6daf2
+2008-01-13,clubs,spain,Levante Ud,Real Madrid,H,3e9acec3e96c5fc5
+2008-01-13,clubs,spain,Getafe,Real Betis,A,c360238071a645bb
+2008-01-13,clubs,spain,Espanyol,Ud Almeria,A,a5f4b83ebe727ff6
+2008-01-13,clubs,spain,Deportivo La Coruna,Villarreal,A,998b67da988e154f
+2008-01-13,clubs,italy,US Palermo,Sampdoria,A,5cb8cfe5b39d2262
+2008-01-13,clubs,italy,Torino,As Livorno,H,ed9b716a31c6b817
+2008-01-13,clubs,italy,Parma,Acf Fiorentina,H,2b8e14b5da096260
+2008-01-13,clubs,italy,Lazio,Genoa,H,a3a101a6432a7b04
+2008-01-13,clubs,italy,Cagliari,Udinese,H,2f332565ffb7a651
+2008-01-13,clubs,italy,As Livorno,Torino,A,7538009d93ee0bad
+2008-01-13,clubs,italy,AC Siena,Inter,H,d56df66c0b1cc750
+2008-01-13,clubs,france,Lens,PSG,A,b6cd71cad93bcccc
+2008-01-13,clubs,england,Sunderland AFC,Portsmouth FC,H,1c0494cfc987fbe2
+2008-01-13,clubs,england,Portsmouth FC,Sunderland AFC,A,0e414e2940b2e00f
+2008-01-13,clubs,england,Bolton Wanderers,Blackburn Rovers,H,cb1c90722e604be3
+2008-01-13,clubs,england,Blackburn Rovers,Bolton Wanderers,A,177b934add30b0cc
+2008-01-12,clubs,turkey,Rizespor,Galatasaray,H,53b531a39a4c94bc
+2008-01-12,clubs,turkey,Konyaspor,Beşiktaş,H,60810f5b599aa592
+2008-01-12,clubs,turkey,Kasımpaşa,Gaziantepspor,H,5e6fbfcf926baabb
+2008-01-12,clubs,turkey,Hacettepe,Genclerbirligi,H,38f813ccbb8afee3
+2008-01-12,clubs,turkey,Genclerbirligi,Hacettepe,A,015743e659748b35
+2008-01-12,clubs,turkey,Gaziantepspor,Kasımpaşa,A,8c2efdad726cc7f7
+2008-01-12,clubs,turkey,Beşiktaş,Konyaspor,A,300d2235840cd74a
+2008-01-12,clubs,spain,Real Murcia,FC Barcelona,A,2eda2d1fff0ab166
+2008-01-12,clubs,italy,Reggina Calcio,Empoli,A,48c3eac51ea31e73
+2008-01-12,clubs,italy,Empoli,Reggina Calcio,H,a41dcbdf856bdb5a
+2008-01-12,clubs,italy,Calcio Catania,Juventus FC,H,95363c9b2a374fbe
+2008-01-12,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+2008-01-12,clubs,france,Strasbourg,Nice,H,989ee598a807eef9
+2008-01-12,clubs,france,SM Caen,As Nancy,H,e3ba7ed771d170c5
+2008-01-12,clubs,france,Olympique Lyon,Toulouse,H,68b0af9d16efc74c
+2008-01-12,clubs,france,Le Mans FC,FC Sochaux,H,2dac03f1e7b1fb21
+2008-01-12,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+2008-01-12,clubs,france,FC Sochaux,Le Mans FC,A,96a24f08840ded0b
+2008-01-12,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+2008-01-12,clubs,france,FC Lorient,Monaco,A,66e77091ce76b967
+2008-01-12,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+2008-01-12,clubs,france,As Nancy,SM Caen,A,1637d0f871dc31d6
+2008-01-12,clubs,england,West Ham United,Fulham,H,c77255001a044529
+2008-01-12,clubs,england,Tottenham Hotspur,Chelsea,A,25a0d26910338323
+2008-01-12,clubs,england,Reading FC,Aston Villa,A,74f8f8040e872c60
+2008-01-12,clubs,england,Derby County,Wigan Athletic,H,7d9bae45012f92c8
+2008-01-12,clubs,england,Birmingham City,Arsenal FC,A,8844a67a774f7f08
+2008-01-06,clubs,spain,Recreativo Huelva,Ud Almeria,H,23335756b4034a7f
+2008-01-06,clubs,spain,Real Zaragoza,Real Madrid,A,3aaf22a01a31d948
+2008-01-06,clubs,spain,Real Murcia,Osasuna,H,2eda2d1fff0ab166
+2008-01-06,clubs,spain,Real Betis,Sevilla,A,e806e84eefcce3ca
+2008-01-06,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+2008-01-06,clubs,spain,Osasuna,Real Murcia,A,d510ea77dea6daf2
+2008-01-06,clubs,spain,Levante Ud,Valencia,A,3e9acec3e96c5fc5
+2008-01-06,clubs,spain,Getafe,Real Valladolid,H,c360238071a645bb
+2008-01-06,clubs,spain,Deportivo La Coruna,Atlético Madrid,H,998b67da988e154f
+2008-01-05,clubs,spain,Espanyol,Villarreal,H,a5f4b83ebe727ff6
+2008-01-02,clubs,england,Sunderland AFC,Blackburn Rovers,A,1c0494cfc987fbe2
+2008-01-02,clubs,england,Derby County,Bolton Wanderers,A,7d9bae45012f92c8
+2008-01-02,clubs,england,Bolton Wanderers,Derby County,H,cb1c90722e604be3
+2008-01-02,clubs,england,Blackburn Rovers,Sunderland AFC,H,177b934add30b0cc
+2008-01-01,clubs,england,West Ham United,Arsenal FC,A,c77255001a044529
+2008-01-01,clubs,england,Tottenham Hotspur,Aston Villa,A,25a0d26910338323
+2008-01-01,clubs,england,Reading FC,Portsmouth FC,H,74f8f8040e872c60
+2008-01-01,clubs,england,Portsmouth FC,Reading FC,A,0e414e2940b2e00f
+2008-01-01,clubs,england,Manchester United,Birmingham City,H,bbc299fe9fafd944
+2008-01-01,clubs,england,Birmingham City,Manchester United,A,8844a67a774f7f08

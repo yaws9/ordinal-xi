@@ -1,0 +1,3469 @@
+{
+  "events": [
+    {
+      "rule": "form5",
+      "mode": "nations",
+      "entity_id": "673b1cf863c8e2d1",
+      "entity_name": "Saint Lucia",
+      "as_of": "2026-11-17",
+      "window": "last_5_recorded_matches",
+      "facts": [
+        {
+          "id": "673b1cf863c8e2d1-form5",
+          "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+          "value": 75.9966,
+          "unit": "elo",
+          "display": "75.9966",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "ce4b223040bf50dd8a05fe5d494b9bce5bf9e65e9cf2a0b7e9ed11e9c27aa6e7",
+      "source_hash": "ce4b223040bf50dd8a05fe5d494b9bce5bf9e65e9cf2a0b7e9ed11e9c27aa6e7",
+      "priority": 5.0664
+    },
+    {
+      "rule": "form5",
+      "mode": "nations",
+      "entity_id": "07090aa7d613105d",
+      "entity_name": "French Guiana",
+      "as_of": "2026-11-17",
+      "window": "last_5_recorded_matches",
+      "facts": [
+        {
+          "id": "07090aa7d613105d-form5",
+          "label": "French Guiana: son 5 maç kendi Elo değişimi",
+          "value": 73.6998,
+          "unit": "elo",
+          "display": "73.6998",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "cb0bda9410b3f1bdd3d7aab92989361d7c270e329a1497ad395cc851b884249f",
+      "source_hash": "cb0bda9410b3f1bdd3d7aab92989361d7c270e329a1497ad395cc851b884249f",
+      "priority": 4.9133
+    },
+    {
+      "rule": "form5",
+      "mode": "nations",
+      "entity_id": "42ab0c94a1e3bd61",
+      "entity_name": "Belize",
+      "as_of": "2026-11-17",
+      "window": "last_5_recorded_matches",
+      "facts": [
+        {
+          "id": "42ab0c94a1e3bd61-form5",
+          "label": "Belize: son 5 maç kendi Elo değişimi",
+          "value": -70.2614,
+          "unit": "elo",
+          "display": "-70.2614",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "e31bddbc73f224af059db37cd6b3eba85d763dfd435f1286961729c270b10c55",
+      "source_hash": "e31bddbc73f224af059db37cd6b3eba85d763dfd435f1286961729c270b10c55",
+      "priority": 4.6841
+    },
+    {
+      "rule": "form5",
+      "mode": "nations",
+      "entity_id": "5076721c4060feeb",
+      "entity_name": "Luxembourg",
+      "as_of": "2026-11-17",
+      "window": "last_5_recorded_matches",
+      "facts": [
+        {
+          "id": "5076721c4060feeb-form5",
+          "label": "Luxembourg: son 5 maç kendi Elo değişimi",
+          "value": -66.3734,
+          "unit": "elo",
+          "display": "-66.3734",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "4fb3d333fcfd8f2cb533ef2d9cd7bf9bd9cda422a558e2080dbb6efa9b2144d7",
+      "source_hash": "4fb3d333fcfd8f2cb533ef2d9cd7bf9bd9cda422a558e2080dbb6efa9b2144d7",
+      "priority": 4.4249
+    },
+    {
+      "rule": "form20",
+      "mode": "nations",
+      "entity_id": "1f797564f7843d36",
+      "entity_name": "Bahamas",
+      "as_of": "2026-11-17",
+      "window": "last_20_recorded_matches",
+      "facts": [
+        {
+          "id": "1f797564f7843d36-form20",
+          "label": "Bahamas: son 20 maç kendi Elo değişimi",
+          "value": -153.9329,
+          "unit": "elo",
+          "display": "-153.9329",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "eb59d9ae44a53a9b2089275065cce9bb0d79fbcc4a9109c7be0e2b3fb8359635",
+      "source_hash": "eb59d9ae44a53a9b2089275065cce9bb0d79fbcc4a9109c7be0e2b3fb8359635",
+      "priority": 4.3981
+    },
+    {
+      "rule": "form5",
+      "mode": "nations",
+      "entity_id": "027ed37f00fb38ad",
+      "entity_name": "Bermuda",
+      "as_of": "2026-11-17",
+      "window": "last_5_recorded_matches",
+      "facts": [
+        {
+          "id": "027ed37f00fb38ad-form5",
+          "label": "Bermuda: son 5 maç kendi Elo değişimi",
+          "value": -63.7345,
+          "unit": "elo",
+          "display": "-63.7345",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "4ba8b9b0fc298b42f123cade42abf38f03c4bd953a44eed6b12c4da9d5b67323",
+      "source_hash": "4ba8b9b0fc298b42f123cade42abf38f03c4bd953a44eed6b12c4da9d5b67323",
+      "priority": 4.249
+    },
+    {
+      "rule": "form5",
+      "mode": "nations",
+      "entity_id": "4812648c8a890c18",
+      "entity_name": "Nicaragua",
+      "as_of": "2026-11-17",
+      "window": "last_5_recorded_matches",
+      "facts": [
+        {
+          "id": "4812648c8a890c18-form5",
+          "label": "Nicaragua: son 5 maç kendi Elo değişimi",
+          "value": -61.0245,
+          "unit": "elo",
+          "display": "-61.0245",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "c695abc9d1d3f1f4a9db298c63be39410328f07f8757f21c5e62cc3e82af7b8a",
+      "source_hash": "c695abc9d1d3f1f4a9db298c63be39410328f07f8757f21c5e62cc3e82af7b8a",
+      "priority": 4.0683
+    },
+    {
+      "rule": "form20",
+      "mode": "nations",
+      "entity_id": "57e2570de83ad841",
+      "entity_name": "Northern Ireland",
+      "as_of": "2026-11-17",
+      "window": "last_20_recorded_matches",
+      "facts": [
+        {
+          "id": "57e2570de83ad841-form20",
+          "label": "Northern Ireland: son 20 maç kendi Elo değişimi",
+          "value": 142.2148,
+          "unit": "elo",
+          "display": "142.2148",
+          "source": "web/form/nations/2026.json",
+          "source_date": "2026-11-17"
+        }
+      ],
+      "event_id": "bf65d1a470a13332120dfa5d89e7bbc81191419729795df86f58dc904689e019",
+      "source_hash": "bf65d1a470a13332120dfa5d89e7bbc81191419729795df86f58dc904689e019",
+      "priority": 4.0633
+    }
+  ],
+  "warnings": [],
+  "baseline": {
+    "clubs": {
+      "date": "2026-12-06",
+      "rows": {
+        "7e1b32b90a42c100": {
+          "elo": 2128.9,
+          "rank": 1
+        },
+        "6d3ab0369ba1e3aa": {
+          "elo": 2102.0,
+          "rank": 2
+        },
+        "cda1ea80c0f786c0": {
+          "elo": 2099.0,
+          "rank": 3
+        },
+        "e131552fc65bd85a": {
+          "elo": 2088.2,
+          "rank": 4
+        },
+        "d83c731948c42853": {
+          "elo": 2076.7,
+          "rank": 5
+        },
+        "97ccbaf681fd10f6": {
+          "elo": 2061.4,
+          "rank": 6
+        },
+        "acd92853e730ad67": {
+          "elo": 2038.9,
+          "rank": 7
+        },
+        "c5e09ef088ca9ecf": {
+          "elo": 2034.5,
+          "rank": 8
+        },
+        "d5da04739b66c434": {
+          "elo": 1986.1,
+          "rank": 9
+        },
+        "442f0a0a1ac2f06a": {
+          "elo": 1984.1,
+          "rank": 10
+        },
+        "1ef82b6cf3def52f": {
+          "elo": 1982.8,
+          "rank": 11
+        },
+        "570bcf3e433ddfaa": {
+          "elo": 1965.4,
+          "rank": 12
+        },
+        "020553bd2a8a2f7b": {
+          "elo": 1949.8,
+          "rank": 13
+        },
+        "322ab9c19994c276": {
+          "elo": 1947.8,
+          "rank": 14
+        },
+        "06e220eeec75bc9f": {
+          "elo": 1947.7,
+          "rank": 15
+        },
+        "5aa509b27c251b38": {
+          "elo": 1946.2,
+          "rank": 16
+        },
+        "edc01a8c54fac3a1": {
+          "elo": 1945.4,
+          "rank": 17
+        },
+        "778127b39d8c84ef": {
+          "elo": 1944.3,
+          "rank": 18
+        },
+        "bbc299fe9fafd944": {
+          "elo": 1936.4,
+          "rank": 19
+        },
+        "8dee6fc1aa3a07ce": {
+          "elo": 1932.5,
+          "rank": 20
+        },
+        "db9819040c115be3": {
+          "elo": 1931.3,
+          "rank": 21
+        },
+        "7d0c875e42081f3c": {
+          "elo": 1928.9,
+          "rank": 22
+        },
+        "ae552df352344cd5": {
+          "elo": 1926.0,
+          "rank": 23
+        },
+        "4c62d5fb361d2f2d": {
+          "elo": 1925.5,
+          "rank": 24
+        },
+        "7ad78e8ecc1b5810": {
+          "elo": 1918.6,
+          "rank": 25
+        },
+        "616c5c6f73b211dd": {
+          "elo": 1917.5,
+          "rank": 26
+        },
+        "e806e84eefcce3ca": {
+          "elo": 1915.8,
+          "rank": 27
+        },
+        "4b6c2d05910d1733": {
+          "elo": 1915.0,
+          "rank": 28
+        },
+        "a3a101a6432a7b04": {
+          "elo": 1913.1,
+          "rank": 29
+        },
+        "052c0f54e1a5186a": {
+          "elo": 1910.4,
+          "rank": 30
+        },
+        "989431a324ff69a4": {
+          "elo": 1908.6,
+          "rank": 31
+        },
+        "25a0d26910338323": {
+          "elo": 1906.8,
+          "rank": 32
+        },
+        "b5ca02b0f8c07e8e": {
+          "elo": 1906.7,
+          "rank": 33
+        },
+        "03da10da0d1c7965": {
+          "elo": 1903.2,
+          "rank": 34
+        },
+        "5e38d613966d61f3": {
+          "elo": 1898.2,
+          "rank": 35
+        },
+        "011d7be84e76ddf2": {
+          "elo": 1891.2,
+          "rank": 36
+        },
+        "8aa52fc18a48caea": {
+          "elo": 1888.0,
+          "rank": 37
+        },
+        "1fd42cc7b74c5535": {
+          "elo": 1886.2,
+          "rank": 38
+        },
+        "11440a321598c009": {
+          "elo": 1881.6,
+          "rank": 39
+        },
+        "7af53c867a8e37e0": {
+          "elo": 1880.1,
+          "rank": 40
+        },
+        "91f4d40bc200edee": {
+          "elo": 1880.0,
+          "rank": 41
+        },
+        "24bcdf7b1e67a5a9": {
+          "elo": 1878.7,
+          "rank": 42
+        },
+        "3f840e06f92c5629": {
+          "elo": 1877.8,
+          "rank": 43
+        },
+        "b5a25b171e55ad02": {
+          "elo": 1877.6,
+          "rank": 44
+        },
+        "fa3f777ea63132eb": {
+          "elo": 1872.0,
+          "rank": 45
+        },
+        "d994a62450ef104e": {
+          "elo": 1871.4,
+          "rank": 46
+        },
+        "cdec96e18b6e5aa9": {
+          "elo": 1868.3,
+          "rank": 47
+        },
+        "974cd1198b072da2": {
+          "elo": 1865.5,
+          "rank": 48
+        },
+        "4acf860b96b3f6f2": {
+          "elo": 1863.9,
+          "rank": 49
+        },
+        "b51c28406af491db": {
+          "elo": 1863.9,
+          "rank": 49
+        },
+        "38462337f4ffe83c": {
+          "elo": 1856.0,
+          "rank": 51
+        },
+        "a199ecbe76e72e92": {
+          "elo": 1855.5,
+          "rank": 52
+        },
+        "6f8799f9a814f326": {
+          "elo": 1855.0,
+          "rank": 53
+        },
+        "68b0af9d16efc74c": {
+          "elo": 1852.8,
+          "rank": 54
+        },
+        "af54cccaa9e26b2c": {
+          "elo": 1850.7,
+          "rank": 55
+        },
+        "cbc34d42ae874bab": {
+          "elo": 1848.8,
+          "rank": 56
+        },
+        "3bb43948b1939e13": {
+          "elo": 1846.9,
+          "rank": 57
+        },
+        "91eb5999f9cb9483": {
+          "elo": 1843.1,
+          "rank": 58
+        },
+        "45f969945a0ae252": {
+          "elo": 1838.1,
+          "rank": 59
+        },
+        "85f0c386f73ae6d0": {
+          "elo": 1836.5,
+          "rank": 60
+        },
+        "56c31841067be825": {
+          "elo": 1835.4,
+          "rank": 61
+        },
+        "ac702f6b267a829b": {
+          "elo": 1835.1,
+          "rank": 62
+        },
+        "c77255001a044529": {
+          "elo": 1830.5,
+          "rank": 63
+        },
+        "1fc31e3d06584eb6": {
+          "elo": 1828.1,
+          "rank": 64
+        },
+        "b6cd71cad93bcccc": {
+          "elo": 1827.8,
+          "rank": 65
+        },
+        "837a549aabb8237a": {
+          "elo": 1827.1,
+          "rank": 66
+        },
+        "8642602af03ae69f": {
+          "elo": 1820.9,
+          "rank": 67
+        },
+        "5ff21c31a72bcce9": {
+          "elo": 1820.0,
+          "rank": 68
+        },
+        "22f7a813ad20fc8a": {
+          "elo": 1816.3,
+          "rank": 69
+        },
+        "483ca440da809784": {
+          "elo": 1814.2,
+          "rank": 70
+        },
+        "ef97e4a2ea8c284e": {
+          "elo": 1813.2,
+          "rank": 71
+        },
+        "13555809ab935b53": {
+          "elo": 1811.5,
+          "rank": 72
+        },
+        "950a3dac343fe1d9": {
+          "elo": 1810.7,
+          "rank": 73
+        },
+        "339d7e950a19cf99": {
+          "elo": 1809.8,
+          "rank": 74
+        },
+        "12b31b4dfb4f7b0d": {
+          "elo": 1808.8,
+          "rank": 75
+        },
+        "4a4fac4b80fd2147": {
+          "elo": 1806.7,
+          "rank": 76
+        },
+        "7a63717c3b0b5cb2": {
+          "elo": 1805.0,
+          "rank": 77
+        },
+        "1c0494cfc987fbe2": {
+          "elo": 1804.8,
+          "rank": 78
+        },
+        "8100a6ca058d6395": {
+          "elo": 1803.8,
+          "rank": 79
+        },
+        "209e72d24c4391ad": {
+          "elo": 1802.5,
+          "rank": 80
+        },
+        "f590bb2f39f34480": {
+          "elo": 1802.5,
+          "rank": 80
+        },
+        "4db9e3c88c6cd252": {
+          "elo": 1801.5,
+          "rank": 82
+        },
+        "426a5a75334bc4d8": {
+          "elo": 1797.7,
+          "rank": 83
+        },
+        "3f73762ddb9ab63e": {
+          "elo": 1797.2,
+          "rank": 84
+        },
+        "27108673e530744a": {
+          "elo": 1797.1,
+          "rank": 85
+        },
+        "f5bf4cf9305a12c1": {
+          "elo": 1796.6,
+          "rank": 86
+        },
+        "c3371d217d6fec2f": {
+          "elo": 1792.5,
+          "rank": 87
+        },
+        "d7c0498ffc908410": {
+          "elo": 1791.8,
+          "rank": 88
+        },
+        "712ee17ac186499f": {
+          "elo": 1790.8,
+          "rank": 89
+        },
+        "f4d7f7b76713f15e": {
+          "elo": 1789.0,
+          "rank": 90
+        },
+        "8e6ad73138ba2487": {
+          "elo": 1788.2,
+          "rank": 91
+        },
+        "3fd67f300580973e": {
+          "elo": 1787.8,
+          "rank": 92
+        },
+        "903181c389335d25": {
+          "elo": 1787.7,
+          "rank": 93
+        },
+        "a56c42f687e5eac1": {
+          "elo": 1787.6,
+          "rank": 94
+        },
+        "d3b80b14d90643e3": {
+          "elo": 1786.9,
+          "rank": 95
+        },
+        "82a910ea542872b8": {
+          "elo": 1786.8,
+          "rank": 96
+        },
+        "da339b286578ee91": {
+          "elo": 1786.6,
+          "rank": 97
+        },
+        "989ee598a807eef9": {
+          "elo": 1782.7,
+          "rank": 98
+        },
+        "d510ea77dea6daf2": {
+          "elo": 1782.7,
+          "rank": 98
+        },
+        "f684f8becfff40e1": {
+          "elo": 1781.5,
+          "rank": 100
+        },
+        "ed356bce98d1f09f": {
+          "elo": 1780.9,
+          "rank": 101
+        },
+        "6833846d7853fa3d": {
+          "elo": 1779.7,
+          "rank": 102
+        },
+        "e2e206058c8e7382": {
+          "elo": 1778.9,
+          "rank": 103
+        },
+        "8c73dae68966f7e1": {
+          "elo": 1778.0,
+          "rank": 104
+        },
+        "6dedc271b0356e80": {
+          "elo": 1777.3,
+          "rank": 105
+        },
+        "373890434162dfd7": {
+          "elo": 1774.6,
+          "rank": 106
+        },
+        "637a68f0a5a87285": {
+          "elo": 1773.9,
+          "rank": 107
+        },
+        "36a3254f48b0caa9": {
+          "elo": 1773.7,
+          "rank": 108
+        },
+        "ad7b32eab20a6be7": {
+          "elo": 1773.7,
+          "rank": 108
+        },
+        "300d2235840cd74a": {
+          "elo": 1773.5,
+          "rank": 110
+        },
+        "22acc595793c65e8": {
+          "elo": 1773.0,
+          "rank": 111
+        },
+        "a5f4b83ebe727ff6": {
+          "elo": 1771.2,
+          "rank": 112
+        },
+        "7662ff6cc56b76a5": {
+          "elo": 1770.5,
+          "rank": 113
+        },
+        "1c1547d5b6f6009d": {
+          "elo": 1767.3,
+          "rank": 114
+        },
+        "33cfe3facc380ec0": {
+          "elo": 1767.1,
+          "rank": 115
+        },
+        "f7b8af3fa00ec36f": {
+          "elo": 1764.7,
+          "rank": 116
+        },
+        "3e9acec3e96c5fc5": {
+          "elo": 1763.3,
+          "rank": 117
+        },
+        "f9426e08b8575b9e": {
+          "elo": 1763.0,
+          "rank": 118
+        },
+        "c360238071a645bb": {
+          "elo": 1763.0,
+          "rank": 118
+        },
+        "f114396fe6d9a0f5": {
+          "elo": 1761.1,
+          "rank": 120
+        },
+        "85d3df3134506c2c": {
+          "elo": 1759.9,
+          "rank": 121
+        },
+        "f72a05269b5b67ba": {
+          "elo": 1759.9,
+          "rank": 121
+        },
+        "ed9b716a31c6b817": {
+          "elo": 1759.8,
+          "rank": 123
+        },
+        "b65339060b103baf": {
+          "elo": 1758.5,
+          "rank": 124
+        },
+        "21a0b9aad1ae9c6d": {
+          "elo": 1758.3,
+          "rank": 125
+        },
+        "193e6f3a65c9e26d": {
+          "elo": 1757.7,
+          "rank": 126
+        },
+        "6998da47fb409b76": {
+          "elo": 1753.9,
+          "rank": 127
+        },
+        "71bb1761b09d38c9": {
+          "elo": 1751.7,
+          "rank": 128
+        },
+        "ece04803587fb1db": {
+          "elo": 1751.2,
+          "rank": 129
+        },
+        "b53366287b3726f9": {
+          "elo": 1750.9,
+          "rank": 130
+        },
+        "96e0f0b46941a4cf": {
+          "elo": 1750.6,
+          "rank": 131
+        },
+        "a4759438a26f783b": {
+          "elo": 1750.5,
+          "rank": 132
+        },
+        "0dad850772c36082": {
+          "elo": 1748.9,
+          "rank": 133
+        },
+        "37fff448d1b95903": {
+          "elo": 1748.0,
+          "rank": 134
+        },
+        "806b8577467856de": {
+          "elo": 1746.9,
+          "rank": 135
+        },
+        "9f3dd6df9820a704": {
+          "elo": 1746.7,
+          "rank": 136
+        },
+        "53056270aaecdfb2": {
+          "elo": 1746.2,
+          "rank": 137
+        },
+        "809d3922e9901f1f": {
+          "elo": 1746.2,
+          "rank": 137
+        },
+        "9e6d3bf81ac871b7": {
+          "elo": 1745.9,
+          "rank": 139
+        },
+        "636145dd661f95ad": {
+          "elo": 1743.2,
+          "rank": 140
+        },
+        "e2215c77d5099c74": {
+          "elo": 1742.7,
+          "rank": 141
+        },
+        "00683a640911c56e": {
+          "elo": 1741.9,
+          "rank": 142
+        },
+        "4e278bbd0184dafa": {
+          "elo": 1738.2,
+          "rank": 143
+        },
+        "79b741f6af457665": {
+          "elo": 1736.4,
+          "rank": 144
+        },
+        "c777cd223b90b9de": {
+          "elo": 1732.0,
+          "rank": 145
+        },
+        "2f332565ffb7a651": {
+          "elo": 1729.5,
+          "rank": 146
+        },
+        "998b67da988e154f": {
+          "elo": 1729.4,
+          "rank": 147
+        },
+        "c27f7c406cc897fa": {
+          "elo": 1728.1,
+          "rank": 148
+        },
+        "611f269792360fe8": {
+          "elo": 1727.9,
+          "rank": 149
+        },
+        "4b1539400ae4c2d7": {
+          "elo": 1726.7,
+          "rank": 150
+        },
+        "7f53f3d387f2f77c": {
+          "elo": 1726.5,
+          "rank": 151
+        },
+        "4146192fca609462": {
+          "elo": 1726.0,
+          "rank": 152
+        },
+        "8844a67a774f7f08": {
+          "elo": 1724.6,
+          "rank": 153
+        },
+        "839e04def0cc0ebb": {
+          "elo": 1724.5,
+          "rank": 154
+        },
+        "f8a1477dd2291990": {
+          "elo": 1723.8,
+          "rank": 155
+        },
+        "66e77091ce76b967": {
+          "elo": 1723.4,
+          "rank": 156
+        },
+        "579efaeeded7c5ed": {
+          "elo": 1722.9,
+          "rank": 157
+        },
+        "cc10107c50768c44": {
+          "elo": 1721.8,
+          "rank": 158
+        },
+        "3851c8b76a19326f": {
+          "elo": 1721.1,
+          "rank": 159
+        },
+        "bb5f2dde4d524fbe": {
+          "elo": 1718.5,
+          "rank": 160
+        },
+        "a5931004d8ce1e58": {
+          "elo": 1716.5,
+          "rank": 161
+        },
+        "32ddc885bee8f483": {
+          "elo": 1714.3,
+          "rank": 162
+        },
+        "6012a058899eac80": {
+          "elo": 1714.1,
+          "rank": 163
+        },
+        "738f56ffbe1c027f": {
+          "elo": 1713.9,
+          "rank": 164
+        },
+        "42f3994b19fdb64b": {
+          "elo": 1713.4,
+          "rank": 165
+        },
+        "b566ef8bf1e1f8ed": {
+          "elo": 1713.3,
+          "rank": 166
+        },
+        "29e1a44dbc2de619": {
+          "elo": 1712.2,
+          "rank": 167
+        },
+        "fca463d60e88acae": {
+          "elo": 1712.1,
+          "rank": 168
+        },
+        "640a37ba02e889d8": {
+          "elo": 1710.7,
+          "rank": 169
+        },
+        "61f61d9c3b2878c0": {
+          "elo": 1709.5,
+          "rank": 170
+        },
+        "0791c7761ef197dc": {
+          "elo": 1709.3,
+          "rank": 171
+        },
+        "d6b2ee10f151060a": {
+          "elo": 1709.1,
+          "rank": 172
+        },
+        "4f08526bf71a3822": {
+          "elo": 1709.0,
+          "rank": 173
+        },
+        "b9618e801b5c1f33": {
+          "elo": 1707.4,
+          "rank": 174
+        },
+        "e0bb4e87c178ad92": {
+          "elo": 1706.8,
+          "rank": 175
+        },
+        "0084410637606cf0": {
+          "elo": 1706.1,
+          "rank": 176
+        },
+        "b3cb1e35d67cd10e": {
+          "elo": 1705.6,
+          "rank": 177
+        },
+        "dffab522bb81331a": {
+          "elo": 1705.2,
+          "rank": 178
+        },
+        "2b8e14b5da096260": {
+          "elo": 1704.8,
+          "rank": 179
+        },
+        "48b39186200c4456": {
+          "elo": 1704.2,
+          "rank": 180
+        },
+        "765e98376a467b33": {
+          "elo": 1703.3,
+          "rank": 181
+        },
+        "710b6dc59f2c667c": {
+          "elo": 1703.1,
+          "rank": 182
+        },
+        "e34e49dedd1bae2a": {
+          "elo": 1702.0,
+          "rank": 183
+        },
+        "b0f7a9d74ff455f4": {
+          "elo": 1701.0,
+          "rank": 184
+        },
+        "dce017a843ab06fd": {
+          "elo": 1700.1,
+          "rank": 185
+        },
+        "2e118cda4102f945": {
+          "elo": 1700.0,
+          "rank": 186
+        },
+        "a1caf3f1280705de": {
+          "elo": 1699.8,
+          "rank": 187
+        },
+        "652b7756111829ec": {
+          "elo": 1699.3,
+          "rank": 188
+        },
+        "fcc57c8ade017fe1": {
+          "elo": 1697.6,
+          "rank": 189
+        },
+        "d7af7b19f7f8def1": {
+          "elo": 1696.9,
+          "rank": 190
+        },
+        "ca68586b20b52170": {
+          "elo": 1694.7,
+          "rank": 191
+        },
+        "0683ee75e6df58af": {
+          "elo": 1693.6,
+          "rank": 192
+        },
+        "ca479f36aa538ac9": {
+          "elo": 1693.3,
+          "rank": 193
+        },
+        "f028641ac27245ea": {
+          "elo": 1692.7,
+          "rank": 194
+        },
+        "072678390575693d": {
+          "elo": 1691.2,
+          "rank": 195
+        },
+        "3119587a6136815d": {
+          "elo": 1690.8,
+          "rank": 196
+        },
+        "9b6918ea2efce871": {
+          "elo": 1690.3,
+          "rank": 197
+        },
+        "da07fb8120185a5c": {
+          "elo": 1690.0,
+          "rank": 198
+        },
+        "ce52e0e87ab2eb07": {
+          "elo": 1689.8,
+          "rank": 199
+        },
+        "db4d12ce3b71a210": {
+          "elo": 1689.6,
+          "rank": 200
+        },
+        "a89b8409c1616393": {
+          "elo": 1689.5,
+          "rank": 201
+        },
+        "8b493642e3176f90": {
+          "elo": 1687.8,
+          "rank": 202
+        },
+        "46b23e07d173bd4c": {
+          "elo": 1685.6,
+          "rank": 203
+        },
+        "55a4215e9696128b": {
+          "elo": 1685.6,
+          "rank": 203
+        },
+        "910a80f25c09dd58": {
+          "elo": 1685.2,
+          "rank": 205
+        },
+        "2dac03f1e7b1fb21": {
+          "elo": 1684.7,
+          "rank": 206
+        },
+        "714997fe6a44e9ef": {
+          "elo": 1684.4,
+          "rank": 207
+        },
+        "5c89c98990fa50e4": {
+          "elo": 1684.4,
+          "rank": 207
+        },
+        "4c9fc7806eac6807": {
+          "elo": 1684.1,
+          "rank": 209
+        },
+        "90e0c90e189dc962": {
+          "elo": 1683.6,
+          "rank": 210
+        },
+        "ab85b14bc604cddb": {
+          "elo": 1683.3,
+          "rank": 211
+        },
+        "1ee84d93bb304897": {
+          "elo": 1682.7,
+          "rank": 212
+        },
+        "b48f61003c6b650f": {
+          "elo": 1682.4,
+          "rank": 213
+        },
+        "a4ec6a34c85e8fb8": {
+          "elo": 1682.1,
+          "rank": 214
+        },
+        "492af861904836ee": {
+          "elo": 1681.8,
+          "rank": 215
+        },
+        "177b934add30b0cc": {
+          "elo": 1681.5,
+          "rank": 216
+        },
+        "e5d90503293997e1": {
+          "elo": 1679.7,
+          "rank": 217
+        },
+        "2cc67438532141b2": {
+          "elo": 1679.6,
+          "rank": 218
+        },
+        "46bba8a70599e0d5": {
+          "elo": 1679.4,
+          "rank": 219
+        },
+        "fb57f68b48ff192b": {
+          "elo": 1679.3,
+          "rank": 220
+        },
+        "90b718976220bbef": {
+          "elo": 1678.4,
+          "rank": 221
+        },
+        "2b0c02b34ff9194c": {
+          "elo": 1678.0,
+          "rank": 222
+        },
+        "59032a8b88c61472": {
+          "elo": 1677.1,
+          "rank": 223
+        },
+        "38670d9725b2b644": {
+          "elo": 1677.0,
+          "rank": 224
+        },
+        "f4fbf926cabe825f": {
+          "elo": 1676.7,
+          "rank": 225
+        },
+        "4c53bb5baf32c992": {
+          "elo": 1676.5,
+          "rank": 226
+        },
+        "0e414e2940b2e00f": {
+          "elo": 1676.0,
+          "rank": 227
+        },
+        "64b523fa5d30373c": {
+          "elo": 1675.8,
+          "rank": 228
+        },
+        "4c6589d723287c72": {
+          "elo": 1675.3,
+          "rank": 229
+        },
+        "21ea6c6b03f396e0": {
+          "elo": 1673.1,
+          "rank": 230
+        },
+        "46473448f259731e": {
+          "elo": 1672.9,
+          "rank": 231
+        },
+        "cfca7e97ce743db4": {
+          "elo": 1672.3,
+          "rank": 232
+        },
+        "7692133b15ca1157": {
+          "elo": 1671.9,
+          "rank": 233
+        },
+        "61be7f7b9d5da9e8": {
+          "elo": 1671.2,
+          "rank": 234
+        },
+        "47dd802e5421bb84": {
+          "elo": 1670.7,
+          "rank": 235
+        },
+        "82fc6a02a95ce1ab": {
+          "elo": 1670.3,
+          "rank": 236
+        },
+        "b4dc25edd291fb8f": {
+          "elo": 1669.0,
+          "rank": 237
+        },
+        "1464f705c5dcfbd3": {
+          "elo": 1668.9,
+          "rank": 238
+        },
+        "11f9ddd4f6661339": {
+          "elo": 1668.3,
+          "rank": 239
+        },
+        "1205ab58c97b7a45": {
+          "elo": 1668.0,
+          "rank": 240
+        },
+        "61338994f78b5be6": {
+          "elo": 1667.8,
+          "rank": 241
+        },
+        "6615ec7986778352": {
+          "elo": 1667.3,
+          "rank": 242
+        },
+        "6c9f04df6bc41fdf": {
+          "elo": 1666.9,
+          "rank": 243
+        },
+        "2fa524ac77a51a1d": {
+          "elo": 1666.7,
+          "rank": 244
+        },
+        "76fe9e070ba5ef91": {
+          "elo": 1666.6,
+          "rank": 245
+        },
+        "e6029dd87d0c4790": {
+          "elo": 1665.7,
+          "rank": 246
+        },
+        "1d411c62cce52ffe": {
+          "elo": 1664.9,
+          "rank": 247
+        },
+        "0cecb9ad797a1c70": {
+          "elo": 1664.9,
+          "rank": 247
+        },
+        "ec0a842888b6374b": {
+          "elo": 1664.8,
+          "rank": 249
+        },
+        "1c47a877841daf6a": {
+          "elo": 1663.3,
+          "rank": 250
+        },
+        "993a69fb10da148a": {
+          "elo": 1662.8,
+          "rank": 251
+        },
+        "fe4c05f53c6f6752": {
+          "elo": 1662.7,
+          "rank": 252
+        },
+        "fbf9c654fe3a0684": {
+          "elo": 1661.7,
+          "rank": 253
+        },
+        "e2722c3009f7f0a9": {
+          "elo": 1661.4,
+          "rank": 254
+        },
+        "6bbe4adc298a30d9": {
+          "elo": 1661.3,
+          "rank": 255
+        },
+        "f779f2d1e24efa7f": {
+          "elo": 1660.9,
+          "rank": 256
+        },
+        "f741f37b8d106e08": {
+          "elo": 1660.9,
+          "rank": 256
+        },
+        "f87b35954aa17621": {
+          "elo": 1660.6,
+          "rank": 258
+        },
+        "a7e9aba95beb0cf1": {
+          "elo": 1660.4,
+          "rank": 259
+        },
+        "5844b712b1eff4c9": {
+          "elo": 1659.3,
+          "rank": 260
+        },
+        "b11d112619481aaf": {
+          "elo": 1659.3,
+          "rank": 260
+        },
+        "a1e5b338a4fe62a3": {
+          "elo": 1658.2,
+          "rank": 262
+        },
+        "32b74b3e6158d9db": {
+          "elo": 1657.4,
+          "rank": 263
+        },
+        "fc4817f520306663": {
+          "elo": 1657.1,
+          "rank": 264
+        },
+        "f37652b686c5b674": {
+          "elo": 1657.0,
+          "rank": 265
+        },
+        "0adf233c2124652a": {
+          "elo": 1656.8,
+          "rank": 266
+        },
+        "5cd91eca1ba5bc93": {
+          "elo": 1656.4,
+          "rank": 267
+        },
+        "1fa729c9af42663e": {
+          "elo": 1655.4,
+          "rank": 268
+        },
+        "8ffc4e5a927b071e": {
+          "elo": 1655.4,
+          "rank": 268
+        },
+        "eb1ebbbc20b41e20": {
+          "elo": 1655.2,
+          "rank": 270
+        },
+        "b5e164a2080cc3aa": {
+          "elo": 1654.6,
+          "rank": 271
+        },
+        "bc71bbb1b3933907": {
+          "elo": 1654.5,
+          "rank": 272
+        },
+        "3c9525e3393a2443": {
+          "elo": 1654.3,
+          "rank": 273
+        },
+        "8f81362b65ab29ff": {
+          "elo": 1652.3,
+          "rank": 274
+        },
+        "ae9156800b369f56": {
+          "elo": 1650.5,
+          "rank": 275
+        },
+        "261c4724ee974fad": {
+          "elo": 1650.2,
+          "rank": 276
+        },
+        "8477ca4ef2c0b136": {
+          "elo": 1649.7,
+          "rank": 277
+        },
+        "7e08045d962fc2de": {
+          "elo": 1649.5,
+          "rank": 278
+        },
+        "aeca1f34eb873894": {
+          "elo": 1649.2,
+          "rank": 279
+        },
+        "8916546b20527891": {
+          "elo": 1648.7,
+          "rank": 280
+        },
+        "09337e5bea3eb5fa": {
+          "elo": 1648.3,
+          "rank": 281
+        },
+        "df465501391bcf50": {
+          "elo": 1647.5,
+          "rank": 282
+        },
+        "674b78fce4219037": {
+          "elo": 1647.1,
+          "rank": 283
+        },
+        "99659af057aff1bd": {
+          "elo": 1646.9,
+          "rank": 284
+        },
+        "9c4eaf0ec3f8472c": {
+          "elo": 1646.9,
+          "rank": 284
+        },
+        "66a310dfae868a4c": {
+          "elo": 1644.7,
+          "rank": 286
+        },
+        "6d0628338aa5a5b0": {
+          "elo": 1644.6,
+          "rank": 287
+        },
+        "e5644b3dfb1822ca": {
+          "elo": 1643.3,
+          "rank": 288
+        },
+        "5e6fbfcf926baabb": {
+          "elo": 1642.8,
+          "rank": 289
+        },
+        "17d15461aa598c1d": {
+          "elo": 1642.5,
+          "rank": 290
+        },
+        "b233742038e642d8": {
+          "elo": 1642.4,
+          "rank": 291
+        },
+        "5f664995e1cb37ae": {
+          "elo": 1642.3,
+          "rank": 292
+        },
+        "a1e95489eaaa069b": {
+          "elo": 1642.0,
+          "rank": 293
+        },
+        "90995339e5304bc3": {
+          "elo": 1641.5,
+          "rank": 294
+        },
+        "948a6a7078bf8e48": {
+          "elo": 1641.3,
+          "rank": 295
+        },
+        "47c29af04375abe5": {
+          "elo": 1641.2,
+          "rank": 296
+        },
+        "61a29b5e4284baa0": {
+          "elo": 1640.5,
+          "rank": 297
+        },
+        "0755f241fee43344": {
+          "elo": 1640.4,
+          "rank": 298
+        },
+        "be1db10da3e8c77c": {
+          "elo": 1640.3,
+          "rank": 299
+        },
+        "dbc100d0ca161cb1": {
+          "elo": 1639.8,
+          "rank": 300
+        },
+        "d4048900a854e2e6": {
+          "elo": 1639.7,
+          "rank": 301
+        },
+        "a547ea1b75cee76e": {
+          "elo": 1639.6,
+          "rank": 302
+        },
+        "7d9bae45012f92c8": {
+          "elo": 1638.9,
+          "rank": 303
+        },
+        "dcaf867bea8510e3": {
+          "elo": 1637.1,
+          "rank": 304
+        },
+        "bc75baa96a3053f1": {
+          "elo": 1637.1,
+          "rank": 304
+        },
+        "7e0ef9e456368efe": {
+          "elo": 1637.0,
+          "rank": 306
+        },
+        "be53349614c15ab4": {
+          "elo": 1636.8,
+          "rank": 307
+        },
+        "f46759c627bcee49": {
+          "elo": 1635.1,
+          "rank": 308
+        },
+        "632de4c2ea48f353": {
+          "elo": 1635.0,
+          "rank": 309
+        },
+        "f54e04f541e9b478": {
+          "elo": 1634.2,
+          "rank": 310
+        },
+        "9fe527ea26517698": {
+          "elo": 1632.9,
+          "rank": 311
+        },
+        "da70186f773dc516": {
+          "elo": 1632.7,
+          "rank": 312
+        },
+        "64648ab43d848de3": {
+          "elo": 1632.6,
+          "rank": 313
+        },
+        "d2819465319d1016": {
+          "elo": 1631.9,
+          "rank": 314
+        },
+        "c20fc36381f973e6": {
+          "elo": 1631.8,
+          "rank": 315
+        },
+        "6b6b50529c4e7c11": {
+          "elo": 1631.7,
+          "rank": 316
+        },
+        "04f470ee9e22cdfc": {
+          "elo": 1631.1,
+          "rank": 317
+        },
+        "78ad77c27a01921b": {
+          "elo": 1631.0,
+          "rank": 318
+        },
+        "db6c68c76261420d": {
+          "elo": 1630.7,
+          "rank": 319
+        },
+        "4f9373dd7061dee6": {
+          "elo": 1630.0,
+          "rank": 320
+        },
+        "129b24156221ba39": {
+          "elo": 1629.5,
+          "rank": 321
+        },
+        "b9476e8d21dbc84b": {
+          "elo": 1629.0,
+          "rank": 322
+        },
+        "bad56708c35f735b": {
+          "elo": 1628.7,
+          "rank": 323
+        },
+        "30eca4bf05974c7a": {
+          "elo": 1628.5,
+          "rank": 324
+        },
+        "281e3dc04c33fde6": {
+          "elo": 1627.9,
+          "rank": 325
+        },
+        "59b7231e63463f4a": {
+          "elo": 1626.7,
+          "rank": 326
+        },
+        "cb1c90722e604be3": {
+          "elo": 1626.4,
+          "rank": 327
+        },
+        "983e889a393873c7": {
+          "elo": 1626.3,
+          "rank": 328
+        },
+        "b05c1d05a9bbb222": {
+          "elo": 1625.7,
+          "rank": 329
+        },
+        "53b531a39a4c94bc": {
+          "elo": 1625.4,
+          "rank": 330
+        },
+        "4dd1c8cc13fc624a": {
+          "elo": 1625.2,
+          "rank": 331
+        },
+        "a12a7d5000f74c8b": {
+          "elo": 1624.2,
+          "rank": 332
+        },
+        "4f968a37fad49a67": {
+          "elo": 1623.4,
+          "rank": 333
+        },
+        "6bf16ad846570630": {
+          "elo": 1623.2,
+          "rank": 334
+        },
+        "a3f8a879ee62f0a8": {
+          "elo": 1622.2,
+          "rank": 335
+        },
+        "dba59b9581effe9e": {
+          "elo": 1622.2,
+          "rank": 335
+        },
+        "cd59b735ed981c13": {
+          "elo": 1621.5,
+          "rank": 337
+        },
+        "364c1a8f9c9e77ec": {
+          "elo": 1620.9,
+          "rank": 338
+        },
+        "dac99f5281a8d1a7": {
+          "elo": 1620.3,
+          "rank": 339
+        },
+        "dcfad1856ff6e75c": {
+          "elo": 1620.3,
+          "rank": 339
+        },
+        "f6e2879beeb66a51": {
+          "elo": 1620.1,
+          "rank": 341
+        },
+        "c86386cee80a8ac1": {
+          "elo": 1618.8,
+          "rank": 342
+        },
+        "e78d10767091e2c3": {
+          "elo": 1618.1,
+          "rank": 343
+        },
+        "8ada9eeed4eb686c": {
+          "elo": 1617.8,
+          "rank": 344
+        },
+        "daa251e0846832fe": {
+          "elo": 1617.6,
+          "rank": 345
+        },
+        "39febe0878a1ef16": {
+          "elo": 1615.9,
+          "rank": 346
+        },
+        "16b99ac7d2257f33": {
+          "elo": 1615.8,
+          "rank": 347
+        },
+        "7d2db0466e2861c6": {
+          "elo": 1615.7,
+          "rank": 348
+        },
+        "56ed83897046c3e4": {
+          "elo": 1615.6,
+          "rank": 349
+        },
+        "71f49b0b9be48d8a": {
+          "elo": 1615.3,
+          "rank": 350
+        },
+        "bfd9e59bc01380b6": {
+          "elo": 1614.7,
+          "rank": 351
+        },
+        "f92430dc7d486fe9": {
+          "elo": 1614.6,
+          "rank": 352
+        },
+        "ea9dc935c7fd323c": {
+          "elo": 1614.4,
+          "rank": 353
+        },
+        "c00b6629649ae664": {
+          "elo": 1614.4,
+          "rank": 353
+        },
+        "cbb4011ddf2deaac": {
+          "elo": 1614.2,
+          "rank": 355
+        },
+        "c72c3c33890cf804": {
+          "elo": 1613.4,
+          "rank": 356
+        },
+        "9f4f3092059d0beb": {
+          "elo": 1612.8,
+          "rank": 357
+        },
+        "489338e7e51560ed": {
+          "elo": 1612.6,
+          "rank": 358
+        },
+        "e6a676dfd491936d": {
+          "elo": 1611.9,
+          "rank": 359
+        },
+        "7b7562c06b8a1f4a": {
+          "elo": 1610.6,
+          "rank": 360
+        },
+        "23e6e8e445631142": {
+          "elo": 1610.3,
+          "rank": 361
+        },
+        "6fb6d785adb3201b": {
+          "elo": 1610.3,
+          "rank": 361
+        },
+        "3b53e4596c5c9fb3": {
+          "elo": 1610.3,
+          "rank": 361
+        },
+        "c08b53030279b915": {
+          "elo": 1610.0,
+          "rank": 364
+        },
+        "7a4cca8929b6e4e3": {
+          "elo": 1609.7,
+          "rank": 365
+        },
+        "45318108fcd24fc2": {
+          "elo": 1609.3,
+          "rank": 366
+        },
+        "af0be6880650cc0b": {
+          "elo": 1608.4,
+          "rank": 367
+        },
+        "66af959a924485e0": {
+          "elo": 1608.2,
+          "rank": 368
+        },
+        "ddf0406d8ac53b60": {
+          "elo": 1608.1,
+          "rank": 369
+        },
+        "a8fd1b6bd31de04f": {
+          "elo": 1607.7,
+          "rank": 370
+        },
+        "d93d8127b1a8cc97": {
+          "elo": 1607.4,
+          "rank": 371
+        },
+        "9ad4501e95ba8a15": {
+          "elo": 1607.3,
+          "rank": 372
+        },
+        "31dceea6663d8e3c": {
+          "elo": 1606.0,
+          "rank": 373
+        },
+        "c39dcee128c93ca8": {
+          "elo": 1605.9,
+          "rank": 374
+        },
+        "8cfca02a985fede3": {
+          "elo": 1605.3,
+          "rank": 375
+        },
+        "b5c4cda7302700a0": {
+          "elo": 1604.9,
+          "rank": 376
+        },
+        "54543eb2a91e90d5": {
+          "elo": 1604.3,
+          "rank": 377
+        },
+        "5d9cc9d1ac7a9a52": {
+          "elo": 1604.1,
+          "rank": 378
+        },
+        "fc573716921f2ff2": {
+          "elo": 1603.2,
+          "rank": 379
+        },
+        "0400e16701698e3b": {
+          "elo": 1602.6,
+          "rank": 380
+        },
+        "4e15757626153acb": {
+          "elo": 1601.5,
+          "rank": 381
+        },
+        "1b15f0d4a2e00ab5": {
+          "elo": 1599.7,
+          "rank": 382
+        },
+        "74ba9e6a1ef9dc7e": {
+          "elo": 1599.6,
+          "rank": 383
+        },
+        "e19431589f55ab65": {
+          "elo": 1599.2,
+          "rank": 384
+        },
+        "7e05053c0ef70b70": {
+          "elo": 1597.4,
+          "rank": 385
+        },
+        "60810f5b599aa592": {
+          "elo": 1597.4,
+          "rank": 385
+        },
+        "a37cb54debdd4198": {
+          "elo": 1596.9,
+          "rank": 387
+        },
+        "676a931cd8d15693": {
+          "elo": 1596.5,
+          "rank": 388
+        },
+        "b755a3572b451de1": {
+          "elo": 1595.6,
+          "rank": 389
+        },
+        "cf55cb1cbb764ca7": {
+          "elo": 1594.0,
+          "rank": 390
+        },
+        "f1670c104e550513": {
+          "elo": 1592.6,
+          "rank": 391
+        },
+        "7d658f100b84d7f3": {
+          "elo": 1590.8,
+          "rank": 392
+        },
+        "10ee2c4030f70369": {
+          "elo": 1590.5,
+          "rank": 393
+        },
+        "74044dd2d69a0fb3": {
+          "elo": 1590.5,
+          "rank": 393
+        },
+        "c41de94c18fc833a": {
+          "elo": 1589.9,
+          "rank": 395
+        },
+        "a8d6ef9d09977343": {
+          "elo": 1589.4,
+          "rank": 396
+        },
+        "44f3050f8c2e148b": {
+          "elo": 1587.6,
+          "rank": 397
+        },
+        "dd7462b00afea2b6": {
+          "elo": 1587.5,
+          "rank": 398
+        },
+        "b6638601c867e085": {
+          "elo": 1587.4,
+          "rank": 399
+        },
+        "967ab9d3c5d53348": {
+          "elo": 1586.6,
+          "rank": 400
+        },
+        "e8808b6119febfdf": {
+          "elo": 1586.2,
+          "rank": 401
+        },
+        "912ccb5a10acf217": {
+          "elo": 1584.1,
+          "rank": 402
+        },
+        "442617a8e5b2e92f": {
+          "elo": 1583.8,
+          "rank": 403
+        },
+        "1da090ac023e9e5b": {
+          "elo": 1583.7,
+          "rank": 404
+        },
+        "57300b353911077a": {
+          "elo": 1583.3,
+          "rank": 405
+        },
+        "eccd46878191cd90": {
+          "elo": 1583.1,
+          "rank": 406
+        },
+        "5458bc90daaf5f72": {
+          "elo": 1583.0,
+          "rank": 407
+        },
+        "6405c1a313d7c934": {
+          "elo": 1583.0,
+          "rank": 407
+        },
+        "720e874a66cf74e7": {
+          "elo": 1582.8,
+          "rank": 409
+        },
+        "74f8f8040e872c60": {
+          "elo": 1582.6,
+          "rank": 410
+        },
+        "757a33364a84af70": {
+          "elo": 1581.7,
+          "rank": 411
+        },
+        "7c63d0396212ddd1": {
+          "elo": 1581.7,
+          "rank": 411
+        },
+        "c267d6bcf629ee98": {
+          "elo": 1581.6,
+          "rank": 413
+        },
+        "e7b64f9232306e06": {
+          "elo": 1581.4,
+          "rank": 414
+        },
+        "9a44163c9edb9c19": {
+          "elo": 1580.4,
+          "rank": 415
+        },
+        "8fad1c65772c2b7f": {
+          "elo": 1579.9,
+          "rank": 416
+        },
+        "f534f6c49f112325": {
+          "elo": 1579.8,
+          "rank": 417
+        },
+        "d93a206567e06214": {
+          "elo": 1579.3,
+          "rank": 418
+        },
+        "23afbe42bb7eae1a": {
+          "elo": 1579.2,
+          "rank": 419
+        },
+        "46bd8f623134c08c": {
+          "elo": 1577.6,
+          "rank": 420
+        },
+        "314f072d15201c7e": {
+          "elo": 1576.0,
+          "rank": 421
+        },
+        "ef59eb41e21ba739": {
+          "elo": 1574.7,
+          "rank": 422
+        },
+        "5052776f2d98140c": {
+          "elo": 1573.7,
+          "rank": 423
+        },
+        "fa5cd8a3c9f22b12": {
+          "elo": 1573.6,
+          "rank": 424
+        },
+        "849e96a090919ef1": {
+          "elo": 1573.4,
+          "rank": 425
+        },
+        "c30902acca970843": {
+          "elo": 1572.1,
+          "rank": 426
+        },
+        "f491a558eee12618": {
+          "elo": 1571.9,
+          "rank": 427
+        },
+        "a6663f27db4cb1eb": {
+          "elo": 1571.9,
+          "rank": 427
+        },
+        "1d3c13f84845dd11": {
+          "elo": 1571.7,
+          "rank": 429
+        },
+        "9976ebde09d9cb78": {
+          "elo": 1571.6,
+          "rank": 430
+        },
+        "2dcc2c1d71995fad": {
+          "elo": 1571.3,
+          "rank": 431
+        },
+        "0f331d8ff8f7030c": {
+          "elo": 1570.9,
+          "rank": 432
+        },
+        "52de0be8c9d9ae6d": {
+          "elo": 1570.7,
+          "rank": 433
+        },
+        "3fd35bbee401a203": {
+          "elo": 1570.7,
+          "rank": 433
+        },
+        "95330177f25b148b": {
+          "elo": 1569.0,
+          "rank": 435
+        },
+        "3f889b8fecfa0862": {
+          "elo": 1568.5,
+          "rank": 436
+        },
+        "59834142fc9055bf": {
+          "elo": 1568.5,
+          "rank": 436
+        },
+        "5260dc737d895765": {
+          "elo": 1567.6,
+          "rank": 438
+        },
+        "a2f183d7010409e0": {
+          "elo": 1566.9,
+          "rank": 439
+        },
+        "015743e659748b35": {
+          "elo": 1566.8,
+          "rank": 440
+        },
+        "16b97be84ba8e597": {
+          "elo": 1566.7,
+          "rank": 441
+        },
+        "e1b3f30ceac8d2b1": {
+          "elo": 1566.1,
+          "rank": 442
+        },
+        "2e10962fa35372bd": {
+          "elo": 1565.6,
+          "rank": 443
+        },
+        "64148205c1b671e4": {
+          "elo": 1565.5,
+          "rank": 444
+        },
+        "1eb8f618d53c89b8": {
+          "elo": 1563.9,
+          "rank": 445
+        },
+        "03ef6d42141b49cd": {
+          "elo": 1563.9,
+          "rank": 445
+        },
+        "d7b7dcad53194050": {
+          "elo": 1563.9,
+          "rank": 445
+        },
+        "6430e911adb82288": {
+          "elo": 1562.6,
+          "rank": 448
+        },
+        "735c2c71cc85a7fd": {
+          "elo": 1562.5,
+          "rank": 449
+        },
+        "eb291e9335165f5f": {
+          "elo": 1562.1,
+          "rank": 450
+        },
+        "eb3e4927cdb31f57": {
+          "elo": 1561.0,
+          "rank": 451
+        },
+        "0dcc862682f3b52f": {
+          "elo": 1560.8,
+          "rank": 452
+        },
+        "ec07453a46e3120a": {
+          "elo": 1560.3,
+          "rank": 453
+        },
+        "59a52bdef5ab3589": {
+          "elo": 1560.0,
+          "rank": 454
+        },
+        "d48f3acaef6e3616": {
+          "elo": 1559.9,
+          "rank": 455
+        },
+        "3f553351101fbeeb": {
+          "elo": 1559.6,
+          "rank": 456
+        },
+        "f1ccf27152fe246d": {
+          "elo": 1559.5,
+          "rank": 457
+        },
+        "04a19af659609ac0": {
+          "elo": 1558.5,
+          "rank": 458
+        },
+        "a52e8d7f45e78025": {
+          "elo": 1558.4,
+          "rank": 459
+        },
+        "a5318bff7ae4e5e3": {
+          "elo": 1557.1,
+          "rank": 460
+        },
+        "9a75ba2f405a1f39": {
+          "elo": 1556.8,
+          "rank": 461
+        },
+        "b76090e3fcb70710": {
+          "elo": 1555.9,
+          "rank": 462
+        },
+        "a416cf3000491482": {
+          "elo": 1555.8,
+          "rank": 463
+        },
+        "e6e13ecf6f0ec477": {
+          "elo": 1555.6,
+          "rank": 464
+        },
+        "46037b11ad671fba": {
+          "elo": 1555.5,
+          "rank": 465
+        },
+        "3a0a481a954f8282": {
+          "elo": 1554.5,
+          "rank": 466
+        },
+        "bea3b3ce3ffe76ad": {
+          "elo": 1554.3,
+          "rank": 467
+        },
+        "ca9e8e1a3e8ca699": {
+          "elo": 1553.7,
+          "rank": 468
+        },
+        "4d776bdd473776ce": {
+          "elo": 1553.6,
+          "rank": 469
+        },
+        "aa5c2fe08729e795": {
+          "elo": 1553.4,
+          "rank": 470
+        },
+        "f137c5b1ad07cbb2": {
+          "elo": 1551.0,
+          "rank": 471
+        },
+        "fa7060c18dda4e89": {
+          "elo": 1550.9,
+          "rank": 472
+        },
+        "efae28845ae06355": {
+          "elo": 1550.2,
+          "rank": 473
+        },
+        "a2a5062c84358346": {
+          "elo": 1548.6,
+          "rank": 474
+        },
+        "6a939ef3d96afb1e": {
+          "elo": 1547.6,
+          "rank": 475
+        },
+        "66cf0211cdb3251f": {
+          "elo": 1547.2,
+          "rank": 476
+        },
+        "85561cb9a2909f61": {
+          "elo": 1547.0,
+          "rank": 477
+        },
+        "151b27270aa67814": {
+          "elo": 1546.8,
+          "rank": 478
+        },
+        "84a982ce815bd7e2": {
+          "elo": 1546.6,
+          "rank": 479
+        },
+        "73d50622f8c2f880": {
+          "elo": 1546.1,
+          "rank": 480
+        },
+        "cae530b92797afde": {
+          "elo": 1545.3,
+          "rank": 481
+        },
+        "79577687b7cdf188": {
+          "elo": 1545.1,
+          "rank": 482
+        },
+        "116bb20e9c116df2": {
+          "elo": 1544.2,
+          "rank": 483
+        },
+        "2fb695df381e6f57": {
+          "elo": 1543.6,
+          "rank": 484
+        },
+        "58c30694f2f91f0f": {
+          "elo": 1543.0,
+          "rank": 485
+        },
+        "4aaa2e5104e7e079": {
+          "elo": 1542.8,
+          "rank": 486
+        },
+        "22dd0e369bc7c77f": {
+          "elo": 1542.6,
+          "rank": 487
+        },
+        "c415fb9485f0de54": {
+          "elo": 1542.2,
+          "rank": 488
+        },
+        "0b4bc600dea33039": {
+          "elo": 1542.1,
+          "rank": 489
+        },
+        "940ab2d0a3638245": {
+          "elo": 1541.4,
+          "rank": 490
+        },
+        "e07ffe741a58fbf2": {
+          "elo": 1541.0,
+          "rank": 491
+        },
+        "2237a49289ce0edd": {
+          "elo": 1541.0,
+          "rank": 491
+        },
+        "1f5a5c1e545e4bc6": {
+          "elo": 1540.3,
+          "rank": 493
+        },
+        "327c11970a315a92": {
+          "elo": 1540.2,
+          "rank": 494
+        },
+        "9e1791d1b032d022": {
+          "elo": 1540.1,
+          "rank": 495
+        },
+        "1e21f8a92a161b67": {
+          "elo": 1539.4,
+          "rank": 496
+        },
+        "63db8cf9fa9508e6": {
+          "elo": 1538.9,
+          "rank": 497
+        },
+        "4b3ab1e859e27b09": {
+          "elo": 1538.4,
+          "rank": 498
+        },
+        "357f355ef7cf81b8": {
+          "elo": 1538.3,
+          "rank": 499
+        },
+        "117572160e687ba8": {
+          "elo": 1537.8,
+          "rank": 500
+        },
+        "4c5ed5bc7a063eb1": {
+          "elo": 1537.6,
+          "rank": 501
+        },
+        "dabd8b0ee36ccb48": {
+          "elo": 1536.5,
+          "rank": 502
+        },
+        "164450610d19dc41": {
+          "elo": 1536.2,
+          "rank": 503
+        },
+        "d8d26fa34250bea9": {
+          "elo": 1536.1,
+          "rank": 504
+        },
+        "9fb1d1b6f81e0c52": {
+          "elo": 1535.3,
+          "rank": 505
+        },
+        "28361d13ebaf5fef": {
+          "elo": 1535.1,
+          "rank": 506
+        },
+        "db9537d1c3f03bbe": {
+          "elo": 1534.5,
+          "rank": 507
+        },
+        "8a786688e41f5f02": {
+          "elo": 1533.6,
+          "rank": 508
+        },
+        "49cf23ad19477c71": {
+          "elo": 1533.6,
+          "rank": 508
+        },
+        "3ad6d1cd873bdad4": {
+          "elo": 1531.6,
+          "rank": 510
+        },
+        "27dcca90496ed6ad": {
+          "elo": 1531.2,
+          "rank": 511
+        },
+        "234a68fbb083678a": {
+          "elo": 1530.2,
+          "rank": 512
+        },
+        "d7d3e870fcc1d7eb": {
+          "elo": 1529.5,
+          "rank": 513
+        },
+        "c3a6530284ef1c05": {
+          "elo": 1528.9,
+          "rank": 514
+        },
+        "a83134638006280b": {
+          "elo": 1527.6,
+          "rank": 515
+        },
+        "d5e739a1db04fd87": {
+          "elo": 1526.9,
+          "rank": 516
+        },
+        "cce055846967fd78": {
+          "elo": 1526.9,
+          "rank": 516
+        },
+        "91db1603a9ab5c8f": {
+          "elo": 1526.3,
+          "rank": 518
+        },
+        "92a845fab909cea5": {
+          "elo": 1526.3,
+          "rank": 518
+        },
+        "5dd2924b08567752": {
+          "elo": 1525.4,
+          "rank": 520
+        },
+        "d1b2ed3956972121": {
+          "elo": 1525.3,
+          "rank": 521
+        },
+        "0c01d8c2bfbec77f": {
+          "elo": 1525.1,
+          "rank": 522
+        },
+        "808f454e4a7f6181": {
+          "elo": 1524.6,
+          "rank": 523
+        },
+        "0f4335b36161fbde": {
+          "elo": 1523.5,
+          "rank": 524
+        },
+        "b5caf764568e011a": {
+          "elo": 1523.4,
+          "rank": 525
+        },
+        "39532e9287d35525": {
+          "elo": 1522.2,
+          "rank": 526
+        },
+        "679b738462240c56": {
+          "elo": 1521.4,
+          "rank": 527
+        },
+        "d8030c68455e0a40": {
+          "elo": 1521.2,
+          "rank": 528
+        },
+        "916ad417f10f6dc8": {
+          "elo": 1521.0,
+          "rank": 529
+        },
+        "259e4541b3b36cf0": {
+          "elo": 1520.9,
+          "rank": 530
+        },
+        "61a18606a38f9bfa": {
+          "elo": 1520.8,
+          "rank": 531
+        },
+        "8ae9b7b495b04f9f": {
+          "elo": 1520.5,
+          "rank": 532
+        },
+        "f34025866b895de4": {
+          "elo": 1520.5,
+          "rank": 532
+        },
+        "30acf515e7797673": {
+          "elo": 1519.5,
+          "rank": 534
+        },
+        "edc88993cf87bf5e": {
+          "elo": 1519.0,
+          "rank": 535
+        },
+        "323bbe509ad7b676": {
+          "elo": 1518.6,
+          "rank": 536
+        },
+        "d571722f8801acd8": {
+          "elo": 1518.2,
+          "rank": 537
+        },
+        "4c1ebfb2f6964854": {
+          "elo": 1517.7,
+          "rank": 538
+        },
+        "5665fbbb3688964b": {
+          "elo": 1517.7,
+          "rank": 538
+        },
+        "afd642a86a11ecce": {
+          "elo": 1517.6,
+          "rank": 540
+        },
+        "eab22342e7c16f55": {
+          "elo": 1516.7,
+          "rank": 541
+        },
+        "7363ebdfb630820d": {
+          "elo": 1516.2,
+          "rank": 542
+        },
+        "e1dc495f55637358": {
+          "elo": 1515.7,
+          "rank": 543
+        },
+        "473fc0a345acd206": {
+          "elo": 1515.1,
+          "rank": 544
+        },
+        "a2c55ed4b3952889": {
+          "elo": 1513.5,
+          "rank": 545
+        },
+        "b9346dbf5c8deca9": {
+          "elo": 1513.4,
+          "rank": 546
+        },
+        "91b63ae62020579f": {
+          "elo": 1511.5,
+          "rank": 547
+        },
+        "13c751973e4b346a": {
+          "elo": 1510.2,
+          "rank": 548
+        },
+        "444ca89227bd3aa7": {
+          "elo": 1510.1,
+          "rank": 549
+        },
+        "16715e1d86d23c13": {
+          "elo": 1506.2,
+          "rank": 550
+        },
+        "920c9f6bc2eb7573": {
+          "elo": 1505.6,
+          "rank": 551
+        },
+        "941d5883e665d823": {
+          "elo": 1505.2,
+          "rank": 552
+        },
+        "8aa44ad816a63e3b": {
+          "elo": 1502.2,
+          "rank": 553
+        },
+        "7846b332408511de": {
+          "elo": 1502.0,
+          "rank": 554
+        },
+        "a545ae9aeb5c0747": {
+          "elo": 1500.6,
+          "rank": 555
+        },
+        "3d65f83092ad0469": {
+          "elo": 1499.6,
+          "rank": 556
+        },
+        "f2e2226035fd4f9b": {
+          "elo": 1499.5,
+          "rank": 557
+        },
+        "ff620ce705563250": {
+          "elo": 1499.0,
+          "rank": 558
+        },
+        "2a7bf37996516cc5": {
+          "elo": 1497.5,
+          "rank": 559
+        },
+        "ec93f075fea4e2c8": {
+          "elo": 1497.1,
+          "rank": 560
+        },
+        "02ef0a044bc72492": {
+          "elo": 1496.0,
+          "rank": 561
+        },
+        "e292d2275a4d715a": {
+          "elo": 1495.8,
+          "rank": 562
+        },
+        "1dc3f5044c253147": {
+          "elo": 1492.8,
+          "rank": 563
+        },
+        "0f5dcfe07c08abc4": {
+          "elo": 1490.4,
+          "rank": 564
+        },
+        "1ee3de5382de6aef": {
+          "elo": 1490.2,
+          "rank": 565
+        },
+        "a84d24821abe97f0": {
+          "elo": 1489.1,
+          "rank": 566
+        },
+        "e9e2c26c95c6d909": {
+          "elo": 1488.9,
+          "rank": 567
+        },
+        "5cf8f091085d9e15": {
+          "elo": 1488.7,
+          "rank": 568
+        },
+        "66335d644fa44cfa": {
+          "elo": 1488.6,
+          "rank": 569
+        },
+        "8959e5e13d183f21": {
+          "elo": 1488.4,
+          "rank": 570
+        },
+        "4cdbc5c09167e880": {
+          "elo": 1488.3,
+          "rank": 571
+        },
+        "01fa6e515df838e8": {
+          "elo": 1488.0,
+          "rank": 572
+        },
+        "82a725a3b6ac0ff5": {
+          "elo": 1487.6,
+          "rank": 573
+        },
+        "8b4ec350d17ed597": {
+          "elo": 1486.4,
+          "rank": 574
+        },
+        "4cfdb16987511a80": {
+          "elo": 1486.0,
+          "rank": 575
+        },
+        "d863e9b57450bd14": {
+          "elo": 1484.1,
+          "rank": 576
+        },
+        "277265fdcbca658d": {
+          "elo": 1483.2,
+          "rank": 577
+        },
+        "c697310dfa17e277": {
+          "elo": 1481.4,
+          "rank": 578
+        },
+        "b229a4ffef98093e": {
+          "elo": 1479.7,
+          "rank": 579
+        },
+        "923cc009c2d0a6b2": {
+          "elo": 1479.4,
+          "rank": 580
+        },
+        "9e71dd65a2a9ce4c": {
+          "elo": 1475.0,
+          "rank": 581
+        },
+        "947419a1b0cdbd44": {
+          "elo": 1474.2,
+          "rank": 582
+        },
+        "a9493447d79fd3f9": {
+          "elo": 1473.1,
+          "rank": 583
+        },
+        "875d3876f40ebba3": {
+          "elo": 1470.8,
+          "rank": 584
+        },
+        "f9eac41ce7ebf3b6": {
+          "elo": 1469.5,
+          "rank": 585
+        },
+        "887003275c4a5358": {
+          "elo": 1468.6,
+          "rank": 586
+        },
+        "b8721259f14a3d7a": {
+          "elo": 1468.1,
+          "rank": 587
+        },
+        "a7708354cef4982d": {
+          "elo": 1460.8,
+          "rank": 588
+        },
+        "888a980c484fa880": {
+          "elo": 1455.3,
+          "rank": 589
+        },
+        "330159690153105e": {
+          "elo": 1453.9,
+          "rank": 590
+        },
+        "e9e9833fba484a78": {
+          "elo": 1447.1,
+          "rank": 591
+        },
+        "7f304e5d25cea930": {
+          "elo": 1441.5,
+          "rank": 592
+        },
+        "d6733b36c8156197": {
+          "elo": 1439.5,
+          "rank": 593
+        },
+        "7eb79ff663db023d": {
+          "elo": 1433.7,
+          "rank": 594
+        },
+        "417fdbb79fdcde96": {
+          "elo": 1431.7,
+          "rank": 595
+        },
+        "9da49a9913d8158b": {
+          "elo": 1427.9,
+          "rank": 596
+        },
+        "8422e3df24be829d": {
+          "elo": 1427.0,
+          "rank": 597
+        },
+        "1e4ab1442cf2f117": {
+          "elo": 1424.6,
+          "rank": 598
+        },
+        "91334024b5bf7317": {
+          "elo": 1423.7,
+          "rank": 599
+        },
+        "17624747adf6dc50": {
+          "elo": 1409.0,
+          "rank": 600
+        },
+        "51e94651d4ecdc32": {
+          "elo": 1404.7,
+          "rank": 601
+        },
+        "501a2a7155d56fda": {
+          "elo": 1400.2,
+          "rank": 602
+        },
+        "d8b34a768a692e22": {
+          "elo": 1399.9,
+          "rank": 603
+        },
+        "ef5b566dd3450932": {
+          "elo": 1393.4,
+          "rank": 604
+        },
+        "76a1ef1932d9f93f": {
+          "elo": 1385.9,
+          "rank": 605
+        },
+        "338de6336090961b": {
+          "elo": 1382.4,
+          "rank": 606
+        },
+        "dac6d1f94565f6c3": {
+          "elo": 1380.2,
+          "rank": 607
+        },
+        "fad66f6a5101060b": {
+          "elo": 1369.0,
+          "rank": 608
+        },
+        "48c640da66c1bf0c": {
+          "elo": 1367.5,
+          "rank": 609
+        },
+        "0e5477014562b780": {
+          "elo": 1356.1,
+          "rank": 610
+        }
+      }
+    },
+    "nations": {
+      "date": "2026-11-17",
+      "rows": {
+        "20a8df9b76033617": {
+          "elo": 2051.9,
+          "rank": 1
+        },
+        "707fe00aa123eb0b": {
+          "elo": 1974.4,
+          "rank": 2
+        },
+        "354bf98925838ca6": {
+          "elo": 1954.9,
+          "rank": 3
+        },
+        "e3772ac4b4db87b4": {
+          "elo": 1946.2,
+          "rank": 4
+        },
+        "a495190bcc2ef411": {
+          "elo": 1902.9,
+          "rank": 5
+        },
+        "41937b20fbe8c71d": {
+          "elo": 1872.0,
+          "rank": 6
+        },
+        "32e087f099be121c": {
+          "elo": 1852.1,
+          "rank": 7
+        },
+        "fb61c8a8eba24117": {
+          "elo": 1849.3,
+          "rank": 8
+        },
+        "37497aa5a2272c49": {
+          "elo": 1846.0,
+          "rank": 9
+        },
+        "17d53e0e6a68acdf": {
+          "elo": 1844.4,
+          "rank": 10
+        },
+        "fcf29f6cad323270": {
+          "elo": 1844.3,
+          "rank": 11
+        },
+        "5cb4c9d828175ed3": {
+          "elo": 1841.9,
+          "rank": 12
+        },
+        "889224e3fca24a6a": {
+          "elo": 1836.8,
+          "rank": 13
+        },
+        "ad79ef0f076d3a68": {
+          "elo": 1815.4,
+          "rank": 14
+        },
+        "77dcd849e550afec": {
+          "elo": 1808.0,
+          "rank": 15
+        },
+        "ceafb51e2b0783d5": {
+          "elo": 1807.2,
+          "rank": 16
+        },
+        "2f73739960648665": {
+          "elo": 1807.0,
+          "rank": 17
+        },
+        "04653e650280742f": {
+          "elo": 1796.7,
+          "rank": 18
+        },
+        "768685ca582abd0a": {
+          "elo": 1795.3,
+          "rank": 19
+        },
+        "d8973b8edfe5e321": {
+          "elo": 1787.4,
+          "rank": 20
+        },
+        "d7e0453bb4af8700": {
+          "elo": 1780.4,
+          "rank": 21
+        },
+        "988455e67df7cd81": {
+          "elo": 1769.3,
+          "rank": 22
+        },
+        "cd6a7b8768528485": {
+          "elo": 1761.3,
+          "rank": 23
+        },
+        "1e36b31e788231fb": {
+          "elo": 1753.4,
+          "rank": 24
+        },
+        "1c39abf68e93e438": {
+          "elo": 1748.6,
+          "rank": 25
+        },
+        "89da124e04dfe1ad": {
+          "elo": 1747.7,
+          "rank": 26
+        },
+        "66b98924b384b40a": {
+          "elo": 1739.7,
+          "rank": 27
+        },
+        "09f199d25132204e": {
+          "elo": 1735.7,
+          "rank": 28
+        },
+        "9742d008c420ec9d": {
+          "elo": 1733.9,
+          "rank": 29
+        },
+        "db800e86e9f303e7": {
+          "elo": 1733.2,
+          "rank": 30
+        },
+        "a2238e91907fa243": {
+          "elo": 1728.7,
+          "rank": 31
+        },
+        "ffb0eaf998e6b2c3": {
+          "elo": 1726.6,
+          "rank": 32
+        },
+        "6f49c31192f5681e": {
+          "elo": 1717.1,
+          "rank": 33
+        },
+        "1bf429f94068620b": {
+          "elo": 1708.7,
+          "rank": 34
+        },
+        "bd6acc8626d118ae": {
+          "elo": 1706.9,
+          "rank": 35
+        },
+        "4902a456caa9a4ea": {
+          "elo": 1702.4,
+          "rank": 36
+        },
+        "c63f9b22131e6e55": {
+          "elo": 1701.3,
+          "rank": 37
+        },
+        "1aed9ecc6e1be8ea": {
+          "elo": 1696.5,
+          "rank": 38
+        },
+        "71a45296474d608f": {
+          "elo": 1684.8,
+          "rank": 39
+        },
+        "daa6a489dbca7a13": {
+          "elo": 1684.6,
+          "rank": 40
+        },
+        "593905b31972f6ff": {
+          "elo": 1683.5,
+          "rank": 41
+        },
+        "83ef3e6cee83cb88": {
+          "elo": 1680.3,
+          "rank": 42
+        },
+        "d7153e6702b4ea48": {
+          "elo": 1678.5,
+          "rank": 43
+        },
+        "72ddd2b619af6d6a": {
+          "elo": 1677.3,
+          "rank": 44
+        },
+        "5eedd6a16ab862cb": {
+          "elo": 1675.1,
+          "rank": 45
+        },
+        "73a7ddd505f2fc2c": {
+          "elo": 1673.1,
+          "rank": 46
+        },
+        "674027e17b0ed64e": {
+          "elo": 1668.2,
+          "rank": 47
+        },
+        "e2ff49d5209adefb": {
+          "elo": 1666.0,
+          "rank": 48
+        },
+        "a4842f0234d7270b": {
+          "elo": 1660.4,
+          "rank": 49
+        },
+        "35fda17ff05f63e9": {
+          "elo": 1657.7,
+          "rank": 50
+        },
+        "d115b8d5acb8386b": {
+          "elo": 1654.9,
+          "rank": 51
+        },
+        "f14e46ce7d094f93": {
+          "elo": 1654.2,
+          "rank": 52
+        },
+        "5aa588714ab4cbfd": {
+          "elo": 1649.9,
+          "rank": 53
+        },
+        "c951ec00f123510a": {
+          "elo": 1646.2,
+          "rank": 54
+        },
+        "e71b56d92347386f": {
+          "elo": 1646.0,
+          "rank": 55
+        },
+        "d1aa0503612aa416": {
+          "elo": 1633.2,
+          "rank": 56
+        },
+        "3ed104337eb1dfb7": {
+          "elo": 1632.4,
+          "rank": 57
+        },
+        "11760e1aac4396e1": {
+          "elo": 1629.8,
+          "rank": 58
+        },
+        "ff95dc990b9440c8": {
+          "elo": 1627.7,
+          "rank": 59
+        },
+        "9461dd94ebb7643e": {
+          "elo": 1616.7,
+          "rank": 60
+        },
+        "c14c36dffca61b07": {
+          "elo": 1604.5,
+          "rank": 61
+        },
+        "6d31bf00d7eddc6a": {
+          "elo": 1600.8,
+          "rank": 62
+        },
+        "62ac59b7255ce5ff": {
+          "elo": 1596.9,
+          "rank": 63
+        },
+        "5ff03b7273b1808e": {
+          "elo": 1595.6,
+          "rank": 64
+        },
+        "edf404d0db32652d": {
+          "elo": 1595.5,
+          "rank": 65
+        },
+        "317dbac90743c3e5": {
+          "elo": 1594.2,
+          "rank": 66
+        },
+        "36c57243155b80cf": {
+          "elo": 1590.8,
+          "rank": 67
+        },
+        "9d4ac43d5e24e3d0": {
+          "elo": 1587.8,
+          "rank": 68
+        },
+        "1fef42909247a6c2": {
+          "elo": 1586.7,
+          "rank": 69
+        },
+        "d477bed049fb7441": {
+          "elo": 1579.1,
+          "rank": 70
+        },
+        "b17fc6f05c078b63": {
+          "elo": 1577.0,
+          "rank": 71
+        },
+        "d2eaf2aa1512d659": {
+          "elo": 1575.1,
+          "rank": 72
+        },
+        "05a15c18a2038b35": {
+          "elo": 1574.7,
+          "rank": 73
+        },
+        "349507e41dd8c71c": {
+          "elo": 1568.8,
+          "rank": 74
+        },
+        "3ae11c725c30009d": {
+          "elo": 1566.5,
+          "rank": 75
+        },
+        "a42522a0cdd6e41a": {
+          "elo": 1565.9,
+          "rank": 76
+        },
+        "b47b54fd3a460f43": {
+          "elo": 1565.3,
+          "rank": 77
+        },
+        "8e40809e474f3e07": {
+          "elo": 1564.3,
+          "rank": 78
+        },
+        "373616e39fb47d9a": {
+          "elo": 1562.2,
+          "rank": 79
+        },
+        "e92904bce8026b3c": {
+          "elo": 1552.1,
+          "rank": 80
+        },
+        "b6c149c3e00467fb": {
+          "elo": 1550.3,
+          "rank": 81
+        },
+        "b9967e88983d8514": {
+          "elo": 1546.2,
+          "rank": 82
+        },
+        "95cb62724475a0d2": {
+          "elo": 1545.1,
+          "rank": 83
+        },
+        "bc88a24030a15bde": {
+          "elo": 1544.5,
+          "rank": 84
+        },
+        "d6b897fd145a64fb": {
+          "elo": 1540.9,
+          "rank": 85
+        },
+        "8a4bf12e17b2be59": {
+          "elo": 1540.1,
+          "rank": 86
+        },
+        "4d206a8103d3d20a": {
+          "elo": 1539.0,
+          "rank": 87
+        },
+        "279c771ae60c33fc": {
+          "elo": 1536.8,
+          "rank": 88
+        },
+        "dcf25ed56c956618": {
+          "elo": 1535.1,
+          "rank": 89
+        },
+        "a40a9be00a9ae956": {
+          "elo": 1534.1,
+          "rank": 90
+        },
+        "79b9d273ac6d2488": {
+          "elo": 1533.0,
+          "rank": 91
+        },
+        "a06dcd71328fd2b4": {
+          "elo": 1532.0,
+          "rank": 92
+        },
+        "765b46e79beff128": {
+          "elo": 1530.2,
+          "rank": 93
+        },
+        "a001af75ee89582f": {
+          "elo": 1529.6,
+          "rank": 94
+        },
+        "4c197dfd67f1ed79": {
+          "elo": 1526.6,
+          "rank": 95
+        },
+        "5caa7f811b5aff6e": {
+          "elo": 1522.7,
+          "rank": 96
+        },
+        "f0f524ff3b9cf7a3": {
+          "elo": 1520.4,
+          "rank": 97
+        },
+        "57e2570de83ad841": {
+          "elo": 1519.9,
+          "rank": 98
+        },
+        "a2b7c120c93a01e6": {
+          "elo": 1514.7,
+          "rank": 99
+        },
+        "66f1a98a952d50fc": {
+          "elo": 1512.8,
+          "rank": 100
+        },
+        "7c39974f44b2b129": {
+          "elo": 1511.2,
+          "rank": 101
+        },
+        "c78791a3f0e109d3": {
+          "elo": 1510.6,
+          "rank": 102
+        },
+        "07090aa7d613105d": {
+          "elo": 1510.2,
+          "rank": 103
+        },
+        "2f2f9b6d0a324814": {
+          "elo": 1508.4,
+          "rank": 104
+        },
+        "259a6e935b848823": {
+          "elo": 1507.0,
+          "rank": 105
+        },
+        "e5bb59a2731998ca": {
+          "elo": 1503.2,
+          "rank": 106
+        },
+        "35536a41b209715d": {
+          "elo": 1502.1,
+          "rank": 107
+        },
+        "93295b0c76b900da": {
+          "elo": 1495.5,
+          "rank": 108
+        },
+        "b3c92eecf0aa1905": {
+          "elo": 1491.5,
+          "rank": 109
+        },
+        "ecae78abec522d0f": {
+          "elo": 1488.0,
+          "rank": 110
+        },
+        "e2ac50f5a2be0f73": {
+          "elo": 1480.4,
+          "rank": 111
+        },
+        "bbb7ef7f2ec9557d": {
+          "elo": 1479.8,
+          "rank": 112
+        },
+        "c484b137e2d18229": {
+          "elo": 1478.4,
+          "rank": 113
+        },
+        "55949d4c16632f1c": {
+          "elo": 1476.0,
+          "rank": 114
+        },
+        "80eaf3087b0b0414": {
+          "elo": 1474.7,
+          "rank": 115
+        },
+        "673b1cf863c8e2d1": {
+          "elo": 1473.0,
+          "rank": 116
+        },
+        "681101d8f9fa4e5e": {
+          "elo": 1471.1,
+          "rank": 117
+        },
+        "9113c6c0c1f9cb53": {
+          "elo": 1469.7,
+          "rank": 118
+        },
+        "b07cb9a2b24832a8": {
+          "elo": 1467.5,
+          "rank": 119
+        },
+        "6687e1896dd857dc": {
+          "elo": 1467.1,
+          "rank": 120
+        },
+        "4812648c8a890c18": {
+          "elo": 1464.5,
+          "rank": 121
+        },
+        "fe23c52dc2441843": {
+          "elo": 1464.4,
+          "rank": 122
+        },
+        "1f8dc1a6076e90fb": {
+          "elo": 1464.0,
+          "rank": 123
+        },
+        "479fb34bdbf4aba9": {
+          "elo": 1463.6,
+          "rank": 124
+        },
+        "5922f5ceeff38bcf": {
+          "elo": 1463.4,
+          "rank": 125
+        },
+        "1193ba31f109ecfd": {
+          "elo": 1462.4,
+          "rank": 126
+        },
+        "c909b138eba89ecf": {
+          "elo": 1459.3,
+          "rank": 127
+        },
+        "7e380be8dc28d725": {
+          "elo": 1458.2,
+          "rank": 128
+        },
+        "50df2d658581499e": {
+          "elo": 1455.1,
+          "rank": 129
+        },
+        "3fa9b2dd85d217dd": {
+          "elo": 1455.1,
+          "rank": 129
+        },
+        "fbaa3c3e9e1bbf9f": {
+          "elo": 1454.3,
+          "rank": 131
+        },
+        "30949d5f4a69766c": {
+          "elo": 1452.8,
+          "rank": 132
+        },
+        "a84f56f2e6a77ecb": {
+          "elo": 1448.6,
+          "rank": 133
+        },
+        "f92bcb6a06d2ec7c": {
+          "elo": 1437.5,
+          "rank": 134
+        },
+        "0ce65b26dcd3c08e": {
+          "elo": 1436.4,
+          "rank": 135
+        },
+        "1ed5dd9d833f675b": {
+          "elo": 1434.1,
+          "rank": 136
+        },
+        "bfe79debcedda1c1": {
+          "elo": 1433.4,
+          "rank": 137
+        },
+        "7266a1da7e3a6739": {
+          "elo": 1429.6,
+          "rank": 138
+        },
+        "3ad2dd829664a86f": {
+          "elo": 1425.0,
+          "rank": 139
+        },
+        "d16ad2dcc6af8252": {
+          "elo": 1423.2,
+          "rank": 140
+        },
+        "854ccc29cc22ef95": {
+          "elo": 1423.2,
+          "rank": 140
+        },
+        "4617585b8749a71b": {
+          "elo": 1420.3,
+          "rank": 142
+        },
+        "35f005157cfd1338": {
+          "elo": 1416.7,
+          "rank": 143
+        },
+        "ff3ea3bec1823587": {
+          "elo": 1414.6,
+          "rank": 144
+        },
+        "180c89bf50c8b29d": {
+          "elo": 1413.0,
+          "rank": 145
+        },
+        "ac33d641f4c9d9de": {
+          "elo": 1412.1,
+          "rank": 146
+        },
+        "85fa355bdb4f46fa": {
+          "elo": 1409.4,
+          "rank": 147
+        },
+        "20c0b7bdab70ca2c": {
+          "elo": 1407.3,
+          "rank": 148
+        },
+        "3d91f7631ba813c1": {
+          "elo": 1404.2,
+          "rank": 149
+        },
+        "027a12c2fc8568e8": {
+          "elo": 1401.8,
+          "rank": 150
+        },
+        "8067364d44f5e37b": {
+          "elo": 1393.6,
+          "rank": 151
+        },
+        "93b12bf57f18c13c": {
+          "elo": 1387.9,
+          "rank": 152
+        },
+        "18740af5bcec9573": {
+          "elo": 1383.7,
+          "rank": 153
+        },
+        "77f256b43643417f": {
+          "elo": 1383.0,
+          "rank": 154
+        },
+        "dbf2a2da6458b242": {
+          "elo": 1381.6,
+          "rank": 155
+        },
+        "2f488ffc82ccc67a": {
+          "elo": 1380.7,
+          "rank": 156
+        },
+        "f5680604ea9e0abb": {
+          "elo": 1372.1,
+          "rank": 157
+        },
+        "ad7c3cc73f9cd1c0": {
+          "elo": 1368.2,
+          "rank": 158
+        },
+        "5c77726358c5daf9": {
+          "elo": 1355.3,
+          "rank": 159
+        },
+        "928b7c48a60ad93b": {
+          "elo": 1353.9,
+          "rank": 160
+        },
+        "c69153687791fb52": {
+          "elo": 1352.8,
+          "rank": 161
+        },
+        "f0a96da3f86a334c": {
+          "elo": 1345.9,
+          "rank": 162
+        },
+        "967ce367d89dccc1": {
+          "elo": 1343.6,
+          "rank": 163
+        },
+        "5f4599daa3415f78": {
+          "elo": 1340.9,
+          "rank": 164
+        },
+        "027ed37f00fb38ad": {
+          "elo": 1339.7,
+          "rank": 165
+        },
+        "fd71a444cd156632": {
+          "elo": 1336.7,
+          "rank": 166
+        },
+        "dba86789b53e54df": {
+          "elo": 1336.1,
+          "rank": 167
+        },
+        "93409af2f208e754": {
+          "elo": 1334.5,
+          "rank": 168
+        },
+        "1082f89115626b9c": {
+          "elo": 1323.7,
+          "rank": 169
+        },
+        "2f36b6bb1852c243": {
+          "elo": 1321.2,
+          "rank": 170
+        },
+        "f3a826101b9a25f3": {
+          "elo": 1320.8,
+          "rank": 171
+        },
+        "42ab0c94a1e3bd61": {
+          "elo": 1313.7,
+          "rank": 172
+        },
+        "bc1cd4f07d828493": {
+          "elo": 1306.4,
+          "rank": 173
+        },
+        "852addab901cbc56": {
+          "elo": 1301.9,
+          "rank": 174
+        },
+        "530670dca74039e8": {
+          "elo": 1295.4,
+          "rank": 175
+        },
+        "6981f4026cf83935": {
+          "elo": 1294.9,
+          "rank": 176
+        },
+        "16cc7f843a3e3bc1": {
+          "elo": 1292.3,
+          "rank": 177
+        },
+        "213598a7e92217be": {
+          "elo": 1281.7,
+          "rank": 178
+        },
+        "6c6b1b2b3ecc0e69": {
+          "elo": 1279.4,
+          "rank": 179
+        },
+        "4dfdf195ecb76a3f": {
+          "elo": 1265.3,
+          "rank": 180
+        },
+        "5076721c4060feeb": {
+          "elo": 1259.5,
+          "rank": 181
+        },
+        "130e4a34f1b807a8": {
+          "elo": 1257.5,
+          "rank": 182
+        },
+        "9791bc4d7273587d": {
+          "elo": 1257.2,
+          "rank": 183
+        },
+        "bb2254a806f43df2": {
+          "elo": 1256.8,
+          "rank": 184
+        },
+        "fa6c3752cd00f7f1": {
+          "elo": 1252.8,
+          "rank": 185
+        },
+        "611bc125b7ad66ad": {
+          "elo": 1251.9,
+          "rank": 186
+        },
+        "e9e21c35ab345ef7": {
+          "elo": 1250.8,
+          "rank": 187
+        },
+        "655191a80835f373": {
+          "elo": 1246.7,
+          "rank": 188
+        },
+        "213cb204509284ff": {
+          "elo": 1236.9,
+          "rank": 189
+        },
+        "0e1d589f58b71e2b": {
+          "elo": 1232.8,
+          "rank": 190
+        },
+        "60a8b0c6de6f6abe": {
+          "elo": 1232.1,
+          "rank": 191
+        },
+        "1f797564f7843d36": {
+          "elo": 1229.3,
+          "rank": 192
+        },
+        "74a788cee27d5490": {
+          "elo": 1223.3,
+          "rank": 193
+        },
+        "c5f5bb3b350774d7": {
+          "elo": 1222.8,
+          "rank": 194
+        },
+        "197042c4de91dae8": {
+          "elo": 1221.7,
+          "rank": 195
+        },
+        "7998be8d446d668c": {
+          "elo": 1220.6,
+          "rank": 196
+        },
+        "26160d23fb07cf8d": {
+          "elo": 1220.2,
+          "rank": 197
+        },
+        "2d79f6dbae283f57": {
+          "elo": 1219.8,
+          "rank": 198
+        },
+        "65f5cb3322400cfd": {
+          "elo": 1197.2,
+          "rank": 199
+        },
+        "1a591a3e91fcb7a4": {
+          "elo": 1190.3,
+          "rank": 200
+        },
+        "82d220df17cebf5c": {
+          "elo": 1177.8,
+          "rank": 201
+        },
+        "3d2d7b1c3400e922": {
+          "elo": 1165.7,
+          "rank": 202
+        },
+        "1fc1b5b29cefd14d": {
+          "elo": 1160.8,
+          "rank": 203
+        },
+        "094d515b3608fefc": {
+          "elo": 1156.8,
+          "rank": 204
+        },
+        "5722849f2ccb5863": {
+          "elo": 1139.7,
+          "rank": 205
+        },
+        "e51335897c0ef4bb": {
+          "elo": 1086.9,
+          "rank": 206
+        },
+        "9d3bd1fb52785a7b": {
+          "elo": 1065.5,
+          "rank": 207
+        },
+        "b0ddce0f54c916c1": {
+          "elo": 986.0,
+          "rank": 208
+        },
+        "87fd3befcce67042": {
+          "elo": 915.1,
+          "rank": 209
+        }
+      }
+    }
+  }
+}

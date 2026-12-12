@@ -1,0 +1,1 @@
+NO MODEL CALL. Template parameter filling is deterministic. Resolve fact_ids from the validated plan, select the allowlisted template, inject approved text, and render escaped text. Never ask a language model to copy numbers, select colors, generate shell commands, set timestamps or calculate coordinates.

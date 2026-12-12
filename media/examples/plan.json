@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "event_id": "ce4b223040bf50dd8a05fe5d494b9bce5bf9e65e9cf2a0b7e9ed11e9c27aa6e7",
+  "source_hash": "ce4b223040bf50dd8a05fe5d494b9bce5bf9e65e9cf2a0b7e9ed11e9c27aa6e7",
+  "format_version": "ordinal-card-v1",
+  "locale": "tr",
+  "as_of": "2026-11-17",
+  "timing_status": "estimated",
+  "hook": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+  "facts": [
+    {
+      "id": "673b1cf863c8e2d1-form5",
+      "label": "Saint Lucia: son 5 maç kendi Elo değişimi",
+      "value": 75.9966,
+      "unit": "elo",
+      "display": "75.9966",
+      "source": "web/form/nations/2026.json",
+      "source_date": "2026-11-17"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene-0",
+      "start_frame": 0,
+      "duration_frames": 240,
+      "template": "hook",
+      "headline": "Saint Lucia",
+      "fact_ids": [
+        "673b1cf863c8e2d1-form5"
+      ],
+      "narration": "Saint Lucia: son maçlarda dikkat çeken değişim.",
+      "captions": [
+        {
+          "start_frame": 0,
+          "end_frame": 240,
+          "text": "Saint Lucia: son maçlarda dikkat çeken değişim."
+        }
+      ]
+    },
+    {
+      "id": "scene-1",
+      "start_frame": 240,
+      "duration_frames": 240,
+      "template": "metric",
+      "headline": "Son maçların Elo katkısı",
+      "fact_ids": [
+        "673b1cf863c8e2d1-form5"
+      ],
+      "narration": "Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli.",
+      "captions": [
+        {
+          "start_frame": 0,
+          "end_frame": 240,
+          "text": "Saint Lucia: son 5 maç kendi Elo değişimi: 75.9966. Veriler 2026-11-17 tarihli."
+        }
+      ]
+    }
+  ],
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_frames": 480
+  },
+  "platforms": [
+    {
+      "name": "shorts",
+      "scene_ids": [
+        "scene-0",
+        "scene-1"
+      ],
+      "title_max_chars": 80,
+      "caption_max_chars": 500,
+      "hashtag_max": 4,
+      "safe_top_px": 240,
+      "safe_bottom_px": 420
+    },
+    {
+      "name": "reels",
+      "scene_ids": [
+        "scene-0",
+        "scene-1"
+      ],
+      "title_max_chars": 80,
+      "caption_max_chars": 500,
+      "hashtag_max": 4,
+      "safe_top_px": 240,
+      "safe_bottom_px": 420
+    },
+    {
+      "name": "tiktok",
+      "scene_ids": [
+        "scene-0",
+        "scene-1"
+      ],
+      "title_max_chars": 80,
+      "caption_max_chars": 500,
+      "hashtag_max": 4,
+      "safe_top_px": 240,
+      "safe_bottom_px": 420
+    },
+    {
+      "name": "x",
+      "scene_ids": [
+        "scene-0",
+        "scene-1"
+      ],
+      "title_max_chars": 80,
+      "caption_max_chars": 180,
+      "hashtag_max": 2,
+      "safe_top_px": 240,
+      "safe_bottom_px": 420
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2016-08-25,clubs,UEFA EL,SønderjyskE,Sparta Praha,A,3a0a481a954f8282
+2016-08-18,clubs,UEFA EL,SønderjyskE,Sparta Praha,H,3a0a481a954f8282
+2016-08-04,clubs,UEFA EL,SønderjyskE,Zagłębie Lubin,H,3a0a481a954f8282
+2016-08-04,clubs,UEFA EL,Oleksandria,Hajduk Split,A,8e95f09eacb7842b
+2016-08-04,clubs,UEFA EL,FC Viitorul Constanta,Gent,H,75b2c9928c81bbb4
+2016-07-28,clubs,UEFA EL,SønderjyskE,Zagłębie Lubin,A,3a0a481a954f8282
+2016-07-28,clubs,UEFA EL,Oleksandria,Hajduk Split,H,8e95f09eacb7842b
+2016-07-28,clubs,UEFA EL,FC Viitorul Constanta,Gent,A,75b2c9928c81bbb4
+2016-07-21,clubs,UEFA EL,SønderjyskE,Strømsgodset,A,3a0a481a954f8282
+2016-07-21,clubs,UEFA EL,Rovaniemi Ps,Lokomotiva Zagreb,A,aab2ef7aaac0d668
+2016-07-21,clubs,UEFA EL,Politehnica Iași,Hajduk Split,A,c9abdaf61152615e
+2016-07-21,clubs,UEFA EL,MTK,FK Qabala,A,e6358c6ac34735b2
+2016-07-20,clubs,UEFA EL,Kapaz,FC Admira Wacker,H,e347c39ccf66e9aa
+2016-07-14,clubs,UEFA EL,SønderjyskE,Strømsgodset,H,3a0a481a954f8282
+2016-07-14,clubs,UEFA EL,Rovaniemi Ps,Lokomotiva Zagreb,H,aab2ef7aaac0d668
+2016-07-14,clubs,UEFA EL,Politehnica Iași,Hajduk Split,H,c9abdaf61152615e
+2016-07-14,clubs,UEFA EL,MTK,FK Qabala,H,e6358c6ac34735b2
+2016-07-14,clubs,UEFA EL,Kapaz,FC Admira Wacker,A,e347c39ccf66e9aa
+2016-07-07,clubs,UEFA EL,Stabaek If,Connah's Quay,H,b9a826ec322abf81
+2016-07-07,clubs,UEFA EL,Sileks,Vaduz,H,e4c23a52574b008e
+2016-07-07,clubs,UEFA EL,Rovaniemi Ps,Shamrock Rovers,H,aab2ef7aaac0d668
+2016-07-07,clubs,UEFA EL,Mariehamn,Odds Bk,H,9381d48ad9d0e946
+2016-07-07,clubs,UEFA EL,MTK,Aktobe,H,e6358c6ac34735b2
+2016-07-07,clubs,UEFA EL,Kapaz,Dacia Chisinu,A,e347c39ccf66e9aa
+2016-07-07,clubs,UEFA EL,FK Atlantas,HJK,A,02aae2ca99d5fe3e
+2016-07-07,clubs,UEFA EL,FC Zaria,Fehérvár,H,c7764556709b5fd9
+2016-07-06,clubs,UEFA EL,FC Infonet Tallinn,Hearts,H,25cc40b50b9460ee
+2016-06-30,clubs,UEFA EL,Sūduva,Midtjylland,A,7ea99e6f916d9ad9
+2016-06-30,clubs,UEFA EL,Stabaek If,Connah's Quay,A,b9a826ec322abf81
+2016-06-30,clubs,UEFA EL,Sileks,Vaduz,A,e4c23a52574b008e
+2016-06-30,clubs,UEFA EL,Rovaniemi Ps,Shamrock Rovers,A,aab2ef7aaac0d668
+2016-06-30,clubs,UEFA EL,Midtjylland,Sūduva,H,ac702f6b267a829b
+2016-06-30,clubs,UEFA EL,Mariehamn,Odds Bk,A,9381d48ad9d0e946
+2016-06-30,clubs,UEFA EL,MTK,Aktobe,A,e6358c6ac34735b2
+2016-06-30,clubs,UEFA EL,FK Atlantas,HJK,H,02aae2ca99d5fe3e
+2016-06-30,clubs,UEFA EL,FC Zaria,Fehérvár,A,c7764556709b5fd9
+2016-06-30,clubs,UEFA EL,FC Infonet Tallinn,Hearts,A,25cc40b50b9460ee
+2016-06-28,clubs,UEFA EL,Kapaz,Dacia Chisinu,H,e347c39ccf66e9aa

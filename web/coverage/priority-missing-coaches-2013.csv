@@ -1,0 +1,75 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2013-12-12,clubs,UEFA EL,Tromsø,Sheriff,A,da70186f773dc516
+2013-12-12,clubs,UEFA EL,Chornomorets,PSV,A,adf3fc792a2263f8
+2013-11-28,clubs,UEFA EL,Tromsø,Tottenham Hotspur,H,da70186f773dc516
+2013-11-28,clubs,UEFA EL,Chornomorets,Dinamo Zagreb,H,adf3fc792a2263f8
+2013-11-07,clubs,UEFA EL,Tromsø,Anzhi Makhachkala,H,da70186f773dc516
+2013-11-07,clubs,UEFA EL,Chornomorets,Ludogorets Razgrad,A,adf3fc792a2263f8
+2013-10-27,clubs,italy,Chievo Verona,Acf Fiorentina,H,0dd0a7efca1c74ee
+2013-10-24,clubs,UEFA EL,Tromsø,Anzhi Makhachkala,A,da70186f773dc516
+2013-10-24,clubs,UEFA EL,Chornomorets,Ludogorets Razgrad,H,adf3fc792a2263f8
+2013-10-03,clubs,UEFA EL,Tromsø,Sheriff,H,da70186f773dc516
+2013-10-03,clubs,UEFA EL,Chornomorets,PSV,H,adf3fc792a2263f8
+2013-09-25,clubs,italy,Chievo Verona,Juventus FC,H,0dd0a7efca1c74ee
+2013-09-19,clubs,UEFA EL,Tromsø,Tottenham Hotspur,A,da70186f773dc516
+2013-09-19,clubs,UEFA EL,Chornomorets,Dinamo Zagreb,A,adf3fc792a2263f8
+2013-08-30,clubs,UEFA EL,Atromitos FC,AZ,A,117572160e687ba8
+2013-08-29,clubs,UEFA EL,Tromsø,Beşiktaş,A,da70186f773dc516
+2013-08-22,clubs,UEFA EL,Tromsø,Beşiktaş,H,da70186f773dc516
+2013-08-22,clubs,UEFA EL,Chornomorets,Skënderbeu Korçë,H,adf3fc792a2263f8
+2013-08-22,clubs,UEFA EL,Atromitos FC,AZ,H,117572160e687ba8
+2013-08-08,clubs,UEFA EL,Skoda Xanthi,Standard Liège,A,7e4be520610013a0
+2013-08-08,clubs,UEFA EL,FC Metalurh Donetsk,KS Perparimi Kukes,H,e251a6f5d42c0286
+2013-08-08,clubs,UEFA EL,Chornomorets,Crvena zvezda,A,adf3fc792a2263f8
+2013-08-01,clubs,UEFA EL,Tromsø,FC Differdange 03,H,da70186f773dc516
+2013-08-01,clubs,UEFA EL,Skoda Xanthi,Standard Liège,H,7e4be520610013a0
+2013-08-01,clubs,UEFA EL,FC Metalurh Donetsk,KS Perparimi Kukes,A,e251a6f5d42c0286
+2013-08-01,clubs,UEFA EL,Chornomorets,Crvena zvezda,H,adf3fc792a2263f8
+2013-07-25,clubs,UEFA EL,ÍBV,Crvena zvezda,H,e7c80f3b1310ac15
+2013-07-25,clubs,UEFA EL,Tromsø,Şamaxı,A,da70186f773dc516
+2013-07-25,clubs,UEFA EL,Skonto FC,Slovan Liberec,A,8ff260d22852860e
+2013-07-25,clubs,UEFA EL,Skoda Xanthi,Linfield,A,7e4be520610013a0
+2013-07-25,clubs,UEFA EL,Khazar Lankaran,Maccabi Haifa,H,0c0de9f5f0e965da
+2013-07-25,clubs,UEFA EL,Irtysh Pavlodar,Široki Brijeg,A,8012cf82d190e511
+2013-07-25,clubs,UEFA EL,Il Hoedd,Aktobe,A,f0dd4a35e2f3eca3
+2013-07-25,clubs,UEFA EL,FK Turnovo,Hajduk Split,H,2b3ecfe2d96e5aac
+2013-07-25,clubs,UEFA EL,FK Senica,Fk Mladost Podgorica,H,be0d02a58ac29813
+2013-07-25,clubs,UEFA EL,Chornomorets,Dacia Chisinu,A,adf3fc792a2263f8
+2013-07-18,clubs,UEFA EL,ÍBV,Crvena zvezda,A,e7c80f3b1310ac15
+2013-07-18,clubs,UEFA EL,Tromsø,Şamaxı,H,da70186f773dc516
+2013-07-18,clubs,UEFA EL,Skonto FC,Slovan Liberec,H,8ff260d22852860e
+2013-07-18,clubs,UEFA EL,Skoda Xanthi,Linfield,H,7e4be520610013a0
+2013-07-18,clubs,UEFA EL,Khazar Lankaran,Maccabi Haifa,A,0c0de9f5f0e965da
+2013-07-18,clubs,UEFA EL,Irtysh Pavlodar,Široki Brijeg,H,8012cf82d190e511
+2013-07-18,clubs,UEFA EL,Il Hoedd,Aktobe,H,f0dd4a35e2f3eca3
+2013-07-18,clubs,UEFA EL,FK Turnovo,Hajduk Split,A,2b3ecfe2d96e5aac
+2013-07-18,clubs,UEFA EL,FK Senica,Fk Mladost Podgorica,A,be0d02a58ac29813
+2013-07-18,clubs,UEFA EL,Chornomorets,Dacia Chisinu,H,adf3fc792a2263f8
+2013-07-11,clubs,UEFA EL,ÍBV,HB,A,e7c80f3b1310ac15
+2013-07-11,clubs,UEFA EL,Tromsø,Celje,A,da70186f773dc516
+2013-07-11,clubs,UEFA EL,Mariehamn,Şamaxı,H,9381d48ad9d0e946
+2013-07-11,clubs,UEFA EL,Kruoja Pakruojis,Dinamo Minsk,A,78c73a9100eaaf36
+2013-07-11,clubs,UEFA EL,Khazar Lankaran,Sliema Wanderers,H,0c0de9f5f0e965da
+2013-07-11,clubs,UEFA EL,Irtysh Pavlodar,Levski Sofia,H,8012cf82d190e511
+2013-07-11,clubs,UEFA EL,Gandzasar FC,Aktobe,A,4fa63c93238ebf73
+2013-07-11,clubs,UEFA EL,FK Teteks,Pyunik,A,90639006629e406b
+2013-07-11,clubs,UEFA EL,Airbus Uk,FK Ventspils,A,881489ef611a45dd
+2013-07-10,clubs,UEFA EL,Itrottarfelag Fuglafjardhar,Linfield,A,d248dbee2eddd4b6
+2013-07-09,clubs,UEFA EL,Tps Turku,Jeunesse Esch,H,b3988bd287c868e4
+2013-07-09,clubs,UEFA EL,Mika FC,FK Rudar Pljevlja,H,20e81bd5ed0f643a
+2013-07-04,clubs,UEFA EL,ÍBV,HB,H,e7c80f3b1310ac15
+2013-07-04,clubs,UEFA EL,Tromsø,Celje,H,da70186f773dc516
+2013-07-04,clubs,UEFA EL,Tps Turku,Jeunesse Esch,A,b3988bd287c868e4
+2013-07-04,clubs,UEFA EL,Skonto FC,FC Tiraspol,A,8ff260d22852860e
+2013-07-04,clubs,UEFA EL,Mika FC,FK Rudar Pljevlja,A,20e81bd5ed0f643a
+2013-07-04,clubs,UEFA EL,Mariehamn,Şamaxı,A,9381d48ad9d0e946
+2013-07-04,clubs,UEFA EL,Kruoja Pakruojis,Dinamo Minsk,H,78c73a9100eaaf36
+2013-07-04,clubs,UEFA EL,Irtysh Pavlodar,Levski Sofia,A,8012cf82d190e511
+2013-07-04,clubs,UEFA EL,Gandzasar FC,Aktobe,H,4fa63c93238ebf73
+2013-07-04,clubs,UEFA EL,FK Turnovo,Sūduva,A,2b3ecfe2d96e5aac
+2013-07-04,clubs,UEFA EL,FK Teteks,Pyunik,H,90639006629e406b
+2013-07-04,clubs,UEFA EL,Airbus Uk,FK Ventspils,H,881489ef611a45dd
+2013-07-03,clubs,UEFA EL,Itrottarfelag Fuglafjardhar,Linfield,H,d248dbee2eddd4b6
+2013-07-02,clubs,UEFA EL,Khazar Lankaran,Sliema Wanderers,A,0c0de9f5f0e965da
+2013-02-21,clubs,UEFA EL,Metalist Kharkov,Newcastle United,H,eef966d3ce9e3692
+2013-02-14,clubs,UEFA EL,Metalist Kharkov,Newcastle United,A,eef966d3ce9e3692

@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "fatih-terim",
+    "name": "Fatih Terim",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "1993-10-27",
+    "end": "1996-06-19",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "senol-gunes",
+    "name": "Şenol Güneş",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2000-08-16",
+    "end": "2004-02-18",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "ersun-yanal",
+    "name": "Ersun Yanal",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2004-04-28",
+    "end": "2005-06-08",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "fatih-terim",
+    "name": "Fatih Terim",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2005-08-17",
+    "end": "2009-10-14",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "oguz-cetin",
+    "name": "Oğuz Çetin",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2010-02-01",
+    "end": "2010-07-31",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "guus-hiddink",
+    "name": "Guus Hiddink",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2010-08-01",
+    "end": "2011-11-16",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "abdullah-avci",
+    "name": "Abdullah Avcı",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2011-11-17",
+    "end": "2013-08-20",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "fatih-terim",
+    "name": "Fatih Terim",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2013-08-22",
+    "end": "2017-07-26",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "mircea-lucescu",
+    "name": "Mircea Lucescu",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2017-08-04",
+    "end": "2019-02-11",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "senol-gunes",
+    "name": "Şenol Güneş",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2019-03-18",
+    "end": "2021-09-10",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "stefan-kuntz",
+    "name": "Stefan Kuntz",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2021-09-20",
+    "end": "2023-09-20",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "vincenzo-montella",
+    "name": "Vincenzo Montella",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2023-09-27",
+    "end": "2026-10-09",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ]
+  },
+  {
+    "slug": "sergen-yalcin",
+    "name": "Sergen Yalçın",
+    "team": "Turkey",
+    "mode": "nations",
+    "id": "d7153e6702b4ea48",
+    "start": "2026-10-22",
+    "end": "2026-11-29",
+    "sources": [
+      "https://www.tff.org/Default.aspx?pageId=321"
+    ],
+    "ongoing": true
+  },
+  {
+    "slug": "jurgen-klopp",
+    "name": "Jürgen Klopp",
+    "team": "Liverpool",
+    "mode": "clubs",
+    "id": "c5e09ef088ca9ecf",
+    "start": "2015-10-08",
+    "end": "2024-05-19",
+    "sources": [
+      "https://www.liverpoolfc.com/news/first-team/195412-liverpool-fc-confirm-jrgen-klopp-appointment",
+      "https://www.liverpoolfc.com/news/liverpool-beat-wolves-end-jurgen-klopp-era-win-anfield"
+    ]
+  }
+]

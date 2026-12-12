@@ -1,0 +1,77 @@
+Object.assign(archiveTerms,{
+ allScopes:['Clubs and national teams','Kulüp ve millî takımlar','Clubes y selecciones','Clubs et sélections','الأندية والمنتخبات','Clubes e seleções','Klubs und Nationalteams','Club e nazionali','Clubs en nationale teams'],
+ allCompetitions:['All competitions','Tüm ligler ve kupalar','Todas las competiciones','Toutes les compétitions','جميع المسابقات','Todas as competições','Alle Wettbewerbe','Tutte le competizioni','Alle competities'],
+ leaders:['Coach rankings','Teknik direktör sıralaması','Clasificación de entrenadores','Classement des entraîneurs','ترتيب المدربين','Ranking de treinadores','Trainerrangliste','Classifica allenatori','Trainerranglijst'],
+ minimum:['Minimum matches','En az maç','Partidos mínimos','Matchs minimum','الحد الأدنى للمباريات','Mínimo de jogos','Mindestspiele','Partite minime','Minimumwedstrijden'],
+ year1:['Last year','Son 1 yıl','Último año','Dernière année','آخر سنة','Último ano','Letztes Jahr','Ultimo anno','Laatste jaar'],
+ year5:['Last 5 years','Son 5 yıl','Últimos 5 años','5 dernières années','آخر ٥ سنوات','Últimos 5 anos','Letzte 5 Jahre','Ultimi 5 anni','Laatste 5 jaar'],
+ form20:['Last 20 matches per coach','Her hocanın son 20 maçı','Últimos 20 partidos por entrenador','20 derniers matchs par entraîneur','آخر ٢٠ مباراة لكل مدرب','Últimos 20 jogos por treinador','Letzte 20 Spiele je Trainer','Ultime 20 partite per allenatore','Laatste 20 wedstrijden per trainer'],
+ until:['Archive through','Arşiv kapanışı','Archivo hasta','Archives au','الأرشيف حتى','Arquivo até','Archivstand','Archivio al','Archief tot'],
+ lastGame:['Last match','Son maç','Último partido','Dernier match','آخر مباراة','Último jogo','Letztes Spiel','Ultima partita','Laatste wedstrijd']
+});
+async function showCoachBoard(registry){
+ const [clubs,nations,combined]=await Promise.all(['clubs','nations','combined'].map(mode=>json('/coach-data/ranking-'+mode+'.json')));
+ const panel=node('section','');panel.className='board lower';directory.before(panel);
+ const h=node('h2',term('leaders')),controls=node('div','');controls.className='coachFilters';
+ const mode=node('select',''),period=node('select',''),minimum=node('input',''),search=node('input','');
+ const scopes={clubs,nations,combined};
+ const competition=node('select','');competition.setAttribute('aria-label',term('allCompetitions'));
+ mode.append(new Option(term('allScopes'),'combined'),new Option(tr('Clubs','Kulüpler'),'clubs'),new Option(tr('National teams','Millî takımlar'),'nations'));
+ period.append(new Option(term('year1'),'year'),new Option(term('year5'),'five'),new Option(tr('All','Tümü'),'all'),new Option(term('form20'),'form'));
+ period.value='all';
+ minimum.type='number';minimum.min=1;minimum.step=1;search.type='search';search.placeholder=term('searchCoach');
+ mode.setAttribute('aria-label',term('managed'));period.setAttribute('aria-label',term('leaders'));search.setAttribute('aria-label',term('searchCoach'));
+ const threshold=node('label',term('minimum'));threshold.append(minimum);controls.append(mode,competition,period,threshold,search);
+ const detail=node('p',''),wrap=node('div',''),tbl=node('table','');wrap.className='scrollTable';wrap.append(tbl);
+ const head=tbl.createTHead().insertRow(),body=tbl.createTBody(),more=node('button','＋');
+ more.setAttribute('aria-label',tr('Show more teams','Daha fazla göster'));
+ panel.append(h,controls,detail,wrap,more,node('p',term('formula')+' '+term('coachImpactFormula')));
+ const labels=[term('coach'),term('record'),tr('Wins','Galibiyet'),tr('Draws','Beraberlik'),tr('Losses','Mağlubiyet'),term('actual'),term('expected'),term('extra'),term('coachImpact'),...coachRateLabels(),term('lastGame')];
+ labels.forEach(l=>head.append(node('th',l)));
+ let limit=30;const state={col:8,dir:-1};
+ const number=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:2});
+ const searchTerms=coachSearchTerms(registry);
+ let data=combined;
+ const cache=new Map();
+ function fillCompetitions(){
+  competition.replaceChildren(new Option(term('allCompetitions'),''));
+  for(const key of (mode.value==='combined'?['clubs','nations']:[mode.value])){
+   const group=document.createElement('optgroup');
+   group.label=mode.options[key==='clubs'?1:2].text;
+   const entries=Object.entries(scopes[key].competitions).map(([raw,file])=>[competitionName(raw),file]);
+   entries.sort((a,b)=>a[0].localeCompare(b[0],atlasLocale));
+   for(const [name,file] of entries)group.append(new Option(name,file));
+   competition.append(group);
+  }
+ }
+ let request=0;
+ async function choose(){
+  const ticket=++request,file=competition.value;
+  data=null;body.replaceChildren();more.hidden=true;detail.textContent='…';
+  try{
+   if(file&&!cache.has(file))cache.set(file,json('/coach-data/'+file));
+   const result=file?await cache.get(file):scopes[mode.value];
+   if(ticket!==request)return;
+   data=result;reset();
+  }catch(error){cache.delete(file);if(ticket===request)detail.textContent=String(error)}
+ }
+ function render(){
+  if(!data)return;
+  const needle=coachSearchKey(search.value);
+  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)).map(([slug,n,w,d,exp,impact,last])=>{
+   const actual=3*w+d,extra=actual-exp;
+   return {slug,values:[registry.names[slug],n,w,d,n-w-d,actual,exp,extra,impact,...coachRates({n,extra,impact}),last]};
+  }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
+  orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();
+  for(const {slug,values} of rows.slice(0,limit)){
+   const r=body.insertRow();r.insertCell().append(coachPage(values[0],slug));
+   values.slice(1).forEach((v,j)=>{const cell=r.insertCell();cell.textContent=j>=8&&j<=9?metricNumber(v):typeof v==='number'?number.format(v):v;if([7,8,9,10].includes(j+1))cell.className=v<0?'down':'up'});
+  }
+  detail.textContent=term('until')+' · '+data.through+'　|　'+term('coaches')+' · '+rows.length;more.hidden=limit>=rows.length;
+  if(mode.value==='combined'&&!competition.value)detail.textContent+='　|　'+mode.options[1].text+' · '+clubs.through+' / '+mode.options[2].text+' · '+nations.through;
+  if(!rows.length){const empty=body.insertRow().insertCell();empty.colSpan=labels.length;empty.textContent=term('coaches')+' · 0'}
+ }
+ function reset(){limit=30;minimum.value=({combined:{year:15,five:50,all:100,form:20},clubs:{year:15,five:50,all:100,form:20},nations:{year:5,five:15,all:30,form:20}})[competition.value.includes('-nations-')?'nations':mode.value][period.value];minimum.disabled=period.value==='form';render()}
+ sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;render()});
+ mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=()=>{limit=30;render()};more.onclick=()=>{limit+=50;render()};fillCompetitions();choose();
+}

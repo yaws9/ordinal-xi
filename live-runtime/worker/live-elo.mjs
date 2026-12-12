@@ -1,0 +1,61 @@
+import permanent from './permanent.mjs';
+import {reconcile} from './reconcile.mjs';
+import clubs from './ratings.mjs';
+import nations from './nation-ratings.mjs';
+import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
+const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
+export function replay(fixtures,base,mode){
+ const rows=structuredClone(base.rows),lookup=name=>rows.filter(r=>norm(r[0])===norm(aliases[name]||name));
+ const skipped=[],applied=[];
+ // Replay from immutable archive on each pass: corrections replace, never add twice.
+ const unique=new Map(fixtures.map(m=>[m.id,m]));
+ const games=[...unique.values()].filter(m=>(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(m.league.id)&&m.date.slice(0,10)>base.date).sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);
+ for(const m of games){
+  if(!['FT','AET'].includes(m.status))continue; // PEN excluded, matching archive convention
+  const h=lookup(m.home.name),a=lookup(m.away.name);
+  if(h.length!==1||a.length!==1||h[0][6]===a[0][6]){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,date:m.date,reason:'unmapped_or_ambiguous_team'});continue;}
+  const goals=m.status==='AET'?m.score?.extratime:m.goals;
+  if(!Number.isInteger(goals?.home)||!Number.isInteger(goals?.away))continue;
+  // National neutral venue is not supplied by the compact feed: do not assume home advantage.
+  if(mode==='nations'&&typeof m.neutral!=='boolean'){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,date:m.date,reason:'neutral_venue_unknown'});continue;}
+  const home=h[0],away=a[0],international=[2,3,848].includes(m.league.id);
+  const advantage=mode==='nations'?(m.neutral?0:65):international?0:home[5];
+  const e=1/(1+10**(-(home[2]-away[2]+advantage)/400));
+  const outcome=goals.home>goals.away?1:goals.home===goals.away?.5:0;
+  const gain=mode==='nations'?Math.max(-20,Math.min(20,32*(outcome-e))):12*(outcome-e);
+  const cross=international&&home[1]!==away[1],shared=cross?gain*.1:0;
+  home[2]+=gain-shared;away[2]-=gain-shared;
+  if(cross)for(const r of rows){if(r[1]===home[1])r[2]+=shared;if(r[1]===away[1])r[2]-=shared;}
+  applied.push({id:m.id,date:m.date.slice(0,10),fingerprint:[m.date.slice(0,10),home[6],away[6],goals.home,goals.away].join('|'),homeId:home[6],awayId:away[6],gain,expectedHome:e});
+ }
+ rows.sort((a,b)=>b[2]-a[2]);return {mode,through:applied.length?applied.at(-1).date:base.date,baselineDate:base.date,model:'ordinal-live-sequential-v1',provisional:true,rows,applied,skipped};
+}
+export async function updateElo(bucket){
+ const get=async key=>{const o=await bucket.get(key);return o?await o.json():null};
+ const last=await get('football/elo-ledger.json')||{};
+ const control=await get('football/control.json');
+ const day=control?.day;if(!day)return;
+ // All known post-baseline finals retained; fresh snapshots replace by provider fixture ID.
+ for(let offset=0;offset<=7;offset++){
+  const date=new Date(Date.parse(day)-offset*86400000).toISOString().slice(0,10);
+  const snap=await get('football/days/'+date+'.json');
+  for(const m of snap?.fixtures||[])last[m.id]=m;
+ }
+ await bucket.put('football/elo-ledger.json',JSON.stringify(last));
+ const fixtures=Object.values(last);
+ const previous=await get('football/live-elo.json');
+ const reconciliation={};
+ for(const mode of ['clubs','nations']){
+  reconciliation[mode]=reconcile(previous?.[mode],permanent[mode]);
+  if(previous?.[mode]&&permanent[mode].date>previous[mode].baselineDate){
+   // Retain an audit copy even on a verified match. No destructive deletes.
+   await bucket.put('football/elo-audit/'+mode+'/'+previous[mode].baselineDate+'-'+permanent[mode].date+'.json',JSON.stringify({temporary:previous[mode],comparison:reconciliation[mode],permanentDate:permanent[mode].date}));
+  }
+ }
+ // Persistent unresolved comparisons remain available after the active baseline changes.
+ const priorReport=await get('football/elo-reconciliation.json')||{};
+ for(const mode of ['clubs','nations'])if(!['waiting_permanent','no_previous','nothing_to_compare'].includes(reconciliation[mode].status))priorReport[mode]=reconciliation[mode];
+ await bucket.put('football/elo-reconciliation.json',JSON.stringify(priorReport));
+ await bucket.put('football/live-elo.json',JSON.stringify({updatedAt:new Date().toISOString(),reconciliation:priorReport,clubs:replay(fixtures,clubs,'clubs'),nations:replay(fixtures,nations,'nations')}));
+}

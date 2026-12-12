@@ -1,0 +1,41 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2015-08-27,clubs,UEFA EL,Rheindorf Altach,Os Belenenses,A,4b3ab1e859e27b09
+2015-08-27,clubs,UEFA EL,Atromitos FC,Fenerbahçe,A,117572160e687ba8
+2015-08-20,clubs,UEFA EL,Rheindorf Altach,Os Belenenses,H,4b3ab1e859e27b09
+2015-08-20,clubs,UEFA EL,Atromitos FC,Fenerbahçe,H,117572160e687ba8
+2015-08-06,clubs,UEFA EL,Rheindorf Altach,Vitória Guimarães,A,4b3ab1e859e27b09
+2015-08-06,clubs,UEFA EL,Atromitos FC,AIK,H,117572160e687ba8
+2015-08-06,clubs,UEFA EL,Asa Targu Mures,Saint-Étienne,A,b86af9b9daec43d4
+2015-07-30,clubs,UEFA EL,Rheindorf Altach,Vitória Guimarães,H,4b3ab1e859e27b09
+2015-07-30,clubs,UEFA EL,Atromitos FC,AIK,A,117572160e687ba8
+2015-07-30,clubs,UEFA EL,Asa Targu Mures,Saint-Étienne,H,b86af9b9daec43d4
+2015-07-23,clubs,UEFA EL,Uc Dublin,Slovan Bratislava,H,efb256bd9b4bfec1
+2015-07-23,clubs,UEFA EL,Skonto FC,Debrecen,A,8ff260d22852860e
+2015-07-16,clubs,UEFA EL,Uc Dublin,Slovan Bratislava,A,efb256bd9b4bfec1
+2015-07-16,clubs,UEFA EL,Skonto FC,Debrecen,H,8ff260d22852860e
+2015-07-09,clubs,UEFA EL,VPS,AIK,A,cf36eadd29fe5b18
+2015-07-09,clubs,UEFA EL,Ulisses FC,Birkirkara FC,H,963014a84e78f3b7
+2015-07-09,clubs,UEFA EL,Uc Dublin,F91 Dudelange,A,efb256bd9b4bfec1
+2015-07-09,clubs,UEFA EL,Spartaki Tskhinvali,Botoșani,H,9a4a44324c16819f
+2015-07-09,clubs,UEFA EL,Skonto FC,St Patrick's Athletic,A,8ff260d22852860e
+2015-07-09,clubs,UEFA EL,PFC Litex Lovech,FK Jelgava,H,c7d0318edae1d0ae
+2015-07-09,clubs,UEFA EL,Olimpik Sarajevo,Spartak Trnava,A,07c7cfd0676cf77c
+2015-07-09,clubs,UEFA EL,MTK,Vojvodina,A,e6358c6ac34735b2
+2015-07-09,clubs,UEFA EL,Kruoja Pakruojis,Jagiellonia Białystok,A,78c73a9100eaaf36
+2015-07-09,clubs,UEFA EL,JK Kalev Sillamae,Hajduk Split,A,0862a38bbb3d83df
+2015-07-09,clubs,UEFA EL,FK Atlantas,Beroe Stara Zagora,A,02aae2ca99d5fe3e
+2015-07-09,clubs,UEFA EL,FC Saxan,Apollon,A,e2d7973b3f34848a
+2015-07-09,clubs,UEFA EL,Airbus Uk,Lokomotiva Zagreb,A,881489ef611a45dd
+2015-07-02,clubs,UEFA EL,VPS,AIK,H,cf36eadd29fe5b18
+2015-07-02,clubs,UEFA EL,Ulisses FC,Birkirkara FC,A,963014a84e78f3b7
+2015-07-02,clubs,UEFA EL,Uc Dublin,F91 Dudelange,H,efb256bd9b4bfec1
+2015-07-02,clubs,UEFA EL,Spartaki Tskhinvali,Botoșani,A,9a4a44324c16819f
+2015-07-02,clubs,UEFA EL,Skonto FC,St Patrick's Athletic,H,8ff260d22852860e
+2015-07-02,clubs,UEFA EL,PFC Litex Lovech,FK Jelgava,A,c7d0318edae1d0ae
+2015-07-02,clubs,UEFA EL,Olimpik Sarajevo,Spartak Trnava,H,07c7cfd0676cf77c
+2015-07-02,clubs,UEFA EL,MTK,Vojvodina,H,e6358c6ac34735b2
+2015-07-02,clubs,UEFA EL,Kruoja Pakruojis,Jagiellonia Białystok,H,78c73a9100eaaf36
+2015-07-02,clubs,UEFA EL,JK Kalev Sillamae,Hajduk Split,H,0862a38bbb3d83df
+2015-07-02,clubs,UEFA EL,FK Atlantas,Beroe Stara Zagora,H,02aae2ca99d5fe3e
+2015-07-02,clubs,UEFA EL,FC Saxan,Apollon,H,e2d7973b3f34848a
+2015-07-02,clubs,UEFA EL,Airbus Uk,Lokomotiva Zagreb,H,881489ef611a45dd

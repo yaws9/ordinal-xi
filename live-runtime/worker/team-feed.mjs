@@ -1,0 +1,34 @@
+import clubs from './ratings.mjs';
+import nations from './nation-ratings.mjs';
+import verified from './verified-results.mjs';
+import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
+const domestic={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'};
+const competition={...domestic,2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
+const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Paris Saint-Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Istanbul Basaksehir':'İstanbul Başakşehir','Başakşehir':'İstanbul Başakşehir','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
+export function canonicalFixture(f,mode){
+ if(!f.home||!f.away||!f.league||!(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(f.league.id))return null;
+ const data=mode==='clubs'?clubs:nations,country=mode==='clubs'?domestic[f.league.id]:null;
+ const team=t=>{
+  if(t.archiveId)return t;
+  const rows=data.rows.filter(r=>(!country||r[1]===country)&&norm(r[0])===norm(aliases[t.name]||t.name));
+  return rows.length===1?{...t,name:rows[0][0],archiveId:rows[0][6]}:t;
+ };
+ return {...f,home:team(f.home),away:team(f.away),competitionKey:f.competitionKey||competition[f.league.id]||f.league.name};
+}
+export function selectTeamFixtures(fixtures,mode,id){
+ const unique=new Map();
+ for(const f of fixtures){
+  const m=canonicalFixture(f,mode);if(!m||!(m.home.archiveId===id||m.away.archiveId===id))continue;
+  const key=[m.date.slice(0,10),m.league.id,m.home.archiveId||m.home.id,m.away.archiveId||m.away.id].join('|');
+  unique.set(key,m);
+ }
+ return [...unique.values()].sort((a,b)=>b.date.localeCompare(a.date));
+}
+export async function teamFeed(env,mode,id){
+ const get=async key=>{const obj=await env.BUCKET?.get(key);return obj?obj.json():null};
+ const [ledger,latest,control]=await Promise.all([get('football/elo-ledger.json'),get('football/latest.json'),get('football/control.json')]);
+ // Read cached scores only: opening multiple team pages never spends provider quota.
+ const fixtures=selectTeamFixtures([...Object.values(ledger||{}),...(latest?.fixtures||[]),...verified.fixtures],mode,id);
+ return {fixtures,updatedAt:control?.lastSuccess?new Date(control.lastSuccess).toISOString():null,verifiedAt:verified.verifiedAt,error:control?.error||null,stale:!control?.lastSuccess||Date.now()-control.lastSuccess>2*3600000};
+}

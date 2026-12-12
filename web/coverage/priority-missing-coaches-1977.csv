@@ -1,0 +1,2779 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+1977-12-31,clubs,italy,Vicenza Calcio,Genoa,A,15f7285db335a757
+1977-12-31,clubs,italy,US Foggia,Ac Perugia Calcio,H,06fa9faf4bdf34d5
+1977-12-31,clubs,italy,Roma,Hellas Verona,A,edc01a8c54fac3a1
+1977-12-31,clubs,italy,Pescara Calcio,Inter,A,cce17fd9023e1c1a
+1977-12-31,clubs,italy,Napoli,Acf Fiorentina,A,616c5c6f73b211dd
+1977-12-31,clubs,italy,Milan,Atalanta,A,7d0c875e42081f3c
+1977-12-31,clubs,italy,Lazio,Torino,H,a3a101a6432a7b04
+1977-12-31,clubs,italy,Hellas Verona,Roma,H,e6029dd87d0c4790
+1977-12-31,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+1977-12-31,clubs,italy,Atalanta,Milan,H,b5a25b171e55ad02
+1977-12-31,clubs,italy,Acf Fiorentina,Napoli,H,3fd67f300580973e
+1977-12-31,clubs,england,Wolverhampton Wanderers,Queens Park Rangers,A,4db9e3c88c6cd252
+1977-12-31,clubs,england,West Ham United,Leicester City,H,c77255001a044529
+1977-12-31,clubs,england,West Bromwich Albion,Leeds United,H,bb5f2dde4d524fbe
+1977-12-31,clubs,england,Queens Park Rangers,Wolverhampton Wanderers,H,46b23e07d173bd4c
+1977-12-31,clubs,england,Norwich City,Middlesbrough FC,A,a1caf3f1280705de
+1977-12-31,clubs,england,Middlesbrough FC,Norwich City,H,85d3df3134506c2c
+1977-12-31,clubs,england,Derby County,Ipswich Town,A,7d9bae45012f92c8
+1977-12-31,clubs,england,Bristol City,Nottingham Forest,H,6c9f04df6bc41fdf
+1977-12-31,clubs,england,Birmingham City,Chelsea,H,8844a67a774f7f08
+1977-12-27,clubs,england,Wolverhampton Wanderers,Liverpool,A,4db9e3c88c6cd252
+1977-12-27,clubs,england,West Ham United,Chelsea,A,c77255001a044529
+1977-12-27,clubs,england,West Bromwich Albion,Arsenal FC,H,bb5f2dde4d524fbe
+1977-12-27,clubs,england,Queens Park Rangers,Ipswich Town,A,46b23e07d173bd4c
+1977-12-27,clubs,england,Norwich City,Coventry City,A,a1caf3f1280705de
+1977-12-27,clubs,england,Middlesbrough FC,Manchester City,H,85d3df3134506c2c
+1977-12-27,clubs,england,Derby County,Aston Villa,H,7d9bae45012f92c8
+1977-12-27,clubs,england,Bristol City,Birmingham City,A,6c9f04df6bc41fdf
+1977-12-27,clubs,england,Birmingham City,Bristol City,H,8844a67a774f7f08
+1977-12-26,clubs,england,Wolverhampton Wanderers,Leeds United,H,4db9e3c88c6cd252
+1977-12-26,clubs,england,West Ham United,Birmingham City,H,c77255001a044529
+1977-12-26,clubs,england,West Bromwich Albion,Bristol City,A,bb5f2dde4d524fbe
+1977-12-26,clubs,england,Queens Park Rangers,Derby County,H,46b23e07d173bd4c
+1977-12-26,clubs,england,Norwich City,Ipswich Town,H,a1caf3f1280705de
+1977-12-26,clubs,england,Middlesbrough FC,Leicester City,A,85d3df3134506c2c
+1977-12-26,clubs,england,Derby County,Queens Park Rangers,A,7d9bae45012f92c8
+1977-12-26,clubs,england,Bristol City,West Bromwich Albion,H,6c9f04df6bc41fdf
+1977-12-26,clubs,england,Birmingham City,West Ham United,A,8844a67a774f7f08
+1977-12-25,clubs,turkey,Zonguldak Koemuerspor,Mersin Idmanyurdu,A,0c021427038166c2
+1977-12-25,clubs,turkey,Samsunspor,Adanaspor,A,ae9156800b369f56
+1977-12-25,clubs,turkey,Orduspor,Bursaspor,A,1bfd12cf76161720
+1977-12-25,clubs,turkey,Mke Ankaraguecue,Adana Demirspor,H,507b1759dca82a20
+1977-12-25,clubs,turkey,Mersin Idmanyurdu,Zonguldak Koemuerspor,H,4a153fe68369ba52
+1977-12-25,clubs,turkey,Diyarbakirspor,Galatasaray,H,3829e93988345711
+1977-12-25,clubs,turkey,Bursaspor,Orduspor,H,7b7562c06b8a1f4a
+1977-12-25,clubs,turkey,Boluspor,Trabzonspor,A,5cf8f091085d9e15
+1977-12-25,clubs,turkey,Beşiktaş,Altay Izmir,H,300d2235840cd74a
+1977-12-25,clubs,turkey,Altay Izmir,Beşiktaş,A,3512008f1ede8764
+1977-12-25,clubs,turkey,Adanaspor,Samsunspor,H,68aa0c41e6ebb1bf
+1977-12-25,clubs,turkey,Adana Demirspor,Mke Ankaraguecue,A,dac6d1f94565f6c3
+1977-12-24,clubs,turkey,Eskisehirspor,Fenerbahçe,A,5be531bc6f520119
+1977-12-18,clubs,turkey,Zonguldak Koemuerspor,Fenerbahçe,H,0c021427038166c2
+1977-12-18,clubs,turkey,Samsunspor,Boluspor,H,ae9156800b369f56
+1977-12-18,clubs,turkey,Orduspor,Diyarbakirspor,H,1bfd12cf76161720
+1977-12-18,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+1977-12-18,clubs,turkey,Mersin Idmanyurdu,Adana Demirspor,A,4a153fe68369ba52
+1977-12-18,clubs,turkey,Eskisehirspor,Trabzonspor,H,5be531bc6f520119
+1977-12-18,clubs,turkey,Diyarbakirspor,Orduspor,A,3829e93988345711
+1977-12-18,clubs,turkey,Bursaspor,Mke Ankaraguecue,A,7b7562c06b8a1f4a
+1977-12-18,clubs,turkey,Boluspor,Samsunspor,A,5cf8f091085d9e15
+1977-12-18,clubs,turkey,Beşiktaş,Galatasaray,A,300d2235840cd74a
+1977-12-18,clubs,turkey,Altay Izmir,Adanaspor,H,3512008f1ede8764
+1977-12-18,clubs,turkey,Adanaspor,Altay Izmir,A,68aa0c41e6ebb1bf
+1977-12-18,clubs,turkey,Adana Demirspor,Mersin Idmanyurdu,H,dac6d1f94565f6c3
+1977-12-18,clubs,spain,Sporting Gijon,FC Barcelona,A,23692ccd7bf0969e
+1977-12-18,clubs,spain,Sevilla,Hercules CF,A,ef97e4a2ea8c284e
+1977-12-18,clubs,spain,Real Betis,Elche CF,H,e806e84eefcce3ca
+1977-12-18,clubs,spain,Rayo Vallecano,Real Sociedad,A,8642602af03ae69f
+1977-12-18,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+1977-12-18,clubs,spain,Hercules CF,Sevilla,H,e0a9b7cf30cddd3e
+1977-12-18,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+1977-12-18,clubs,spain,Elche CF,Real Betis,A,79b741f6af457665
+1977-12-18,clubs,spain,Cadiz CF,Real Madrid,H,bd65d0e716a72833
+1977-12-18,clubs,spain,Burgos CF,Atlético Madrid,A,98f62f15cedf4343
+1977-12-18,clubs,spain,Atlético Madrid,Burgos CF,H,1ef82b6cf3def52f
+1977-12-18,clubs,spain,Athletic Club,Valencia,A,3bb43948b1939e13
+1977-12-18,clubs,italy,Vicenza Calcio,Bologna,H,15f7285db335a757
+1977-12-18,clubs,italy,US Foggia,Napoli,A,06fa9faf4bdf34d5
+1977-12-18,clubs,italy,Roma,Genoa,H,edc01a8c54fac3a1
+1977-12-18,clubs,italy,Pescara Calcio,Atalanta,H,cce17fd9023e1c1a
+1977-12-18,clubs,italy,Napoli,US Foggia,H,616c5c6f73b211dd
+1977-12-18,clubs,italy,Milan,Torino,A,7d0c875e42081f3c
+1977-12-18,clubs,italy,Lazio,Acf Fiorentina,A,a3a101a6432a7b04
+1977-12-18,clubs,italy,Hellas Verona,Ac Perugia Calcio,A,e6029dd87d0c4790
+1977-12-18,clubs,italy,Bologna,Vicenza Calcio,A,6f8799f9a814f326
+1977-12-18,clubs,italy,Atalanta,Pescara Calcio,A,b5a25b171e55ad02
+1977-12-18,clubs,italy,Acf Fiorentina,Lazio,H,3fd67f300580973e
+1977-12-18,clubs,france,Stade Laval,Olympique Lyon,A,3832fabdfb670993
+1977-12-18,clubs,france,SC Bastia,Reims,A,884c6001a226ce83
+1977-12-18,clubs,france,Reims,SC Bastia,H,70ddbee03a5053d0
+1977-12-18,clubs,france,PSG,Girondins Bordeaux,A,97ccbaf681fd10f6
+1977-12-18,clubs,france,Olympique Marseille,Lens,H,45f969945a0ae252
+1977-12-18,clubs,france,Girondins Bordeaux,PSG,H,a890d5fcea13fd8f
+1977-12-17,clubs,spain,Ud Salamanca,Las Palmas,A,7bc0317432bf1811
+1977-12-17,clubs,spain,Las Palmas,Ud Salamanca,H,4ae54df4a9d797a0
+1977-12-17,clubs,germany,Werder Bremen,Fortuna Duesseldorf,A,82a910ea542872b8
+1977-12-17,clubs,germany,TSV 1860 Muenchen,Hamburger SV,H,2e26dc66c06de224
+1977-12-17,clubs,germany,St. Pauli,Bayern München,H,82fc6a02a95ce1ab
+1977-12-17,clubs,germany,Hertha BSC Berlin,Borussia M'gladbach,H,ab41d274d5082610
+1977-12-17,clubs,germany,Hamburger SV,TSV 1860 Muenchen,A,0dad850772c36082
+1977-12-17,clubs,germany,FC Schalke 04,Eintracht Frankfurt,A,b3cb1e35d67cd10e
+1977-12-17,clubs,germany,Bochum,1 FC Koeln,H,f586ffaae049a797
+1977-12-17,clubs,germany,Bayern München,St. Pauli,A,6d3ab0369ba1e3aa
+1977-12-17,clubs,germany,1 FC Saarbruecken,1 FC Kaiserslautern,A,a2a001a5420198b7
+1977-12-17,clubs,france,Valenciennes FC,As Nancy,H,0a7b1c31db8ffe0d
+1977-12-17,clubs,france,Strasbourg,Monaco,H,989ee598a807eef9
+1977-12-17,clubs,france,Monaco,Strasbourg,A,24bcdf7b1e67a5a9
+1977-12-17,clubs,france,FC Sochaux,FC Rouen,A,96a24f08840ded0b
+1977-12-17,clubs,france,As Nancy,Valenciennes FC,A,1637d0f871dc31d6
+1977-12-17,clubs,england,Wolverhampton Wanderers,Newcastle United,A,4db9e3c88c6cd252
+1977-12-17,clubs,england,West Ham United,West Bromwich Albion,A,c77255001a044529
+1977-12-17,clubs,england,West Bromwich Albion,West Ham United,H,bb5f2dde4d524fbe
+1977-12-17,clubs,england,Queens Park Rangers,Liverpool,A,46b23e07d173bd4c
+1977-12-17,clubs,england,Norwich City,Chelsea,A,a1caf3f1280705de
+1977-12-17,clubs,england,Middlesbrough FC,Aston Villa,H,85d3df3134506c2c
+1977-12-17,clubs,england,Derby County,Bristol City,H,7d9bae45012f92c8
+1977-12-17,clubs,england,Bristol City,Derby County,A,6c9f04df6bc41fdf
+1977-12-17,clubs,england,Birmingham City,Everton,H,8844a67a774f7f08
+1977-12-14,clubs,france,Valenciennes FC,Olympique Lyon,A,0a7b1c31db8ffe0d
+1977-12-14,clubs,france,Stade Laval,Monaco,H,3832fabdfb670993
+1977-12-14,clubs,france,PSG,FC Sochaux,A,97ccbaf681fd10f6
+1977-12-14,clubs,france,Monaco,Stade Laval,A,24bcdf7b1e67a5a9
+1977-12-14,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+1977-12-13,clubs,france,Olympique Marseille,FC Rouen,A,45f969945a0ae252
+1977-12-11,clubs,spain,Ud Salamanca,Hercules CF,H,7bc0317432bf1811
+1977-12-11,clubs,spain,Sporting Gijon,Real Betis,H,23692ccd7bf0969e
+1977-12-11,clubs,spain,Sevilla,Racing Santander,H,ef97e4a2ea8c284e
+1977-12-11,clubs,spain,Real Betis,Sporting Gijon,A,e806e84eefcce3ca
+1977-12-11,clubs,spain,Rayo Vallecano,Valencia,H,8642602af03ae69f
+1977-12-11,clubs,spain,Racing Santander,Sevilla,A,9f3dd6df9820a704
+1977-12-11,clubs,spain,Las Palmas,Athletic Club,A,4ae54df4a9d797a0
+1977-12-11,clubs,spain,Hercules CF,Ud Salamanca,A,e0a9b7cf30cddd3e
+1977-12-11,clubs,spain,Espanyol,Cadiz CF,H,a5f4b83ebe727ff6
+1977-12-11,clubs,spain,Elche CF,Real Sociedad,H,79b741f6af457665
+1977-12-11,clubs,spain,Cadiz CF,Espanyol,A,bd65d0e716a72833
+1977-12-11,clubs,spain,Burgos CF,FC Barcelona,H,98f62f15cedf4343
+1977-12-11,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+1977-12-11,clubs,spain,Athletic Club,Las Palmas,H,3bb43948b1939e13
+1977-12-11,clubs,italy,Vicenza Calcio,US Foggia,A,15f7285db335a757
+1977-12-11,clubs,italy,US Foggia,Vicenza Calcio,H,06fa9faf4bdf34d5
+1977-12-11,clubs,italy,Roma,Bologna,A,edc01a8c54fac3a1
+1977-12-11,clubs,italy,Pescara Calcio,Genoa,A,cce17fd9023e1c1a
+1977-12-11,clubs,italy,Napoli,Lazio,A,616c5c6f73b211dd
+1977-12-11,clubs,italy,Milan,Ac Perugia Calcio,H,7d0c875e42081f3c
+1977-12-11,clubs,italy,Lazio,Napoli,H,a3a101a6432a7b04
+1977-12-11,clubs,italy,Hellas Verona,Inter,H,e6029dd87d0c4790
+1977-12-11,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+1977-12-11,clubs,italy,Atalanta,Acf Fiorentina,H,b5a25b171e55ad02
+1977-12-11,clubs,italy,Acf Fiorentina,Atalanta,A,3fd67f300580973e
+1977-12-11,clubs,france,Strasbourg,PSG,A,989ee598a807eef9
+1977-12-11,clubs,france,PSG,Strasbourg,H,97ccbaf681fd10f6
+1977-12-11,clubs,france,Nimes Olympique,Nantes,H,c100465ffa449fef
+1977-12-10,clubs,turkey,Zonguldak Koemuerspor,Trabzonspor,A,0c021427038166c2
+1977-12-10,clubs,turkey,Samsunspor,Altay Izmir,H,ae9156800b369f56
+1977-12-10,clubs,turkey,Orduspor,Beşiktaş,A,1bfd12cf76161720
+1977-12-10,clubs,turkey,Mke Ankaraguecue,Diyarbakirspor,A,507b1759dca82a20
+1977-12-10,clubs,turkey,Mersin Idmanyurdu,Bursaspor,A,4a153fe68369ba52
+1977-12-10,clubs,turkey,Eskisehirspor,Boluspor,A,5be531bc6f520119
+1977-12-10,clubs,turkey,Diyarbakirspor,Mke Ankaraguecue,H,3829e93988345711
+1977-12-10,clubs,turkey,Bursaspor,Mersin Idmanyurdu,H,7b7562c06b8a1f4a
+1977-12-10,clubs,turkey,Boluspor,Eskisehirspor,H,5cf8f091085d9e15
+1977-12-10,clubs,turkey,Beşiktaş,Orduspor,H,300d2235840cd74a
+1977-12-10,clubs,turkey,Altay Izmir,Samsunspor,A,3512008f1ede8764
+1977-12-10,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+1977-12-10,clubs,turkey,Adana Demirspor,Fenerbahçe,H,dac6d1f94565f6c3
+1977-12-10,clubs,germany,Werder Bremen,St. Pauli,H,82a910ea542872b8
+1977-12-10,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,A,2e26dc66c06de224
+1977-12-10,clubs,germany,St. Pauli,Werder Bremen,A,82fc6a02a95ce1ab
+1977-12-10,clubs,germany,Hertha BSC Berlin,Borussia Dortmund,A,ab41d274d5082610
+1977-12-10,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+1977-12-10,clubs,germany,FC Schalke 04,TSV 1860 Muenchen,H,b3cb1e35d67cd10e
+1977-12-10,clubs,germany,Bayern München,Stuttgart,H,6d3ab0369ba1e3aa
+1977-12-10,clubs,germany,1 FC Saarbruecken,Eintracht Frankfurt,H,a2a001a5420198b7
+1977-12-10,clubs,france,Valenciennes FC,FC Sochaux,A,0a7b1c31db8ffe0d
+1977-12-10,clubs,france,Stade Laval,Olympique Marseille,H,3832fabdfb670993
+1977-12-10,clubs,france,SC Bastia,As Nancy,H,884c6001a226ce83
+1977-12-10,clubs,france,Reims,Saint-Étienne,A,70ddbee03a5053d0
+1977-12-10,clubs,france,Olympique Marseille,Stade Laval,A,45f969945a0ae252
+1977-12-10,clubs,france,Nice,FC Metz,A,37fff448d1b95903
+1977-12-10,clubs,france,Monaco,Girondins Bordeaux,H,24bcdf7b1e67a5a9
+1977-12-10,clubs,france,Girondins Bordeaux,Monaco,A,a890d5fcea13fd8f
+1977-12-10,clubs,france,FC Sochaux,Valenciennes FC,H,96a24f08840ded0b
+1977-12-10,clubs,france,FC Metz,Nice,H,31dceea6663d8e3c
+1977-12-10,clubs,france,As Nancy,SC Bastia,A,1637d0f871dc31d6
+1977-12-10,clubs,england,Wolverhampton Wanderers,Chelsea,H,4db9e3c88c6cd252
+1977-12-10,clubs,england,West Ham United,Manchester United,H,c77255001a044529
+1977-12-10,clubs,england,West Bromwich Albion,Aston Villa,A,bb5f2dde4d524fbe
+1977-12-10,clubs,england,Queens Park Rangers,Newcastle United,H,46b23e07d173bd4c
+1977-12-10,clubs,england,Norwich City,Liverpool,H,a1caf3f1280705de
+1977-12-10,clubs,england,Middlesbrough FC,Everton,A,85d3df3134506c2c
+1977-12-10,clubs,england,Derby County,Leicester City,A,7d9bae45012f92c8
+1977-12-10,clubs,england,Bristol City,Ipswich Town,H,6c9f04df6bc41fdf
+1977-12-10,clubs,england,Birmingham City,Manchester City,A,8844a67a774f7f08
+1977-12-09,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+1977-12-07,clubs,UEFA EL,Standard Liège,FC Carl Zeiss Jena,H,f779f2d1e24efa7f
+1977-12-07,clubs,UEFA EL,SC Bastia,Torino,A,884c6001a226ce83
+1977-12-07,clubs,UEFA EL,PSV,Eintracht Braunschweig,A,4b6c2d05910d1733
+1977-12-07,clubs,UEFA EL,Grasshoppers,Dinamo Tbilisi,H,52de0be8c9d9ae6d
+1977-12-07,clubs,UEFA EL,FC Carl Zeiss Jena,Standard Liège,A,a7d14713eee5088c
+1977-12-07,clubs,UEFA EL,Dinamo Tbilisi,Grasshoppers,A,d2f7e54219e2ab37
+1977-12-07,clubs,UEFA EL,Bayern München,Eintracht Frankfurt,H,6d3ab0369ba1e3aa
+1977-12-07,clubs,UEFA EL,Athletic Club,Aston Villa,H,3bb43948b1939e13
+1977-12-07,clubs,UEFA EL,1 FC Magdeburg,Lens,A,f7fa133c797b3db3
+1977-12-04,clubs,turkey,Zonguldak Koemuerspor,Boluspor,H,0c021427038166c2
+1977-12-04,clubs,turkey,Samsunspor,Eskisehirspor,A,ae9156800b369f56
+1977-12-04,clubs,turkey,Orduspor,Adanaspor,A,1bfd12cf76161720
+1977-12-04,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+1977-12-04,clubs,turkey,Mersin Idmanyurdu,Diyarbakirspor,H,4a153fe68369ba52
+1977-12-04,clubs,turkey,Eskisehirspor,Samsunspor,H,5be531bc6f520119
+1977-12-04,clubs,turkey,Diyarbakirspor,Mersin Idmanyurdu,A,3829e93988345711
+1977-12-04,clubs,turkey,Boluspor,Zonguldak Koemuerspor,A,5cf8f091085d9e15
+1977-12-04,clubs,turkey,Beşiktaş,Mke Ankaraguecue,A,300d2235840cd74a
+1977-12-04,clubs,turkey,Altay Izmir,Galatasaray,H,3512008f1ede8764
+1977-12-04,clubs,turkey,Adanaspor,Orduspor,H,68aa0c41e6ebb1bf
+1977-12-04,clubs,turkey,Adana Demirspor,Trabzonspor,A,dac6d1f94565f6c3
+1977-12-04,clubs,spain,Ud Salamanca,Racing Santander,A,7bc0317432bf1811
+1977-12-04,clubs,spain,Sporting Gijon,Real Sociedad,A,23692ccd7bf0969e
+1977-12-04,clubs,spain,Sevilla,Cadiz CF,A,ef97e4a2ea8c284e
+1977-12-04,clubs,spain,Real Betis,Burgos CF,H,e806e84eefcce3ca
+1977-12-04,clubs,spain,Rayo Vallecano,Athletic Club,H,8642602af03ae69f
+1977-12-04,clubs,spain,Racing Santander,Ud Salamanca,H,9f3dd6df9820a704
+1977-12-04,clubs,spain,Las Palmas,Hercules CF,A,4ae54df4a9d797a0
+1977-12-04,clubs,spain,Hercules CF,Las Palmas,H,e0a9b7cf30cddd3e
+1977-12-04,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+1977-12-04,clubs,spain,Elche CF,Valencia,A,79b741f6af457665
+1977-12-04,clubs,spain,Cadiz CF,Sevilla,H,bd65d0e716a72833
+1977-12-04,clubs,spain,Burgos CF,Real Betis,A,98f62f15cedf4343
+1977-12-04,clubs,spain,Atlético Madrid,Espanyol,H,1ef82b6cf3def52f
+1977-12-04,clubs,spain,Athletic Club,Rayo Vallecano,A,3bb43948b1939e13
+1977-12-04,clubs,france,Olympique Marseille,Saint-Étienne,H,45f969945a0ae252
+1977-12-03,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1977-12-03,clubs,germany,Werder Bremen,Stuttgart,H,82a910ea542872b8
+1977-12-03,clubs,germany,TSV 1860 Muenchen,1 FC Saarbruecken,A,2e26dc66c06de224
+1977-12-03,clubs,germany,St. Pauli,1 FC Koeln,A,82fc6a02a95ce1ab
+1977-12-03,clubs,germany,Hertha BSC Berlin,Hamburger SV,A,ab41d274d5082610
+1977-12-03,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+1977-12-03,clubs,germany,FC Schalke 04,MSV Duisburg,H,b3cb1e35d67cd10e
+1977-12-03,clubs,germany,Bochum,Fortuna Duesseldorf,A,f586ffaae049a797
+1977-12-03,clubs,germany,Bayern München,1 FC Kaiserslautern,H,6d3ab0369ba1e3aa
+1977-12-03,clubs,germany,1 FC Saarbruecken,TSV 1860 Muenchen,H,a2a001a5420198b7
+1977-12-03,clubs,france,Valenciennes FC,Stade Laval,H,0a7b1c31db8ffe0d
+1977-12-03,clubs,france,Strasbourg,Lens,H,989ee598a807eef9
+1977-12-03,clubs,france,Stade Laval,Valenciennes FC,A,3832fabdfb670993
+1977-12-03,clubs,france,SC Bastia,Girondins Bordeaux,A,884c6001a226ce83
+1977-12-03,clubs,france,Reims,PSG,H,70ddbee03a5053d0
+1977-12-03,clubs,france,PSG,Reims,A,97ccbaf681fd10f6
+1977-12-03,clubs,france,Nimes Olympique,FC Rouen,A,c100465ffa449fef
+1977-12-03,clubs,france,Nice,FC Sochaux,H,37fff448d1b95903
+1977-12-03,clubs,france,Monaco,As Nancy,A,24bcdf7b1e67a5a9
+1977-12-03,clubs,france,Girondins Bordeaux,SC Bastia,H,a890d5fcea13fd8f
+1977-12-03,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+1977-12-03,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1977-12-03,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+1977-12-03,clubs,england,Wolverhampton Wanderers,Manchester United,A,4db9e3c88c6cd252
+1977-12-03,clubs,england,West Ham United,Liverpool,A,c77255001a044529
+1977-12-03,clubs,england,West Bromwich Albion,Norwich City,H,bb5f2dde4d524fbe
+1977-12-03,clubs,england,Queens Park Rangers,Leeds United,A,46b23e07d173bd4c
+1977-12-03,clubs,england,Norwich City,West Bromwich Albion,A,a1caf3f1280705de
+1977-12-03,clubs,england,Middlesbrough FC,Arsenal FC,H,85d3df3134506c2c
+1977-12-03,clubs,england,Derby County,Manchester City,H,7d9bae45012f92c8
+1977-12-03,clubs,england,Bristol City,Coventry City,A,6c9f04df6bc41fdf
+1977-12-03,clubs,england,Birmingham City,Nottingham Forest,H,8844a67a774f7f08
+1977-11-30,clubs,france,Valenciennes FC,Nimes Olympique,A,0a7b1c31db8ffe0d
+1977-11-30,clubs,france,Strasbourg,FC Sochaux,A,989ee598a807eef9
+1977-11-30,clubs,france,SC Bastia,PSG,A,884c6001a226ce83
+1977-11-30,clubs,france,PSG,SC Bastia,H,97ccbaf681fd10f6
+1977-11-30,clubs,france,Olympique Marseille,Estac Troyes,A,45f969945a0ae252
+1977-11-30,clubs,france,Nimes Olympique,Valenciennes FC,H,c100465ffa449fef
+1977-11-30,clubs,france,Nice,Olympique Lyon,H,37fff448d1b95903
+1977-11-30,clubs,france,Monaco,FC Metz,A,24bcdf7b1e67a5a9
+1977-11-30,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+1977-11-30,clubs,france,FC Sochaux,Strasbourg,H,96a24f08840ded0b
+1977-11-30,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+1977-11-30,clubs,france,As Nancy,Saint-Étienne,A,1637d0f871dc31d6
+1977-11-27,clubs,italy,Vicenza Calcio,Roma,H,15f7285db335a757
+1977-11-27,clubs,italy,US Foggia,Lazio,A,06fa9faf4bdf34d5
+1977-11-27,clubs,italy,Roma,Vicenza Calcio,A,edc01a8c54fac3a1
+1977-11-27,clubs,italy,Pescara Calcio,Milan,H,cce17fd9023e1c1a
+1977-11-27,clubs,italy,Napoli,Hellas Verona,H,616c5c6f73b211dd
+1977-11-27,clubs,italy,Milan,Pescara Calcio,A,7d0c875e42081f3c
+1977-11-27,clubs,italy,Lazio,US Foggia,H,a3a101a6432a7b04
+1977-11-27,clubs,italy,Hellas Verona,Napoli,A,e6029dd87d0c4790
+1977-11-27,clubs,italy,Bologna,Acf Fiorentina,H,6f8799f9a814f326
+1977-11-27,clubs,italy,Atalanta,Inter,A,b5a25b171e55ad02
+1977-11-27,clubs,italy,Acf Fiorentina,Bologna,A,3fd67f300580973e
+1977-11-26,clubs,germany,TSV 1860 Muenchen,Eintracht Braunschweig,H,2e26dc66c06de224
+1977-11-26,clubs,germany,St. Pauli,Fortuna Duesseldorf,H,82fc6a02a95ce1ab
+1977-11-26,clubs,germany,Hertha BSC Berlin,FC Schalke 04,H,ab41d274d5082610
+1977-11-26,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+1977-11-26,clubs,germany,FC Schalke 04,Hertha BSC Berlin,A,b3cb1e35d67cd10e
+1977-11-26,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1977-11-26,clubs,germany,Bayern München,Eintracht Frankfurt,A,6d3ab0369ba1e3aa
+1977-11-26,clubs,france,Valenciennes FC,FC Metz,H,0a7b1c31db8ffe0d
+1977-11-26,clubs,france,Strasbourg,Estac Troyes,H,989ee598a807eef9
+1977-11-26,clubs,france,Stade Laval,Girondins Bordeaux,A,3832fabdfb670993
+1977-11-26,clubs,france,SC Bastia,Saint-Étienne,H,884c6001a226ce83
+1977-11-26,clubs,france,Reims,FC Sochaux,H,70ddbee03a5053d0
+1977-11-26,clubs,france,PSG,Monaco,A,97ccbaf681fd10f6
+1977-11-26,clubs,france,Olympique Marseille,Nimes Olympique,H,45f969945a0ae252
+1977-11-26,clubs,france,Nimes Olympique,Olympique Marseille,A,c100465ffa449fef
+1977-11-26,clubs,france,Nice,FC Rouen,A,37fff448d1b95903
+1977-11-26,clubs,france,Monaco,PSG,H,24bcdf7b1e67a5a9
+1977-11-26,clubs,france,Girondins Bordeaux,Stade Laval,H,a890d5fcea13fd8f
+1977-11-26,clubs,france,FC Sochaux,Reims,A,96a24f08840ded0b
+1977-11-26,clubs,france,FC Metz,Valenciennes FC,A,31dceea6663d8e3c
+1977-11-26,clubs,france,As Nancy,Lens,H,1637d0f871dc31d6
+1977-11-26,clubs,england,Wolverhampton Wanderers,Ipswich Town,H,4db9e3c88c6cd252
+1977-11-26,clubs,england,West Ham United,Leeds United,H,c77255001a044529
+1977-11-26,clubs,england,West Bromwich Albion,Nottingham Forest,A,bb5f2dde4d524fbe
+1977-11-26,clubs,england,Queens Park Rangers,Manchester United,H,46b23e07d173bd4c
+1977-11-26,clubs,england,Norwich City,Birmingham City,H,a1caf3f1280705de
+1977-11-26,clubs,england,Middlesbrough FC,Bristol City,A,85d3df3134506c2c
+1977-11-26,clubs,england,Derby County,Arsenal FC,A,7d9bae45012f92c8
+1977-11-26,clubs,england,Bristol City,Middlesbrough FC,H,6c9f04df6bc41fdf
+1977-11-26,clubs,england,Birmingham City,Norwich City,A,8844a67a774f7f08
+1977-11-25,clubs,germany,Werder Bremen,1 FC Kaiserslautern,A,82a910ea542872b8
+1977-11-25,clubs,germany,1 FC Saarbruecken,MSV Duisburg,A,a2a001a5420198b7
+1977-11-23,clubs,UEFA EL,Standard Liège,FC Carl Zeiss Jena,A,f779f2d1e24efa7f
+1977-11-23,clubs,UEFA EL,SC Bastia,Torino,H,884c6001a226ce83
+1977-11-23,clubs,UEFA EL,PSV,Eintracht Braunschweig,H,4b6c2d05910d1733
+1977-11-23,clubs,UEFA EL,Grasshoppers,Dinamo Tbilisi,A,52de0be8c9d9ae6d
+1977-11-23,clubs,UEFA EL,FC Carl Zeiss Jena,Standard Liège,H,a7d14713eee5088c
+1977-11-23,clubs,UEFA EL,Dinamo Tbilisi,Grasshoppers,H,d2f7e54219e2ab37
+1977-11-23,clubs,UEFA EL,Bayern München,Eintracht Frankfurt,A,6d3ab0369ba1e3aa
+1977-11-23,clubs,UEFA EL,Athletic Club,Aston Villa,A,3bb43948b1939e13
+1977-11-23,clubs,UEFA EL,1 FC Magdeburg,Lens,H,f7fa133c797b3db3
+1977-11-22,clubs,france,Strasbourg,Nantes,A,989ee598a807eef9
+1977-11-22,clubs,france,Reims,FC Metz,A,70ddbee03a5053d0
+1977-11-22,clubs,france,FC Metz,Reims,H,31dceea6663d8e3c
+1977-11-20,clubs,turkey,Zonguldak Koemuerspor,Eskisehirspor,A,0c021427038166c2
+1977-11-20,clubs,turkey,Samsunspor,Galatasaray,H,ae9156800b369f56
+1977-11-20,clubs,turkey,Orduspor,Altay Izmir,H,1bfd12cf76161720
+1977-11-20,clubs,turkey,Mke Ankaraguecue,Adanaspor,A,507b1759dca82a20
+1977-11-20,clubs,turkey,Mersin Idmanyurdu,Beşiktaş,A,4a153fe68369ba52
+1977-11-20,clubs,turkey,Eskisehirspor,Zonguldak Koemuerspor,H,5be531bc6f520119
+1977-11-20,clubs,turkey,Diyarbakirspor,Fenerbahçe,H,3829e93988345711
+1977-11-20,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1977-11-20,clubs,turkey,Boluspor,Adana Demirspor,H,5cf8f091085d9e15
+1977-11-20,clubs,turkey,Beşiktaş,Mersin Idmanyurdu,H,300d2235840cd74a
+1977-11-20,clubs,turkey,Altay Izmir,Orduspor,A,3512008f1ede8764
+1977-11-20,clubs,turkey,Adanaspor,Mke Ankaraguecue,H,68aa0c41e6ebb1bf
+1977-11-20,clubs,turkey,Adana Demirspor,Boluspor,A,dac6d1f94565f6c3
+1977-11-20,clubs,spain,Ud Salamanca,Cadiz CF,H,7bc0317432bf1811
+1977-11-20,clubs,spain,Sporting Gijon,Valencia,H,23692ccd7bf0969e
+1977-11-20,clubs,spain,Sevilla,Atlético Madrid,H,ef97e4a2ea8c284e
+1977-11-20,clubs,spain,Real Betis,Real Madrid,A,e806e84eefcce3ca
+1977-11-20,clubs,spain,Rayo Vallecano,Elche CF,A,8642602af03ae69f
+1977-11-20,clubs,spain,Hercules CF,Athletic Club,A,e0a9b7cf30cddd3e
+1977-11-20,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+1977-11-20,clubs,spain,Elche CF,Rayo Vallecano,H,79b741f6af457665
+1977-11-20,clubs,spain,Cadiz CF,Ud Salamanca,A,bd65d0e716a72833
+1977-11-20,clubs,spain,Burgos CF,Real Sociedad,H,98f62f15cedf4343
+1977-11-20,clubs,spain,Atlético Madrid,Sevilla,A,1ef82b6cf3def52f
+1977-11-20,clubs,spain,Athletic Club,Hercules CF,H,3bb43948b1939e13
+1977-11-20,clubs,italy,Vicenza Calcio,Acf Fiorentina,A,15f7285db335a757
+1977-11-20,clubs,italy,US Foggia,Pescara Calcio,H,06fa9faf4bdf34d5
+1977-11-20,clubs,italy,Roma,Lazio,H,edc01a8c54fac3a1
+1977-11-20,clubs,italy,Pescara Calcio,US Foggia,A,cce17fd9023e1c1a
+1977-11-20,clubs,italy,Napoli,Torino,A,616c5c6f73b211dd
+1977-11-20,clubs,italy,Milan,Bologna,H,7d0c875e42081f3c
+1977-11-20,clubs,italy,Lazio,Roma,A,a3a101a6432a7b04
+1977-11-20,clubs,italy,Hellas Verona,Juventus FC,H,e6029dd87d0c4790
+1977-11-20,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+1977-11-20,clubs,italy,Atalanta,Genoa,H,b5a25b171e55ad02
+1977-11-20,clubs,italy,Acf Fiorentina,Vicenza Calcio,H,3fd67f300580973e
+1977-11-19,clubs,spain,Racing Santander,Las Palmas,A,9f3dd6df9820a704
+1977-11-19,clubs,spain,Las Palmas,Racing Santander,H,4ae54df4a9d797a0
+1977-11-19,clubs,france,Valenciennes FC,Nantes,A,0a7b1c31db8ffe0d
+1977-11-19,clubs,france,Strasbourg,Nimes Olympique,A,989ee598a807eef9
+1977-11-19,clubs,france,Stade Laval,As Nancy,H,3832fabdfb670993
+1977-11-19,clubs,france,SC Bastia,Nice,A,884c6001a226ce83
+1977-11-19,clubs,france,Reims,Estac Troyes,A,70ddbee03a5053d0
+1977-11-19,clubs,france,PSG,Lens,A,97ccbaf681fd10f6
+1977-11-19,clubs,france,Olympique Marseille,FC Metz,A,45f969945a0ae252
+1977-11-19,clubs,france,Nimes Olympique,Strasbourg,H,c100465ffa449fef
+1977-11-19,clubs,france,Nice,SC Bastia,H,37fff448d1b95903
+1977-11-19,clubs,france,Monaco,Saint-Étienne,A,24bcdf7b1e67a5a9
+1977-11-19,clubs,france,Girondins Bordeaux,FC Sochaux,A,a890d5fcea13fd8f
+1977-11-19,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+1977-11-19,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+1977-11-19,clubs,france,As Nancy,Stade Laval,A,1637d0f871dc31d6
+1977-11-19,clubs,england,Wolverhampton Wanderers,Middlesbrough FC,A,4db9e3c88c6cd252
+1977-11-19,clubs,england,West Ham United,Derby County,A,c77255001a044529
+1977-11-19,clubs,england,West Bromwich Albion,Manchester City,H,bb5f2dde4d524fbe
+1977-11-19,clubs,england,Queens Park Rangers,Coventry City,A,46b23e07d173bd4c
+1977-11-19,clubs,england,Norwich City,Manchester United,A,a1caf3f1280705de
+1977-11-19,clubs,england,Middlesbrough FC,Wolverhampton Wanderers,H,85d3df3134506c2c
+1977-11-19,clubs,england,Derby County,West Ham United,H,7d9bae45012f92c8
+1977-11-19,clubs,england,Bristol City,Liverpool,A,6c9f04df6bc41fdf
+1977-11-19,clubs,england,Birmingham City,Leicester City,H,8844a67a774f7f08
+1977-11-13,clubs,spain,Ud Salamanca,Atlético Madrid,A,7bc0317432bf1811
+1977-11-13,clubs,spain,Sporting Gijon,Rayo Vallecano,A,23692ccd7bf0969e
+1977-11-13,clubs,spain,Sevilla,FC Barcelona,A,ef97e4a2ea8c284e
+1977-11-13,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+1977-11-13,clubs,spain,Rayo Vallecano,Sporting Gijon,H,8642602af03ae69f
+1977-11-13,clubs,spain,Racing Santander,Hercules CF,H,9f3dd6df9820a704
+1977-11-13,clubs,spain,Las Palmas,Cadiz CF,A,4ae54df4a9d797a0
+1977-11-13,clubs,spain,Hercules CF,Racing Santander,A,e0a9b7cf30cddd3e
+1977-11-13,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+1977-11-13,clubs,spain,Cadiz CF,Las Palmas,H,bd65d0e716a72833
+1977-11-13,clubs,spain,Atlético Madrid,Ud Salamanca,H,1ef82b6cf3def52f
+1977-11-12,clubs,spain,Elche CF,Athletic Club,H,79b741f6af457665
+1977-11-12,clubs,spain,Burgos CF,Valencia,A,98f62f15cedf4343
+1977-11-12,clubs,spain,Athletic Club,Elche CF,A,3bb43948b1939e13
+1977-11-12,clubs,germany,Werder Bremen,Eintracht Frankfurt,H,82a910ea542872b8
+1977-11-12,clubs,germany,TSV 1860 Muenchen,Bayern München,A,2e26dc66c06de224
+1977-11-12,clubs,germany,St. Pauli,Bochum,H,82fc6a02a95ce1ab
+1977-11-12,clubs,germany,Hertha BSC Berlin,1 FC Saarbruecken,A,ab41d274d5082610
+1977-11-12,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+1977-11-12,clubs,germany,FC Schalke 04,Borussia M'gladbach,H,b3cb1e35d67cd10e
+1977-11-12,clubs,germany,Bochum,St. Pauli,A,f586ffaae049a797
+1977-11-12,clubs,germany,Bayern München,TSV 1860 Muenchen,H,6d3ab0369ba1e3aa
+1977-11-12,clubs,germany,1 FC Saarbruecken,Hertha BSC Berlin,H,a2a001a5420198b7
+1977-11-12,clubs,france,Stade Laval,SC Bastia,A,3832fabdfb670993
+1977-11-12,clubs,france,SC Bastia,Stade Laval,H,884c6001a226ce83
+1977-11-12,clubs,england,Wolverhampton Wanderers,Newcastle United,H,4db9e3c88c6cd252
+1977-11-12,clubs,england,West Ham United,West Bromwich Albion,H,c77255001a044529
+1977-11-12,clubs,england,West Bromwich Albion,West Ham United,A,bb5f2dde4d524fbe
+1977-11-12,clubs,england,Queens Park Rangers,Liverpool,H,46b23e07d173bd4c
+1977-11-12,clubs,england,Norwich City,Chelsea,H,a1caf3f1280705de
+1977-11-12,clubs,england,Middlesbrough FC,Aston Villa,A,85d3df3134506c2c
+1977-11-12,clubs,england,Derby County,Bristol City,A,7d9bae45012f92c8
+1977-11-12,clubs,england,Bristol City,Derby County,H,6c9f04df6bc41fdf
+1977-11-12,clubs,england,Birmingham City,Everton,A,8844a67a774f7f08
+1977-11-09,clubs,france,Valenciennes FC,Nice,H,0a7b1c31db8ffe0d
+1977-11-09,clubs,france,Strasbourg,FC Rouen,H,989ee598a807eef9
+1977-11-09,clubs,france,Reims,Nimes Olympique,H,70ddbee03a5053d0
+1977-11-09,clubs,france,PSG,Saint-Étienne,H,97ccbaf681fd10f6
+1977-11-09,clubs,france,Olympique Marseille,Nantes,H,45f969945a0ae252
+1977-11-09,clubs,france,Nimes Olympique,Reims,A,c100465ffa449fef
+1977-11-09,clubs,france,Nice,Valenciennes FC,A,37fff448d1b95903
+1977-11-09,clubs,france,Monaco,Lens,H,24bcdf7b1e67a5a9
+1977-11-09,clubs,france,Girondins Bordeaux,Estac Troyes,H,a890d5fcea13fd8f
+1977-11-09,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+1977-11-09,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1977-11-09,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+1977-11-06,clubs,turkey,Zonguldak Koemuerspor,Samsunspor,A,0c021427038166c2
+1977-11-06,clubs,turkey,Samsunspor,Zonguldak Koemuerspor,H,ae9156800b369f56
+1977-11-06,clubs,turkey,Mke Ankaraguecue,Altay Izmir,H,507b1759dca82a20
+1977-11-06,clubs,turkey,Mersin Idmanyurdu,Adanaspor,H,4a153fe68369ba52
+1977-11-06,clubs,turkey,Eskisehirspor,Adana Demirspor,A,5be531bc6f520119
+1977-11-06,clubs,turkey,Diyarbakirspor,Trabzonspor,H,3829e93988345711
+1977-11-06,clubs,turkey,Bursaspor,Boluspor,H,7b7562c06b8a1f4a
+1977-11-06,clubs,turkey,Boluspor,Bursaspor,A,5cf8f091085d9e15
+1977-11-06,clubs,turkey,Beşiktaş,Fenerbahçe,A,300d2235840cd74a
+1977-11-06,clubs,turkey,Altay Izmir,Mke Ankaraguecue,A,3512008f1ede8764
+1977-11-06,clubs,turkey,Adanaspor,Mersin Idmanyurdu,A,68aa0c41e6ebb1bf
+1977-11-06,clubs,turkey,Adana Demirspor,Eskisehirspor,H,dac6d1f94565f6c3
+1977-11-06,clubs,spain,Ud Salamanca,FC Barcelona,H,7bc0317432bf1811
+1977-11-06,clubs,spain,Sporting Gijon,Elche CF,H,23692ccd7bf0969e
+1977-11-06,clubs,spain,Sevilla,Real Betis,H,ef97e4a2ea8c284e
+1977-11-06,clubs,spain,Real Betis,Sevilla,A,e806e84eefcce3ca
+1977-11-06,clubs,spain,Rayo Vallecano,Burgos CF,A,8642602af03ae69f
+1977-11-06,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+1977-11-06,clubs,spain,Las Palmas,Atlético Madrid,H,4ae54df4a9d797a0
+1977-11-06,clubs,spain,Hercules CF,Cadiz CF,H,e0a9b7cf30cddd3e
+1977-11-06,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1977-11-06,clubs,spain,Elche CF,Sporting Gijon,A,79b741f6af457665
+1977-11-06,clubs,spain,Cadiz CF,Hercules CF,A,bd65d0e716a72833
+1977-11-06,clubs,spain,Burgos CF,Rayo Vallecano,H,98f62f15cedf4343
+1977-11-06,clubs,spain,Atlético Madrid,Las Palmas,A,1ef82b6cf3def52f
+1977-11-06,clubs,spain,Athletic Club,Racing Santander,H,3bb43948b1939e13
+1977-11-06,clubs,italy,Vicenza Calcio,Lazio,H,15f7285db335a757
+1977-11-06,clubs,italy,US Foggia,Genoa,A,06fa9faf4bdf34d5
+1977-11-06,clubs,italy,Roma,Acf Fiorentina,H,edc01a8c54fac3a1
+1977-11-06,clubs,italy,Pescara Calcio,Hellas Verona,H,cce17fd9023e1c1a
+1977-11-06,clubs,italy,Napoli,Ac Perugia Calcio,H,616c5c6f73b211dd
+1977-11-06,clubs,italy,Milan,Inter,A,7d0c875e42081f3c
+1977-11-06,clubs,italy,Lazio,Vicenza Calcio,A,a3a101a6432a7b04
+1977-11-06,clubs,italy,Hellas Verona,Pescara Calcio,A,e6029dd87d0c4790
+1977-11-06,clubs,italy,Bologna,Torino,H,6f8799f9a814f326
+1977-11-06,clubs,italy,Atalanta,Juventus FC,A,b5a25b171e55ad02
+1977-11-06,clubs,italy,Acf Fiorentina,Roma,A,3fd67f300580973e
+1977-11-05,clubs,turkey,Orduspor,Galatasaray,A,1bfd12cf76161720
+1977-11-05,clubs,germany,Werder Bremen,TSV 1860 Muenchen,A,82a910ea542872b8
+1977-11-05,clubs,germany,TSV 1860 Muenchen,Werder Bremen,H,2e26dc66c06de224
+1977-11-05,clubs,germany,St. Pauli,Stuttgart,A,82fc6a02a95ce1ab
+1977-11-05,clubs,germany,Hertha BSC Berlin,Eintracht Braunschweig,H,ab41d274d5082610
+1977-11-05,clubs,germany,Hamburger SV,Bochum,H,0dad850772c36082
+1977-11-05,clubs,germany,FC Schalke 04,Borussia Dortmund,A,b3cb1e35d67cd10e
+1977-11-05,clubs,germany,Bochum,Hamburger SV,A,f586ffaae049a797
+1977-11-05,clubs,germany,Bayern München,MSV Duisburg,A,6d3ab0369ba1e3aa
+1977-11-05,clubs,germany,1 FC Saarbruecken,Borussia M'gladbach,A,a2a001a5420198b7
+1977-11-05,clubs,england,Wolverhampton Wanderers,Birmingham City,A,4db9e3c88c6cd252
+1977-11-05,clubs,england,West Ham United,Coventry City,A,c77255001a044529
+1977-11-05,clubs,england,West Bromwich Albion,Leicester City,H,bb5f2dde4d524fbe
+1977-11-05,clubs,england,Queens Park Rangers,Middlesbrough FC,A,46b23e07d173bd4c
+1977-11-05,clubs,england,Norwich City,Leeds United,A,a1caf3f1280705de
+1977-11-05,clubs,england,Middlesbrough FC,Queens Park Rangers,H,85d3df3134506c2c
+1977-11-05,clubs,england,Derby County,Everton,H,7d9bae45012f92c8
+1977-11-05,clubs,england,Bristol City,Newcastle United,A,6c9f04df6bc41fdf
+1977-11-05,clubs,england,Birmingham City,Wolverhampton Wanderers,H,8844a67a774f7f08
+1977-11-04,clubs,france,PSG,Nimes Olympique,A,97ccbaf681fd10f6
+1977-11-04,clubs,france,Nimes Olympique,PSG,H,c100465ffa449fef
+1977-11-02,clubs,UEFA EL,Újpest,Athletic Club,A,55570db96e713c6e
+1977-11-02,clubs,UEFA EL,Zürich,Eintracht Frankfurt,A,46473448f259731e
+1977-11-02,clubs,UEFA EL,Widzew Łódź,PSV,A,03ef6d42141b49cd
+1977-11-02,clubs,UEFA EL,Standard Liège,AEK Athens,H,f779f2d1e24efa7f
+1977-11-02,clubs,UEFA EL,SC Bastia,Newcastle United,A,884c6001a226ce83
+1977-11-02,clubs,UEFA EL,Racing White Brussels,FC Carl Zeiss Jena,A,3d7e53e7938f8118
+1977-11-02,clubs,UEFA EL,PSV,Widzew Łódź,H,4b6c2d05910d1733
+1977-11-02,clubs,UEFA EL,Marek Dupnitza,Bayern München,H,0f5077ea7b79f177
+1977-11-02,clubs,UEFA EL,Lazio,Lens,A,a3a101a6432a7b04
+1977-11-02,clubs,UEFA EL,Las Palmas,Ipswich Town,H,4ae54df4a9d797a0
+1977-11-02,clubs,UEFA EL,KB Koebenhavn,Dinamo Tbilisi,A,4fa540cd323a7e1c
+1977-11-02,clubs,UEFA EL,Inter Bratislava,Grasshoppers,A,f10772c255f9eb63
+1977-11-02,clubs,UEFA EL,Ik Start,Eintracht Braunschweig,A,a84d24821abe97f0
+1977-11-02,clubs,UEFA EL,Górnik Zabrze,Aston Villa,H,21ea6c6b03f396e0
+1977-11-02,clubs,UEFA EL,Grasshoppers,Inter Bratislava,H,52de0be8c9d9ae6d
+1977-11-02,clubs,UEFA EL,FC Schalke 04,1 FC Magdeburg,H,b3cb1e35d67cd10e
+1977-11-02,clubs,UEFA EL,FC Carl Zeiss Jena,Racing White Brussels,H,a7d14713eee5088c
+1977-11-02,clubs,UEFA EL,Dinamo Zagreb,Torino,H,4a4fac4b80fd2147
+1977-11-02,clubs,UEFA EL,Dinamo Tbilisi,KB Koebenhavn,H,d2f7e54219e2ab37
+1977-11-02,clubs,UEFA EL,Bayern München,Marek Dupnitza,A,6d3ab0369ba1e3aa
+1977-11-02,clubs,UEFA EL,Athletic Club,Újpest,H,3bb43948b1939e13
+1977-11-02,clubs,UEFA EL,Alkmaar 54,FC Barcelona,A,2080f1455c898882
+1977-11-02,clubs,UEFA EL,AEK Athens,Standard Liège,A,d3b80b14d90643e3
+1977-11-02,clubs,UEFA EL,1 FC Magdeburg,FC Schalke 04,A,f7fa133c797b3db3
+1977-11-02,clubs,UEFA CL,Levski Sofia,Ajax,A,9d30034c2a0948c6
+1977-11-02,clubs,UEFA CL,Glentoran,Juventus FC,A,ad051445c146d300
+1977-11-02,clubs,UEFA CL,FC Wacker Innsbruck,Celtic,H,beb9950e9c9fb0be
+1977-11-02,clubs,UEFA CL,Dynamo Dresden,Liverpool,H,7f53e7db07511528
+1977-11-02,clubs,UEFA CL,Crvena zvezda,Borussia M'gladbach,A,60f41d4a1552df51
+1977-11-02,clubs,UEFA CL,Club Brugge,Panathinaikos,A,5e38d613966d61f3
+1977-11-02,clubs,UEFA CL,Celtic,FC Wacker Innsbruck,A,5ff21c31a72bcce9
+1977-11-02,clubs,UEFA CL,Benfica,B 1903 Kobenhavn,A,5aa509b27c251b38
+1977-11-02,clubs,UEFA CL,B 1903 Kobenhavn,Benfica,H,794fb51024b88e59
+1977-11-02,clubs,UEFA CL,Atlético Madrid,Nantes,H,1ef82b6cf3def52f
+1977-10-30,clubs,spain,Ud Salamanca,Real Betis,A,7bc0317432bf1811
+1977-10-30,clubs,spain,Sporting Gijon,Athletic Club,H,23692ccd7bf0969e
+1977-10-30,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+1977-10-30,clubs,spain,Real Betis,Ud Salamanca,H,e806e84eefcce3ca
+1977-10-30,clubs,spain,Rayo Vallecano,Real Madrid,H,8642602af03ae69f
+1977-10-30,clubs,spain,Racing Santander,Cadiz CF,A,9f3dd6df9820a704
+1977-10-30,clubs,spain,Las Palmas,FC Barcelona,A,4ae54df4a9d797a0
+1977-10-30,clubs,spain,Elche CF,Burgos CF,H,79b741f6af457665
+1977-10-30,clubs,spain,Cadiz CF,Racing Santander,H,bd65d0e716a72833
+1977-10-30,clubs,spain,Burgos CF,Elche CF,A,98f62f15cedf4343
+1977-10-30,clubs,spain,Athletic Club,Sporting Gijon,A,3bb43948b1939e13
+1977-10-30,clubs,italy,Vicenza Calcio,Atalanta,A,15f7285db335a757
+1977-10-30,clubs,italy,US Foggia,Milan,A,06fa9faf4bdf34d5
+1977-10-30,clubs,italy,Roma,Napoli,A,edc01a8c54fac3a1
+1977-10-30,clubs,italy,Pescara Calcio,Lazio,A,cce17fd9023e1c1a
+1977-10-30,clubs,italy,Napoli,Roma,H,616c5c6f73b211dd
+1977-10-30,clubs,italy,Milan,US Foggia,H,7d0c875e42081f3c
+1977-10-30,clubs,italy,Lazio,Pescara Calcio,H,a3a101a6432a7b04
+1977-10-30,clubs,italy,Hellas Verona,Bologna,H,e6029dd87d0c4790
+1977-10-30,clubs,italy,Bologna,Hellas Verona,A,6f8799f9a814f326
+1977-10-30,clubs,italy,Atalanta,Vicenza Calcio,H,b5a25b171e55ad02
+1977-10-30,clubs,italy,Acf Fiorentina,Inter,H,3fd67f300580973e
+1977-10-29,clubs,spain,Hercules CF,Atlético Madrid,A,e0a9b7cf30cddd3e
+1977-10-29,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+1977-10-29,clubs,spain,Atlético Madrid,Hercules CF,H,1ef82b6cf3def52f
+1977-10-29,clubs,germany,Werder Bremen,MSV Duisburg,H,82a910ea542872b8
+1977-10-29,clubs,germany,TSV 1860 Muenchen,1 FC Koeln,A,2e26dc66c06de224
+1977-10-29,clubs,germany,St. Pauli,1 FC Kaiserslautern,H,82fc6a02a95ce1ab
+1977-10-29,clubs,germany,Hertha BSC Berlin,Bayern München,A,ab41d274d5082610
+1977-10-29,clubs,germany,Hamburger SV,FC Schalke 04,A,0dad850772c36082
+1977-10-29,clubs,germany,FC Schalke 04,Hamburger SV,H,b3cb1e35d67cd10e
+1977-10-29,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+1977-10-29,clubs,germany,Bayern München,Hertha BSC Berlin,H,6d3ab0369ba1e3aa
+1977-10-29,clubs,germany,1 FC Saarbruecken,Borussia Dortmund,H,a2a001a5420198b7
+1977-10-29,clubs,england,Wolverhampton Wanderers,Coventry City,H,4db9e3c88c6cd252
+1977-10-29,clubs,england,West Ham United,Ipswich Town,A,c77255001a044529
+1977-10-29,clubs,england,West Bromwich Albion,Queens Park Rangers,A,bb5f2dde4d524fbe
+1977-10-29,clubs,england,Queens Park Rangers,West Bromwich Albion,H,46b23e07d173bd4c
+1977-10-29,clubs,england,Norwich City,Derby County,A,a1caf3f1280705de
+1977-10-29,clubs,england,Middlesbrough FC,Nottingham Forest,A,85d3df3134506c2c
+1977-10-29,clubs,england,Derby County,Norwich City,H,7d9bae45012f92c8
+1977-10-29,clubs,england,Bristol City,Chelsea,A,6c9f04df6bc41fdf
+1977-10-29,clubs,england,Birmingham City,Arsenal FC,A,8844a67a774f7f08
+1977-10-28,clubs,france,Valenciennes FC,FC Rouen,H,0a7b1c31db8ffe0d
+1977-10-28,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+1977-10-28,clubs,france,Stade Laval,PSG,A,3832fabdfb670993
+1977-10-28,clubs,france,SC Bastia,Nimes Olympique,H,884c6001a226ce83
+1977-10-28,clubs,france,Reims,Nantes,H,70ddbee03a5053d0
+1977-10-28,clubs,france,PSG,Stade Laval,H,97ccbaf681fd10f6
+1977-10-28,clubs,france,Olympique Marseille,Nice,H,45f969945a0ae252
+1977-10-28,clubs,france,Nimes Olympique,SC Bastia,A,c100465ffa449fef
+1977-10-28,clubs,france,Nice,Olympique Marseille,A,37fff448d1b95903
+1977-10-28,clubs,france,Monaco,FC Sochaux,H,24bcdf7b1e67a5a9
+1977-10-28,clubs,france,Girondins Bordeaux,FC Metz,H,a890d5fcea13fd8f
+1977-10-28,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+1977-10-28,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+1977-10-28,clubs,france,As Nancy,Estac Troyes,H,1637d0f871dc31d6
+1977-10-23,clubs,italy,Vicenza Calcio,Pescara Calcio,H,15f7285db335a757
+1977-10-23,clubs,italy,US Foggia,Torino,H,06fa9faf4bdf34d5
+1977-10-23,clubs,italy,Roma,Milan,H,edc01a8c54fac3a1
+1977-10-23,clubs,italy,Pescara Calcio,Vicenza Calcio,A,cce17fd9023e1c1a
+1977-10-23,clubs,italy,Napoli,Atalanta,A,616c5c6f73b211dd
+1977-10-23,clubs,italy,Milan,Roma,A,7d0c875e42081f3c
+1977-10-23,clubs,italy,Lazio,Inter,A,a3a101a6432a7b04
+1977-10-23,clubs,italy,Hellas Verona,Genoa,A,e6029dd87d0c4790
+1977-10-23,clubs,italy,Bologna,Ac Perugia Calcio,H,6f8799f9a814f326
+1977-10-23,clubs,italy,Atalanta,Napoli,H,b5a25b171e55ad02
+1977-10-23,clubs,italy,Acf Fiorentina,Juventus FC,A,3fd67f300580973e
+1977-10-22,clubs,germany,Werder Bremen,Hertha BSC Berlin,A,82a910ea542872b8
+1977-10-22,clubs,germany,TSV 1860 Muenchen,Fortuna Duesseldorf,H,2e26dc66c06de224
+1977-10-22,clubs,germany,St. Pauli,Eintracht Frankfurt,A,82fc6a02a95ce1ab
+1977-10-22,clubs,germany,Hertha BSC Berlin,Werder Bremen,H,ab41d274d5082610
+1977-10-22,clubs,germany,Hamburger SV,1 FC Saarbruecken,H,0dad850772c36082
+1977-10-22,clubs,germany,FC Schalke 04,Bochum,H,b3cb1e35d67cd10e
+1977-10-22,clubs,germany,Bochum,FC Schalke 04,A,f586ffaae049a797
+1977-10-22,clubs,germany,Bayern München,Borussia M'gladbach,A,6d3ab0369ba1e3aa
+1977-10-22,clubs,germany,1 FC Saarbruecken,Hamburger SV,A,a2a001a5420198b7
+1977-10-22,clubs,france,Valenciennes FC,Strasbourg,H,0a7b1c31db8ffe0d
+1977-10-22,clubs,france,Strasbourg,Valenciennes FC,A,989ee598a807eef9
+1977-10-22,clubs,france,Stade Laval,Saint-Étienne,H,3832fabdfb670993
+1977-10-22,clubs,france,SC Bastia,FC Sochaux,A,884c6001a226ce83
+1977-10-22,clubs,france,Reims,Nice,A,70ddbee03a5053d0
+1977-10-22,clubs,france,Olympique Marseille,Olympique Lyon,A,45f969945a0ae252
+1977-10-22,clubs,france,Nice,Reims,H,37fff448d1b95903
+1977-10-22,clubs,france,Monaco,Estac Troyes,A,24bcdf7b1e67a5a9
+1977-10-22,clubs,france,Girondins Bordeaux,Nantes,A,a890d5fcea13fd8f
+1977-10-22,clubs,france,FC Sochaux,SC Bastia,H,96a24f08840ded0b
+1977-10-22,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1977-10-22,clubs,france,As Nancy,FC Rouen,A,1637d0f871dc31d6
+1977-10-22,clubs,england,Wolverhampton Wanderers,Manchester City,A,4db9e3c88c6cd252
+1977-10-22,clubs,england,West Ham United,Aston Villa,H,c77255001a044529
+1977-10-22,clubs,england,West Bromwich Albion,Manchester United,H,bb5f2dde4d524fbe
+1977-10-22,clubs,england,Queens Park Rangers,Nottingham Forest,H,46b23e07d173bd4c
+1977-10-22,clubs,england,Norwich City,Leicester City,H,a1caf3f1280705de
+1977-10-22,clubs,england,Middlesbrough FC,Leeds United,H,85d3df3134506c2c
+1977-10-22,clubs,england,Derby County,Birmingham City,A,7d9bae45012f92c8
+1977-10-22,clubs,england,Bristol City,Arsenal FC,H,6c9f04df6bc41fdf
+1977-10-22,clubs,england,Birmingham City,Derby County,H,8844a67a774f7f08
+1977-10-20,clubs,UEFA EL,Racing White Brussels,FC Carl Zeiss Jena,H,3d7e53e7938f8118
+1977-10-20,clubs,UEFA EL,FC Carl Zeiss Jena,Racing White Brussels,A,a7d14713eee5088c
+1977-10-19,clubs,UEFA EL,Újpest,Athletic Club,H,55570db96e713c6e
+1977-10-19,clubs,UEFA EL,Zürich,Eintracht Frankfurt,H,46473448f259731e
+1977-10-19,clubs,UEFA EL,Widzew Łódź,PSV,H,03ef6d42141b49cd
+1977-10-19,clubs,UEFA EL,Standard Liège,AEK Athens,A,f779f2d1e24efa7f
+1977-10-19,clubs,UEFA EL,SC Bastia,Newcastle United,H,884c6001a226ce83
+1977-10-19,clubs,UEFA EL,PSV,Widzew Łódź,A,4b6c2d05910d1733
+1977-10-19,clubs,UEFA EL,Marek Dupnitza,Bayern München,A,0f5077ea7b79f177
+1977-10-19,clubs,UEFA EL,Lazio,Lens,H,a3a101a6432a7b04
+1977-10-19,clubs,UEFA EL,Las Palmas,Ipswich Town,A,4ae54df4a9d797a0
+1977-10-19,clubs,UEFA EL,KB Koebenhavn,Dinamo Tbilisi,H,4fa540cd323a7e1c
+1977-10-19,clubs,UEFA EL,Inter Bratislava,Grasshoppers,H,f10772c255f9eb63
+1977-10-19,clubs,UEFA EL,Ik Start,Eintracht Braunschweig,H,a84d24821abe97f0
+1977-10-19,clubs,UEFA EL,Górnik Zabrze,Aston Villa,A,21ea6c6b03f396e0
+1977-10-19,clubs,UEFA EL,Grasshoppers,Inter Bratislava,A,52de0be8c9d9ae6d
+1977-10-19,clubs,UEFA EL,FC Schalke 04,1 FC Magdeburg,A,b3cb1e35d67cd10e
+1977-10-19,clubs,UEFA EL,Dinamo Zagreb,Torino,A,4a4fac4b80fd2147
+1977-10-19,clubs,UEFA EL,Dinamo Tbilisi,KB Koebenhavn,A,d2f7e54219e2ab37
+1977-10-19,clubs,UEFA EL,Bayern München,Marek Dupnitza,H,6d3ab0369ba1e3aa
+1977-10-19,clubs,UEFA EL,Athletic Club,Újpest,A,3bb43948b1939e13
+1977-10-19,clubs,UEFA EL,Alkmaar 54,FC Barcelona,H,2080f1455c898882
+1977-10-19,clubs,UEFA EL,AEK Athens,Standard Liège,H,d3b80b14d90643e3
+1977-10-19,clubs,UEFA EL,1 FC Magdeburg,FC Schalke 04,H,f7fa133c797b3db3
+1977-10-19,clubs,UEFA CL,Levski Sofia,Ajax,H,9d30034c2a0948c6
+1977-10-19,clubs,UEFA CL,Glentoran,Juventus FC,H,ad051445c146d300
+1977-10-19,clubs,UEFA CL,FC Wacker Innsbruck,Celtic,A,beb9950e9c9fb0be
+1977-10-19,clubs,UEFA CL,Dynamo Dresden,Liverpool,A,7f53e7db07511528
+1977-10-19,clubs,UEFA CL,Crvena zvezda,Borussia M'gladbach,H,60f41d4a1552df51
+1977-10-19,clubs,UEFA CL,Club Brugge,Panathinaikos,H,5e38d613966d61f3
+1977-10-19,clubs,UEFA CL,Celtic,FC Wacker Innsbruck,H,5ff21c31a72bcce9
+1977-10-19,clubs,UEFA CL,Benfica,B 1903 Kobenhavn,H,5aa509b27c251b38
+1977-10-19,clubs,UEFA CL,B 1903 Kobenhavn,Benfica,A,794fb51024b88e59
+1977-10-19,clubs,UEFA CL,Atlético Madrid,Nantes,A,1ef82b6cf3def52f
+1977-10-17,clubs,turkey,Adanaspor,Fenerbahçe,H,68aa0c41e6ebb1bf
+1977-10-16,clubs,turkey,Zonguldak Koemuerspor,Adana Demirspor,H,0c021427038166c2
+1977-10-16,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1977-10-16,clubs,turkey,Mersin Idmanyurdu,Altay Izmir,A,4a153fe68369ba52
+1977-10-16,clubs,turkey,Eskisehirspor,Bursaspor,H,5be531bc6f520119
+1977-10-16,clubs,turkey,Diyarbakirspor,Boluspor,A,3829e93988345711
+1977-10-16,clubs,turkey,Bursaspor,Eskisehirspor,A,7b7562c06b8a1f4a
+1977-10-16,clubs,turkey,Boluspor,Diyarbakirspor,H,5cf8f091085d9e15
+1977-10-16,clubs,turkey,Beşiktaş,Trabzonspor,A,300d2235840cd74a
+1977-10-16,clubs,turkey,Altay Izmir,Mersin Idmanyurdu,H,3512008f1ede8764
+1977-10-16,clubs,turkey,Adana Demirspor,Zonguldak Koemuerspor,A,dac6d1f94565f6c3
+1977-10-16,clubs,spain,Ud Salamanca,Real Sociedad,H,7bc0317432bf1811
+1977-10-16,clubs,spain,Sporting Gijon,Burgos CF,A,23692ccd7bf0969e
+1977-10-16,clubs,spain,Sevilla,Valencia,H,ef97e4a2ea8c284e
+1977-10-16,clubs,spain,Rayo Vallecano,Espanyol,A,8642602af03ae69f
+1977-10-16,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+1977-10-16,clubs,spain,Hercules CF,FC Barcelona,H,e0a9b7cf30cddd3e
+1977-10-16,clubs,spain,Espanyol,Rayo Vallecano,H,a5f4b83ebe727ff6
+1977-10-16,clubs,spain,Elche CF,Real Madrid,A,79b741f6af457665
+1977-10-16,clubs,spain,Burgos CF,Sporting Gijon,H,98f62f15cedf4343
+1977-10-16,clubs,spain,Atlético Madrid,Racing Santander,A,1ef82b6cf3def52f
+1977-10-15,clubs,spain,Real Betis,Las Palmas,A,e806e84eefcce3ca
+1977-10-15,clubs,spain,Las Palmas,Real Betis,H,4ae54df4a9d797a0
+1977-10-15,clubs,spain,Cadiz CF,Athletic Club,A,bd65d0e716a72833
+1977-10-15,clubs,spain,Athletic Club,Cadiz CF,H,3bb43948b1939e13
+1977-10-15,clubs,england,Wolverhampton Wanderers,West Ham United,H,4db9e3c88c6cd252
+1977-10-15,clubs,england,West Ham United,Wolverhampton Wanderers,A,c77255001a044529
+1977-10-15,clubs,england,West Bromwich Albion,Derby County,A,bb5f2dde4d524fbe
+1977-10-15,clubs,england,Queens Park Rangers,Arsenal FC,A,46b23e07d173bd4c
+1977-10-15,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1977-10-15,clubs,england,Middlesbrough FC,Chelsea,A,85d3df3134506c2c
+1977-10-15,clubs,england,Derby County,West Bromwich Albion,H,7d9bae45012f92c8
+1977-10-15,clubs,england,Bristol City,Everton,A,6c9f04df6bc41fdf
+1977-10-15,clubs,england,Birmingham City,Ipswich Town,A,8844a67a774f7f08
+1977-10-14,clubs,france,Valenciennes FC,Olympique Marseille,A,0a7b1c31db8ffe0d
+1977-10-14,clubs,france,Strasbourg,Nice,H,989ee598a807eef9
+1977-10-14,clubs,france,Stade Laval,Lens,A,3832fabdfb670993
+1977-10-14,clubs,france,SC Bastia,FC Metz,H,884c6001a226ce83
+1977-10-14,clubs,france,Reims,FC Rouen,H,70ddbee03a5053d0
+1977-10-14,clubs,france,PSG,Estac Troyes,H,97ccbaf681fd10f6
+1977-10-14,clubs,france,Olympique Marseille,Valenciennes FC,H,45f969945a0ae252
+1977-10-14,clubs,france,Nimes Olympique,Monaco,A,c100465ffa449fef
+1977-10-14,clubs,france,Nice,Strasbourg,A,37fff448d1b95903
+1977-10-14,clubs,france,Monaco,Nimes Olympique,H,24bcdf7b1e67a5a9
+1977-10-14,clubs,france,Girondins Bordeaux,Olympique Lyon,H,a890d5fcea13fd8f
+1977-10-14,clubs,france,FC Sochaux,Saint-Étienne,A,96a24f08840ded0b
+1977-10-14,clubs,france,FC Metz,SC Bastia,A,31dceea6663d8e3c
+1977-10-14,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+1977-10-12,clubs,germany,Werder Bremen,Borussia M'gladbach,H,82a910ea542872b8
+1977-10-12,clubs,germany,TSV 1860 Muenchen,St. Pauli,A,2e26dc66c06de224
+1977-10-12,clubs,germany,St. Pauli,TSV 1860 Muenchen,H,82fc6a02a95ce1ab
+1977-10-12,clubs,germany,Hertha BSC Berlin,1 FC Koeln,A,ab41d274d5082610
+1977-10-12,clubs,germany,Hamburger SV,Eintracht Braunschweig,A,0dad850772c36082
+1977-10-12,clubs,germany,FC Schalke 04,1 FC Saarbruecken,A,b3cb1e35d67cd10e
+1977-10-12,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+1977-10-12,clubs,germany,Bayern München,Borussia Dortmund,H,6d3ab0369ba1e3aa
+1977-10-12,clubs,germany,1 FC Saarbruecken,FC Schalke 04,H,a2a001a5420198b7
+1977-10-11,clubs,france,Valenciennes FC,Girondins Bordeaux,H,0a7b1c31db8ffe0d
+1977-10-11,clubs,france,Strasbourg,Olympique Marseille,A,989ee598a807eef9
+1977-10-11,clubs,france,Stade Laval,Nice,A,3832fabdfb670993
+1977-10-11,clubs,france,SC Bastia,Estac Troyes,A,884c6001a226ce83
+1977-10-11,clubs,france,Reims,Olympique Lyon,A,70ddbee03a5053d0
+1977-10-11,clubs,france,PSG,Nantes,A,97ccbaf681fd10f6
+1977-10-11,clubs,france,Olympique Marseille,Strasbourg,H,45f969945a0ae252
+1977-10-11,clubs,france,Nimes Olympique,As Nancy,H,c100465ffa449fef
+1977-10-11,clubs,france,Nice,Stade Laval,H,37fff448d1b95903
+1977-10-11,clubs,france,Monaco,FC Rouen,A,24bcdf7b1e67a5a9
+1977-10-11,clubs,france,Girondins Bordeaux,Valenciennes FC,A,a890d5fcea13fd8f
+1977-10-11,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+1977-10-11,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+1977-10-11,clubs,france,As Nancy,Nimes Olympique,A,1637d0f871dc31d6
+1977-10-09,clubs,turkey,Zonguldak Koemuerspor,Bursaspor,A,0c021427038166c2
+1977-10-09,clubs,turkey,Samsunspor,Adana Demirspor,A,ae9156800b369f56
+1977-10-09,clubs,turkey,Orduspor,Mke Ankaraguecue,A,1bfd12cf76161720
+1977-10-09,clubs,turkey,Mke Ankaraguecue,Orduspor,H,507b1759dca82a20
+1977-10-09,clubs,turkey,Mersin Idmanyurdu,Galatasaray,H,4a153fe68369ba52
+1977-10-09,clubs,turkey,Eskisehirspor,Diyarbakirspor,A,5be531bc6f520119
+1977-10-09,clubs,turkey,Diyarbakirspor,Eskisehirspor,H,3829e93988345711
+1977-10-09,clubs,turkey,Bursaspor,Zonguldak Koemuerspor,H,7b7562c06b8a1f4a
+1977-10-09,clubs,turkey,Boluspor,Beşiktaş,A,5cf8f091085d9e15
+1977-10-09,clubs,turkey,Beşiktaş,Boluspor,H,300d2235840cd74a
+1977-10-09,clubs,turkey,Adanaspor,Trabzonspor,A,68aa0c41e6ebb1bf
+1977-10-09,clubs,turkey,Adana Demirspor,Samsunspor,H,dac6d1f94565f6c3
+1977-10-09,clubs,spain,Sporting Gijon,Real Madrid,H,23692ccd7bf0969e
+1977-10-09,clubs,spain,Sevilla,Rayo Vallecano,A,ef97e4a2ea8c284e
+1977-10-09,clubs,spain,Real Betis,Hercules CF,H,e806e84eefcce3ca
+1977-10-09,clubs,spain,Rayo Vallecano,Sevilla,H,8642602af03ae69f
+1977-10-09,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+1977-10-09,clubs,spain,Las Palmas,Real Sociedad,A,4ae54df4a9d797a0
+1977-10-09,clubs,spain,Hercules CF,Real Betis,A,e0a9b7cf30cddd3e
+1977-10-09,clubs,spain,Cadiz CF,Atlético Madrid,A,bd65d0e716a72833
+1977-10-09,clubs,spain,Burgos CF,Athletic Club,H,98f62f15cedf4343
+1977-10-09,clubs,spain,Atlético Madrid,Cadiz CF,H,1ef82b6cf3def52f
+1977-10-09,clubs,spain,Athletic Club,Burgos CF,A,3bb43948b1939e13
+1977-10-08,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1977-10-08,clubs,spain,Ud Salamanca,Valencia,A,7bc0317432bf1811
+1977-10-08,clubs,spain,Espanyol,Elche CF,A,a5f4b83ebe727ff6
+1977-10-08,clubs,spain,Elche CF,Espanyol,H,79b741f6af457665
+1977-10-08,clubs,england,Wolverhampton Wanderers,Norwich City,A,4db9e3c88c6cd252
+1977-10-08,clubs,england,West Ham United,Nottingham Forest,H,c77255001a044529
+1977-10-08,clubs,england,West Bromwich Albion,Ipswich Town,H,bb5f2dde4d524fbe
+1977-10-08,clubs,england,Queens Park Rangers,Everton,H,46b23e07d173bd4c
+1977-10-08,clubs,england,Norwich City,Wolverhampton Wanderers,H,a1caf3f1280705de
+1977-10-08,clubs,england,Middlesbrough FC,Manchester United,H,85d3df3134506c2c
+1977-10-08,clubs,england,Derby County,Newcastle United,A,7d9bae45012f92c8
+1977-10-08,clubs,england,Bristol City,Leeds United,H,6c9f04df6bc41fdf
+1977-10-08,clubs,england,Birmingham City,Coventry City,H,8844a67a774f7f08
+1977-10-05,clubs,england,Norwich City,Newcastle United,H,a1caf3f1280705de
+1977-10-04,clubs,england,Wolverhampton Wanderers,Derby County,H,4db9e3c88c6cd252
+1977-10-04,clubs,england,West Bromwich Albion,Everton,A,bb5f2dde4d524fbe
+1977-10-04,clubs,england,Queens Park Rangers,Birmingham City,A,46b23e07d173bd4c
+1977-10-04,clubs,england,Derby County,Wolverhampton Wanderers,A,7d9bae45012f92c8
+1977-10-04,clubs,england,Birmingham City,Queens Park Rangers,H,8844a67a774f7f08
+1977-10-03,clubs,england,West Ham United,Middlesbrough FC,H,c77255001a044529
+1977-10-03,clubs,england,Middlesbrough FC,West Ham United,A,85d3df3134506c2c
+1977-10-02,clubs,turkey,Zonguldak Koemuerspor,Diyarbakirspor,H,0c021427038166c2
+1977-10-02,clubs,turkey,Samsunspor,Mke Ankaraguecue,H,ae9156800b369f56
+1977-10-02,clubs,turkey,Orduspor,Mersin Idmanyurdu,H,1bfd12cf76161720
+1977-10-02,clubs,turkey,Mke Ankaraguecue,Samsunspor,A,507b1759dca82a20
+1977-10-02,clubs,turkey,Mersin Idmanyurdu,Orduspor,A,4a153fe68369ba52
+1977-10-02,clubs,turkey,Eskisehirspor,Beşiktaş,H,5be531bc6f520119
+1977-10-02,clubs,turkey,Diyarbakirspor,Zonguldak Koemuerspor,A,3829e93988345711
+1977-10-02,clubs,turkey,Bursaspor,Adana Demirspor,A,7b7562c06b8a1f4a
+1977-10-02,clubs,turkey,Beşiktaş,Eskisehirspor,A,300d2235840cd74a
+1977-10-02,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1977-10-02,clubs,turkey,Adana Demirspor,Bursaspor,H,dac6d1f94565f6c3
+1977-10-02,clubs,spain,Ud Salamanca,Rayo Vallecano,H,7bc0317432bf1811
+1977-10-02,clubs,spain,Sporting Gijon,Espanyol,A,23692ccd7bf0969e
+1977-10-02,clubs,spain,Sevilla,Elche CF,H,ef97e4a2ea8c284e
+1977-10-02,clubs,spain,Real Betis,Racing Santander,A,e806e84eefcce3ca
+1977-10-02,clubs,spain,Rayo Vallecano,Ud Salamanca,A,8642602af03ae69f
+1977-10-02,clubs,spain,Racing Santander,Real Betis,H,9f3dd6df9820a704
+1977-10-02,clubs,spain,Las Palmas,Valencia,H,4ae54df4a9d797a0
+1977-10-02,clubs,spain,Hercules CF,Real Sociedad,H,e0a9b7cf30cddd3e
+1977-10-02,clubs,spain,Espanyol,Sporting Gijon,H,a5f4b83ebe727ff6
+1977-10-02,clubs,spain,Elche CF,Sevilla,A,79b741f6af457665
+1977-10-02,clubs,spain,Cadiz CF,FC Barcelona,H,bd65d0e716a72833
+1977-10-02,clubs,spain,Burgos CF,Real Madrid,A,98f62f15cedf4343
+1977-10-02,clubs,spain,Atlético Madrid,Athletic Club,A,1ef82b6cf3def52f
+1977-10-02,clubs,spain,Athletic Club,Atlético Madrid,H,3bb43948b1939e13
+1977-10-02,clubs,italy,Vicenza Calcio,Milan,A,15f7285db335a757
+1977-10-02,clubs,italy,US Foggia,Bologna,H,06fa9faf4bdf34d5
+1977-10-02,clubs,italy,Roma,Pescara Calcio,A,edc01a8c54fac3a1
+1977-10-02,clubs,italy,Pescara Calcio,Roma,H,cce17fd9023e1c1a
+1977-10-02,clubs,italy,Napoli,Genoa,H,616c5c6f73b211dd
+1977-10-02,clubs,italy,Milan,Vicenza Calcio,H,7d0c875e42081f3c
+1977-10-02,clubs,italy,Lazio,Juventus FC,H,a3a101a6432a7b04
+1977-10-02,clubs,italy,Hellas Verona,Atalanta,H,e6029dd87d0c4790
+1977-10-02,clubs,italy,Bologna,US Foggia,A,6f8799f9a814f326
+1977-10-02,clubs,italy,Atalanta,Hellas Verona,A,b5a25b171e55ad02
+1977-10-02,clubs,italy,Acf Fiorentina,Ac Perugia Calcio,A,3fd67f300580973e
+1977-10-01,clubs,turkey,Boluspor,Adanaspor,A,5cf8f091085d9e15
+1977-10-01,clubs,turkey,Adanaspor,Boluspor,H,68aa0c41e6ebb1bf
+1977-10-01,clubs,germany,TSV 1860 Muenchen,Stuttgart,H,2e26dc66c06de224
+1977-10-01,clubs,germany,FC Schalke 04,Eintracht Braunschweig,H,b3cb1e35d67cd10e
+1977-10-01,clubs,france,Valenciennes FC,Reims,A,0a7b1c31db8ffe0d
+1977-10-01,clubs,france,Stade Laval,FC Sochaux,H,3832fabdfb670993
+1977-10-01,clubs,france,SC Bastia,FC Rouen,H,884c6001a226ce83
+1977-10-01,clubs,france,Reims,Valenciennes FC,H,70ddbee03a5053d0
+1977-10-01,clubs,france,PSG,Nice,H,97ccbaf681fd10f6
+1977-10-01,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+1977-10-01,clubs,france,Nice,PSG,A,37fff448d1b95903
+1977-10-01,clubs,france,Monaco,Nantes,H,24bcdf7b1e67a5a9
+1977-10-01,clubs,france,Girondins Bordeaux,Olympique Marseille,H,a890d5fcea13fd8f
+1977-10-01,clubs,france,FC Sochaux,Stade Laval,A,96a24f08840ded0b
+1977-10-01,clubs,france,As Nancy,Olympique Lyon,H,1637d0f871dc31d6
+1977-10-01,clubs,england,Wolverhampton Wanderers,Leicester City,H,4db9e3c88c6cd252
+1977-10-01,clubs,england,West Ham United,Arsenal FC,A,c77255001a044529
+1977-10-01,clubs,england,West Bromwich Albion,Coventry City,A,bb5f2dde4d524fbe
+1977-10-01,clubs,england,Queens Park Rangers,Bristol City,A,46b23e07d173bd4c
+1977-10-01,clubs,england,Norwich City,Nottingham Forest,A,a1caf3f1280705de
+1977-10-01,clubs,england,Middlesbrough FC,Derby County,A,85d3df3134506c2c
+1977-10-01,clubs,england,Derby County,Middlesbrough FC,H,7d9bae45012f92c8
+1977-10-01,clubs,england,Bristol City,Queens Park Rangers,H,6c9f04df6bc41fdf
+1977-10-01,clubs,england,Birmingham City,Aston Villa,A,8844a67a774f7f08
+1977-09-30,clubs,germany,Werder Bremen,Borussia Dortmund,A,82a910ea542872b8
+1977-09-30,clubs,germany,St. Pauli,MSV Duisburg,A,82fc6a02a95ce1ab
+1977-09-30,clubs,germany,Bochum,1 FC Saarbruecken,A,f586ffaae049a797
+1977-09-30,clubs,germany,1 FC Saarbruecken,Bochum,H,a2a001a5420198b7
+1977-09-30,clubs,france,Strasbourg,FC Metz,H,989ee598a807eef9
+1977-09-30,clubs,france,Nimes Olympique,Saint-Étienne,A,c100465ffa449fef
+1977-09-30,clubs,france,FC Metz,Strasbourg,A,31dceea6663d8e3c
+1977-09-29,clubs,UEFA CL,Glentoran,Valur Reykjavik,H,ad051445c146d300
+1977-09-28,clubs,UEFA EL,Újpest,LASK,H,55570db96e713c6e
+1977-09-28,clubs,UEFA EL,Zürich,CSKA Sofia,A,46473448f259731e
+1977-09-28,clubs,UEFA EL,Widzew Łódź,Manchester City,H,03ef6d42141b49cd
+1977-09-28,clubs,UEFA EL,Standard Liège,Slavia Praha,A,f779f2d1e24efa7f
+1977-09-28,clubs,UEFA EL,Sporting CP,SC Bastia,H,8dee6fc1aa3a07ce
+1977-09-28,clubs,UEFA EL,Sloboda Tuzla,Las Palmas,H,387f94df806ca027
+1977-09-28,clubs,UEFA EL,Sliema Wanderers,Eintracht Frankfurt,H,5688d3a781ae9a47
+1977-09-28,clubs,UEFA EL,Servette,Athletic Club,A,2cc67438532141b2
+1977-09-28,clubs,UEFA EL,SC Bastia,Sporting CP,A,884c6001a226ce83
+1977-09-28,clubs,UEFA EL,Rapid,Inter Bratislava,A,9e6d3bf81ac871b7
+1977-09-28,clubs,UEFA EL,Racing White Brussels,Aberdeen,A,3d7e53e7938f8118
+1977-09-28,clubs,UEFA EL,PSV,Glenavon,H,4b6c2d05910d1733
+1977-09-28,clubs,UEFA EL,Olympiakos Piraeus,Dinamo Zagreb,A,91f4d40bc200edee
+1977-09-28,clubs,UEFA EL,Mjoendalen If,Bayern München,H,01072360b7dec0ad
+1977-09-28,clubs,UEFA EL,Marek Dupnitza,Ferencváros,A,0f5077ea7b79f177
+1977-09-28,clubs,UEFA EL,Malmö FF,Lens,H,da07fb8120185a5c
+1977-09-28,clubs,UEFA EL,Lazio,Boavista FC,H,a3a101a6432a7b04
+1977-09-28,clubs,UEFA EL,Las Palmas,Sloboda Tuzla,A,4ae54df4a9d797a0
+1977-09-28,clubs,UEFA EL,Landskrona Bois,Ipswich Town,A,ed2b701073d73bd2
+1977-09-28,clubs,UEFA EL,LASK,Újpest,A,2e118cda4102f945
+1977-09-28,clubs,UEFA EL,Inter Bratislava,Rapid,H,f10772c255f9eb63
+1977-09-28,clubs,UEFA EL,Haka,Górnik Zabrze,H,46ff115901120c86
+1977-09-28,clubs,UEFA EL,Górnik Zabrze,Haka,A,21ea6c6b03f396e0
+1977-09-28,clubs,UEFA EL,Grasshoppers,Bk Frem Kobenhavn,H,52de0be8c9d9ae6d
+1977-09-28,clubs,UEFA EL,Glenavon,PSV,A,4324d6b6d146fab8
+1977-09-28,clubs,UEFA EL,Ferencváros,Marek Dupnitza,H,91eb5999f9cb9483
+1977-09-28,clubs,UEFA EL,FCSB,FC Barcelona,H,61f61d9c3b2878c0
+1977-09-28,clubs,UEFA EL,FC Schalke 04,Acf Fiorentina,H,b3cb1e35d67cd10e
+1977-09-28,clubs,UEFA EL,FC Carl Zeiss Jena,Altay Izmir,A,a7d14713eee5088c
+1977-09-28,clubs,UEFA EL,Dynamo Kyiv,Eintracht Braunschweig,A,6998da47fb409b76
+1977-09-28,clubs,UEFA EL,Dinamo Zagreb,Olympiakos Piraeus,H,4a4fac4b80fd2147
+1977-09-28,clubs,UEFA EL,Dinamo Tbilisi,Inter,H,d2f7e54219e2ab37
+1977-09-28,clubs,UEFA EL,CSKA Sofia,Zürich,H,dac3a5dcc48cb13f
+1977-09-28,clubs,UEFA EL,Bohemians,Newcastle United,A,3de4bf4a171884fb
+1977-09-28,clubs,UEFA EL,Boavista FC,Lazio,A,ae581823724356b5
+1977-09-28,clubs,UEFA EL,Bk Frem Kobenhavn,Grasshoppers,A,1dcd34b82cb709f3
+1977-09-28,clubs,UEFA EL,Bayern München,Mjoendalen If,A,6d3ab0369ba1e3aa
+1977-09-28,clubs,UEFA EL,Athletic Club,Servette,H,3bb43948b1939e13
+1977-09-28,clubs,UEFA EL,Asa Targu Mure Old,AEK Athens,A,dfcbec2b0421f3a0
+1977-09-28,clubs,UEFA EL,Altay Izmir,FC Carl Zeiss Jena,H,3512008f1ede8764
+1977-09-28,clubs,UEFA EL,Acf Fiorentina,FC Schalke 04,A,3fd67f300580973e
+1977-09-28,clubs,UEFA EL,Aberdeen,Racing White Brussels,H,39532e9287d35525
+1977-09-28,clubs,UEFA EL,APOEL,Torino,H,bd6e385088e4ef02
+1977-09-28,clubs,UEFA EL,AEK Athens,Asa Targu Mure Old,H,d3b80b14d90643e3
+1977-09-28,clubs,UEFA CL,Śląsk Wrocław,Levski Sofia,H,95330177f25b148b
+1977-09-28,clubs,UEFA CL,Sligo Rovers,Crvena zvezda,H,54f1627b9d879f37
+1977-09-28,clubs,UEFA CL,Omonia Nicosia,Juventus FC,A,af37f7ccc36d78cf
+1977-09-28,clubs,UEFA CL,Lillestroem SK,Ajax,A,7d658f100b84d7f3
+1977-09-28,clubs,UEFA CL,Levski Sofia,Śląsk Wrocław,A,9d30034c2a0948c6
+1977-09-28,clubs,UEFA CL,KuPS,Club Brugge,A,7a73ad5d03bed958
+1977-09-28,clubs,UEFA CL,Jeunesse Esch,Celtic,H,c2cd6932d68318ea
+1977-09-28,clubs,UEFA CL,Halmstad,Dynamo Dresden,H,79577687b7cdf188
+1977-09-28,clubs,UEFA CL,Floriana,Panathinaikos,A,8fa0871052937e9d
+1977-09-28,clubs,UEFA CL,FC Wacker Innsbruck,Basel,H,beb9950e9c9fb0be
+1977-09-28,clubs,UEFA CL,Dynamo Dresden,Halmstad,A,7f53e7db07511528
+1977-09-28,clubs,UEFA CL,Dukla Praha,Nantes,A,8894de7858ad2bca
+1977-09-28,clubs,UEFA CL,Dinamo Bucureşti,Atlético Madrid,A,3d047f8a1c462581
+1977-09-28,clubs,UEFA CL,Crvena zvezda,Sligo Rovers,A,60f41d4a1552df51
+1977-09-28,clubs,UEFA CL,Club Brugge,KuPS,H,5e38d613966d61f3
+1977-09-28,clubs,UEFA CL,Celtic,Jeunesse Esch,A,5ff21c31a72bcce9
+1977-09-28,clubs,UEFA CL,Budapesti Vasas,Borussia M'gladbach,A,e86a4164367d0bd6
+1977-09-28,clubs,UEFA CL,Basel,FC Wacker Innsbruck,A,714997fe6a44e9ef
+1977-09-28,clubs,UEFA CL,B 1903 Kobenhavn,Trabzonspor,H,794fb51024b88e59
+1977-09-28,clubs,UEFA CL,Atlético Madrid,Dinamo Bucureşti,H,1ef82b6cf3def52f
+1977-09-27,clubs,UEFA EL,Odra Opole,1 FC Magdeburg,A,ac126941afa2f081
+1977-09-27,clubs,UEFA EL,KB Koebenhavn,Dundee United,H,4fa540cd323a7e1c
+1977-09-27,clubs,UEFA EL,Ik Start,Fram Reykjavik,A,a84d24821abe97f0
+1977-09-27,clubs,UEFA EL,Fram Reykjavik,Ik Start,H,34744c3671a64f58
+1977-09-27,clubs,UEFA EL,FC Differdange 03,AZ,H,cf5671dcf8a6a95b
+1977-09-27,clubs,UEFA EL,Dundee United,KB Koebenhavn,A,58c30694f2f91f0f
+1977-09-27,clubs,UEFA EL,AZ,FC Differdange 03,A,7662ff6cc56b76a5
+1977-09-27,clubs,UEFA EL,1 FC Magdeburg,Odra Opole,H,f7fa133c797b3db3
+1977-09-25,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+1977-09-25,clubs,turkey,Orduspor,Fenerbahçe,A,1bfd12cf76161720
+1977-09-25,clubs,turkey,Mke Ankaraguecue,Mersin Idmanyurdu,A,507b1759dca82a20
+1977-09-25,clubs,turkey,Mersin Idmanyurdu,Mke Ankaraguecue,H,4a153fe68369ba52
+1977-09-25,clubs,turkey,Eskisehirspor,Adanaspor,A,5be531bc6f520119
+1977-09-25,clubs,turkey,Diyarbakirspor,Adana Demirspor,H,3829e93988345711
+1977-09-25,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+1977-09-25,clubs,turkey,Boluspor,Altay Izmir,A,5cf8f091085d9e15
+1977-09-25,clubs,turkey,Altay Izmir,Boluspor,H,3512008f1ede8764
+1977-09-25,clubs,turkey,Adanaspor,Eskisehirspor,H,68aa0c41e6ebb1bf
+1977-09-25,clubs,turkey,Adana Demirspor,Diyarbakirspor,A,dac6d1f94565f6c3
+1977-09-25,clubs,spain,Sporting Gijon,Sevilla,H,23692ccd7bf0969e
+1977-09-25,clubs,spain,Sevilla,Sporting Gijon,A,ef97e4a2ea8c284e
+1977-09-25,clubs,spain,Racing Santander,Real Sociedad,A,9f3dd6df9820a704
+1977-09-25,clubs,spain,Espanyol,Burgos CF,A,a5f4b83ebe727ff6
+1977-09-25,clubs,spain,Burgos CF,Espanyol,H,98f62f15cedf4343
+1977-09-25,clubs,spain,Atlético Madrid,FC Barcelona,A,1ef82b6cf3def52f
+1977-09-25,clubs,spain,Athletic Club,Real Madrid,A,3bb43948b1939e13
+1977-09-25,clubs,italy,Vicenza Calcio,Torino,H,15f7285db335a757
+1977-09-25,clubs,italy,US Foggia,Roma,A,06fa9faf4bdf34d5
+1977-09-25,clubs,italy,Roma,US Foggia,H,edc01a8c54fac3a1
+1977-09-25,clubs,italy,Pescara Calcio,Bologna,H,cce17fd9023e1c1a
+1977-09-25,clubs,italy,Napoli,Inter,A,616c5c6f73b211dd
+1977-09-25,clubs,italy,Milan,Juventus FC,A,7d0c875e42081f3c
+1977-09-25,clubs,italy,Lazio,Atalanta,A,a3a101a6432a7b04
+1977-09-25,clubs,italy,Hellas Verona,Acf Fiorentina,A,e6029dd87d0c4790
+1977-09-25,clubs,italy,Bologna,Pescara Calcio,A,6f8799f9a814f326
+1977-09-25,clubs,italy,Atalanta,Lazio,H,b5a25b171e55ad02
+1977-09-25,clubs,italy,Acf Fiorentina,Hellas Verona,H,3fd67f300580973e
+1977-09-24,clubs,turkey,Zonguldak Koemuerspor,Beşiktaş,A,0c021427038166c2
+1977-09-24,clubs,turkey,Beşiktaş,Zonguldak Koemuerspor,H,300d2235840cd74a
+1977-09-24,clubs,spain,Ud Salamanca,Elche CF,A,7bc0317432bf1811
+1977-09-24,clubs,spain,Real Betis,Cadiz CF,H,e806e84eefcce3ca
+1977-09-24,clubs,spain,Rayo Vallecano,Las Palmas,H,8642602af03ae69f
+1977-09-24,clubs,spain,Las Palmas,Rayo Vallecano,A,4ae54df4a9d797a0
+1977-09-24,clubs,spain,Hercules CF,Valencia,A,e0a9b7cf30cddd3e
+1977-09-24,clubs,spain,Elche CF,Ud Salamanca,H,79b741f6af457665
+1977-09-24,clubs,spain,Cadiz CF,Real Betis,A,bd65d0e716a72833
+1977-09-24,clubs,germany,Werder Bremen,Hamburger SV,H,82a910ea542872b8
+1977-09-24,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,A,2e26dc66c06de224
+1977-09-24,clubs,germany,St. Pauli,Hertha BSC Berlin,H,82fc6a02a95ce1ab
+1977-09-24,clubs,germany,Hertha BSC Berlin,St. Pauli,A,ab41d274d5082610
+1977-09-24,clubs,germany,Hamburger SV,Werder Bremen,A,0dad850772c36082
+1977-09-24,clubs,germany,FC Schalke 04,Bayern München,A,b3cb1e35d67cd10e
+1977-09-24,clubs,germany,Bochum,Eintracht Frankfurt,H,f586ffaae049a797
+1977-09-24,clubs,germany,Bayern München,FC Schalke 04,H,6d3ab0369ba1e3aa
+1977-09-24,clubs,germany,1 FC Saarbruecken,Eintracht Braunschweig,A,a2a001a5420198b7
+1977-09-24,clubs,england,West Ham United,Everton,H,c77255001a044529
+1977-09-24,clubs,england,West Bromwich Albion,Birmingham City,H,bb5f2dde4d524fbe
+1977-09-24,clubs,england,Queens Park Rangers,Chelsea,H,46b23e07d173bd4c
+1977-09-24,clubs,england,Norwich City,Arsenal FC,H,a1caf3f1280705de
+1977-09-24,clubs,england,Middlesbrough FC,Ipswich Town,H,85d3df3134506c2c
+1977-09-24,clubs,england,Derby County,Liverpool,A,7d9bae45012f92c8
+1977-09-24,clubs,england,Bristol City,Manchester City,A,6c9f04df6bc41fdf
+1977-09-24,clubs,england,Birmingham City,West Bromwich Albion,A,8844a67a774f7f08
+1977-09-23,clubs,france,Valenciennes FC,Lens,H,0a7b1c31db8ffe0d
+1977-09-23,clubs,france,Strasbourg,Girondins Bordeaux,H,989ee598a807eef9
+1977-09-23,clubs,france,Stade Laval,Estac Troyes,A,3832fabdfb670993
+1977-09-23,clubs,france,SC Bastia,Nantes,A,884c6001a226ce83
+1977-09-23,clubs,france,Reims,Olympique Marseille,A,70ddbee03a5053d0
+1977-09-23,clubs,france,PSG,Olympique Lyon,A,97ccbaf681fd10f6
+1977-09-23,clubs,france,Olympique Marseille,Reims,H,45f969945a0ae252
+1977-09-23,clubs,france,Nimes Olympique,FC Sochaux,H,c100465ffa449fef
+1977-09-23,clubs,france,Nice,Monaco,H,37fff448d1b95903
+1977-09-23,clubs,france,Monaco,Nice,A,24bcdf7b1e67a5a9
+1977-09-23,clubs,france,Girondins Bordeaux,Strasbourg,A,a890d5fcea13fd8f
+1977-09-23,clubs,france,FC Sochaux,Nimes Olympique,A,96a24f08840ded0b
+1977-09-23,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+1977-09-23,clubs,france,As Nancy,FC Metz,A,1637d0f871dc31d6
+1977-09-23,clubs,england,Wolverhampton Wanderers,Aston Villa,A,4db9e3c88c6cd252
+1977-09-20,clubs,germany,1 FC Saarbruecken,Fortuna Duesseldorf,A,a2a001a5420198b7
+1977-09-18,clubs,spain,Ud Salamanca,Sporting Gijon,H,7bc0317432bf1811
+1977-09-18,clubs,spain,Sporting Gijon,Ud Salamanca,A,23692ccd7bf0969e
+1977-09-18,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+1977-09-18,clubs,spain,Rayo Vallecano,Hercules CF,A,8642602af03ae69f
+1977-09-18,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+1977-09-18,clubs,spain,Las Palmas,Elche CF,H,4ae54df4a9d797a0
+1977-09-18,clubs,spain,Hercules CF,Rayo Vallecano,H,e0a9b7cf30cddd3e
+1977-09-18,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+1977-09-18,clubs,spain,Elche CF,Las Palmas,A,79b741f6af457665
+1977-09-18,clubs,spain,Cadiz CF,Real Sociedad,H,bd65d0e716a72833
+1977-09-18,clubs,spain,Atlético Madrid,Real Betis,H,1ef82b6cf3def52f
+1977-09-18,clubs,spain,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+1977-09-18,clubs,italy,Vicenza Calcio,Inter,H,15f7285db335a757
+1977-09-18,clubs,italy,US Foggia,Acf Fiorentina,H,06fa9faf4bdf34d5
+1977-09-18,clubs,italy,Roma,Ac Perugia Calcio,A,edc01a8c54fac3a1
+1977-09-18,clubs,italy,Pescara Calcio,Torino,A,cce17fd9023e1c1a
+1977-09-18,clubs,italy,Napoli,Juventus FC,H,616c5c6f73b211dd
+1977-09-18,clubs,italy,Milan,Genoa,H,7d0c875e42081f3c
+1977-09-18,clubs,italy,Lazio,Hellas Verona,H,a3a101a6432a7b04
+1977-09-18,clubs,italy,Hellas Verona,Lazio,A,e6029dd87d0c4790
+1977-09-18,clubs,italy,Bologna,Atalanta,H,6f8799f9a814f326
+1977-09-18,clubs,italy,Atalanta,Bologna,A,b5a25b171e55ad02
+1977-09-18,clubs,italy,Acf Fiorentina,US Foggia,A,3fd67f300580973e
+1977-09-17,clubs,spain,Sevilla,Burgos CF,H,ef97e4a2ea8c284e
+1977-09-17,clubs,spain,Burgos CF,Sevilla,A,98f62f15cedf4343
+1977-09-17,clubs,germany,Werder Bremen,FC Schalke 04,A,82a910ea542872b8
+1977-09-17,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,H,2e26dc66c06de224
+1977-09-17,clubs,germany,St. Pauli,Borussia M'gladbach,A,82fc6a02a95ce1ab
+1977-09-17,clubs,germany,Hertha BSC Berlin,Stuttgart,H,ab41d274d5082610
+1977-09-17,clubs,germany,Hamburger SV,1 FC Koeln,H,0dad850772c36082
+1977-09-17,clubs,germany,FC Schalke 04,Werder Bremen,H,b3cb1e35d67cd10e
+1977-09-17,clubs,germany,Bochum,Eintracht Braunschweig,A,f586ffaae049a797
+1977-09-17,clubs,germany,Bayern München,1 FC Saarbruecken,A,6d3ab0369ba1e3aa
+1977-09-17,clubs,germany,1 FC Saarbruecken,Bayern München,H,a2a001a5420198b7
+1977-09-17,clubs,france,Valenciennes FC,SC Bastia,A,0a7b1c31db8ffe0d
+1977-09-17,clubs,france,Strasbourg,Reims,A,989ee598a807eef9
+1977-09-17,clubs,france,Stade Laval,Nimes Olympique,H,3832fabdfb670993
+1977-09-17,clubs,france,SC Bastia,Valenciennes FC,H,884c6001a226ce83
+1977-09-17,clubs,france,Reims,Strasbourg,H,70ddbee03a5053d0
+1977-09-17,clubs,france,PSG,FC Metz,H,97ccbaf681fd10f6
+1977-09-17,clubs,france,Olympique Marseille,As Nancy,A,45f969945a0ae252
+1977-09-17,clubs,france,Nimes Olympique,Stade Laval,A,c100465ffa449fef
+1977-09-17,clubs,france,Nice,Lens,A,37fff448d1b95903
+1977-09-17,clubs,france,Monaco,Olympique Lyon,H,24bcdf7b1e67a5a9
+1977-09-17,clubs,france,Girondins Bordeaux,FC Rouen,H,a890d5fcea13fd8f
+1977-09-17,clubs,france,FC Sochaux,Estac Troyes,H,96a24f08840ded0b
+1977-09-17,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1977-09-17,clubs,france,As Nancy,Olympique Marseille,H,1637d0f871dc31d6
+1977-09-17,clubs,england,Wolverhampton Wanderers,West Bromwich Albion,A,4db9e3c88c6cd252
+1977-09-17,clubs,england,West Ham United,Bristol City,A,c77255001a044529
+1977-09-17,clubs,england,West Bromwich Albion,Wolverhampton Wanderers,H,bb5f2dde4d524fbe
+1977-09-17,clubs,england,Queens Park Rangers,Manchester City,H,46b23e07d173bd4c
+1977-09-17,clubs,england,Norwich City,Everton,A,a1caf3f1280705de
+1977-09-17,clubs,england,Middlesbrough FC,Coventry City,A,85d3df3134506c2c
+1977-09-17,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1977-09-17,clubs,england,Bristol City,West Ham United,H,6c9f04df6bc41fdf
+1977-09-17,clubs,england,Birmingham City,Newcastle United,H,8844a67a774f7f08
+1977-09-15,clubs,UEFA CL,Glentoran,Valur Reykjavik,A,ad051445c146d300
+1977-09-15,clubs,UEFA CL,Dinamo Bucureşti,Atlético Madrid,H,3d047f8a1c462581
+1977-09-15,clubs,UEFA CL,Atlético Madrid,Dinamo Bucureşti,A,1ef82b6cf3def52f
+1977-09-14,clubs,UEFA EL,Újpest,LASK,A,55570db96e713c6e
+1977-09-14,clubs,UEFA EL,Zürich,CSKA Sofia,H,46473448f259731e
+1977-09-14,clubs,UEFA EL,Widzew Łódź,Manchester City,A,03ef6d42141b49cd
+1977-09-14,clubs,UEFA EL,Standard Liège,Slavia Praha,H,f779f2d1e24efa7f
+1977-09-14,clubs,UEFA EL,Sporting CP,SC Bastia,A,8dee6fc1aa3a07ce
+1977-09-14,clubs,UEFA EL,Sloboda Tuzla,Las Palmas,A,387f94df806ca027
+1977-09-14,clubs,UEFA EL,Sliema Wanderers,Eintracht Frankfurt,A,5688d3a781ae9a47
+1977-09-14,clubs,UEFA EL,Servette,Athletic Club,H,2cc67438532141b2
+1977-09-14,clubs,UEFA EL,SC Bastia,Sporting CP,H,884c6001a226ce83
+1977-09-14,clubs,UEFA EL,Rapid,Inter Bratislava,H,9e6d3bf81ac871b7
+1977-09-14,clubs,UEFA EL,Racing White Brussels,Aberdeen,H,3d7e53e7938f8118
+1977-09-14,clubs,UEFA EL,PSV,Glenavon,A,4b6c2d05910d1733
+1977-09-14,clubs,UEFA EL,Olympiakos Piraeus,Dinamo Zagreb,H,91f4d40bc200edee
+1977-09-14,clubs,UEFA EL,Odra Opole,1 FC Magdeburg,H,ac126941afa2f081
+1977-09-14,clubs,UEFA EL,Mjoendalen If,Bayern München,A,01072360b7dec0ad
+1977-09-14,clubs,UEFA EL,Marek Dupnitza,Ferencváros,H,0f5077ea7b79f177
+1977-09-14,clubs,UEFA EL,Malmö FF,Lens,A,da07fb8120185a5c
+1977-09-14,clubs,UEFA EL,Lazio,Boavista FC,A,a3a101a6432a7b04
+1977-09-14,clubs,UEFA EL,Las Palmas,Sloboda Tuzla,H,4ae54df4a9d797a0
+1977-09-14,clubs,UEFA EL,Landskrona Bois,Ipswich Town,H,ed2b701073d73bd2
+1977-09-14,clubs,UEFA EL,LASK,Újpest,H,2e118cda4102f945
+1977-09-14,clubs,UEFA EL,KB Koebenhavn,Dundee United,A,4fa540cd323a7e1c
+1977-09-14,clubs,UEFA EL,Inter Bratislava,Rapid,A,f10772c255f9eb63
+1977-09-14,clubs,UEFA EL,Ik Start,Fram Reykjavik,H,a84d24821abe97f0
+1977-09-14,clubs,UEFA EL,Haka,Górnik Zabrze,A,46ff115901120c86
+1977-09-14,clubs,UEFA EL,Górnik Zabrze,Haka,H,21ea6c6b03f396e0
+1977-09-14,clubs,UEFA EL,Grasshoppers,Bk Frem Kobenhavn,A,52de0be8c9d9ae6d
+1977-09-14,clubs,UEFA EL,Glenavon,PSV,H,4324d6b6d146fab8
+1977-09-14,clubs,UEFA EL,Fram Reykjavik,Ik Start,A,34744c3671a64f58
+1977-09-14,clubs,UEFA EL,Ferencváros,Marek Dupnitza,A,91eb5999f9cb9483
+1977-09-14,clubs,UEFA EL,FCSB,FC Barcelona,A,61f61d9c3b2878c0
+1977-09-14,clubs,UEFA EL,FC Schalke 04,Acf Fiorentina,A,b3cb1e35d67cd10e
+1977-09-14,clubs,UEFA EL,FC Differdange 03,AZ,A,cf5671dcf8a6a95b
+1977-09-14,clubs,UEFA EL,FC Carl Zeiss Jena,Altay Izmir,H,a7d14713eee5088c
+1977-09-14,clubs,UEFA EL,Dynamo Kyiv,Eintracht Braunschweig,H,6998da47fb409b76
+1977-09-14,clubs,UEFA EL,Dundee United,KB Koebenhavn,H,58c30694f2f91f0f
+1977-09-14,clubs,UEFA EL,Dinamo Zagreb,Olympiakos Piraeus,A,4a4fac4b80fd2147
+1977-09-14,clubs,UEFA EL,Dinamo Tbilisi,Inter,A,d2f7e54219e2ab37
+1977-09-14,clubs,UEFA EL,CSKA Sofia,Zürich,A,dac3a5dcc48cb13f
+1977-09-14,clubs,UEFA EL,Bohemians,Newcastle United,H,3de4bf4a171884fb
+1977-09-14,clubs,UEFA EL,Boavista FC,Lazio,H,ae581823724356b5
+1977-09-14,clubs,UEFA EL,Bk Frem Kobenhavn,Grasshoppers,H,1dcd34b82cb709f3
+1977-09-14,clubs,UEFA EL,Bayern München,Mjoendalen If,H,6d3ab0369ba1e3aa
+1977-09-14,clubs,UEFA EL,Athletic Club,Servette,A,3bb43948b1939e13
+1977-09-14,clubs,UEFA EL,Asa Targu Mure Old,AEK Athens,H,dfcbec2b0421f3a0
+1977-09-14,clubs,UEFA EL,Altay Izmir,FC Carl Zeiss Jena,A,3512008f1ede8764
+1977-09-14,clubs,UEFA EL,Acf Fiorentina,FC Schalke 04,H,3fd67f300580973e
+1977-09-14,clubs,UEFA EL,Aberdeen,Racing White Brussels,A,39532e9287d35525
+1977-09-14,clubs,UEFA EL,AZ,FC Differdange 03,H,7662ff6cc56b76a5
+1977-09-14,clubs,UEFA EL,APOEL,Torino,A,bd6e385088e4ef02
+1977-09-14,clubs,UEFA EL,AEK Athens,Asa Targu Mure Old,A,d3b80b14d90643e3
+1977-09-14,clubs,UEFA EL,1 FC Magdeburg,Odra Opole,A,f7fa133c797b3db3
+1977-09-14,clubs,UEFA CL,Śląsk Wrocław,Levski Sofia,A,95330177f25b148b
+1977-09-14,clubs,UEFA CL,Torpedo Moskva,Benfica,A,b92ad83d8fd3d092
+1977-09-14,clubs,UEFA CL,Sligo Rovers,Crvena zvezda,A,54f1627b9d879f37
+1977-09-14,clubs,UEFA CL,Omonia Nicosia,Juventus FC,H,af37f7ccc36d78cf
+1977-09-14,clubs,UEFA CL,Lillestroem SK,Ajax,H,7d658f100b84d7f3
+1977-09-14,clubs,UEFA CL,Levski Sofia,Śląsk Wrocław,H,9d30034c2a0948c6
+1977-09-14,clubs,UEFA CL,KuPS,Club Brugge,H,7a73ad5d03bed958
+1977-09-14,clubs,UEFA CL,Jeunesse Esch,Celtic,A,c2cd6932d68318ea
+1977-09-14,clubs,UEFA CL,Halmstad,Dynamo Dresden,A,79577687b7cdf188
+1977-09-14,clubs,UEFA CL,Floriana,Panathinaikos,H,8fa0871052937e9d
+1977-09-14,clubs,UEFA CL,FC Wacker Innsbruck,Basel,A,beb9950e9c9fb0be
+1977-09-14,clubs,UEFA CL,Dynamo Dresden,Halmstad,H,7f53e7db07511528
+1977-09-14,clubs,UEFA CL,Dukla Praha,Nantes,H,8894de7858ad2bca
+1977-09-14,clubs,UEFA CL,Crvena zvezda,Sligo Rovers,H,60f41d4a1552df51
+1977-09-14,clubs,UEFA CL,Club Brugge,KuPS,A,5e38d613966d61f3
+1977-09-14,clubs,UEFA CL,Celtic,Jeunesse Esch,H,5ff21c31a72bcce9
+1977-09-14,clubs,UEFA CL,Budapesti Vasas,Borussia M'gladbach,H,e86a4164367d0bd6
+1977-09-14,clubs,UEFA CL,Benfica,Torpedo Moskva,H,5aa509b27c251b38
+1977-09-14,clubs,UEFA CL,Basel,FC Wacker Innsbruck,H,714997fe6a44e9ef
+1977-09-14,clubs,UEFA CL,B 1903 Kobenhavn,Trabzonspor,A,794fb51024b88e59
+1977-09-11,clubs,turkey,Zonguldak Koemuerspor,Adanaspor,H,0c021427038166c2
+1977-09-11,clubs,turkey,Samsunspor,Mersin Idmanyurdu,A,ae9156800b369f56
+1977-09-11,clubs,turkey,Orduspor,Trabzonspor,H,1bfd12cf76161720
+1977-09-11,clubs,turkey,Mersin Idmanyurdu,Samsunspor,H,4a153fe68369ba52
+1977-09-11,clubs,turkey,Diyarbakirspor,Bursaspor,A,3829e93988345711
+1977-09-11,clubs,turkey,Bursaspor,Diyarbakirspor,H,7b7562c06b8a1f4a
+1977-09-11,clubs,turkey,Boluspor,Galatasaray,A,5cf8f091085d9e15
+1977-09-11,clubs,turkey,Beşiktaş,Adana Demirspor,A,300d2235840cd74a
+1977-09-11,clubs,turkey,Adanaspor,Zonguldak Koemuerspor,A,68aa0c41e6ebb1bf
+1977-09-11,clubs,turkey,Adana Demirspor,Beşiktaş,H,dac6d1f94565f6c3
+1977-09-11,clubs,spain,Ud Salamanca,Burgos CF,A,7bc0317432bf1811
+1977-09-11,clubs,spain,Rayo Vallecano,Racing Santander,H,8642602af03ae69f
+1977-09-11,clubs,spain,Racing Santander,Rayo Vallecano,A,9f3dd6df9820a704
+1977-09-11,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+1977-09-11,clubs,spain,Burgos CF,Ud Salamanca,H,98f62f15cedf4343
+1977-09-11,clubs,spain,Athletic Club,Espanyol,A,3bb43948b1939e13
+1977-09-11,clubs,italy,Vicenza Calcio,Hellas Verona,A,15f7285db335a757
+1977-09-11,clubs,italy,US Foggia,Juventus FC,A,06fa9faf4bdf34d5
+1977-09-11,clubs,italy,Roma,Torino,H,edc01a8c54fac3a1
+1977-09-11,clubs,italy,Pescara Calcio,Napoli,H,cce17fd9023e1c1a
+1977-09-11,clubs,italy,Napoli,Pescara Calcio,A,616c5c6f73b211dd
+1977-09-11,clubs,italy,Milan,Acf Fiorentina,A,7d0c875e42081f3c
+1977-09-11,clubs,italy,Lazio,Genoa,A,a3a101a6432a7b04
+1977-09-11,clubs,italy,Hellas Verona,Vicenza Calcio,H,e6029dd87d0c4790
+1977-09-11,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+1977-09-11,clubs,italy,Atalanta,Ac Perugia Calcio,H,b5a25b171e55ad02
+1977-09-11,clubs,italy,Acf Fiorentina,Milan,H,3fd67f300580973e
+1977-09-10,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+1977-09-10,clubs,turkey,Eskisehirspor,Altay Izmir,H,5be531bc6f520119
+1977-09-10,clubs,turkey,Altay Izmir,Eskisehirspor,A,3512008f1ede8764
+1977-09-10,clubs,spain,Sporting Gijon,Las Palmas,H,23692ccd7bf0969e
+1977-09-10,clubs,spain,Sevilla,Real Madrid,A,ef97e4a2ea8c284e
+1977-09-10,clubs,spain,Real Betis,FC Barcelona,H,e806e84eefcce3ca
+1977-09-10,clubs,spain,Las Palmas,Sporting Gijon,A,4ae54df4a9d797a0
+1977-09-10,clubs,spain,Hercules CF,Elche CF,A,e0a9b7cf30cddd3e
+1977-09-10,clubs,spain,Elche CF,Hercules CF,H,79b741f6af457665
+1977-09-10,clubs,spain,Cadiz CF,Valencia,A,bd65d0e716a72833
+1977-09-10,clubs,spain,Atlético Madrid,Real Sociedad,A,1ef82b6cf3def52f
+1977-09-10,clubs,germany,TSV 1860 Muenchen,Bochum,A,2e26dc66c06de224
+1977-09-10,clubs,germany,St. Pauli,Borussia Dortmund,H,82fc6a02a95ce1ab
+1977-09-10,clubs,germany,Hertha BSC Berlin,1 FC Kaiserslautern,A,ab41d274d5082610
+1977-09-10,clubs,germany,Hamburger SV,Fortuna Duesseldorf,A,0dad850772c36082
+1977-09-10,clubs,germany,FC Schalke 04,1 FC Koeln,A,b3cb1e35d67cd10e
+1977-09-10,clubs,germany,Bochum,TSV 1860 Muenchen,H,f586ffaae049a797
+1977-09-10,clubs,germany,Bayern München,Eintracht Braunschweig,H,6d3ab0369ba1e3aa
+1977-09-10,clubs,england,Wolverhampton Wanderers,Nottingham Forest,H,4db9e3c88c6cd252
+1977-09-10,clubs,england,West Ham United,Queens Park Rangers,H,c77255001a044529
+1977-09-10,clubs,england,West Bromwich Albion,Newcastle United,A,bb5f2dde4d524fbe
+1977-09-10,clubs,england,Queens Park Rangers,West Ham United,A,46b23e07d173bd4c
+1977-09-10,clubs,england,Norwich City,Bristol City,H,a1caf3f1280705de
+1977-09-10,clubs,england,Middlesbrough FC,Birmingham City,H,85d3df3134506c2c
+1977-09-10,clubs,england,Derby County,Chelsea,A,7d9bae45012f92c8
+1977-09-10,clubs,england,Bristol City,Norwich City,A,6c9f04df6bc41fdf
+1977-09-10,clubs,england,Birmingham City,Middlesbrough FC,A,8844a67a774f7f08
+1977-09-09,clubs,germany,Werder Bremen,1 FC Saarbruecken,H,82a910ea542872b8
+1977-09-09,clubs,germany,1 FC Saarbruecken,Werder Bremen,A,a2a001a5420198b7
+1977-09-09,clubs,france,Valenciennes FC,Monaco,H,0a7b1c31db8ffe0d
+1977-09-09,clubs,france,Strasbourg,As Nancy,H,989ee598a807eef9
+1977-09-09,clubs,france,Stade Laval,FC Metz,A,3832fabdfb670993
+1977-09-09,clubs,france,SC Bastia,Olympique Marseille,A,884c6001a226ce83
+1977-09-09,clubs,france,Reims,Girondins Bordeaux,H,70ddbee03a5053d0
+1977-09-09,clubs,france,PSG,FC Rouen,A,97ccbaf681fd10f6
+1977-09-09,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+1977-09-09,clubs,france,Nimes Olympique,Lens,H,c100465ffa449fef
+1977-09-09,clubs,france,Nice,Estac Troyes,H,37fff448d1b95903
+1977-09-09,clubs,france,Monaco,Valenciennes FC,A,24bcdf7b1e67a5a9
+1977-09-09,clubs,france,Girondins Bordeaux,Reims,A,a890d5fcea13fd8f
+1977-09-09,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1977-09-09,clubs,france,FC Metz,Stade Laval,H,31dceea6663d8e3c
+1977-09-09,clubs,france,As Nancy,Strasbourg,A,1637d0f871dc31d6
+1977-09-04,clubs,turkey,Zonguldak Koemuerspor,Altay Izmir,A,0c021427038166c2
+1977-09-04,clubs,turkey,Samsunspor,Diyarbakirspor,H,ae9156800b369f56
+1977-09-04,clubs,turkey,Orduspor,Boluspor,H,1bfd12cf76161720
+1977-09-04,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+1977-09-04,clubs,turkey,Eskisehirspor,Galatasaray,H,5be531bc6f520119
+1977-09-04,clubs,turkey,Diyarbakirspor,Samsunspor,A,3829e93988345711
+1977-09-04,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+1977-09-04,clubs,turkey,Boluspor,Orduspor,A,5cf8f091085d9e15
+1977-09-04,clubs,turkey,Beşiktaş,Bursaspor,H,300d2235840cd74a
+1977-09-04,clubs,turkey,Altay Izmir,Zonguldak Koemuerspor,H,3512008f1ede8764
+1977-09-04,clubs,turkey,Adanaspor,Adana Demirspor,H,68aa0c41e6ebb1bf
+1977-09-04,clubs,turkey,Adana Demirspor,Adanaspor,A,dac6d1f94565f6c3
+1977-09-04,clubs,spain,Ud Salamanca,Real Madrid,H,7bc0317432bf1811
+1977-09-04,clubs,spain,Sporting Gijon,Hercules CF,A,23692ccd7bf0969e
+1977-09-04,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1977-09-04,clubs,spain,Rayo Vallecano,Cadiz CF,A,8642602af03ae69f
+1977-09-04,clubs,spain,Racing Santander,Elche CF,H,9f3dd6df9820a704
+1977-09-04,clubs,spain,Hercules CF,Sporting Gijon,H,e0a9b7cf30cddd3e
+1977-09-04,clubs,spain,Elche CF,Racing Santander,A,79b741f6af457665
+1977-09-04,clubs,spain,Cadiz CF,Rayo Vallecano,H,bd65d0e716a72833
+1977-09-04,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+1977-09-04,clubs,spain,Athletic Club,Real Betis,H,3bb43948b1939e13
+1977-09-03,clubs,turkey,Mersin Idmanyurdu,Fenerbahçe,A,4a153fe68369ba52
+1977-09-03,clubs,spain,Sevilla,Espanyol,H,ef97e4a2ea8c284e
+1977-09-03,clubs,spain,Las Palmas,Burgos CF,H,4ae54df4a9d797a0
+1977-09-03,clubs,spain,Espanyol,Sevilla,A,a5f4b83ebe727ff6
+1977-09-03,clubs,spain,Burgos CF,Las Palmas,A,98f62f15cedf4343
+1977-09-03,clubs,germany,Werder Bremen,Eintracht Braunschweig,A,82a910ea542872b8
+1977-09-03,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,A,2e26dc66c06de224
+1977-09-03,clubs,germany,St. Pauli,Hamburger SV,A,82fc6a02a95ce1ab
+1977-09-03,clubs,germany,Hertha BSC Berlin,Eintracht Frankfurt,H,ab41d274d5082610
+1977-09-03,clubs,germany,Hamburger SV,St. Pauli,H,0dad850772c36082
+1977-09-03,clubs,germany,FC Schalke 04,Fortuna Duesseldorf,H,b3cb1e35d67cd10e
+1977-09-03,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+1977-09-03,clubs,germany,Bayern München,Bochum,H,6d3ab0369ba1e3aa
+1977-09-03,clubs,germany,1 FC Saarbruecken,1 FC Koeln,H,a2a001a5420198b7
+1977-09-03,clubs,england,Wolverhampton Wanderers,Everton,A,4db9e3c88c6cd252
+1977-09-03,clubs,england,West Ham United,Newcastle United,A,c77255001a044529
+1977-09-03,clubs,england,West Bromwich Albion,Middlesbrough FC,H,bb5f2dde4d524fbe
+1977-09-03,clubs,england,Queens Park Rangers,Leicester City,H,46b23e07d173bd4c
+1977-09-03,clubs,england,Norwich City,Manchester City,A,a1caf3f1280705de
+1977-09-03,clubs,england,Middlesbrough FC,West Bromwich Albion,A,85d3df3134506c2c
+1977-09-03,clubs,england,Derby County,Manchester United,H,7d9bae45012f92c8
+1977-09-03,clubs,england,Bristol City,Aston Villa,H,6c9f04df6bc41fdf
+1977-09-03,clubs,england,Birmingham City,Liverpool,H,8844a67a774f7f08
+1977-09-02,clubs,france,Valenciennes FC,PSG,A,0a7b1c31db8ffe0d
+1977-09-02,clubs,france,Strasbourg,Saint-Étienne,A,989ee598a807eef9
+1977-09-02,clubs,france,Stade Laval,Nantes,H,3832fabdfb670993
+1977-09-02,clubs,france,SC Bastia,Olympique Lyon,H,884c6001a226ce83
+1977-09-02,clubs,france,Reims,As Nancy,A,70ddbee03a5053d0
+1977-09-02,clubs,france,PSG,Valenciennes FC,H,97ccbaf681fd10f6
+1977-09-02,clubs,france,Olympique Marseille,Monaco,A,45f969945a0ae252
+1977-09-02,clubs,france,Nimes Olympique,Estac Troyes,A,c100465ffa449fef
+1977-09-02,clubs,france,Nice,Girondins Bordeaux,A,37fff448d1b95903
+1977-09-02,clubs,france,Monaco,Olympique Marseille,H,24bcdf7b1e67a5a9
+1977-09-02,clubs,france,Girondins Bordeaux,Nice,H,a890d5fcea13fd8f
+1977-09-02,clubs,france,FC Sochaux,FC Metz,H,96a24f08840ded0b
+1977-09-02,clubs,france,FC Metz,FC Sochaux,A,31dceea6663d8e3c
+1977-09-02,clubs,france,As Nancy,Reims,H,1637d0f871dc31d6
+1977-09-01,clubs,germany,Hertha BSC Berlin,Fortuna Duesseldorf,H,ab41d274d5082610
+1977-09-01,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+1977-09-01,clubs,germany,Bayern München,Hamburger SV,A,6d3ab0369ba1e3aa
+1977-08-31,clubs,germany,Werder Bremen,Bayern München,H,82a910ea542872b8
+1977-08-31,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,H,2e26dc66c06de224
+1977-08-31,clubs,germany,St. Pauli,FC Schalke 04,H,82fc6a02a95ce1ab
+1977-08-31,clubs,germany,Hertha BSC Berlin,TSV 1860 Muenchen,A,ab41d274d5082610
+1977-08-31,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+1977-08-31,clubs,germany,FC Schalke 04,St. Pauli,A,b3cb1e35d67cd10e
+1977-08-31,clubs,germany,Bochum,MSV Duisburg,H,f586ffaae049a797
+1977-08-31,clubs,germany,Bayern München,Werder Bremen,A,6d3ab0369ba1e3aa
+1977-08-30,clubs,france,Valenciennes FC,Saint-Étienne,H,0a7b1c31db8ffe0d
+1977-08-30,clubs,france,Strasbourg,SC Bastia,H,989ee598a807eef9
+1977-08-30,clubs,france,Stade Laval,FC Rouen,A,3832fabdfb670993
+1977-08-30,clubs,france,SC Bastia,Strasbourg,A,884c6001a226ce83
+1977-08-30,clubs,france,Reims,Monaco,H,70ddbee03a5053d0
+1977-08-30,clubs,france,PSG,Olympique Marseille,A,97ccbaf681fd10f6
+1977-08-30,clubs,france,Olympique Marseille,PSG,H,45f969945a0ae252
+1977-08-30,clubs,france,Nimes Olympique,Nice,A,c100465ffa449fef
+1977-08-30,clubs,france,Nice,Nimes Olympique,H,37fff448d1b95903
+1977-08-30,clubs,france,Monaco,Reims,A,24bcdf7b1e67a5a9
+1977-08-30,clubs,france,Girondins Bordeaux,As Nancy,H,a890d5fcea13fd8f
+1977-08-30,clubs,france,FC Sochaux,Olympique Lyon,A,96a24f08840ded0b
+1977-08-30,clubs,france,FC Metz,Estac Troyes,H,31dceea6663d8e3c
+1977-08-30,clubs,france,As Nancy,Girondins Bordeaux,A,1637d0f871dc31d6
+1977-08-28,clubs,turkey,Zonguldak Koemuerspor,Galatasaray,A,0c021427038166c2
+1977-08-28,clubs,turkey,Orduspor,Eskisehirspor,H,1bfd12cf76161720
+1977-08-28,clubs,turkey,Mke Ankaraguecue,Boluspor,H,507b1759dca82a20
+1977-08-28,clubs,turkey,Mersin Idmanyurdu,Trabzonspor,H,4a153fe68369ba52
+1977-08-28,clubs,turkey,Eskisehirspor,Orduspor,A,5be531bc6f520119
+1977-08-28,clubs,turkey,Diyarbakirspor,Beşiktaş,H,3829e93988345711
+1977-08-28,clubs,turkey,Bursaspor,Adanaspor,H,7b7562c06b8a1f4a
+1977-08-28,clubs,turkey,Boluspor,Mke Ankaraguecue,A,5cf8f091085d9e15
+1977-08-28,clubs,turkey,Beşiktaş,Diyarbakirspor,A,300d2235840cd74a
+1977-08-28,clubs,turkey,Altay Izmir,Adana Demirspor,H,3512008f1ede8764
+1977-08-28,clubs,turkey,Adanaspor,Bursaspor,A,68aa0c41e6ebb1bf
+1977-08-28,clubs,turkey,Adana Demirspor,Altay Izmir,A,dac6d1f94565f6c3
+1977-08-27,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+1977-08-27,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,A,2e26dc66c06de224
+1977-08-27,clubs,germany,St. Pauli,1 FC Saarbruecken,A,82fc6a02a95ce1ab
+1977-08-27,clubs,germany,Hertha BSC Berlin,MSV Duisburg,H,ab41d274d5082610
+1977-08-27,clubs,germany,Hamburger SV,1 FC Kaiserslautern,H,0dad850772c36082
+1977-08-27,clubs,germany,FC Schalke 04,Stuttgart,H,b3cb1e35d67cd10e
+1977-08-27,clubs,germany,Bayern München,1 FC Koeln,H,6d3ab0369ba1e3aa
+1977-08-27,clubs,germany,1 FC Saarbruecken,St. Pauli,H,a2a001a5420198b7
+1977-08-27,clubs,england,Wolverhampton Wanderers,Arsenal FC,H,4db9e3c88c6cd252
+1977-08-27,clubs,england,West Ham United,Manchester City,H,c77255001a044529
+1977-08-27,clubs,england,West Bromwich Albion,Liverpool,A,bb5f2dde4d524fbe
+1977-08-27,clubs,england,Queens Park Rangers,Norwich City,A,46b23e07d173bd4c
+1977-08-27,clubs,england,Norwich City,Queens Park Rangers,H,a1caf3f1280705de
+1977-08-27,clubs,england,Middlesbrough FC,Newcastle United,H,85d3df3134506c2c
+1977-08-27,clubs,england,Derby County,Nottingham Forest,A,7d9bae45012f92c8
+1977-08-27,clubs,england,Bristol City,Leicester City,A,6c9f04df6bc41fdf
+1977-08-27,clubs,england,Birmingham City,Leeds United,A,8844a67a774f7f08
+1977-08-26,clubs,germany,Werder Bremen,Bochum,H,82a910ea542872b8
+1977-08-26,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+1977-08-24,clubs,england,West Ham United,Leicester City,A,c77255001a044529
+1977-08-24,clubs,england,West Bromwich Albion,Leeds United,A,bb5f2dde4d524fbe
+1977-08-24,clubs,england,Norwich City,Middlesbrough FC,H,a1caf3f1280705de
+1977-08-24,clubs,england,Middlesbrough FC,Norwich City,A,85d3df3134506c2c
+1977-08-24,clubs,england,Derby County,Ipswich Town,H,7d9bae45012f92c8
+1977-08-24,clubs,england,Birmingham City,Chelsea,A,8844a67a774f7f08
+1977-08-23,clubs,england,Wolverhampton Wanderers,Queens Park Rangers,H,4db9e3c88c6cd252
+1977-08-23,clubs,england,Queens Park Rangers,Wolverhampton Wanderers,A,46b23e07d173bd4c
+1977-08-23,clubs,england,Bristol City,Nottingham Forest,A,6c9f04df6bc41fdf
+1977-08-20,clubs,england,Wolverhampton Wanderers,Bristol City,A,4db9e3c88c6cd252
+1977-08-20,clubs,england,West Ham United,Norwich City,H,c77255001a044529
+1977-08-20,clubs,england,West Bromwich Albion,Chelsea,H,bb5f2dde4d524fbe
+1977-08-20,clubs,england,Queens Park Rangers,Aston Villa,H,46b23e07d173bd4c
+1977-08-20,clubs,england,Norwich City,West Ham United,A,a1caf3f1280705de
+1977-08-20,clubs,england,Middlesbrough FC,Liverpool,H,85d3df3134506c2c
+1977-08-20,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1977-08-20,clubs,england,Bristol City,Wolverhampton Wanderers,H,6c9f04df6bc41fdf
+1977-08-20,clubs,england,Birmingham City,Manchester United,H,8844a67a774f7f08
+1977-08-19,clubs,france,Valenciennes FC,As Nancy,A,0a7b1c31db8ffe0d
+1977-08-19,clubs,france,Strasbourg,Monaco,A,989ee598a807eef9
+1977-08-19,clubs,france,Stade Laval,Olympique Lyon,H,3832fabdfb670993
+1977-08-19,clubs,france,SC Bastia,Reims,H,884c6001a226ce83
+1977-08-19,clubs,france,Reims,SC Bastia,A,70ddbee03a5053d0
+1977-08-19,clubs,france,PSG,Girondins Bordeaux,H,97ccbaf681fd10f6
+1977-08-19,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+1977-08-19,clubs,france,Nimes Olympique,FC Metz,H,c100465ffa449fef
+1977-08-19,clubs,france,Nice,Saint-Étienne,A,37fff448d1b95903
+1977-08-19,clubs,france,Monaco,Strasbourg,H,24bcdf7b1e67a5a9
+1977-08-19,clubs,france,Girondins Bordeaux,PSG,A,a890d5fcea13fd8f
+1977-08-19,clubs,france,FC Sochaux,FC Rouen,H,96a24f08840ded0b
+1977-08-19,clubs,france,FC Metz,Nimes Olympique,A,31dceea6663d8e3c
+1977-08-19,clubs,france,As Nancy,Valenciennes FC,H,1637d0f871dc31d6
+1977-08-17,clubs,germany,Werder Bremen,1 FC Koeln,A,82a910ea542872b8
+1977-08-17,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,H,2e26dc66c06de224
+1977-08-17,clubs,germany,St. Pauli,Eintracht Braunschweig,H,82fc6a02a95ce1ab
+1977-08-17,clubs,germany,Hertha BSC Berlin,Bochum,A,ab41d274d5082610
+1977-08-17,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+1977-08-17,clubs,germany,Bochum,Hertha BSC Berlin,H,f586ffaae049a797
+1977-08-17,clubs,germany,Bayern München,Fortuna Duesseldorf,A,6d3ab0369ba1e3aa
+1977-08-17,clubs,germany,1 FC Saarbruecken,Stuttgart,A,a2a001a5420198b7
+1977-08-16,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,A,b3cb1e35d67cd10e
+1977-08-16,clubs,france,Valenciennes FC,FC Sochaux,H,0a7b1c31db8ffe0d
+1977-08-16,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+1977-08-16,clubs,france,Stade Laval,Olympique Marseille,A,3832fabdfb670993
+1977-08-16,clubs,france,SC Bastia,As Nancy,A,884c6001a226ce83
+1977-08-16,clubs,france,Reims,Saint-Étienne,H,70ddbee03a5053d0
+1977-08-16,clubs,france,PSG,Strasbourg,A,97ccbaf681fd10f6
+1977-08-16,clubs,france,Olympique Marseille,Stade Laval,H,45f969945a0ae252
+1977-08-16,clubs,france,Nimes Olympique,Nantes,A,c100465ffa449fef
+1977-08-16,clubs,france,Nice,FC Metz,H,37fff448d1b95903
+1977-08-16,clubs,france,Monaco,Girondins Bordeaux,A,24bcdf7b1e67a5a9
+1977-08-16,clubs,france,Girondins Bordeaux,Monaco,H,a890d5fcea13fd8f
+1977-08-16,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+1977-08-16,clubs,france,FC Metz,Nice,A,31dceea6663d8e3c
+1977-08-16,clubs,france,As Nancy,SC Bastia,H,1637d0f871dc31d6
+1977-08-13,clubs,germany,TSV 1860 Muenchen,Hamburger SV,A,2e26dc66c06de224
+1977-08-13,clubs,germany,St. Pauli,Bayern München,A,82fc6a02a95ce1ab
+1977-08-13,clubs,germany,Hertha BSC Berlin,Borussia M'gladbach,A,ab41d274d5082610
+1977-08-13,clubs,germany,Hamburger SV,TSV 1860 Muenchen,H,0dad850772c36082
+1977-08-13,clubs,germany,Bochum,1 FC Koeln,A,f586ffaae049a797
+1977-08-13,clubs,germany,Bayern München,St. Pauli,H,6d3ab0369ba1e3aa
+1977-08-13,clubs,germany,1 FC Saarbruecken,1 FC Kaiserslautern,H,a2a001a5420198b7
+1977-08-12,clubs,germany,Werder Bremen,Fortuna Duesseldorf,H,82a910ea542872b8
+1977-08-12,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+1977-08-09,clubs,france,Valenciennes FC,Stade Laval,A,0a7b1c31db8ffe0d
+1977-08-09,clubs,france,Strasbourg,Lens,A,989ee598a807eef9
+1977-08-09,clubs,france,Stade Laval,Valenciennes FC,H,3832fabdfb670993
+1977-08-09,clubs,france,SC Bastia,Girondins Bordeaux,H,884c6001a226ce83
+1977-08-09,clubs,france,Reims,PSG,A,70ddbee03a5053d0
+1977-08-09,clubs,france,PSG,Reims,H,97ccbaf681fd10f6
+1977-08-09,clubs,france,Olympique Marseille,Saint-Étienne,A,45f969945a0ae252
+1977-08-09,clubs,france,Nimes Olympique,FC Rouen,H,c100465ffa449fef
+1977-08-09,clubs,france,Nice,FC Sochaux,A,37fff448d1b95903
+1977-08-09,clubs,france,Monaco,As Nancy,H,24bcdf7b1e67a5a9
+1977-08-09,clubs,france,Girondins Bordeaux,SC Bastia,A,a890d5fcea13fd8f
+1977-08-09,clubs,france,FC Sochaux,Nice,H,96a24f08840ded0b
+1977-08-09,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+1977-08-09,clubs,france,As Nancy,Monaco,A,1637d0f871dc31d6
+1977-08-06,clubs,germany,Werder Bremen,St. Pauli,A,82a910ea542872b8
+1977-08-06,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,H,2e26dc66c06de224
+1977-08-06,clubs,germany,St. Pauli,Werder Bremen,H,82fc6a02a95ce1ab
+1977-08-06,clubs,germany,Hertha BSC Berlin,Borussia Dortmund,H,ab41d274d5082610
+1977-08-06,clubs,germany,Hamburger SV,MSV Duisburg,A,0dad850772c36082
+1977-08-06,clubs,germany,FC Schalke 04,TSV 1860 Muenchen,A,b3cb1e35d67cd10e
+1977-08-06,clubs,germany,Bochum,Borussia M'gladbach,H,f586ffaae049a797
+1977-08-06,clubs,germany,Bayern München,Stuttgart,A,6d3ab0369ba1e3aa
+1977-08-06,clubs,germany,1 FC Saarbruecken,Eintracht Frankfurt,A,a2a001a5420198b7
+1977-08-03,clubs,france,Valenciennes FC,Estac Troyes,H,0a7b1c31db8ffe0d
+1977-08-03,clubs,france,Strasbourg,Stade Laval,H,989ee598a807eef9
+1977-08-03,clubs,france,Stade Laval,Strasbourg,A,3832fabdfb670993
+1977-08-03,clubs,france,SC Bastia,Monaco,H,884c6001a226ce83
+1977-08-03,clubs,france,Reims,Lens,H,70ddbee03a5053d0
+1977-08-03,clubs,france,PSG,As Nancy,A,97ccbaf681fd10f6
+1977-08-03,clubs,france,Olympique Marseille,FC Sochaux,H,45f969945a0ae252
+1977-08-03,clubs,france,Nimes Olympique,Olympique Lyon,A,c100465ffa449fef
+1977-08-03,clubs,france,Nice,Nantes,H,37fff448d1b95903
+1977-08-03,clubs,france,Monaco,SC Bastia,A,24bcdf7b1e67a5a9
+1977-08-03,clubs,france,Girondins Bordeaux,Saint-Étienne,H,a890d5fcea13fd8f
+1977-08-03,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+1977-08-03,clubs,france,FC Metz,FC Rouen,A,31dceea6663d8e3c
+1977-08-03,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+1977-06-08,clubs,turkey,Adana Demirspor,Galatasaray,A,dac6d1f94565f6c3
+1977-06-08,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+1977-06-08,clubs,france,Valenciennes FC,Saint-Étienne,A,0a7b1c31db8ffe0d
+1977-06-08,clubs,france,Stade Laval,SC Bastia,H,3832fabdfb670993
+1977-06-08,clubs,france,SC Bastia,Stade Laval,A,884c6001a226ce83
+1977-06-08,clubs,france,Reims,Lille,H,70ddbee03a5053d0
+1977-06-08,clubs,france,PSG,Olympique Lyon,A,97ccbaf681fd10f6
+1977-06-08,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+1977-06-08,clubs,france,Nimes Olympique,Rennes,H,c100465ffa449fef
+1977-06-08,clubs,france,Nice,FC Sochaux,H,37fff448d1b95903
+1977-06-08,clubs,france,Lille,Reims,A,974cd1198b072da2
+1977-06-08,clubs,france,Girondins Bordeaux,Estac Troyes,H,a890d5fcea13fd8f
+1977-06-08,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+1977-06-08,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1977-06-08,clubs,france,As Nancy,Angers SCO,H,1637d0f871dc31d6
+1977-06-04,clubs,france,Valenciennes FC,Nantes,H,0a7b1c31db8ffe0d
+1977-06-04,clubs,france,Stade Laval,FC Metz,A,3832fabdfb670993
+1977-06-04,clubs,france,SC Bastia,Nice,H,884c6001a226ce83
+1977-06-04,clubs,france,Reims,FC Sochaux,A,70ddbee03a5053d0
+1977-06-04,clubs,france,PSG,Rennes,A,97ccbaf681fd10f6
+1977-06-04,clubs,france,Olympique Marseille,Girondins Bordeaux,H,45f969945a0ae252
+1977-06-04,clubs,france,Nimes Olympique,Lille,A,c100465ffa449fef
+1977-06-04,clubs,france,Nice,SC Bastia,A,37fff448d1b95903
+1977-06-04,clubs,france,Lille,Nimes Olympique,H,974cd1198b072da2
+1977-06-04,clubs,france,Girondins Bordeaux,Olympique Marseille,A,a890d5fcea13fd8f
+1977-06-04,clubs,france,FC Sochaux,Reims,H,96a24f08840ded0b
+1977-06-04,clubs,france,FC Metz,Stade Laval,H,31dceea6663d8e3c
+1977-06-04,clubs,france,As Nancy,Saint-Étienne,A,1637d0f871dc31d6
+1977-06-03,clubs,turkey,Zonguldak Koemuerspor,Trabzonspor,A,0c021427038166c2
+1977-06-03,clubs,turkey,Samsunspor,Boluspor,A,ae9156800b369f56
+1977-06-03,clubs,turkey,Orduspor,Göztepe,H,1bfd12cf76161720
+1977-06-03,clubs,turkey,Mersin Idmanyurdu,Beşiktaş,H,4a153fe68369ba52
+1977-06-03,clubs,turkey,Göztepe,Orduspor,A,eb1ebbbc20b41e20
+1977-06-03,clubs,turkey,Giresunspor,Eskisehirspor,A,9964a29b8ace804d
+1977-06-03,clubs,turkey,Eskisehirspor,Giresunspor,H,5be531bc6f520119
+1977-06-03,clubs,turkey,Bursaspor,Adanaspor,A,7b7562c06b8a1f4a
+1977-06-03,clubs,turkey,Boluspor,Samsunspor,H,5cf8f091085d9e15
+1977-06-03,clubs,turkey,Beşiktaş,Mersin Idmanyurdu,A,300d2235840cd74a
+1977-06-03,clubs,turkey,Altay Izmir,Fenerbahçe,H,3512008f1ede8764
+1977-06-03,clubs,turkey,Adanaspor,Bursaspor,H,68aa0c41e6ebb1bf
+1977-06-01,clubs,france,Valenciennes FC,Stade Laval,A,0a7b1c31db8ffe0d
+1977-06-01,clubs,france,Stade Laval,Valenciennes FC,H,3832fabdfb670993
+1977-06-01,clubs,france,SC Bastia,Girondins Bordeaux,A,884c6001a226ce83
+1977-06-01,clubs,france,Reims,Estac Troyes,H,70ddbee03a5053d0
+1977-06-01,clubs,france,PSG,Angers SCO,H,97ccbaf681fd10f6
+1977-06-01,clubs,france,Olympique Marseille,Nice,A,45f969945a0ae252
+1977-06-01,clubs,france,Nimes Olympique,FC Sochaux,H,c100465ffa449fef
+1977-06-01,clubs,france,Nice,Olympique Marseille,H,37fff448d1b95903
+1977-06-01,clubs,france,Lille,As Nancy,A,974cd1198b072da2
+1977-06-01,clubs,france,Girondins Bordeaux,SC Bastia,H,a890d5fcea13fd8f
+1977-06-01,clubs,france,FC Sochaux,Nimes Olympique,A,96a24f08840ded0b
+1977-06-01,clubs,france,FC Metz,Lens,A,31dceea6663d8e3c
+1977-06-01,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+1977-05-29,clubs,turkey,Zonguldak Koemuerspor,Orduspor,H,0c021427038166c2
+1977-05-29,clubs,turkey,Samsunspor,Adana Demirspor,A,ae9156800b369f56
+1977-05-29,clubs,turkey,Orduspor,Zonguldak Koemuerspor,A,1bfd12cf76161720
+1977-05-29,clubs,turkey,Mersin Idmanyurdu,Adanaspor,H,4a153fe68369ba52
+1977-05-29,clubs,turkey,Göztepe,Boluspor,H,eb1ebbbc20b41e20
+1977-05-29,clubs,turkey,Giresunspor,Altay Izmir,H,9964a29b8ace804d
+1977-05-29,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+1977-05-29,clubs,turkey,Boluspor,Göztepe,A,5cf8f091085d9e15
+1977-05-29,clubs,turkey,Altay Izmir,Giresunspor,A,3512008f1ede8764
+1977-05-29,clubs,turkey,Adanaspor,Mersin Idmanyurdu,A,68aa0c41e6ebb1bf
+1977-05-29,clubs,turkey,Adana Demirspor,Samsunspor,H,dac6d1f94565f6c3
+1977-05-28,clubs,turkey,Eskisehirspor,Beşiktaş,A,5be531bc6f520119
+1977-05-28,clubs,turkey,Beşiktaş,Eskisehirspor,H,300d2235840cd74a
+1977-05-28,clubs,france,SC Bastia,Nimes Olympique,H,884c6001a226ce83
+1977-05-28,clubs,france,Nimes Olympique,SC Bastia,A,c100465ffa449fef
+1977-05-27,clubs,france,Valenciennes FC,PSG,H,0a7b1c31db8ffe0d
+1977-05-27,clubs,france,Stade Laval,Saint-Étienne,A,3832fabdfb670993
+1977-05-27,clubs,france,Reims,Olympique Marseille,A,70ddbee03a5053d0
+1977-05-27,clubs,france,PSG,Valenciennes FC,A,97ccbaf681fd10f6
+1977-05-27,clubs,france,Olympique Marseille,Reims,H,45f969945a0ae252
+1977-05-27,clubs,france,Nice,Estac Troyes,A,37fff448d1b95903
+1977-05-27,clubs,france,Lille,Olympique Lyon,H,974cd1198b072da2
+1977-05-27,clubs,france,Girondins Bordeaux,FC Metz,A,a890d5fcea13fd8f
+1977-05-27,clubs,france,FC Sochaux,As Nancy,H,96a24f08840ded0b
+1977-05-27,clubs,france,FC Metz,Girondins Bordeaux,H,31dceea6663d8e3c
+1977-05-27,clubs,france,As Nancy,FC Sochaux,A,1637d0f871dc31d6
+1977-05-24,clubs,france,Nimes Olympique,FC Metz,H,c100465ffa449fef
+1977-05-24,clubs,france,FC Metz,Nimes Olympique,A,31dceea6663d8e3c
+1977-05-23,clubs,england,West Bromwich Albion,Aston Villa,A,bb5f2dde4d524fbe
+1977-05-23,clubs,england,Queens Park Rangers,Birmingham City,H,46b23e07d173bd4c
+1977-05-23,clubs,england,Birmingham City,Queens Park Rangers,A,8844a67a774f7f08
+1977-05-22,clubs,turkey,Zonguldak Koemuerspor,Boluspor,A,0c021427038166c2
+1977-05-22,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+1977-05-22,clubs,turkey,Orduspor,Fenerbahçe,H,1bfd12cf76161720
+1977-05-22,clubs,turkey,Mersin Idmanyurdu,Galatasaray,A,4a153fe68369ba52
+1977-05-22,clubs,turkey,Göztepe,Adana Demirspor,H,eb1ebbbc20b41e20
+1977-05-22,clubs,turkey,Giresunspor,Trabzonspor,A,9964a29b8ace804d
+1977-05-22,clubs,turkey,Eskisehirspor,Altay Izmir,H,5be531bc6f520119
+1977-05-22,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+1977-05-22,clubs,turkey,Boluspor,Zonguldak Koemuerspor,H,5cf8f091085d9e15
+1977-05-22,clubs,turkey,Beşiktaş,Adanaspor,A,300d2235840cd74a
+1977-05-22,clubs,turkey,Altay Izmir,Eskisehirspor,A,3512008f1ede8764
+1977-05-22,clubs,turkey,Adanaspor,Beşiktaş,H,68aa0c41e6ebb1bf
+1977-05-22,clubs,turkey,Adana Demirspor,Göztepe,A,dac6d1f94565f6c3
+1977-05-22,clubs,spain,Ud Salamanca,Racing Santander,H,7bc0317432bf1811
+1977-05-22,clubs,spain,Real Zaragoza,Celta de Vigo,H,3aaf22a01a31d948
+1977-05-22,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+1977-05-22,clubs,spain,Racing Santander,Ud Salamanca,A,9f3dd6df9820a704
+1977-05-22,clubs,spain,Malaga CF,Real Madrid,H,910a80f25c09dd58
+1977-05-22,clubs,spain,Las Palmas,Athletic Club,A,4ae54df4a9d797a0
+1977-05-22,clubs,spain,Hercules CF,Elche CF,H,e0a9b7cf30cddd3e
+1977-05-22,clubs,spain,Elche CF,Hercules CF,A,79b741f6af457665
+1977-05-22,clubs,spain,Celta de Vigo,Real Zaragoza,A,12b31b4dfb4f7b0d
+1977-05-22,clubs,spain,Burgos CF,Real Sociedad,H,98f62f15cedf4343
+1977-05-22,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+1977-05-22,clubs,spain,Athletic Club,Las Palmas,H,3bb43948b1939e13
+1977-05-22,clubs,italy,US Foggia,Hellas Verona,A,06fa9faf4bdf34d5
+1977-05-22,clubs,italy,US Catanzaro,Lazio,H,9d3566fff64a8d68
+1977-05-22,clubs,italy,Roma,Bologna,H,edc01a8c54fac3a1
+1977-05-22,clubs,italy,Napoli,Acf Fiorentina,H,616c5c6f73b211dd
+1977-05-22,clubs,italy,Lazio,US Catanzaro,A,a3a101a6432a7b04
+1977-05-22,clubs,italy,Inter,Ac Perugia Calcio,H,acd92853e730ad67
+1977-05-22,clubs,italy,Hellas Verona,US Foggia,H,e6029dd87d0c4790
+1977-05-22,clubs,italy,Bologna,Roma,A,6f8799f9a814f326
+1977-05-22,clubs,italy,Acf Fiorentina,Napoli,A,3fd67f300580973e
+1977-05-22,clubs,italy,Ac Cesena,Milan,H,b3226beb90ae2c02
+1977-05-21,clubs,spain,Sevilla,Espanyol,H,ef97e4a2ea8c284e
+1977-05-21,clubs,spain,Espanyol,Sevilla,A,a5f4b83ebe727ff6
+1977-05-21,clubs,germany,Werder Bremen,1 FC Koeln,A,82a910ea542872b8
+1977-05-21,clubs,germany,Tebe Berlin,1 FC Kaiserslautern,H,321b1433657e1290
+1977-05-21,clubs,germany,Rot Weiss Essen,Eintracht Braunschweig,A,62218639e773bd10
+1977-05-21,clubs,germany,Karlsruher SC,MSV Duisburg,H,29cc8ab90bcf2309
+1977-05-21,clubs,germany,Hertha BSC Berlin,1 FC Saarbruecken,A,ab41d274d5082610
+1977-05-21,clubs,germany,Hamburger SV,Bochum,H,0dad850772c36082
+1977-05-21,clubs,germany,FC Schalke 04,Borussia Dortmund,H,b3cb1e35d67cd10e
+1977-05-21,clubs,germany,Bochum,Hamburger SV,A,f586ffaae049a797
+1977-05-21,clubs,germany,Bayern München,Borussia M'gladbach,H,6d3ab0369ba1e3aa
+1977-05-21,clubs,germany,1 FC Saarbruecken,Hertha BSC Berlin,H,a2a001a5420198b7
+1977-05-21,clubs,france,Valenciennes FC,Girondins Bordeaux,A,0a7b1c31db8ffe0d
+1977-05-21,clubs,france,Stade Laval,Nantes,H,3832fabdfb670993
+1977-05-21,clubs,france,SC Bastia,Reims,A,884c6001a226ce83
+1977-05-21,clubs,france,Reims,SC Bastia,H,70ddbee03a5053d0
+1977-05-21,clubs,france,PSG,Lille,H,97ccbaf681fd10f6
+1977-05-21,clubs,france,Olympique Marseille,Angers SCO,A,45f969945a0ae252
+1977-05-21,clubs,france,Nimes Olympique,Estac Troyes,H,c100465ffa449fef
+1977-05-21,clubs,france,Nice,FC Metz,H,37fff448d1b95903
+1977-05-21,clubs,france,Lille,PSG,A,974cd1198b072da2
+1977-05-21,clubs,france,Girondins Bordeaux,Valenciennes FC,H,a890d5fcea13fd8f
+1977-05-21,clubs,france,FC Sochaux,Olympique Lyon,A,96a24f08840ded0b
+1977-05-21,clubs,france,FC Metz,Nice,A,31dceea6663d8e3c
+1977-05-21,clubs,france,As Nancy,Rennes,H,1637d0f871dc31d6
+1977-05-20,clubs,england,Queens Park Rangers,Aston Villa,A,46b23e07d173bd4c
+1977-05-19,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+1977-05-19,clubs,england,Bristol City,Coventry City,A,6c9f04df6bc41fdf
+1977-05-18,clubs,UEFA EL,Athletic Club,Juventus FC,H,3bb43948b1939e13
+1977-05-16,clubs,england,West Ham United,Manchester United,H,c77255001a044529
+1977-05-16,clubs,england,West Bromwich Albion,Everton,A,bb5f2dde4d524fbe
+1977-05-16,clubs,england,Stoke City,Aston Villa,A,492af861904836ee
+1977-05-16,clubs,england,Queens Park Rangers,Ipswich Town,H,46b23e07d173bd4c
+1977-05-16,clubs,england,Bristol City,Liverpool,H,6c9f04df6bc41fdf
+1977-05-15,clubs,turkey,Zonguldak Koemuerspor,Adana Demirspor,H,0c021427038166c2
+1977-05-15,clubs,turkey,Samsunspor,Mersin Idmanyurdu,A,ae9156800b369f56
+1977-05-15,clubs,turkey,Orduspor,Giresunspor,A,1bfd12cf76161720
+1977-05-15,clubs,turkey,Mersin Idmanyurdu,Samsunspor,H,4a153fe68369ba52
+1977-05-15,clubs,turkey,Göztepe,Bursaspor,A,eb1ebbbc20b41e20
+1977-05-15,clubs,turkey,Giresunspor,Orduspor,H,9964a29b8ace804d
+1977-05-15,clubs,turkey,Eskisehirspor,Adanaspor,A,5be531bc6f520119
+1977-05-15,clubs,turkey,Bursaspor,Göztepe,H,7b7562c06b8a1f4a
+1977-05-15,clubs,turkey,Beşiktaş,Galatasaray,H,300d2235840cd74a
+1977-05-15,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1977-05-15,clubs,turkey,Adanaspor,Eskisehirspor,H,68aa0c41e6ebb1bf
+1977-05-15,clubs,turkey,Adana Demirspor,Zonguldak Koemuerspor,A,dac6d1f94565f6c3
+1977-05-15,clubs,spain,Ud Salamanca,Las Palmas,A,7bc0317432bf1811
+1977-05-15,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+1977-05-15,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+1977-05-15,clubs,spain,Racing Santander,Malaga CF,H,9f3dd6df9820a704
+1977-05-15,clubs,spain,Malaga CF,Racing Santander,A,910a80f25c09dd58
+1977-05-15,clubs,spain,Las Palmas,Ud Salamanca,H,4ae54df4a9d797a0
+1977-05-15,clubs,spain,Hercules CF,Espanyol,A,e0a9b7cf30cddd3e
+1977-05-15,clubs,spain,Espanyol,Hercules CF,H,a5f4b83ebe727ff6
+1977-05-15,clubs,spain,Elche CF,FC Barcelona,H,79b741f6af457665
+1977-05-15,clubs,spain,Celta de Vigo,Burgos CF,H,12b31b4dfb4f7b0d
+1977-05-15,clubs,spain,Burgos CF,Celta de Vigo,A,98f62f15cedf4343
+1977-05-15,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+1977-05-15,clubs,spain,Athletic Club,Real Betis,A,3bb43948b1939e13
+1977-05-15,clubs,italy,US Foggia,Torino,H,06fa9faf4bdf34d5
+1977-05-15,clubs,italy,US Catanzaro,Milan,A,9d3566fff64a8d68
+1977-05-15,clubs,italy,Roma,Juventus FC,A,edc01a8c54fac3a1
+1977-05-15,clubs,italy,Napoli,Ac Perugia Calcio,A,616c5c6f73b211dd
+1977-05-15,clubs,italy,Lazio,Ac Cesena,H,a3a101a6432a7b04
+1977-05-15,clubs,italy,Inter,Acf Fiorentina,A,acd92853e730ad67
+1977-05-15,clubs,italy,Hellas Verona,Genoa,A,e6029dd87d0c4790
+1977-05-15,clubs,italy,Bologna,Sampdoria,H,6f8799f9a814f326
+1977-05-15,clubs,italy,Acf Fiorentina,Inter,H,3fd67f300580973e
+1977-05-15,clubs,italy,Ac Cesena,Lazio,A,b3226beb90ae2c02
+1977-05-14,clubs,turkey,Boluspor,Fenerbahçe,A,5cf8f091085d9e15
+1977-05-14,clubs,germany,Werder Bremen,Tebe Berlin,H,82a910ea542872b8
+1977-05-14,clubs,germany,Tebe Berlin,Werder Bremen,A,321b1433657e1290
+1977-05-14,clubs,germany,Rot Weiss Essen,Fortuna Duesseldorf,H,62218639e773bd10
+1977-05-14,clubs,germany,Karlsruher SC,Borussia M'gladbach,A,29cc8ab90bcf2309
+1977-05-14,clubs,germany,Hertha BSC Berlin,Hamburger SV,H,ab41d274d5082610
+1977-05-14,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+1977-05-14,clubs,germany,FC Schalke 04,Bochum,A,b3cb1e35d67cd10e
+1977-05-14,clubs,germany,Bochum,FC Schalke 04,H,f586ffaae049a797
+1977-05-14,clubs,germany,Bayern München,Eintracht Frankfurt,A,6d3ab0369ba1e3aa
+1977-05-14,clubs,germany,1 FC Saarbruecken,MSV Duisburg,A,a2a001a5420198b7
+1977-05-14,clubs,england,West Ham United,Liverpool,A,c77255001a044529
+1977-05-14,clubs,england,West Bromwich Albion,Stoke City,H,bb5f2dde4d524fbe
+1977-05-14,clubs,england,Sunderland AFC,Norwich City,A,1c0494cfc987fbe2
+1977-05-14,clubs,england,Stoke City,West Bromwich Albion,A,492af861904836ee
+1977-05-14,clubs,england,Queens Park Rangers,Leeds United,A,46b23e07d173bd4c
+1977-05-14,clubs,england,Norwich City,Sunderland AFC,H,a1caf3f1280705de
+1977-05-14,clubs,england,Middlesbrough FC,Bristol City,H,85d3df3134506c2c
+1977-05-14,clubs,england,Derby County,Ipswich Town,H,7d9bae45012f92c8
+1977-05-14,clubs,england,Bristol City,Middlesbrough FC,A,6c9f04df6bc41fdf
+1977-05-14,clubs,england,Birmingham City,Everton,H,8844a67a774f7f08
+1977-05-11,clubs,england,Stoke City,Manchester United,H,492af861904836ee
+1977-05-11,clubs,england,Queens Park Rangers,Derby County,A,46b23e07d173bd4c
+1977-05-11,clubs,england,Derby County,Queens Park Rangers,H,7d9bae45012f92c8
+1977-05-10,clubs,england,Bristol City,Leeds United,H,6c9f04df6bc41fdf
+1977-05-10,clubs,england,Birmingham City,Aston Villa,H,8844a67a774f7f08
+1977-05-08,clubs,turkey,Zonguldak Koemuerspor,Bursaspor,A,0c021427038166c2
+1977-05-08,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+1977-05-08,clubs,turkey,Orduspor,Altay Izmir,A,1bfd12cf76161720
+1977-05-08,clubs,turkey,Mersin Idmanyurdu,Göztepe,H,4a153fe68369ba52
+1977-05-08,clubs,turkey,Göztepe,Mersin Idmanyurdu,A,eb1ebbbc20b41e20
+1977-05-08,clubs,turkey,Giresunspor,Boluspor,A,9964a29b8ace804d
+1977-05-08,clubs,turkey,Eskisehirspor,Trabzonspor,A,5be531bc6f520119
+1977-05-08,clubs,turkey,Bursaspor,Zonguldak Koemuerspor,H,7b7562c06b8a1f4a
+1977-05-08,clubs,turkey,Boluspor,Giresunspor,H,5cf8f091085d9e15
+1977-05-08,clubs,turkey,Beşiktaş,Samsunspor,A,300d2235840cd74a
+1977-05-08,clubs,turkey,Altay Izmir,Orduspor,H,3512008f1ede8764
+1977-05-08,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+1977-05-08,clubs,turkey,Adana Demirspor,Fenerbahçe,H,dac6d1f94565f6c3
+1977-05-08,clubs,spain,Ud Salamanca,Real Betis,H,7bc0317432bf1811
+1977-05-08,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+1977-05-08,clubs,spain,Real Betis,Ud Salamanca,A,e806e84eefcce3ca
+1977-05-08,clubs,spain,Racing Santander,Real Madrid,A,9f3dd6df9820a704
+1977-05-08,clubs,spain,Hercules CF,Real Sociedad,H,e0a9b7cf30cddd3e
+1977-05-08,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1977-05-08,clubs,spain,Elche CF,Athletic Club,A,79b741f6af457665
+1977-05-08,clubs,spain,Burgos CF,Valencia,H,98f62f15cedf4343
+1977-05-08,clubs,spain,Atlético Madrid,Real Zaragoza,A,1ef82b6cf3def52f
+1977-05-08,clubs,spain,Athletic Club,Elche CF,H,3bb43948b1939e13
+1977-05-08,clubs,italy,US Foggia,Ac Cesena,A,06fa9faf4bdf34d5
+1977-05-08,clubs,italy,US Catanzaro,Genoa,H,9d3566fff64a8d68
+1977-05-08,clubs,italy,Roma,Acf Fiorentina,H,edc01a8c54fac3a1
+1977-05-08,clubs,italy,Napoli,Bologna,H,616c5c6f73b211dd
+1977-05-08,clubs,italy,Lazio,Hellas Verona,A,a3a101a6432a7b04
+1977-05-08,clubs,italy,Inter,Juventus FC,H,acd92853e730ad67
+1977-05-08,clubs,italy,Hellas Verona,Lazio,H,e6029dd87d0c4790
+1977-05-08,clubs,italy,Bologna,Napoli,A,6f8799f9a814f326
+1977-05-08,clubs,italy,Acf Fiorentina,Roma,A,3fd67f300580973e
+1977-05-08,clubs,italy,Ac Cesena,US Foggia,H,b3226beb90ae2c02
+1977-05-07,clubs,spain,Sevilla,Celta de Vigo,H,ef97e4a2ea8c284e
+1977-05-07,clubs,spain,Malaga CF,Las Palmas,H,910a80f25c09dd58
+1977-05-07,clubs,spain,Las Palmas,Malaga CF,A,4ae54df4a9d797a0
+1977-05-07,clubs,spain,Celta de Vigo,Sevilla,A,12b31b4dfb4f7b0d
+1977-05-07,clubs,germany,Werder Bremen,Eintracht Braunschweig,A,82a910ea542872b8
+1977-05-07,clubs,germany,Tebe Berlin,Borussia Dortmund,H,321b1433657e1290
+1977-05-07,clubs,germany,Rot Weiss Essen,Eintracht Frankfurt,H,62218639e773bd10
+1977-05-07,clubs,germany,Karlsruher SC,Bayern München,A,29cc8ab90bcf2309
+1977-05-07,clubs,germany,Hertha BSC Berlin,FC Schalke 04,A,ab41d274d5082610
+1977-05-07,clubs,germany,FC Schalke 04,Hertha BSC Berlin,H,b3cb1e35d67cd10e
+1977-05-07,clubs,germany,Bayern München,Karlsruher SC,H,6d3ab0369ba1e3aa
+1977-05-07,clubs,germany,1 FC Saarbruecken,Borussia M'gladbach,H,a2a001a5420198b7
+1977-05-07,clubs,france,Valenciennes FC,Lens,H,0a7b1c31db8ffe0d
+1977-05-07,clubs,france,Stade Laval,Reims,H,3832fabdfb670993
+1977-05-07,clubs,france,SC Bastia,Olympique Lyon,H,884c6001a226ce83
+1977-05-07,clubs,france,Reims,Stade Laval,A,70ddbee03a5053d0
+1977-05-07,clubs,france,PSG,FC Metz,A,97ccbaf681fd10f6
+1977-05-07,clubs,france,Olympique Marseille,Nimes Olympique,H,45f969945a0ae252
+1977-05-07,clubs,france,Nimes Olympique,Olympique Marseille,A,c100465ffa449fef
+1977-05-07,clubs,france,Nice,Nantes,A,37fff448d1b95903
+1977-05-07,clubs,france,Lille,Rennes,H,974cd1198b072da2
+1977-05-07,clubs,france,Girondins Bordeaux,Saint-Étienne,A,a890d5fcea13fd8f
+1977-05-07,clubs,france,FC Sochaux,Angers SCO,H,96a24f08840ded0b
+1977-05-07,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+1977-05-07,clubs,france,As Nancy,Estac Troyes,A,1637d0f871dc31d6
+1977-05-07,clubs,england,West Ham United,Derby County,H,c77255001a044529
+1977-05-07,clubs,england,West Bromwich Albion,Leicester City,A,bb5f2dde4d524fbe
+1977-05-07,clubs,england,Sunderland AFC,Birmingham City,H,1c0494cfc987fbe2
+1977-05-07,clubs,england,Stoke City,Norwich City,H,492af861904836ee
+1977-05-07,clubs,england,Queens Park Rangers,Liverpool,H,46b23e07d173bd4c
+1977-05-07,clubs,england,Norwich City,Stoke City,A,a1caf3f1280705de
+1977-05-07,clubs,england,Middlesbrough FC,Arsenal FC,A,85d3df3134506c2c
+1977-05-07,clubs,england,Derby County,West Ham United,A,7d9bae45012f92c8
+1977-05-07,clubs,england,Bristol City,Manchester United,H,6c9f04df6bc41fdf
+1977-05-07,clubs,england,Birmingham City,Sunderland AFC,A,8844a67a774f7f08
+1977-05-06,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+1977-05-06,clubs,germany,Bochum,1 FC Koeln,A,f586ffaae049a797
+1977-05-04,clubs,england,West Ham United,Coventry City,H,c77255001a044529
+1977-05-04,clubs,UEFA EL,Athletic Club,Juventus FC,A,3bb43948b1939e13
+1977-05-03,clubs,france,Valenciennes FC,Reims,A,0a7b1c31db8ffe0d
+1977-05-03,clubs,france,Stade Laval,Lens,A,3832fabdfb670993
+1977-05-03,clubs,france,SC Bastia,Rennes,A,884c6001a226ce83
+1977-05-03,clubs,france,Reims,Valenciennes FC,H,70ddbee03a5053d0
+1977-05-03,clubs,france,PSG,FC Sochaux,H,97ccbaf681fd10f6
+1977-05-03,clubs,france,Olympique Marseille,As Nancy,A,45f969945a0ae252
+1977-05-03,clubs,france,Nice,Saint-Étienne,H,37fff448d1b95903
+1977-05-03,clubs,france,Lille,Angers SCO,A,974cd1198b072da2
+1977-05-03,clubs,france,Girondins Bordeaux,Nantes,H,a890d5fcea13fd8f
+1977-05-03,clubs,france,FC Sochaux,PSG,A,96a24f08840ded0b
+1977-05-03,clubs,france,As Nancy,Olympique Marseille,H,1637d0f871dc31d6
+1977-05-03,clubs,england,Derby County,Arsenal FC,A,7d9bae45012f92c8
+1977-05-02,clubs,italy,US Foggia,US Catanzaro,H,06fa9faf4bdf34d5
+1977-05-02,clubs,italy,US Catanzaro,US Foggia,A,9d3566fff64a8d68
+1977-05-02,clubs,italy,Roma,Sampdoria,A,edc01a8c54fac3a1
+1977-05-02,clubs,italy,Napoli,Juventus FC,A,616c5c6f73b211dd
+1977-05-02,clubs,italy,Lazio,Torino,H,a3a101a6432a7b04
+1977-05-02,clubs,italy,Inter,Bologna,H,acd92853e730ad67
+1977-05-02,clubs,italy,Hellas Verona,Milan,H,e6029dd87d0c4790
+1977-05-02,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+1977-05-02,clubs,italy,Acf Fiorentina,Ac Perugia Calcio,H,3fd67f300580973e
+1977-05-02,clubs,italy,Ac Cesena,Genoa,H,b3226beb90ae2c02
+1977-05-01,clubs,turkey,Zonguldak Koemuerspor,Mersin Idmanyurdu,H,0c021427038166c2
+1977-05-01,clubs,turkey,Samsunspor,Adanaspor,A,ae9156800b369f56
+1977-05-01,clubs,turkey,Orduspor,Trabzonspor,H,1bfd12cf76161720
+1977-05-01,clubs,turkey,Mersin Idmanyurdu,Zonguldak Koemuerspor,A,4a153fe68369ba52
+1977-05-01,clubs,turkey,Göztepe,Beşiktaş,H,eb1ebbbc20b41e20
+1977-05-01,clubs,turkey,Giresunspor,Adana Demirspor,H,9964a29b8ace804d
+1977-05-01,clubs,turkey,Eskisehirspor,Galatasaray,H,5be531bc6f520119
+1977-05-01,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1977-05-01,clubs,turkey,Boluspor,Altay Izmir,H,5cf8f091085d9e15
+1977-05-01,clubs,turkey,Beşiktaş,Göztepe,A,300d2235840cd74a
+1977-05-01,clubs,turkey,Altay Izmir,Boluspor,A,3512008f1ede8764
+1977-05-01,clubs,turkey,Adanaspor,Samsunspor,H,68aa0c41e6ebb1bf
+1977-05-01,clubs,turkey,Adana Demirspor,Giresunspor,A,dac6d1f94565f6c3
+1977-05-01,clubs,spain,Ud Salamanca,Elche CF,A,7bc0317432bf1811
+1977-05-01,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+1977-05-01,clubs,spain,Real Zaragoza,Burgos CF,H,3aaf22a01a31d948
+1977-05-01,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+1977-05-01,clubs,spain,Las Palmas,Real Madrid,H,4ae54df4a9d797a0
+1977-05-01,clubs,spain,Hercules CF,Celta de Vigo,A,e0a9b7cf30cddd3e
+1977-05-01,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+1977-05-01,clubs,spain,Elche CF,Ud Salamanca,H,79b741f6af457665
+1977-05-01,clubs,spain,Celta de Vigo,Hercules CF,H,12b31b4dfb4f7b0d
+1977-05-01,clubs,spain,Burgos CF,Real Zaragoza,A,98f62f15cedf4343
+1977-05-01,clubs,spain,Atlético Madrid,Racing Santander,H,1ef82b6cf3def52f
+1977-05-01,clubs,spain,Athletic Club,Espanyol,A,3bb43948b1939e13
+1977-04-30,clubs,spain,Real Betis,Malaga CF,H,e806e84eefcce3ca
+1977-04-30,clubs,spain,Malaga CF,Real Betis,A,910a80f25c09dd58
+1977-04-30,clubs,england,West Bromwich Albion,Sunderland AFC,H,bb5f2dde4d524fbe
+1977-04-30,clubs,england,Sunderland AFC,West Bromwich Albion,A,1c0494cfc987fbe2
+1977-04-30,clubs,england,Stoke City,Coventry City,A,492af861904836ee
+1977-04-30,clubs,england,Queens Park Rangers,Manchester United,A,46b23e07d173bd4c
+1977-04-30,clubs,england,Norwich City,Everton,H,a1caf3f1280705de
+1977-04-30,clubs,england,Derby County,Manchester City,H,7d9bae45012f92c8
+1977-04-30,clubs,england,Bristol City,Leeds United,A,6c9f04df6bc41fdf
+1977-04-30,clubs,england,Birmingham City,Leicester City,H,8844a67a774f7f08
+1977-04-29,clubs,england,West Ham United,Middlesbrough FC,A,c77255001a044529
+1977-04-29,clubs,england,Middlesbrough FC,West Ham United,H,85d3df3134506c2c
+1977-04-28,clubs,france,Valenciennes FC,Nice,H,0a7b1c31db8ffe0d
+1977-04-28,clubs,france,Stade Laval,Girondins Bordeaux,H,3832fabdfb670993
+1977-04-28,clubs,france,SC Bastia,Lille,H,884c6001a226ce83
+1977-04-28,clubs,france,Reims,Saint-Étienne,A,70ddbee03a5053d0
+1977-04-28,clubs,france,PSG,Estac Troyes,A,97ccbaf681fd10f6
+1977-04-28,clubs,france,Olympique Marseille,Olympique Lyon,H,45f969945a0ae252
+1977-04-28,clubs,france,Nimes Olympique,Nantes,A,c100465ffa449fef
+1977-04-28,clubs,france,Nice,Valenciennes FC,A,37fff448d1b95903
+1977-04-28,clubs,france,Lille,SC Bastia,A,974cd1198b072da2
+1977-04-28,clubs,france,Girondins Bordeaux,Stade Laval,A,a890d5fcea13fd8f
+1977-04-28,clubs,france,FC Sochaux,Rennes,H,96a24f08840ded0b
+1977-04-28,clubs,france,FC Metz,Angers SCO,H,31dceea6663d8e3c
+1977-04-28,clubs,france,As Nancy,Lens,A,1637d0f871dc31d6
+1977-04-26,clubs,england,West Ham United,Leeds United,A,c77255001a044529
+1977-04-26,clubs,england,Queens Park Rangers,Bristol City,H,46b23e07d173bd4c
+1977-04-26,clubs,england,Middlesbrough FC,Manchester United,H,85d3df3134506c2c
+1977-04-26,clubs,england,Bristol City,Queens Park Rangers,A,6c9f04df6bc41fdf
+1977-04-25,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1977-04-24,clubs,turkey,Zonguldak Koemuerspor,Beşiktaş,A,0c021427038166c2
+1977-04-24,clubs,turkey,Samsunspor,Galatasaray,H,ae9156800b369f56
+1977-04-24,clubs,turkey,Orduspor,Eskisehirspor,H,1bfd12cf76161720
+1977-04-24,clubs,turkey,Mersin Idmanyurdu,Fenerbahçe,H,4a153fe68369ba52
+1977-04-24,clubs,turkey,Göztepe,Adanaspor,H,eb1ebbbc20b41e20
+1977-04-24,clubs,turkey,Giresunspor,Bursaspor,A,9964a29b8ace804d
+1977-04-24,clubs,turkey,Eskisehirspor,Orduspor,A,5be531bc6f520119
+1977-04-24,clubs,turkey,Bursaspor,Giresunspor,H,7b7562c06b8a1f4a
+1977-04-24,clubs,turkey,Boluspor,Trabzonspor,A,5cf8f091085d9e15
+1977-04-24,clubs,turkey,Beşiktaş,Zonguldak Koemuerspor,H,300d2235840cd74a
+1977-04-24,clubs,turkey,Altay Izmir,Adana Demirspor,A,3512008f1ede8764
+1977-04-24,clubs,turkey,Adanaspor,Göztepe,A,68aa0c41e6ebb1bf
+1977-04-24,clubs,turkey,Adana Demirspor,Altay Izmir,H,dac6d1f94565f6c3
+1977-04-24,clubs,spain,Ud Salamanca,Espanyol,H,7bc0317432bf1811
+1977-04-24,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+1977-04-24,clubs,spain,Real Zaragoza,Sevilla,A,3aaf22a01a31d948
+1977-04-24,clubs,spain,Real Betis,Real Madrid,A,e806e84eefcce3ca
+1977-04-24,clubs,spain,Racing Santander,Las Palmas,H,9f3dd6df9820a704
+1977-04-24,clubs,spain,Malaga CF,Elche CF,H,910a80f25c09dd58
+1977-04-24,clubs,spain,Las Palmas,Racing Santander,A,4ae54df4a9d797a0
+1977-04-24,clubs,spain,Hercules CF,Valencia,H,e0a9b7cf30cddd3e
+1977-04-24,clubs,spain,Espanyol,Ud Salamanca,A,a5f4b83ebe727ff6
+1977-04-24,clubs,spain,Elche CF,Malaga CF,A,79b741f6af457665
+1977-04-24,clubs,spain,Celta de Vigo,FC Barcelona,A,12b31b4dfb4f7b0d
+1977-04-24,clubs,spain,Burgos CF,Atlético Madrid,H,98f62f15cedf4343
+1977-04-24,clubs,spain,Atlético Madrid,Burgos CF,A,1ef82b6cf3def52f
+1977-04-24,clubs,spain,Athletic Club,Real Sociedad,H,3bb43948b1939e13
+1977-04-24,clubs,italy,US Foggia,Genoa,A,06fa9faf4bdf34d5
+1977-04-24,clubs,italy,US Catanzaro,Ac Cesena,H,9d3566fff64a8d68
+1977-04-24,clubs,italy,Roma,Inter,H,edc01a8c54fac3a1
+1977-04-24,clubs,italy,Napoli,Sampdoria,H,616c5c6f73b211dd
+1977-04-24,clubs,italy,Lazio,Milan,A,a3a101a6432a7b04
+1977-04-24,clubs,italy,Inter,Roma,A,acd92853e730ad67
+1977-04-24,clubs,italy,Hellas Verona,Torino,A,e6029dd87d0c4790
+1977-04-24,clubs,italy,Bologna,Acf Fiorentina,H,6f8799f9a814f326
+1977-04-24,clubs,italy,Acf Fiorentina,Bologna,A,3fd67f300580973e
+1977-04-24,clubs,italy,Ac Cesena,US Catanzaro,A,b3226beb90ae2c02
+1977-04-23,clubs,germany,Rot Weiss Essen,Bayern München,A,62218639e773bd10
+1977-04-23,clubs,germany,Karlsruher SC,1 FC Saarbruecken,H,29cc8ab90bcf2309
+1977-04-23,clubs,germany,Hertha BSC Berlin,1 FC Koeln,H,ab41d274d5082610
+1977-04-23,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+1977-04-23,clubs,germany,FC Schalke 04,MSV Duisburg,A,b3cb1e35d67cd10e
+1977-04-23,clubs,germany,Bayern München,Rot Weiss Essen,H,6d3ab0369ba1e3aa
+1977-04-23,clubs,germany,1 FC Saarbruecken,Karlsruher SC,A,a2a001a5420198b7
+1977-04-23,clubs,england,Sunderland AFC,Derby County,H,1c0494cfc987fbe2
+1977-04-23,clubs,england,Stoke City,Tottenham Hotspur,H,492af861904836ee
+1977-04-23,clubs,england,Queens Park Rangers,Newcastle United,H,46b23e07d173bd4c
+1977-04-23,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1977-04-23,clubs,england,Middlesbrough FC,Ipswich Town,A,85d3df3134506c2c
+1977-04-23,clubs,england,Derby County,Sunderland AFC,A,7d9bae45012f92c8
+1977-04-22,clubs,germany,Werder Bremen,Fortuna Duesseldorf,H,82a910ea542872b8
+1977-04-22,clubs,germany,Tebe Berlin,Bochum,A,321b1433657e1290
+1977-04-22,clubs,germany,Bochum,Tebe Berlin,H,f586ffaae049a797
+1977-04-22,clubs,france,Nice,Lens,A,37fff448d1b95903
+1977-04-20,clubs,england,West Ham United,Derby County,A,c77255001a044529
+1977-04-20,clubs,england,Stoke City,Bristol City,H,492af861904836ee
+1977-04-20,clubs,england,Derby County,West Ham United,H,7d9bae45012f92c8
+1977-04-20,clubs,england,Bristol City,Stoke City,A,6c9f04df6bc41fdf
+1977-04-20,clubs,UEFA EL,Racing White Brussels,Athletic Club,A,3d7e53e7938f8118
+1977-04-20,clubs,UEFA EL,Athletic Club,Racing White Brussels,H,3bb43948b1939e13
+1977-04-20,clubs,UEFA EL,AEK Athens,Juventus FC,H,d3b80b14d90643e3
+1977-04-20,clubs,UEFA CL,Zürich,Liverpool,A,46473448f259731e
+1977-04-20,clubs,UEFA CL,Dynamo Kyiv,Borussia M'gladbach,A,6998da47fb409b76
+1977-04-19,clubs,england,West Bromwich Albion,Coventry City,A,bb5f2dde4d524fbe
+1977-04-19,clubs,england,Queens Park Rangers,Manchester United,H,46b23e07d173bd4c
+1977-04-19,clubs,england,Norwich City,Everton,A,a1caf3f1280705de
+1977-04-19,clubs,england,Birmingham City,Manchester City,A,8844a67a774f7f08
+1977-04-17,clubs,italy,US Foggia,Milan,A,06fa9faf4bdf34d5
+1977-04-17,clubs,italy,US Catanzaro,Hellas Verona,H,9d3566fff64a8d68
+1977-04-17,clubs,italy,Roma,Ac Perugia Calcio,A,edc01a8c54fac3a1
+1977-04-17,clubs,italy,Napoli,Inter,H,616c5c6f73b211dd
+1977-04-17,clubs,italy,Lazio,Genoa,H,a3a101a6432a7b04
+1977-04-17,clubs,italy,Inter,Napoli,A,acd92853e730ad67
+1977-04-17,clubs,italy,Hellas Verona,US Catanzaro,A,e6029dd87d0c4790
+1977-04-17,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+1977-04-17,clubs,italy,Acf Fiorentina,Sampdoria,A,3fd67f300580973e
+1977-04-17,clubs,italy,Ac Cesena,Torino,H,b3226beb90ae2c02
+1977-04-16,clubs,germany,Werder Bremen,Eintracht Frankfurt,A,82a910ea542872b8
+1977-04-16,clubs,germany,Tebe Berlin,Hertha BSC Berlin,H,321b1433657e1290
+1977-04-16,clubs,germany,Karlsruher SC,Hamburger SV,A,29cc8ab90bcf2309
+1977-04-16,clubs,germany,Hertha BSC Berlin,Tebe Berlin,A,ab41d274d5082610
+1977-04-16,clubs,germany,Hamburger SV,Karlsruher SC,H,0dad850772c36082
+1977-04-16,clubs,germany,FC Schalke 04,Borussia M'gladbach,H,b3cb1e35d67cd10e
+1977-04-16,clubs,germany,Bochum,Eintracht Braunschweig,A,f586ffaae049a797
+1977-04-16,clubs,germany,Bayern München,1 FC Saarbruecken,A,6d3ab0369ba1e3aa
+1977-04-16,clubs,germany,1 FC Saarbruecken,Bayern München,H,a2a001a5420198b7
+1977-04-16,clubs,france,Valenciennes FC,As Nancy,A,0a7b1c31db8ffe0d
+1977-04-16,clubs,france,Stade Laval,Nice,A,3832fabdfb670993
+1977-04-16,clubs,france,SC Bastia,Angers SCO,A,884c6001a226ce83
+1977-04-16,clubs,france,Reims,Nantes,H,70ddbee03a5053d0
+1977-04-16,clubs,france,PSG,Olympique Marseille,H,97ccbaf681fd10f6
+1977-04-16,clubs,france,Olympique Marseille,PSG,A,45f969945a0ae252
+1977-04-16,clubs,france,Nimes Olympique,Saint-Étienne,H,c100465ffa449fef
+1977-04-16,clubs,france,Nice,Stade Laval,H,37fff448d1b95903
+1977-04-16,clubs,france,Lille,FC Sochaux,H,974cd1198b072da2
+1977-04-16,clubs,france,Girondins Bordeaux,Lens,H,a890d5fcea13fd8f
+1977-04-16,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+1977-04-16,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1977-04-16,clubs,france,As Nancy,Valenciennes FC,H,1637d0f871dc31d6
+1977-04-16,clubs,england,West Ham United,Newcastle United,A,c77255001a044529
+1977-04-16,clubs,england,West Bromwich Albion,Manchester City,H,bb5f2dde4d524fbe
+1977-04-16,clubs,england,Sunderland AFC,Tottenham Hotspur,A,1c0494cfc987fbe2
+1977-04-16,clubs,england,Stoke City,Birmingham City,A,492af861904836ee
+1977-04-16,clubs,england,Queens Park Rangers,Middlesbrough FC,A,46b23e07d173bd4c
+1977-04-16,clubs,england,Norwich City,Bristol City,H,a1caf3f1280705de
+1977-04-16,clubs,england,Middlesbrough FC,Queens Park Rangers,H,85d3df3134506c2c
+1977-04-16,clubs,england,Derby County,Everton,H,7d9bae45012f92c8
+1977-04-16,clubs,england,Bristol City,Norwich City,A,6c9f04df6bc41fdf
+1977-04-16,clubs,england,Birmingham City,Stoke City,H,8844a67a774f7f08
+1977-04-15,clubs,germany,Rot Weiss Essen,1 FC Kaiserslautern,H,62218639e773bd10
+1977-04-12,clubs,germany,Werder Bremen,Rot Weiss Essen,H,82a910ea542872b8
+1977-04-12,clubs,germany,Rot Weiss Essen,Werder Bremen,A,62218639e773bd10
+1977-04-12,clubs,germany,Hertha BSC Berlin,Eintracht Braunschweig,H,ab41d274d5082610
+1977-04-12,clubs,germany,Hamburger SV,1 FC Saarbruecken,A,0dad850772c36082
+1977-04-12,clubs,germany,Bochum,Fortuna Duesseldorf,H,f586ffaae049a797
+1977-04-12,clubs,germany,1 FC Saarbruecken,Hamburger SV,H,a2a001a5420198b7
+1977-04-12,clubs,england,Stoke City,Leeds United,H,492af861904836ee
+1977-04-12,clubs,england,Derby County,Leicester City,A,7d9bae45012f92c8
+1977-04-12,clubs,england,Bristol City,Tottenham Hotspur,H,6c9f04df6bc41fdf
+1977-04-11,clubs,england,West Ham United,Norwich City,H,c77255001a044529
+1977-04-11,clubs,england,Sunderland AFC,Manchester United,H,1c0494cfc987fbe2
+1977-04-11,clubs,england,Stoke City,Liverpool,H,492af861904836ee
+1977-04-11,clubs,england,Queens Park Rangers,Coventry City,H,46b23e07d173bd4c
+1977-04-11,clubs,england,Norwich City,West Ham United,A,a1caf3f1280705de
+1977-04-11,clubs,england,Middlesbrough FC,Manchester City,A,85d3df3134506c2c
+1977-04-11,clubs,england,Birmingham City,Ipswich Town,A,8844a67a774f7f08
+1977-04-10,clubs,spain,Ud Salamanca,Real Sociedad,A,7bc0317432bf1811
+1977-04-10,clubs,spain,Sevilla,Burgos CF,A,ef97e4a2ea8c284e
+1977-04-10,clubs,spain,Real Zaragoza,Hercules CF,H,3aaf22a01a31d948
+1977-04-10,clubs,spain,Real Betis,Racing Santander,H,e806e84eefcce3ca
+1977-04-10,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+1977-04-10,clubs,spain,Malaga CF,Espanyol,A,910a80f25c09dd58
+1977-04-10,clubs,spain,Las Palmas,Atlético Madrid,A,4ae54df4a9d797a0
+1977-04-10,clubs,spain,Hercules CF,Real Zaragoza,A,e0a9b7cf30cddd3e
+1977-04-10,clubs,spain,Espanyol,Malaga CF,H,a5f4b83ebe727ff6
+1977-04-10,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+1977-04-10,clubs,spain,Burgos CF,Sevilla,H,98f62f15cedf4343
+1977-04-10,clubs,spain,Atlético Madrid,Las Palmas,H,1ef82b6cf3def52f
+1977-04-10,clubs,spain,Athletic Club,Celta de Vigo,A,3bb43948b1939e13
+1977-04-10,clubs,italy,US Foggia,Lazio,H,06fa9faf4bdf34d5
+1977-04-10,clubs,italy,US Catanzaro,Torino,A,9d3566fff64a8d68
+1977-04-10,clubs,italy,Roma,Napoli,H,edc01a8c54fac3a1
+1977-04-10,clubs,italy,Napoli,Roma,A,616c5c6f73b211dd
+1977-04-10,clubs,italy,Lazio,US Foggia,A,a3a101a6432a7b04
+1977-04-10,clubs,italy,Inter,Sampdoria,H,acd92853e730ad67
+1977-04-10,clubs,italy,Hellas Verona,Ac Cesena,H,e6029dd87d0c4790
+1977-04-10,clubs,italy,Bologna,Ac Perugia Calcio,H,6f8799f9a814f326
+1977-04-10,clubs,italy,Acf Fiorentina,Juventus FC,H,3fd67f300580973e
+1977-04-10,clubs,italy,Ac Cesena,Hellas Verona,A,b3226beb90ae2c02
+1977-04-09,clubs,spain,Elche CF,Real Madrid,H,79b741f6af457665
+1977-04-09,clubs,germany,Karlsruher SC,FC Schalke 04,H,29cc8ab90bcf2309
+1977-04-09,clubs,germany,FC Schalke 04,Karlsruher SC,A,b3cb1e35d67cd10e
+1977-04-09,clubs,england,West Ham United,Coventry City,A,c77255001a044529
+1977-04-09,clubs,england,West Bromwich Albion,Arsenal FC,H,bb5f2dde4d524fbe
+1977-04-09,clubs,england,Sunderland AFC,Leeds United,A,1c0494cfc987fbe2
+1977-04-09,clubs,england,Stoke City,Manchester United,A,492af861904836ee
+1977-04-09,clubs,england,Queens Park Rangers,Tottenham Hotspur,A,46b23e07d173bd4c
+1977-04-09,clubs,england,Norwich City,Ipswich Town,H,a1caf3f1280705de
+1977-04-09,clubs,england,Middlesbrough FC,Everton,H,85d3df3134506c2c
+1977-04-09,clubs,england,Derby County,Aston Villa,H,7d9bae45012f92c8
+1977-04-09,clubs,england,Bristol City,Birmingham City,A,6c9f04df6bc41fdf
+1977-04-09,clubs,england,Birmingham City,Bristol City,H,8844a67a774f7f08
+1977-04-08,clubs,england,West Ham United,Birmingham City,H,c77255001a044529
+1977-04-08,clubs,england,Sunderland AFC,Newcastle United,H,1c0494cfc987fbe2
+1977-04-08,clubs,england,Birmingham City,West Ham United,A,8844a67a774f7f08
+1977-04-07,clubs,germany,Tebe Berlin,MSV Duisburg,A,321b1433657e1290
+1977-04-07,clubs,germany,Bayern München,1 FC Kaiserslautern,H,6d3ab0369ba1e3aa
+1977-04-06,clubs,england,Norwich City,Derby County,A,a1caf3f1280705de
+1977-04-06,clubs,england,Derby County,Norwich City,H,7d9bae45012f92c8
+1977-04-06,clubs,UEFA EL,Racing White Brussels,Athletic Club,H,3d7e53e7938f8118
+1977-04-06,clubs,UEFA EL,Athletic Club,Racing White Brussels,A,3bb43948b1939e13
+1977-04-06,clubs,UEFA EL,AEK Athens,Juventus FC,A,d3b80b14d90643e3
+1977-04-06,clubs,UEFA CL,Zürich,Liverpool,H,46473448f259731e
+1977-04-06,clubs,UEFA CL,Dynamo Kyiv,Borussia M'gladbach,H,6998da47fb409b76
+1977-04-05,clubs,england,West Bromwich Albion,Bristol City,A,bb5f2dde4d524fbe
+1977-04-05,clubs,england,Middlesbrough FC,Aston Villa,A,85d3df3134506c2c
+1977-04-05,clubs,england,Bristol City,West Bromwich Albion,H,6c9f04df6bc41fdf
+1977-04-04,clubs,england,West Ham United,Queens Park Rangers,A,c77255001a044529
+1977-04-04,clubs,england,Queens Park Rangers,West Ham United,H,46b23e07d173bd4c
+1977-04-03,clubs,turkey,Zonguldak Koemuerspor,Adanaspor,A,0c021427038166c2
+1977-04-03,clubs,turkey,Samsunspor,Eskisehirspor,H,ae9156800b369f56
+1977-04-03,clubs,turkey,Orduspor,Boluspor,A,1bfd12cf76161720
+1977-04-03,clubs,turkey,Mersin Idmanyurdu,Giresunspor,A,4a153fe68369ba52
+1977-04-03,clubs,turkey,Giresunspor,Mersin Idmanyurdu,H,9964a29b8ace804d
+1977-04-03,clubs,turkey,Eskisehirspor,Samsunspor,A,5be531bc6f520119
+1977-04-03,clubs,turkey,Bursaspor,Altay Izmir,A,7b7562c06b8a1f4a
+1977-04-03,clubs,turkey,Boluspor,Orduspor,H,5cf8f091085d9e15
+1977-04-03,clubs,turkey,Beşiktaş,Fenerbahçe,A,300d2235840cd74a
+1977-04-03,clubs,turkey,Altay Izmir,Bursaspor,H,3512008f1ede8764
+1977-04-03,clubs,turkey,Adanaspor,Zonguldak Koemuerspor,H,68aa0c41e6ebb1bf
+1977-04-03,clubs,turkey,Adana Demirspor,Trabzonspor,A,dac6d1f94565f6c3
+1977-04-03,clubs,spain,Ud Salamanca,Celta de Vigo,H,7bc0317432bf1811
+1977-04-03,clubs,spain,Sevilla,Atlético Madrid,H,ef97e4a2ea8c284e
+1977-04-03,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1977-04-03,clubs,spain,Racing Santander,Elche CF,H,9f3dd6df9820a704
+1977-04-03,clubs,spain,Malaga CF,Real Sociedad,H,910a80f25c09dd58
+1977-04-03,clubs,spain,Hercules CF,Burgos CF,H,e0a9b7cf30cddd3e
+1977-04-03,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+1977-04-03,clubs,spain,Elche CF,Racing Santander,A,79b741f6af457665
+1977-04-03,clubs,spain,Celta de Vigo,Ud Salamanca,A,12b31b4dfb4f7b0d
+1977-04-03,clubs,spain,Burgos CF,Hercules CF,A,98f62f15cedf4343
+1977-04-03,clubs,spain,Atlético Madrid,Sevilla,A,1ef82b6cf3def52f
+1977-04-03,clubs,italy,US Foggia,Acf Fiorentina,H,06fa9faf4bdf34d5
+1977-04-03,clubs,italy,US Catanzaro,Ac Perugia Calcio,H,9d3566fff64a8d68
+1977-04-03,clubs,italy,Roma,Milan,A,edc01a8c54fac3a1
+1977-04-03,clubs,italy,Napoli,Ac Cesena,A,616c5c6f73b211dd
+1977-04-03,clubs,italy,Lazio,Inter,H,a3a101a6432a7b04
+1977-04-03,clubs,italy,Inter,Lazio,A,acd92853e730ad67
+1977-04-03,clubs,italy,Hellas Verona,Sampdoria,H,e6029dd87d0c4790
+1977-04-03,clubs,italy,Bologna,Genoa,A,6f8799f9a814f326
+1977-04-03,clubs,italy,Acf Fiorentina,US Foggia,A,3fd67f300580973e
+1977-04-03,clubs,italy,Ac Cesena,Napoli,H,b3226beb90ae2c02
+1977-04-02,clubs,turkey,Göztepe,Galatasaray,A,eb1ebbbc20b41e20
+1977-04-02,clubs,spain,Real Betis,Las Palmas,A,e806e84eefcce3ca
+1977-04-02,clubs,spain,Las Palmas,Real Betis,H,4ae54df4a9d797a0
+1977-04-02,clubs,spain,Athletic Club,Valencia,H,3bb43948b1939e13
+1977-04-02,clubs,germany,Tebe Berlin,Borussia M'gladbach,H,321b1433657e1290
+1977-04-02,clubs,germany,Rot Weiss Essen,Borussia Dortmund,H,62218639e773bd10
+1977-04-02,clubs,germany,Hertha BSC Berlin,Fortuna Duesseldorf,A,ab41d274d5082610
+1977-04-02,clubs,germany,FC Schalke 04,1 FC Saarbruecken,H,b3cb1e35d67cd10e
+1977-04-02,clubs,germany,Bochum,Eintracht Frankfurt,A,f586ffaae049a797
+1977-04-02,clubs,germany,1 FC Saarbruecken,FC Schalke 04,A,a2a001a5420198b7
+1977-04-02,clubs,france,Valenciennes FC,Nimes Olympique,H,0a7b1c31db8ffe0d
+1977-04-02,clubs,france,Stade Laval,As Nancy,H,3832fabdfb670993
+1977-04-02,clubs,france,SC Bastia,FC Sochaux,H,884c6001a226ce83
+1977-04-02,clubs,france,Reims,FC Metz,A,70ddbee03a5053d0
+1977-04-02,clubs,france,PSG,Girondins Bordeaux,A,97ccbaf681fd10f6
+1977-04-02,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+1977-04-02,clubs,france,Nimes Olympique,Valenciennes FC,A,c100465ffa449fef
+1977-04-02,clubs,france,Lille,Estac Troyes,A,974cd1198b072da2
+1977-04-02,clubs,france,Girondins Bordeaux,PSG,H,a890d5fcea13fd8f
+1977-04-02,clubs,france,FC Sochaux,SC Bastia,A,96a24f08840ded0b
+1977-04-02,clubs,france,FC Metz,Reims,H,31dceea6663d8e3c
+1977-04-02,clubs,france,As Nancy,Stade Laval,A,1637d0f871dc31d6
+1977-04-02,clubs,england,West Ham United,Everton,H,c77255001a044529
+1977-04-02,clubs,england,West Bromwich Albion,Middlesbrough FC,H,bb5f2dde4d524fbe
+1977-04-02,clubs,england,Sunderland AFC,Queens Park Rangers,H,1c0494cfc987fbe2
+1977-04-02,clubs,england,Stoke City,Derby County,A,492af861904836ee
+1977-04-02,clubs,england,Queens Park Rangers,Sunderland AFC,A,46b23e07d173bd4c
+1977-04-02,clubs,england,Norwich City,Manchester United,H,a1caf3f1280705de
+1977-04-02,clubs,england,Middlesbrough FC,West Bromwich Albion,A,85d3df3134506c2c
+1977-04-02,clubs,england,Derby County,Stoke City,H,7d9bae45012f92c8
+1977-04-02,clubs,england,Bristol City,Aston Villa,H,6c9f04df6bc41fdf
+1977-04-02,clubs,england,Birmingham City,Newcastle United,H,8844a67a774f7f08
+1977-04-01,clubs,germany,Werder Bremen,1 FC Kaiserslautern,A,82a910ea542872b8
+1977-04-01,clubs,germany,Karlsruher SC,1 FC Koeln,A,29cc8ab90bcf2309
+1977-04-01,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+1977-04-01,clubs,germany,Bayern München,Hamburger SV,A,6d3ab0369ba1e3aa
+1977-03-27,clubs,turkey,Zonguldak Koemuerspor,Galatasaray,H,0c021427038166c2
+1977-03-27,clubs,turkey,Samsunspor,Göztepe,A,ae9156800b369f56
+1977-03-27,clubs,turkey,Orduspor,Adana Demirspor,A,1bfd12cf76161720
+1977-03-27,clubs,turkey,Mersin Idmanyurdu,Altay Izmir,H,4a153fe68369ba52
+1977-03-27,clubs,turkey,Göztepe,Samsunspor,H,eb1ebbbc20b41e20
+1977-03-27,clubs,turkey,Giresunspor,Beşiktaş,A,9964a29b8ace804d
+1977-03-27,clubs,turkey,Eskisehirspor,Boluspor,H,5be531bc6f520119
+1977-03-27,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1977-03-27,clubs,turkey,Boluspor,Eskisehirspor,A,5cf8f091085d9e15
+1977-03-27,clubs,turkey,Beşiktaş,Giresunspor,H,300d2235840cd74a
+1977-03-27,clubs,turkey,Altay Izmir,Mersin Idmanyurdu,A,3512008f1ede8764
+1977-03-27,clubs,turkey,Adana Demirspor,Orduspor,H,dac6d1f94565f6c3
+1977-03-27,clubs,italy,US Foggia,Sampdoria,A,06fa9faf4bdf34d5
+1977-03-27,clubs,italy,US Catanzaro,Bologna,A,9d3566fff64a8d68
+1977-03-27,clubs,italy,Roma,Lazio,H,edc01a8c54fac3a1
+1977-03-27,clubs,italy,Napoli,Torino,H,616c5c6f73b211dd
+1977-03-27,clubs,italy,Lazio,Roma,A,a3a101a6432a7b04
+1977-03-27,clubs,italy,Inter,Milan,H,acd92853e730ad67
+1977-03-27,clubs,italy,Hellas Verona,Ac Perugia Calcio,A,e6029dd87d0c4790
+1977-03-27,clubs,italy,Bologna,US Catanzaro,H,6f8799f9a814f326
+1977-03-27,clubs,italy,Acf Fiorentina,Genoa,H,3fd67f300580973e
+1977-03-27,clubs,italy,Ac Cesena,Juventus FC,A,b3226beb90ae2c02
+1977-03-26,clubs,turkey,Adanaspor,Fenerbahçe,A,68aa0c41e6ebb1bf
+1977-03-26,clubs,spain,Malaga CF,Celta de Vigo,A,910a80f25c09dd58
+1977-03-26,clubs,spain,Celta de Vigo,Malaga CF,H,12b31b4dfb4f7b0d
+1977-03-26,clubs,germany,Werder Bremen,Bayern München,A,82a910ea542872b8
+1977-03-26,clubs,germany,Tebe Berlin,Karlsruher SC,A,321b1433657e1290
+1977-03-26,clubs,germany,Rot Weiss Essen,Bochum,A,62218639e773bd10
+1977-03-26,clubs,germany,Karlsruher SC,Tebe Berlin,H,29cc8ab90bcf2309
+1977-03-26,clubs,germany,Hertha BSC Berlin,Eintracht Frankfurt,H,ab41d274d5082610
+1977-03-26,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+1977-03-26,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+1977-03-26,clubs,germany,Bochum,Rot Weiss Essen,H,f586ffaae049a797
+1977-03-26,clubs,germany,Bayern München,Werder Bremen,H,6d3ab0369ba1e3aa
+1977-03-26,clubs,germany,1 FC Saarbruecken,1 FC Koeln,H,a2a001a5420198b7
+1977-03-26,clubs,england,Middlesbrough FC,Newcastle United,A,85d3df3134506c2c
+1977-03-26,clubs,england,Bristol City,Leicester City,A,6c9f04df6bc41fdf
+1977-03-23,clubs,france,Valenciennes FC,Angers SCO,A,0a7b1c31db8ffe0d
+1977-03-23,clubs,france,Stade Laval,Nimes Olympique,A,3832fabdfb670993
+1977-03-23,clubs,france,SC Bastia,As Nancy,A,884c6001a226ce83
+1977-03-23,clubs,france,Reims,Lens,H,70ddbee03a5053d0
+1977-03-23,clubs,france,PSG,Nantes,H,97ccbaf681fd10f6
+1977-03-23,clubs,france,Olympique Marseille,Lille,A,45f969945a0ae252
+1977-03-23,clubs,france,Nimes Olympique,Stade Laval,H,c100465ffa449fef
+1977-03-23,clubs,france,Nice,Girondins Bordeaux,H,37fff448d1b95903
+1977-03-23,clubs,france,Lille,Olympique Marseille,H,974cd1198b072da2
+1977-03-23,clubs,france,Girondins Bordeaux,Nice,A,a890d5fcea13fd8f
+1977-03-23,clubs,france,FC Sochaux,Estac Troyes,H,96a24f08840ded0b
+1977-03-23,clubs,france,FC Metz,Rennes,A,31dceea6663d8e3c
+1977-03-23,clubs,france,As Nancy,SC Bastia,H,1637d0f871dc31d6
+1977-03-23,clubs,england,West Bromwich Albion,Manchester United,A,bb5f2dde4d524fbe
+1977-03-23,clubs,england,Sunderland AFC,Aston Villa,A,1c0494cfc987fbe2
+1977-03-23,clubs,england,Stoke City,Arsenal FC,H,492af861904836ee
+1977-03-23,clubs,england,Norwich City,Leeds United,A,a1caf3f1280705de
+1977-03-23,clubs,england,Derby County,Tottenham Hotspur,A,7d9bae45012f92c8
+1977-03-22,clubs,england,West Ham United,Ipswich Town,A,c77255001a044529
+1977-03-22,clubs,england,Queens Park Rangers,Manchester City,H,46b23e07d173bd4c
+1977-03-22,clubs,england,Middlesbrough FC,Birmingham City,H,85d3df3134506c2c
+1977-03-22,clubs,england,Birmingham City,Middlesbrough FC,A,8844a67a774f7f08
+1977-03-20,clubs,turkey,Zonguldak Koemuerspor,Samsunspor,A,0c021427038166c2
+1977-03-20,clubs,turkey,Samsunspor,Zonguldak Koemuerspor,H,ae9156800b369f56
+1977-03-20,clubs,turkey,Orduspor,Bursaspor,H,1bfd12cf76161720
+1977-03-20,clubs,turkey,Mersin Idmanyurdu,Trabzonspor,A,4a153fe68369ba52
+1977-03-20,clubs,turkey,Göztepe,Eskisehirspor,A,eb1ebbbc20b41e20
+1977-03-20,clubs,turkey,Giresunspor,Adanaspor,A,9964a29b8ace804d
+1977-03-20,clubs,turkey,Eskisehirspor,Göztepe,H,5be531bc6f520119
+1977-03-20,clubs,turkey,Bursaspor,Orduspor,A,7b7562c06b8a1f4a
+1977-03-20,clubs,turkey,Boluspor,Adana Demirspor,H,5cf8f091085d9e15
+1977-03-20,clubs,turkey,Beşiktaş,Altay Izmir,A,300d2235840cd74a
+1977-03-20,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1977-03-20,clubs,turkey,Adanaspor,Giresunspor,H,68aa0c41e6ebb1bf
+1977-03-20,clubs,turkey,Adana Demirspor,Boluspor,A,dac6d1f94565f6c3
+1977-03-20,clubs,spain,Ud Salamanca,Valencia,A,7bc0317432bf1811
+1977-03-20,clubs,spain,Sevilla,Hercules CF,H,ef97e4a2ea8c284e
+1977-03-20,clubs,spain,Real Zaragoza,Athletic Club,H,3aaf22a01a31d948
+1977-03-20,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+1977-03-20,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+1977-03-20,clubs,spain,Las Palmas,Elche CF,A,4ae54df4a9d797a0
+1977-03-20,clubs,spain,Hercules CF,Sevilla,A,e0a9b7cf30cddd3e
+1977-03-20,clubs,spain,Espanyol,Racing Santander,H,a5f4b83ebe727ff6
+1977-03-20,clubs,spain,Elche CF,Las Palmas,H,79b741f6af457665
+1977-03-20,clubs,spain,Burgos CF,FC Barcelona,H,98f62f15cedf4343
+1977-03-20,clubs,spain,Atlético Madrid,Real Betis,H,1ef82b6cf3def52f
+1977-03-20,clubs,spain,Athletic Club,Real Zaragoza,A,3bb43948b1939e13
+1977-03-20,clubs,italy,US Foggia,Roma,H,06fa9faf4bdf34d5
+1977-03-20,clubs,italy,US Catanzaro,Acf Fiorentina,H,9d3566fff64a8d68
+1977-03-20,clubs,italy,Roma,US Foggia,A,edc01a8c54fac3a1
+1977-03-20,clubs,italy,Napoli,Lazio,A,616c5c6f73b211dd
+1977-03-20,clubs,italy,Lazio,Napoli,H,a3a101a6432a7b04
+1977-03-20,clubs,italy,Inter,Genoa,A,acd92853e730ad67
+1977-03-20,clubs,italy,Hellas Verona,Juventus FC,H,e6029dd87d0c4790
+1977-03-20,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+1977-03-20,clubs,italy,Acf Fiorentina,US Catanzaro,A,3fd67f300580973e
+1977-03-20,clubs,italy,Ac Cesena,Sampdoria,H,b3226beb90ae2c02
+1977-03-19,clubs,germany,Tebe Berlin,1 FC Saarbruecken,H,321b1433657e1290
+1977-03-19,clubs,germany,Rot Weiss Essen,Hertha BSC Berlin,H,62218639e773bd10
+1977-03-19,clubs,germany,Karlsruher SC,Eintracht Braunschweig,A,29cc8ab90bcf2309
+1977-03-19,clubs,germany,Hertha BSC Berlin,Rot Weiss Essen,A,ab41d274d5082610
+1977-03-19,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+1977-03-19,clubs,germany,FC Schalke 04,Bayern München,H,b3cb1e35d67cd10e
+1977-03-19,clubs,germany,Bayern München,FC Schalke 04,A,6d3ab0369ba1e3aa
+1977-03-19,clubs,germany,1 FC Saarbruecken,Tebe Berlin,A,a2a001a5420198b7
+1977-03-19,clubs,england,West Bromwich Albion,Newcastle United,H,bb5f2dde4d524fbe
+1977-03-19,clubs,england,Sunderland AFC,Ipswich Town,H,1c0494cfc987fbe2
+1977-03-19,clubs,england,Stoke City,Leicester City,H,492af861904836ee
+1977-03-19,clubs,england,Queens Park Rangers,Bristol City,A,46b23e07d173bd4c
+1977-03-19,clubs,england,Bristol City,Queens Park Rangers,H,6c9f04df6bc41fdf
+1977-03-19,clubs,england,Birmingham City,Tottenham Hotspur,H,8844a67a774f7f08
+1977-03-18,clubs,germany,Werder Bremen,Borussia Dortmund,H,82a910ea542872b8
+1977-03-18,clubs,germany,Bochum,1 FC Kaiserslautern,A,f586ffaae049a797
+1977-03-16,clubs,england,West Bromwich Albion,Ipswich Town,H,bb5f2dde4d524fbe
+1977-03-16,clubs,UEFA EL,Racing White Brussels,Feyenoord,H,3d7e53e7938f8118
+1977-03-16,clubs,UEFA EL,Queens Park Rangers,AEK Athens,A,46b23e07d173bd4c
+1977-03-16,clubs,UEFA EL,Athletic Club,FC Barcelona,A,3bb43948b1939e13
+1977-03-16,clubs,UEFA EL,AEK Athens,Queens Park Rangers,H,d3b80b14d90643e3
+1977-03-16,clubs,UEFA EL,1 FC Magdeburg,Juventus FC,A,f7fa133c797b3db3
+1977-03-16,clubs,UEFA CL,Zürich,Dynamo Dresden,A,46473448f259731e
+1977-03-16,clubs,UEFA CL,Dynamo Kyiv,Bayern München,H,6998da47fb409b76
+1977-03-16,clubs,UEFA CL,Dynamo Dresden,Zürich,H,7f53e7db07511528
+1977-03-16,clubs,UEFA CL,Club Brugge,Borussia M'gladbach,H,5e38d613966d61f3
+1977-03-16,clubs,UEFA CL,Bayern München,Dynamo Kyiv,A,6d3ab0369ba1e3aa
+1977-03-15,clubs,germany,Tebe Berlin,Eintracht Frankfurt,H,321b1433657e1290
+1977-03-15,clubs,england,Stoke City,Newcastle United,H,492af861904836ee
+1977-03-15,clubs,england,Middlesbrough FC,Leicester City,A,85d3df3134506c2c
+1977-03-15,clubs,england,Derby County,Bristol City,A,7d9bae45012f92c8
+1977-03-15,clubs,england,Bristol City,Derby County,H,6c9f04df6bc41fdf
+1977-03-13,clubs,turkey,Zonguldak Koemuerspor,Göztepe,H,0c021427038166c2
+1977-03-13,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+1977-03-13,clubs,turkey,Orduspor,Mersin Idmanyurdu,A,1bfd12cf76161720
+1977-03-13,clubs,turkey,Mersin Idmanyurdu,Orduspor,H,4a153fe68369ba52
+1977-03-13,clubs,turkey,Göztepe,Zonguldak Koemuerspor,A,eb1ebbbc20b41e20
+1977-03-13,clubs,turkey,Giresunspor,Galatasaray,H,9964a29b8ace804d
+1977-03-13,clubs,turkey,Eskisehirspor,Adana Demirspor,A,5be531bc6f520119
+1977-03-13,clubs,turkey,Bursaspor,Boluspor,H,7b7562c06b8a1f4a
+1977-03-13,clubs,turkey,Boluspor,Bursaspor,A,5cf8f091085d9e15
+1977-03-13,clubs,turkey,Altay Izmir,Adanaspor,H,3512008f1ede8764
+1977-03-13,clubs,turkey,Adanaspor,Altay Izmir,A,68aa0c41e6ebb1bf
+1977-03-13,clubs,turkey,Adana Demirspor,Eskisehirspor,H,dac6d1f94565f6c3
+1977-03-13,clubs,spain,Ud Salamanca,Real Zaragoza,H,7bc0317432bf1811
+1977-03-13,clubs,spain,Sevilla,FC Barcelona,A,ef97e4a2ea8c284e
+1977-03-13,clubs,spain,Real Zaragoza,Ud Salamanca,A,3aaf22a01a31d948
+1977-03-13,clubs,spain,Real Betis,Elche CF,H,e806e84eefcce3ca
+1977-03-13,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+1977-03-13,clubs,spain,Malaga CF,Valencia,H,910a80f25c09dd58
+1977-03-13,clubs,spain,Las Palmas,Espanyol,H,4ae54df4a9d797a0
+1977-03-13,clubs,spain,Hercules CF,Atlético Madrid,H,e0a9b7cf30cddd3e
+1977-03-13,clubs,spain,Espanyol,Las Palmas,A,a5f4b83ebe727ff6
+1977-03-13,clubs,spain,Elche CF,Real Betis,A,79b741f6af457665
+1977-03-13,clubs,spain,Celta de Vigo,Real Madrid,A,12b31b4dfb4f7b0d
+1977-03-13,clubs,spain,Burgos CF,Athletic Club,A,98f62f15cedf4343
+1977-03-13,clubs,spain,Atlético Madrid,Hercules CF,A,1ef82b6cf3def52f
+1977-03-13,clubs,spain,Athletic Club,Burgos CF,H,3bb43948b1939e13
+1977-03-13,clubs,italy,US Foggia,Napoli,A,06fa9faf4bdf34d5
+1977-03-13,clubs,italy,US Catanzaro,Roma,A,9d3566fff64a8d68
+1977-03-13,clubs,italy,Roma,US Catanzaro,H,edc01a8c54fac3a1
+1977-03-13,clubs,italy,Napoli,US Foggia,H,616c5c6f73b211dd
+1977-03-13,clubs,italy,Lazio,Ac Perugia Calcio,A,a3a101a6432a7b04
+1977-03-13,clubs,italy,Inter,Torino,H,acd92853e730ad67
+1977-03-13,clubs,italy,Hellas Verona,Acf Fiorentina,A,e6029dd87d0c4790
+1977-03-13,clubs,italy,Bologna,Ac Cesena,H,6f8799f9a814f326
+1977-03-13,clubs,italy,Acf Fiorentina,Hellas Verona,H,3fd67f300580973e
+1977-03-13,clubs,italy,Ac Cesena,Bologna,A,b3226beb90ae2c02
+1977-03-12,clubs,turkey,Beşiktaş,Trabzonspor,H,300d2235840cd74a
+1977-03-12,clubs,germany,Werder Bremen,Bochum,A,82a910ea542872b8
+1977-03-12,clubs,germany,Tebe Berlin,Hamburger SV,A,321b1433657e1290
+1977-03-12,clubs,germany,Rot Weiss Essen,MSV Duisburg,A,62218639e773bd10
+1977-03-12,clubs,germany,Karlsruher SC,Fortuna Duesseldorf,H,29cc8ab90bcf2309
+1977-03-12,clubs,germany,Hertha BSC Berlin,1 FC Kaiserslautern,H,ab41d274d5082610
+1977-03-12,clubs,germany,Hamburger SV,Tebe Berlin,H,0dad850772c36082
+1977-03-12,clubs,germany,FC Schalke 04,1 FC Koeln,H,b3cb1e35d67cd10e
+1977-03-12,clubs,germany,Bochum,Werder Bremen,H,f586ffaae049a797
+1977-03-12,clubs,germany,Bayern München,Borussia Dortmund,H,6d3ab0369ba1e3aa
+1977-03-12,clubs,germany,1 FC Saarbruecken,Eintracht Braunschweig,H,a2a001a5420198b7
+1977-03-12,clubs,england,West Ham United,Manchester City,H,c77255001a044529
+1977-03-12,clubs,england,West Bromwich Albion,Tottenham Hotspur,A,bb5f2dde4d524fbe
+1977-03-12,clubs,england,Queens Park Rangers,Arsenal FC,H,46b23e07d173bd4c
+1977-03-12,clubs,england,Norwich City,Newcastle United,A,a1caf3f1280705de
+1977-03-12,clubs,england,Middlesbrough FC,Liverpool,H,85d3df3134506c2c
+1977-03-12,clubs,england,Derby County,Birmingham City,H,7d9bae45012f92c8
+1977-03-12,clubs,england,Bristol City,Ipswich Town,A,6c9f04df6bc41fdf
+1977-03-12,clubs,england,Birmingham City,Derby County,A,8844a67a774f7f08
+1977-03-09,clubs,england,Sunderland AFC,Manchester City,A,1c0494cfc987fbe2
+1977-03-09,clubs,england,Norwich City,Middlesbrough FC,H,a1caf3f1280705de
+1977-03-09,clubs,england,Middlesbrough FC,Norwich City,A,85d3df3134506c2c
+1977-03-09,clubs,england,Derby County,Coventry City,H,7d9bae45012f92c8
+1977-03-08,clubs,england,West Bromwich Albion,Arsenal FC,A,bb5f2dde4d524fbe
+1977-03-08,clubs,england,Queens Park Rangers,Leeds United,H,46b23e07d173bd4c
+1977-03-06,clubs,turkey,Zonguldak Koemuerspor,Eskisehirspor,H,0c021427038166c2
+1977-03-06,clubs,turkey,Samsunspor,Giresunspor,H,ae9156800b369f56
+1977-03-06,clubs,turkey,Orduspor,Beşiktaş,H,1bfd12cf76161720
+1977-03-06,clubs,turkey,Mersin Idmanyurdu,Boluspor,A,4a153fe68369ba52
+1977-03-06,clubs,turkey,Göztepe,Fenerbahçe,H,eb1ebbbc20b41e20
+1977-03-06,clubs,turkey,Giresunspor,Samsunspor,A,9964a29b8ace804d
+1977-03-06,clubs,turkey,Eskisehirspor,Zonguldak Koemuerspor,A,5be531bc6f520119
+1977-03-06,clubs,turkey,Bursaspor,Adana Demirspor,A,7b7562c06b8a1f4a
+1977-03-06,clubs,turkey,Boluspor,Mersin Idmanyurdu,H,5cf8f091085d9e15
+1977-03-06,clubs,turkey,Beşiktaş,Orduspor,A,300d2235840cd74a
+1977-03-06,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+1977-03-06,clubs,turkey,Adanaspor,Trabzonspor,A,68aa0c41e6ebb1bf
+1977-03-06,clubs,turkey,Adana Demirspor,Bursaspor,H,dac6d1f94565f6c3
+1977-03-06,clubs,spain,Ud Salamanca,Burgos CF,A,7bc0317432bf1811
+1977-03-06,clubs,spain,Sevilla,Athletic Club,H,ef97e4a2ea8c284e
+1977-03-06,clubs,spain,Real Zaragoza,Malaga CF,H,3aaf22a01a31d948
+1977-03-06,clubs,spain,Real Betis,Espanyol,A,e806e84eefcce3ca
+1977-03-06,clubs,spain,Racing Santander,Celta de Vigo,A,9f3dd6df9820a704
+1977-03-06,clubs,spain,Malaga CF,Real Zaragoza,A,910a80f25c09dd58
+1977-03-06,clubs,spain,Hercules CF,FC Barcelona,H,e0a9b7cf30cddd3e
+1977-03-06,clubs,spain,Espanyol,Real Betis,H,a5f4b83ebe727ff6
+1977-03-06,clubs,spain,Elche CF,Atlético Madrid,A,79b741f6af457665
+1977-03-06,clubs,spain,Celta de Vigo,Racing Santander,H,12b31b4dfb4f7b0d
+1977-03-06,clubs,spain,Burgos CF,Ud Salamanca,H,98f62f15cedf4343
+1977-03-06,clubs,spain,Atlético Madrid,Elche CF,H,1ef82b6cf3def52f
+1977-03-06,clubs,spain,Athletic Club,Sevilla,A,3bb43948b1939e13
+1977-03-06,clubs,italy,US Foggia,Bologna,H,06fa9faf4bdf34d5
+1977-03-06,clubs,italy,US Catanzaro,Juventus FC,H,9d3566fff64a8d68
+1977-03-06,clubs,italy,Roma,Hellas Verona,A,edc01a8c54fac3a1
+1977-03-06,clubs,italy,Napoli,Milan,A,616c5c6f73b211dd
+1977-03-06,clubs,italy,Lazio,Sampdoria,H,a3a101a6432a7b04
+1977-03-06,clubs,italy,Inter,Ac Cesena,A,acd92853e730ad67
+1977-03-06,clubs,italy,Hellas Verona,Roma,H,e6029dd87d0c4790
+1977-03-06,clubs,italy,Bologna,US Foggia,A,6f8799f9a814f326
+1977-03-06,clubs,italy,Acf Fiorentina,Torino,A,3fd67f300580973e
+1977-03-06,clubs,italy,Ac Cesena,Inter,H,b3226beb90ae2c02
+1977-03-05,clubs,spain,Las Palmas,Real Sociedad,A,4ae54df4a9d797a0
+1977-03-05,clubs,germany,Werder Bremen,Hertha BSC Berlin,H,82a910ea542872b8
+1977-03-05,clubs,germany,Tebe Berlin,FC Schalke 04,H,321b1433657e1290
+1977-03-05,clubs,germany,Rot Weiss Essen,Borussia M'gladbach,H,62218639e773bd10
+1977-03-05,clubs,germany,Karlsruher SC,Eintracht Frankfurt,A,29cc8ab90bcf2309
+1977-03-05,clubs,germany,Hertha BSC Berlin,Werder Bremen,A,ab41d274d5082610
+1977-03-05,clubs,germany,Hamburger SV,Eintracht Braunschweig,A,0dad850772c36082
+1977-03-05,clubs,germany,FC Schalke 04,Tebe Berlin,A,b3cb1e35d67cd10e
+1977-03-05,clubs,germany,Bochum,Borussia Dortmund,A,f586ffaae049a797
+1977-03-05,clubs,germany,Bayern München,1 FC Koeln,A,6d3ab0369ba1e3aa
+1977-03-05,clubs,germany,1 FC Saarbruecken,Fortuna Duesseldorf,A,a2a001a5420198b7
+1977-03-05,clubs,france,Valenciennes FC,Olympique Lyon,H,0a7b1c31db8ffe0d
+1977-03-05,clubs,france,Stade Laval,Rennes,H,3832fabdfb670993
+1977-03-05,clubs,france,SC Bastia,Estac Troyes,A,884c6001a226ce83
+1977-03-05,clubs,france,Reims,Girondins Bordeaux,A,70ddbee03a5053d0
+1977-03-05,clubs,france,PSG,Saint-Étienne,A,97ccbaf681fd10f6
+1977-03-05,clubs,france,Olympique Marseille,FC Sochaux,H,45f969945a0ae252
+1977-03-05,clubs,france,Nimes Olympique,Nice,A,c100465ffa449fef
+1977-03-05,clubs,france,Nice,Nimes Olympique,H,37fff448d1b95903
+1977-03-05,clubs,france,Lille,Nantes,A,974cd1198b072da2
+1977-03-05,clubs,france,Girondins Bordeaux,Reims,H,a890d5fcea13fd8f
+1977-03-05,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+1977-03-05,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+1977-03-05,clubs,france,As Nancy,FC Metz,A,1637d0f871dc31d6
+1977-03-05,clubs,england,West Ham United,Sunderland AFC,A,c77255001a044529
+1977-03-05,clubs,england,West Bromwich Albion,Derby County,H,bb5f2dde4d524fbe
+1977-03-05,clubs,england,Sunderland AFC,West Ham United,H,1c0494cfc987fbe2
+1977-03-05,clubs,england,Stoke City,Queens Park Rangers,H,492af861904836ee
+1977-03-05,clubs,england,Queens Park Rangers,Stoke City,A,46b23e07d173bd4c
+1977-03-05,clubs,england,Norwich City,Tottenham Hotspur,H,a1caf3f1280705de
+1977-03-05,clubs,england,Middlesbrough FC,Leeds United,A,85d3df3134506c2c
+1977-03-05,clubs,england,Derby County,West Bromwich Albion,A,7d9bae45012f92c8
+1977-03-05,clubs,england,Bristol City,Everton,H,6c9f04df6bc41fdf
+1977-03-05,clubs,england,Birmingham City,Coventry City,H,8844a67a774f7f08
+1977-03-02,clubs,england,Derby County,Aston Villa,A,7d9bae45012f92c8
+1977-03-02,clubs,UEFA EL,Racing White Brussels,Feyenoord,A,3d7e53e7938f8118
+1977-03-02,clubs,UEFA EL,Queens Park Rangers,AEK Athens,H,46b23e07d173bd4c
+1977-03-02,clubs,UEFA EL,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+1977-03-02,clubs,UEFA EL,AEK Athens,Queens Park Rangers,A,d3b80b14d90643e3
+1977-03-02,clubs,UEFA EL,1 FC Magdeburg,Juventus FC,H,f7fa133c797b3db3
+1977-03-02,clubs,UEFA CL,Zürich,Dynamo Dresden,H,46473448f259731e
+1977-03-02,clubs,UEFA CL,Dynamo Kyiv,Bayern München,A,6998da47fb409b76
+1977-03-02,clubs,UEFA CL,Dynamo Dresden,Zürich,A,7f53e7db07511528
+1977-03-02,clubs,UEFA CL,Club Brugge,Borussia M'gladbach,A,5e38d613966d61f3
+1977-03-02,clubs,UEFA CL,Bayern München,Dynamo Kyiv,H,6d3ab0369ba1e3aa
+1977-03-01,clubs,germany,Rot Weiss Essen,FC Schalke 04,H,62218639e773bd10
+1977-03-01,clubs,germany,FC Schalke 04,Rot Weiss Essen,A,b3cb1e35d67cd10e
+1977-03-01,clubs,england,Norwich City,Manchester City,A,a1caf3f1280705de
+1977-02-28,clubs,italy,US Foggia,Juventus FC,A,06fa9faf4bdf34d5
+1977-02-28,clubs,italy,US Catanzaro,Sampdoria,A,9d3566fff64a8d68
+1977-02-28,clubs,italy,Roma,Torino,H,edc01a8c54fac3a1
+1977-02-28,clubs,italy,Napoli,Genoa,H,616c5c6f73b211dd
+1977-02-28,clubs,italy,Lazio,Bologna,A,a3a101a6432a7b04
+1977-02-28,clubs,italy,Inter,Hellas Verona,H,acd92853e730ad67
+1977-02-28,clubs,italy,Hellas Verona,Inter,A,e6029dd87d0c4790
+1977-02-28,clubs,italy,Bologna,Lazio,H,6f8799f9a814f326
+1977-02-28,clubs,italy,Acf Fiorentina,Milan,H,3fd67f300580973e
+1977-02-28,clubs,italy,Ac Cesena,Ac Perugia Calcio,A,b3226beb90ae2c02
+1977-02-28,clubs,england,West Bromwich Albion,Birmingham City,H,bb5f2dde4d524fbe
+1977-02-28,clubs,england,Birmingham City,West Bromwich Albion,A,8844a67a774f7f08
+1977-02-27,clubs,turkey,Samsunspor,Altay Izmir,A,ae9156800b369f56
+1977-02-27,clubs,turkey,Orduspor,Adanaspor,A,1bfd12cf76161720
+1977-02-27,clubs,turkey,Mersin Idmanyurdu,Adana Demirspor,H,4a153fe68369ba52
+1977-02-27,clubs,turkey,Göztepe,Giresunspor,A,eb1ebbbc20b41e20
+1977-02-27,clubs,turkey,Giresunspor,Göztepe,H,9964a29b8ace804d
+1977-02-27,clubs,turkey,Eskisehirspor,Bursaspor,H,5be531bc6f520119
+1977-02-27,clubs,turkey,Bursaspor,Eskisehirspor,A,7b7562c06b8a1f4a
+1977-02-27,clubs,turkey,Boluspor,Beşiktaş,A,5cf8f091085d9e15
+1977-02-27,clubs,turkey,Beşiktaş,Boluspor,H,300d2235840cd74a
+1977-02-27,clubs,turkey,Altay Izmir,Samsunspor,H,3512008f1ede8764
+1977-02-27,clubs,turkey,Adanaspor,Orduspor,H,68aa0c41e6ebb1bf
+1977-02-27,clubs,turkey,Adana Demirspor,Mersin Idmanyurdu,A,dac6d1f94565f6c3
+1977-02-27,clubs,spain,Ud Salamanca,Sevilla,H,7bc0317432bf1811
+1977-02-27,clubs,spain,Sevilla,Ud Salamanca,A,ef97e4a2ea8c284e
+1977-02-27,clubs,spain,Real Zaragoza,Real Madrid,A,3aaf22a01a31d948
+1977-02-27,clubs,spain,Real Betis,Real Sociedad,H,e806e84eefcce3ca
+1977-02-27,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+1977-02-27,clubs,spain,Malaga CF,Burgos CF,H,910a80f25c09dd58
+1977-02-27,clubs,spain,Las Palmas,Celta de Vigo,H,4ae54df4a9d797a0
+1977-02-27,clubs,spain,Hercules CF,Athletic Club,A,e0a9b7cf30cddd3e
+1977-02-27,clubs,spain,Espanyol,Elche CF,A,a5f4b83ebe727ff6
+1977-02-27,clubs,spain,Elche CF,Espanyol,H,79b741f6af457665
+1977-02-27,clubs,spain,Celta de Vigo,Las Palmas,A,12b31b4dfb4f7b0d
+1977-02-27,clubs,spain,Burgos CF,Malaga CF,A,98f62f15cedf4343
+1977-02-27,clubs,spain,Athletic Club,Hercules CF,H,3bb43948b1939e13
+1977-02-27,clubs,france,Stade Laval,Olympique Lyon,A,3832fabdfb670993
+1977-02-27,clubs,france,PSG,Lens,H,97ccbaf681fd10f6
+1977-02-27,clubs,france,Nimes Olympique,Girondins Bordeaux,H,c100465ffa449fef
+1977-02-27,clubs,france,Girondins Bordeaux,Nimes Olympique,A,a890d5fcea13fd8f
+1977-02-27,clubs,france,FC Sochaux,FC Metz,H,96a24f08840ded0b
+1977-02-27,clubs,france,FC Metz,FC Sochaux,A,31dceea6663d8e3c
+1977-02-26,clubs,turkey,Zonguldak Koemuerspor,Fenerbahçe,A,0c021427038166c2
+1977-02-26,clubs,spain,Atlético Madrid,FC Barcelona,A,1ef82b6cf3def52f
+1977-02-26,clubs,germany,Werder Bremen,MSV Duisburg,A,82a910ea542872b8
+1977-02-26,clubs,germany,Tebe Berlin,1 FC Koeln,A,321b1433657e1290
+1977-02-26,clubs,germany,Rot Weiss Essen,Karlsruher SC,A,62218639e773bd10
+1977-02-26,clubs,germany,Karlsruher SC,Rot Weiss Essen,H,29cc8ab90bcf2309
+1977-02-26,clubs,germany,Hertha BSC Berlin,Borussia Dortmund,H,ab41d274d5082610
+1977-02-26,clubs,germany,Hamburger SV,Fortuna Duesseldorf,H,0dad850772c36082
+1977-02-26,clubs,germany,FC Schalke 04,Eintracht Braunschweig,H,b3cb1e35d67cd10e
+1977-02-26,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+1977-02-26,clubs,germany,Bayern München,Bochum,H,6d3ab0369ba1e3aa
+1977-02-26,clubs,germany,1 FC Saarbruecken,Eintracht Frankfurt,H,a2a001a5420198b7
+1977-02-26,clubs,france,Valenciennes FC,Lille,A,0a7b1c31db8ffe0d
+1977-02-26,clubs,france,Reims,Nice,H,70ddbee03a5053d0
+1977-02-26,clubs,france,Nice,Reims,A,37fff448d1b95903
+1977-02-26,clubs,france,Lille,Valenciennes FC,H,974cd1198b072da2
+1977-02-26,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+1977-02-26,clubs,england,West Ham United,Bristol City,H,c77255001a044529
+1977-02-26,clubs,england,Stoke City,Ipswich Town,A,492af861904836ee
+1977-02-26,clubs,england,Queens Park Rangers,Leicester City,H,46b23e07d173bd4c
+1977-02-26,clubs,england,Bristol City,West Ham United,A,6c9f04df6bc41fdf
+1977-02-25,clubs,france,SC Bastia,Olympique Marseille,H,884c6001a226ce83
+1977-02-25,clubs,france,Olympique Marseille,SC Bastia,A,45f969945a0ae252
+1977-02-22,clubs,spain,Real Betis,Celta de Vigo,A,e806e84eefcce3ca
+1977-02-22,clubs,spain,Celta de Vigo,Real Betis,H,12b31b4dfb4f7b0d
+1977-02-22,clubs,england,West Bromwich Albion,Sunderland AFC,A,bb5f2dde4d524fbe
+1977-02-22,clubs,england,Sunderland AFC,West Bromwich Albion,H,1c0494cfc987fbe2
+1977-02-21,clubs,italy,US Foggia,Ac Perugia Calcio,H,06fa9faf4bdf34d5
+1977-02-21,clubs,italy,US Catanzaro,Inter,H,9d3566fff64a8d68
+1977-02-21,clubs,italy,Roma,Ac Cesena,A,edc01a8c54fac3a1
+1977-02-21,clubs,italy,Napoli,Hellas Verona,A,616c5c6f73b211dd
+1977-02-21,clubs,italy,Milan,Sampdoria,H,7d0c875e42081f3c
+1977-02-21,clubs,italy,Lazio,Acf Fiorentina,H,a3a101a6432a7b04
+1977-02-21,clubs,italy,Inter,US Catanzaro,A,acd92853e730ad67
+1977-02-21,clubs,italy,Hellas Verona,Napoli,H,e6029dd87d0c4790
+1977-02-21,clubs,italy,Bologna,Torino,A,6f8799f9a814f326
+1977-02-21,clubs,italy,Acf Fiorentina,Lazio,A,3fd67f300580973e
+1977-02-21,clubs,italy,Ac Cesena,Roma,H,b3226beb90ae2c02
+1977-02-20,clubs,turkey,Zonguldak Koemuerspor,Giresunspor,H,0c021427038166c2
+1977-02-20,clubs,turkey,Samsunspor,Trabzonspor,H,ae9156800b369f56
+1977-02-20,clubs,turkey,Orduspor,Galatasaray,H,1bfd12cf76161720
+1977-02-20,clubs,turkey,Mersin Idmanyurdu,Bursaspor,A,4a153fe68369ba52
+1977-02-20,clubs,turkey,Göztepe,Altay Izmir,H,eb1ebbbc20b41e20
+1977-02-20,clubs,turkey,Giresunspor,Zonguldak Koemuerspor,A,9964a29b8ace804d
+1977-02-20,clubs,turkey,Eskisehirspor,Fenerbahçe,A,5be531bc6f520119
+1977-02-20,clubs,turkey,Bursaspor,Mersin Idmanyurdu,H,7b7562c06b8a1f4a
+1977-02-20,clubs,turkey,Boluspor,Adanaspor,H,5cf8f091085d9e15
+1977-02-20,clubs,turkey,Beşiktaş,Adana Demirspor,A,300d2235840cd74a
+1977-02-20,clubs,turkey,Altay Izmir,Göztepe,A,3512008f1ede8764
+1977-02-20,clubs,turkey,Adanaspor,Boluspor,A,68aa0c41e6ebb1bf
+1977-02-20,clubs,turkey,Adana Demirspor,Beşiktaş,H,dac6d1f94565f6c3
+1977-02-20,clubs,spain,Ud Salamanca,Hercules CF,A,7bc0317432bf1811
+1977-02-20,clubs,spain,Sevilla,Malaga CF,H,ef97e4a2ea8c284e
+1977-02-20,clubs,spain,Real Zaragoza,Racing Santander,H,3aaf22a01a31d948
+1977-02-20,clubs,spain,Racing Santander,Real Zaragoza,A,9f3dd6df9820a704
+1977-02-20,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+1977-02-20,clubs,spain,Las Palmas,Valencia,A,4ae54df4a9d797a0
+1977-02-20,clubs,spain,Hercules CF,Ud Salamanca,H,e0a9b7cf30cddd3e
+1977-02-20,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+1977-02-20,clubs,spain,Elche CF,Real Sociedad,A,79b741f6af457665
+1977-02-20,clubs,spain,Burgos CF,Real Madrid,H,98f62f15cedf4343
+1977-02-20,clubs,spain,Atlético Madrid,Espanyol,H,1ef82b6cf3def52f
+1977-02-20,clubs,spain,Athletic Club,FC Barcelona,A,3bb43948b1939e13
+1977-02-19,clubs,france,Lille,Saint-Étienne,A,974cd1198b072da2
+1977-02-19,clubs,england,West Ham United,Arsenal FC,A,c77255001a044529
+1977-02-19,clubs,england,Sunderland AFC,Middlesbrough FC,H,1c0494cfc987fbe2
+1977-02-19,clubs,england,Stoke City,Everton,H,492af861904836ee
+1977-02-19,clubs,england,Norwich City,Coventry City,H,a1caf3f1280705de
+1977-02-19,clubs,england,Middlesbrough FC,Sunderland AFC,A,85d3df3134506c2c
+1977-02-19,clubs,england,Derby County,Liverpool,A,7d9bae45012f92c8
+1977-02-19,clubs,england,Bristol City,Manchester City,H,6c9f04df6bc41fdf
+1977-02-18,clubs,france,Valenciennes FC,FC Sochaux,H,0a7b1c31db8ffe0d
+1977-02-18,clubs,france,Stade Laval,Angers SCO,H,3832fabdfb670993
+1977-02-18,clubs,france,SC Bastia,FC Metz,A,884c6001a226ce83
+1977-02-18,clubs,france,Reims,PSG,H,70ddbee03a5053d0
+1977-02-18,clubs,france,PSG,Reims,A,97ccbaf681fd10f6
+1977-02-18,clubs,france,Olympique Marseille,Estac Troyes,H,45f969945a0ae252
+1977-02-18,clubs,france,Nimes Olympique,Lens,A,c100465ffa449fef
+1977-02-18,clubs,france,Nice,Olympique Lyon,H,37fff448d1b95903
+1977-02-18,clubs,france,Girondins Bordeaux,As Nancy,H,a890d5fcea13fd8f
+1977-02-18,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+1977-02-18,clubs,france,FC Metz,SC Bastia,H,31dceea6663d8e3c
+1977-02-18,clubs,france,As Nancy,Girondins Bordeaux,A,1637d0f871dc31d6
+1977-02-16,clubs,germany,1 FC Saarbruecken,Borussia Dortmund,H,a2a001a5420198b7
+1977-02-16,clubs,england,Stoke City,Coventry City,H,492af861904836ee
+1977-02-15,clubs,england,Norwich City,Ipswich Town,A,a1caf3f1280705de
+1977-02-15,clubs,england,Middlesbrough FC,Arsenal FC,H,85d3df3134506c2c
+1977-02-13,clubs,turkey,Zonguldak Koemuerspor,Altay Izmir,H,0c021427038166c2
+1977-02-13,clubs,turkey,Samsunspor,Orduspor,H,ae9156800b369f56
+1977-02-13,clubs,turkey,Orduspor,Samsunspor,A,1bfd12cf76161720
+1977-02-13,clubs,turkey,Mersin Idmanyurdu,Eskisehirspor,A,4a153fe68369ba52
+1977-02-13,clubs,turkey,Göztepe,Trabzonspor,H,eb1ebbbc20b41e20
+1977-02-13,clubs,turkey,Giresunspor,Fenerbahçe,H,9964a29b8ace804d
+1977-02-13,clubs,turkey,Eskisehirspor,Mersin Idmanyurdu,H,5be531bc6f520119
+1977-02-13,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+1977-02-13,clubs,turkey,Beşiktaş,Bursaspor,H,300d2235840cd74a
+1977-02-13,clubs,turkey,Altay Izmir,Zonguldak Koemuerspor,A,3512008f1ede8764
+1977-02-13,clubs,turkey,Adanaspor,Adana Demirspor,H,68aa0c41e6ebb1bf
+1977-02-13,clubs,turkey,Adana Demirspor,Adanaspor,A,dac6d1f94565f6c3
+1977-02-13,clubs,spain,Ud Salamanca,FC Barcelona,H,7bc0317432bf1811
+1977-02-13,clubs,spain,Sevilla,Real Madrid,A,ef97e4a2ea8c284e
+1977-02-13,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+1977-02-13,clubs,spain,Racing Santander,Burgos CF,H,9f3dd6df9820a704
+1977-02-13,clubs,spain,Malaga CF,Hercules CF,H,910a80f25c09dd58
+1977-02-13,clubs,spain,Hercules CF,Malaga CF,A,e0a9b7cf30cddd3e
+1977-02-13,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1977-02-13,clubs,spain,Elche CF,Celta de Vigo,H,79b741f6af457665
+1977-02-13,clubs,spain,Celta de Vigo,Elche CF,A,12b31b4dfb4f7b0d
+1977-02-13,clubs,spain,Burgos CF,Racing Santander,A,98f62f15cedf4343
+1977-02-13,clubs,spain,Atlético Madrid,Athletic Club,A,1ef82b6cf3def52f
+1977-02-13,clubs,spain,Athletic Club,Atlético Madrid,H,3bb43948b1939e13
+1977-02-13,clubs,italy,US Foggia,Inter,A,06fa9faf4bdf34d5
+1977-02-13,clubs,italy,US Catanzaro,Napoli,A,9d3566fff64a8d68
+1977-02-13,clubs,italy,Roma,Genoa,H,edc01a8c54fac3a1
+1977-02-13,clubs,italy,Napoli,US Catanzaro,H,616c5c6f73b211dd
+1977-02-13,clubs,italy,Milan,Ac Perugia Calcio,A,7d0c875e42081f3c
+1977-02-13,clubs,italy,Lazio,Juventus FC,A,a3a101a6432a7b04
+1977-02-13,clubs,italy,Inter,US Foggia,H,acd92853e730ad67
+1977-02-13,clubs,italy,Hellas Verona,Bologna,A,e6029dd87d0c4790
+1977-02-13,clubs,italy,Bologna,Hellas Verona,H,6f8799f9a814f326
+1977-02-13,clubs,italy,Acf Fiorentina,Ac Cesena,H,3fd67f300580973e
+1977-02-13,clubs,italy,Ac Cesena,Acf Fiorentina,A,b3226beb90ae2c02
+1977-02-12,clubs,turkey,Boluspor,Galatasaray,A,5cf8f091085d9e15
+1977-02-12,clubs,spain,Real Zaragoza,Las Palmas,A,3aaf22a01a31d948
+1977-02-12,clubs,spain,Las Palmas,Real Zaragoza,H,4ae54df4a9d797a0
+1977-02-12,clubs,germany,Werder Bremen,Borussia M'gladbach,H,82a910ea542872b8
+1977-02-12,clubs,germany,Tebe Berlin,Bayern München,H,321b1433657e1290
+1977-02-12,clubs,germany,Rot Weiss Essen,1 FC Saarbruecken,H,62218639e773bd10
+1977-02-12,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,A,29cc8ab90bcf2309
+1977-02-12,clubs,germany,Hertha BSC Berlin,Bochum,A,ab41d274d5082610
+1977-02-12,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+1977-02-12,clubs,germany,FC Schalke 04,Fortuna Duesseldorf,A,b3cb1e35d67cd10e
+1977-02-12,clubs,germany,Bochum,Hertha BSC Berlin,H,f586ffaae049a797
+1977-02-12,clubs,germany,Bayern München,Tebe Berlin,A,6d3ab0369ba1e3aa
+1977-02-12,clubs,germany,1 FC Saarbruecken,Rot Weiss Essen,A,a2a001a5420198b7
+1977-02-12,clubs,england,West Ham United,Stoke City,H,c77255001a044529
+1977-02-12,clubs,england,West Bromwich Albion,Queens Park Rangers,H,bb5f2dde4d524fbe
+1977-02-12,clubs,england,Stoke City,West Ham United,A,492af861904836ee
+1977-02-12,clubs,england,Queens Park Rangers,West Bromwich Albion,A,46b23e07d173bd4c
+1977-02-12,clubs,england,Norwich City,Birmingham City,A,a1caf3f1280705de
+1977-02-12,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1977-02-12,clubs,england,Birmingham City,Norwich City,H,8844a67a774f7f08
+1977-02-11,clubs,england,Sunderland AFC,Bristol City,H,1c0494cfc987fbe2
+1977-02-11,clubs,england,Bristol City,Sunderland AFC,A,6c9f04df6bc41fdf
+1977-02-06,clubs,spain,Ud Salamanca,Athletic Club,A,7bc0317432bf1811
+1977-02-06,clubs,spain,Sevilla,Racing Santander,H,ef97e4a2ea8c284e
+1977-02-06,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+1977-02-06,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+1977-02-06,clubs,spain,Racing Santander,Sevilla,A,9f3dd6df9820a704
+1977-02-06,clubs,spain,Malaga CF,FC Barcelona,A,910a80f25c09dd58
+1977-02-06,clubs,spain,Las Palmas,Burgos CF,A,4ae54df4a9d797a0
+1977-02-06,clubs,spain,Hercules CF,Real Madrid,H,e0a9b7cf30cddd3e
+1977-02-06,clubs,spain,Espanyol,Celta de Vigo,A,a5f4b83ebe727ff6
+1977-02-06,clubs,spain,Elche CF,Valencia,A,79b741f6af457665
+1977-02-06,clubs,spain,Celta de Vigo,Espanyol,H,12b31b4dfb4f7b0d
+1977-02-06,clubs,spain,Burgos CF,Las Palmas,H,98f62f15cedf4343
+1977-02-06,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+1977-02-06,clubs,spain,Athletic Club,Ud Salamanca,H,3bb43948b1939e13
+1977-02-06,clubs,italy,US Foggia,Hellas Verona,H,06fa9faf4bdf34d5
+1977-02-06,clubs,italy,US Catanzaro,Lazio,A,9d3566fff64a8d68
+1977-02-06,clubs,italy,Roma,Bologna,A,edc01a8c54fac3a1
+1977-02-06,clubs,italy,Napoli,Acf Fiorentina,A,616c5c6f73b211dd
+1977-02-06,clubs,italy,Milan,Ac Cesena,H,7d0c875e42081f3c
+1977-02-06,clubs,italy,Lazio,US Catanzaro,H,a3a101a6432a7b04
+1977-02-06,clubs,italy,Inter,Ac Perugia Calcio,A,acd92853e730ad67
+1977-02-06,clubs,italy,Hellas Verona,US Foggia,A,e6029dd87d0c4790
+1977-02-06,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+1977-02-06,clubs,italy,Acf Fiorentina,Napoli,H,3fd67f300580973e
+1977-02-06,clubs,italy,Ac Cesena,Milan,A,b3226beb90ae2c02
+1977-02-06,clubs,france,Valenciennes FC,Rennes,A,0a7b1c31db8ffe0d
+1977-02-06,clubs,france,Stade Laval,Olympique Marseille,A,3832fabdfb670993
+1977-02-06,clubs,france,Reims,Nimes Olympique,A,70ddbee03a5053d0
+1977-02-06,clubs,france,Olympique Marseille,Stade Laval,H,45f969945a0ae252
+1977-02-06,clubs,france,Nimes Olympique,Reims,H,c100465ffa449fef
+1977-02-06,clubs,france,Nice,As Nancy,A,37fff448d1b95903
+1977-02-06,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+1977-02-06,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+1977-02-06,clubs,france,FC Metz,Estac Troyes,A,31dceea6663d8e3c
+1977-02-06,clubs,france,As Nancy,Nice,H,1637d0f871dc31d6
+1977-02-05,clubs,germany,Werder Bremen,Karlsruher SC,A,82a910ea542872b8
+1977-02-05,clubs,germany,Tebe Berlin,Eintracht Braunschweig,H,321b1433657e1290
+1977-02-05,clubs,germany,Rot Weiss Essen,Hamburger SV,A,62218639e773bd10
+1977-02-05,clubs,germany,Karlsruher SC,Werder Bremen,H,29cc8ab90bcf2309
+1977-02-05,clubs,germany,Hertha BSC Berlin,Bayern München,A,ab41d274d5082610
+1977-02-05,clubs,germany,Hamburger SV,Rot Weiss Essen,H,0dad850772c36082
+1977-02-05,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+1977-02-05,clubs,germany,Bochum,MSV Duisburg,A,f586ffaae049a797
+1977-02-05,clubs,germany,Bayern München,Hertha BSC Berlin,H,6d3ab0369ba1e3aa
+1977-02-05,clubs,germany,1 FC Saarbruecken,1 FC Kaiserslautern,H,a2a001a5420198b7
+1977-02-05,clubs,france,SC Bastia,PSG,H,884c6001a226ce83
+1977-02-05,clubs,france,PSG,SC Bastia,A,97ccbaf681fd10f6
+1977-02-05,clubs,france,Lille,Lens,H,974cd1198b072da2
+1977-02-05,clubs,england,West Ham United,Leicester City,A,c77255001a044529
+1977-02-05,clubs,england,West Bromwich Albion,Norwich City,A,bb5f2dde4d524fbe
+1977-02-05,clubs,england,Sunderland AFC,Arsenal FC,A,1c0494cfc987fbe2
+1977-02-05,clubs,england,Stoke City,Manchester City,H,492af861904836ee
+1977-02-05,clubs,england,Norwich City,West Bromwich Albion,H,a1caf3f1280705de
+1977-02-05,clubs,england,Middlesbrough FC,Tottenham Hotspur,H,85d3df3134506c2c
+1977-02-05,clubs,england,Derby County,Manchester United,A,7d9bae45012f92c8
+1977-02-05,clubs,england,Bristol City,Newcastle United,H,6c9f04df6bc41fdf
+1977-02-05,clubs,england,Birmingham City,Liverpool,A,8844a67a774f7f08
+1977-02-02,clubs,england,Birmingham City,Leeds United,A,8844a67a774f7f08
+1977-02-01,clubs,germany,Karlsruher SC,Hertha BSC Berlin,A,29cc8ab90bcf2309
+1977-02-01,clubs,germany,Hertha BSC Berlin,Karlsruher SC,H,ab41d274d5082610
+1977-01-30,clubs,spain,Ud Salamanca,Atlético Madrid,H,7bc0317432bf1811
+1977-01-30,clubs,spain,Real Zaragoza,Elche CF,A,3aaf22a01a31d948
+1977-01-30,clubs,spain,Real Betis,Burgos CF,H,e806e84eefcce3ca
+1977-01-30,clubs,spain,Racing Santander,Hercules CF,H,9f3dd6df9820a704
+1977-01-30,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+1977-01-30,clubs,spain,Hercules CF,Racing Santander,A,e0a9b7cf30cddd3e
+1977-01-30,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+1977-01-30,clubs,spain,Elche CF,Real Zaragoza,H,79b741f6af457665
+1977-01-30,clubs,spain,Celta de Vigo,Real Sociedad,A,12b31b4dfb4f7b0d
+1977-01-30,clubs,spain,Burgos CF,Real Betis,A,98f62f15cedf4343
+1977-01-30,clubs,spain,Atlético Madrid,Ud Salamanca,A,1ef82b6cf3def52f
+1977-01-30,clubs,spain,Athletic Club,Malaga CF,A,3bb43948b1939e13
+1977-01-30,clubs,italy,US Foggia,Torino,A,06fa9faf4bdf34d5
+1977-01-30,clubs,italy,US Catanzaro,Milan,H,9d3566fff64a8d68
+1977-01-30,clubs,italy,Roma,Juventus FC,H,edc01a8c54fac3a1
+1977-01-30,clubs,italy,Napoli,Ac Perugia Calcio,H,616c5c6f73b211dd
+1977-01-30,clubs,italy,Milan,US Catanzaro,A,7d0c875e42081f3c
+1977-01-30,clubs,italy,Lazio,Ac Cesena,A,a3a101a6432a7b04
+1977-01-30,clubs,italy,Inter,Acf Fiorentina,H,acd92853e730ad67
+1977-01-30,clubs,italy,Hellas Verona,Genoa,H,e6029dd87d0c4790
+1977-01-30,clubs,italy,Bologna,Sampdoria,A,6f8799f9a814f326
+1977-01-30,clubs,italy,Acf Fiorentina,Inter,A,3fd67f300580973e
+1977-01-30,clubs,italy,Ac Cesena,Lazio,H,b3226beb90ae2c02
+1977-01-30,clubs,france,Reims,As Nancy,H,70ddbee03a5053d0
+1977-01-30,clubs,france,PSG,Nimes Olympique,H,97ccbaf681fd10f6
+1977-01-30,clubs,france,Nimes Olympique,PSG,A,c100465ffa449fef
+1977-01-30,clubs,france,Nice,Rennes,H,37fff448d1b95903
+1977-01-30,clubs,france,Girondins Bordeaux,Angers SCO,H,a890d5fcea13fd8f
+1977-01-30,clubs,france,As Nancy,Reims,A,1637d0f871dc31d6
+1977-01-29,clubs,spain,Sevilla,Las Palmas,A,ef97e4a2ea8c284e
+1977-01-29,clubs,spain,Las Palmas,Sevilla,H,4ae54df4a9d797a0
+1977-01-29,clubs,germany,Werder Bremen,1 FC Saarbruecken,H,82a910ea542872b8
+1977-01-29,clubs,germany,Tebe Berlin,Fortuna Duesseldorf,A,321b1433657e1290
+1977-01-29,clubs,germany,Karlsruher SC,Borussia Dortmund,A,29cc8ab90bcf2309
+1977-01-29,clubs,germany,Hertha BSC Berlin,MSV Duisburg,H,ab41d274d5082610
+1977-01-29,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+1977-01-29,clubs,germany,Bochum,Borussia M'gladbach,H,f586ffaae049a797
+1977-01-29,clubs,germany,Bayern München,Eintracht Braunschweig,A,6d3ab0369ba1e3aa
+1977-01-29,clubs,germany,1 FC Saarbruecken,Werder Bremen,A,a2a001a5420198b7
+1977-01-29,clubs,france,Valenciennes FC,SC Bastia,H,0a7b1c31db8ffe0d
+1977-01-29,clubs,france,Stade Laval,Lille,H,3832fabdfb670993
+1977-01-29,clubs,france,SC Bastia,Valenciennes FC,A,884c6001a226ce83
+1977-01-29,clubs,france,Olympique Marseille,FC Metz,A,45f969945a0ae252
+1977-01-29,clubs,france,Lille,Stade Laval,A,974cd1198b072da2
+1977-01-29,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1977-01-29,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+1977-01-29,clubs,england,Stoke City,Norwich City,A,492af861904836ee
+1977-01-29,clubs,england,Norwich City,Stoke City,H,a1caf3f1280705de
+1977-01-23,clubs,turkey,Zonguldak Koemuerspor,Adana Demirspor,A,0c021427038166c2
+1977-01-23,clubs,turkey,Samsunspor,Mersin Idmanyurdu,H,ae9156800b369f56
+1977-01-23,clubs,turkey,Orduspor,Giresunspor,H,1bfd12cf76161720
+1977-01-23,clubs,turkey,Mersin Idmanyurdu,Samsunspor,A,4a153fe68369ba52
+1977-01-23,clubs,turkey,Göztepe,Bursaspor,H,eb1ebbbc20b41e20
+1977-01-23,clubs,turkey,Giresunspor,Orduspor,A,9964a29b8ace804d
+1977-01-23,clubs,turkey,Eskisehirspor,Adanaspor,H,5be531bc6f520119
+1977-01-23,clubs,turkey,Bursaspor,Göztepe,A,7b7562c06b8a1f4a
+1977-01-23,clubs,turkey,Boluspor,Fenerbahçe,H,5cf8f091085d9e15
+1977-01-23,clubs,turkey,Beşiktaş,Galatasaray,A,300d2235840cd74a
+1977-01-23,clubs,turkey,Altay Izmir,Trabzonspor,A,3512008f1ede8764
+1977-01-23,clubs,turkey,Adanaspor,Eskisehirspor,A,68aa0c41e6ebb1bf
+1977-01-23,clubs,turkey,Adana Demirspor,Zonguldak Koemuerspor,H,dac6d1f94565f6c3
+1977-01-23,clubs,spain,Ud Salamanca,Malaga CF,H,7bc0317432bf1811
+1977-01-23,clubs,spain,Sevilla,Real Betis,H,ef97e4a2ea8c284e
+1977-01-23,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+1977-01-23,clubs,spain,Real Betis,Sevilla,A,e806e84eefcce3ca
+1977-01-23,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+1977-01-23,clubs,spain,Malaga CF,Ud Salamanca,A,910a80f25c09dd58
+1977-01-23,clubs,spain,Las Palmas,Hercules CF,A,4ae54df4a9d797a0
+1977-01-23,clubs,spain,Hercules CF,Las Palmas,H,e0a9b7cf30cddd3e
+1977-01-23,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1977-01-23,clubs,spain,Elche CF,Burgos CF,A,79b741f6af457665
+1977-01-23,clubs,spain,Celta de Vigo,Atlético Madrid,A,12b31b4dfb4f7b0d
+1977-01-23,clubs,spain,Burgos CF,Elche CF,H,98f62f15cedf4343
+1977-01-23,clubs,spain,Atlético Madrid,Celta de Vigo,H,1ef82b6cf3def52f
+1977-01-23,clubs,spain,Athletic Club,Real Madrid,H,3bb43948b1939e13
+1977-01-23,clubs,france,Valenciennes FC,Olympique Marseille,A,0a7b1c31db8ffe0d
+1977-01-23,clubs,france,Stade Laval,PSG,A,3832fabdfb670993
+1977-01-23,clubs,france,SC Bastia,Saint-Étienne,A,884c6001a226ce83
+1977-01-23,clubs,france,Reims,Olympique Lyon,A,70ddbee03a5053d0
+1977-01-23,clubs,france,PSG,Stade Laval,H,97ccbaf681fd10f6
+1977-01-23,clubs,france,Olympique Marseille,Valenciennes FC,H,45f969945a0ae252
+1977-01-23,clubs,france,Nimes Olympique,As Nancy,A,c100465ffa449fef
+1977-01-23,clubs,france,Girondins Bordeaux,Rennes,A,a890d5fcea13fd8f
+1977-01-23,clubs,france,As Nancy,Nimes Olympique,H,1637d0f871dc31d6
+1977-01-22,clubs,germany,Werder Bremen,Hamburger SV,A,82a910ea542872b8
+1977-01-22,clubs,germany,Rot Weiss Essen,1 FC Koeln,A,62218639e773bd10
+1977-01-22,clubs,germany,Karlsruher SC,Bochum,H,29cc8ab90bcf2309
+1977-01-22,clubs,germany,Hertha BSC Berlin,Borussia M'gladbach,A,ab41d274d5082610
+1977-01-22,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+1977-01-22,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,H,b3cb1e35d67cd10e
+1977-01-22,clubs,germany,Bochum,Karlsruher SC,A,f586ffaae049a797
+1977-01-22,clubs,germany,Bayern München,MSV Duisburg,H,6d3ab0369ba1e3aa
+1977-01-22,clubs,france,Nice,Angers SCO,A,37fff448d1b95903
+1977-01-22,clubs,france,Lille,FC Metz,H,974cd1198b072da2
+1977-01-22,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+1977-01-22,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+1977-01-22,clubs,england,West Ham United,Aston Villa,H,c77255001a044529
+1977-01-22,clubs,england,West Bromwich Albion,Leeds United,H,bb5f2dde4d524fbe
+1977-01-22,clubs,england,Sunderland AFC,Stoke City,H,1c0494cfc987fbe2
+1977-01-22,clubs,england,Stoke City,Sunderland AFC,A,492af861904836ee
+1977-01-22,clubs,england,Queens Park Rangers,Everton,A,46b23e07d173bd4c
+1977-01-22,clubs,england,Norwich City,Liverpool,H,a1caf3f1280705de
+1977-01-22,clubs,england,Middlesbrough FC,Coventry City,A,85d3df3134506c2c
+1977-01-22,clubs,england,Derby County,Newcastle United,H,7d9bae45012f92c8
+1977-01-22,clubs,england,Bristol City,Arsenal FC,H,6c9f04df6bc41fdf
+1977-01-22,clubs,england,Birmingham City,Manchester United,H,8844a67a774f7f08
+1977-01-19,clubs,england,Bristol City,Manchester United,A,6c9f04df6bc41fdf
+1977-01-18,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08
+1977-01-16,clubs,spain,Ud Salamanca,Real Madrid,A,7bc0317432bf1811
+1977-01-16,clubs,spain,Sevilla,Elche CF,A,ef97e4a2ea8c284e
+1977-01-16,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+1977-01-16,clubs,spain,Real Betis,Hercules CF,H,e806e84eefcce3ca
+1977-01-16,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+1977-01-16,clubs,spain,Malaga CF,Atlético Madrid,H,910a80f25c09dd58
+1977-01-16,clubs,spain,Hercules CF,Real Betis,A,e0a9b7cf30cddd3e
+1977-01-16,clubs,spain,Espanyol,Burgos CF,H,a5f4b83ebe727ff6
+1977-01-16,clubs,spain,Elche CF,Sevilla,H,79b741f6af457665
+1977-01-16,clubs,spain,Celta de Vigo,Valencia,H,12b31b4dfb4f7b0d
+1977-01-16,clubs,spain,Burgos CF,Espanyol,A,98f62f15cedf4343
+1977-01-16,clubs,spain,Atlético Madrid,Malaga CF,A,1ef82b6cf3def52f
+1977-01-16,clubs,spain,Athletic Club,Racing Santander,A,3bb43948b1939e13
+1977-01-16,clubs,italy,US Foggia,Ac Cesena,H,06fa9faf4bdf34d5
+1977-01-16,clubs,italy,US Catanzaro,Genoa,A,9d3566fff64a8d68
+1977-01-16,clubs,italy,Roma,Acf Fiorentina,A,edc01a8c54fac3a1
+1977-01-16,clubs,italy,Napoli,Bologna,A,616c5c6f73b211dd
+1977-01-16,clubs,italy,Milan,Torino,H,7d0c875e42081f3c
+1977-01-16,clubs,italy,Lazio,Hellas Verona,H,a3a101a6432a7b04
+1977-01-16,clubs,italy,Inter,Juventus FC,A,acd92853e730ad67
+1977-01-16,clubs,italy,Hellas Verona,Lazio,A,e6029dd87d0c4790
+1977-01-16,clubs,italy,Bologna,Napoli,H,6f8799f9a814f326
+1977-01-16,clubs,italy,Acf Fiorentina,Roma,H,3fd67f300580973e
+1977-01-16,clubs,italy,Ac Cesena,US Foggia,A,b3226beb90ae2c02
+1977-01-16,clubs,france,Reims,Angers SCO,H,70ddbee03a5053d0
+1977-01-16,clubs,france,PSG,As Nancy,A,97ccbaf681fd10f6
+1977-01-16,clubs,france,Olympique Marseille,Saint-Étienne,A,45f969945a0ae252
+1977-01-16,clubs,france,Nimes Olympique,Olympique Lyon,H,c100465ffa449fef
+1977-01-16,clubs,france,Nice,Lille,H,37fff448d1b95903
+1977-01-16,clubs,france,Lille,Nice,A,974cd1198b072da2
+1977-01-16,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+1977-01-16,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+1977-01-16,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+1977-01-15,clubs,spain,Las Palmas,FC Barcelona,H,4ae54df4a9d797a0
+1977-01-15,clubs,germany,Werder Bremen,FC Schalke 04,H,82a910ea542872b8
+1977-01-15,clubs,germany,Tebe Berlin,Rot Weiss Essen,A,321b1433657e1290
+1977-01-15,clubs,germany,Rot Weiss Essen,Tebe Berlin,H,62218639e773bd10
+1977-01-15,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+1977-01-15,clubs,germany,FC Schalke 04,Werder Bremen,A,b3cb1e35d67cd10e
+1977-01-15,clubs,germany,Bochum,1 FC Saarbruecken,H,f586ffaae049a797
+1977-01-15,clubs,germany,Bayern München,Fortuna Duesseldorf,A,6d3ab0369ba1e3aa
+1977-01-15,clubs,germany,1 FC Saarbruecken,Bochum,A,a2a001a5420198b7
+1977-01-15,clubs,france,Valenciennes FC,FC Metz,H,0a7b1c31db8ffe0d
+1977-01-15,clubs,france,Stade Laval,Estac Troyes,H,3832fabdfb670993
+1977-01-15,clubs,france,SC Bastia,Nantes,A,884c6001a226ce83
+1977-01-15,clubs,france,FC Metz,Valenciennes FC,A,31dceea6663d8e3c
+1977-01-15,clubs,england,West Bromwich Albion,Liverpool,A,bb5f2dde4d524fbe
+1977-01-15,clubs,england,Sunderland AFC,Leicester City,A,1c0494cfc987fbe2
+1977-01-15,clubs,england,Norwich City,Arsenal FC,A,a1caf3f1280705de
+1977-01-15,clubs,england,Middlesbrough FC,Derby County,H,85d3df3134506c2c
+1977-01-15,clubs,england,Derby County,Middlesbrough FC,A,7d9bae45012f92c8
+1977-01-11,clubs,england,Queens Park Rangers,Tottenham Hotspur,H,46b23e07d173bd4c
+1977-01-09,clubs,turkey,Mersin Idmanyurdu,Trabzonspor,H,4a153fe68369ba52
+1977-01-09,clubs,spain,Ud Salamanca,Racing Santander,A,7bc0317432bf1811
+1977-01-09,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+1977-01-09,clubs,spain,Real Zaragoza,Celta de Vigo,A,3aaf22a01a31d948
+1977-01-09,clubs,spain,Real Betis,FC Barcelona,H,e806e84eefcce3ca
+1977-01-09,clubs,spain,Racing Santander,Ud Salamanca,H,9f3dd6df9820a704
+1977-01-09,clubs,spain,Malaga CF,Real Madrid,A,910a80f25c09dd58
+1977-01-09,clubs,spain,Hercules CF,Elche CF,A,e0a9b7cf30cddd3e
+1977-01-09,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+1977-01-09,clubs,spain,Elche CF,Hercules CF,H,79b741f6af457665
+1977-01-09,clubs,spain,Celta de Vigo,Real Zaragoza,H,12b31b4dfb4f7b0d
+1977-01-09,clubs,spain,Burgos CF,Real Sociedad,A,98f62f15cedf4343
+1977-01-09,clubs,spain,Atlético Madrid,Valencia,A,1ef82b6cf3def52f
+1977-01-09,clubs,italy,US Foggia,US Catanzaro,A,06fa9faf4bdf34d5
+1977-01-09,clubs,italy,US Catanzaro,US Foggia,H,9d3566fff64a8d68
+1977-01-09,clubs,italy,Roma,Sampdoria,H,edc01a8c54fac3a1
+1977-01-09,clubs,italy,Napoli,Juventus FC,H,616c5c6f73b211dd
+1977-01-09,clubs,italy,Milan,Hellas Verona,H,7d0c875e42081f3c
+1977-01-09,clubs,italy,Lazio,Torino,A,a3a101a6432a7b04
+1977-01-09,clubs,italy,Inter,Bologna,A,acd92853e730ad67
+1977-01-09,clubs,italy,Hellas Verona,Milan,A,e6029dd87d0c4790
+1977-01-09,clubs,italy,Bologna,Inter,H,6f8799f9a814f326
+1977-01-09,clubs,italy,Acf Fiorentina,Ac Perugia Calcio,A,3fd67f300580973e
+1977-01-09,clubs,italy,Ac Cesena,Genoa,A,b3226beb90ae2c02
+1977-01-09,clubs,france,Valenciennes FC,Estac Troyes,A,0a7b1c31db8ffe0d
+1977-01-09,clubs,france,PSG,Nice,H,97ccbaf681fd10f6
+1977-01-09,clubs,france,Olympique Marseille,Nantes,H,45f969945a0ae252
+1977-01-09,clubs,france,Nimes Olympique,Angers SCO,A,c100465ffa449fef
+1977-01-09,clubs,france,Nice,PSG,A,37fff448d1b95903
+1977-01-09,clubs,france,As Nancy,Olympique Lyon,A,1637d0f871dc31d6
+1977-01-08,clubs,spain,Las Palmas,Athletic Club,H,4ae54df4a9d797a0
+1977-01-08,clubs,spain,Athletic Club,Las Palmas,A,3bb43948b1939e13
+1977-01-08,clubs,france,Stade Laval,FC Sochaux,A,3832fabdfb670993
+1977-01-08,clubs,france,SC Bastia,Lens,H,884c6001a226ce83
+1977-01-08,clubs,france,Reims,Rennes,A,70ddbee03a5053d0
+1977-01-08,clubs,france,Lille,Girondins Bordeaux,H,974cd1198b072da2
+1977-01-08,clubs,france,Girondins Bordeaux,Lille,A,a890d5fcea13fd8f
+1977-01-08,clubs,france,FC Sochaux,Stade Laval,H,96a24f08840ded0b
+1977-01-08,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+1977-01-03,clubs,england,West Ham United,West Bromwich Albion,H,c77255001a044529
+1977-01-03,clubs,england,West Bromwich Albion,West Ham United,A,bb5f2dde4d524fbe
+1977-01-03,clubs,england,Sunderland AFC,Coventry City,H,1c0494cfc987fbe2
+1977-01-02,clubs,turkey,Zonguldak Koemuerspor,Trabzonspor,H,0c021427038166c2
+1977-01-02,clubs,turkey,Samsunspor,Boluspor,H,ae9156800b369f56
+1977-01-02,clubs,turkey,Orduspor,Göztepe,A,1bfd12cf76161720
+1977-01-02,clubs,turkey,Göztepe,Orduspor,H,eb1ebbbc20b41e20
+1977-01-02,clubs,turkey,Giresunspor,Eskisehirspor,H,9964a29b8ace804d
+1977-01-02,clubs,turkey,Eskisehirspor,Giresunspor,A,5be531bc6f520119
+1977-01-02,clubs,turkey,Bursaspor,Adanaspor,H,7b7562c06b8a1f4a
+1977-01-02,clubs,turkey,Boluspor,Samsunspor,A,5cf8f091085d9e15
+1977-01-02,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1977-01-02,clubs,turkey,Adanaspor,Bursaspor,A,68aa0c41e6ebb1bf
+1977-01-02,clubs,turkey,Adana Demirspor,Galatasaray,H,dac6d1f94565f6c3
+1977-01-02,clubs,spain,Ud Salamanca,Las Palmas,H,7bc0317432bf1811
+1977-01-02,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+1977-01-02,clubs,spain,Real Zaragoza,Valencia,H,3aaf22a01a31d948
+1977-01-02,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1977-01-02,clubs,spain,Racing Santander,Malaga CF,A,9f3dd6df9820a704
+1977-01-02,clubs,spain,Malaga CF,Racing Santander,H,910a80f25c09dd58
+1977-01-02,clubs,spain,Las Palmas,Ud Salamanca,A,4ae54df4a9d797a0
+1977-01-02,clubs,spain,Hercules CF,Espanyol,H,e0a9b7cf30cddd3e
+1977-01-02,clubs,spain,Espanyol,Hercules CF,A,a5f4b83ebe727ff6
+1977-01-02,clubs,spain,Elche CF,FC Barcelona,A,79b741f6af457665
+1977-01-02,clubs,spain,Celta de Vigo,Burgos CF,A,12b31b4dfb4f7b0d
+1977-01-02,clubs,spain,Burgos CF,Celta de Vigo,H,98f62f15cedf4343
+1977-01-02,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+1977-01-02,clubs,spain,Athletic Club,Real Betis,H,3bb43948b1939e13
+1977-01-02,clubs,italy,US Foggia,Genoa,H,06fa9faf4bdf34d5
+1977-01-02,clubs,italy,US Catanzaro,Ac Cesena,A,9d3566fff64a8d68
+1977-01-02,clubs,italy,Roma,Inter,A,edc01a8c54fac3a1
+1977-01-02,clubs,italy,Napoli,Sampdoria,A,616c5c6f73b211dd
+1977-01-02,clubs,italy,Milan,Lazio,A,7d0c875e42081f3c
+1977-01-02,clubs,italy,Lazio,Milan,H,a3a101a6432a7b04
+1977-01-02,clubs,italy,Inter,Roma,H,acd92853e730ad67
+1977-01-02,clubs,italy,Hellas Verona,Torino,H,e6029dd87d0c4790
+1977-01-02,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+1977-01-02,clubs,italy,Acf Fiorentina,Bologna,H,3fd67f300580973e
+1977-01-02,clubs,italy,Ac Cesena,US Catanzaro,H,b3226beb90ae2c02
+1977-01-01,clubs,turkey,Mersin Idmanyurdu,Beşiktaş,A,4a153fe68369ba52
+1977-01-01,clubs,turkey,Beşiktaş,Mersin Idmanyurdu,H,300d2235840cd74a
+1977-01-01,clubs,england,West Ham United,Tottenham Hotspur,A,c77255001a044529
+1977-01-01,clubs,england,Sunderland AFC,Liverpool,A,1c0494cfc987fbe2
+1977-01-01,clubs,england,Stoke City,Middlesbrough FC,A,492af861904836ee
+1977-01-01,clubs,england,Norwich City,Leicester City,H,a1caf3f1280705de
+1977-01-01,clubs,england,Middlesbrough FC,Stoke City,H,85d3df3134506c2c

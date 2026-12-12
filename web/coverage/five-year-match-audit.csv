@@ -1,0 +1,25 @@
+competition,season,from,through,completed,verified,missing,source
+UEFA CL,2021-22,2021-12-07,2022-05-28,45,45,0,https://www.uefa.com/uefachampionsleague/fixtures-results/2022/
+UEFA CL,2022-23,2022-06-21,2023-06-10,214,214,0,https://www.uefa.com/uefachampionsleague/fixtures-results/2023/
+UEFA CL,2023-24,2023-06-27,2024-06-01,214,214,0,https://www.uefa.com/uefachampionsleague/fixtures-results/2024/
+UEFA CL,2024-25,2024-07-09,2025-05-31,279,279,0,https://www.uefa.com/uefachampionsleague/fixtures-results/2025/
+UEFA CL,2025-26,2025-07-08,2026-05-30,281,281,0,https://www.uefa.com/uefachampionsleague/fixtures-results/2026/
+UEFA CL,2026-27,2026-07-07,2026-11-25,180,180,0,https://www.uefa.com/uefachampionsleague/fixtures-results/2027/
+UEFA CONF L,2021-22,2021-12-09,2022-05-25,60,60,0,https://www.uefa.com/uefaconferenceleague/fixtures-results/2022/
+UEFA CONF L,2022-23,2022-07-05,2023-06-07,415,415,0,https://www.uefa.com/uefaconferenceleague/fixtures-results/2023/
+UEFA CONF L,2023-24,2023-07-12,2024-05-29,417,417,0,https://www.uefa.com/uefaconferenceleague/fixtures-results/2024/
+UEFA CONF L,2024-25,2024-07-10,2025-05-28,407,407,0,https://www.uefa.com/uefaconferenceleague/fixtures-results/2025/
+UEFA CONF L,2025-26,2025-07-08,2026-05-27,409,409,0,https://www.uefa.com/uefaconferenceleague/fixtures-results/2026/
+UEFA CONF L,2026-27,2026-07-07,2026-11-26,330,330,0,https://www.uefa.com/uefaconferenceleague/fixtures-results/2027/
+UEFA EL,2021-22,2021-12-09,2022-05-18,59,59,0,https://www.uefa.com/uefaeuropaleague/fixtures-results/2022/
+UEFA EL,2022-23,2022-08-04,2023-05-31,175,175,0,https://www.uefa.com/uefaeuropaleague/fixtures-results/2023/
+UEFA EL,2023-24,2023-08-08,2024-05-22,175,175,0,https://www.uefa.com/uefaeuropaleague/fixtures-results/2024/
+UEFA EL,2024-25,2024-07-11,2025-05-21,269,269,0,https://www.uefa.com/uefaeuropaleague/fixtures-results/2025/
+UEFA EL,2025-26,2025-07-10,2026-05-20,271,271,0,https://www.uefa.com/uefaeuropaleague/fixtures-results/2026/
+UEFA EL,2026-27,2026-07-09,2026-11-26,170,170,0,https://www.uefa.com/uefaeuropaleague/fixtures-results/2027/
+england,2021-22,2021-12-06,2022-05-22,232,232,0,https://www.football-data.co.uk/mmz4281/2122/E0.csv
+england,2022-23,2022-08-05,2023-05-28,380,380,0,https://www.football-data.co.uk/mmz4281/2223/E0.csv
+england,2023-24,2023-08-11,2024-05-19,380,380,0,https://www.football-data.co.uk/mmz4281/2324/E0.csv
+england,2024-25,2024-08-16,2025-05-25,380,380,0,https://www.football-data.co.uk/mmz4281/2425/E0.csv
+england,2025-26,2025-08-15,2026-05-24,380,380,0,https://www.football-data.co.uk/mmz4281/2526/E0.csv
+england,2026-27,2026-08-21,2026-12-06,140,140,0,https://www.football-data.co.uk/mmz4281/2627/E0.csv

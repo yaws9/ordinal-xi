@@ -1,0 +1,71 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2017-12-07,clubs,UEFA EL,Oestersunds FK,Hertha BSC Berlin,A,4cfdb16987511a80
+2017-12-07,clubs,UEFA EL,FC Fastav Zlin,Lokomotiv Moskva,H,277265fdcbca658d
+2017-11-23,clubs,UEFA EL,Oestersunds FK,Zorya,H,4cfdb16987511a80
+2017-11-23,clubs,UEFA EL,FC Fastav Zlin,Sheriff,A,277265fdcbca658d
+2017-11-02,clubs,UEFA EL,Oestersunds FK,Athletic Club,A,4cfdb16987511a80
+2017-11-02,clubs,UEFA EL,FC Fastav Zlin,København,A,277265fdcbca658d
+2017-10-19,clubs,UEFA EL,Oestersunds FK,Athletic Club,H,4cfdb16987511a80
+2017-10-19,clubs,UEFA EL,FC Fastav Zlin,København,H,277265fdcbca658d
+2017-09-28,clubs,UEFA EL,Oestersunds FK,Hertha BSC Berlin,H,4cfdb16987511a80
+2017-09-28,clubs,UEFA EL,FC Fastav Zlin,Lokomotiv Moskva,A,277265fdcbca658d
+2017-09-14,clubs,UEFA EL,Oestersunds FK,Zorya,A,4cfdb16987511a80
+2017-09-14,clubs,UEFA EL,FC Fastav Zlin,Sheriff,H,277265fdcbca658d
+2017-08-24,clubs,UEFA EL,Rheindorf Altach,Maccabi Tel Aviv,A,4b3ab1e859e27b09
+2017-08-24,clubs,UEFA EL,Oleksandria,BATE,H,8e95f09eacb7842b
+2017-08-24,clubs,UEFA EL,Oestersunds FK,PAOK,H,4cfdb16987511a80
+2017-08-24,clubs,UEFA EL,FC Viitorul Constanta,Salzburg,A,75b2c9928c81bbb4
+2017-08-17,clubs,UEFA EL,Rheindorf Altach,Maccabi Tel Aviv,H,4b3ab1e859e27b09
+2017-08-17,clubs,UEFA EL,Oleksandria,BATE,A,8e95f09eacb7842b
+2017-08-17,clubs,UEFA EL,Oestersunds FK,PAOK,A,4cfdb16987511a80
+2017-08-17,clubs,UEFA EL,FC Viitorul Constanta,Salzburg,H,75b2c9928c81bbb4
+2017-08-03,clubs,UEFA EL,Rheindorf Altach,Gent,H,4b3ab1e859e27b09
+2017-08-03,clubs,UEFA EL,Panionios Gss,Maccabi Tel Aviv,H,2a430a35de6b2e3f
+2017-08-03,clubs,UEFA EL,Oleksandria,Astra Giurgiu,H,8e95f09eacb7842b
+2017-08-03,clubs,UEFA EL,Oestersunds FK,CS Fola Esch,A,4cfdb16987511a80
+2017-08-03,clubs,UEFA EL,Lyngby,Krasnodar,H,afd642a86a11ecce
+2017-08-03,clubs,UEFA EL,Dinamo Bucureşti,Athletic Club,A,3d047f8a1c462581
+2017-08-03,clubs,UEFA EL,Arka Gdynia,Midtjylland,A,25837319716dc6b0
+2017-07-27,clubs,UEFA EL,Rheindorf Altach,Gent,A,4b3ab1e859e27b09
+2017-07-27,clubs,UEFA EL,Panionios Gss,Maccabi Tel Aviv,A,2a430a35de6b2e3f
+2017-07-27,clubs,UEFA EL,Oleksandria,Astra Giurgiu,A,8e95f09eacb7842b
+2017-07-27,clubs,UEFA EL,Oestersunds FK,CS Fola Esch,H,4cfdb16987511a80
+2017-07-27,clubs,UEFA EL,Lyngby,Krasnodar,A,afd642a86a11ecce
+2017-07-27,clubs,UEFA EL,Dinamo Bucureşti,Athletic Club,H,3d047f8a1c462581
+2017-07-27,clubs,UEFA EL,Arka Gdynia,Midtjylland,H,25837319716dc6b0
+2017-07-20,clubs,UEFA EL,VPS,Brøndby,H,cf36eadd29fe5b18
+2017-07-20,clubs,UEFA EL,Rheindorf Altach,Dinamo Brest,A,4b3ab1e859e27b09
+2017-07-20,clubs,UEFA EL,Panionios Gss,Nd Gorica,A,2a430a35de6b2e3f
+2017-07-20,clubs,UEFA EL,Oestersunds FK,Galatasaray,A,4cfdb16987511a80
+2017-07-20,clubs,UEFA EL,Lyngby,Slovan Bratislava,H,afd642a86a11ecce
+2017-07-20,clubs,UEFA EL,Irtysh Pavlodar,Crvena zvezda,A,8012cf82d190e511
+2017-07-20,clubs,UEFA EL,FC Zaria,Apollon,H,c7764556709b5fd9
+2017-07-20,clubs,UEFA EL,Dinamo Brest,Rheindorf Altach,H,cc922694e9152f27
+2017-07-13,clubs,UEFA EL,VPS,Brøndby,A,cf36eadd29fe5b18
+2017-07-13,clubs,UEFA EL,Rheindorf Altach,Dinamo Brest,H,4b3ab1e859e27b09
+2017-07-13,clubs,UEFA EL,Panionios Gss,Nd Gorica,H,2a430a35de6b2e3f
+2017-07-13,clubs,UEFA EL,Oestersunds FK,Galatasaray,H,4cfdb16987511a80
+2017-07-13,clubs,UEFA EL,Norrköping,Riteriai,H,6de6e1f8ea2c151f
+2017-07-13,clubs,UEFA EL,Lyngby,Slovan Bratislava,A,afd642a86a11ecce
+2017-07-13,clubs,UEFA EL,Irtysh Pavlodar,Crvena zvezda,H,8012cf82d190e511
+2017-07-13,clubs,UEFA EL,FC Zaria,Apollon,A,c7764556709b5fd9
+2017-07-13,clubs,UEFA EL,Dinamo Brest,Rheindorf Altach,A,cc922694e9152f27
+2017-07-06,clubs,UEFA EL,VPS,Olimpija,A,cf36eadd29fe5b18
+2017-07-06,clubs,UEFA EL,Rheindorf Altach,Chikhura Sachkhere,H,4b3ab1e859e27b09
+2017-07-06,clubs,UEFA EL,Pelister,Lech Poznań,H,1f40ac960a826a9d
+2017-07-06,clubs,UEFA EL,Norrköping,Prishtina,A,6de6e1f8ea2c151f
+2017-07-06,clubs,UEFA EL,Lyngby,Bangor City,A,afd642a86a11ecce
+2017-07-06,clubs,UEFA EL,Irtysh Pavlodar,FC Dunav Ruse,A,8012cf82d190e511
+2017-07-06,clubs,UEFA EL,Gandzasar FC,Fk Mladost Podgorica,H,4fa63c93238ebf73
+2017-07-06,clubs,UEFA EL,FK Atlantas,FK Kairat,H,02aae2ca99d5fe3e
+2017-07-06,clubs,UEFA EL,Budapesti Vasas,Beitar Jerusalem,H,e86a4164367d0bd6
+2017-06-29,clubs,UEFA EL,VPS,Olimpija,H,cf36eadd29fe5b18
+2017-06-29,clubs,UEFA EL,Rheindorf Altach,Chikhura Sachkhere,A,4b3ab1e859e27b09
+2017-06-29,clubs,UEFA EL,Pelister,Lech Poznań,A,1f40ac960a826a9d
+2017-06-29,clubs,UEFA EL,Norrköping,Prishtina,H,6de6e1f8ea2c151f
+2017-06-29,clubs,UEFA EL,Lyngby,Bangor City,H,afd642a86a11ecce
+2017-06-29,clubs,UEFA EL,Irtysh Pavlodar,FC Dunav Ruse,H,8012cf82d190e511
+2017-06-29,clubs,UEFA EL,Gandzasar FC,Fk Mladost Podgorica,A,4fa63c93238ebf73
+2017-06-29,clubs,UEFA EL,FK Atlantas,FK Kairat,A,02aae2ca99d5fe3e
+2017-06-29,clubs,UEFA EL,FC Zaria,Sarajevo,H,c7764556709b5fd9
+2017-06-29,clubs,UEFA EL,Budapesti Vasas,Beitar Jerusalem,A,e86a4164367d0bd6

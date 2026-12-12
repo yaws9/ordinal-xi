@@ -1,0 +1,2661 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+1992-12-28,clubs,england,Tottenham Hotspur,Nottingham Forest,H,25a0d26910338323
+1992-12-28,clubs,england,Sheffield Wednesday,Southampton,A,5052776f2d98140c
+1992-12-28,clubs,england,Queens Park Rangers,Everton,H,46b23e07d173bd4c
+1992-12-28,clubs,england,Norwich City,Leeds United,A,a1caf3f1280705de
+1992-12-28,clubs,england,Middlesbrough FC,Crystal Palace,H,85d3df3134506c2c
+1992-12-28,clubs,england,Ipswich Town,Blackburn Rovers,H,373890434162dfd7
+1992-12-28,clubs,england,Crystal Palace,Middlesbrough FC,A,a199ecbe76e72e92
+1992-12-28,clubs,england,Blackburn Rovers,Ipswich Town,A,177b934add30b0cc
+1992-12-28,clubs,england,Afc Wimbledon,Chelsea,H,d863e9b57450bd14
+1992-12-27,clubs,turkey,Kocaelispor,Galatasaray,A,23e6e8e445631142
+1992-12-26,clubs,england,Tottenham Hotspur,Norwich City,A,25a0d26910338323
+1992-12-26,clubs,england,Sheffield Wednesday,Manchester United,H,5052776f2d98140c
+1992-12-26,clubs,england,Sheffield United,Manchester City,A,a5931004d8ce1e58
+1992-12-26,clubs,england,Norwich City,Tottenham Hotspur,H,a1caf3f1280705de
+1992-12-26,clubs,england,Middlesbrough FC,Everton,A,85d3df3134506c2c
+1992-12-26,clubs,england,Ipswich Town,Arsenal FC,A,373890434162dfd7
+1992-12-26,clubs,england,Crystal Palace,Afc Wimbledon,H,a199ecbe76e72e92
+1992-12-26,clubs,england,Blackburn Rovers,Leeds United,H,177b934add30b0cc
+1992-12-26,clubs,england,Afc Wimbledon,Crystal Palace,A,d863e9b57450bd14
+1992-12-21,clubs,england,Norwich City,Ipswich Town,H,a1caf3f1280705de
+1992-12-21,clubs,england,Ipswich Town,Norwich City,A,373890434162dfd7
+1992-12-20,clubs,turkey,Trabzonspor,Gaziantepspor,A,1c1547d5b6f6009d
+1992-12-20,clubs,turkey,Sariyer SK,Aydinspor,H,234a68fbb083678a
+1992-12-20,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1992-12-20,clubs,turkey,Konyaspor,Altay Izmir,H,60810f5b599aa592
+1992-12-20,clubs,turkey,Kocaelispor,Karsiyaka SK,A,23e6e8e445631142
+1992-12-20,clubs,turkey,Karsiyaka SK,Kocaelispor,H,966ee1ae2abdf7bc
+1992-12-20,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+1992-12-20,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+1992-12-20,clubs,turkey,Erciyesspor,Fenerbahçe,H,fc73821be616a68d
+1992-12-20,clubs,turkey,Bursaspor,Bakirkoeyspor,A,7b7562c06b8a1f4a
+1992-12-20,clubs,turkey,Bakirkoeyspor,Bursaspor,H,fcfb500cfbfb50ac
+1992-12-20,clubs,turkey,Aydinspor,Sariyer SK,A,f8fe0172eabbceaf
+1992-12-20,clubs,turkey,Altay Izmir,Konyaspor,A,3512008f1ede8764
+1992-12-20,clubs,spain,Sporting Gijon,Cadiz CF,A,23692ccd7bf0969e
+1992-12-20,clubs,spain,Real Oviedo,Burgos CF,H,32ddc885bee8f483
+1992-12-20,clubs,spain,Rayo Vallecano,FC Barcelona,H,8642602af03ae69f
+1992-12-20,clubs,spain,Espanyol,Albacete,H,a5f4b83ebe727ff6
+1992-12-20,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+1992-12-20,clubs,spain,Celta de Vigo,CD Tenerife,H,12b31b4dfb4f7b0d
+1992-12-20,clubs,spain,Cadiz CF,Sporting Gijon,H,bd65d0e716a72833
+1992-12-20,clubs,spain,Burgos CF,Real Oviedo,A,98f62f15cedf4343
+1992-12-20,clubs,spain,Atlético Madrid,CD Logrones,H,1ef82b6cf3def52f
+1992-12-20,clubs,spain,Albacete,Espanyol,A,c4e3d58523be237e
+1992-12-20,clubs,england,Crystal Palace,Leeds United,H,a199ecbe76e72e92
+1992-12-20,clubs,england,Afc Wimbledon,Nottingham Forest,A,d863e9b57450bd14
+1992-12-19,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+1992-12-19,clubs,france,Valenciennes FC,Saint-Étienne,H,0a7b1c31db8ffe0d
+1992-12-19,clubs,france,Toulouse,Nantes,H,b65339060b103baf
+1992-12-19,clubs,france,Strasbourg,SM Caen,A,989ee598a807eef9
+1992-12-19,clubs,france,Sporting Toulon Var,Lens,H,81efc8044de13cc1
+1992-12-19,clubs,france,Saint-Étienne,Valenciennes FC,A,3f47b14ab780ae8f
+1992-12-19,clubs,france,SM Caen,Strasbourg,H,e3ba7ed771d170c5
+1992-12-19,clubs,france,Nimes Olympique,Lille,A,c100465ffa449fef
+1992-12-19,clubs,france,Lille,Nimes Olympique,H,974cd1198b072da2
+1992-12-19,clubs,france,Lens,Sporting Toulon Var,A,b6cd71cad93bcccc
+1992-12-19,clubs,france,Le Havre,Auxerre,A,dcaf867bea8510e3
+1992-12-19,clubs,france,Girondins Bordeaux,FC Metz,A,a890d5fcea13fd8f
+1992-12-19,clubs,france,FC Sochaux,Montpellier,A,96a24f08840ded0b
+1992-12-19,clubs,france,FC Metz,Girondins Bordeaux,H,31dceea6663d8e3c
+1992-12-19,clubs,france,Auxerre,Le Havre,H,d7af7b19f7f8def1
+1992-12-19,clubs,england,Tottenham Hotspur,Oldham Athletic,A,25a0d26910338323
+1992-12-19,clubs,england,Sheffield Wednesday,Queens Park Rangers,H,5052776f2d98140c
+1992-12-19,clubs,england,Sheffield United,Blackburn Rovers,A,a5931004d8ce1e58
+1992-12-19,clubs,england,Queens Park Rangers,Sheffield Wednesday,A,46b23e07d173bd4c
+1992-12-19,clubs,england,Oldham Athletic,Tottenham Hotspur,H,51e94651d4ecdc32
+1992-12-19,clubs,england,Middlesbrough FC,Arsenal FC,A,85d3df3134506c2c
+1992-12-19,clubs,england,Blackburn Rovers,Sheffield United,H,177b934add30b0cc
+1992-12-13,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+1992-12-13,clubs,spain,Rayo Vallecano,CD Tenerife,A,8642602af03ae69f
+1992-12-13,clubs,spain,Espanyol,Sporting Gijon,A,a5f4b83ebe727ff6
+1992-12-13,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+1992-12-13,clubs,spain,Celta de Vigo,Real Madrid,A,12b31b4dfb4f7b0d
+1992-12-13,clubs,spain,Cadiz CF,Burgos CF,A,bd65d0e716a72833
+1992-12-13,clubs,spain,Burgos CF,Cadiz CF,H,98f62f15cedf4343
+1992-12-13,clubs,spain,Atlético Madrid,Osasuna,A,1ef82b6cf3def52f
+1992-12-13,clubs,spain,Albacete,Real Zaragoza,H,c4e3d58523be237e
+1992-12-13,clubs,italy,US Foggia,Juventus FC,H,06fa9faf4bdf34d5
+1992-12-13,clubs,italy,Pescara Calcio,Sampdoria,H,cce17fd9023e1c1a
+1992-12-13,clubs,italy,Inter,Lazio,A,acd92853e730ad67
+1992-12-13,clubs,italy,Genoa,Napoli,H,71bb1761b09d38c9
+1992-12-13,clubs,italy,Cagliari,Udinese,A,2f332565ffb7a651
+1992-12-13,clubs,italy,Atalanta,Brescia Calcio,H,b5a25b171e55ad02
+1992-12-13,clubs,italy,Ancona Calcio,Milan,A,fc48c821843d1704
+1992-12-13,clubs,england,Blackburn Rovers,Liverpool,A,177b934add30b0cc
+1992-12-12,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+1992-12-12,clubs,germany,Karlsruher SC,Borussia Dortmund,A,29cc8ab90bcf2309
+1992-12-12,clubs,germany,KSC Uerdingen 05,1 FC Koeln,A,f384aa7bd4494e08
+1992-12-12,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+1992-12-12,clubs,germany,FC Schalke 04,Bayern München,A,b3cb1e35d67cd10e
+1992-12-12,clubs,germany,Dynamo Dresden,1 FC Kaiserslautern,H,7f53e7db07511528
+1992-12-12,clubs,germany,Bayern München,FC Schalke 04,H,6d3ab0369ba1e3aa
+1992-12-12,clubs,germany,1 FC Kaiserslautern,Dynamo Dresden,A,72eeed5d54256544
+1992-12-12,clubs,france,Valenciennes FC,Olympique Marseille,A,0a7b1c31db8ffe0d
+1992-12-12,clubs,france,Strasbourg,Montpellier,H,989ee598a807eef9
+1992-12-12,clubs,france,Sporting Toulon Var,Le Havre,A,81efc8044de13cc1
+1992-12-12,clubs,france,Saint-Étienne,Lille,H,3f47b14ab780ae8f
+1992-12-12,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+1992-12-12,clubs,france,Nimes Olympique,Auxerre,H,c100465ffa449fef
+1992-12-12,clubs,france,Lille,Saint-Étienne,A,974cd1198b072da2
+1992-12-12,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+1992-12-12,clubs,france,Le Havre,Sporting Toulon Var,H,dcaf867bea8510e3
+1992-12-12,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+1992-12-12,clubs,france,FC Metz,Monaco,A,31dceea6663d8e3c
+1992-12-12,clubs,france,Auxerre,Nimes Olympique,A,d7af7b19f7f8def1
+1992-12-12,clubs,england,Tottenham Hotspur,Arsenal FC,H,25a0d26910338323
+1992-12-12,clubs,england,Sheffield Wednesday,Leeds United,A,5052776f2d98140c
+1992-12-12,clubs,england,Sheffield United,Everton,H,a5931004d8ce1e58
+1992-12-12,clubs,england,Queens Park Rangers,Crystal Palace,H,46b23e07d173bd4c
+1992-12-12,clubs,england,Oldham Athletic,Afc Wimbledon,A,51e94651d4ecdc32
+1992-12-12,clubs,england,Norwich City,Manchester United,A,a1caf3f1280705de
+1992-12-12,clubs,england,Ipswich Town,Manchester City,H,373890434162dfd7
+1992-12-12,clubs,england,Crystal Palace,Queens Park Rangers,A,a199ecbe76e72e92
+1992-12-12,clubs,england,Afc Wimbledon,Oldham Athletic,H,d863e9b57450bd14
+1992-12-11,clubs,germany,Sg Wattenscheid 09,Bochum,H,522825d3d612ed54
+1992-12-11,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+1992-12-11,clubs,germany,Bochum,Sg Wattenscheid 09,A,f586ffaae049a797
+1992-12-11,clubs,germany,1 FC Saarbruecken,1 FC Nuernberg,H,a2a001a5420198b7
+1992-12-11,clubs,germany,1 FC Nuernberg,1 FC Saarbruecken,A,2d772881db7ee61e
+1992-12-11,clubs,england,Middlesbrough FC,Chelsea,H,85d3df3134506c2c
+1992-12-10,clubs,UEFA EL,Vitesse,Real Madrid,A,cafe9140b78a4712
+1992-12-10,clubs,UEFA EL,Sigma Olomouc,Juventus FC,A,64648ab43d848de3
+1992-12-09,clubs,UEFA CL,Rangers,CSKA Moskva,A,33cfe3facc380ec0
+1992-12-09,clubs,UEFA CL,Porto,IFK Göteborg,A,322ab9c19994c276
+1992-12-09,clubs,UEFA CL,PSV,Milan,H,4b6c2d05910d1733
+1992-12-09,clubs,UEFA CL,IFK Göteborg,Porto,H,dba59b9581effe9e
+1992-12-09,clubs,UEFA CL,Club Brugge,Olympique Marseille,A,5e38d613966d61f3
+1992-12-09,clubs,UEFA CL,CSKA Moskva,Rangers,H,e67085300493e4e9
+1992-12-08,clubs,UEFA EL,Standard Liège,Auxerre,A,f779f2d1e24efa7f
+1992-12-08,clubs,UEFA EL,Dinamo Moskva,Benfica,A,3d586b978b1f4093
+1992-12-08,clubs,UEFA EL,Benfica,Dinamo Moskva,H,5aa509b27c251b38
+1992-12-08,clubs,UEFA EL,Auxerre,Standard Liège,H,d7af7b19f7f8def1
+1992-12-08,clubs,UEFA EL,Anderlecht,PSG,H,8e6ad73138ba2487
+1992-12-08,clubs,UEFA EL,1 FC Kaiserslautern,Ajax,H,72eeed5d54256544
+1992-12-06,clubs,turkey,Trabzonspor,Bakirkoeyspor,H,1c1547d5b6f6009d
+1992-12-06,clubs,turkey,Sariyer SK,Altay Izmir,A,234a68fbb083678a
+1992-12-06,clubs,turkey,Mke Ankaraguecue,Konyaspor,H,507b1759dca82a20
+1992-12-06,clubs,turkey,Konyaspor,Mke Ankaraguecue,A,60810f5b599aa592
+1992-12-06,clubs,turkey,Kocaelispor,Genclerbirligi,H,23e6e8e445631142
+1992-12-06,clubs,turkey,Karsiyaka SK,Fenerbahçe,A,966ee1ae2abdf7bc
+1992-12-06,clubs,turkey,Genclerbirligi,Kocaelispor,A,015743e659748b35
+1992-12-06,clubs,turkey,Gaziantepspor,Aydinspor,A,8c2efdad726cc7f7
+1992-12-06,clubs,turkey,Erciyesspor,Bursaspor,A,fc73821be616a68d
+1992-12-06,clubs,turkey,Bursaspor,Erciyesspor,H,7b7562c06b8a1f4a
+1992-12-06,clubs,turkey,Bakirkoeyspor,Trabzonspor,A,fcfb500cfbfb50ac
+1992-12-06,clubs,turkey,Aydinspor,Gaziantepspor,H,f8fe0172eabbceaf
+1992-12-06,clubs,turkey,Altay Izmir,Sariyer SK,H,3512008f1ede8764
+1992-12-06,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+1992-12-06,clubs,spain,Real Oviedo,CD Tenerife,H,32ddc885bee8f483
+1992-12-06,clubs,spain,Rayo Vallecano,Real Madrid,H,8642602af03ae69f
+1992-12-06,clubs,spain,Espanyol,Burgos CF,H,a5f4b83ebe727ff6
+1992-12-06,clubs,spain,Deportivo La Coruna,CD Logrones,A,998b67da988e154f
+1992-12-06,clubs,spain,Celta de Vigo,Real Sociedad,H,12b31b4dfb4f7b0d
+1992-12-06,clubs,spain,Cadiz CF,FC Barcelona,H,bd65d0e716a72833
+1992-12-06,clubs,spain,Burgos CF,Espanyol,A,98f62f15cedf4343
+1992-12-06,clubs,spain,Albacete,Athletic Club,A,c4e3d58523be237e
+1992-12-06,clubs,italy,US Foggia,Torino,A,06fa9faf4bdf34d5
+1992-12-06,clubs,italy,Pescara Calcio,Lazio,H,cce17fd9023e1c1a
+1992-12-06,clubs,italy,Inter,Ancona Calcio,A,acd92853e730ad67
+1992-12-06,clubs,italy,Genoa,Brescia Calcio,A,71bb1761b09d38c9
+1992-12-06,clubs,italy,Cagliari,Napoli,H,2f332565ffb7a651
+1992-12-06,clubs,italy,Atalanta,Sampdoria,A,b5a25b171e55ad02
+1992-12-06,clubs,italy,Ancona Calcio,Inter,H,fc48c821843d1704
+1992-12-06,clubs,germany,FC Schalke 04,1 FC Koeln,H,b3cb1e35d67cd10e
+1992-12-05,clubs,spain,Sporting Gijon,Real Zaragoza,A,23692ccd7bf0969e
+1992-12-05,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+1992-12-05,clubs,germany,Sg Wattenscheid 09,Karlsruher SC,A,522825d3d612ed54
+1992-12-05,clubs,germany,Karlsruher SC,Sg Wattenscheid 09,H,29cc8ab90bcf2309
+1992-12-05,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,A,ece04803587fb1db
+1992-12-05,clubs,germany,Bochum,Bayern München,H,f586ffaae049a797
+1992-12-05,clubs,germany,Bayern München,Bochum,A,6d3ab0369ba1e3aa
+1992-12-05,clubs,germany,1 FC Saarbruecken,Stuttgart,A,a2a001a5420198b7
+1992-12-05,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,H,2d772881db7ee61e
+1992-12-05,clubs,germany,1 FC Kaiserslautern,Eintracht Frankfurt,H,72eeed5d54256544
+1992-12-05,clubs,england,Tottenham Hotspur,Chelsea,H,25a0d26910338323
+1992-12-05,clubs,england,Sheffield Wednesday,Aston Villa,H,5052776f2d98140c
+1992-12-05,clubs,england,Sheffield United,Crystal Palace,A,a5931004d8ce1e58
+1992-12-05,clubs,england,Queens Park Rangers,Oldham Athletic,H,46b23e07d173bd4c
+1992-12-05,clubs,england,Oldham Athletic,Queens Park Rangers,A,51e94651d4ecdc32
+1992-12-05,clubs,england,Norwich City,Afc Wimbledon,H,a1caf3f1280705de
+1992-12-05,clubs,england,Middlesbrough FC,Blackburn Rovers,H,85d3df3134506c2c
+1992-12-05,clubs,england,Ipswich Town,Coventry City,A,373890434162dfd7
+1992-12-05,clubs,england,Crystal Palace,Sheffield United,H,a199ecbe76e72e92
+1992-12-05,clubs,england,Blackburn Rovers,Middlesbrough FC,A,177b934add30b0cc
+1992-12-05,clubs,england,Afc Wimbledon,Norwich City,A,d863e9b57450bd14
+1992-12-04,clubs,germany,KSC Uerdingen 05,Dynamo Dresden,H,f384aa7bd4494e08
+1992-12-04,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+1992-12-04,clubs,germany,Dynamo Dresden,KSC Uerdingen 05,A,7f53e7db07511528
+1992-12-04,clubs,france,Valenciennes FC,Nantes,H,0a7b1c31db8ffe0d
+1992-12-04,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+1992-12-04,clubs,france,Strasbourg,FC Sochaux,H,989ee598a807eef9
+1992-12-04,clubs,france,Sporting Toulon Var,Nimes Olympique,H,81efc8044de13cc1
+1992-12-04,clubs,france,Saint-Étienne,SM Caen,A,3f47b14ab780ae8f
+1992-12-04,clubs,france,SM Caen,Saint-Étienne,H,e3ba7ed771d170c5
+1992-12-04,clubs,france,Nimes Olympique,Sporting Toulon Var,A,c100465ffa449fef
+1992-12-04,clubs,france,Lille,Olympique Marseille,H,974cd1198b072da2
+1992-12-04,clubs,france,Lens,FC Metz,A,b6cd71cad93bcccc
+1992-12-04,clubs,france,Le Havre,Montpellier,A,dcaf867bea8510e3
+1992-12-04,clubs,france,Girondins Bordeaux,PSG,A,a890d5fcea13fd8f
+1992-12-04,clubs,france,FC Sochaux,Strasbourg,A,96a24f08840ded0b
+1992-12-04,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1992-12-03,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+1992-11-29,clubs,turkey,Trabzonspor,Erciyesspor,A,1c1547d5b6f6009d
+1992-11-29,clubs,turkey,Sariyer SK,Mke Ankaraguecue,H,234a68fbb083678a
+1992-11-29,clubs,turkey,Mke Ankaraguecue,Sariyer SK,A,507b1759dca82a20
+1992-11-29,clubs,turkey,Konyaspor,Galatasaray,H,60810f5b599aa592
+1992-11-29,clubs,turkey,Kocaelispor,Beşiktaş,A,23e6e8e445631142
+1992-11-29,clubs,turkey,Karsiyaka SK,Bursaspor,H,966ee1ae2abdf7bc
+1992-11-29,clubs,turkey,Genclerbirligi,Fenerbahçe,H,015743e659748b35
+1992-11-29,clubs,turkey,Gaziantepspor,Altay Izmir,H,8c2efdad726cc7f7
+1992-11-29,clubs,turkey,Erciyesspor,Trabzonspor,H,fc73821be616a68d
+1992-11-29,clubs,turkey,Bursaspor,Karsiyaka SK,A,7b7562c06b8a1f4a
+1992-11-29,clubs,turkey,Bakirkoeyspor,Aydinspor,H,fcfb500cfbfb50ac
+1992-11-29,clubs,turkey,Aydinspor,Bakirkoeyspor,A,f8fe0172eabbceaf
+1992-11-29,clubs,turkey,Altay Izmir,Gaziantepspor,A,3512008f1ede8764
+1992-11-29,clubs,spain,Sporting Gijon,Athletic Club,H,23692ccd7bf0969e
+1992-11-29,clubs,spain,Real Oviedo,Real Madrid,A,32ddc885bee8f483
+1992-11-29,clubs,spain,Rayo Vallecano,Real Sociedad,A,8642602af03ae69f
+1992-11-29,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1992-11-29,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+1992-11-29,clubs,spain,Celta de Vigo,Osasuna,A,12b31b4dfb4f7b0d
+1992-11-29,clubs,spain,Cadiz CF,CD Tenerife,A,bd65d0e716a72833
+1992-11-29,clubs,spain,Burgos CF,Real Zaragoza,H,98f62f15cedf4343
+1992-11-29,clubs,spain,Albacete,CD Logrones,H,c4e3d58523be237e
+1992-11-29,clubs,italy,US Foggia,Pescara Calcio,H,06fa9faf4bdf34d5
+1992-11-29,clubs,italy,Pescara Calcio,US Foggia,A,cce17fd9023e1c1a
+1992-11-29,clubs,italy,Inter,Brescia Calcio,H,acd92853e730ad67
+1992-11-29,clubs,italy,Genoa,Torino,H,71bb1761b09d38c9
+1992-11-29,clubs,italy,Cagliari,Ancona Calcio,A,2f332565ffb7a651
+1992-11-29,clubs,italy,Atalanta,Udinese,H,b5a25b171e55ad02
+1992-11-29,clubs,italy,Ancona Calcio,Cagliari,H,fc48c821843d1704
+1992-11-28,clubs,spain,Sevilla,Atlético Madrid,H,ef97e4a2ea8c284e
+1992-11-28,clubs,spain,Atlético Madrid,Sevilla,A,1ef82b6cf3def52f
+1992-11-28,clubs,germany,Karlsruher SC,Bayern München,A,29cc8ab90bcf2309
+1992-11-28,clubs,germany,KSC Uerdingen 05,Eintracht Frankfurt,A,f384aa7bd4494e08
+1992-11-28,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+1992-11-28,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+1992-11-28,clubs,germany,Bochum,1 FC Koeln,A,f586ffaae049a797
+1992-11-28,clubs,germany,Bayern München,Karlsruher SC,H,6d3ab0369ba1e3aa
+1992-11-28,clubs,germany,1 FC Nuernberg,Borussia Dortmund,A,2d772881db7ee61e
+1992-11-28,clubs,germany,1 FC Kaiserslautern,Hamburger SV,H,72eeed5d54256544
+1992-11-28,clubs,france,Valenciennes FC,Girondins Bordeaux,A,0a7b1c31db8ffe0d
+1992-11-28,clubs,france,Toulouse,Lens,A,b65339060b103baf
+1992-11-28,clubs,france,Strasbourg,Nantes,A,989ee598a807eef9
+1992-11-28,clubs,france,Sporting Toulon Var,Auxerre,A,81efc8044de13cc1
+1992-11-28,clubs,france,Saint-Étienne,Montpellier,H,3f47b14ab780ae8f
+1992-11-28,clubs,france,SM Caen,Olympique Marseille,A,e3ba7ed771d170c5
+1992-11-28,clubs,france,Nimes Olympique,Olympique Lyon,H,c100465ffa449fef
+1992-11-28,clubs,france,Lille,FC Sochaux,A,974cd1198b072da2
+1992-11-28,clubs,france,Lens,Toulouse,H,b6cd71cad93bcccc
+1992-11-28,clubs,france,Le Havre,FC Metz,H,dcaf867bea8510e3
+1992-11-28,clubs,france,Girondins Bordeaux,Valenciennes FC,H,a890d5fcea13fd8f
+1992-11-28,clubs,france,FC Sochaux,Lille,H,96a24f08840ded0b
+1992-11-28,clubs,france,FC Metz,Le Havre,A,31dceea6663d8e3c
+1992-11-28,clubs,france,Auxerre,Sporting Toulon Var,H,d7af7b19f7f8def1
+1992-11-28,clubs,england,Tottenham Hotspur,Manchester City,A,25a0d26910338323
+1992-11-28,clubs,england,Sheffield Wednesday,Afc Wimbledon,A,5052776f2d98140c
+1992-11-28,clubs,england,Sheffield United,Coventry City,H,a5931004d8ce1e58
+1992-11-28,clubs,england,Queens Park Rangers,Blackburn Rovers,A,46b23e07d173bd4c
+1992-11-28,clubs,england,Oldham Athletic,Middlesbrough FC,H,51e94651d4ecdc32
+1992-11-28,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1992-11-28,clubs,england,Middlesbrough FC,Oldham Athletic,A,85d3df3134506c2c
+1992-11-28,clubs,england,Ipswich Town,Everton,H,373890434162dfd7
+1992-11-28,clubs,england,Crystal Palace,Liverpool,A,a199ecbe76e72e92
+1992-11-28,clubs,england,Blackburn Rovers,Queens Park Rangers,H,177b934add30b0cc
+1992-11-28,clubs,england,Afc Wimbledon,Sheffield Wednesday,H,d863e9b57450bd14
+1992-11-27,clubs,germany,Sg Wattenscheid 09,Bayer Leverkusen,H,522825d3d612ed54
+1992-11-27,clubs,germany,FC Schalke 04,Dynamo Dresden,A,b3cb1e35d67cd10e
+1992-11-27,clubs,germany,Dynamo Dresden,FC Schalke 04,H,7f53e7db07511528
+1992-11-27,clubs,germany,1 FC Saarbruecken,Werder Bremen,A,a2a001a5420198b7
+1992-11-26,clubs,UEFA EL,Vitesse,Real Madrid,H,cafe9140b78a4712
+1992-11-25,clubs,UEFA EL,Sigma Olomouc,Juventus FC,H,64648ab43d848de3
+1992-11-25,clubs,UEFA EL,Dinamo Moskva,Benfica,H,3d586b978b1f4093
+1992-11-25,clubs,UEFA EL,Benfica,Dinamo Moskva,A,5aa509b27c251b38
+1992-11-25,clubs,UEFA CL,Rangers,Olympique Marseille,H,33cfe3facc380ec0
+1992-11-25,clubs,UEFA CL,Porto,PSV,H,322ab9c19994c276
+1992-11-25,clubs,UEFA CL,PSV,Porto,A,4b6c2d05910d1733
+1992-11-25,clubs,UEFA CL,IFK Göteborg,Milan,A,dba59b9581effe9e
+1992-11-25,clubs,UEFA CL,Club Brugge,CSKA Moskva,H,5e38d613966d61f3
+1992-11-25,clubs,UEFA CL,CSKA Moskva,Club Brugge,A,e67085300493e4e9
+1992-11-24,clubs,UEFA EL,Standard Liège,Auxerre,H,f779f2d1e24efa7f
+1992-11-24,clubs,UEFA EL,Auxerre,Standard Liège,A,d7af7b19f7f8def1
+1992-11-24,clubs,UEFA EL,Anderlecht,PSG,A,8e6ad73138ba2487
+1992-11-24,clubs,UEFA EL,1 FC Kaiserslautern,Ajax,A,72eeed5d54256544
+1992-11-23,clubs,england,Queens Park Rangers,Liverpool,H,46b23e07d173bd4c
+1992-11-22,clubs,turkey,Trabzonspor,Karsiyaka SK,H,1c1547d5b6f6009d
+1992-11-22,clubs,turkey,Sariyer SK,Konyaspor,A,234a68fbb083678a
+1992-11-22,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,H,507b1759dca82a20
+1992-11-22,clubs,turkey,Konyaspor,Sariyer SK,H,60810f5b599aa592
+1992-11-22,clubs,turkey,Karsiyaka SK,Trabzonspor,A,966ee1ae2abdf7bc
+1992-11-22,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+1992-11-22,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,A,8c2efdad726cc7f7
+1992-11-22,clubs,turkey,Erciyesspor,Aydinspor,A,fc73821be616a68d
+1992-11-22,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+1992-11-22,clubs,turkey,Bakirkoeyspor,Altay Izmir,A,fcfb500cfbfb50ac
+1992-11-22,clubs,turkey,Aydinspor,Erciyesspor,H,f8fe0172eabbceaf
+1992-11-22,clubs,turkey,Altay Izmir,Bakirkoeyspor,H,3512008f1ede8764
+1992-11-22,clubs,spain,Sporting Gijon,CD Logrones,A,23692ccd7bf0969e
+1992-11-22,clubs,spain,Sevilla,Celta de Vigo,A,ef97e4a2ea8c284e
+1992-11-22,clubs,spain,Real Oviedo,Real Sociedad,H,32ddc885bee8f483
+1992-11-22,clubs,spain,Rayo Vallecano,Osasuna,H,8642602af03ae69f
+1992-11-22,clubs,spain,Espanyol,CD Tenerife,H,a5f4b83ebe727ff6
+1992-11-22,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+1992-11-22,clubs,spain,Celta de Vigo,Sevilla,H,12b31b4dfb4f7b0d
+1992-11-22,clubs,spain,Burgos CF,Athletic Club,A,98f62f15cedf4343
+1992-11-22,clubs,spain,Atlético Madrid,Deportivo La Coruna,H,1ef82b6cf3def52f
+1992-11-22,clubs,spain,Albacete,Valencia,A,c4e3d58523be237e
+1992-11-22,clubs,italy,US Foggia,Lazio,H,06fa9faf4bdf34d5
+1992-11-22,clubs,italy,Pescara Calcio,Atalanta,H,cce17fd9023e1c1a
+1992-11-22,clubs,italy,Napoli,Sampdoria,A,616c5c6f73b211dd
+1992-11-22,clubs,italy,Inter,Milan,A,acd92853e730ad67
+1992-11-22,clubs,italy,Genoa,Udinese,A,71bb1761b09d38c9
+1992-11-22,clubs,italy,Cagliari,Parma,H,2f332565ffb7a651
+1992-11-22,clubs,italy,Atalanta,Pescara Calcio,A,b5a25b171e55ad02
+1992-11-22,clubs,italy,Ancona Calcio,Roma,A,fc48c821843d1704
+1992-11-22,clubs,england,Blackburn Rovers,Southampton,A,177b934add30b0cc
+1992-11-21,clubs,spain,Cadiz CF,Real Madrid,H,bd65d0e716a72833
+1992-11-21,clubs,germany,Karlsruher SC,1 FC Koeln,H,29cc8ab90bcf2309
+1992-11-21,clubs,germany,KSC Uerdingen 05,1 FC Kaiserslautern,H,f384aa7bd4494e08
+1992-11-21,clubs,germany,FC Schalke 04,Eintracht Frankfurt,H,b3cb1e35d67cd10e
+1992-11-21,clubs,germany,Borussia M'gladbach,Werder Bremen,A,ece04803587fb1db
+1992-11-21,clubs,germany,Bayern München,Bayer Leverkusen,A,6d3ab0369ba1e3aa
+1992-11-21,clubs,germany,1 FC Kaiserslautern,KSC Uerdingen 05,A,72eeed5d54256544
+1992-11-21,clubs,england,Tottenham Hotspur,Aston Villa,H,25a0d26910338323
+1992-11-21,clubs,england,Sheffield Wednesday,Ipswich Town,H,5052776f2d98140c
+1992-11-21,clubs,england,Sheffield United,Norwich City,A,a5931004d8ce1e58
+1992-11-21,clubs,england,Oldham Athletic,Manchester United,A,51e94651d4ecdc32
+1992-11-21,clubs,england,Norwich City,Sheffield United,H,a1caf3f1280705de
+1992-11-21,clubs,england,Middlesbrough FC,Afc Wimbledon,H,85d3df3134506c2c
+1992-11-21,clubs,england,Ipswich Town,Sheffield Wednesday,A,373890434162dfd7
+1992-11-21,clubs,england,Crystal Palace,Nottingham Forest,H,a199ecbe76e72e92
+1992-11-21,clubs,england,Afc Wimbledon,Middlesbrough FC,A,d863e9b57450bd14
+1992-11-20,clubs,germany,Sg Wattenscheid 09,1 FC Nuernberg,A,522825d3d612ed54
+1992-11-20,clubs,germany,Hamburger SV,1 FC Saarbruecken,A,0dad850772c36082
+1992-11-20,clubs,germany,Dynamo Dresden,Bochum,A,7f53e7db07511528
+1992-11-20,clubs,germany,Bochum,Dynamo Dresden,H,f586ffaae049a797
+1992-11-20,clubs,germany,1 FC Saarbruecken,Hamburger SV,H,a2a001a5420198b7
+1992-11-20,clubs,germany,1 FC Nuernberg,Sg Wattenscheid 09,H,2d772881db7ee61e
+1992-11-20,clubs,france,Valenciennes FC,Monaco,H,0a7b1c31db8ffe0d
+1992-11-20,clubs,france,Toulouse,Sporting Toulon Var,H,b65339060b103baf
+1992-11-20,clubs,france,Strasbourg,Olympique Marseille,H,989ee598a807eef9
+1992-11-20,clubs,france,Sporting Toulon Var,Toulouse,A,81efc8044de13cc1
+1992-11-20,clubs,france,Saint-Étienne,FC Sochaux,A,3f47b14ab780ae8f
+1992-11-20,clubs,france,SM Caen,Nantes,H,e3ba7ed771d170c5
+1992-11-20,clubs,france,Nimes Olympique,FC Metz,A,c100465ffa449fef
+1992-11-20,clubs,france,Lille,Girondins Bordeaux,H,974cd1198b072da2
+1992-11-20,clubs,france,Lens,Montpellier,A,b6cd71cad93bcccc
+1992-11-20,clubs,france,Le Havre,Olympique Lyon,A,dcaf867bea8510e3
+1992-11-20,clubs,france,Girondins Bordeaux,Lille,A,a890d5fcea13fd8f
+1992-11-20,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+1992-11-20,clubs,france,FC Metz,Nimes Olympique,H,31dceea6663d8e3c
+1992-11-19,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+1992-11-14,clubs,turkey,Trabzonspor,Genclerbirligi,A,1c1547d5b6f6009d
+1992-11-14,clubs,turkey,Sariyer SK,Galatasaray,H,234a68fbb083678a
+1992-11-14,clubs,turkey,Mke Ankaraguecue,Bakirkoeyspor,A,507b1759dca82a20
+1992-11-14,clubs,turkey,Konyaspor,Gaziantepspor,A,60810f5b599aa592
+1992-11-14,clubs,turkey,Kocaelispor,Fenerbahçe,H,23e6e8e445631142
+1992-11-14,clubs,turkey,Karsiyaka SK,Aydinspor,H,966ee1ae2abdf7bc
+1992-11-14,clubs,turkey,Genclerbirligi,Trabzonspor,H,015743e659748b35
+1992-11-14,clubs,turkey,Gaziantepspor,Konyaspor,H,8c2efdad726cc7f7
+1992-11-14,clubs,turkey,Erciyesspor,Altay Izmir,H,fc73821be616a68d
+1992-11-14,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+1992-11-14,clubs,turkey,Bakirkoeyspor,Mke Ankaraguecue,H,fcfb500cfbfb50ac
+1992-11-14,clubs,turkey,Aydinspor,Karsiyaka SK,A,f8fe0172eabbceaf
+1992-11-14,clubs,turkey,Altay Izmir,Erciyesspor,A,3512008f1ede8764
+1992-11-14,clubs,germany,Sg Wattenscheid 09,Stuttgart,H,522825d3d612ed54
+1992-11-14,clubs,germany,KSC Uerdingen 05,Hamburger SV,A,f384aa7bd4494e08
+1992-11-14,clubs,germany,Hamburger SV,KSC Uerdingen 05,H,0dad850772c36082
+1992-11-14,clubs,germany,Borussia M'gladbach,1 FC Saarbruecken,H,ece04803587fb1db
+1992-11-14,clubs,germany,Bochum,Eintracht Frankfurt,A,f586ffaae049a797
+1992-11-14,clubs,germany,Bayern München,1 FC Nuernberg,H,6d3ab0369ba1e3aa
+1992-11-14,clubs,germany,1 FC Saarbruecken,Borussia M'gladbach,A,a2a001a5420198b7
+1992-11-14,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+1992-11-13,clubs,germany,Karlsruher SC,Dynamo Dresden,A,29cc8ab90bcf2309
+1992-11-13,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,A,b3cb1e35d67cd10e
+1992-11-13,clubs,germany,Dynamo Dresden,Karlsruher SC,H,7f53e7db07511528
+1992-11-13,clubs,germany,1 FC Kaiserslautern,FC Schalke 04,H,72eeed5d54256544
+1992-11-09,clubs,england,Oldham Athletic,Norwich City,H,51e94651d4ecdc32
+1992-11-09,clubs,england,Norwich City,Oldham Athletic,A,a1caf3f1280705de
+1992-11-08,clubs,turkey,Trabzonspor,Beşiktaş,H,1c1547d5b6f6009d
+1992-11-08,clubs,turkey,Sariyer SK,Gaziantepspor,H,234a68fbb083678a
+1992-11-08,clubs,turkey,Mke Ankaraguecue,Erciyesspor,H,507b1759dca82a20
+1992-11-08,clubs,turkey,Konyaspor,Bakirkoeyspor,H,60810f5b599aa592
+1992-11-08,clubs,turkey,Kocaelispor,Bursaspor,A,23e6e8e445631142
+1992-11-08,clubs,turkey,Karsiyaka SK,Altay Izmir,A,966ee1ae2abdf7bc
+1992-11-08,clubs,turkey,Genclerbirligi,Aydinspor,A,015743e659748b35
+1992-11-08,clubs,turkey,Gaziantepspor,Sariyer SK,A,8c2efdad726cc7f7
+1992-11-08,clubs,turkey,Erciyesspor,Mke Ankaraguecue,A,fc73821be616a68d
+1992-11-08,clubs,turkey,Bursaspor,Kocaelispor,H,7b7562c06b8a1f4a
+1992-11-08,clubs,turkey,Bakirkoeyspor,Konyaspor,A,fcfb500cfbfb50ac
+1992-11-08,clubs,turkey,Aydinspor,Genclerbirligi,H,f8fe0172eabbceaf
+1992-11-08,clubs,turkey,Altay Izmir,Karsiyaka SK,H,3512008f1ede8764
+1992-11-08,clubs,spain,Sporting Gijon,Valencia,H,23692ccd7bf0969e
+1992-11-08,clubs,spain,Sevilla,Rayo Vallecano,H,ef97e4a2ea8c284e
+1992-11-08,clubs,spain,Real Oviedo,Osasuna,A,32ddc885bee8f483
+1992-11-08,clubs,spain,Rayo Vallecano,Sevilla,A,8642602af03ae69f
+1992-11-08,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+1992-11-08,clubs,spain,Deportivo La Coruna,Albacete,A,998b67da988e154f
+1992-11-08,clubs,spain,Celta de Vigo,Atlético Madrid,H,12b31b4dfb4f7b0d
+1992-11-08,clubs,spain,Cadiz CF,Real Sociedad,A,bd65d0e716a72833
+1992-11-08,clubs,spain,Burgos CF,CD Logrones,H,98f62f15cedf4343
+1992-11-08,clubs,spain,Atlético Madrid,Celta de Vigo,A,1ef82b6cf3def52f
+1992-11-08,clubs,spain,Albacete,Deportivo La Coruna,H,c4e3d58523be237e
+1992-11-08,clubs,italy,US Foggia,Atalanta,A,06fa9faf4bdf34d5
+1992-11-08,clubs,italy,Pescara Calcio,Parma,A,cce17fd9023e1c1a
+1992-11-08,clubs,italy,Inter,Sampdoria,H,acd92853e730ad67
+1992-11-08,clubs,italy,Genoa,Cagliari,H,71bb1761b09d38c9
+1992-11-08,clubs,italy,Cagliari,Genoa,A,2f332565ffb7a651
+1992-11-08,clubs,italy,Atalanta,US Foggia,H,b5a25b171e55ad02
+1992-11-08,clubs,italy,Ancona Calcio,Brescia Calcio,H,fc48c821843d1704
+1992-11-08,clubs,england,Sheffield Wednesday,Sheffield United,A,5052776f2d98140c
+1992-11-08,clubs,england,Sheffield United,Sheffield Wednesday,H,a5931004d8ce1e58
+1992-11-07,clubs,france,Valenciennes FC,Lens,A,0a7b1c31db8ffe0d
+1992-11-07,clubs,france,Toulouse,Nimes Olympique,A,b65339060b103baf
+1992-11-07,clubs,france,Strasbourg,Saint-Étienne,A,989ee598a807eef9
+1992-11-07,clubs,france,Sporting Toulon Var,Olympique Lyon,H,81efc8044de13cc1
+1992-11-07,clubs,france,Saint-Étienne,Strasbourg,H,3f47b14ab780ae8f
+1992-11-07,clubs,france,SM Caen,Girondins Bordeaux,A,e3ba7ed771d170c5
+1992-11-07,clubs,france,Nimes Olympique,Toulouse,H,c100465ffa449fef
+1992-11-07,clubs,france,Lille,Monaco,A,974cd1198b072da2
+1992-11-07,clubs,france,Lens,Valenciennes FC,H,b6cd71cad93bcccc
+1992-11-07,clubs,france,Le Havre,PSG,H,dcaf867bea8510e3
+1992-11-07,clubs,france,Girondins Bordeaux,SM Caen,H,a890d5fcea13fd8f
+1992-11-07,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1992-11-07,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+1992-11-07,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+1992-11-07,clubs,england,Tottenham Hotspur,Blackburn Rovers,A,25a0d26910338323
+1992-11-07,clubs,england,Queens Park Rangers,Afc Wimbledon,A,46b23e07d173bd4c
+1992-11-07,clubs,england,Middlesbrough FC,Liverpool,A,85d3df3134506c2c
+1992-11-07,clubs,england,Ipswich Town,Southampton,H,373890434162dfd7
+1992-11-07,clubs,england,Crystal Palace,Chelsea,A,a199ecbe76e72e92
+1992-11-07,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+1992-11-07,clubs,england,Afc Wimbledon,Queens Park Rangers,H,d863e9b57450bd14
+1992-11-05,clubs,UEFA EL,Dinamo Moskva,Torino,H,3d586b978b1f4093
+1992-11-04,clubs,UEFA EL,Vitória Guimarães,Ajax,A,e2722c3009f7f0a9
+1992-11-04,clubs,UEFA EL,Torpedo Moskva,Real Madrid,H,b92ad83d8fd3d092
+1992-11-04,clubs,UEFA EL,Standard Liège,Hearts,H,f779f2d1e24efa7f
+1992-11-04,clubs,UEFA EL,Sigma Olomouc,Fenerbahçe,H,64648ab43d848de3
+1992-11-04,clubs,UEFA EL,Sheffield Wednesday,1 FC Kaiserslautern,H,5052776f2d98140c
+1992-11-04,clubs,UEFA EL,Panathinaikos,Juventus FC,A,f590bb2f39f34480
+1992-11-04,clubs,UEFA EL,København,Auxerre,H,13555809ab935b53
+1992-11-04,clubs,UEFA EL,Hearts,Standard Liège,A,c86386cee80a8ac1
+1992-11-04,clubs,UEFA EL,Dynamo Kyiv,Anderlecht,H,6998da47fb409b76
+1992-11-04,clubs,UEFA EL,Dunakanyar Vac FC,Benfica,H,bb1e614011eee04f
+1992-11-04,clubs,UEFA EL,Benfica,Dunakanyar Vac FC,A,5aa509b27c251b38
+1992-11-04,clubs,UEFA EL,Auxerre,København,A,d7af7b19f7f8def1
+1992-11-04,clubs,UEFA EL,Anderlecht,Dynamo Kyiv,A,8e6ad73138ba2487
+1992-11-04,clubs,UEFA EL,1 FC Kaiserslautern,Sheffield Wednesday,A,72eeed5d54256544
+1992-11-04,clubs,UEFA CL,Slovan Bratislava,Milan,A,5a825ff1d36b30e2
+1992-11-04,clubs,UEFA CL,Sion,Porto,A,dbc100d0ca161cb1
+1992-11-04,clubs,UEFA CL,Rangers,Leeds United,A,33cfe3facc380ec0
+1992-11-04,clubs,UEFA CL,Porto,Sion,H,322ab9c19994c276
+1992-11-04,clubs,UEFA CL,PSV,AEK Athens,H,4b6c2d05910d1733
+1992-11-04,clubs,UEFA CL,Lech Poznań,IFK Göteborg,H,e2e206058c8e7382
+1992-11-04,clubs,UEFA CL,IFK Göteborg,Lech Poznań,A,dba59b9581effe9e
+1992-11-04,clubs,UEFA CL,Dinamo Bucureşti,Olympique Marseille,A,3d047f8a1c462581
+1992-11-04,clubs,UEFA CL,Club Brugge,Austria Wien,A,5e38d613966d61f3
+1992-11-04,clubs,UEFA CL,CSKA Moskva,FC Barcelona,A,e67085300493e4e9
+1992-11-04,clubs,UEFA CL,Austria Wien,Club Brugge,H,ec0a842888b6374b
+1992-11-03,clubs,UEFA EL,Vitesse,Mechelen,A,cafe9140b78a4712
+1992-11-03,clubs,UEFA EL,Mechelen,Vitesse,H,a1e5b338a4fe62a3
+1992-11-03,clubs,UEFA EL,Grasshoppers,Roma,H,52de0be8c9d9ae6d
+1992-11-03,clubs,UEFA EL,Celtic,Borussia Dortmund,H,5ff21c31a72bcce9
+1992-11-03,clubs,UEFA EL,Bk Frem Kobenhavn,Real Zaragoza,A,1dcd34b82cb709f3
+1992-11-02,clubs,england,Crystal Palace,Arsenal FC,H,a199ecbe76e72e92
+1992-11-01,clubs,turkey,Sariyer SK,Bakirkoeyspor,A,234a68fbb083678a
+1992-11-01,clubs,turkey,Mke Ankaraguecue,Karsiyaka SK,A,507b1759dca82a20
+1992-11-01,clubs,turkey,Konyaspor,Erciyesspor,A,60810f5b599aa592
+1992-11-01,clubs,turkey,Karsiyaka SK,Mke Ankaraguecue,H,966ee1ae2abdf7bc
+1992-11-01,clubs,turkey,Genclerbirligi,Altay Izmir,H,015743e659748b35
+1992-11-01,clubs,turkey,Erciyesspor,Konyaspor,H,fc73821be616a68d
+1992-11-01,clubs,turkey,Bakirkoeyspor,Sariyer SK,H,fcfb500cfbfb50ac
+1992-11-01,clubs,turkey,Aydinspor,Beşiktaş,A,f8fe0172eabbceaf
+1992-11-01,clubs,turkey,Altay Izmir,Genclerbirligi,A,3512008f1ede8764
+1992-11-01,clubs,spain,Sporting Gijon,Deportivo La Coruna,A,23692ccd7bf0969e
+1992-11-01,clubs,spain,Sevilla,Real Oviedo,A,ef97e4a2ea8c284e
+1992-11-01,clubs,spain,Real Oviedo,Sevilla,H,32ddc885bee8f483
+1992-11-01,clubs,spain,Rayo Vallecano,Celta de Vigo,H,8642602af03ae69f
+1992-11-01,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1992-11-01,clubs,spain,Deportivo La Coruna,Sporting Gijon,H,998b67da988e154f
+1992-11-01,clubs,spain,Celta de Vigo,Rayo Vallecano,A,12b31b4dfb4f7b0d
+1992-11-01,clubs,spain,Cadiz CF,Osasuna,H,bd65d0e716a72833
+1992-11-01,clubs,spain,Burgos CF,Valencia,A,98f62f15cedf4343
+1992-11-01,clubs,spain,Atlético Madrid,Albacete,H,1ef82b6cf3def52f
+1992-11-01,clubs,spain,Albacete,Atlético Madrid,A,c4e3d58523be237e
+1992-11-01,clubs,italy,US Foggia,Parma,H,06fa9faf4bdf34d5
+1992-11-01,clubs,italy,Pescara Calcio,Inter,H,cce17fd9023e1c1a
+1992-11-01,clubs,italy,Inter,Pescara Calcio,A,acd92853e730ad67
+1992-11-01,clubs,italy,Genoa,Sampdoria,A,71bb1761b09d38c9
+1992-11-01,clubs,italy,Cagliari,Acf Fiorentina,H,2f332565ffb7a651
+1992-11-01,clubs,italy,Atalanta,Napoli,H,b5a25b171e55ad02
+1992-11-01,clubs,italy,Ancona Calcio,Juventus FC,A,fc48c821843d1704
+1992-11-01,clubs,england,Queens Park Rangers,Aston Villa,A,46b23e07d173bd4c
+1992-10-31,clubs,turkey,Trabzonspor,Kocaelispor,A,1c1547d5b6f6009d
+1992-10-31,clubs,turkey,Kocaelispor,Trabzonspor,H,23e6e8e445631142
+1992-10-31,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+1992-10-31,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1992-10-31,clubs,germany,Karlsruher SC,Eintracht Frankfurt,H,29cc8ab90bcf2309
+1992-10-31,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+1992-10-31,clubs,germany,Borussia M'gladbach,Hamburger SV,H,ece04803587fb1db
+1992-10-31,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+1992-10-31,clubs,germany,Bayern München,Stuttgart,A,6d3ab0369ba1e3aa
+1992-10-31,clubs,germany,1 FC Saarbruecken,Borussia Dortmund,H,a2a001a5420198b7
+1992-10-31,clubs,germany,1 FC Nuernberg,1 FC Koeln,H,2d772881db7ee61e
+1992-10-31,clubs,germany,1 FC Kaiserslautern,Bochum,A,72eeed5d54256544
+1992-10-31,clubs,england,Tottenham Hotspur,Liverpool,H,25a0d26910338323
+1992-10-31,clubs,england,Sheffield Wednesday,Blackburn Rovers,H,5052776f2d98140c
+1992-10-31,clubs,england,Sheffield United,Chelsea,A,a5931004d8ce1e58
+1992-10-31,clubs,england,Oldham Athletic,Southampton,A,51e94651d4ecdc32
+1992-10-31,clubs,england,Norwich City,Middlesbrough FC,H,a1caf3f1280705de
+1992-10-31,clubs,england,Middlesbrough FC,Norwich City,A,85d3df3134506c2c
+1992-10-31,clubs,england,Ipswich Town,Nottingham Forest,A,373890434162dfd7
+1992-10-31,clubs,england,Blackburn Rovers,Sheffield Wednesday,A,177b934add30b0cc
+1992-10-31,clubs,england,Afc Wimbledon,Manchester United,A,d863e9b57450bd14
+1992-10-30,clubs,germany,Sg Wattenscheid 09,Werder Bremen,A,522825d3d612ed54
+1992-10-30,clubs,germany,KSC Uerdingen 05,FC Schalke 04,A,f384aa7bd4494e08
+1992-10-30,clubs,germany,FC Schalke 04,KSC Uerdingen 05,H,b3cb1e35d67cd10e
+1992-10-30,clubs,germany,Dynamo Dresden,Bayer Leverkusen,A,7f53e7db07511528
+1992-10-30,clubs,france,Valenciennes FC,Auxerre,H,0a7b1c31db8ffe0d
+1992-10-30,clubs,france,Toulouse,Le Havre,H,b65339060b103baf
+1992-10-30,clubs,france,Strasbourg,Lens,H,989ee598a807eef9
+1992-10-30,clubs,france,Sporting Toulon Var,FC Metz,A,81efc8044de13cc1
+1992-10-30,clubs,france,SM Caen,Monaco,H,e3ba7ed771d170c5
+1992-10-30,clubs,france,Nimes Olympique,PSG,A,c100465ffa449fef
+1992-10-30,clubs,france,Lille,Olympique Lyon,H,974cd1198b072da2
+1992-10-30,clubs,france,Lens,Strasbourg,A,b6cd71cad93bcccc
+1992-10-30,clubs,france,Le Havre,Toulouse,A,dcaf867bea8510e3
+1992-10-30,clubs,france,Girondins Bordeaux,Montpellier,A,a890d5fcea13fd8f
+1992-10-30,clubs,france,FC Sochaux,Olympique Marseille,H,96a24f08840ded0b
+1992-10-30,clubs,france,FC Metz,Sporting Toulon Var,H,31dceea6663d8e3c
+1992-10-30,clubs,france,Auxerre,Valenciennes FC,A,d7af7b19f7f8def1
+1992-10-29,clubs,france,Saint-Étienne,Nantes,H,3f47b14ab780ae8f
+1992-10-25,clubs,spain,Sporting Gijon,Albacete,H,23692ccd7bf0969e
+1992-10-25,clubs,spain,Sevilla,Cadiz CF,H,ef97e4a2ea8c284e
+1992-10-25,clubs,spain,Real Oviedo,Celta de Vigo,A,32ddc885bee8f483
+1992-10-25,clubs,spain,Rayo Vallecano,Atlético Madrid,H,8642602af03ae69f
+1992-10-25,clubs,spain,Espanyol,Osasuna,A,a5f4b83ebe727ff6
+1992-10-25,clubs,spain,Deportivo La Coruna,Burgos CF,A,998b67da988e154f
+1992-10-25,clubs,spain,Celta de Vigo,Real Oviedo,H,12b31b4dfb4f7b0d
+1992-10-25,clubs,spain,Cadiz CF,Sevilla,A,bd65d0e716a72833
+1992-10-25,clubs,spain,Burgos CF,Deportivo La Coruna,H,98f62f15cedf4343
+1992-10-25,clubs,spain,Atlético Madrid,Rayo Vallecano,A,1ef82b6cf3def52f
+1992-10-25,clubs,spain,Albacete,Sporting Gijon,A,c4e3d58523be237e
+1992-10-25,clubs,italy,US Foggia,Ancona Calcio,A,06fa9faf4bdf34d5
+1992-10-25,clubs,italy,Pescara Calcio,Genoa,A,cce17fd9023e1c1a
+1992-10-25,clubs,italy,Inter,Juventus FC,H,acd92853e730ad67
+1992-10-25,clubs,italy,Genoa,Pescara Calcio,H,71bb1761b09d38c9
+1992-10-25,clubs,italy,Cagliari,Brescia Calcio,A,2f332565ffb7a651
+1992-10-25,clubs,italy,Atalanta,Lazio,A,b5a25b171e55ad02
+1992-10-25,clubs,italy,Ancona Calcio,US Foggia,H,fc48c821843d1704
+1992-10-25,clubs,england,Tottenham Hotspur,Afc Wimbledon,A,25a0d26910338323
+1992-10-25,clubs,england,Norwich City,Liverpool,A,a1caf3f1280705de
+1992-10-25,clubs,england,Afc Wimbledon,Tottenham Hotspur,H,d863e9b57450bd14
+1992-10-24,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,A,29cc8ab90bcf2309
+1992-10-24,clubs,germany,KSC Uerdingen 05,Bochum,H,f384aa7bd4494e08
+1992-10-24,clubs,germany,Borussia M'gladbach,Borussia Dortmund,A,ece04803587fb1db
+1992-10-24,clubs,germany,Bochum,KSC Uerdingen 05,A,f586ffaae049a797
+1992-10-24,clubs,germany,Bayern München,Werder Bremen,H,6d3ab0369ba1e3aa
+1992-10-24,clubs,germany,1 FC Kaiserslautern,Karlsruher SC,H,72eeed5d54256544
+1992-10-24,clubs,france,Valenciennes FC,Nimes Olympique,A,0a7b1c31db8ffe0d
+1992-10-24,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+1992-10-24,clubs,france,Strasbourg,Monaco,A,989ee598a807eef9
+1992-10-24,clubs,france,Sporting Toulon Var,PSG,H,81efc8044de13cc1
+1992-10-24,clubs,france,Saint-Étienne,Olympique Marseille,A,3f47b14ab780ae8f
+1992-10-24,clubs,france,SM Caen,Lens,A,e3ba7ed771d170c5
+1992-10-24,clubs,france,Nimes Olympique,Valenciennes FC,H,c100465ffa449fef
+1992-10-24,clubs,france,Lille,Le Havre,A,974cd1198b072da2
+1992-10-24,clubs,france,Lens,SM Caen,H,b6cd71cad93bcccc
+1992-10-24,clubs,france,Le Havre,Lille,H,dcaf867bea8510e3
+1992-10-24,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+1992-10-24,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+1992-10-24,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1992-10-24,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+1992-10-24,clubs,england,Sheffield Wednesday,Middlesbrough FC,A,5052776f2d98140c
+1992-10-24,clubs,england,Sheffield United,Nottingham Forest,H,a5931004d8ce1e58
+1992-10-24,clubs,england,Queens Park Rangers,Leeds United,H,46b23e07d173bd4c
+1992-10-24,clubs,england,Oldham Athletic,Aston Villa,H,51e94651d4ecdc32
+1992-10-24,clubs,england,Middlesbrough FC,Sheffield Wednesday,H,85d3df3134506c2c
+1992-10-24,clubs,england,Ipswich Town,Crystal Palace,H,373890434162dfd7
+1992-10-24,clubs,england,Crystal Palace,Ipswich Town,A,a199ecbe76e72e92
+1992-10-24,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+1992-10-23,clubs,germany,Sg Wattenscheid 09,1 FC Saarbruecken,H,522825d3d612ed54
+1992-10-23,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+1992-10-23,clubs,germany,FC Schalke 04,Hamburger SV,A,b3cb1e35d67cd10e
+1992-10-23,clubs,germany,Dynamo Dresden,1 FC Nuernberg,H,7f53e7db07511528
+1992-10-23,clubs,germany,1 FC Saarbruecken,Sg Wattenscheid 09,A,a2a001a5420198b7
+1992-10-23,clubs,germany,1 FC Nuernberg,Dynamo Dresden,A,2d772881db7ee61e
+1992-10-22,clubs,UEFA EL,Dinamo Moskva,Torino,A,3d586b978b1f4093
+1992-10-22,clubs,UEFA EL,Bk Frem Kobenhavn,Real Zaragoza,H,1dcd34b82cb709f3
+1992-10-21,clubs,england,Middlesbrough FC,Nottingham Forest,A,85d3df3134506c2c
+1992-10-21,clubs,UEFA EL,Vitória Guimarães,Ajax,H,e2722c3009f7f0a9
+1992-10-21,clubs,UEFA EL,Vitesse,Mechelen,H,cafe9140b78a4712
+1992-10-21,clubs,UEFA EL,Torpedo Moskva,Real Madrid,A,b92ad83d8fd3d092
+1992-10-21,clubs,UEFA EL,Standard Liège,Hearts,A,f779f2d1e24efa7f
+1992-10-21,clubs,UEFA EL,Sigma Olomouc,Fenerbahçe,A,64648ab43d848de3
+1992-10-21,clubs,UEFA EL,Mechelen,Vitesse,A,a1e5b338a4fe62a3
+1992-10-21,clubs,UEFA EL,København,Auxerre,A,13555809ab935b53
+1992-10-21,clubs,UEFA EL,Hearts,Standard Liège,H,c86386cee80a8ac1
+1992-10-21,clubs,UEFA EL,Grasshoppers,Roma,A,52de0be8c9d9ae6d
+1992-10-21,clubs,UEFA EL,Dynamo Kyiv,Anderlecht,A,6998da47fb409b76
+1992-10-21,clubs,UEFA EL,Dunakanyar Vac FC,Benfica,A,bb1e614011eee04f
+1992-10-21,clubs,UEFA EL,Auxerre,København,H,d7af7b19f7f8def1
+1992-10-21,clubs,UEFA EL,Anderlecht,Dynamo Kyiv,H,8e6ad73138ba2487
+1992-10-21,clubs,UEFA CL,Slovan Bratislava,Milan,H,5a825ff1d36b30e2
+1992-10-21,clubs,UEFA CL,Sion,Porto,H,dbc100d0ca161cb1
+1992-10-21,clubs,UEFA CL,Rangers,Leeds United,H,33cfe3facc380ec0
+1992-10-21,clubs,UEFA CL,Porto,Sion,A,322ab9c19994c276
+1992-10-21,clubs,UEFA CL,PSV,AEK Athens,A,4b6c2d05910d1733
+1992-10-21,clubs,UEFA CL,Lech Poznań,IFK Göteborg,A,e2e206058c8e7382
+1992-10-21,clubs,UEFA CL,IFK Göteborg,Lech Poznań,H,dba59b9581effe9e
+1992-10-21,clubs,UEFA CL,Dinamo Bucureşti,Olympique Marseille,H,3d047f8a1c462581
+1992-10-21,clubs,UEFA CL,Club Brugge,Austria Wien,H,5e38d613966d61f3
+1992-10-21,clubs,UEFA CL,CSKA Moskva,FC Barcelona,H,e67085300493e4e9
+1992-10-21,clubs,UEFA CL,Austria Wien,Club Brugge,A,ec0a842888b6374b
+1992-10-20,clubs,UEFA EL,Sheffield Wednesday,1 FC Kaiserslautern,A,5052776f2d98140c
+1992-10-20,clubs,UEFA EL,Panathinaikos,Juventus FC,H,f590bb2f39f34480
+1992-10-20,clubs,UEFA EL,Celtic,Borussia Dortmund,A,5ff21c31a72bcce9
+1992-10-20,clubs,UEFA EL,1 FC Kaiserslautern,Sheffield Wednesday,H,72eeed5d54256544
+1992-10-19,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+1992-10-18,clubs,turkey,Sariyer SK,Erciyesspor,H,234a68fbb083678a
+1992-10-18,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+1992-10-18,clubs,turkey,Konyaspor,Karsiyaka SK,H,60810f5b599aa592
+1992-10-18,clubs,turkey,Kocaelispor,Aydinspor,A,23e6e8e445631142
+1992-10-18,clubs,turkey,Karsiyaka SK,Konyaspor,A,966ee1ae2abdf7bc
+1992-10-18,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+1992-10-18,clubs,turkey,Gaziantepspor,Bakirkoeyspor,H,8c2efdad726cc7f7
+1992-10-18,clubs,turkey,Erciyesspor,Sariyer SK,A,fc73821be616a68d
+1992-10-18,clubs,turkey,Bakirkoeyspor,Gaziantepspor,A,fcfb500cfbfb50ac
+1992-10-18,clubs,turkey,Aydinspor,Kocaelispor,H,f8fe0172eabbceaf
+1992-10-18,clubs,spain,Sporting Gijon,Atlético Madrid,A,23692ccd7bf0969e
+1992-10-18,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+1992-10-18,clubs,spain,Real Oviedo,Rayo Vallecano,H,32ddc885bee8f483
+1992-10-18,clubs,spain,Rayo Vallecano,Real Oviedo,A,8642602af03ae69f
+1992-10-18,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+1992-10-18,clubs,spain,Celta de Vigo,Cadiz CF,A,12b31b4dfb4f7b0d
+1992-10-18,clubs,spain,Cadiz CF,Celta de Vigo,H,bd65d0e716a72833
+1992-10-18,clubs,spain,Burgos CF,Albacete,A,98f62f15cedf4343
+1992-10-18,clubs,spain,Atlético Madrid,Sporting Gijon,H,1ef82b6cf3def52f
+1992-10-18,clubs,spain,Albacete,Burgos CF,H,c4e3d58523be237e
+1992-10-18,clubs,italy,US Foggia,Genoa,H,06fa9faf4bdf34d5
+1992-10-18,clubs,italy,Pescara Calcio,Acf Fiorentina,H,cce17fd9023e1c1a
+1992-10-18,clubs,italy,Inter,Roma,A,acd92853e730ad67
+1992-10-18,clubs,italy,Genoa,US Foggia,A,71bb1761b09d38c9
+1992-10-18,clubs,italy,Cagliari,Sampdoria,A,2f332565ffb7a651
+1992-10-18,clubs,italy,Atalanta,Torino,H,b5a25b171e55ad02
+1992-10-18,clubs,italy,Ancona Calcio,Parma,A,fc48c821843d1704
+1992-10-17,clubs,turkey,Trabzonspor,Fenerbahçe,H,1c1547d5b6f6009d
+1992-10-17,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+1992-10-17,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1992-10-17,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+1992-10-17,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+1992-10-17,clubs,germany,Dynamo Dresden,Stuttgart,A,7f53e7db07511528
+1992-10-17,clubs,germany,Bayern München,1 FC Saarbruecken,A,6d3ab0369ba1e3aa
+1992-10-17,clubs,germany,1 FC Saarbruecken,Bayern München,H,a2a001a5420198b7
+1992-10-17,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,H,2d772881db7ee61e
+1992-10-17,clubs,germany,1 FC Kaiserslautern,Bayer Leverkusen,A,72eeed5d54256544
+1992-10-17,clubs,france,Valenciennes FC,Le Havre,H,0a7b1c31db8ffe0d
+1992-10-17,clubs,france,Toulouse,Olympique Lyon,H,b65339060b103baf
+1992-10-17,clubs,france,Strasbourg,Auxerre,H,989ee598a807eef9
+1992-10-17,clubs,france,Sporting Toulon Var,Lille,A,81efc8044de13cc1
+1992-10-17,clubs,france,Saint-Étienne,Girondins Bordeaux,H,3f47b14ab780ae8f
+1992-10-17,clubs,france,SM Caen,Nimes Olympique,H,e3ba7ed771d170c5
+1992-10-17,clubs,france,Nimes Olympique,SM Caen,A,c100465ffa449fef
+1992-10-17,clubs,france,Lille,Sporting Toulon Var,H,974cd1198b072da2
+1992-10-17,clubs,france,Lens,PSG,A,b6cd71cad93bcccc
+1992-10-17,clubs,france,Le Havre,Valenciennes FC,A,dcaf867bea8510e3
+1992-10-17,clubs,france,Girondins Bordeaux,Saint-Étienne,A,a890d5fcea13fd8f
+1992-10-17,clubs,france,FC Sochaux,Monaco,H,96a24f08840ded0b
+1992-10-17,clubs,france,FC Metz,Montpellier,A,31dceea6663d8e3c
+1992-10-17,clubs,france,Auxerre,Strasbourg,A,d7af7b19f7f8def1
+1992-10-17,clubs,england,Tottenham Hotspur,Middlesbrough FC,H,25a0d26910338323
+1992-10-17,clubs,england,Sheffield Wednesday,Oldham Athletic,H,5052776f2d98140c
+1992-10-17,clubs,england,Sheffield United,Leeds United,A,a5931004d8ce1e58
+1992-10-17,clubs,england,Queens Park Rangers,Norwich City,A,46b23e07d173bd4c
+1992-10-17,clubs,england,Oldham Athletic,Sheffield Wednesday,A,51e94651d4ecdc32
+1992-10-17,clubs,england,Norwich City,Queens Park Rangers,H,a1caf3f1280705de
+1992-10-17,clubs,england,Middlesbrough FC,Tottenham Hotspur,A,85d3df3134506c2c
+1992-10-17,clubs,england,Ipswich Town,Chelsea,A,373890434162dfd7
+1992-10-17,clubs,england,Crystal Palace,Manchester City,H,a199ecbe76e72e92
+1992-10-17,clubs,england,Afc Wimbledon,Southampton,A,d863e9b57450bd14
+1992-10-16,clubs,germany,Sg Wattenscheid 09,Borussia M'gladbach,A,522825d3d612ed54
+1992-10-16,clubs,germany,Karlsruher SC,KSC Uerdingen 05,H,29cc8ab90bcf2309
+1992-10-16,clubs,germany,KSC Uerdingen 05,Karlsruher SC,A,f384aa7bd4494e08
+1992-10-16,clubs,germany,FC Schalke 04,Bochum,A,b3cb1e35d67cd10e
+1992-10-16,clubs,germany,Borussia M'gladbach,Sg Wattenscheid 09,H,ece04803587fb1db
+1992-10-16,clubs,germany,Bochum,FC Schalke 04,H,f586ffaae049a797
+1992-10-11,clubs,turkey,Sariyer SK,Karsiyaka SK,A,234a68fbb083678a
+1992-10-11,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+1992-10-11,clubs,turkey,Kocaelispor,Altay Izmir,H,23e6e8e445631142
+1992-10-11,clubs,turkey,Karsiyaka SK,Sariyer SK,H,966ee1ae2abdf7bc
+1992-10-11,clubs,turkey,Genclerbirligi,Konyaspor,H,015743e659748b35
+1992-10-11,clubs,turkey,Gaziantepspor,Erciyesspor,A,8c2efdad726cc7f7
+1992-10-11,clubs,turkey,Erciyesspor,Gaziantepspor,H,fc73821be616a68d
+1992-10-11,clubs,turkey,Bakirkoeyspor,Galatasaray,H,fcfb500cfbfb50ac
+1992-10-11,clubs,turkey,Aydinspor,Fenerbahçe,A,f8fe0172eabbceaf
+1992-10-11,clubs,turkey,Altay Izmir,Kocaelispor,A,3512008f1ede8764
+1992-10-10,clubs,turkey,Trabzonspor,Bursaspor,A,1c1547d5b6f6009d
+1992-10-10,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+1992-10-10,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1992-10-07,clubs,spain,Sporting Gijon,Burgos CF,A,23692ccd7bf0969e
+1992-10-07,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+1992-10-07,clubs,spain,Real Oviedo,Atlético Madrid,H,32ddc885bee8f483
+1992-10-07,clubs,spain,Rayo Vallecano,Cadiz CF,H,8642602af03ae69f
+1992-10-07,clubs,spain,Espanyol,Celta de Vigo,A,a5f4b83ebe727ff6
+1992-10-07,clubs,spain,Deportivo La Coruna,CD Tenerife,A,998b67da988e154f
+1992-10-07,clubs,spain,Celta de Vigo,Espanyol,H,12b31b4dfb4f7b0d
+1992-10-07,clubs,spain,Cadiz CF,Rayo Vallecano,A,bd65d0e716a72833
+1992-10-07,clubs,spain,Burgos CF,Sporting Gijon,H,98f62f15cedf4343
+1992-10-07,clubs,spain,Atlético Madrid,Real Oviedo,A,1ef82b6cf3def52f
+1992-10-07,clubs,spain,Albacete,FC Barcelona,A,c4e3d58523be237e
+1992-10-07,clubs,france,Valenciennes FC,Sporting Toulon Var,A,0a7b1c31db8ffe0d
+1992-10-07,clubs,france,Toulouse,FC Metz,A,b65339060b103baf
+1992-10-07,clubs,france,Strasbourg,Le Havre,A,989ee598a807eef9
+1992-10-07,clubs,france,Sporting Toulon Var,Valenciennes FC,H,81efc8044de13cc1
+1992-10-07,clubs,france,Saint-Étienne,Monaco,A,3f47b14ab780ae8f
+1992-10-07,clubs,france,SM Caen,Auxerre,A,e3ba7ed771d170c5
+1992-10-07,clubs,france,Lille,Nantes,A,974cd1198b072da2
+1992-10-07,clubs,france,Lens,FC Sochaux,H,b6cd71cad93bcccc
+1992-10-07,clubs,france,Le Havre,Strasbourg,H,dcaf867bea8510e3
+1992-10-07,clubs,france,Girondins Bordeaux,Olympique Marseille,H,a890d5fcea13fd8f
+1992-10-07,clubs,france,FC Sochaux,Lens,A,96a24f08840ded0b
+1992-10-07,clubs,france,FC Metz,Toulouse,H,31dceea6663d8e3c
+1992-10-07,clubs,france,Auxerre,SM Caen,H,d7af7b19f7f8def1
+1992-10-06,clubs,france,Nimes Olympique,Montpellier,H,c100465ffa449fef
+1992-10-04,clubs,turkey,Trabzonspor,Galatasaray,A,1c1547d5b6f6009d
+1992-10-04,clubs,turkey,Sariyer SK,Genclerbirligi,H,234a68fbb083678a
+1992-10-04,clubs,turkey,Mke Ankaraguecue,Kocaelispor,H,507b1759dca82a20
+1992-10-04,clubs,turkey,Konyaspor,Beşiktaş,H,60810f5b599aa592
+1992-10-04,clubs,turkey,Kocaelispor,Mke Ankaraguecue,A,23e6e8e445631142
+1992-10-04,clubs,turkey,Karsiyaka SK,Gaziantepspor,A,966ee1ae2abdf7bc
+1992-10-04,clubs,turkey,Genclerbirligi,Sariyer SK,A,015743e659748b35
+1992-10-04,clubs,turkey,Gaziantepspor,Karsiyaka SK,H,8c2efdad726cc7f7
+1992-10-04,clubs,turkey,Erciyesspor,Bakirkoeyspor,A,fc73821be616a68d
+1992-10-04,clubs,turkey,Bursaspor,Aydinspor,A,7b7562c06b8a1f4a
+1992-10-04,clubs,turkey,Bakirkoeyspor,Erciyesspor,H,fcfb500cfbfb50ac
+1992-10-04,clubs,turkey,Aydinspor,Bursaspor,H,f8fe0172eabbceaf
+1992-10-04,clubs,turkey,Altay Izmir,Fenerbahçe,H,3512008f1ede8764
+1992-10-04,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+1992-10-04,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+1992-10-04,clubs,spain,Real Oviedo,Cadiz CF,A,32ddc885bee8f483
+1992-10-04,clubs,spain,Rayo Vallecano,Espanyol,A,8642602af03ae69f
+1992-10-04,clubs,spain,Espanyol,Rayo Vallecano,H,a5f4b83ebe727ff6
+1992-10-04,clubs,spain,Celta de Vigo,Real Zaragoza,A,12b31b4dfb4f7b0d
+1992-10-04,clubs,spain,Cadiz CF,Real Oviedo,H,bd65d0e716a72833
+1992-10-04,clubs,spain,Burgos CF,Atlético Madrid,A,98f62f15cedf4343
+1992-10-04,clubs,spain,Atlético Madrid,Burgos CF,H,1ef82b6cf3def52f
+1992-10-04,clubs,spain,Albacete,CD Tenerife,H,c4e3d58523be237e
+1992-10-04,clubs,italy,US Foggia,Brescia Calcio,A,06fa9faf4bdf34d5
+1992-10-04,clubs,italy,Pescara Calcio,Udinese,A,cce17fd9023e1c1a
+1992-10-04,clubs,italy,Inter,Atalanta,H,acd92853e730ad67
+1992-10-04,clubs,italy,Genoa,Ancona Calcio,H,71bb1761b09d38c9
+1992-10-04,clubs,italy,Cagliari,Roma,H,2f332565ffb7a651
+1992-10-04,clubs,italy,Atalanta,Inter,A,b5a25b171e55ad02
+1992-10-04,clubs,italy,Ancona Calcio,Genoa,A,fc48c821843d1704
+1992-10-04,clubs,france,SM Caen,Le Havre,H,e3ba7ed771d170c5
+1992-10-04,clubs,france,Le Havre,SM Caen,A,dcaf867bea8510e3
+1992-10-04,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1992-10-04,clubs,england,Oldham Athletic,Everton,H,51e94651d4ecdc32
+1992-10-03,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+1992-10-03,clubs,germany,Sg Wattenscheid 09,Borussia Dortmund,H,522825d3d612ed54
+1992-10-03,clubs,germany,Dynamo Dresden,Werder Bremen,H,7f53e7db07511528
+1992-10-03,clubs,germany,Borussia M'gladbach,Bayern München,A,ece04803587fb1db
+1992-10-03,clubs,germany,Bayern München,Borussia M'gladbach,H,6d3ab0369ba1e3aa
+1992-10-03,clubs,germany,1 FC Saarbruecken,1 FC Koeln,A,a2a001a5420198b7
+1992-10-03,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,A,2d772881db7ee61e
+1992-10-03,clubs,germany,1 FC Kaiserslautern,1 FC Nuernberg,H,72eeed5d54256544
+1992-10-03,clubs,france,Valenciennes FC,Toulouse,H,0a7b1c31db8ffe0d
+1992-10-03,clubs,france,Toulouse,Valenciennes FC,A,b65339060b103baf
+1992-10-03,clubs,france,Strasbourg,Nimes Olympique,H,989ee598a807eef9
+1992-10-03,clubs,france,Sporting Toulon Var,FC Sochaux,A,81efc8044de13cc1
+1992-10-03,clubs,france,Saint-Étienne,Olympique Lyon,H,3f47b14ab780ae8f
+1992-10-03,clubs,france,Nimes Olympique,Strasbourg,A,c100465ffa449fef
+1992-10-03,clubs,france,Lille,Lens,H,974cd1198b072da2
+1992-10-03,clubs,france,Lens,Lille,A,b6cd71cad93bcccc
+1992-10-03,clubs,france,Girondins Bordeaux,Nantes,A,a890d5fcea13fd8f
+1992-10-03,clubs,france,FC Sochaux,Sporting Toulon Var,H,96a24f08840ded0b
+1992-10-03,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+1992-10-03,clubs,england,Tottenham Hotspur,Queens Park Rangers,A,25a0d26910338323
+1992-10-03,clubs,england,Sheffield Wednesday,Liverpool,A,5052776f2d98140c
+1992-10-03,clubs,england,Sheffield United,Southampton,H,a5931004d8ce1e58
+1992-10-03,clubs,england,Queens Park Rangers,Tottenham Hotspur,H,46b23e07d173bd4c
+1992-10-03,clubs,england,Norwich City,Blackburn Rovers,A,a1caf3f1280705de
+1992-10-03,clubs,england,Middlesbrough FC,Manchester United,H,85d3df3134506c2c
+1992-10-03,clubs,england,Ipswich Town,Leeds United,H,373890434162dfd7
+1992-10-03,clubs,england,Crystal Palace,Coventry City,A,a199ecbe76e72e92
+1992-10-03,clubs,england,Blackburn Rovers,Norwich City,H,177b934add30b0cc
+1992-10-03,clubs,england,Afc Wimbledon,Aston Villa,H,d863e9b57450bd14
+1992-10-02,clubs,germany,Karlsruher SC,FC Schalke 04,A,29cc8ab90bcf2309
+1992-10-02,clubs,germany,KSC Uerdingen 05,Bayer Leverkusen,H,f384aa7bd4494e08
+1992-10-02,clubs,germany,Hamburger SV,Bochum,H,0dad850772c36082
+1992-10-02,clubs,germany,FC Schalke 04,Karlsruher SC,H,b3cb1e35d67cd10e
+1992-10-02,clubs,germany,Bochum,Hamburger SV,A,f586ffaae049a797
+1992-10-01,clubs,UEFA EL,Spora Luxemburg,Sheffield Wednesday,H,a3e510a89efe0785
+1992-10-01,clubs,UEFA EL,Sheffield Wednesday,Spora Luxemburg,A,5052776f2d98140c
+1992-10-01,clubs,UEFA EL,SM Caen,Real Zaragoza,A,e3ba7ed771d170c5
+1992-10-01,clubs,UEFA EL,PAOK,PSG,H,f7b8af3fa00ec36f
+1992-10-01,clubs,UEFA EL,Norrköping,Torino,A,6de6e1f8ea2c151f
+1992-09-30,clubs,UEFA EL,Widzew Łódź,Eintracht Frankfurt,A,03ef6d42141b49cd
+1992-09-30,clubs,UEFA EL,Vitória Guimarães,Real Sociedad,A,e2722c3009f7f0a9
+1992-09-30,clubs,UEFA EL,Sporting CP,Grasshoppers,H,8dee6fc1aa3a07ce
+1992-09-30,clubs,UEFA EL,Salzburg,Ajax,A,27108673e530744a
+1992-09-30,clubs,UEFA EL,Rosenborg,Dinamo Moskva,H,839e04def0cc0ebb
+1992-09-30,clubs,UEFA EL,Rapid,Dynamo Kyiv,H,9e6d3bf81ac871b7
+1992-09-30,clubs,UEFA EL,Oerebro SK,Mechelen,H,1e50fc25bce0e02b
+1992-09-30,clubs,UEFA EL,Mp Mikkeli,København,H,31b5e70a429a14c5
+1992-09-30,clubs,UEFA EL,Mechelen,Oerebro SK,A,a1e5b338a4fe62a3
+1992-09-30,clubs,UEFA EL,København,Mp Mikkeli,A,13555809ab935b53
+1992-09-30,clubs,UEFA EL,Hearts,Slavia Praha,H,c86386cee80a8ac1
+1992-09-30,clubs,UEFA EL,Groningen,Dunakanyar Vac FC,H,e8808b6119febfdf
+1992-09-30,clubs,UEFA EL,Grasshoppers,Sporting CP,A,52de0be8c9d9ae6d
+1992-09-30,clubs,UEFA EL,FC Wacker Innsbruck,Roma,A,beb9950e9c9fb0be
+1992-09-30,clubs,UEFA EL,Dynamo Kyiv,Rapid,A,6998da47fb409b76
+1992-09-30,clubs,UEFA EL,Dunakanyar Vac FC,Groningen,A,bb1e614011eee04f
+1992-09-30,clubs,UEFA EL,Dinamo Moskva,Rosenborg,A,3d586b978b1f4093
+1992-09-30,clubs,UEFA EL,Celtic,1 FC Koeln,H,5ff21c31a72bcce9
+1992-09-30,clubs,UEFA EL,Botev Plovdiv,Fenerbahçe,H,4e45121868d5191a
+1992-09-30,clubs,UEFA CL,Žalgiris,PSV,H,4597eeb0c75e00ac
+1992-09-30,clubs,UEFA CL,Víkingur Reykjavík,CSKA Moskva,A,daeb2f0ab2c91bf5
+1992-09-30,clubs,UEFA CL,Viking,FC Barcelona,H,806b8577467856de
+1992-09-30,clubs,UEFA CL,Union Luxembourg,Porto,A,6909fd1558951503
+1992-09-30,clubs,UEFA CL,Tavriya Simferopol,Sion,H,9ab76addaf764bbf
+1992-09-30,clubs,UEFA CL,Slovan Bratislava,Ferencváros,A,5a825ff1d36b30e2
+1992-09-30,clubs,UEFA CL,Skonto FC,Lech Poznań,H,8ff260d22852860e
+1992-09-30,clubs,UEFA CL,Sion,Tavriya Simferopol,A,dbc100d0ca161cb1
+1992-09-30,clubs,UEFA CL,Rangers,Lyngby,A,33cfe3facc380ec0
+1992-09-30,clubs,UEFA CL,Porto,Union Luxembourg,H,322ab9c19994c276
+1992-09-30,clubs,UEFA CL,PSV,Žalgiris,A,4b6c2d05910d1733
+1992-09-30,clubs,UEFA CL,Olimpija,Milan,H,46987507449139f8
+1992-09-30,clubs,UEFA CL,Maccabi Tel Aviv,Club Brugge,A,8d812254e1e740c7
+1992-09-30,clubs,UEFA CL,Lyngby,Rangers,H,afd642a86a11ecce
+1992-09-30,clubs,UEFA CL,Lech Poznań,Skonto FC,A,e2e206058c8e7382
+1992-09-30,clubs,UEFA CL,IFK Göteborg,Beşiktaş,A,dba59b9581effe9e
+1992-09-30,clubs,UEFA CL,Glentoran,Olympique Marseille,A,ad051445c146d300
+1992-09-30,clubs,UEFA CL,Ferencváros,Slovan Bratislava,H,91eb5999f9cb9483
+1992-09-30,clubs,UEFA CL,FC Kuusysi,Dinamo Bucureşti,A,e7c4f0a54c1195a6
+1992-09-30,clubs,UEFA CL,Dinamo Bucureşti,FC Kuusysi,H,3d047f8a1c462581
+1992-09-30,clubs,UEFA CL,Club Brugge,Maccabi Tel Aviv,H,5e38d613966d61f3
+1992-09-30,clubs,UEFA CL,CSKA Sofia,Austria Wien,H,dac3a5dcc48cb13f
+1992-09-30,clubs,UEFA CL,CSKA Moskva,Víkingur Reykjavík,H,e67085300493e4e9
+1992-09-30,clubs,UEFA CL,Austria Wien,CSKA Sofia,A,ec0a842888b6374b
+1992-09-30,clubs,UEFA CL,APOEL,AEK Athens,H,bd6e385088e4ef02
+1992-09-29,clubs,UEFA EL,Vitesse,Derry City,A,cafe9140b78a4712
+1992-09-29,clubs,UEFA EL,Torpedo Moskva,Manchester United,H,b92ad83d8fd3d092
+1992-09-29,clubs,UEFA EL,Standard Liège,Portadown,A,f779f2d1e24efa7f
+1992-09-29,clubs,UEFA EL,Sigma Olomouc,FC Universitatea Craiova,A,64648ab43d848de3
+1992-09-29,clubs,UEFA EL,Portadown,Standard Liège,H,ca526a3f25483643
+1992-09-29,clubs,UEFA EL,Panathinaikos,FC Caracal,H,f590bb2f39f34480
+1992-09-29,clubs,UEFA EL,Neuchatel Xamax FCS,Bk Frem Kobenhavn,A,f18c887462251b70
+1992-09-29,clubs,UEFA EL,Hibernian,Anderlecht,A,a2f183d7010409e0
+1992-09-29,clubs,UEFA EL,GKS Katowice,Galatasaray,A,f1670c104e550513
+1992-09-29,clubs,UEFA EL,Fram Reykjavik,1 FC Kaiserslautern,A,34744c3671a64f58
+1992-09-29,clubs,UEFA EL,Floriana,Borussia Dortmund,A,8fa0871052937e9d
+1992-09-29,clubs,UEFA EL,FC Universitatea Craiova,Sigma Olomouc,H,0c19fccf6c41bf65
+1992-09-29,clubs,UEFA EL,FC Timisoara,Real Madrid,A,82570616f161bfe9
+1992-09-29,clubs,UEFA EL,FC Caracal,Panathinaikos,A,080d1a69279bedbb
+1992-09-29,clubs,UEFA EL,Bk Frem Kobenhavn,Neuchatel Xamax FCS,H,1dcd34b82cb709f3
+1992-09-29,clubs,UEFA EL,Auxerre,Lokomotiv Plovdiv,H,d7af7b19f7f8def1
+1992-09-29,clubs,UEFA EL,Anorthosis,Juventus FC,H,e385626a3c41c00f
+1992-09-29,clubs,UEFA EL,Anderlecht,Hibernian,H,8e6ad73138ba2487
+1992-09-29,clubs,UEFA EL,1 FC Kaiserslautern,Fram Reykjavik,H,72eeed5d54256544
+1992-09-27,clubs,turkey,Konyaspor,Kocaelispor,A,60810f5b599aa592
+1992-09-27,clubs,turkey,Kocaelispor,Konyaspor,H,23e6e8e445631142
+1992-09-27,clubs,turkey,Genclerbirligi,Gaziantepspor,H,015743e659748b35
+1992-09-27,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+1992-09-27,clubs,turkey,Bursaspor,Altay Izmir,H,7b7562c06b8a1f4a
+1992-09-27,clubs,turkey,Altay Izmir,Bursaspor,A,3512008f1ede8764
+1992-09-27,clubs,spain,Sporting Gijon,CD Tenerife,A,23692ccd7bf0969e
+1992-09-27,clubs,spain,Real Oviedo,Espanyol,H,32ddc885bee8f483
+1992-09-27,clubs,spain,Rayo Vallecano,Real Zaragoza,H,8642602af03ae69f
+1992-09-27,clubs,spain,Espanyol,Real Oviedo,A,a5f4b83ebe727ff6
+1992-09-27,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+1992-09-27,clubs,spain,Cadiz CF,Atlético Madrid,H,bd65d0e716a72833
+1992-09-27,clubs,spain,Burgos CF,FC Barcelona,A,98f62f15cedf4343
+1992-09-27,clubs,spain,Atlético Madrid,Cadiz CF,A,1ef82b6cf3def52f
+1992-09-27,clubs,italy,US Foggia,Udinese,H,06fa9faf4bdf34d5
+1992-09-27,clubs,italy,Pescara Calcio,Torino,H,cce17fd9023e1c1a
+1992-09-27,clubs,italy,Inter,Acf Fiorentina,H,acd92853e730ad67
+1992-09-27,clubs,italy,Genoa,Lazio,A,71bb1761b09d38c9
+1992-09-27,clubs,italy,Cagliari,Atalanta,A,2f332565ffb7a651
+1992-09-27,clubs,italy,Atalanta,Cagliari,H,b5a25b171e55ad02
+1992-09-27,clubs,italy,Ancona Calcio,Napoli,H,fc48c821843d1704
+1992-09-27,clubs,england,Tottenham Hotspur,Sheffield Wednesday,A,25a0d26910338323
+1992-09-27,clubs,england,Sheffield Wednesday,Tottenham Hotspur,H,5052776f2d98140c
+1992-09-26,clubs,turkey,Trabzonspor,Aydinspor,H,1c1547d5b6f6009d
+1992-09-26,clubs,turkey,Sariyer SK,Beşiktaş,A,234a68fbb083678a
+1992-09-26,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,A,507b1759dca82a20
+1992-09-26,clubs,turkey,Karsiyaka SK,Bakirkoeyspor,H,966ee1ae2abdf7bc
+1992-09-26,clubs,turkey,Erciyesspor,Galatasaray,H,fc73821be616a68d
+1992-09-26,clubs,turkey,Bakirkoeyspor,Karsiyaka SK,A,fcfb500cfbfb50ac
+1992-09-26,clubs,turkey,Aydinspor,Trabzonspor,A,f8fe0172eabbceaf
+1992-09-26,clubs,spain,Sevilla,CD Logrones,H,ef97e4a2ea8c284e
+1992-09-26,clubs,spain,Deportivo La Coruna,Real Sociedad,A,998b67da988e154f
+1992-09-26,clubs,spain,Albacete,Real Madrid,A,c4e3d58523be237e
+1992-09-26,clubs,germany,Sg Wattenscheid 09,Hamburger SV,H,522825d3d612ed54
+1992-09-26,clubs,germany,Karlsruher SC,Bochum,H,29cc8ab90bcf2309
+1992-09-26,clubs,germany,KSC Uerdingen 05,1 FC Nuernberg,A,f384aa7bd4494e08
+1992-09-26,clubs,germany,Hamburger SV,Sg Wattenscheid 09,A,0dad850772c36082
+1992-09-26,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+1992-09-26,clubs,germany,Borussia M'gladbach,1 FC Koeln,H,ece04803587fb1db
+1992-09-26,clubs,germany,Bochum,Karlsruher SC,A,f586ffaae049a797
+1992-09-26,clubs,germany,1 FC Nuernberg,KSC Uerdingen 05,H,2d772881db7ee61e
+1992-09-26,clubs,germany,1 FC Kaiserslautern,Stuttgart,A,72eeed5d54256544
+1992-09-26,clubs,england,Sheffield United,Ipswich Town,A,a5931004d8ce1e58
+1992-09-26,clubs,england,Queens Park Rangers,Manchester United,A,46b23e07d173bd4c
+1992-09-26,clubs,england,Oldham Athletic,Blackburn Rovers,A,51e94651d4ecdc32
+1992-09-26,clubs,england,Norwich City,Coventry City,A,a1caf3f1280705de
+1992-09-26,clubs,england,Middlesbrough FC,Aston Villa,H,85d3df3134506c2c
+1992-09-26,clubs,england,Ipswich Town,Sheffield United,H,373890434162dfd7
+1992-09-26,clubs,england,Crystal Palace,Southampton,H,a199ecbe76e72e92
+1992-09-26,clubs,england,Blackburn Rovers,Oldham Athletic,H,177b934add30b0cc
+1992-09-26,clubs,england,Afc Wimbledon,Liverpool,A,d863e9b57450bd14
+1992-09-25,clubs,germany,Dynamo Dresden,1 FC Saarbruecken,A,7f53e7db07511528
+1992-09-25,clubs,germany,Bayern München,Borussia Dortmund,A,6d3ab0369ba1e3aa
+1992-09-25,clubs,germany,1 FC Saarbruecken,Dynamo Dresden,H,a2a001a5420198b7
+1992-09-25,clubs,france,Valenciennes FC,FC Metz,A,0a7b1c31db8ffe0d
+1992-09-25,clubs,france,Toulouse,PSG,H,b65339060b103baf
+1992-09-25,clubs,france,Strasbourg,Girondins Bordeaux,A,989ee598a807eef9
+1992-09-25,clubs,france,Sporting Toulon Var,SM Caen,H,81efc8044de13cc1
+1992-09-25,clubs,france,Saint-Étienne,Le Havre,A,3f47b14ab780ae8f
+1992-09-25,clubs,france,SM Caen,Sporting Toulon Var,A,e3ba7ed771d170c5
+1992-09-25,clubs,france,Nimes Olympique,FC Sochaux,H,c100465ffa449fef
+1992-09-25,clubs,france,Le Havre,Saint-Étienne,H,dcaf867bea8510e3
+1992-09-25,clubs,france,Girondins Bordeaux,Strasbourg,H,a890d5fcea13fd8f
+1992-09-25,clubs,france,FC Sochaux,Nimes Olympique,A,96a24f08840ded0b
+1992-09-25,clubs,france,FC Metz,Valenciennes FC,H,31dceea6663d8e3c
+1992-09-24,clubs,france,Lille,Auxerre,A,974cd1198b072da2
+1992-09-24,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+1992-09-24,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+1992-09-20,clubs,spain,Sporting Gijon,Real Madrid,H,23692ccd7bf0969e
+1992-09-20,clubs,spain,Real Oviedo,Real Zaragoza,A,32ddc885bee8f483
+1992-09-20,clubs,spain,Rayo Vallecano,Athletic Club,A,8642602af03ae69f
+1992-09-20,clubs,spain,Espanyol,Cadiz CF,H,a5f4b83ebe727ff6
+1992-09-20,clubs,spain,Deportivo La Coruna,Osasuna,H,998b67da988e154f
+1992-09-20,clubs,spain,Cadiz CF,Espanyol,A,bd65d0e716a72833
+1992-09-20,clubs,spain,Burgos CF,CD Tenerife,H,98f62f15cedf4343
+1992-09-20,clubs,spain,Albacete,Real Sociedad,H,c4e3d58523be237e
+1992-09-20,clubs,italy,US Foggia,Roma,A,06fa9faf4bdf34d5
+1992-09-20,clubs,italy,Pescara Calcio,Brescia Calcio,A,cce17fd9023e1c1a
+1992-09-20,clubs,italy,Inter,Napoli,A,acd92853e730ad67
+1992-09-20,clubs,italy,Genoa,Juventus FC,H,71bb1761b09d38c9
+1992-09-20,clubs,italy,Cagliari,Lazio,H,2f332565ffb7a651
+1992-09-20,clubs,italy,Atalanta,Milan,A,b5a25b171e55ad02
+1992-09-20,clubs,italy,Ancona Calcio,Acf Fiorentina,A,fc48c821843d1704
+1992-09-19,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+1992-09-19,clubs,spain,Celta de Vigo,CD Logrones,A,12b31b4dfb4f7b0d
+1992-09-19,clubs,spain,Atlético Madrid,FC Barcelona,H,1ef82b6cf3def52f
+1992-09-19,clubs,germany,Sg Wattenscheid 09,Bayern München,A,522825d3d612ed54
+1992-09-19,clubs,germany,KSC Uerdingen 05,Stuttgart,H,f384aa7bd4494e08
+1992-09-19,clubs,germany,FC Schalke 04,1 FC Nuernberg,H,b3cb1e35d67cd10e
+1992-09-19,clubs,germany,Bayern München,Sg Wattenscheid 09,H,6d3ab0369ba1e3aa
+1992-09-19,clubs,germany,1 FC Saarbruecken,Eintracht Frankfurt,A,a2a001a5420198b7
+1992-09-19,clubs,germany,1 FC Nuernberg,FC Schalke 04,A,2d772881db7ee61e
+1992-09-19,clubs,germany,1 FC Kaiserslautern,Werder Bremen,H,72eeed5d54256544
+1992-09-19,clubs,france,Valenciennes FC,Olympique Lyon,H,0a7b1c31db8ffe0d
+1992-09-19,clubs,france,Toulouse,SM Caen,A,b65339060b103baf
+1992-09-19,clubs,france,Strasbourg,Sporting Toulon Var,H,989ee598a807eef9
+1992-09-19,clubs,france,Sporting Toulon Var,Strasbourg,A,81efc8044de13cc1
+1992-09-19,clubs,france,Saint-Étienne,Nimes Olympique,H,3f47b14ab780ae8f
+1992-09-19,clubs,france,SM Caen,Toulouse,H,e3ba7ed771d170c5
+1992-09-19,clubs,france,Nimes Olympique,Saint-Étienne,A,c100465ffa449fef
+1992-09-19,clubs,france,Lille,FC Metz,H,974cd1198b072da2
+1992-09-19,clubs,france,Lens,Nantes,A,b6cd71cad93bcccc
+1992-09-19,clubs,france,Le Havre,Olympique Marseille,A,dcaf867bea8510e3
+1992-09-19,clubs,france,Girondins Bordeaux,Monaco,H,a890d5fcea13fd8f
+1992-09-19,clubs,france,FC Sochaux,Auxerre,H,96a24f08840ded0b
+1992-09-19,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+1992-09-19,clubs,france,Auxerre,FC Sochaux,A,d7af7b19f7f8def1
+1992-09-19,clubs,england,Tottenham Hotspur,Manchester United,H,25a0d26910338323
+1992-09-19,clubs,england,Sheffield Wednesday,Norwich City,A,5052776f2d98140c
+1992-09-19,clubs,england,Sheffield United,Arsenal FC,H,a5931004d8ce1e58
+1992-09-19,clubs,england,Queens Park Rangers,Middlesbrough FC,H,46b23e07d173bd4c
+1992-09-19,clubs,england,Oldham Athletic,Ipswich Town,H,51e94651d4ecdc32
+1992-09-19,clubs,england,Norwich City,Sheffield Wednesday,H,a1caf3f1280705de
+1992-09-19,clubs,england,Middlesbrough FC,Queens Park Rangers,A,85d3df3134506c2c
+1992-09-19,clubs,england,Ipswich Town,Oldham Athletic,A,373890434162dfd7
+1992-09-19,clubs,england,Crystal Palace,Everton,A,a199ecbe76e72e92
+1992-09-19,clubs,england,Blackburn Rovers,Afc Wimbledon,A,177b934add30b0cc
+1992-09-19,clubs,england,Afc Wimbledon,Blackburn Rovers,H,d863e9b57450bd14
+1992-09-18,clubs,germany,Karlsruher SC,Hamburger SV,A,29cc8ab90bcf2309
+1992-09-18,clubs,germany,Hamburger SV,Karlsruher SC,H,0dad850772c36082
+1992-09-18,clubs,germany,Dynamo Dresden,Borussia M'gladbach,H,7f53e7db07511528
+1992-09-18,clubs,germany,Borussia M'gladbach,Dynamo Dresden,A,ece04803587fb1db
+1992-09-18,clubs,germany,Bochum,Bayer Leverkusen,H,f586ffaae049a797
+1992-09-17,clubs,UEFA EL,Vitória Guimarães,Real Sociedad,H,e2722c3009f7f0a9
+1992-09-16,clubs,UEFA EL,Widzew Łódź,Eintracht Frankfurt,H,03ef6d42141b49cd
+1992-09-16,clubs,UEFA EL,Vitesse,Derry City,H,cafe9140b78a4712
+1992-09-16,clubs,UEFA EL,Torpedo Moskva,Manchester United,A,b92ad83d8fd3d092
+1992-09-16,clubs,UEFA EL,Standard Liège,Portadown,H,f779f2d1e24efa7f
+1992-09-16,clubs,UEFA EL,Sporting CP,Grasshoppers,A,8dee6fc1aa3a07ce
+1992-09-16,clubs,UEFA EL,Spora Luxemburg,Sheffield Wednesday,A,a3e510a89efe0785
+1992-09-16,clubs,UEFA EL,Sheffield Wednesday,Spora Luxemburg,H,5052776f2d98140c
+1992-09-16,clubs,UEFA EL,Rosenborg,Dinamo Moskva,A,839e04def0cc0ebb
+1992-09-16,clubs,UEFA EL,Rapid,Dynamo Kyiv,A,9e6d3bf81ac871b7
+1992-09-16,clubs,UEFA EL,Portadown,Standard Liège,A,ca526a3f25483643
+1992-09-16,clubs,UEFA EL,Panathinaikos,FC Caracal,A,f590bb2f39f34480
+1992-09-16,clubs,UEFA EL,PAOK,PSG,A,f7b8af3fa00ec36f
+1992-09-16,clubs,UEFA EL,Oerebro SK,Mechelen,A,1e50fc25bce0e02b
+1992-09-16,clubs,UEFA EL,Norrköping,Torino,H,6de6e1f8ea2c151f
+1992-09-16,clubs,UEFA EL,Mp Mikkeli,København,A,31b5e70a429a14c5
+1992-09-16,clubs,UEFA EL,Mechelen,Oerebro SK,H,a1e5b338a4fe62a3
+1992-09-16,clubs,UEFA EL,København,Mp Mikkeli,H,13555809ab935b53
+1992-09-16,clubs,UEFA EL,Hearts,Slavia Praha,A,c86386cee80a8ac1
+1992-09-16,clubs,UEFA EL,Groningen,Dunakanyar Vac FC,A,e8808b6119febfdf
+1992-09-16,clubs,UEFA EL,Grasshoppers,Sporting CP,H,52de0be8c9d9ae6d
+1992-09-16,clubs,UEFA EL,GKS Katowice,Galatasaray,H,f1670c104e550513
+1992-09-16,clubs,UEFA EL,FC Wacker Innsbruck,Roma,H,beb9950e9c9fb0be
+1992-09-16,clubs,UEFA EL,FC Timisoara,Real Madrid,H,82570616f161bfe9
+1992-09-16,clubs,UEFA EL,FC Caracal,Panathinaikos,H,080d1a69279bedbb
+1992-09-16,clubs,UEFA EL,Dynamo Kyiv,Rapid,H,6998da47fb409b76
+1992-09-16,clubs,UEFA EL,Dunakanyar Vac FC,Groningen,H,bb1e614011eee04f
+1992-09-16,clubs,UEFA EL,Dinamo Moskva,Rosenborg,H,3d586b978b1f4093
+1992-09-16,clubs,UEFA EL,Botev Plovdiv,Fenerbahçe,A,4e45121868d5191a
+1992-09-16,clubs,UEFA EL,Auxerre,Lokomotiv Plovdiv,A,d7af7b19f7f8def1
+1992-09-16,clubs,UEFA EL,Anorthosis,Juventus FC,A,e385626a3c41c00f
+1992-09-16,clubs,UEFA CL,Žalgiris,PSV,A,4597eeb0c75e00ac
+1992-09-16,clubs,UEFA CL,Víkingur Reykjavík,CSKA Moskva,H,daeb2f0ab2c91bf5
+1992-09-16,clubs,UEFA CL,Viking,FC Barcelona,A,806b8577467856de
+1992-09-16,clubs,UEFA CL,Union Luxembourg,Porto,H,6909fd1558951503
+1992-09-16,clubs,UEFA CL,Tavriya Simferopol,Sion,A,9ab76addaf764bbf
+1992-09-16,clubs,UEFA CL,Slovan Bratislava,Ferencváros,H,5a825ff1d36b30e2
+1992-09-16,clubs,UEFA CL,Skonto FC,Lech Poznań,A,8ff260d22852860e
+1992-09-16,clubs,UEFA CL,Sion,Tavriya Simferopol,H,dbc100d0ca161cb1
+1992-09-16,clubs,UEFA CL,Rangers,Lyngby,H,33cfe3facc380ec0
+1992-09-16,clubs,UEFA CL,Porto,Union Luxembourg,A,322ab9c19994c276
+1992-09-16,clubs,UEFA CL,PSV,Žalgiris,H,4b6c2d05910d1733
+1992-09-16,clubs,UEFA CL,Olimpija,Milan,A,46987507449139f8
+1992-09-16,clubs,UEFA CL,Maccabi Tel Aviv,Club Brugge,H,8d812254e1e740c7
+1992-09-16,clubs,UEFA CL,Lyngby,Rangers,A,afd642a86a11ecce
+1992-09-16,clubs,UEFA CL,Lech Poznań,Skonto FC,H,e2e206058c8e7382
+1992-09-16,clubs,UEFA CL,IFK Göteborg,Beşiktaş,H,dba59b9581effe9e
+1992-09-16,clubs,UEFA CL,Glentoran,Olympique Marseille,H,ad051445c146d300
+1992-09-16,clubs,UEFA CL,Ferencváros,Slovan Bratislava,A,91eb5999f9cb9483
+1992-09-16,clubs,UEFA CL,FC Kuusysi,Dinamo Bucureşti,H,e7c4f0a54c1195a6
+1992-09-16,clubs,UEFA CL,Dinamo Bucureşti,FC Kuusysi,A,3d047f8a1c462581
+1992-09-16,clubs,UEFA CL,Club Brugge,Maccabi Tel Aviv,A,5e38d613966d61f3
+1992-09-16,clubs,UEFA CL,CSKA Sofia,Austria Wien,A,dac3a5dcc48cb13f
+1992-09-16,clubs,UEFA CL,CSKA Moskva,Víkingur Reykjavík,A,e67085300493e4e9
+1992-09-16,clubs,UEFA CL,Austria Wien,CSKA Sofia,H,ec0a842888b6374b
+1992-09-16,clubs,UEFA CL,APOEL,AEK Athens,A,bd6e385088e4ef02
+1992-09-15,clubs,england,Blackburn Rovers,Everton,H,177b934add30b0cc
+1992-09-15,clubs,UEFA EL,Sigma Olomouc,FC Universitatea Craiova,H,64648ab43d848de3
+1992-09-15,clubs,UEFA EL,Salzburg,Ajax,H,27108673e530744a
+1992-09-15,clubs,UEFA EL,SM Caen,Real Zaragoza,H,e3ba7ed771d170c5
+1992-09-15,clubs,UEFA EL,Neuchatel Xamax FCS,Bk Frem Kobenhavn,H,f18c887462251b70
+1992-09-15,clubs,UEFA EL,Hibernian,Anderlecht,H,a2f183d7010409e0
+1992-09-15,clubs,UEFA EL,Fram Reykjavik,1 FC Kaiserslautern,H,34744c3671a64f58
+1992-09-15,clubs,UEFA EL,Floriana,Borussia Dortmund,H,8fa0871052937e9d
+1992-09-15,clubs,UEFA EL,FC Universitatea Craiova,Sigma Olomouc,A,0c19fccf6c41bf65
+1992-09-15,clubs,UEFA EL,Celtic,1 FC Koeln,A,5ff21c31a72bcce9
+1992-09-15,clubs,UEFA EL,Bk Frem Kobenhavn,Neuchatel Xamax FCS,A,1dcd34b82cb709f3
+1992-09-15,clubs,UEFA EL,Anderlecht,Hibernian,A,8e6ad73138ba2487
+1992-09-15,clubs,UEFA EL,1 FC Kaiserslautern,Fram Reykjavik,A,72eeed5d54256544
+1992-09-14,clubs,england,Tottenham Hotspur,Coventry City,A,25a0d26910338323
+1992-09-13,clubs,turkey,Sariyer SK,Kocaelispor,H,234a68fbb083678a
+1992-09-13,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+1992-09-13,clubs,turkey,Kocaelispor,Sariyer SK,A,23e6e8e445631142
+1992-09-13,clubs,turkey,Genclerbirligi,Bakirkoeyspor,A,015743e659748b35
+1992-09-13,clubs,turkey,Bursaspor,Mke Ankaraguecue,A,7b7562c06b8a1f4a
+1992-09-13,clubs,turkey,Bakirkoeyspor,Genclerbirligi,H,fcfb500cfbfb50ac
+1992-09-13,clubs,spain,Sevilla,Deportivo La Coruna,H,ef97e4a2ea8c284e
+1992-09-13,clubs,spain,Real Oviedo,Athletic Club,H,32ddc885bee8f483
+1992-09-13,clubs,spain,Rayo Vallecano,CD Logrones,H,8642602af03ae69f
+1992-09-13,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+1992-09-13,clubs,spain,Deportivo La Coruna,Sevilla,A,998b67da988e154f
+1992-09-13,clubs,spain,Celta de Vigo,Valencia,H,12b31b4dfb4f7b0d
+1992-09-13,clubs,spain,Cadiz CF,Real Zaragoza,H,bd65d0e716a72833
+1992-09-13,clubs,spain,Burgos CF,Real Madrid,A,98f62f15cedf4343
+1992-09-13,clubs,spain,Atlético Madrid,Espanyol,A,1ef82b6cf3def52f
+1992-09-13,clubs,spain,Albacete,Osasuna,A,c4e3d58523be237e
+1992-09-13,clubs,italy,US Foggia,Napoli,H,06fa9faf4bdf34d5
+1992-09-13,clubs,italy,Pescara Calcio,Milan,H,cce17fd9023e1c1a
+1992-09-13,clubs,italy,Inter,Cagliari,H,acd92853e730ad67
+1992-09-13,clubs,italy,Genoa,Roma,H,71bb1761b09d38c9
+1992-09-13,clubs,italy,Cagliari,Inter,A,2f332565ffb7a651
+1992-09-13,clubs,italy,Atalanta,Juventus FC,A,b5a25b171e55ad02
+1992-09-13,clubs,italy,Ancona Calcio,Sampdoria,H,fc48c821843d1704
+1992-09-12,clubs,turkey,Trabzonspor,Altay Izmir,A,1c1547d5b6f6009d
+1992-09-12,clubs,turkey,Konyaspor,Fenerbahçe,H,60810f5b599aa592
+1992-09-12,clubs,turkey,Karsiyaka SK,Erciyesspor,A,966ee1ae2abdf7bc
+1992-09-12,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1992-09-12,clubs,turkey,Erciyesspor,Karsiyaka SK,H,fc73821be616a68d
+1992-09-12,clubs,turkey,Aydinspor,Galatasaray,A,f8fe0172eabbceaf
+1992-09-12,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1992-09-12,clubs,spain,Sporting Gijon,Real Sociedad,A,23692ccd7bf0969e
+1992-09-12,clubs,france,Valenciennes FC,PSG,A,0a7b1c31db8ffe0d
+1992-09-12,clubs,france,Toulouse,Lille,H,b65339060b103baf
+1992-09-12,clubs,france,Strasbourg,Olympique Lyon,A,989ee598a807eef9
+1992-09-12,clubs,france,Sporting Toulon Var,Nantes,H,81efc8044de13cc1
+1992-09-12,clubs,france,Saint-Étienne,Auxerre,A,3f47b14ab780ae8f
+1992-09-12,clubs,france,Nimes Olympique,Olympique Marseille,H,c100465ffa449fef
+1992-09-12,clubs,france,Lille,Toulouse,A,974cd1198b072da2
+1992-09-12,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+1992-09-12,clubs,france,Le Havre,FC Sochaux,H,dcaf867bea8510e3
+1992-09-12,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+1992-09-12,clubs,france,FC Sochaux,Le Havre,A,96a24f08840ded0b
+1992-09-12,clubs,france,Auxerre,Saint-Étienne,H,d7af7b19f7f8def1
+1992-09-12,clubs,england,Sheffield Wednesday,Nottingham Forest,A,5052776f2d98140c
+1992-09-12,clubs,england,Sheffield United,Liverpool,H,a5931004d8ce1e58
+1992-09-12,clubs,england,Queens Park Rangers,Southampton,A,46b23e07d173bd4c
+1992-09-12,clubs,england,Oldham Athletic,Crystal Palace,A,51e94651d4ecdc32
+1992-09-12,clubs,england,Norwich City,Chelsea,A,a1caf3f1280705de
+1992-09-12,clubs,england,Middlesbrough FC,Manchester City,A,85d3df3134506c2c
+1992-09-12,clubs,england,Ipswich Town,Afc Wimbledon,H,373890434162dfd7
+1992-09-12,clubs,england,Crystal Palace,Oldham Athletic,H,a199ecbe76e72e92
+1992-09-12,clubs,england,Blackburn Rovers,Arsenal FC,A,177b934add30b0cc
+1992-09-12,clubs,england,Afc Wimbledon,Ipswich Town,A,d863e9b57450bd14
+1992-09-11,clubs,france,SM Caen,FC Metz,A,e3ba7ed771d170c5
+1992-09-11,clubs,france,FC Metz,SM Caen,H,31dceea6663d8e3c
+1992-09-06,clubs,turkey,Trabzonspor,Mke Ankaraguecue,H,1c1547d5b6f6009d
+1992-09-06,clubs,turkey,Sariyer SK,Fenerbahçe,A,234a68fbb083678a
+1992-09-06,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+1992-09-06,clubs,turkey,Konyaspor,Bursaspor,A,60810f5b599aa592
+1992-09-06,clubs,turkey,Kocaelispor,Gaziantepspor,H,23e6e8e445631142
+1992-09-06,clubs,turkey,Karsiyaka SK,Galatasaray,H,966ee1ae2abdf7bc
+1992-09-06,clubs,turkey,Genclerbirligi,Erciyesspor,H,015743e659748b35
+1992-09-06,clubs,turkey,Gaziantepspor,Kocaelispor,A,8c2efdad726cc7f7
+1992-09-06,clubs,turkey,Erciyesspor,Genclerbirligi,A,fc73821be616a68d
+1992-09-06,clubs,turkey,Bursaspor,Konyaspor,H,7b7562c06b8a1f4a
+1992-09-06,clubs,turkey,Bakirkoeyspor,Beşiktaş,A,fcfb500cfbfb50ac
+1992-09-06,clubs,turkey,Aydinspor,Altay Izmir,H,f8fe0172eabbceaf
+1992-09-06,clubs,turkey,Altay Izmir,Aydinspor,A,3512008f1ede8764
+1992-09-06,clubs,spain,Sporting Gijon,Osasuna,H,23692ccd7bf0969e
+1992-09-06,clubs,spain,Sevilla,Albacete,A,ef97e4a2ea8c284e
+1992-09-06,clubs,spain,Real Oviedo,CD Logrones,A,32ddc885bee8f483
+1992-09-06,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+1992-09-06,clubs,spain,Deportivo La Coruna,Celta de Vigo,H,998b67da988e154f
+1992-09-06,clubs,spain,Celta de Vigo,Deportivo La Coruna,A,12b31b4dfb4f7b0d
+1992-09-06,clubs,spain,Cadiz CF,Athletic Club,A,bd65d0e716a72833
+1992-09-06,clubs,spain,Burgos CF,Real Sociedad,H,98f62f15cedf4343
+1992-09-06,clubs,spain,Atlético Madrid,CD Tenerife,H,1ef82b6cf3def52f
+1992-09-06,clubs,spain,Albacete,Sevilla,H,c4e3d58523be237e
+1992-09-06,clubs,italy,US Foggia,Milan,A,06fa9faf4bdf34d5
+1992-09-06,clubs,italy,Pescara Calcio,Roma,A,cce17fd9023e1c1a
+1992-09-06,clubs,italy,Inter,Udinese,A,acd92853e730ad67
+1992-09-06,clubs,italy,Genoa,Acf Fiorentina,A,71bb1761b09d38c9
+1992-09-06,clubs,italy,Cagliari,Juventus FC,H,2f332565ffb7a651
+1992-09-06,clubs,italy,Atalanta,Parma,H,b5a25b171e55ad02
+1992-09-06,clubs,italy,Ancona Calcio,Torino,A,fc48c821843d1704
+1992-09-05,clubs,spain,Rayo Vallecano,Valencia,A,8642602af03ae69f
+1992-09-05,clubs,germany,Sg Wattenscheid 09,1 FC Koeln,H,522825d3d612ed54
+1992-09-05,clubs,germany,Karlsruher SC,Bayer Leverkusen,A,29cc8ab90bcf2309
+1992-09-05,clubs,germany,KSC Uerdingen 05,Werder Bremen,A,f384aa7bd4494e08
+1992-09-05,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+1992-09-05,clubs,germany,FC Schalke 04,Stuttgart,A,b3cb1e35d67cd10e
+1992-09-05,clubs,germany,Bochum,1 FC Nuernberg,A,f586ffaae049a797
+1992-09-05,clubs,germany,Bayern München,Hamburger SV,H,6d3ab0369ba1e3aa
+1992-09-05,clubs,germany,1 FC Saarbruecken,1 FC Kaiserslautern,H,a2a001a5420198b7
+1992-09-05,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+1992-09-05,clubs,germany,1 FC Kaiserslautern,1 FC Saarbruecken,A,72eeed5d54256544
+1992-09-05,clubs,england,Tottenham Hotspur,Everton,H,25a0d26910338323
+1992-09-05,clubs,england,Sheffield Wednesday,Manchester City,H,5052776f2d98140c
+1992-09-05,clubs,england,Sheffield United,Middlesbrough FC,A,a5931004d8ce1e58
+1992-09-05,clubs,england,Queens Park Rangers,Ipswich Town,H,46b23e07d173bd4c
+1992-09-05,clubs,england,Oldham Athletic,Coventry City,H,51e94651d4ecdc32
+1992-09-05,clubs,england,Norwich City,Southampton,H,a1caf3f1280705de
+1992-09-05,clubs,england,Middlesbrough FC,Sheffield United,H,85d3df3134506c2c
+1992-09-05,clubs,england,Ipswich Town,Queens Park Rangers,A,373890434162dfd7
+1992-09-05,clubs,england,Crystal Palace,Aston Villa,A,a199ecbe76e72e92
+1992-09-05,clubs,england,Blackburn Rovers,Nottingham Forest,H,177b934add30b0cc
+1992-09-05,clubs,england,Afc Wimbledon,Arsenal FC,H,d863e9b57450bd14
+1992-09-04,clubs,germany,Dynamo Dresden,Borussia Dortmund,A,7f53e7db07511528
+1992-09-04,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,H,ece04803587fb1db
+1992-09-04,clubs,france,Nimes Olympique,Girondins Bordeaux,A,c100465ffa449fef
+1992-09-04,clubs,france,Girondins Bordeaux,Nimes Olympique,H,a890d5fcea13fd8f
+1992-09-02,clubs,germany,KSC Uerdingen 05,1 FC Saarbruecken,H,f384aa7bd4494e08
+1992-09-02,clubs,germany,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+1992-09-02,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+1992-09-02,clubs,germany,Bayern München,1 FC Koeln,A,6d3ab0369ba1e3aa
+1992-09-02,clubs,germany,1 FC Saarbruecken,KSC Uerdingen 05,A,a2a001a5420198b7
+1992-09-02,clubs,france,Valenciennes FC,Montpellier,A,0a7b1c31db8ffe0d
+1992-09-02,clubs,france,Toulouse,FC Sochaux,A,b65339060b103baf
+1992-09-02,clubs,france,Strasbourg,FC Metz,H,989ee598a807eef9
+1992-09-02,clubs,france,Sporting Toulon Var,Saint-Étienne,A,81efc8044de13cc1
+1992-09-02,clubs,france,Saint-Étienne,Sporting Toulon Var,H,3f47b14ab780ae8f
+1992-09-02,clubs,france,SM Caen,Olympique Lyon,H,e3ba7ed771d170c5
+1992-09-02,clubs,france,Lens,Monaco,A,b6cd71cad93bcccc
+1992-09-02,clubs,france,Le Havre,Nantes,A,dcaf867bea8510e3
+1992-09-02,clubs,france,FC Sochaux,Toulouse,H,96a24f08840ded0b
+1992-09-02,clubs,france,FC Metz,Strasbourg,A,31dceea6663d8e3c
+1992-09-02,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+1992-09-02,clubs,england,Tottenham Hotspur,Sheffield United,H,25a0d26910338323
+1992-09-02,clubs,england,Sheffield Wednesday,Coventry City,H,5052776f2d98140c
+1992-09-02,clubs,england,Sheffield United,Tottenham Hotspur,A,a5931004d8ce1e58
+1992-09-02,clubs,england,Queens Park Rangers,Arsenal FC,H,46b23e07d173bd4c
+1992-09-02,clubs,england,Crystal Palace,Manchester United,A,a199ecbe76e72e92
+1992-09-02,clubs,UEFA CL,Valletta FC,Maccabi Tel Aviv,A,38cb42b90696062d
+1992-09-02,clubs,UEFA CL,Tavriya Simferopol,Shelbourne,H,9ab76addaf764bbf
+1992-09-02,clubs,UEFA CL,Skonto FC,KÍ,H,8ff260d22852860e
+1992-09-02,clubs,UEFA CL,Shelbourne,Tavriya Simferopol,A,2e5cd8563f796957
+1992-09-02,clubs,UEFA CL,Olimpija,Flora,A,46987507449139f8
+1992-09-02,clubs,UEFA CL,Maccabi Tel Aviv,Valletta FC,H,8d812254e1e740c7
+1992-09-02,clubs,UEFA CL,KÍ,Skonto FC,A,48ce3f4edcd7f163
+1992-09-02,clubs,UEFA CL,Flora,Olimpija,H,cab8d84f5f3df7e0
+1992-09-01,clubs,germany,Sg Wattenscheid 09,Dynamo Dresden,A,522825d3d612ed54
+1992-09-01,clubs,germany,Karlsruher SC,1 FC Nuernberg,H,29cc8ab90bcf2309
+1992-09-01,clubs,germany,FC Schalke 04,Werder Bremen,H,b3cb1e35d67cd10e
+1992-09-01,clubs,germany,Dynamo Dresden,Sg Wattenscheid 09,H,7f53e7db07511528
+1992-09-01,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+1992-09-01,clubs,germany,1 FC Nuernberg,Karlsruher SC,A,2d772881db7ee61e
+1992-09-01,clubs,germany,1 FC Kaiserslautern,Borussia M'gladbach,H,72eeed5d54256544
+1992-09-01,clubs,france,Lille,PSG,H,974cd1198b072da2
+1992-09-01,clubs,england,Oldham Athletic,Leeds United,H,51e94651d4ecdc32
+1992-09-01,clubs,england,Middlesbrough FC,Ipswich Town,H,85d3df3134506c2c
+1992-09-01,clubs,england,Ipswich Town,Middlesbrough FC,A,373890434162dfd7
+1992-09-01,clubs,england,Afc Wimbledon,Manchester City,H,d863e9b57450bd14
+1992-08-31,clubs,england,Norwich City,Nottingham Forest,H,a1caf3f1280705de
+1992-08-30,clubs,turkey,Trabzonspor,Konyaspor,A,1c1547d5b6f6009d
+1992-08-30,clubs,turkey,Sariyer SK,Bursaspor,H,234a68fbb083678a
+1992-08-30,clubs,turkey,Mke Ankaraguecue,Aydinspor,H,507b1759dca82a20
+1992-08-30,clubs,turkey,Konyaspor,Trabzonspor,H,60810f5b599aa592
+1992-08-30,clubs,turkey,Kocaelispor,Bakirkoeyspor,A,23e6e8e445631142
+1992-08-30,clubs,turkey,Karsiyaka SK,Genclerbirligi,H,966ee1ae2abdf7bc
+1992-08-30,clubs,turkey,Genclerbirligi,Karsiyaka SK,A,015743e659748b35
+1992-08-30,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+1992-08-30,clubs,turkey,Erciyesspor,Beşiktaş,H,fc73821be616a68d
+1992-08-30,clubs,turkey,Bursaspor,Sariyer SK,A,7b7562c06b8a1f4a
+1992-08-30,clubs,turkey,Bakirkoeyspor,Kocaelispor,H,fcfb500cfbfb50ac
+1992-08-30,clubs,turkey,Aydinspor,Mke Ankaraguecue,A,f8fe0172eabbceaf
+1992-08-30,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+1992-08-30,clubs,england,Tottenham Hotspur,Ipswich Town,A,25a0d26910338323
+1992-08-30,clubs,england,Ipswich Town,Tottenham Hotspur,H,373890434162dfd7
+1992-08-29,clubs,germany,Sg Wattenscheid 09,Eintracht Frankfurt,H,522825d3d612ed54
+1992-08-29,clubs,germany,Karlsruher SC,Stuttgart,A,29cc8ab90bcf2309
+1992-08-29,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+1992-08-29,clubs,germany,FC Schalke 04,1 FC Saarbruecken,A,b3cb1e35d67cd10e
+1992-08-29,clubs,germany,Dynamo Dresden,Bayern München,A,7f53e7db07511528
+1992-08-29,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+1992-08-29,clubs,germany,Bayern München,Dynamo Dresden,H,6d3ab0369ba1e3aa
+1992-08-29,clubs,germany,1 FC Saarbruecken,FC Schalke 04,H,a2a001a5420198b7
+1992-08-29,clubs,germany,1 FC Kaiserslautern,Borussia Dortmund,A,72eeed5d54256544
+1992-08-29,clubs,france,Valenciennes FC,Lille,H,0a7b1c31db8ffe0d
+1992-08-29,clubs,france,Toulouse,Strasbourg,H,b65339060b103baf
+1992-08-29,clubs,france,Strasbourg,Toulouse,A,989ee598a807eef9
+1992-08-29,clubs,france,Sporting Toulon Var,Montpellier,H,81efc8044de13cc1
+1992-08-29,clubs,france,Saint-Étienne,Lens,A,3f47b14ab780ae8f
+1992-08-29,clubs,france,SM Caen,PSG,A,e3ba7ed771d170c5
+1992-08-29,clubs,france,Nimes Olympique,Nantes,H,c100465ffa449fef
+1992-08-29,clubs,france,Lille,Valenciennes FC,A,974cd1198b072da2
+1992-08-29,clubs,france,Lens,Saint-Étienne,H,b6cd71cad93bcccc
+1992-08-29,clubs,france,Le Havre,Monaco,H,dcaf867bea8510e3
+1992-08-29,clubs,france,Girondins Bordeaux,Auxerre,A,a890d5fcea13fd8f
+1992-08-29,clubs,france,FC Sochaux,FC Metz,A,96a24f08840ded0b
+1992-08-29,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+1992-08-29,clubs,france,Auxerre,Girondins Bordeaux,H,d7af7b19f7f8def1
+1992-08-29,clubs,england,Sheffield Wednesday,Arsenal FC,A,5052776f2d98140c
+1992-08-29,clubs,england,Sheffield United,Aston Villa,H,a5931004d8ce1e58
+1992-08-29,clubs,england,Queens Park Rangers,Chelsea,A,46b23e07d173bd4c
+1992-08-29,clubs,england,Oldham Athletic,Manchester City,A,51e94651d4ecdc32
+1992-08-29,clubs,england,Norwich City,Crystal Palace,A,a1caf3f1280705de
+1992-08-29,clubs,england,Middlesbrough FC,Southampton,A,85d3df3134506c2c
+1992-08-29,clubs,england,Crystal Palace,Norwich City,H,a199ecbe76e72e92
+1992-08-29,clubs,england,Blackburn Rovers,Coventry City,A,177b934add30b0cc
+1992-08-29,clubs,england,Afc Wimbledon,Everton,A,d863e9b57450bd14
+1992-08-28,clubs,germany,KSC Uerdingen 05,Borussia M'gladbach,A,f384aa7bd4494e08
+1992-08-28,clubs,germany,Borussia M'gladbach,KSC Uerdingen 05,H,ece04803587fb1db
+1992-08-28,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,H,2d772881db7ee61e
+1992-08-27,clubs,germany,Bayern München,Eintracht Frankfurt,A,6d3ab0369ba1e3aa
+1992-08-26,clubs,germany,Sg Wattenscheid 09,1 FC Kaiserslautern,A,522825d3d612ed54
+1992-08-26,clubs,germany,Karlsruher SC,Werder Bremen,H,29cc8ab90bcf2309
+1992-08-26,clubs,germany,Dynamo Dresden,1 FC Koeln,H,7f53e7db07511528
+1992-08-26,clubs,germany,Bochum,1 FC Saarbruecken,H,f586ffaae049a797
+1992-08-26,clubs,germany,1 FC Saarbruecken,Bochum,A,a2a001a5420198b7
+1992-08-26,clubs,germany,1 FC Kaiserslautern,Sg Wattenscheid 09,H,72eeed5d54256544
+1992-08-26,clubs,england,Queens Park Rangers,Coventry City,A,46b23e07d173bd4c
+1992-08-26,clubs,england,Oldham Athletic,Arsenal FC,A,51e94651d4ecdc32
+1992-08-26,clubs,england,Norwich City,Manchester City,A,a1caf3f1280705de
+1992-08-26,clubs,england,Blackburn Rovers,Chelsea,A,177b934add30b0cc
+1992-08-25,clubs,germany,KSC Uerdingen 05,Borussia Dortmund,H,f384aa7bd4494e08
+1992-08-25,clubs,germany,Hamburger SV,1 FC Nuernberg,H,0dad850772c36082
+1992-08-25,clubs,germany,FC Schalke 04,Borussia M'gladbach,H,b3cb1e35d67cd10e
+1992-08-25,clubs,germany,Borussia M'gladbach,FC Schalke 04,A,ece04803587fb1db
+1992-08-25,clubs,germany,1 FC Nuernberg,Hamburger SV,A,2d772881db7ee61e
+1992-08-25,clubs,england,Tottenham Hotspur,Leeds United,A,25a0d26910338323
+1992-08-25,clubs,england,Sheffield Wednesday,Crystal Palace,A,5052776f2d98140c
+1992-08-25,clubs,england,Sheffield United,Afc Wimbledon,H,a5931004d8ce1e58
+1992-08-25,clubs,england,Ipswich Town,Liverpool,H,373890434162dfd7
+1992-08-25,clubs,england,Crystal Palace,Sheffield Wednesday,H,a199ecbe76e72e92
+1992-08-25,clubs,england,Afc Wimbledon,Sheffield United,A,d863e9b57450bd14
+1992-08-23,clubs,turkey,Trabzonspor,Sariyer SK,H,1c1547d5b6f6009d
+1992-08-23,clubs,turkey,Sariyer SK,Trabzonspor,A,234a68fbb083678a
+1992-08-23,clubs,turkey,Mke Ankaraguecue,Altay Izmir,A,507b1759dca82a20
+1992-08-23,clubs,turkey,Konyaspor,Aydinspor,A,60810f5b599aa592
+1992-08-23,clubs,turkey,Kocaelispor,Erciyesspor,H,23e6e8e445631142
+1992-08-23,clubs,turkey,Karsiyaka SK,Beşiktaş,A,966ee1ae2abdf7bc
+1992-08-23,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+1992-08-23,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+1992-08-23,clubs,turkey,Erciyesspor,Kocaelispor,A,fc73821be616a68d
+1992-08-23,clubs,turkey,Bursaspor,Gaziantepspor,H,7b7562c06b8a1f4a
+1992-08-23,clubs,turkey,Bakirkoeyspor,Fenerbahçe,A,fcfb500cfbfb50ac
+1992-08-23,clubs,turkey,Aydinspor,Konyaspor,H,f8fe0172eabbceaf
+1992-08-23,clubs,turkey,Altay Izmir,Mke Ankaraguecue,H,3512008f1ede8764
+1992-08-22,clubs,germany,Karlsruher SC,1 FC Saarbruecken,A,29cc8ab90bcf2309
+1992-08-22,clubs,germany,FC Schalke 04,Borussia Dortmund,A,b3cb1e35d67cd10e
+1992-08-22,clubs,germany,Borussia M'gladbach,Bochum,H,ece04803587fb1db
+1992-08-22,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+1992-08-22,clubs,germany,Bayern München,1 FC Kaiserslautern,H,6d3ab0369ba1e3aa
+1992-08-22,clubs,germany,1 FC Saarbruecken,Karlsruher SC,H,a2a001a5420198b7
+1992-08-22,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+1992-08-22,clubs,germany,1 FC Kaiserslautern,Bayern München,A,72eeed5d54256544
+1992-08-22,clubs,france,Valenciennes FC,SM Caen,A,0a7b1c31db8ffe0d
+1992-08-22,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+1992-08-22,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+1992-08-22,clubs,france,Sporting Toulon Var,Girondins Bordeaux,A,81efc8044de13cc1
+1992-08-22,clubs,france,Saint-Étienne,Toulouse,H,3f47b14ab780ae8f
+1992-08-22,clubs,france,SM Caen,Valenciennes FC,H,e3ba7ed771d170c5
+1992-08-22,clubs,france,Nimes Olympique,Monaco,A,c100465ffa449fef
+1992-08-22,clubs,france,Lille,Montpellier,A,974cd1198b072da2
+1992-08-22,clubs,france,Lens,Le Havre,H,b6cd71cad93bcccc
+1992-08-22,clubs,france,Le Havre,Lens,A,dcaf867bea8510e3
+1992-08-22,clubs,france,Girondins Bordeaux,Sporting Toulon Var,H,a890d5fcea13fd8f
+1992-08-22,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+1992-08-22,clubs,france,FC Metz,Olympique Marseille,A,31dceea6663d8e3c
+1992-08-22,clubs,england,Tottenham Hotspur,Crystal Palace,H,25a0d26910338323
+1992-08-22,clubs,england,Sheffield Wednesday,Chelsea,H,5052776f2d98140c
+1992-08-22,clubs,england,Sheffield United,Queens Park Rangers,A,a5931004d8ce1e58
+1992-08-22,clubs,england,Queens Park Rangers,Sheffield United,H,46b23e07d173bd4c
+1992-08-22,clubs,england,Oldham Athletic,Nottingham Forest,H,51e94651d4ecdc32
+1992-08-22,clubs,england,Norwich City,Everton,H,a1caf3f1280705de
+1992-08-22,clubs,england,Middlesbrough FC,Leeds United,H,85d3df3134506c2c
+1992-08-22,clubs,england,Ipswich Town,Manchester United,A,373890434162dfd7
+1992-08-22,clubs,england,Crystal Palace,Tottenham Hotspur,A,a199ecbe76e72e92
+1992-08-22,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+1992-08-22,clubs,england,Afc Wimbledon,Coventry City,H,d863e9b57450bd14
+1992-08-21,clubs,germany,Sg Wattenscheid 09,KSC Uerdingen 05,H,522825d3d612ed54
+1992-08-21,clubs,germany,KSC Uerdingen 05,Sg Wattenscheid 09,A,f384aa7bd4494e08
+1992-08-21,clubs,germany,Hamburger SV,Dynamo Dresden,A,0dad850772c36082
+1992-08-21,clubs,germany,Dynamo Dresden,Hamburger SV,H,7f53e7db07511528
+1992-08-21,clubs,france,Auxerre,Nantes,A,d7af7b19f7f8def1
+1992-08-19,clubs,england,Tottenham Hotspur,Coventry City,H,25a0d26910338323
+1992-08-19,clubs,england,Sheffield Wednesday,Nottingham Forest,H,5052776f2d98140c
+1992-08-19,clubs,england,Sheffield United,Liverpool,A,a5931004d8ce1e58
+1992-08-19,clubs,england,Queens Park Rangers,Southampton,H,46b23e07d173bd4c
+1992-08-19,clubs,england,Oldham Athletic,Crystal Palace,H,51e94651d4ecdc32
+1992-08-19,clubs,england,Norwich City,Chelsea,H,a1caf3f1280705de
+1992-08-19,clubs,england,Middlesbrough FC,Manchester City,H,85d3df3134506c2c
+1992-08-19,clubs,england,Crystal Palace,Oldham Athletic,A,a199ecbe76e72e92
+1992-08-19,clubs,UEFA CL,Valletta FC,Maccabi Tel Aviv,H,38cb42b90696062d
+1992-08-19,clubs,UEFA CL,Tavriya Simferopol,Shelbourne,A,9ab76addaf764bbf
+1992-08-19,clubs,UEFA CL,Skonto FC,KÍ,A,8ff260d22852860e
+1992-08-19,clubs,UEFA CL,Shelbourne,Tavriya Simferopol,H,2e5cd8563f796957
+1992-08-19,clubs,UEFA CL,Olimpija,Flora,H,46987507449139f8
+1992-08-19,clubs,UEFA CL,Maccabi Tel Aviv,Valletta FC,A,8d812254e1e740c7
+1992-08-19,clubs,UEFA CL,KÍ,Skonto FC,H,48ce3f4edcd7f163
+1992-08-19,clubs,UEFA CL,Flora,Olimpija,A,cab8d84f5f3df7e0
+1992-08-18,clubs,england,Ipswich Town,Afc Wimbledon,A,373890434162dfd7
+1992-08-18,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+1992-08-18,clubs,england,Afc Wimbledon,Ipswich Town,H,d863e9b57450bd14
+1992-08-17,clubs,england,Queens Park Rangers,Manchester City,A,46b23e07d173bd4c
+1992-08-15,clubs,germany,Sg Wattenscheid 09,FC Schalke 04,A,522825d3d612ed54
+1992-08-15,clubs,germany,Karlsruher SC,Borussia M'gladbach,H,29cc8ab90bcf2309
+1992-08-15,clubs,germany,KSC Uerdingen 05,Bayern München,H,f384aa7bd4494e08
+1992-08-15,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+1992-08-15,clubs,germany,FC Schalke 04,Sg Wattenscheid 09,H,b3cb1e35d67cd10e
+1992-08-15,clubs,germany,Dynamo Dresden,Eintracht Frankfurt,A,7f53e7db07511528
+1992-08-15,clubs,germany,Borussia M'gladbach,Karlsruher SC,A,ece04803587fb1db
+1992-08-15,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1992-08-15,clubs,germany,Bayern München,KSC Uerdingen 05,A,6d3ab0369ba1e3aa
+1992-08-15,clubs,france,Valenciennes FC,Strasbourg,H,0a7b1c31db8ffe0d
+1992-08-15,clubs,france,Toulouse,Montpellier,H,b65339060b103baf
+1992-08-15,clubs,france,Strasbourg,Valenciennes FC,A,989ee598a807eef9
+1992-08-15,clubs,france,Sporting Toulon Var,Olympique Marseille,H,81efc8044de13cc1
+1992-08-15,clubs,france,Saint-Étienne,FC Metz,A,3f47b14ab780ae8f
+1992-08-15,clubs,france,SM Caen,Lille,A,e3ba7ed771d170c5
+1992-08-15,clubs,france,Nimes Olympique,Lens,H,c100465ffa449fef
+1992-08-15,clubs,france,Lille,SM Caen,H,974cd1198b072da2
+1992-08-15,clubs,france,Lens,Nimes Olympique,A,b6cd71cad93bcccc
+1992-08-15,clubs,france,FC Sochaux,PSG,A,96a24f08840ded0b
+1992-08-15,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+1992-08-15,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+1992-08-15,clubs,england,Tottenham Hotspur,Southampton,A,25a0d26910338323
+1992-08-15,clubs,england,Sheffield Wednesday,Everton,A,5052776f2d98140c
+1992-08-15,clubs,england,Sheffield United,Manchester United,H,a5931004d8ce1e58
+1992-08-15,clubs,england,Oldham Athletic,Chelsea,A,51e94651d4ecdc32
+1992-08-15,clubs,england,Norwich City,Arsenal FC,A,a1caf3f1280705de
+1992-08-15,clubs,england,Middlesbrough FC,Coventry City,A,85d3df3134506c2c
+1992-08-15,clubs,england,Ipswich Town,Aston Villa,H,373890434162dfd7
+1992-08-15,clubs,england,Crystal Palace,Blackburn Rovers,H,a199ecbe76e72e92
+1992-08-15,clubs,england,Blackburn Rovers,Crystal Palace,A,177b934add30b0cc
+1992-08-15,clubs,england,Afc Wimbledon,Leeds United,A,d863e9b57450bd14
+1992-08-14,clubs,germany,1 FC Saarbruecken,Bayer Leverkusen,A,a2a001a5420198b7
+1992-08-14,clubs,germany,1 FC Nuernberg,Werder Bremen,H,2d772881db7ee61e
+1992-08-14,clubs,germany,1 FC Kaiserslautern,1 FC Koeln,H,72eeed5d54256544
+1992-08-14,clubs,france,Le Havre,Girondins Bordeaux,H,dcaf867bea8510e3
+1992-08-14,clubs,france,Girondins Bordeaux,Le Havre,A,a890d5fcea13fd8f
+1992-08-08,clubs,france,Valenciennes FC,FC Sochaux,A,0a7b1c31db8ffe0d
+1992-08-08,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+1992-08-08,clubs,france,Strasbourg,Lille,H,989ee598a807eef9
+1992-08-08,clubs,france,Sporting Toulon Var,Monaco,A,81efc8044de13cc1
+1992-08-08,clubs,france,Saint-Étienne,PSG,H,3f47b14ab780ae8f
+1992-08-08,clubs,france,SM Caen,Montpellier,A,e3ba7ed771d170c5
+1992-08-08,clubs,france,Nimes Olympique,Le Havre,A,c100465ffa449fef
+1992-08-08,clubs,france,Lille,Strasbourg,A,974cd1198b072da2
+1992-08-08,clubs,france,Lens,Auxerre,H,b6cd71cad93bcccc
+1992-08-08,clubs,france,Le Havre,Nimes Olympique,H,dcaf867bea8510e3
+1992-08-08,clubs,france,Girondins Bordeaux,Olympique Lyon,H,a890d5fcea13fd8f
+1992-08-08,clubs,france,FC Sochaux,Valenciennes FC,H,96a24f08840ded0b
+1992-08-08,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1992-08-08,clubs,france,Auxerre,Lens,A,d7af7b19f7f8def1
+1992-06-07,clubs,spain,Sporting Gijon,Cadiz CF,A,23692ccd7bf0969e
+1992-06-07,clubs,spain,Sevilla,Real Valladolid,A,ef97e4a2ea8c284e
+1992-06-07,clubs,spain,Real Valladolid,Sevilla,H,483cca08a44a67f8
+1992-06-07,clubs,spain,Real Oviedo,Burgos CF,H,32ddc885bee8f483
+1992-06-07,clubs,spain,Espanyol,Real Sociedad,A,a5f4b83ebe727ff6
+1992-06-07,clubs,spain,Deportivo La Coruna,Osasuna,A,998b67da988e154f
+1992-06-07,clubs,spain,Cadiz CF,Sporting Gijon,H,bd65d0e716a72833
+1992-06-07,clubs,spain,Burgos CF,Real Oviedo,A,98f62f15cedf4343
+1992-06-07,clubs,spain,Atlético Madrid,Albacete,H,1ef82b6cf3def52f
+1992-06-07,clubs,spain,Athletic Club,FC Barcelona,A,3bb43948b1939e13
+1992-06-07,clubs,spain,Albacete,Atlético Madrid,A,c4e3d58523be237e
+1992-05-31,clubs,spain,Sporting Gijon,CD Tenerife,H,23692ccd7bf0969e
+1992-05-31,clubs,spain,Sevilla,Cadiz CF,H,ef97e4a2ea8c284e
+1992-05-31,clubs,spain,Real Valladolid,Athletic Club,A,483cca08a44a67f8
+1992-05-31,clubs,spain,Real Oviedo,Albacete,A,32ddc885bee8f483
+1992-05-31,clubs,spain,Espanyol,FC Barcelona,H,a5f4b83ebe727ff6
+1992-05-31,clubs,spain,Deportivo La Coruna,Atlético Madrid,H,998b67da988e154f
+1992-05-31,clubs,spain,Cadiz CF,Sevilla,A,bd65d0e716a72833
+1992-05-31,clubs,spain,Burgos CF,Real Zaragoza,H,98f62f15cedf4343
+1992-05-31,clubs,spain,Atlético Madrid,Deportivo La Coruna,A,1ef82b6cf3def52f
+1992-05-31,clubs,spain,Athletic Club,Real Valladolid,H,3bb43948b1939e13
+1992-05-31,clubs,spain,Albacete,Real Oviedo,H,c4e3d58523be237e
+1992-05-24,clubs,spain,Sevilla,CD Tenerife,A,ef97e4a2ea8c284e
+1992-05-24,clubs,spain,Real Valladolid,FC Barcelona,H,483cca08a44a67f8
+1992-05-24,clubs,spain,Real Oviedo,Deportivo La Coruna,H,32ddc885bee8f483
+1992-05-24,clubs,spain,Espanyol,Mallorca,H,a5f4b83ebe727ff6
+1992-05-24,clubs,spain,Deportivo La Coruna,Real Oviedo,A,998b67da988e154f
+1992-05-24,clubs,spain,Cadiz CF,Athletic Club,H,bd65d0e716a72833
+1992-05-24,clubs,spain,Burgos CF,Real Sociedad,A,98f62f15cedf4343
+1992-05-24,clubs,spain,Atlético Madrid,CD Logrones,H,1ef82b6cf3def52f
+1992-05-24,clubs,spain,Athletic Club,Cadiz CF,A,3bb43948b1939e13
+1992-05-24,clubs,spain,Albacete,Real Zaragoza,A,c4e3d58523be237e
+1992-05-24,clubs,italy,US Foggia,Milan,H,06fa9faf4bdf34d5
+1992-05-24,clubs,italy,US Cremonese,Sampdoria,A,6615ec7986778352
+1992-05-24,clubs,italy,Inter,Atalanta,H,acd92853e730ad67
+1992-05-24,clubs,italy,Hellas Verona,Juventus FC,H,e6029dd87d0c4790
+1992-05-24,clubs,italy,Genoa,Napoli,A,71bb1761b09d38c9
+1992-05-24,clubs,italy,Cagliari,Lazio,H,2f332565ffb7a651
+1992-05-24,clubs,italy,Ascoli Calcio,Torino,A,55fba681b4f8db29
+1992-05-24,clubs,italy,As Bari,Roma,A,f13d9b6fa3b70646
+1992-05-23,clubs,spain,Sporting Gijon,Valencia,A,23692ccd7bf0969e
+1992-05-17,clubs,turkey,Trabzonspor,Altay Izmir,H,1c1547d5b6f6009d
+1992-05-17,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+1992-05-17,clubs,turkey,Konyaspor,Aydinspor,H,60810f5b599aa592
+1992-05-17,clubs,turkey,Genclerbirligi,Boluspor,A,015743e659748b35
+1992-05-17,clubs,turkey,Bursaspor,Mke Ankaraguecue,A,7b7562c06b8a1f4a
+1992-05-17,clubs,turkey,Boluspor,Genclerbirligi,H,5cf8f091085d9e15
+1992-05-17,clubs,turkey,Bakirkoeyspor,Galatasaray,H,fcfb500cfbfb50ac
+1992-05-17,clubs,turkey,Aydinspor,Konyaspor,A,f8fe0172eabbceaf
+1992-05-17,clubs,turkey,Altay Izmir,Trabzonspor,A,3512008f1ede8764
+1992-05-17,clubs,spain,Sporting Gijon,Osasuna,H,23692ccd7bf0969e
+1992-05-17,clubs,spain,Sevilla,Valencia,H,ef97e4a2ea8c284e
+1992-05-17,clubs,spain,Real Valladolid,Cadiz CF,H,483cca08a44a67f8
+1992-05-17,clubs,spain,Real Oviedo,CD Logrones,A,32ddc885bee8f483
+1992-05-17,clubs,spain,Espanyol,Burgos CF,A,a5f4b83ebe727ff6
+1992-05-17,clubs,spain,Deportivo La Coruna,Real Zaragoza,H,998b67da988e154f
+1992-05-17,clubs,spain,Cadiz CF,Real Valladolid,A,bd65d0e716a72833
+1992-05-17,clubs,spain,Burgos CF,Espanyol,H,98f62f15cedf4343
+1992-05-17,clubs,spain,Athletic Club,CD Tenerife,H,3bb43948b1939e13
+1992-05-17,clubs,spain,Albacete,Real Sociedad,H,c4e3d58523be237e
+1992-05-17,clubs,italy,US Foggia,Genoa,A,06fa9faf4bdf34d5
+1992-05-17,clubs,italy,US Cremonese,Roma,H,6615ec7986778352
+1992-05-17,clubs,italy,Inter,As Bari,A,acd92853e730ad67
+1992-05-17,clubs,italy,Hellas Verona,Milan,A,e6029dd87d0c4790
+1992-05-17,clubs,italy,Genoa,US Foggia,H,71bb1761b09d38c9
+1992-05-17,clubs,italy,Cagliari,Juventus FC,A,2f332565ffb7a651
+1992-05-17,clubs,italy,Ascoli Calcio,Parma,H,55fba681b4f8db29
+1992-05-17,clubs,italy,As Bari,Inter,H,f13d9b6fa3b70646
+1992-05-16,clubs,turkey,Sariyer SK,Beşiktaş,A,234a68fbb083678a
+1992-05-16,clubs,turkey,Samsunspor,Adana Demirspor,A,ae9156800b369f56
+1992-05-16,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+1992-05-16,clubs,turkey,Adana Demirspor,Samsunspor,H,dac6d1f94565f6c3
+1992-05-16,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+1992-05-16,clubs,germany,Sg Wattenscheid 09,Borussia M'gladbach,H,522825d3d612ed54
+1992-05-16,clubs,germany,MSV Duisburg,Borussia Dortmund,H,f27b2943fd2e8983
+1992-05-16,clubs,germany,Karlsruher SC,Bayern München,H,29cc8ab90bcf2309
+1992-05-16,clubs,germany,Hansa Rostock,Eintracht Frankfurt,H,edef767088fcf0a1
+1992-05-16,clubs,germany,Hamburger SV,Fortuna Duesseldorf,A,0dad850772c36082
+1992-05-16,clubs,germany,Fortuna Duesseldorf,Hamburger SV,H,1194a6ceca28683d
+1992-05-16,clubs,germany,FC Schalke 04,1 FC Kaiserslautern,H,b3cb1e35d67cd10e
+1992-05-16,clubs,germany,Dynamo Dresden,1 FC Koeln,H,7f53e7db07511528
+1992-05-16,clubs,germany,Borussia M'gladbach,Sg Wattenscheid 09,A,ece04803587fb1db
+1992-05-16,clubs,germany,Bochum,Stuttgarter Kickers,A,f586ffaae049a797
+1992-05-16,clubs,germany,Bayern München,Karlsruher SC,A,6d3ab0369ba1e3aa
+1992-05-16,clubs,germany,1 FC Nuernberg,Werder Bremen,A,2d772881db7ee61e
+1992-05-16,clubs,germany,1 FC Kaiserslautern,FC Schalke 04,A,72eeed5d54256544
+1992-05-10,clubs,turkey,Trabzonspor,Genclerbirligi,A,1c1547d5b6f6009d
+1992-05-10,clubs,turkey,Sariyer SK,Boluspor,H,234a68fbb083678a
+1992-05-10,clubs,turkey,Samsunspor,Fenerbahçe,H,ae9156800b369f56
+1992-05-10,clubs,turkey,Konyaspor,Gaziantepspor,A,60810f5b599aa592
+1992-05-10,clubs,turkey,Genclerbirligi,Trabzonspor,H,015743e659748b35
+1992-05-10,clubs,turkey,Gaziantepspor,Konyaspor,H,8c2efdad726cc7f7
+1992-05-10,clubs,turkey,Bursaspor,Bakirkoeyspor,H,7b7562c06b8a1f4a
+1992-05-10,clubs,turkey,Boluspor,Sariyer SK,A,5cf8f091085d9e15
+1992-05-10,clubs,turkey,Bakirkoeyspor,Bursaspor,A,fcfb500cfbfb50ac
+1992-05-10,clubs,turkey,Altay Izmir,Adana Demirspor,H,3512008f1ede8764
+1992-05-10,clubs,turkey,Adana Demirspor,Altay Izmir,A,dac6d1f94565f6c3
+1992-05-10,clubs,spain,Sporting Gijon,Atlético Madrid,A,23692ccd7bf0969e
+1992-05-10,clubs,spain,Sevilla,Osasuna,A,ef97e4a2ea8c284e
+1992-05-10,clubs,spain,Real Valladolid,CD Tenerife,A,483cca08a44a67f8
+1992-05-10,clubs,spain,Espanyol,Albacete,H,a5f4b83ebe727ff6
+1992-05-10,clubs,spain,Deportivo La Coruna,Real Sociedad,A,998b67da988e154f
+1992-05-10,clubs,spain,Cadiz CF,FC Barcelona,H,bd65d0e716a72833
+1992-05-10,clubs,spain,Burgos CF,Mallorca,A,98f62f15cedf4343
+1992-05-10,clubs,spain,Atlético Madrid,Sporting Gijon,H,1ef82b6cf3def52f
+1992-05-10,clubs,spain,Albacete,Espanyol,A,c4e3d58523be237e
+1992-05-10,clubs,italy,US Foggia,Lazio,H,06fa9faf4bdf34d5
+1992-05-10,clubs,italy,US Cremonese,Inter,A,6615ec7986778352
+1992-05-10,clubs,italy,Inter,US Cremonese,H,acd92853e730ad67
+1992-05-10,clubs,italy,Hellas Verona,Atalanta,H,e6029dd87d0c4790
+1992-05-10,clubs,italy,Genoa,Torino,A,71bb1761b09d38c9
+1992-05-10,clubs,italy,Cagliari,As Bari,H,2f332565ffb7a651
+1992-05-10,clubs,italy,Ascoli Calcio,Roma,A,55fba681b4f8db29
+1992-05-10,clubs,italy,As Bari,Cagliari,A,f13d9b6fa3b70646
+1992-05-09,clubs,turkey,Mke Ankaraguecue,Aydinspor,A,507b1759dca82a20
+1992-05-09,clubs,turkey,Aydinspor,Mke Ankaraguecue,H,f8fe0172eabbceaf
+1992-05-09,clubs,spain,Real Oviedo,Real Madrid,H,32ddc885bee8f483
+1992-05-09,clubs,spain,Athletic Club,Valencia,A,3bb43948b1939e13
+1992-05-09,clubs,germany,Sg Wattenscheid 09,Stuttgart,A,522825d3d612ed54
+1992-05-09,clubs,germany,MSV Duisburg,Bayern München,A,f27b2943fd2e8983
+1992-05-09,clubs,germany,Karlsruher SC,1 FC Nuernberg,A,29cc8ab90bcf2309
+1992-05-09,clubs,germany,Hansa Rostock,Hamburger SV,A,edef767088fcf0a1
+1992-05-09,clubs,germany,Hamburger SV,Hansa Rostock,H,0dad850772c36082
+1992-05-09,clubs,germany,Fortuna Duesseldorf,1 FC Kaiserslautern,A,1194a6ceca28683d
+1992-05-09,clubs,germany,FC Schalke 04,1 FC Koeln,A,b3cb1e35d67cd10e
+1992-05-09,clubs,germany,Dynamo Dresden,Bochum,A,7f53e7db07511528
+1992-05-09,clubs,germany,Borussia M'gladbach,Stuttgarter Kickers,H,ece04803587fb1db
+1992-05-09,clubs,germany,Bochum,Dynamo Dresden,H,f586ffaae049a797
+1992-05-09,clubs,germany,Bayern München,MSV Duisburg,H,6d3ab0369ba1e3aa
+1992-05-09,clubs,germany,1 FC Nuernberg,Karlsruher SC,H,2d772881db7ee61e
+1992-05-09,clubs,germany,1 FC Kaiserslautern,Fortuna Duesseldorf,H,72eeed5d54256544
+1992-05-05,clubs,germany,Sg Wattenscheid 09,Borussia Dortmund,H,522825d3d612ed54
+1992-05-05,clubs,germany,MSV Duisburg,1 FC Nuernberg,H,f27b2943fd2e8983
+1992-05-05,clubs,germany,Karlsruher SC,Eintracht Frankfurt,H,29cc8ab90bcf2309
+1992-05-05,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,H,edef767088fcf0a1
+1992-05-05,clubs,germany,Fortuna Duesseldorf,1 FC Koeln,H,1194a6ceca28683d
+1992-05-05,clubs,germany,FC Schalke 04,Bochum,H,b3cb1e35d67cd10e
+1992-05-05,clubs,germany,Dynamo Dresden,Stuttgarter Kickers,A,7f53e7db07511528
+1992-05-05,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+1992-05-05,clubs,germany,Bochum,FC Schalke 04,A,f586ffaae049a797
+1992-05-05,clubs,germany,Bayern München,Bayer Leverkusen,A,6d3ab0369ba1e3aa
+1992-05-05,clubs,germany,1 FC Nuernberg,MSV Duisburg,A,2d772881db7ee61e
+1992-05-05,clubs,germany,1 FC Kaiserslautern,Hansa Rostock,A,72eeed5d54256544
+1992-05-03,clubs,turkey,Trabzonspor,Sariyer SK,H,1c1547d5b6f6009d
+1992-05-03,clubs,turkey,Sariyer SK,Trabzonspor,A,234a68fbb083678a
+1992-05-03,clubs,turkey,Samsunspor,Konyaspor,A,ae9156800b369f56
+1992-05-03,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,H,507b1759dca82a20
+1992-05-03,clubs,turkey,Konyaspor,Samsunspor,H,60810f5b599aa592
+1992-05-03,clubs,turkey,Genclerbirligi,Adana Demirspor,A,015743e659748b35
+1992-05-03,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,A,8c2efdad726cc7f7
+1992-05-03,clubs,turkey,Bakirkoeyspor,Aydinspor,H,fcfb500cfbfb50ac
+1992-05-03,clubs,turkey,Aydinspor,Bakirkoeyspor,A,f8fe0172eabbceaf
+1992-05-03,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1992-05-03,clubs,turkey,Adana Demirspor,Genclerbirligi,H,dac6d1f94565f6c3
+1992-05-03,clubs,spain,Sporting Gijon,Real Oviedo,H,23692ccd7bf0969e
+1992-05-03,clubs,spain,Real Valladolid,Valencia,H,483cca08a44a67f8
+1992-05-03,clubs,spain,Real Oviedo,Sporting Gijon,A,32ddc885bee8f483
+1992-05-03,clubs,spain,Espanyol,Deportivo La Coruna,A,a5f4b83ebe727ff6
+1992-05-03,clubs,spain,Deportivo La Coruna,Espanyol,H,998b67da988e154f
+1992-05-03,clubs,spain,Cadiz CF,CD Tenerife,H,bd65d0e716a72833
+1992-05-03,clubs,spain,Burgos CF,FC Barcelona,A,98f62f15cedf4343
+1992-05-03,clubs,spain,Athletic Club,Osasuna,H,3bb43948b1939e13
+1992-05-03,clubs,spain,Albacete,Mallorca,H,c4e3d58523be237e
+1992-05-03,clubs,italy,US Foggia,Napoli,H,06fa9faf4bdf34d5
+1992-05-03,clubs,italy,US Cremonese,Cagliari,H,6615ec7986778352
+1992-05-03,clubs,italy,Inter,Genoa,A,acd92853e730ad67
+1992-05-03,clubs,italy,Hellas Verona,Ascoli Calcio,A,e6029dd87d0c4790
+1992-05-03,clubs,italy,Genoa,Inter,H,71bb1761b09d38c9
+1992-05-03,clubs,italy,Cagliari,US Cremonese,A,2f332565ffb7a651
+1992-05-03,clubs,italy,Ascoli Calcio,Hellas Verona,H,55fba681b4f8db29
+1992-05-03,clubs,italy,As Bari,Atalanta,A,f13d9b6fa3b70646
+1992-05-02,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+1992-05-02,clubs,turkey,Boluspor,Beşiktaş,H,5cf8f091085d9e15
+1992-05-02,clubs,spain,Sevilla,Atlético Madrid,H,ef97e4a2ea8c284e
+1992-05-02,clubs,spain,Atlético Madrid,Sevilla,A,1ef82b6cf3def52f
+1992-05-02,clubs,germany,MSV Duisburg,Eintracht Frankfurt,A,f27b2943fd2e8983
+1992-05-02,clubs,germany,Karlsruher SC,Hamburger SV,A,29cc8ab90bcf2309
+1992-05-02,clubs,germany,Hansa Rostock,1 FC Koeln,A,edef767088fcf0a1
+1992-05-02,clubs,germany,Hamburger SV,Karlsruher SC,H,0dad850772c36082
+1992-05-02,clubs,germany,FC Schalke 04,Dynamo Dresden,A,b3cb1e35d67cd10e
+1992-05-02,clubs,germany,Dynamo Dresden,FC Schalke 04,H,7f53e7db07511528
+1992-05-02,clubs,germany,Borussia M'gladbach,Borussia Dortmund,A,ece04803587fb1db
+1992-05-02,clubs,england,West Ham United,Nottingham Forest,H,c77255001a044529
+1992-05-02,clubs,england,Tottenham Hotspur,Manchester United,A,25a0d26910338323
+1992-05-02,clubs,england,Sheffield Wednesday,Liverpool,H,5052776f2d98140c
+1992-05-02,clubs,england,Sheffield United,Afc Wimbledon,A,a5931004d8ce1e58
+1992-05-02,clubs,england,Queens Park Rangers,Crystal Palace,H,46b23e07d173bd4c
+1992-05-02,clubs,england,Oldham Athletic,Manchester City,H,51e94651d4ecdc32
+1992-05-02,clubs,england,Notts County,Luton Town,H,2a7bf37996516cc5
+1992-05-02,clubs,england,Norwich City,Leeds United,A,a1caf3f1280705de
+1992-05-02,clubs,england,Luton Town,Notts County,A,f37652b686c5b674
+1992-05-02,clubs,england,Crystal Palace,Queens Park Rangers,A,a199ecbe76e72e92
+1992-05-02,clubs,england,Afc Wimbledon,Sheffield United,H,d863e9b57450bd14
+1992-05-01,clubs,germany,Sg Wattenscheid 09,Bayern München,A,522825d3d612ed54
+1992-05-01,clubs,germany,Fortuna Duesseldorf,Bochum,A,1194a6ceca28683d
+1992-05-01,clubs,germany,Bochum,Fortuna Duesseldorf,H,f586ffaae049a797
+1992-05-01,clubs,germany,Bayern München,Sg Wattenscheid 09,H,6d3ab0369ba1e3aa
+1992-05-01,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,H,2d772881db7ee61e
+1992-05-01,clubs,germany,1 FC Kaiserslautern,Werder Bremen,H,72eeed5d54256544
+1992-05-01,clubs,france,Toulouse,SM Caen,A,b65339060b103baf
+1992-05-01,clubs,france,Sporting Toulon Var,Saint-Étienne,H,81efc8044de13cc1
+1992-05-01,clubs,france,Saint-Étienne,Sporting Toulon Var,A,3f47b14ab780ae8f
+1992-05-01,clubs,france,SM Caen,Toulouse,H,e3ba7ed771d170c5
+1992-05-01,clubs,france,Rennes,Auxerre,H,3f73762ddb9ab63e
+1992-05-01,clubs,france,Nimes Olympique,FC Sochaux,H,c100465ffa449fef
+1992-05-01,clubs,france,Lille,Olympique Marseille,H,974cd1198b072da2
+1992-05-01,clubs,france,Lens,FC Metz,A,b6cd71cad93bcccc
+1992-05-01,clubs,france,Le Havre,Olympique Lyon,A,dcaf867bea8510e3
+1992-05-01,clubs,france,FC Sochaux,Nimes Olympique,A,96a24f08840ded0b
+1992-05-01,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1992-05-01,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+1992-05-01,clubs,france,As Nancy,As Cannes,A,1637d0f871dc31d6
+1992-04-28,clubs,germany,Hamburger SV,Werder Bremen,A,0dad850772c36082
+1992-04-26,clubs,turkey,Sariyer SK,Adana Demirspor,H,234a68fbb083678a
+1992-04-26,clubs,turkey,Samsunspor,Mke Ankaraguecue,H,ae9156800b369f56
+1992-04-26,clubs,turkey,Mke Ankaraguecue,Samsunspor,A,507b1759dca82a20
+1992-04-26,clubs,turkey,Konyaspor,Altay Izmir,A,60810f5b599aa592
+1992-04-26,clubs,turkey,Genclerbirligi,Fenerbahçe,H,015743e659748b35
+1992-04-26,clubs,turkey,Gaziantepspor,Bakirkoeyspor,H,8c2efdad726cc7f7
+1992-04-26,clubs,turkey,Bursaspor,Aydinspor,A,7b7562c06b8a1f4a
+1992-04-26,clubs,turkey,Boluspor,Galatasaray,H,5cf8f091085d9e15
+1992-04-26,clubs,turkey,Bakirkoeyspor,Gaziantepspor,A,fcfb500cfbfb50ac
+1992-04-26,clubs,turkey,Aydinspor,Bursaspor,H,f8fe0172eabbceaf
+1992-04-26,clubs,turkey,Altay Izmir,Konyaspor,H,3512008f1ede8764
+1992-04-26,clubs,turkey,Adana Demirspor,Sariyer SK,A,dac6d1f94565f6c3
+1992-04-26,clubs,spain,Sporting Gijon,Real Zaragoza,A,23692ccd7bf0969e
+1992-04-26,clubs,spain,Sevilla,Real Oviedo,A,ef97e4a2ea8c284e
+1992-04-26,clubs,spain,Real Valladolid,Osasuna,A,483cca08a44a67f8
+1992-04-26,clubs,spain,Real Oviedo,Sevilla,H,32ddc885bee8f483
+1992-04-26,clubs,spain,Espanyol,CD Logrones,H,a5f4b83ebe727ff6
+1992-04-26,clubs,spain,Deportivo La Coruna,Mallorca,A,998b67da988e154f
+1992-04-26,clubs,spain,Burgos CF,Albacete,H,98f62f15cedf4343
+1992-04-26,clubs,spain,Atlético Madrid,Athletic Club,H,1ef82b6cf3def52f
+1992-04-26,clubs,spain,Athletic Club,Atlético Madrid,A,3bb43948b1939e13
+1992-04-26,clubs,spain,Albacete,Burgos CF,A,c4e3d58523be237e
+1992-04-26,clubs,italy,US Foggia,Sampdoria,A,06fa9faf4bdf34d5
+1992-04-26,clubs,italy,US Cremonese,Lazio,A,6615ec7986778352
+1992-04-26,clubs,italy,Inter,Juventus FC,H,acd92853e730ad67
+1992-04-26,clubs,italy,Hellas Verona,Acf Fiorentina,H,e6029dd87d0c4790
+1992-04-26,clubs,italy,Genoa,Parma,A,71bb1761b09d38c9
+1992-04-26,clubs,italy,Cagliari,Napoli,H,2f332565ffb7a651
+1992-04-26,clubs,italy,Ascoli Calcio,As Bari,A,55fba681b4f8db29
+1992-04-26,clubs,italy,As Bari,Ascoli Calcio,H,f13d9b6fa3b70646
+1992-04-26,clubs,england,Sheffield United,Leeds United,H,a5931004d8ce1e58
+1992-04-25,clubs,turkey,Trabzonspor,Beşiktaş,A,1c1547d5b6f6009d
+1992-04-25,clubs,spain,Cadiz CF,Valencia,A,bd65d0e716a72833
+1992-04-25,clubs,germany,MSV Duisburg,Hamburger SV,H,f27b2943fd2e8983
+1992-04-25,clubs,germany,Karlsruher SC,1 FC Kaiserslautern,H,29cc8ab90bcf2309
+1992-04-25,clubs,germany,Hamburger SV,MSV Duisburg,A,0dad850772c36082
+1992-04-25,clubs,germany,FC Schalke 04,Stuttgarter Kickers,H,b3cb1e35d67cd10e
+1992-04-25,clubs,germany,Borussia M'gladbach,Bayern München,H,ece04803587fb1db
+1992-04-25,clubs,germany,Bayern München,Borussia M'gladbach,A,6d3ab0369ba1e3aa
+1992-04-25,clubs,germany,1 FC Kaiserslautern,Karlsruher SC,A,72eeed5d54256544
+1992-04-25,clubs,france,Toulouse,Sporting Toulon Var,H,b65339060b103baf
+1992-04-25,clubs,france,Sporting Toulon Var,Toulouse,A,81efc8044de13cc1
+1992-04-25,clubs,france,Saint-Étienne,Rennes,H,3f47b14ab780ae8f
+1992-04-25,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+1992-04-25,clubs,france,Rennes,Saint-Étienne,A,3f73762ddb9ab63e
+1992-04-25,clubs,france,Nimes Olympique,FC Metz,H,c100465ffa449fef
+1992-04-25,clubs,france,Lille,Auxerre,A,974cd1198b072da2
+1992-04-25,clubs,france,Lens,PSG,H,b6cd71cad93bcccc
+1992-04-25,clubs,france,Le Havre,Monaco,H,dcaf867bea8510e3
+1992-04-25,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+1992-04-25,clubs,france,FC Metz,Nimes Olympique,A,31dceea6663d8e3c
+1992-04-25,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+1992-04-25,clubs,france,As Nancy,Montpellier,H,1637d0f871dc31d6
+1992-04-25,clubs,england,West Ham United,Coventry City,A,c77255001a044529
+1992-04-25,clubs,england,Tottenham Hotspur,Everton,H,25a0d26910338323
+1992-04-25,clubs,england,Sheffield Wednesday,Crystal Palace,A,5052776f2d98140c
+1992-04-25,clubs,england,Queens Park Rangers,Nottingham Forest,A,46b23e07d173bd4c
+1992-04-25,clubs,england,Oldham Athletic,Southampton,A,51e94651d4ecdc32
+1992-04-25,clubs,england,Notts County,Manchester City,A,2a7bf37996516cc5
+1992-04-25,clubs,england,Norwich City,Afc Wimbledon,H,a1caf3f1280705de
+1992-04-25,clubs,england,Luton Town,Aston Villa,H,f37652b686c5b674
+1992-04-25,clubs,england,Crystal Palace,Sheffield Wednesday,H,a199ecbe76e72e92
+1992-04-25,clubs,england,Afc Wimbledon,Norwich City,A,d863e9b57450bd14
+1992-04-24,clubs,germany,Sg Wattenscheid 09,1 FC Nuernberg,H,522825d3d612ed54
+1992-04-24,clubs,germany,Hansa Rostock,Bochum,H,edef767088fcf0a1
+1992-04-24,clubs,germany,Fortuna Duesseldorf,Dynamo Dresden,H,1194a6ceca28683d
+1992-04-24,clubs,germany,Dynamo Dresden,Fortuna Duesseldorf,A,7f53e7db07511528
+1992-04-24,clubs,germany,Bochum,Hansa Rostock,A,f586ffaae049a797
+1992-04-24,clubs,germany,1 FC Nuernberg,Sg Wattenscheid 09,A,2d772881db7ee61e
+1992-04-22,clubs,england,West Ham United,Manchester United,H,c77255001a044529
+1992-04-20,clubs,england,West Ham United,Crystal Palace,H,c77255001a044529
+1992-04-20,clubs,england,Tottenham Hotspur,Oldham Athletic,A,25a0d26910338323
+1992-04-20,clubs,england,Sheffield Wednesday,Norwich City,H,5052776f2d98140c
+1992-04-20,clubs,england,Sheffield United,Notts County,A,a5931004d8ce1e58
+1992-04-20,clubs,england,Queens Park Rangers,Luton Town,H,46b23e07d173bd4c
+1992-04-20,clubs,england,Oldham Athletic,Tottenham Hotspur,H,51e94651d4ecdc32
+1992-04-20,clubs,england,Notts County,Sheffield United,H,2a7bf37996516cc5
+1992-04-20,clubs,england,Norwich City,Sheffield Wednesday,A,a1caf3f1280705de
+1992-04-20,clubs,england,Luton Town,Queens Park Rangers,A,f37652b686c5b674
+1992-04-20,clubs,england,Crystal Palace,West Ham United,A,a199ecbe76e72e92
+1992-04-20,clubs,england,Afc Wimbledon,Southampton,H,d863e9b57450bd14
+1992-04-19,clubs,turkey,Trabzonspor,Boluspor,H,1c1547d5b6f6009d
+1992-04-19,clubs,turkey,Samsunspor,Bakirkoeyspor,A,ae9156800b369f56
+1992-04-19,clubs,turkey,Mke Ankaraguecue,Altay Izmir,H,507b1759dca82a20
+1992-04-19,clubs,turkey,Konyaspor,Genclerbirligi,H,60810f5b599aa592
+1992-04-19,clubs,turkey,Genclerbirligi,Konyaspor,A,015743e659748b35
+1992-04-19,clubs,turkey,Boluspor,Trabzonspor,A,5cf8f091085d9e15
+1992-04-19,clubs,turkey,Bakirkoeyspor,Samsunspor,H,fcfb500cfbfb50ac
+1992-04-19,clubs,turkey,Aydinspor,Galatasaray,A,f8fe0172eabbceaf
+1992-04-19,clubs,turkey,Altay Izmir,Mke Ankaraguecue,A,3512008f1ede8764
+1992-04-19,clubs,turkey,Adana Demirspor,Beşiktaş,H,dac6d1f94565f6c3
+1992-04-19,clubs,spain,Sporting Gijon,Real Sociedad,H,23692ccd7bf0969e
+1992-04-19,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+1992-04-19,clubs,spain,Real Valladolid,Atlético Madrid,H,483cca08a44a67f8
+1992-04-19,clubs,spain,Real Oviedo,Athletic Club,A,32ddc885bee8f483
+1992-04-19,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+1992-04-19,clubs,spain,Deportivo La Coruna,Burgos CF,H,998b67da988e154f
+1992-04-19,clubs,spain,Cadiz CF,Osasuna,H,bd65d0e716a72833
+1992-04-19,clubs,spain,Burgos CF,Deportivo La Coruna,A,98f62f15cedf4343
+1992-04-19,clubs,spain,Atlético Madrid,Real Valladolid,A,1ef82b6cf3def52f
+1992-04-19,clubs,spain,Athletic Club,Real Oviedo,H,3bb43948b1939e13
+1992-04-18,clubs,turkey,Sariyer SK,Fenerbahçe,A,234a68fbb083678a
+1992-04-18,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+1992-04-18,clubs,turkey,Bursaspor,Gaziantepspor,H,7b7562c06b8a1f4a
+1992-04-18,clubs,spain,Albacete,FC Barcelona,A,c4e3d58523be237e
+1992-04-18,clubs,italy,US Foggia,Hellas Verona,H,06fa9faf4bdf34d5
+1992-04-18,clubs,italy,US Cremonese,Acf Fiorentina,A,6615ec7986778352
+1992-04-18,clubs,italy,Inter,Milan,A,acd92853e730ad67
+1992-04-18,clubs,italy,Hellas Verona,US Foggia,A,e6029dd87d0c4790
+1992-04-18,clubs,italy,Genoa,As Bari,H,71bb1761b09d38c9
+1992-04-18,clubs,italy,Cagliari,Ascoli Calcio,A,2f332565ffb7a651
+1992-04-18,clubs,italy,Ascoli Calcio,Cagliari,H,55fba681b4f8db29
+1992-04-18,clubs,italy,As Bari,Genoa,A,f13d9b6fa3b70646
+1992-04-18,clubs,germany,Sg Wattenscheid 09,Eintracht Frankfurt,A,522825d3d612ed54
+1992-04-18,clubs,germany,MSV Duisburg,1 FC Kaiserslautern,A,f27b2943fd2e8983
+1992-04-18,clubs,germany,Karlsruher SC,1 FC Koeln,A,29cc8ab90bcf2309
+1992-04-18,clubs,germany,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+1992-04-18,clubs,germany,Fortuna Duesseldorf,FC Schalke 04,A,1194a6ceca28683d
+1992-04-18,clubs,germany,FC Schalke 04,Fortuna Duesseldorf,H,b3cb1e35d67cd10e
+1992-04-18,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,A,ece04803587fb1db
+1992-04-18,clubs,germany,Bochum,Werder Bremen,H,f586ffaae049a797
+1992-04-18,clubs,germany,Bayern München,Stuttgart,H,6d3ab0369ba1e3aa
+1992-04-18,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,H,2d772881db7ee61e
+1992-04-18,clubs,germany,1 FC Kaiserslautern,MSV Duisburg,H,72eeed5d54256544
+1992-04-18,clubs,france,Toulouse,Rennes,A,b65339060b103baf
+1992-04-18,clubs,france,Sporting Toulon Var,FC Metz,H,81efc8044de13cc1
+1992-04-18,clubs,france,Saint-Étienne,PSG,A,3f47b14ab780ae8f
+1992-04-18,clubs,france,SM Caen,Nimes Olympique,H,e3ba7ed771d170c5
+1992-04-18,clubs,france,Rennes,Toulouse,H,3f73762ddb9ab63e
+1992-04-18,clubs,france,Nimes Olympique,SM Caen,A,c100465ffa449fef
+1992-04-18,clubs,france,Lille,Lens,H,974cd1198b072da2
+1992-04-18,clubs,france,Lens,Lille,A,b6cd71cad93bcccc
+1992-04-18,clubs,france,Le Havre,Montpellier,A,dcaf867bea8510e3
+1992-04-18,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+1992-04-18,clubs,france,FC Metz,Sporting Toulon Var,A,31dceea6663d8e3c
+1992-04-18,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+1992-04-18,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+1992-04-18,clubs,england,West Ham United,Manchester City,A,c77255001a044529
+1992-04-18,clubs,england,Tottenham Hotspur,Afc Wimbledon,H,25a0d26910338323
+1992-04-18,clubs,england,Sheffield Wednesday,Southampton,A,5052776f2d98140c
+1992-04-18,clubs,england,Sheffield United,Arsenal FC,H,a5931004d8ce1e58
+1992-04-18,clubs,england,Queens Park Rangers,Chelsea,A,46b23e07d173bd4c
+1992-04-18,clubs,england,Oldham Athletic,Crystal Palace,A,51e94651d4ecdc32
+1992-04-18,clubs,england,Notts County,Norwich City,A,2a7bf37996516cc5
+1992-04-18,clubs,england,Norwich City,Notts County,H,a1caf3f1280705de
+1992-04-18,clubs,england,Luton Town,Manchester United,H,f37652b686c5b674
+1992-04-18,clubs,england,Crystal Palace,Oldham Athletic,H,a199ecbe76e72e92
+1992-04-18,clubs,england,Afc Wimbledon,Tottenham Hotspur,A,d863e9b57450bd14
+1992-04-16,clubs,germany,Hansa Rostock,Dynamo Dresden,A,edef767088fcf0a1
+1992-04-16,clubs,germany,Dynamo Dresden,Hansa Rostock,H,7f53e7db07511528
+1992-04-15,clubs,UEFA EL,Genoa,Ajax,A,71bb1761b09d38c9
+1992-04-15,clubs,UEFA CL,Panathinaikos,Sampdoria,A,f590bb2f39f34480
+1992-04-15,clubs,UEFA CL,Dynamo Kyiv,Sparta Praha,H,6998da47fb409b76
+1992-04-15,clubs,UEFA CL,Crvena zvezda,Anderlecht,A,60f41d4a1552df51
+1992-04-15,clubs,UEFA CL,Anderlecht,Crvena zvezda,H,8e6ad73138ba2487
+1992-04-14,clubs,england,West Ham United,Southampton,H,c77255001a044529
+1992-04-14,clubs,england,Tottenham Hotspur,Sheffield United,A,25a0d26910338323
+1992-04-14,clubs,england,Sheffield United,Tottenham Hotspur,H,a5931004d8ce1e58
+1992-04-14,clubs,england,Luton Town,Nottingham Forest,H,f37652b686c5b674
+1992-04-12,clubs,turkey,Trabzonspor,Galatasaray,H,1c1547d5b6f6009d
+1992-04-12,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+1992-04-12,clubs,turkey,Gaziantepspor,Aydinspor,H,8c2efdad726cc7f7
+1992-04-12,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+1992-04-12,clubs,turkey,Boluspor,Adana Demirspor,H,5cf8f091085d9e15
+1992-04-12,clubs,turkey,Bakirkoeyspor,Altay Izmir,A,fcfb500cfbfb50ac
+1992-04-12,clubs,turkey,Aydinspor,Gaziantepspor,A,f8fe0172eabbceaf
+1992-04-12,clubs,turkey,Altay Izmir,Bakirkoeyspor,H,3512008f1ede8764
+1992-04-12,clubs,turkey,Adana Demirspor,Boluspor,A,dac6d1f94565f6c3
+1992-04-12,clubs,spain,Sporting Gijon,Espanyol,A,23692ccd7bf0969e
+1992-04-12,clubs,spain,Real Valladolid,Real Oviedo,A,483cca08a44a67f8
+1992-04-12,clubs,spain,Real Oviedo,Real Valladolid,H,32ddc885bee8f483
+1992-04-12,clubs,spain,Espanyol,Sporting Gijon,H,a5f4b83ebe727ff6
+1992-04-12,clubs,spain,Deportivo La Coruna,Albacete,A,998b67da988e154f
+1992-04-12,clubs,spain,Cadiz CF,Atlético Madrid,A,bd65d0e716a72833
+1992-04-12,clubs,spain,CD Tenerife,Osasuna,A,423cf5cf7c13e08f
+1992-04-12,clubs,spain,Burgos CF,CD Logrones,H,98f62f15cedf4343
+1992-04-12,clubs,spain,Atlético Madrid,Cadiz CF,H,1ef82b6cf3def52f
+1992-04-12,clubs,spain,Athletic Club,Real Zaragoza,A,3bb43948b1939e13
+1992-04-12,clubs,spain,Albacete,Deportivo La Coruna,H,c4e3d58523be237e
+1992-04-12,clubs,italy,US Foggia,Atalanta,A,06fa9faf4bdf34d5
+1992-04-12,clubs,italy,Inter,Parma,H,acd92853e730ad67
+1992-04-12,clubs,italy,Hellas Verona,Torino,H,e6029dd87d0c4790
+1992-04-12,clubs,italy,Genoa,Cagliari,A,71bb1761b09d38c9
+1992-04-12,clubs,italy,Cagliari,Genoa,H,2f332565ffb7a651
+1992-04-12,clubs,italy,Ascoli Calcio,Juventus FC,A,55fba681b4f8db29
+1992-04-12,clubs,italy,As Bari,Napoli,H,f13d9b6fa3b70646
+1992-04-11,clubs,turkey,Sariyer SK,Konyaspor,H,234a68fbb083678a
+1992-04-11,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+1992-04-11,clubs,turkey,Konyaspor,Sariyer SK,A,60810f5b599aa592
+1992-04-11,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,H,015743e659748b35
+1992-04-11,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+1992-04-11,clubs,italy,US Cremonese,Milan,H,6615ec7986778352
+1992-04-11,clubs,germany,Sg Wattenscheid 09,Hamburger SV,H,522825d3d612ed54
+1992-04-11,clubs,germany,MSV Duisburg,1 FC Koeln,H,f27b2943fd2e8983
+1992-04-11,clubs,germany,Karlsruher SC,Bochum,H,29cc8ab90bcf2309
+1992-04-11,clubs,germany,Hamburger SV,Sg Wattenscheid 09,A,0dad850772c36082
+1992-04-11,clubs,germany,Dynamo Dresden,Werder Bremen,A,7f53e7db07511528
+1992-04-11,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,H,ece04803587fb1db
+1992-04-11,clubs,germany,Bochum,Karlsruher SC,A,f586ffaae049a797
+1992-04-11,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+1992-04-11,clubs,germany,1 FC Kaiserslautern,Bayer Leverkusen,A,72eeed5d54256544
+1992-04-11,clubs,france,Sporting Toulon Var,Nimes Olympique,A,81efc8044de13cc1
+1992-04-11,clubs,france,Saint-Étienne,Lille,H,3f47b14ab780ae8f
+1992-04-11,clubs,france,SM Caen,FC Metz,A,e3ba7ed771d170c5
+1992-04-11,clubs,france,Rennes,FC Sochaux,A,3f73762ddb9ab63e
+1992-04-11,clubs,france,Nimes Olympique,Sporting Toulon Var,H,c100465ffa449fef
+1992-04-11,clubs,france,Lille,Saint-Étienne,A,974cd1198b072da2
+1992-04-11,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+1992-04-11,clubs,france,Le Havre,As Nancy,H,dcaf867bea8510e3
+1992-04-11,clubs,france,FC Sochaux,Rennes,H,96a24f08840ded0b
+1992-04-11,clubs,france,FC Metz,SM Caen,H,31dceea6663d8e3c
+1992-04-11,clubs,france,Auxerre,As Cannes,H,d7af7b19f7f8def1
+1992-04-11,clubs,france,As Nancy,Le Havre,A,1637d0f871dc31d6
+1992-04-11,clubs,england,West Ham United,Norwich City,H,c77255001a044529
+1992-04-11,clubs,england,Tottenham Hotspur,Queens Park Rangers,A,25a0d26910338323
+1992-04-11,clubs,england,Sheffield Wednesday,Manchester City,H,5052776f2d98140c
+1992-04-11,clubs,england,Sheffield United,Everton,A,a5931004d8ce1e58
+1992-04-11,clubs,england,Queens Park Rangers,Tottenham Hotspur,H,46b23e07d173bd4c
+1992-04-11,clubs,england,Oldham Athletic,Luton Town,H,51e94651d4ecdc32
+1992-04-11,clubs,england,Notts County,Coventry City,H,2a7bf37996516cc5
+1992-04-11,clubs,england,Norwich City,West Ham United,A,a1caf3f1280705de
+1992-04-11,clubs,england,Luton Town,Oldham Athletic,A,f37652b686c5b674
+1992-04-11,clubs,england,Crystal Palace,Arsenal FC,A,a199ecbe76e72e92
+1992-04-10,clubs,germany,Hansa Rostock,FC Schalke 04,H,edef767088fcf0a1
+1992-04-10,clubs,germany,Fortuna Duesseldorf,Stuttgarter Kickers,H,1194a6ceca28683d
+1992-04-10,clubs,germany,FC Schalke 04,Hansa Rostock,A,b3cb1e35d67cd10e
+1992-04-10,clubs,germany,Bayern München,Borussia Dortmund,A,6d3ab0369ba1e3aa
+1992-04-10,clubs,france,Toulouse,PSG,H,b65339060b103baf
+1992-04-08,clubs,england,Sheffield Wednesday,Coventry City,A,5052776f2d98140c
+1992-04-08,clubs,england,Norwich City,Arsenal FC,H,a1caf3f1280705de
+1992-04-08,clubs,england,Afc Wimbledon,Liverpool,A,d863e9b57450bd14
+1992-04-07,clubs,england,Tottenham Hotspur,Notts County,A,25a0d26910338323
+1992-04-07,clubs,england,Notts County,Tottenham Hotspur,H,2a7bf37996516cc5
+1992-04-05,clubs,turkey,Trabzonspor,Adana Demirspor,A,1c1547d5b6f6009d
+1992-04-05,clubs,turkey,Sariyer SK,Mke Ankaraguecue,A,234a68fbb083678a
+1992-04-05,clubs,turkey,Samsunspor,Aydinspor,A,ae9156800b369f56
+1992-04-05,clubs,turkey,Mke Ankaraguecue,Sariyer SK,H,507b1759dca82a20
+1992-04-05,clubs,turkey,Konyaspor,Beşiktaş,H,60810f5b599aa592
+1992-04-05,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+1992-04-05,clubs,turkey,Bursaspor,Altay Izmir,H,7b7562c06b8a1f4a
+1992-04-05,clubs,turkey,Boluspor,Fenerbahçe,A,5cf8f091085d9e15
+1992-04-05,clubs,turkey,Aydinspor,Samsunspor,H,f8fe0172eabbceaf
+1992-04-05,clubs,turkey,Altay Izmir,Bursaspor,A,3512008f1ede8764
+1992-04-05,clubs,turkey,Adana Demirspor,Trabzonspor,H,dac6d1f94565f6c3
+1992-04-05,clubs,spain,Sporting Gijon,Mallorca,H,23692ccd7bf0969e
+1992-04-05,clubs,spain,Sevilla,Espanyol,H,ef97e4a2ea8c284e
+1992-04-05,clubs,spain,Real Valladolid,Real Zaragoza,H,483cca08a44a67f8
+1992-04-05,clubs,spain,Real Oviedo,Cadiz CF,A,32ddc885bee8f483
+1992-04-05,clubs,spain,Espanyol,Sevilla,A,a5f4b83ebe727ff6
+1992-04-05,clubs,spain,Deportivo La Coruna,FC Barcelona,A,998b67da988e154f
+1992-04-05,clubs,spain,Cadiz CF,Real Oviedo,H,bd65d0e716a72833
+1992-04-05,clubs,spain,CD Tenerife,Atlético Madrid,H,423cf5cf7c13e08f
+1992-04-05,clubs,spain,Burgos CF,Real Madrid,A,98f62f15cedf4343
+1992-04-05,clubs,spain,Atlético Madrid,CD Tenerife,A,1ef82b6cf3def52f
+1992-04-05,clubs,spain,Albacete,CD Logrones,A,c4e3d58523be237e
+1992-04-05,clubs,italy,US Foggia,US Cremonese,H,06fa9faf4bdf34d5
+1992-04-05,clubs,italy,US Cremonese,US Foggia,A,6615ec7986778352
+1992-04-05,clubs,italy,Inter,Ascoli Calcio,A,acd92853e730ad67
+1992-04-05,clubs,italy,Hellas Verona,Genoa,A,e6029dd87d0c4790
+1992-04-05,clubs,italy,Genoa,Hellas Verona,H,71bb1761b09d38c9
+1992-04-05,clubs,italy,Cagliari,Parma,A,2f332565ffb7a651
+1992-04-05,clubs,italy,Ascoli Calcio,Inter,H,55fba681b4f8db29
+1992-04-05,clubs,italy,As Bari,Lazio,A,f13d9b6fa3b70646
+1992-04-04,clubs,turkey,Genclerbirligi,Bakirkoeyspor,A,015743e659748b35
+1992-04-04,clubs,turkey,Bakirkoeyspor,Genclerbirligi,H,fcfb500cfbfb50ac
+1992-04-04,clubs,spain,Athletic Club,Real Sociedad,H,3bb43948b1939e13
+1992-04-04,clubs,germany,Sg Wattenscheid 09,1 FC Kaiserslautern,A,522825d3d612ed54
+1992-04-04,clubs,germany,Hansa Rostock,Fortuna Duesseldorf,A,edef767088fcf0a1
+1992-04-04,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+1992-04-04,clubs,germany,Fortuna Duesseldorf,Hansa Rostock,H,1194a6ceca28683d
+1992-04-04,clubs,germany,FC Schalke 04,Werder Bremen,H,b3cb1e35d67cd10e
+1992-04-04,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+1992-04-04,clubs,germany,Bayern München,Stuttgarter Kickers,A,6d3ab0369ba1e3aa
+1992-04-04,clubs,germany,1 FC Kaiserslautern,Sg Wattenscheid 09,H,72eeed5d54256544
+1992-04-04,clubs,france,Toulouse,Lille,A,b65339060b103baf
+1992-04-04,clubs,france,Sporting Toulon Var,SM Caen,H,81efc8044de13cc1
+1992-04-04,clubs,france,Saint-Étienne,Montpellier,A,3f47b14ab780ae8f
+1992-04-04,clubs,france,SM Caen,Sporting Toulon Var,A,e3ba7ed771d170c5
+1992-04-04,clubs,france,Rennes,Nimes Olympique,H,3f73762ddb9ab63e
+1992-04-04,clubs,france,Nimes Olympique,Rennes,A,c100465ffa449fef
+1992-04-04,clubs,france,Lille,Toulouse,H,974cd1198b072da2
+1992-04-04,clubs,france,Lens,As Cannes,A,b6cd71cad93bcccc
+1992-04-04,clubs,france,Le Havre,Nantes,H,dcaf867bea8510e3
+1992-04-04,clubs,france,FC Sochaux,PSG,A,96a24f08840ded0b
+1992-04-04,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1992-04-04,clubs,france,Auxerre,Monaco,A,d7af7b19f7f8def1
+1992-04-04,clubs,england,West Ham United,Chelsea,A,c77255001a044529
+1992-04-04,clubs,england,Tottenham Hotspur,Aston Villa,H,25a0d26910338323
+1992-04-04,clubs,england,Sheffield Wednesday,Nottingham Forest,A,5052776f2d98140c
+1992-04-04,clubs,england,Sheffield United,Oldham Athletic,H,a5931004d8ce1e58
+1992-04-04,clubs,england,Queens Park Rangers,Southampton,A,46b23e07d173bd4c
+1992-04-04,clubs,england,Oldham Athletic,Sheffield United,A,51e94651d4ecdc32
+1992-04-04,clubs,england,Luton Town,Afc Wimbledon,H,f37652b686c5b674
+1992-04-04,clubs,england,Crystal Palace,Everton,H,a199ecbe76e72e92
+1992-04-04,clubs,england,Afc Wimbledon,Luton Town,A,d863e9b57450bd14
+1992-04-03,clubs,germany,MSV Duisburg,Bochum,A,f27b2943fd2e8983
+1992-04-03,clubs,germany,Karlsruher SC,Dynamo Dresden,A,29cc8ab90bcf2309
+1992-04-03,clubs,germany,Dynamo Dresden,Karlsruher SC,H,7f53e7db07511528
+1992-04-03,clubs,germany,Bochum,MSV Duisburg,H,f586ffaae049a797
+1992-04-03,clubs,germany,1 FC Nuernberg,Borussia Dortmund,H,2d772881db7ee61e
+1992-04-03,clubs,france,As Nancy,Olympique Marseille,H,1637d0f871dc31d6
+1992-04-02,clubs,england,Afc Wimbledon,Nottingham Forest,H,d863e9b57450bd14
+1992-04-01,clubs,turkey,Konyaspor,Galatasaray,H,60810f5b599aa592
+1992-04-01,clubs,england,West Ham United,Tottenham Hotspur,A,c77255001a044529
+1992-04-01,clubs,england,Tottenham Hotspur,West Ham United,H,25a0d26910338323
+1992-04-01,clubs,UEFA EL,Genoa,Ajax,H,71bb1761b09d38c9
+1992-04-01,clubs,UEFA CL,Panathinaikos,Anderlecht,H,f590bb2f39f34480
+1992-04-01,clubs,UEFA CL,Dynamo Kyiv,Benfica,A,6998da47fb409b76
+1992-04-01,clubs,UEFA CL,Crvena zvezda,Sampdoria,H,60f41d4a1552df51
+1992-04-01,clubs,UEFA CL,Anderlecht,Panathinaikos,A,8e6ad73138ba2487
+1992-03-31,clubs,germany,Sg Wattenscheid 09,Dynamo Dresden,H,522825d3d612ed54
+1992-03-31,clubs,germany,Dynamo Dresden,Sg Wattenscheid 09,A,7f53e7db07511528
+1992-03-31,clubs,england,Sheffield United,Aston Villa,A,a5931004d8ce1e58
+1992-03-31,clubs,england,Notts County,Liverpool,A,2a7bf37996516cc5
+1992-03-31,clubs,england,Norwich City,Manchester United,H,a1caf3f1280705de
+1992-03-29,clubs,turkey,Samsunspor,Gaziantepspor,H,ae9156800b369f56
+1992-03-29,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+1992-03-29,clubs,turkey,Konyaspor,Boluspor,A,60810f5b599aa592
+1992-03-29,clubs,turkey,Genclerbirligi,Bursaspor,H,015743e659748b35
+1992-03-29,clubs,turkey,Gaziantepspor,Samsunspor,A,8c2efdad726cc7f7
+1992-03-29,clubs,turkey,Bursaspor,Genclerbirligi,A,7b7562c06b8a1f4a
+1992-03-29,clubs,turkey,Boluspor,Konyaspor,H,5cf8f091085d9e15
+1992-03-29,clubs,turkey,Aydinspor,Altay Izmir,A,f8fe0172eabbceaf
+1992-03-29,clubs,turkey,Altay Izmir,Aydinspor,H,3512008f1ede8764
+1992-03-29,clubs,turkey,Adana Demirspor,Galatasaray,H,dac6d1f94565f6c3
+1992-03-29,clubs,spain,Sporting Gijon,Burgos CF,A,23692ccd7bf0969e
+1992-03-29,clubs,spain,Real Valladolid,Real Sociedad,A,483cca08a44a67f8
+1992-03-29,clubs,spain,Real Oviedo,CD Tenerife,H,32ddc885bee8f483
+1992-03-29,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+1992-03-29,clubs,spain,Deportivo La Coruna,CD Logrones,H,998b67da988e154f
+1992-03-29,clubs,spain,Cadiz CF,Real Zaragoza,A,bd65d0e716a72833
+1992-03-29,clubs,spain,CD Tenerife,Real Oviedo,A,423cf5cf7c13e08f
+1992-03-29,clubs,spain,Burgos CF,Sporting Gijon,H,98f62f15cedf4343
+1992-03-29,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+1992-03-29,clubs,spain,Athletic Club,Espanyol,A,3bb43948b1939e13
+1992-03-29,clubs,italy,US Foggia,As Bari,A,06fa9faf4bdf34d5
+1992-03-29,clubs,italy,US Cremonese,Ascoli Calcio,H,6615ec7986778352
+1992-03-29,clubs,italy,Inter,Torino,H,acd92853e730ad67
+1992-03-29,clubs,italy,Hellas Verona,Parma,H,e6029dd87d0c4790
+1992-03-29,clubs,italy,Genoa,Atalanta,A,71bb1761b09d38c9
+1992-03-29,clubs,italy,Cagliari,Acf Fiorentina,H,2f332565ffb7a651
+1992-03-29,clubs,italy,Ascoli Calcio,US Cremonese,A,55fba681b4f8db29
+1992-03-29,clubs,italy,As Bari,US Foggia,H,f13d9b6fa3b70646
+1992-03-28,clubs,turkey,Trabzonspor,Fenerbahçe,H,1c1547d5b6f6009d
+1992-03-28,clubs,turkey,Sariyer SK,Bakirkoeyspor,H,234a68fbb083678a
+1992-03-28,clubs,turkey,Bakirkoeyspor,Sariyer SK,A,fcfb500cfbfb50ac
+1992-03-28,clubs,spain,Sevilla,Mallorca,A,ef97e4a2ea8c284e
+1992-03-28,clubs,spain,Albacete,Real Madrid,H,c4e3d58523be237e
+1992-03-28,clubs,germany,Karlsruher SC,FC Schalke 04,H,29cc8ab90bcf2309
+1992-03-28,clubs,germany,Hansa Rostock,Stuttgarter Kickers,H,edef767088fcf0a1
+1992-03-28,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+1992-03-28,clubs,germany,FC Schalke 04,Karlsruher SC,A,b3cb1e35d67cd10e
+1992-03-28,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,H,ece04803587fb1db
+1992-03-28,clubs,germany,Bochum,Bayer Leverkusen,A,f586ffaae049a797
+1992-03-28,clubs,germany,Bayern München,1 FC Nuernberg,H,6d3ab0369ba1e3aa
+1992-03-28,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+1992-03-28,clubs,germany,1 FC Kaiserslautern,Borussia M'gladbach,A,72eeed5d54256544
+1992-03-28,clubs,france,Toulouse,Olympique Lyon,H,b65339060b103baf
+1992-03-28,clubs,france,Sporting Toulon Var,FC Sochaux,A,81efc8044de13cc1
+1992-03-28,clubs,france,Saint-Étienne,As Cannes,H,3f47b14ab780ae8f
+1992-03-28,clubs,france,SM Caen,Lille,H,e3ba7ed771d170c5
+1992-03-28,clubs,france,Rennes,FC Metz,A,3f73762ddb9ab63e
+1992-03-28,clubs,france,Nimes Olympique,PSG,H,c100465ffa449fef
+1992-03-28,clubs,france,Lille,SM Caen,A,974cd1198b072da2
+1992-03-28,clubs,france,Le Havre,Olympique Marseille,A,dcaf867bea8510e3
+1992-03-28,clubs,france,FC Sochaux,Sporting Toulon Var,H,96a24f08840ded0b
+1992-03-28,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+1992-03-28,clubs,france,Auxerre,Montpellier,H,d7af7b19f7f8def1
+1992-03-28,clubs,france,As Nancy,Nantes,A,1637d0f871dc31d6
+1992-03-28,clubs,england,West Ham United,Leeds United,A,c77255001a044529
+1992-03-28,clubs,england,Tottenham Hotspur,Coventry City,H,25a0d26910338323
+1992-03-28,clubs,england,Sheffield Wednesday,Oldham Athletic,A,5052776f2d98140c
+1992-03-28,clubs,england,Sheffield United,Liverpool,H,a5931004d8ce1e58
+1992-03-28,clubs,england,Queens Park Rangers,Manchester United,H,46b23e07d173bd4c
+1992-03-28,clubs,england,Oldham Athletic,Sheffield Wednesday,H,51e94651d4ecdc32
+1992-03-28,clubs,england,Notts County,Crystal Palace,H,2a7bf37996516cc5
+1992-03-28,clubs,england,Norwich City,Aston Villa,A,a1caf3f1280705de
+1992-03-28,clubs,england,Crystal Palace,Notts County,A,a199ecbe76e72e92
+1992-03-28,clubs,england,Afc Wimbledon,Arsenal FC,H,d863e9b57450bd14
+1992-03-27,clubs,germany,Sg Wattenscheid 09,1 FC Koeln,H,522825d3d612ed54
+1992-03-27,clubs,germany,MSV Duisburg,Dynamo Dresden,H,f27b2943fd2e8983
+1992-03-27,clubs,germany,Fortuna Duesseldorf,Werder Bremen,A,1194a6ceca28683d
+1992-03-27,clubs,germany,Dynamo Dresden,MSV Duisburg,A,7f53e7db07511528
+1992-03-27,clubs,france,Lens,Monaco,H,b6cd71cad93bcccc
+1992-03-22,clubs,turkey,Trabzonspor,Konyaspor,A,1c1547d5b6f6009d
+1992-03-22,clubs,turkey,Sariyer SK,Bursaspor,A,234a68fbb083678a
+1992-03-22,clubs,turkey,Samsunspor,Galatasaray,A,ae9156800b369f56
+1992-03-22,clubs,turkey,Mke Ankaraguecue,Boluspor,H,507b1759dca82a20
+1992-03-22,clubs,turkey,Konyaspor,Trabzonspor,H,60810f5b599aa592
+1992-03-22,clubs,turkey,Genclerbirligi,Aydinspor,A,015743e659748b35
+1992-03-22,clubs,turkey,Gaziantepspor,Altay Izmir,H,8c2efdad726cc7f7
+1992-03-22,clubs,turkey,Bursaspor,Sariyer SK,H,7b7562c06b8a1f4a
+1992-03-22,clubs,turkey,Boluspor,Mke Ankaraguecue,A,5cf8f091085d9e15
+1992-03-22,clubs,turkey,Aydinspor,Genclerbirligi,H,f8fe0172eabbceaf
+1992-03-22,clubs,turkey,Altay Izmir,Gaziantepspor,A,3512008f1ede8764
+1992-03-22,clubs,turkey,Adana Demirspor,Fenerbahçe,A,dac6d1f94565f6c3
+1992-03-22,clubs,spain,Sporting Gijon,Albacete,H,23692ccd7bf0969e
+1992-03-22,clubs,spain,Sevilla,Burgos CF,H,ef97e4a2ea8c284e
+1992-03-22,clubs,spain,Real Oviedo,Valencia,A,32ddc885bee8f483
+1992-03-22,clubs,spain,Deportivo La Coruna,Real Madrid,A,998b67da988e154f
+1992-03-22,clubs,spain,Cadiz CF,Real Sociedad,H,bd65d0e716a72833
+1992-03-22,clubs,spain,CD Tenerife,Real Zaragoza,H,423cf5cf7c13e08f
+1992-03-22,clubs,spain,Burgos CF,Sevilla,A,98f62f15cedf4343
+1992-03-22,clubs,spain,Atlético Madrid,Osasuna,A,1ef82b6cf3def52f
+1992-03-22,clubs,spain,Athletic Club,Mallorca,H,3bb43948b1939e13
+1992-03-22,clubs,spain,Albacete,Sporting Gijon,A,c4e3d58523be237e
+1992-03-21,clubs,turkey,Bakirkoeyspor,Beşiktaş,H,fcfb500cfbfb50ac
+1992-03-21,clubs,spain,Real Valladolid,Espanyol,H,483cca08a44a67f8
+1992-03-21,clubs,spain,Espanyol,Real Valladolid,A,a5f4b83ebe727ff6
+1992-03-21,clubs,germany,MSV Duisburg,FC Schalke 04,A,f27b2943fd2e8983
+1992-03-21,clubs,germany,Karlsruher SC,Fortuna Duesseldorf,A,29cc8ab90bcf2309
+1992-03-21,clubs,germany,Hansa Rostock,Werder Bremen,H,edef767088fcf0a1
+1992-03-21,clubs,germany,Fortuna Duesseldorf,Karlsruher SC,H,1194a6ceca28683d
+1992-03-21,clubs,germany,FC Schalke 04,MSV Duisburg,H,b3cb1e35d67cd10e
+1992-03-21,clubs,germany,Borussia M'gladbach,1 FC Koeln,A,ece04803587fb1db
+1992-03-21,clubs,germany,Bayern München,Eintracht Frankfurt,A,6d3ab0369ba1e3aa
+1992-03-21,clubs,germany,1 FC Nuernberg,Stuttgarter Kickers,A,2d772881db7ee61e
+1992-03-21,clubs,germany,1 FC Kaiserslautern,Stuttgart,H,72eeed5d54256544
+1992-03-21,clubs,france,Toulouse,As Cannes,A,b65339060b103baf
+1992-03-21,clubs,france,Sporting Toulon Var,Rennes,A,81efc8044de13cc1
+1992-03-21,clubs,france,Saint-Étienne,Olympique Marseille,A,3f47b14ab780ae8f
+1992-03-21,clubs,france,Rennes,Sporting Toulon Var,H,3f73762ddb9ab63e
+1992-03-21,clubs,france,Nimes Olympique,Lille,A,c100465ffa449fef
+1992-03-21,clubs,france,Lille,Nimes Olympique,H,974cd1198b072da2
+1992-03-21,clubs,france,Lens,Le Havre,A,b6cd71cad93bcccc
+1992-03-21,clubs,france,Le Havre,Lens,H,dcaf867bea8510e3
+1992-03-21,clubs,france,FC Sochaux,Olympique Lyon,A,96a24f08840ded0b
+1992-03-21,clubs,france,FC Metz,Monaco,A,31dceea6663d8e3c
+1992-03-21,clubs,france,Auxerre,As Nancy,A,d7af7b19f7f8def1
+1992-03-21,clubs,france,As Nancy,Auxerre,H,1637d0f871dc31d6
+1992-03-21,clubs,england,West Ham United,Queens Park Rangers,H,c77255001a044529
+1992-03-21,clubs,england,Tottenham Hotspur,Liverpool,A,25a0d26910338323
+1992-03-21,clubs,england,Sheffield Wednesday,Notts County,H,5052776f2d98140c
+1992-03-21,clubs,england,Sheffield United,Chelsea,A,a5931004d8ce1e58
+1992-03-21,clubs,england,Queens Park Rangers,West Ham United,A,46b23e07d173bd4c
+1992-03-21,clubs,england,Oldham Athletic,Coventry City,A,51e94651d4ecdc32
+1992-03-21,clubs,england,Notts County,Sheffield Wednesday,A,2a7bf37996516cc5
+1992-03-21,clubs,england,Norwich City,Everton,H,a1caf3f1280705de
+1992-03-21,clubs,england,Luton Town,Southampton,A,f37652b686c5b674
+1992-03-21,clubs,england,Crystal Palace,Aston Villa,H,a199ecbe76e72e92
+1992-03-21,clubs,england,Afc Wimbledon,Manchester United,A,d863e9b57450bd14
+1992-03-20,clubs,germany,Sg Wattenscheid 09,Bochum,A,522825d3d612ed54
+1992-03-20,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+1992-03-20,clubs,germany,Dynamo Dresden,Bayer Leverkusen,H,7f53e7db07511528
+1992-03-20,clubs,germany,Bochum,Sg Wattenscheid 09,H,f586ffaae049a797
+1992-03-19,clubs,france,SM Caen,PSG,A,e3ba7ed771d170c5
+1992-03-18,clubs,UEFA EL,Sigma Olomouc,Real Madrid,A,64648ab43d848de3
+1992-03-18,clubs,UEFA EL,Gent,Ajax,A,b53366287b3726f9
+1992-03-18,clubs,UEFA EL,Genoa,Liverpool,A,71bb1761b09d38c9
+1992-03-18,clubs,UEFA EL,B 1903 Kobenhavn,Torino,A,794fb51024b88e59
+1992-03-18,clubs,UEFA CL,Panathinaikos,Crvena zvezda,A,f590bb2f39f34480
+1992-03-18,clubs,UEFA CL,Dynamo Kyiv,FC Barcelona,A,6998da47fb409b76
+1992-03-18,clubs,UEFA CL,Crvena zvezda,Panathinaikos,H,60f41d4a1552df51
+1992-03-18,clubs,UEFA CL,Anderlecht,Sampdoria,A,8e6ad73138ba2487
+1992-03-17,clubs,germany,MSV Duisburg,Fortuna Duesseldorf,H,f27b2943fd2e8983
+1992-03-17,clubs,germany,Fortuna Duesseldorf,MSV Duisburg,A,1194a6ceca28683d
+1992-03-17,clubs,france,Saint-Étienne,Nantes,H,3f47b14ab780ae8f
+1992-03-17,clubs,england,Notts County,Everton,H,2a7bf37996516cc5
+1992-03-15,clubs,turkey,Trabzonspor,Mke Ankaraguecue,H,1c1547d5b6f6009d
+1992-03-15,clubs,turkey,Sariyer SK,Aydinspor,H,234a68fbb083678a
+1992-03-15,clubs,turkey,Samsunspor,Altay Izmir,A,ae9156800b369f56
+1992-03-15,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+1992-03-15,clubs,turkey,Konyaspor,Adana Demirspor,A,60810f5b599aa592
+1992-03-15,clubs,turkey,Genclerbirligi,Gaziantepspor,H,015743e659748b35
+1992-03-15,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+1992-03-15,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+1992-03-15,clubs,turkey,Boluspor,Bakirkoeyspor,H,5cf8f091085d9e15
+1992-03-15,clubs,turkey,Bakirkoeyspor,Boluspor,A,fcfb500cfbfb50ac
+1992-03-15,clubs,turkey,Aydinspor,Sariyer SK,A,f8fe0172eabbceaf
+1992-03-15,clubs,turkey,Altay Izmir,Samsunspor,H,3512008f1ede8764
+1992-03-15,clubs,turkey,Adana Demirspor,Konyaspor,H,dac6d1f94565f6c3
+1992-03-15,clubs,spain,Sporting Gijon,Deportivo La Coruna,A,23692ccd7bf0969e
+1992-03-15,clubs,spain,Sevilla,Albacete,A,ef97e4a2ea8c284e
+1992-03-15,clubs,spain,Real Valladolid,Mallorca,A,483cca08a44a67f8
+1992-03-15,clubs,spain,Real Oviedo,Osasuna,H,32ddc885bee8f483
+1992-03-15,clubs,spain,Espanyol,Cadiz CF,H,a5f4b83ebe727ff6
+1992-03-15,clubs,spain,Deportivo La Coruna,Sporting Gijon,H,998b67da988e154f
+1992-03-15,clubs,spain,Cadiz CF,Espanyol,A,bd65d0e716a72833
+1992-03-15,clubs,spain,CD Tenerife,Real Sociedad,A,423cf5cf7c13e08f
+1992-03-15,clubs,spain,Burgos CF,Athletic Club,H,98f62f15cedf4343
+1992-03-15,clubs,spain,Athletic Club,Burgos CF,A,3bb43948b1939e13
+1992-03-15,clubs,spain,Albacete,Sevilla,H,c4e3d58523be237e
+1992-03-15,clubs,italy,US Foggia,Roma,H,06fa9faf4bdf34d5
+1992-03-15,clubs,italy,US Cremonese,Juventus FC,H,6615ec7986778352
+1992-03-15,clubs,italy,Inter,Napoli,A,acd92853e730ad67
+1992-03-15,clubs,italy,Hellas Verona,Lazio,A,e6029dd87d0c4790
+1992-03-15,clubs,italy,Genoa,Sampdoria,A,71bb1761b09d38c9
+1992-03-15,clubs,italy,Cagliari,Atalanta,H,2f332565ffb7a651
+1992-03-15,clubs,italy,Ascoli Calcio,Acf Fiorentina,A,55fba681b4f8db29
+1992-03-15,clubs,italy,As Bari,Milan,A,f13d9b6fa3b70646
+1992-03-14,clubs,spain,Atlético Madrid,FC Barcelona,H,1ef82b6cf3def52f
+1992-03-14,clubs,germany,Karlsruher SC,Hansa Rostock,H,29cc8ab90bcf2309
+1992-03-14,clubs,germany,Hansa Rostock,Karlsruher SC,A,edef767088fcf0a1
+1992-03-14,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+1992-03-14,clubs,germany,FC Schalke 04,Bayer Leverkusen,A,b3cb1e35d67cd10e
+1992-03-14,clubs,germany,Bayern München,Hamburger SV,H,6d3ab0369ba1e3aa
+1992-03-14,clubs,germany,1 FC Kaiserslautern,Borussia Dortmund,A,72eeed5d54256544
+1992-03-14,clubs,england,West Ham United,Arsenal FC,H,c77255001a044529
+1992-03-14,clubs,england,Tottenham Hotspur,Sheffield Wednesday,H,25a0d26910338323
+1992-03-14,clubs,england,Sheffield Wednesday,Tottenham Hotspur,A,5052776f2d98140c
+1992-03-14,clubs,england,Sheffield United,Manchester United,H,a5931004d8ce1e58
+1992-03-14,clubs,england,Queens Park Rangers,Aston Villa,A,46b23e07d173bd4c
+1992-03-14,clubs,england,Oldham Athletic,Notts County,H,51e94651d4ecdc32
+1992-03-14,clubs,england,Notts County,Oldham Athletic,A,2a7bf37996516cc5
+1992-03-14,clubs,england,Norwich City,Nottingham Forest,A,a1caf3f1280705de
+1992-03-14,clubs,england,Luton Town,Everton,A,f37652b686c5b674
+1992-03-14,clubs,england,Crystal Palace,Liverpool,H,a199ecbe76e72e92
+1992-03-14,clubs,england,Afc Wimbledon,Leeds United,A,d863e9b57450bd14
+1992-03-13,clubs,germany,Borussia M'gladbach,Bochum,H,ece04803587fb1db
+1992-03-13,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+1992-03-13,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,H,2d772881db7ee61e
+1992-03-11,clubs,england,West Ham United,Liverpool,A,c77255001a044529
+1992-03-11,clubs,england,Tottenham Hotspur,Luton Town,A,25a0d26910338323
+1992-03-11,clubs,england,Sheffield Wednesday,Sheffield United,H,5052776f2d98140c
+1992-03-11,clubs,england,Sheffield United,Sheffield Wednesday,A,a5931004d8ce1e58
+1992-03-11,clubs,england,Queens Park Rangers,Leeds United,H,46b23e07d173bd4c
+1992-03-11,clubs,england,Norwich City,Chelsea,H,a1caf3f1280705de
+1992-03-11,clubs,england,Luton Town,Tottenham Hotspur,H,f37652b686c5b674
+1992-03-11,clubs,england,Crystal Palace,Southampton,A,a199ecbe76e72e92
+1992-03-10,clubs,england,Oldham Athletic,Arsenal FC,A,51e94651d4ecdc32
+1992-03-10,clubs,england,Notts County,Aston Villa,H,2a7bf37996516cc5
+1992-03-10,clubs,england,Afc Wimbledon,Everton,H,d863e9b57450bd14
+1992-03-08,clubs,turkey,Sariyer SK,Gaziantepspor,A,234a68fbb083678a
+1992-03-08,clubs,turkey,Samsunspor,Genclerbirligi,H,ae9156800b369f56
+1992-03-08,clubs,turkey,Mke Ankaraguecue,Adana Demirspor,H,507b1759dca82a20
+1992-03-08,clubs,turkey,Konyaspor,Fenerbahçe,H,60810f5b599aa592
+1992-03-08,clubs,turkey,Genclerbirligi,Samsunspor,A,015743e659748b35
+1992-03-08,clubs,turkey,Gaziantepspor,Sariyer SK,H,8c2efdad726cc7f7
+1992-03-08,clubs,turkey,Bursaspor,Boluspor,H,7b7562c06b8a1f4a
+1992-03-08,clubs,turkey,Boluspor,Bursaspor,A,5cf8f091085d9e15
+1992-03-08,clubs,turkey,Aydinspor,Beşiktaş,H,f8fe0172eabbceaf
+1992-03-08,clubs,turkey,Altay Izmir,Galatasaray,A,3512008f1ede8764
+1992-03-08,clubs,turkey,Adana Demirspor,Mke Ankaraguecue,A,dac6d1f94565f6c3
+1992-03-08,clubs,spain,Sporting Gijon,CD Logrones,H,23692ccd7bf0969e
+1992-03-08,clubs,spain,Sevilla,Deportivo La Coruna,H,ef97e4a2ea8c284e
+1992-03-08,clubs,spain,Real Valladolid,Burgos CF,H,483cca08a44a67f8
+1992-03-08,clubs,spain,Real Oviedo,Atlético Madrid,A,32ddc885bee8f483
+1992-03-08,clubs,spain,Espanyol,CD Tenerife,A,a5f4b83ebe727ff6
+1992-03-08,clubs,spain,Deportivo La Coruna,Sevilla,A,998b67da988e154f
+1992-03-08,clubs,spain,Cadiz CF,Mallorca,H,bd65d0e716a72833
+1992-03-08,clubs,spain,CD Tenerife,Espanyol,H,423cf5cf7c13e08f
+1992-03-08,clubs,spain,Burgos CF,Real Valladolid,A,98f62f15cedf4343
+1992-03-08,clubs,spain,Atlético Madrid,Real Oviedo,H,1ef82b6cf3def52f
+1992-03-08,clubs,spain,Athletic Club,Albacete,H,3bb43948b1939e13
+1992-03-08,clubs,spain,Albacete,Athletic Club,A,c4e3d58523be237e
+1992-03-08,clubs,italy,US Foggia,Ascoli Calcio,A,06fa9faf4bdf34d5
+1992-03-08,clubs,italy,US Cremonese,Hellas Verona,A,6615ec7986778352
+1992-03-08,clubs,italy,Inter,Cagliari,H,acd92853e730ad67
+1992-03-08,clubs,italy,Hellas Verona,US Cremonese,H,e6029dd87d0c4790
+1992-03-08,clubs,italy,Genoa,Lazio,H,71bb1761b09d38c9
+1992-03-08,clubs,italy,Cagliari,Inter,A,2f332565ffb7a651
+1992-03-08,clubs,italy,Ascoli Calcio,US Foggia,H,55fba681b4f8db29
+1992-03-08,clubs,italy,As Bari,Acf Fiorentina,H,f13d9b6fa3b70646
+1992-03-07,clubs,turkey,Trabzonspor,Bakirkoeyspor,A,1c1547d5b6f6009d
+1992-03-07,clubs,turkey,Bakirkoeyspor,Trabzonspor,H,fcfb500cfbfb50ac
+1992-03-07,clubs,germany,Karlsruher SC,Werder Bremen,A,29cc8ab90bcf2309
+1992-03-07,clubs,germany,Hamburger SV,1 FC Nuernberg,H,0dad850772c36082
+1992-03-07,clubs,germany,Fortuna Duesseldorf,Bayer Leverkusen,H,1194a6ceca28683d
+1992-03-07,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+1992-03-07,clubs,germany,Bayern München,1 FC Kaiserslautern,A,6d3ab0369ba1e3aa
+1992-03-07,clubs,germany,1 FC Nuernberg,Hamburger SV,A,2d772881db7ee61e
+1992-03-07,clubs,germany,1 FC Kaiserslautern,Bayern München,H,72eeed5d54256544
+1992-03-07,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+1992-03-07,clubs,france,Saint-Étienne,Olympique Lyon,H,3f47b14ab780ae8f
+1992-03-07,clubs,france,SM Caen,Rennes,H,e3ba7ed771d170c5
+1992-03-07,clubs,france,Rennes,SM Caen,A,3f73762ddb9ab63e
+1992-03-07,clubs,france,Nimes Olympique,Montpellier,H,c100465ffa449fef
+1992-03-07,clubs,france,Lille,FC Metz,A,974cd1198b072da2
+1992-03-07,clubs,france,Lens,As Nancy,H,b6cd71cad93bcccc
+1992-03-07,clubs,france,Le Havre,Auxerre,A,dcaf867bea8510e3
+1992-03-07,clubs,france,FC Sochaux,As Cannes,H,96a24f08840ded0b
+1992-03-07,clubs,france,FC Metz,Lille,H,31dceea6663d8e3c
+1992-03-07,clubs,france,Auxerre,Le Havre,H,d7af7b19f7f8def1
+1992-03-07,clubs,france,As Nancy,Lens,A,1637d0f871dc31d6
+1992-03-07,clubs,england,Tottenham Hotspur,Leeds United,H,25a0d26910338323
+1992-03-07,clubs,england,Sheffield Wednesday,Coventry City,H,5052776f2d98140c
+1992-03-07,clubs,england,Queens Park Rangers,Manchester City,H,46b23e07d173bd4c
+1992-03-07,clubs,england,Oldham Athletic,Everton,A,51e94651d4ecdc32
+1992-03-07,clubs,england,Notts County,Afc Wimbledon,A,2a7bf37996516cc5
+1992-03-07,clubs,england,Luton Town,Crystal Palace,H,f37652b686c5b674
+1992-03-07,clubs,england,Crystal Palace,Luton Town,A,a199ecbe76e72e92
+1992-03-07,clubs,england,Afc Wimbledon,Notts County,H,d863e9b57450bd14
+1992-03-06,clubs,germany,Sg Wattenscheid 09,FC Schalke 04,A,522825d3d612ed54
+1992-03-06,clubs,germany,MSV Duisburg,Hansa Rostock,A,f27b2943fd2e8983
+1992-03-06,clubs,germany,Hansa Rostock,MSV Duisburg,H,edef767088fcf0a1
+1992-03-06,clubs,germany,FC Schalke 04,Sg Wattenscheid 09,H,b3cb1e35d67cd10e
+1992-03-06,clubs,germany,Dynamo Dresden,Borussia M'gladbach,H,7f53e7db07511528
+1992-03-06,clubs,germany,Borussia M'gladbach,Dynamo Dresden,A,ece04803587fb1db
+1992-03-06,clubs,france,Sporting Toulon Var,PSG,H,81efc8044de13cc1
+1992-03-04,clubs,england,Norwich City,Coventry City,A,a1caf3f1280705de
+1992-03-04,clubs,UEFA EL,Sigma Olomouc,Real Madrid,H,64648ab43d848de3
+1992-03-04,clubs,UEFA EL,Gent,Ajax,H,b53366287b3726f9
+1992-03-04,clubs,UEFA EL,Genoa,Liverpool,H,71bb1761b09d38c9
+1992-03-04,clubs,UEFA EL,B 1903 Kobenhavn,Torino,H,794fb51024b88e59
+1992-03-04,clubs,UEFA CL,Panathinaikos,Crvena zvezda,H,f590bb2f39f34480
+1992-03-04,clubs,UEFA CL,Dynamo Kyiv,FC Barcelona,H,6998da47fb409b76
+1992-03-04,clubs,UEFA CL,Crvena zvezda,Panathinaikos,A,60f41d4a1552df51
+1992-03-04,clubs,UEFA CL,Anderlecht,Sampdoria,H,8e6ad73138ba2487
+1992-03-03,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+1992-03-03,clubs,france,As Nancy,FC Metz,A,1637d0f871dc31d6
+1992-03-03,clubs,england,West Ham United,Southampton,A,c77255001a044529
+1992-03-03,clubs,england,Crystal Palace,Nottingham Forest,H,a199ecbe76e72e92
+1992-03-01,clubs,turkey,Trabzonspor,Bursaspor,H,1c1547d5b6f6009d
+1992-03-01,clubs,turkey,Sariyer SK,Samsunspor,H,234a68fbb083678a
+1992-03-01,clubs,turkey,Samsunspor,Sariyer SK,A,ae9156800b369f56
+1992-03-01,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,A,507b1759dca82a20
+1992-03-01,clubs,turkey,Genclerbirligi,Altay Izmir,H,015743e659748b35
+1992-03-01,clubs,turkey,Bursaspor,Trabzonspor,A,7b7562c06b8a1f4a
+1992-03-01,clubs,turkey,Boluspor,Aydinspor,H,5cf8f091085d9e15
+1992-03-01,clubs,turkey,Bakirkoeyspor,Adana Demirspor,A,fcfb500cfbfb50ac
+1992-03-01,clubs,turkey,Aydinspor,Boluspor,A,f8fe0172eabbceaf
+1992-03-01,clubs,turkey,Altay Izmir,Genclerbirligi,A,3512008f1ede8764
+1992-03-01,clubs,turkey,Adana Demirspor,Bakirkoeyspor,H,dac6d1f94565f6c3
+1992-03-01,clubs,spain,Sevilla,CD Logrones,A,ef97e4a2ea8c284e
+1992-03-01,clubs,spain,Real Valladolid,Albacete,A,483cca08a44a67f8
+1992-03-01,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+1992-03-01,clubs,spain,Cadiz CF,Burgos CF,A,bd65d0e716a72833
+1992-03-01,clubs,spain,CD Tenerife,Mallorca,A,423cf5cf7c13e08f
+1992-03-01,clubs,spain,Burgos CF,Cadiz CF,H,98f62f15cedf4343
+1992-03-01,clubs,spain,Athletic Club,Deportivo La Coruna,A,3bb43948b1939e13
+1992-03-01,clubs,spain,Albacete,Real Valladolid,H,c4e3d58523be237e
+1992-03-01,clubs,italy,US Foggia,Torino,H,06fa9faf4bdf34d5
+1992-03-01,clubs,italy,US Cremonese,As Bari,H,6615ec7986778352
+1992-03-01,clubs,italy,Inter,Acf Fiorentina,A,acd92853e730ad67
+1992-03-01,clubs,italy,Hellas Verona,Cagliari,A,e6029dd87d0c4790
+1992-03-01,clubs,italy,Genoa,Juventus FC,A,71bb1761b09d38c9
+1992-03-01,clubs,italy,Cagliari,Hellas Verona,H,2f332565ffb7a651
+1992-03-01,clubs,italy,Ascoli Calcio,Napoli,A,55fba681b4f8db29
+1992-03-01,clubs,italy,As Bari,US Cremonese,A,f13d9b6fa3b70646
+1992-02-29,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+1992-02-29,clubs,spain,Real Oviedo,FC Barcelona,H,32ddc885bee8f483
+1992-02-29,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+1992-02-29,clubs,spain,Atlético Madrid,Real Zaragoza,A,1ef82b6cf3def52f
+1992-02-29,clubs,germany,Karlsruher SC,Stuttgarter Kickers,H,29cc8ab90bcf2309
+1992-02-29,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+1992-02-29,clubs,germany,FC Schalke 04,Borussia M'gladbach,A,b3cb1e35d67cd10e
+1992-02-29,clubs,germany,Dynamo Dresden,Stuttgart,A,7f53e7db07511528
+1992-02-29,clubs,germany,Borussia M'gladbach,FC Schalke 04,H,ece04803587fb1db
+1992-02-29,clubs,germany,Bochum,Borussia Dortmund,A,f586ffaae049a797
+1992-02-29,clubs,germany,Bayern München,1 FC Koeln,H,6d3ab0369ba1e3aa
+1992-02-29,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,H,2d772881db7ee61e
+1992-02-29,clubs,germany,1 FC Kaiserslautern,1 FC Nuernberg,A,72eeed5d54256544
+1992-02-29,clubs,france,Toulouse,Le Havre,A,b65339060b103baf
+1992-02-29,clubs,france,Sporting Toulon Var,Lille,A,81efc8044de13cc1
+1992-02-29,clubs,france,Saint-Étienne,As Nancy,A,3f47b14ab780ae8f
+1992-02-29,clubs,france,Rennes,PSG,A,3f73762ddb9ab63e
+1992-02-29,clubs,france,Nimes Olympique,Olympique Lyon,A,c100465ffa449fef
+1992-02-29,clubs,france,Lille,Sporting Toulon Var,H,974cd1198b072da2
+1992-02-29,clubs,france,Lens,Montpellier,A,b6cd71cad93bcccc
+1992-02-29,clubs,france,Le Havre,Toulouse,H,dcaf867bea8510e3
+1992-02-29,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+1992-02-29,clubs,france,FC Metz,As Cannes,A,31dceea6663d8e3c
+1992-02-29,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+1992-02-29,clubs,france,As Nancy,Saint-Étienne,H,1637d0f871dc31d6
+1992-02-29,clubs,england,West Ham United,Everton,H,c77255001a044529
+1992-02-29,clubs,england,Sheffield Wednesday,Chelsea,A,5052776f2d98140c
+1992-02-29,clubs,england,Sheffield United,Queens Park Rangers,H,a5931004d8ce1e58
+1992-02-29,clubs,england,Queens Park Rangers,Sheffield United,A,46b23e07d173bd4c
+1992-02-29,clubs,england,Oldham Athletic,Afc Wimbledon,H,51e94651d4ecdc32
+1992-02-29,clubs,england,Norwich City,Crystal Palace,A,a1caf3f1280705de
+1992-02-29,clubs,england,Luton Town,Leeds United,A,f37652b686c5b674
+1992-02-29,clubs,england,Crystal Palace,Norwich City,H,a199ecbe76e72e92
+1992-02-29,clubs,england,Afc Wimbledon,Oldham Athletic,A,d863e9b57450bd14
+1992-02-28,clubs,turkey,Gaziantepspor,Beşiktaş,A,8c2efdad726cc7f7
+1992-02-28,clubs,germany,Sg Wattenscheid 09,Fortuna Duesseldorf,H,522825d3d612ed54
+1992-02-28,clubs,germany,MSV Duisburg,Werder Bremen,H,f27b2943fd2e8983
+1992-02-28,clubs,germany,Hansa Rostock,Bayer Leverkusen,A,edef767088fcf0a1
+1992-02-28,clubs,germany,Fortuna Duesseldorf,Sg Wattenscheid 09,A,1194a6ceca28683d
+1992-02-28,clubs,france,SM Caen,Monaco,A,e3ba7ed771d170c5
+1992-02-25,clubs,england,Notts County,Afc Wimbledon,H,2a7bf37996516cc5
+1992-02-25,clubs,england,Luton Town,Crystal Palace,A,f37652b686c5b674
+1992-02-25,clubs,england,Crystal Palace,Luton Town,H,a199ecbe76e72e92
+1992-02-25,clubs,england,Afc Wimbledon,Notts County,A,d863e9b57450bd14
+1992-02-24,clubs,turkey,Bursaspor,Adana Demirspor,H,7b7562c06b8a1f4a
+1992-02-24,clubs,turkey,Bakirkoeyspor,Fenerbahçe,H,fcfb500cfbfb50ac
+1992-02-24,clubs,turkey,Adana Demirspor,Bursaspor,A,dac6d1f94565f6c3
+1992-02-23,clubs,turkey,Sariyer SK,Altay Izmir,A,234a68fbb083678a
+1992-02-23,clubs,turkey,Mke Ankaraguecue,Konyaspor,H,507b1759dca82a20
+1992-02-23,clubs,turkey,Konyaspor,Mke Ankaraguecue,A,60810f5b599aa592
+1992-02-23,clubs,turkey,Gaziantepspor,Boluspor,H,8c2efdad726cc7f7
+1992-02-23,clubs,turkey,Boluspor,Gaziantepspor,A,5cf8f091085d9e15
+1992-02-23,clubs,turkey,Altay Izmir,Sariyer SK,H,3512008f1ede8764
+1992-02-23,clubs,spain,Sporting Gijon,FC Barcelona,A,23692ccd7bf0969e
+1992-02-23,clubs,spain,Real Valladolid,Deportivo La Coruna,H,483cca08a44a67f8
+1992-02-23,clubs,spain,Real Oviedo,Real Zaragoza,H,32ddc885bee8f483
+1992-02-23,clubs,spain,Espanyol,Osasuna,A,a5f4b83ebe727ff6
+1992-02-23,clubs,spain,Deportivo La Coruna,Real Valladolid,A,998b67da988e154f
+1992-02-23,clubs,spain,Cadiz CF,Albacete,H,bd65d0e716a72833
+1992-02-23,clubs,spain,CD Tenerife,Burgos CF,H,423cf5cf7c13e08f
+1992-02-23,clubs,spain,Burgos CF,CD Tenerife,A,98f62f15cedf4343
+1992-02-23,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+1992-02-23,clubs,spain,Athletic Club,CD Logrones,H,3bb43948b1939e13
+1992-02-23,clubs,spain,Albacete,Cadiz CF,A,c4e3d58523be237e
+1992-02-23,clubs,italy,US Foggia,Parma,A,06fa9faf4bdf34d5
+1992-02-23,clubs,italy,US Cremonese,Atalanta,A,6615ec7986778352
+1992-02-23,clubs,italy,Inter,Lazio,H,acd92853e730ad67
+1992-02-23,clubs,italy,Hellas Verona,Napoli,H,e6029dd87d0c4790
+1992-02-23,clubs,italy,Genoa,Milan,H,71bb1761b09d38c9
+1992-02-23,clubs,italy,Cagliari,Torino,A,2f332565ffb7a651
+1992-02-23,clubs,italy,Ascoli Calcio,Sampdoria,H,55fba681b4f8db29
+1992-02-23,clubs,italy,As Bari,Juventus FC,H,f13d9b6fa3b70646
+1992-02-22,clubs,turkey,Trabzonspor,Aydinspor,A,1c1547d5b6f6009d
+1992-02-22,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+1992-02-22,clubs,turkey,Genclerbirligi,Galatasaray,A,015743e659748b35
+1992-02-22,clubs,turkey,Aydinspor,Trabzonspor,H,f8fe0172eabbceaf
+1992-02-22,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+1992-02-22,clubs,germany,Sg Wattenscheid 09,Hansa Rostock,A,522825d3d612ed54
+1992-02-22,clubs,germany,Hansa Rostock,Sg Wattenscheid 09,H,edef767088fcf0a1
+1992-02-22,clubs,germany,Hamburger SV,Stuttgarter Kickers,A,0dad850772c36082
+1992-02-22,clubs,germany,Fortuna Duesseldorf,Borussia M'gladbach,H,1194a6ceca28683d
+1992-02-22,clubs,germany,FC Schalke 04,Stuttgart,H,b3cb1e35d67cd10e
+1992-02-22,clubs,germany,Dynamo Dresden,Borussia Dortmund,H,7f53e7db07511528
+1992-02-22,clubs,germany,Borussia M'gladbach,Fortuna Duesseldorf,A,ece04803587fb1db
+1992-02-22,clubs,germany,1 FC Nuernberg,1 FC Koeln,A,2d772881db7ee61e
+1992-02-22,clubs,germany,1 FC Kaiserslautern,Eintracht Frankfurt,H,72eeed5d54256544
+1992-02-22,clubs,england,West Ham United,Sheffield Wednesday,A,c77255001a044529
+1992-02-22,clubs,england,Tottenham Hotspur,Arsenal FC,H,25a0d26910338323
+1992-02-22,clubs,england,Sheffield Wednesday,West Ham United,H,5052776f2d98140c
+1992-02-22,clubs,england,Sheffield United,Luton Town,A,a5931004d8ce1e58
+1992-02-22,clubs,england,Queens Park Rangers,Notts County,H,46b23e07d173bd4c
+1992-02-22,clubs,england,Oldham Athletic,Aston Villa,A,51e94651d4ecdc32
+1992-02-22,clubs,england,Notts County,Queens Park Rangers,A,2a7bf37996516cc5
+1992-02-22,clubs,england,Norwich City,Liverpool,H,a1caf3f1280705de
+1992-02-22,clubs,england,Luton Town,Sheffield United,H,f37652b686c5b674
+1992-02-22,clubs,england,Crystal Palace,Manchester United,A,a199ecbe76e72e92
+1992-02-22,clubs,england,Afc Wimbledon,Manchester City,H,d863e9b57450bd14
+1992-02-21,clubs,germany,MSV Duisburg,Karlsruher SC,A,f27b2943fd2e8983
+1992-02-21,clubs,germany,Karlsruher SC,MSV Duisburg,H,29cc8ab90bcf2309
+1992-02-20,clubs,germany,Bochum,Bayern München,H,f586ffaae049a797
+1992-02-20,clubs,germany,Bayern München,Bochum,A,6d3ab0369ba1e3aa
+1992-02-16,clubs,turkey,Trabzonspor,Gaziantepspor,H,1c1547d5b6f6009d
+1992-02-16,clubs,turkey,Sariyer SK,Genclerbirligi,H,234a68fbb083678a
+1992-02-16,clubs,turkey,Samsunspor,Boluspor,A,ae9156800b369f56
+1992-02-16,clubs,turkey,Mke Ankaraguecue,Galatasaray,H,507b1759dca82a20
+1992-02-16,clubs,turkey,Konyaspor,Bakirkoeyspor,H,60810f5b599aa592
+1992-02-16,clubs,turkey,Genclerbirligi,Sariyer SK,A,015743e659748b35
+1992-02-16,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+1992-02-16,clubs,turkey,Boluspor,Samsunspor,H,5cf8f091085d9e15
+1992-02-16,clubs,turkey,Bakirkoeyspor,Konyaspor,A,fcfb500cfbfb50ac
+1992-02-16,clubs,turkey,Aydinspor,Adana Demirspor,A,f8fe0172eabbceaf
+1992-02-16,clubs,turkey,Altay Izmir,Beşiktaş,A,3512008f1ede8764
+1992-02-16,clubs,turkey,Adana Demirspor,Aydinspor,H,dac6d1f94565f6c3
+1992-02-16,clubs,spain,Sporting Gijon,Sevilla,H,23692ccd7bf0969e
+1992-02-16,clubs,spain,Sevilla,Sporting Gijon,A,ef97e4a2ea8c284e
+1992-02-16,clubs,spain,Real Valladolid,CD Logrones,A,483cca08a44a67f8
+1992-02-16,clubs,spain,Real Oviedo,Real Sociedad,A,32ddc885bee8f483
+1992-02-16,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+1992-02-16,clubs,spain,Deportivo La Coruna,Cadiz CF,H,998b67da988e154f
+1992-02-16,clubs,spain,Cadiz CF,Deportivo La Coruna,A,bd65d0e716a72833
+1992-02-16,clubs,spain,CD Tenerife,Albacete,A,423cf5cf7c13e08f
+1992-02-16,clubs,spain,Burgos CF,Valencia,H,98f62f15cedf4343
+1992-02-16,clubs,spain,Atlético Madrid,Espanyol,A,1ef82b6cf3def52f
+1992-02-16,clubs,spain,Athletic Club,Real Madrid,A,3bb43948b1939e13
+1992-02-16,clubs,spain,Albacete,CD Tenerife,H,c4e3d58523be237e
+1992-02-16,clubs,italy,US Foggia,Cagliari,A,06fa9faf4bdf34d5
+1992-02-16,clubs,italy,US Cremonese,Parma,H,6615ec7986778352
+1992-02-16,clubs,italy,Inter,Sampdoria,H,acd92853e730ad67
+1992-02-16,clubs,italy,Hellas Verona,As Bari,A,e6029dd87d0c4790
+1992-02-16,clubs,italy,Genoa,Roma,H,71bb1761b09d38c9
+1992-02-16,clubs,italy,Cagliari,US Foggia,H,2f332565ffb7a651
+1992-02-16,clubs,italy,Ascoli Calcio,Lazio,A,55fba681b4f8db29
+1992-02-16,clubs,italy,As Bari,Hellas Verona,H,f13d9b6fa3b70646
+1992-02-16,clubs,germany,Hamburger SV,1 FC Kaiserslautern,H,0dad850772c36082
+1992-02-16,clubs,germany,1 FC Kaiserslautern,Hamburger SV,A,72eeed5d54256544
+1992-02-16,clubs,france,Saint-Étienne,Le Havre,H,3f47b14ab780ae8f
+1992-02-16,clubs,france,Le Havre,Saint-Étienne,A,dcaf867bea8510e3
+1992-02-16,clubs,france,FC Sochaux,Montpellier,H,96a24f08840ded0b
+1992-02-16,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+1992-02-16,clubs,england,Tottenham Hotspur,Crystal Palace,H,25a0d26910338323
+1992-02-16,clubs,england,Crystal Palace,Tottenham Hotspur,A,a199ecbe76e72e92
+1992-02-15,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1992-02-15,clubs,germany,Karlsruher SC,Bayer Leverkusen,A,29cc8ab90bcf2309
+1992-02-15,clubs,germany,Hansa Rostock,Borussia M'gladbach,A,edef767088fcf0a1
+1992-02-15,clubs,germany,Fortuna Duesseldorf,Stuttgart,A,1194a6ceca28683d
+1992-02-15,clubs,germany,FC Schalke 04,Borussia Dortmund,A,b3cb1e35d67cd10e
+1992-02-15,clubs,germany,Dynamo Dresden,Bayern München,A,7f53e7db07511528
+1992-02-15,clubs,germany,Borussia M'gladbach,Hansa Rostock,H,ece04803587fb1db
+1992-02-15,clubs,germany,Bayern München,Dynamo Dresden,H,6d3ab0369ba1e3aa
+1992-02-15,clubs,france,Toulouse,As Nancy,H,b65339060b103baf
+1992-02-15,clubs,france,Sporting Toulon Var,Olympique Lyon,H,81efc8044de13cc1
+1992-02-15,clubs,france,SM Caen,As Cannes,H,e3ba7ed771d170c5
+1992-02-15,clubs,france,Rennes,Lille,H,3f73762ddb9ab63e
+1992-02-15,clubs,france,Lille,Rennes,A,974cd1198b072da2
+1992-02-15,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+1992-02-15,clubs,france,Auxerre,Nantes,H,d7af7b19f7f8def1
+1992-02-15,clubs,france,As Nancy,Toulouse,A,1637d0f871dc31d6
+1992-02-15,clubs,england,Sheffield Wednesday,Arsenal FC,A,5052776f2d98140c
+1992-02-15,clubs,england,Queens Park Rangers,Oldham Athletic,A,46b23e07d173bd4c
+1992-02-15,clubs,england,Oldham Athletic,Queens Park Rangers,H,51e94651d4ecdc32
+1992-02-15,clubs,england,Luton Town,Manchester City,A,f37652b686c5b674
+1992-02-14,clubs,germany,Sg Wattenscheid 09,Werder Bremen,H,522825d3d612ed54
+1992-02-14,clubs,germany,MSV Duisburg,Stuttgarter Kickers,H,f27b2943fd2e8983
+1992-02-14,clubs,germany,Bochum,1 FC Nuernberg,A,f586ffaae049a797
+1992-02-14,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+1992-02-14,clubs,france,Nimes Olympique,Monaco,H,c100465ffa449fef
+1992-02-11,clubs,england,Norwich City,Arsenal FC,A,a1caf3f1280705de
+1992-02-09,clubs,turkey,Trabzonspor,Samsunspor,A,1c1547d5b6f6009d
+1992-02-09,clubs,turkey,Samsunspor,Trabzonspor,H,ae9156800b369f56
+1992-02-09,clubs,turkey,Mke Ankaraguecue,Bakirkoeyspor,A,507b1759dca82a20
+1992-02-09,clubs,turkey,Konyaspor,Bursaspor,A,60810f5b599aa592
+1992-02-09,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+1992-02-09,clubs,turkey,Gaziantepspor,Adana Demirspor,H,8c2efdad726cc7f7
+1992-02-09,clubs,turkey,Bursaspor,Konyaspor,H,7b7562c06b8a1f4a
+1992-02-09,clubs,turkey,Boluspor,Altay Izmir,A,5cf8f091085d9e15
+1992-02-09,clubs,turkey,Bakirkoeyspor,Mke Ankaraguecue,H,fcfb500cfbfb50ac
+1992-02-09,clubs,turkey,Aydinspor,Fenerbahçe,H,f8fe0172eabbceaf
+1992-02-09,clubs,turkey,Altay Izmir,Boluspor,H,3512008f1ede8764
+1992-02-09,clubs,turkey,Adana Demirspor,Gaziantepspor,A,dac6d1f94565f6c3
+1992-02-09,clubs,spain,Sporting Gijon,Athletic Club,A,23692ccd7bf0969e
+1992-02-09,clubs,spain,Real Valladolid,Real Madrid,H,483cca08a44a67f8
+1992-02-09,clubs,spain,Real Oviedo,Espanyol,H,32ddc885bee8f483
+1992-02-09,clubs,spain,Espanyol,Real Oviedo,A,a5f4b83ebe727ff6
+1992-02-09,clubs,spain,Deportivo La Coruna,CD Tenerife,A,998b67da988e154f
+1992-02-09,clubs,spain,Cadiz CF,CD Logrones,H,bd65d0e716a72833
+1992-02-09,clubs,spain,CD Tenerife,Deportivo La Coruna,H,423cf5cf7c13e08f
+1992-02-09,clubs,spain,Burgos CF,Osasuna,A,98f62f15cedf4343
+1992-02-09,clubs,spain,Atlético Madrid,Mallorca,H,1ef82b6cf3def52f
+1992-02-09,clubs,spain,Athletic Club,Sporting Gijon,H,3bb43948b1939e13
+1992-02-09,clubs,spain,Albacete,Valencia,A,c4e3d58523be237e
+1992-02-09,clubs,italy,US Foggia,Acf Fiorentina,H,06fa9faf4bdf34d5
+1992-02-09,clubs,italy,US Cremonese,Torino,A,6615ec7986778352
+1992-02-09,clubs,italy,Inter,Hellas Verona,A,acd92853e730ad67
+1992-02-09,clubs,italy,Hellas Verona,Inter,H,e6029dd87d0c4790
+1992-02-09,clubs,italy,Genoa,Ascoli Calcio,A,71bb1761b09d38c9
+1992-02-09,clubs,italy,Cagliari,Roma,A,2f332565ffb7a651
+1992-02-09,clubs,italy,Ascoli Calcio,Genoa,H,55fba681b4f8db29
+1992-02-09,clubs,italy,As Bari,Sampdoria,A,f13d9b6fa3b70646
+1992-02-09,clubs,germany,MSV Duisburg,Bayer Leverkusen,H,f27b2943fd2e8983
+1992-02-09,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+1992-02-08,clubs,turkey,Sariyer SK,Galatasaray,H,234a68fbb083678a
+1992-02-08,clubs,spain,Sevilla,FC Barcelona,A,ef97e4a2ea8c284e
+1992-02-08,clubs,germany,Hansa Rostock,Stuttgart,H,edef767088fcf0a1
+1992-02-08,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+1992-02-08,clubs,germany,Fortuna Duesseldorf,Borussia Dortmund,H,1194a6ceca28683d
+1992-02-08,clubs,germany,FC Schalke 04,Bayern München,H,b3cb1e35d67cd10e
+1992-02-08,clubs,germany,Borussia M'gladbach,Werder Bremen,A,ece04803587fb1db
+1992-02-08,clubs,germany,Bayern München,FC Schalke 04,A,6d3ab0369ba1e3aa
+1992-02-08,clubs,germany,1 FC Kaiserslautern,Stuttgarter Kickers,A,72eeed5d54256544
+1992-02-08,clubs,france,Toulouse,Montpellier,A,b65339060b103baf
+1992-02-08,clubs,france,Sporting Toulon Var,As Cannes,A,81efc8044de13cc1
+1992-02-08,clubs,france,Saint-Étienne,Monaco,A,3f47b14ab780ae8f
+1992-02-08,clubs,france,SM Caen,As Nancy,A,e3ba7ed771d170c5
+1992-02-08,clubs,france,Rennes,Olympique Lyon,A,3f73762ddb9ab63e
+1992-02-08,clubs,france,Nimes Olympique,Le Havre,A,c100465ffa449fef
+1992-02-08,clubs,france,Lille,PSG,H,974cd1198b072da2
+1992-02-08,clubs,france,Lens,Nantes,A,b6cd71cad93bcccc
+1992-02-08,clubs,france,Le Havre,Nimes Olympique,H,dcaf867bea8510e3
+1992-02-08,clubs,france,As Nancy,SM Caen,H,1637d0f871dc31d6
+1992-02-08,clubs,england,Sheffield Wednesday,Manchester United,A,5052776f2d98140c
+1992-02-08,clubs,england,Sheffield United,Manchester City,H,a5931004d8ce1e58
+1992-02-08,clubs,england,Queens Park Rangers,Everton,A,46b23e07d173bd4c
+1992-02-08,clubs,england,Oldham Athletic,Leeds United,H,51e94651d4ecdc32
+1992-02-08,clubs,england,Notts County,Arsenal FC,H,2a7bf37996516cc5
+1992-02-08,clubs,england,Norwich City,Luton Town,A,a1caf3f1280705de
+1992-02-08,clubs,england,Luton Town,Norwich City,H,f37652b686c5b674
+1992-02-08,clubs,england,Crystal Palace,Chelsea,A,a199ecbe76e72e92
+1992-02-08,clubs,england,Afc Wimbledon,Aston Villa,H,d863e9b57450bd14
+1992-02-07,clubs,germany,Sg Wattenscheid 09,Karlsruher SC,A,522825d3d612ed54
+1992-02-07,clubs,germany,Karlsruher SC,Sg Wattenscheid 09,H,29cc8ab90bcf2309
+1992-02-07,clubs,germany,Dynamo Dresden,1 FC Nuernberg,H,7f53e7db07511528
+1992-02-07,clubs,germany,Bochum,Eintracht Frankfurt,H,f586ffaae049a797
+1992-02-07,clubs,germany,1 FC Nuernberg,Dynamo Dresden,A,2d772881db7ee61e
+1992-02-07,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+1992-02-07,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+1992-02-02,clubs,spain,Sporting Gijon,Real Valladolid,H,23692ccd7bf0969e
+1992-02-02,clubs,spain,Sevilla,Athletic Club,H,ef97e4a2ea8c284e
+1992-02-02,clubs,spain,Real Valladolid,Sporting Gijon,A,483cca08a44a67f8
+1992-02-02,clubs,spain,Real Oviedo,Mallorca,A,32ddc885bee8f483
+1992-02-02,clubs,spain,Espanyol,Real Zaragoza,H,a5f4b83ebe727ff6
+1992-02-02,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+1992-02-02,clubs,spain,Cadiz CF,Real Madrid,A,bd65d0e716a72833
+1992-02-02,clubs,spain,CD Tenerife,CD Logrones,A,423cf5cf7c13e08f
+1992-02-02,clubs,spain,Athletic Club,Sevilla,A,3bb43948b1939e13
+1992-02-02,clubs,spain,Albacete,Osasuna,H,c4e3d58523be237e
+1992-02-02,clubs,italy,US Foggia,Juventus FC,A,06fa9faf4bdf34d5
+1992-02-02,clubs,italy,US Cremonese,Napoli,A,6615ec7986778352
+1992-02-02,clubs,italy,Inter,Roma,H,acd92853e730ad67
+1992-02-02,clubs,italy,Hellas Verona,Sampdoria,H,e6029dd87d0c4790
+1992-02-02,clubs,italy,Genoa,Acf Fiorentina,H,71bb1761b09d38c9
+1992-02-02,clubs,italy,Cagliari,Milan,H,2f332565ffb7a651
+1992-02-02,clubs,italy,Ascoli Calcio,Atalanta,H,55fba681b4f8db29
+1992-02-02,clubs,italy,As Bari,Parma,H,f13d9b6fa3b70646
+1992-02-02,clubs,france,Nimes Olympique,As Nancy,H,c100465ffa449fef
+1992-02-02,clubs,france,Lille,FC Sochaux,A,974cd1198b072da2
+1992-02-02,clubs,france,FC Sochaux,Lille,H,96a24f08840ded0b
+1992-02-02,clubs,france,As Nancy,Nimes Olympique,A,1637d0f871dc31d6
+1992-02-01,clubs,spain,Burgos CF,Atlético Madrid,H,98f62f15cedf4343
+1992-02-01,clubs,spain,Atlético Madrid,Burgos CF,A,1ef82b6cf3def52f
+1992-02-01,clubs,france,Toulouse,Olympique Marseille,H,b65339060b103baf
+1992-02-01,clubs,france,Sporting Toulon Var,Monaco,H,81efc8044de13cc1
+1992-02-01,clubs,france,SM Caen,Montpellier,H,e3ba7ed771d170c5
+1992-02-01,clubs,france,Rennes,As Cannes,H,3f73762ddb9ab63e
+1992-02-01,clubs,france,Lens,Auxerre,H,b6cd71cad93bcccc
+1992-02-01,clubs,france,Le Havre,FC Metz,A,dcaf867bea8510e3
+1992-02-01,clubs,france,FC Metz,Le Havre,H,31dceea6663d8e3c
+1992-02-01,clubs,france,Auxerre,Lens,A,d7af7b19f7f8def1
+1992-02-01,clubs,england,West Ham United,Oldham Athletic,H,c77255001a044529
+1992-02-01,clubs,england,Tottenham Hotspur,Manchester City,A,25a0d26910338323
+1992-02-01,clubs,england,Sheffield Wednesday,Luton Town,H,5052776f2d98140c
+1992-02-01,clubs,england,Sheffield United,Nottingham Forest,A,a5931004d8ce1e58
+1992-02-01,clubs,england,Queens Park Rangers,Afc Wimbledon,H,46b23e07d173bd4c
+1992-02-01,clubs,england,Oldham Athletic,West Ham United,A,51e94651d4ecdc32
+1992-02-01,clubs,england,Notts County,Leeds United,A,2a7bf37996516cc5
+1992-02-01,clubs,england,Norwich City,Southampton,H,a1caf3f1280705de
+1992-02-01,clubs,england,Luton Town,Sheffield Wednesday,A,f37652b686c5b674
+1992-02-01,clubs,england,Crystal Palace,Coventry City,H,a199ecbe76e72e92
+1992-02-01,clubs,england,Afc Wimbledon,Queens Park Rangers,A,d863e9b57450bd14
+1992-01-29,clubs,france,Saint-Étienne,Olympique Marseille,H,3f47b14ab780ae8f
+1992-01-26,clubs,spain,Sporting Gijon,Cadiz CF,H,23692ccd7bf0969e
+1992-01-26,clubs,spain,Sevilla,Real Valladolid,H,ef97e4a2ea8c284e
+1992-01-26,clubs,spain,Real Valladolid,Sevilla,A,483cca08a44a67f8
+1992-01-26,clubs,spain,Real Oviedo,Burgos CF,A,32ddc885bee8f483
+1992-01-26,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1992-01-26,clubs,spain,Deportivo La Coruna,Osasuna,H,998b67da988e154f
+1992-01-26,clubs,spain,Cadiz CF,Sporting Gijon,A,bd65d0e716a72833
+1992-01-26,clubs,spain,CD Tenerife,Real Madrid,A,423cf5cf7c13e08f
+1992-01-26,clubs,spain,Burgos CF,Real Oviedo,H,98f62f15cedf4343
+1992-01-26,clubs,spain,Atlético Madrid,Albacete,A,1ef82b6cf3def52f
+1992-01-26,clubs,spain,Albacete,Atlético Madrid,H,c4e3d58523be237e
+1992-01-26,clubs,italy,US Foggia,Inter,H,06fa9faf4bdf34d5
+1992-01-26,clubs,italy,US Cremonese,Genoa,H,6615ec7986778352
+1992-01-26,clubs,italy,Inter,US Foggia,A,acd92853e730ad67
+1992-01-26,clubs,italy,Hellas Verona,Roma,A,e6029dd87d0c4790
+1992-01-26,clubs,italy,Genoa,US Cremonese,A,71bb1761b09d38c9
+1992-01-26,clubs,italy,Cagliari,Sampdoria,A,2f332565ffb7a651
+1992-01-26,clubs,italy,Ascoli Calcio,Milan,A,55fba681b4f8db29
+1992-01-26,clubs,italy,As Bari,Torino,A,f13d9b6fa3b70646
+1992-01-26,clubs,france,Sporting Toulon Var,Olympique Marseille,A,81efc8044de13cc1
+1992-01-25,clubs,spain,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+1992-01-25,clubs,france,Toulouse,Nantes,A,b65339060b103baf
+1992-01-25,clubs,france,Saint-Étienne,Auxerre,A,3f47b14ab780ae8f
+1992-01-25,clubs,france,Rennes,Lens,A,3f73762ddb9ab63e
+1992-01-25,clubs,france,Nimes Olympique,As Cannes,A,c100465ffa449fef
+1992-01-25,clubs,france,Lille,Olympique Lyon,A,974cd1198b072da2
+1992-01-25,clubs,france,Lens,Rennes,H,b6cd71cad93bcccc
+1992-01-25,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+1992-01-25,clubs,france,FC Metz,Montpellier,A,31dceea6663d8e3c
+1992-01-25,clubs,france,Auxerre,Saint-Étienne,H,d7af7b19f7f8def1
+1992-01-25,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+1992-01-25,clubs,england,Tottenham Hotspur,Oldham Athletic,H,25a0d26910338323
+1992-01-25,clubs,england,Oldham Athletic,Tottenham Hotspur,A,51e94651d4ecdc32
+1992-01-24,clubs,france,SM Caen,Le Havre,A,e3ba7ed771d170c5
+1992-01-24,clubs,france,Le Havre,SM Caen,H,dcaf867bea8510e3
+1992-01-19,clubs,spain,Sporting Gijon,CD Tenerife,A,23692ccd7bf0969e
+1992-01-19,clubs,spain,Sevilla,Cadiz CF,A,ef97e4a2ea8c284e
+1992-01-19,clubs,spain,Real Valladolid,Athletic Club,H,483cca08a44a67f8
+1992-01-19,clubs,spain,Real Oviedo,Albacete,H,32ddc885bee8f483
+1992-01-19,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1992-01-19,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+1992-01-19,clubs,spain,Cadiz CF,Sevilla,H,bd65d0e716a72833
+1992-01-19,clubs,spain,CD Tenerife,Sporting Gijon,H,423cf5cf7c13e08f
+1992-01-19,clubs,spain,Burgos CF,Real Zaragoza,A,98f62f15cedf4343
+1992-01-19,clubs,spain,Atlético Madrid,Deportivo La Coruna,H,1ef82b6cf3def52f
+1992-01-19,clubs,spain,Athletic Club,Real Valladolid,A,3bb43948b1939e13
+1992-01-19,clubs,spain,Albacete,Real Oviedo,A,c4e3d58523be237e
+1992-01-19,clubs,italy,US Foggia,Milan,A,06fa9faf4bdf34d5
+1992-01-19,clubs,italy,US Cremonese,Sampdoria,H,6615ec7986778352
+1992-01-19,clubs,italy,Inter,Atalanta,A,acd92853e730ad67
+1992-01-19,clubs,italy,Hellas Verona,Juventus FC,A,e6029dd87d0c4790
+1992-01-19,clubs,italy,Genoa,Napoli,H,71bb1761b09d38c9
+1992-01-19,clubs,italy,Cagliari,Lazio,A,2f332565ffb7a651
+1992-01-19,clubs,italy,Ascoli Calcio,Torino,H,55fba681b4f8db29
+1992-01-19,clubs,italy,As Bari,Roma,H,f13d9b6fa3b70646
+1992-01-19,clubs,france,Saint-Étienne,Lens,H,3f47b14ab780ae8f
+1992-01-19,clubs,france,Nimes Olympique,Olympique Marseille,H,c100465ffa449fef
+1992-01-19,clubs,france,Lens,Saint-Étienne,A,b6cd71cad93bcccc
+1992-01-19,clubs,france,Le Havre,FC Sochaux,A,dcaf867bea8510e3
+1992-01-19,clubs,france,FC Sochaux,Le Havre,H,96a24f08840ded0b
+1992-01-18,clubs,france,Toulouse,Auxerre,H,b65339060b103baf
+1992-01-18,clubs,france,Sporting Toulon Var,As Nancy,H,81efc8044de13cc1
+1992-01-18,clubs,france,SM Caen,Olympique Lyon,H,e3ba7ed771d170c5
+1992-01-18,clubs,france,Rennes,Montpellier,H,3f73762ddb9ab63e
+1992-01-18,clubs,france,Lille,Monaco,H,974cd1198b072da2
+1992-01-18,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+1992-01-18,clubs,france,Auxerre,Toulouse,A,d7af7b19f7f8def1
+1992-01-18,clubs,france,As Nancy,Sporting Toulon Var,A,1637d0f871dc31d6
+1992-01-18,clubs,england,West Ham United,Luton Town,A,c77255001a044529
+1992-01-18,clubs,england,Tottenham Hotspur,Southampton,H,25a0d26910338323
+1992-01-18,clubs,england,Sheffield Wednesday,Aston Villa,A,5052776f2d98140c
+1992-01-18,clubs,england,Sheffield United,Norwich City,H,a5931004d8ce1e58
+1992-01-18,clubs,england,Queens Park Rangers,Arsenal FC,H,46b23e07d173bd4c
+1992-01-18,clubs,england,Oldham Athletic,Liverpool,H,51e94651d4ecdc32
+1992-01-18,clubs,england,Notts County,Manchester United,H,2a7bf37996516cc5
+1992-01-18,clubs,england,Norwich City,Sheffield United,A,a1caf3f1280705de
+1992-01-18,clubs,england,Luton Town,West Ham United,H,f37652b686c5b674
+1992-01-18,clubs,england,Crystal Palace,Leeds United,A,a199ecbe76e72e92
+1992-01-18,clubs,england,Afc Wimbledon,Chelsea,H,d863e9b57450bd14
+1992-01-12,clubs,spain,Sporting Gijon,Valencia,H,23692ccd7bf0969e
+1992-01-12,clubs,spain,Sevilla,CD Tenerife,H,ef97e4a2ea8c284e
+1992-01-12,clubs,spain,Real Valladolid,FC Barcelona,A,483cca08a44a67f8
+1992-01-12,clubs,spain,Real Oviedo,Deportivo La Coruna,A,32ddc885bee8f483
+1992-01-12,clubs,spain,Espanyol,Mallorca,A,a5f4b83ebe727ff6
+1992-01-12,clubs,spain,Deportivo La Coruna,Real Oviedo,H,998b67da988e154f
+1992-01-12,clubs,spain,Cadiz CF,Athletic Club,A,bd65d0e716a72833
+1992-01-12,clubs,spain,CD Tenerife,Sevilla,A,423cf5cf7c13e08f
+1992-01-12,clubs,spain,Burgos CF,Real Sociedad,H,98f62f15cedf4343
+1992-01-12,clubs,spain,Athletic Club,Cadiz CF,H,3bb43948b1939e13
+1992-01-12,clubs,spain,Albacete,Real Zaragoza,H,c4e3d58523be237e
+1992-01-12,clubs,italy,US Foggia,Genoa,H,06fa9faf4bdf34d5
+1992-01-12,clubs,italy,US Cremonese,Roma,A,6615ec7986778352
+1992-01-12,clubs,italy,Inter,As Bari,H,acd92853e730ad67
+1992-01-12,clubs,italy,Hellas Verona,Milan,H,e6029dd87d0c4790
+1992-01-12,clubs,italy,Genoa,US Foggia,A,71bb1761b09d38c9
+1992-01-12,clubs,italy,Cagliari,Juventus FC,H,2f332565ffb7a651
+1992-01-12,clubs,italy,Ascoli Calcio,Parma,A,55fba681b4f8db29
+1992-01-12,clubs,italy,As Bari,Inter,A,f13d9b6fa3b70646
+1992-01-12,clubs,england,Sheffield Wednesday,Leeds United,H,5052776f2d98140c
+1992-01-11,clubs,spain,Atlético Madrid,CD Logrones,A,1ef82b6cf3def52f
+1992-01-11,clubs,england,West Ham United,Afc Wimbledon,H,c77255001a044529
+1992-01-11,clubs,england,Tottenham Hotspur,Chelsea,A,25a0d26910338323
+1992-01-11,clubs,england,Sheffield United,Southampton,A,a5931004d8ce1e58
+1992-01-11,clubs,england,Queens Park Rangers,Coventry City,A,46b23e07d173bd4c
+1992-01-11,clubs,england,Oldham Athletic,Norwich City,A,51e94651d4ecdc32
+1992-01-11,clubs,england,Notts County,Nottingham Forest,A,2a7bf37996516cc5
+1992-01-11,clubs,england,Norwich City,Oldham Athletic,H,a1caf3f1280705de
+1992-01-11,clubs,england,Luton Town,Liverpool,A,f37652b686c5b674
+1992-01-11,clubs,england,Crystal Palace,Manchester City,H,a199ecbe76e72e92
+1992-01-11,clubs,england,Afc Wimbledon,West Ham United,A,d863e9b57450bd14
+1992-01-05,clubs,spain,Sporting Gijon,Osasuna,A,23692ccd7bf0969e
+1992-01-05,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+1992-01-05,clubs,spain,Real Valladolid,Cadiz CF,A,483cca08a44a67f8
+1992-01-05,clubs,spain,Real Oviedo,CD Logrones,H,32ddc885bee8f483
+1992-01-05,clubs,spain,Espanyol,Burgos CF,H,a5f4b83ebe727ff6
+1992-01-05,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+1992-01-05,clubs,spain,Cadiz CF,Real Valladolid,H,bd65d0e716a72833
+1992-01-05,clubs,spain,Burgos CF,Espanyol,A,98f62f15cedf4343
+1992-01-05,clubs,spain,Albacete,Real Sociedad,A,c4e3d58523be237e
+1992-01-05,clubs,italy,US Foggia,Lazio,A,06fa9faf4bdf34d5
+1992-01-05,clubs,italy,US Cremonese,Inter,H,6615ec7986778352
+1992-01-05,clubs,italy,Inter,US Cremonese,A,acd92853e730ad67
+1992-01-05,clubs,italy,Hellas Verona,Atalanta,A,e6029dd87d0c4790
+1992-01-05,clubs,italy,Genoa,Torino,H,71bb1761b09d38c9
+1992-01-05,clubs,italy,Cagliari,As Bari,A,2f332565ffb7a651
+1992-01-05,clubs,italy,Ascoli Calcio,Roma,H,55fba681b4f8db29
+1992-01-05,clubs,italy,As Bari,Cagliari,H,f13d9b6fa3b70646
+1992-01-04,clubs,spain,CD Tenerife,Athletic Club,H,423cf5cf7c13e08f
+1992-01-04,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+1992-01-04,clubs,spain,Athletic Club,CD Tenerife,A,3bb43948b1939e13
+1992-01-01,clubs,england,West Ham United,Leeds United,H,c77255001a044529
+1992-01-01,clubs,england,Tottenham Hotspur,Coventry City,A,25a0d26910338323
+1992-01-01,clubs,england,Sheffield Wednesday,Oldham Athletic,H,5052776f2d98140c
+1992-01-01,clubs,england,Sheffield United,Liverpool,A,a5931004d8ce1e58
+1992-01-01,clubs,england,Queens Park Rangers,Manchester United,A,46b23e07d173bd4c
+1992-01-01,clubs,england,Oldham Athletic,Sheffield Wednesday,A,51e94651d4ecdc32
+1992-01-01,clubs,england,Notts County,Crystal Palace,A,2a7bf37996516cc5
+1992-01-01,clubs,england,Norwich City,Aston Villa,H,a1caf3f1280705de
+1992-01-01,clubs,england,Luton Town,Nottingham Forest,A,f37652b686c5b674
+1992-01-01,clubs,england,Crystal Palace,Notts County,H,a199ecbe76e72e92
+1992-01-01,clubs,england,Afc Wimbledon,Arsenal FC,A,d863e9b57450bd14

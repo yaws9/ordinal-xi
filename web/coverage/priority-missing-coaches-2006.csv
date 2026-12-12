@@ -1,0 +1,2931 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2006-12-30,clubs,england,West Ham United,Manchester City,H,c77255001a044529
+2006-12-30,clubs,england,Reading FC,Manchester United,A,74f8f8040e872c60
+2006-12-30,clubs,england,Portsmouth FC,Bolton Wanderers,A,0e414e2940b2e00f
+2006-12-30,clubs,england,Manchester United,Reading FC,H,bbc299fe9fafd944
+2006-12-30,clubs,england,Chelsea,Fulham,H,06e220eeec75bc9f
+2006-12-30,clubs,england,Charlton Athletic,Aston Villa,H,f6e2879beeb66a51
+2006-12-30,clubs,england,Bolton Wanderers,Portsmouth FC,H,cb1c90722e604be3
+2006-12-30,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+2006-12-27,clubs,england,Charlton Athletic,Fulham,H,f6e2879beeb66a51
+2006-12-26,clubs,england,Wigan Athletic,Manchester United,A,4c5ed5bc7a063eb1
+2006-12-26,clubs,england,West Ham United,Portsmouth FC,H,c77255001a044529
+2006-12-26,clubs,england,Reading FC,Chelsea,A,74f8f8040e872c60
+2006-12-26,clubs,england,Portsmouth FC,West Ham United,A,0e414e2940b2e00f
+2006-12-26,clubs,england,Manchester United,Wigan Athletic,H,bbc299fe9fafd944
+2006-12-26,clubs,england,Chelsea,Reading FC,H,06e220eeec75bc9f
+2006-12-26,clubs,england,Bolton Wanderers,Newcastle United,H,cb1c90722e604be3
+2006-12-26,clubs,england,Blackburn Rovers,Liverpool,H,177b934add30b0cc
+2006-12-23,clubs,italy,Udinese,Milan,H,4e278bbd0184dafa
+2006-12-23,clubs,italy,US Palermo,AC Siena,A,5cb8cfe5b39d2262
+2006-12-23,clubs,italy,Torino,As Livorno,A,ed9b716a31c6b817
+2006-12-23,clubs,italy,Sampdoria,Calcio Catania,A,ec3f12672909af1d
+2006-12-23,clubs,italy,Reggina Calcio,Empoli,H,48c3eac51ea31e73
+2006-12-23,clubs,italy,Lazio,Parma,A,a3a101a6432a7b04
+2006-12-23,clubs,italy,Chievo Verona,Ascoli Calcio,A,0dd0a7efca1c74ee
+2006-12-23,clubs,italy,Cagliari,Roma,A,2f332565ffb7a651
+2006-12-23,clubs,italy,Ascoli Calcio,Chievo Verona,H,55fba681b4f8db29
+2006-12-23,clubs,italy,As Livorno,Torino,H,7538009d93ee0bad
+2006-12-23,clubs,italy,Acr Messina,Acf Fiorentina,A,bba2d6621def6b04
+2006-12-23,clubs,italy,AC Siena,US Palermo,H,d56df66c0b1cc750
+2006-12-23,clubs,france,Toulouse,Nantes,H,b65339060b103baf
+2006-12-23,clubs,france,Rennes,FC Lorient,A,3f73762ddb9ab63e
+2006-12-23,clubs,france,Monaco,Olympique Lyon,A,24bcdf7b1e67a5a9
+2006-12-23,clubs,france,Lens,Nice,A,b6cd71cad93bcccc
+2006-12-23,clubs,france,FC Sochaux,As Nancy,H,96a24f08840ded0b
+2006-12-23,clubs,france,FC Lorient,Rennes,H,66e77091ce76b967
+2006-12-23,clubs,france,Estac Troyes,PSG,H,8cfca02a985fede3
+2006-12-23,clubs,france,CS Sedan,Valenciennes FC,A,b8993cad60f5b619
+2006-12-23,clubs,france,As Nancy,FC Sochaux,A,1637d0f871dc31d6
+2006-12-23,clubs,england,Wigan Athletic,Chelsea,H,4c5ed5bc7a063eb1
+2006-12-23,clubs,england,West Ham United,Fulham,A,c77255001a044529
+2006-12-23,clubs,england,Reading FC,Everton,H,74f8f8040e872c60
+2006-12-23,clubs,england,Portsmouth FC,Sheffield United,H,0e414e2940b2e00f
+2006-12-23,clubs,england,Manchester United,Aston Villa,A,bbc299fe9fafd944
+2006-12-23,clubs,england,Chelsea,Wigan Athletic,A,06e220eeec75bc9f
+2006-12-23,clubs,england,Charlton Athletic,Middlesbrough FC,A,f6e2879beeb66a51
+2006-12-23,clubs,england,Bolton Wanderers,Manchester City,A,cb1c90722e604be3
+2006-12-23,clubs,england,Blackburn Rovers,Arsenal FC,A,177b934add30b0cc
+2006-12-22,clubs,france,Olympique Marseille,Saint-Étienne,H,45f969945a0ae252
+2006-12-20,clubs,spain,Sevilla,Deportivo La Coruna,H,ef97e4a2ea8c284e
+2006-12-20,clubs,spain,Recreativo Huelva,Real Madrid,A,23335756b4034a7f
+2006-12-20,clubs,spain,Real Betis,Gimnastic,A,e806e84eefcce3ca
+2006-12-20,clubs,spain,Racing Santander,Villarreal,H,9f3dd6df9820a704
+2006-12-20,clubs,spain,Osasuna,Levante Ud,H,d510ea77dea6daf2
+2006-12-20,clubs,spain,Levante Ud,Osasuna,A,3e9acec3e96c5fc5
+2006-12-20,clubs,spain,Gimnastic,Real Betis,H,40e079dc57498b8e
+2006-12-20,clubs,spain,Getafe,Espanyol,H,c360238071a645bb
+2006-12-20,clubs,spain,Espanyol,Getafe,A,a5f4b83ebe727ff6
+2006-12-20,clubs,italy,Udinese,Atalanta,A,4e278bbd0184dafa
+2006-12-20,clubs,italy,US Palermo,Ascoli Calcio,H,5cb8cfe5b39d2262
+2006-12-20,clubs,italy,Torino,Roma,H,ed9b716a31c6b817
+2006-12-20,clubs,italy,Sampdoria,As Livorno,H,ec3f12672909af1d
+2006-12-20,clubs,italy,Reggina Calcio,Chievo Verona,A,48c3eac51ea31e73
+2006-12-20,clubs,italy,Lazio,Inter,H,a3a101a6432a7b04
+2006-12-20,clubs,italy,Chievo Verona,Reggina Calcio,H,0dd0a7efca1c74ee
+2006-12-20,clubs,italy,Cagliari,Acf Fiorentina,H,2f332565ffb7a651
+2006-12-20,clubs,italy,Ascoli Calcio,US Palermo,A,55fba681b4f8db29
+2006-12-20,clubs,italy,As Livorno,Sampdoria,A,7538009d93ee0bad
+2006-12-20,clubs,italy,Acr Messina,Parma,H,bba2d6621def6b04
+2006-12-20,clubs,italy,AC Siena,Empoli,A,d56df66c0b1cc750
+2006-12-19,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+2006-12-19,clubs,spain,Mallorca,Valencia,A,8c73dae68966f7e1
+2006-12-19,clubs,spain,Athletic Club,Real Zaragoza,H,3bb43948b1939e13
+2006-12-17,clubs,spain,Sevilla,Recreativo Huelva,A,ef97e4a2ea8c284e
+2006-12-17,clubs,spain,Recreativo Huelva,Sevilla,H,23335756b4034a7f
+2006-12-17,clubs,spain,Osasuna,Villarreal,A,d510ea77dea6daf2
+2006-12-17,clubs,spain,Levante Ud,Celta de Vigo,H,3e9acec3e96c5fc5
+2006-12-17,clubs,spain,Gimnastic,Real Sociedad,A,40e079dc57498b8e
+2006-12-17,clubs,spain,Getafe,Atlético Madrid,A,c360238071a645bb
+2006-12-17,clubs,spain,Espanyol,Real Madrid,H,a5f4b83ebe727ff6
+2006-12-17,clubs,italy,US Palermo,Roma,A,5cb8cfe5b39d2262
+2006-12-17,clubs,italy,Torino,Ascoli Calcio,A,ed9b716a31c6b817
+2006-12-17,clubs,italy,Sampdoria,Reggina Calcio,A,ec3f12672909af1d
+2006-12-17,clubs,italy,Reggina Calcio,Sampdoria,H,48c3eac51ea31e73
+2006-12-17,clubs,italy,Lazio,As Livorno,A,a3a101a6432a7b04
+2006-12-17,clubs,italy,Chievo Verona,Parma,A,0dd0a7efca1c74ee
+2006-12-17,clubs,italy,Ascoli Calcio,Torino,H,55fba681b4f8db29
+2006-12-17,clubs,italy,As Livorno,Lazio,H,7538009d93ee0bad
+2006-12-17,clubs,italy,Acr Messina,Inter,A,bba2d6621def6b04
+2006-12-17,clubs,italy,AC Siena,Atalanta,H,d56df66c0b1cc750
+2006-12-17,clubs,germany,Wolfsburg,Werder Bremen,A,193e6f3a65c9e26d
+2006-12-17,clubs,germany,Borussia Dortmund,Bayer Leverkusen,H,d5da04739b66c434
+2006-12-17,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+2006-12-17,clubs,france,FC Lorient,Auxerre,A,66e77091ce76b967
+2006-12-17,clubs,england,West Ham United,Manchester United,H,c77255001a044529
+2006-12-17,clubs,england,Manchester United,West Ham United,A,bbc299fe9fafd944
+2006-12-17,clubs,england,Chelsea,Everton,A,06e220eeec75bc9f
+2006-12-16,clubs,spain,Real Zaragoza,Valencia,H,3aaf22a01a31d948
+2006-12-16,clubs,spain,Racing Santander,Mallorca,A,9f3dd6df9820a704
+2006-12-16,clubs,spain,Mallorca,Racing Santander,H,8c73dae68966f7e1
+2006-12-16,clubs,spain,Athletic Club,Deportivo La Coruna,A,3bb43948b1939e13
+2006-12-16,clubs,italy,Udinese,Cagliari,H,4e278bbd0184dafa
+2006-12-16,clubs,germany,Mainz 05,Bayern München,H,209e72d24c4391ad
+2006-12-16,clubs,germany,Hannover 96,1 FC Nuernberg,A,a36582b1f6b9e3fd
+2006-12-16,clubs,germany,Hamburger SV,Alemannia Aachen,A,0dad850772c36082
+2006-12-16,clubs,germany,Energie Cottbus,Stuttgart,H,48ed0687ee7d3601
+2006-12-16,clubs,germany,1 FC Nuernberg,Hannover 96,H,2d772881db7ee61e
+2006-12-16,clubs,france,Toulouse,Le Mans FC,A,b65339060b103baf
+2006-12-16,clubs,france,Rennes,Estac Troyes,H,3f73762ddb9ab63e
+2006-12-16,clubs,france,Olympique Marseille,As Nancy,A,45f969945a0ae252
+2006-12-16,clubs,france,Monaco,FC Sochaux,H,24bcdf7b1e67a5a9
+2006-12-16,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+2006-12-16,clubs,france,Estac Troyes,Rennes,A,8cfca02a985fede3
+2006-12-16,clubs,france,CS Sedan,Lille,H,b8993cad60f5b619
+2006-12-16,clubs,france,As Nancy,Olympique Marseille,H,1637d0f871dc31d6
+2006-12-16,clubs,england,Wigan Athletic,Sheffield United,H,4c5ed5bc7a063eb1
+2006-12-16,clubs,england,Reading FC,Blackburn Rovers,H,74f8f8040e872c60
+2006-12-16,clubs,england,Portsmouth FC,Arsenal FC,A,0e414e2940b2e00f
+2006-12-16,clubs,england,Charlton Athletic,Liverpool,H,f6e2879beeb66a51
+2006-12-16,clubs,england,Bolton Wanderers,Aston Villa,A,cb1c90722e604be3
+2006-12-16,clubs,england,Blackburn Rovers,Reading FC,A,177b934add30b0cc
+2006-12-14,clubs,UEFA EL,Sporting Braga,Grasshoppers,H,22f7a813ad20fc8a
+2006-12-14,clubs,UEFA EL,Sevilla,AZ,H,ef97e4a2ea8c284e
+2006-12-14,clubs,UEFA EL,Rangers,Partizan,H,33cfe3facc380ec0
+2006-12-14,clubs,UEFA EL,Partizan,Rangers,A,f4f9bdfae92795bd
+2006-12-14,clubs,UEFA EL,Osasuna,Parma,A,d510ea77dea6daf2
+2006-12-14,clubs,UEFA EL,Lens,Heerenveen,A,b6cd71cad93bcccc
+2006-12-14,clubs,UEFA EL,Grasshoppers,Sporting Braga,A,52de0be8c9d9ae6d
+2006-12-14,clubs,UEFA EL,Dinamo Bucureşti,Tottenham Hotspur,A,3d047f8a1c462581
+2006-12-14,clubs,UEFA EL,As Livorno,Auxerre,A,7538009d93ee0bad
+2006-12-13,clubs,england,Wigan Athletic,Arsenal FC,H,4c5ed5bc7a063eb1
+2006-12-13,clubs,england,Chelsea,Newcastle United,H,06e220eeec75bc9f
+2006-12-13,clubs,UEFA EL,Wisla Krakow,Feyenoord,A,442617a8e5b2e92f
+2006-12-13,clubs,UEFA EL,US Palermo,Celta de Vigo,H,5cb8cfe5b39d2262
+2006-12-13,clubs,UEFA EL,SV Zulte Waregem,Ajax,H,c41de94c18fc833a
+2006-12-13,clubs,UEFA EL,Hapoel Tel Aviv,Mladá Boleslav,H,9217d3c4aee93e1a
+2006-12-13,clubs,UEFA EL,Feyenoord,Wisla Krakow,H,950a3dac343fe1d9
+2006-12-13,clubs,UEFA EL,Espanyol,Austria Wien,H,a5f4b83ebe727ff6
+2006-12-13,clubs,UEFA EL,Blackburn Rovers,As Nancy,H,177b934add30b0cc
+2006-12-13,clubs,UEFA EL,Austria Wien,Espanyol,A,ec0a842888b6374b
+2006-12-13,clubs,UEFA EL,As Nancy,Blackburn Rovers,A,1637d0f871dc31d6
+2006-12-10,clubs,turkey,Osmanlispor FK,Trabzonspor,A,2b596f06b7272507
+2006-12-10,clubs,turkey,Konyaspor,Gaziantepspor,A,60810f5b599aa592
+2006-12-10,clubs,turkey,Gaziantepspor,Konyaspor,H,8c2efdad726cc7f7
+2006-12-10,clubs,turkey,Denizlispor,Manisaspor,H,c3fcaa907edfdea1
+2006-12-10,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+2006-12-10,clubs,turkey,Antalyaspor,Genclerbirligi,A,0f331d8ff8f7030c
+2006-12-10,clubs,spain,Recreativo Huelva,Athletic Club,A,23335756b4034a7f
+2006-12-10,clubs,spain,Real Zaragoza,Racing Santander,A,3aaf22a01a31d948
+2006-12-10,clubs,spain,Real Betis,Getafe,A,e806e84eefcce3ca
+2006-12-10,clubs,spain,Racing Santander,Real Zaragoza,H,9f3dd6df9820a704
+2006-12-10,clubs,spain,Osasuna,Mallorca,H,d510ea77dea6daf2
+2006-12-10,clubs,spain,Mallorca,Osasuna,A,8c73dae68966f7e1
+2006-12-10,clubs,spain,Levante Ud,Gimnastic,A,3e9acec3e96c5fc5
+2006-12-10,clubs,spain,Gimnastic,Levante Ud,H,40e079dc57498b8e
+2006-12-10,clubs,spain,Getafe,Real Betis,H,c360238071a645bb
+2006-12-10,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+2006-12-10,clubs,spain,Athletic Club,Recreativo Huelva,H,3bb43948b1939e13
+2006-12-10,clubs,italy,Udinese,Calcio Catania,A,4e278bbd0184dafa
+2006-12-10,clubs,italy,Torino,Milan,A,ed9b716a31c6b817
+2006-12-10,clubs,italy,Sampdoria,AC Siena,H,ec3f12672909af1d
+2006-12-10,clubs,italy,Lazio,Roma,H,a3a101a6432a7b04
+2006-12-10,clubs,italy,Chievo Verona,Acf Fiorentina,H,0dd0a7efca1c74ee
+2006-12-10,clubs,italy,Acr Messina,Atalanta,A,bba2d6621def6b04
+2006-12-10,clubs,italy,AC Siena,Sampdoria,A,d56df66c0b1cc750
+2006-12-10,clubs,germany,Wolfsburg,Alemannia Aachen,H,193e6f3a65c9e26d
+2006-12-10,clubs,germany,Borussia Dortmund,FC Schalke 04,A,d5da04739b66c434
+2006-12-10,clubs,england,Chelsea,Arsenal FC,H,06e220eeec75bc9f
+2006-12-09,clubs,turkey,Sivasspor,Erciyesspor,A,e07ffe741a58fbf2
+2006-12-09,clubs,turkey,Sakaryaspor,Rizespor,A,875d3876f40ebba3
+2006-12-09,clubs,turkey,Rizespor,Sakaryaspor,H,53b531a39a4c94bc
+2006-12-09,clubs,turkey,Erciyesspor,Sivasspor,H,fc73821be616a68d
+2006-12-09,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+2006-12-09,clubs,italy,US Palermo,As Livorno,H,5cb8cfe5b39d2262
+2006-12-09,clubs,italy,Reggina Calcio,Ascoli Calcio,H,48c3eac51ea31e73
+2006-12-09,clubs,italy,Ascoli Calcio,Reggina Calcio,A,55fba681b4f8db29
+2006-12-09,clubs,italy,As Livorno,US Palermo,A,7538009d93ee0bad
+2006-12-09,clubs,germany,Mainz 05,Borussia M'gladbach,A,209e72d24c4391ad
+2006-12-09,clubs,germany,Hannover 96,Arminia Bielefeld,H,a36582b1f6b9e3fd
+2006-12-09,clubs,germany,Hamburger SV,1 FC Nuernberg,H,0dad850772c36082
+2006-12-09,clubs,germany,Energie Cottbus,Bayern München,A,48ed0687ee7d3601
+2006-12-09,clubs,germany,1 FC Nuernberg,Hamburger SV,A,2d772881db7ee61e
+2006-12-09,clubs,france,Toulouse,Lens,H,b65339060b103baf
+2006-12-09,clubs,france,Rennes,Girondins Bordeaux,A,3f73762ddb9ab63e
+2006-12-09,clubs,france,Olympique Marseille,Monaco,H,45f969945a0ae252
+2006-12-09,clubs,france,Monaco,Olympique Marseille,A,24bcdf7b1e67a5a9
+2006-12-09,clubs,france,Lens,Toulouse,A,b6cd71cad93bcccc
+2006-12-09,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+2006-12-09,clubs,france,FC Lorient,CS Sedan,H,66e77091ce76b967
+2006-12-09,clubs,france,Estac Troyes,Auxerre,H,8cfca02a985fede3
+2006-12-09,clubs,france,CS Sedan,FC Lorient,A,b8993cad60f5b619
+2006-12-09,clubs,france,As Nancy,Nice,A,1637d0f871dc31d6
+2006-12-09,clubs,england,Wigan Athletic,Middlesbrough FC,A,4c5ed5bc7a063eb1
+2006-12-09,clubs,england,West Ham United,Bolton Wanderers,A,c77255001a044529
+2006-12-09,clubs,england,Reading FC,Watford FC,A,74f8f8040e872c60
+2006-12-09,clubs,england,Portsmouth FC,Everton,H,0e414e2940b2e00f
+2006-12-09,clubs,england,Manchester United,Manchester City,H,bbc299fe9fafd944
+2006-12-09,clubs,england,Charlton Athletic,Tottenham Hotspur,A,f6e2879beeb66a51
+2006-12-09,clubs,england,Bolton Wanderers,West Ham United,H,cb1c90722e604be3
+2006-12-09,clubs,england,Blackburn Rovers,Newcastle United,H,177b934add30b0cc
+2006-12-08,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+2006-12-06,clubs,england,Wigan Athletic,West Ham United,A,4c5ed5bc7a063eb1
+2006-12-06,clubs,england,West Ham United,Wigan Athletic,H,c77255001a044529
+2006-12-06,clubs,england,Reading FC,Newcastle United,A,74f8f8040e872c60
+2006-12-06,clubs,UEFA CL,Porto,Arsenal FC,H,322ab9c19994c276
+2006-12-06,clubs,UEFA CL,Manchester United,Benfica,H,bbc299fe9fafd944
+2006-12-06,clubs,UEFA CL,København,Celtic,H,13555809ab935b53
+2006-12-06,clubs,UEFA CL,Hamburger SV,CSKA Moskva,H,0dad850772c36082
+2006-12-06,clubs,UEFA CL,Dynamo Kyiv,Real Madrid,H,6998da47fb409b76
+2006-12-06,clubs,UEFA CL,Celtic,København,A,5ff21c31a72bcce9
+2006-12-06,clubs,UEFA CL,CSKA Moskva,Hamburger SV,A,e67085300493e4e9
+2006-12-06,clubs,UEFA CL,Anderlecht,AEK Athens,H,8e6ad73138ba2487
+2006-12-06,clubs,UEFA CL,AEK Athens,Anderlecht,A,d3b80b14d90643e3
+2006-12-05,clubs,england,Charlton Athletic,Blackburn Rovers,H,f6e2879beeb66a51
+2006-12-05,clubs,england,Blackburn Rovers,Charlton Athletic,A,177b934add30b0cc
+2006-12-05,clubs,UEFA CL,Spartak Moskva,Sporting CP,A,302b836939dee09c
+2006-12-05,clubs,UEFA CL,PSV,Girondins Bordeaux,H,4b6c2d05910d1733
+2006-12-05,clubs,UEFA CL,Olympiakos Piraeus,Shakhtar Donetsk,H,91f4d40bc200edee
+2006-12-05,clubs,UEFA CL,Chelsea,Levski Sofia,H,06e220eeec75bc9f
+2006-12-03,clubs,turkey,Sakaryaspor,Genclerbirligi,H,875d3876f40ebba3
+2006-12-03,clubs,turkey,Gaziantepspor,Manisaspor,A,8c2efdad726cc7f7
+2006-12-03,clubs,turkey,Erciyesspor,Antalyaspor,A,fc73821be616a68d
+2006-12-03,clubs,turkey,Antalyaspor,Erciyesspor,H,0f331d8ff8f7030c
+2006-12-03,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+2006-12-03,clubs,spain,Real Zaragoza,Osasuna,H,3aaf22a01a31d948
+2006-12-03,clubs,spain,Racing Santander,Deportivo La Coruna,A,9f3dd6df9820a704
+2006-12-03,clubs,spain,Osasuna,Real Zaragoza,A,d510ea77dea6daf2
+2006-12-03,clubs,spain,Mallorca,Celta de Vigo,H,8c73dae68966f7e1
+2006-12-03,clubs,spain,Gimnastic,Villarreal,A,40e079dc57498b8e
+2006-12-03,clubs,spain,Getafe,Real Sociedad,A,c360238071a645bb
+2006-12-03,clubs,spain,Espanyol,Sevilla,H,a5f4b83ebe727ff6
+2006-12-03,clubs,spain,Athletic Club,Real Madrid,A,3bb43948b1939e13
+2006-12-03,clubs,italy,Udinese,Reggina Calcio,H,4e278bbd0184dafa
+2006-12-03,clubs,italy,US Palermo,Parma,A,5cb8cfe5b39d2262
+2006-12-03,clubs,italy,Torino,Empoli,H,ed9b716a31c6b817
+2006-12-03,clubs,italy,Sampdoria,Acr Messina,A,ec3f12672909af1d
+2006-12-03,clubs,italy,Reggina Calcio,Udinese,A,48c3eac51ea31e73
+2006-12-03,clubs,italy,Lazio,Acf Fiorentina,A,a3a101a6432a7b04
+2006-12-03,clubs,italy,Chievo Verona,As Livorno,A,0dd0a7efca1c74ee
+2006-12-03,clubs,italy,Ascoli Calcio,Calcio Catania,H,55fba681b4f8db29
+2006-12-03,clubs,italy,As Livorno,Chievo Verona,H,7538009d93ee0bad
+2006-12-03,clubs,italy,Acr Messina,Sampdoria,H,bba2d6621def6b04
+2006-12-03,clubs,germany,1 FC Nuernberg,FC Schalke 04,H,2d772881db7ee61e
+2006-12-03,clubs,france,Olympique Marseille,FC Sochaux,A,45f969945a0ae252
+2006-12-03,clubs,france,FC Sochaux,Olympique Marseille,H,96a24f08840ded0b
+2006-12-03,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+2006-12-03,clubs,england,West Ham United,Everton,A,c77255001a044529
+2006-12-02,clubs,turkey,Sivasspor,Mke Ankaraguecue,H,e07ffe741a58fbf2
+2006-12-02,clubs,turkey,Rizespor,Konyaspor,A,53b531a39a4c94bc
+2006-12-02,clubs,turkey,Osmanlispor FK,Beşiktaş,H,2b596f06b7272507
+2006-12-02,clubs,turkey,Mke Ankaraguecue,Sivasspor,A,507b1759dca82a20
+2006-12-02,clubs,turkey,Konyaspor,Rizespor,H,60810f5b599aa592
+2006-12-02,clubs,turkey,Denizlispor,Kayserispor,A,c3fcaa907edfdea1
+2006-12-02,clubs,spain,Recreativo Huelva,Valencia,H,23335756b4034a7f
+2006-12-02,clubs,spain,Real Betis,Atlético Madrid,H,e806e84eefcce3ca
+2006-12-02,clubs,spain,Levante Ud,FC Barcelona,H,3e9acec3e96c5fc5
+2006-12-02,clubs,italy,AC Siena,Inter,A,d56df66c0b1cc750
+2006-12-02,clubs,germany,Wolfsburg,Borussia Dortmund,A,193e6f3a65c9e26d
+2006-12-02,clubs,germany,Hannover 96,Energie Cottbus,A,a36582b1f6b9e3fd
+2006-12-02,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+2006-12-02,clubs,germany,Energie Cottbus,Hannover 96,H,48ed0687ee7d3601
+2006-12-02,clubs,germany,Borussia Dortmund,Wolfsburg,H,d5da04739b66c434
+2006-12-02,clubs,france,Rennes,Nantes,H,3f73762ddb9ab63e
+2006-12-02,clubs,france,Monaco,Valenciennes FC,H,24bcdf7b1e67a5a9
+2006-12-02,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+2006-12-02,clubs,france,FC Lorient,Saint-Étienne,A,66e77091ce76b967
+2006-12-02,clubs,france,Estac Troyes,CS Sedan,A,8cfca02a985fede3
+2006-12-02,clubs,france,CS Sedan,Estac Troyes,H,b8993cad60f5b619
+2006-12-02,clubs,england,Wigan Athletic,Liverpool,H,4c5ed5bc7a063eb1
+2006-12-02,clubs,england,Reading FC,Bolton Wanderers,H,74f8f8040e872c60
+2006-12-02,clubs,england,Portsmouth FC,Aston Villa,H,0e414e2940b2e00f
+2006-12-02,clubs,england,Manchester United,Middlesbrough FC,A,bbc299fe9fafd944
+2006-12-02,clubs,england,Charlton Athletic,Sheffield United,A,f6e2879beeb66a51
+2006-12-02,clubs,england,Bolton Wanderers,Reading FC,A,cb1c90722e604be3
+2006-12-02,clubs,england,Blackburn Rovers,Fulham,H,177b934add30b0cc
+2006-12-01,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+2006-12-01,clubs,germany,Mainz 05,Stuttgart,H,209e72d24c4391ad
+2006-11-30,clubs,UEFA EL,Wisla Krakow,Basel,H,442617a8e5b2e92f
+2006-11-30,clubs,UEFA EL,Rapid Bucureşti,Panathinaikos,A,e711c72c81a1a714
+2006-11-30,clubs,UEFA EL,Feyenoord,As Nancy,A,950a3dac343fe1d9
+2006-11-30,clubs,UEFA EL,Espanyol,Ajax,A,a5f4b83ebe727ff6
+2006-11-30,clubs,UEFA EL,Basel,Wisla Krakow,A,714997fe6a44e9ef
+2006-11-30,clubs,UEFA EL,Austria Wien,Sparta Praha,H,ec0a842888b6374b
+2006-11-30,clubs,UEFA EL,As Nancy,Feyenoord,H,1637d0f871dc31d6
+2006-11-29,clubs,england,Portsmouth FC,Liverpool,A,0e414e2940b2e00f
+2006-11-29,clubs,england,Manchester United,Everton,H,bbc299fe9fafd944
+2006-11-29,clubs,england,Chelsea,Bolton Wanderers,A,06e220eeec75bc9f
+2006-11-29,clubs,england,Bolton Wanderers,Chelsea,H,cb1c90722e604be3
+2006-11-29,clubs,UEFA EL,Sevilla,Grasshoppers,A,ef97e4a2ea8c284e
+2006-11-29,clubs,UEFA EL,Partizan,Auxerre,H,f4f9bdfae92795bd
+2006-11-29,clubs,UEFA EL,Osasuna,Odense Bk,H,d510ea77dea6daf2
+2006-11-29,clubs,UEFA EL,Odense Bk,Osasuna,A,c39dcee128c93ca8
+2006-11-29,clubs,UEFA EL,Maccabi Haifa,As Livorno,A,fc8b22f5254b2ab2
+2006-11-29,clubs,UEFA EL,Lens,Parma,H,b6cd71cad93bcccc
+2006-11-29,clubs,UEFA EL,Grasshoppers,Sevilla,H,52de0be8c9d9ae6d
+2006-11-29,clubs,UEFA EL,Dinamo Bucureşti,Bayer Leverkusen,H,3d047f8a1c462581
+2006-11-29,clubs,UEFA EL,Club Brugge,Beşiktaş,A,5e38d613966d61f3
+2006-11-29,clubs,UEFA EL,As Livorno,Maccabi Haifa,H,7538009d93ee0bad
+2006-11-26,clubs,turkey,Sakaryaspor,Erciyesspor,A,875d3876f40ebba3
+2006-11-26,clubs,turkey,Rizespor,Genclerbirligi,H,53b531a39a4c94bc
+2006-11-26,clubs,turkey,Mke Ankaraguecue,Antalyaspor,H,507b1759dca82a20
+2006-11-26,clubs,turkey,Erciyesspor,Sakaryaspor,H,fc73821be616a68d
+2006-11-26,clubs,turkey,Antalyaspor,Mke Ankaraguecue,A,0f331d8ff8f7030c
+2006-11-26,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+2006-11-26,clubs,spain,Recreativo Huelva,Racing Santander,A,23335756b4034a7f
+2006-11-26,clubs,spain,Real Zaragoza,Celta de Vigo,A,3aaf22a01a31d948
+2006-11-26,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+2006-11-26,clubs,spain,Racing Santander,Recreativo Huelva,H,9f3dd6df9820a704
+2006-11-26,clubs,spain,Osasuna,Deportivo La Coruna,H,d510ea77dea6daf2
+2006-11-26,clubs,spain,Mallorca,Gimnastic,A,8c73dae68966f7e1
+2006-11-26,clubs,spain,Levante Ud,Getafe,A,3e9acec3e96c5fc5
+2006-11-26,clubs,spain,Gimnastic,Mallorca,H,40e079dc57498b8e
+2006-11-26,clubs,spain,Getafe,Levante Ud,H,c360238071a645bb
+2006-11-26,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+2006-11-26,clubs,spain,Athletic Club,Sevilla,H,3bb43948b1939e13
+2006-11-26,clubs,italy,US Palermo,Inter,H,5cb8cfe5b39d2262
+2006-11-26,clubs,italy,Torino,Atalanta,A,ed9b716a31c6b817
+2006-11-26,clubs,italy,Sampdoria,Roma,H,ec3f12672909af1d
+2006-11-26,clubs,italy,Reggina Calcio,As Livorno,H,48c3eac51ea31e73
+2006-11-26,clubs,italy,Lazio,Ascoli Calcio,H,a3a101a6432a7b04
+2006-11-26,clubs,italy,Ascoli Calcio,Lazio,A,55fba681b4f8db29
+2006-11-26,clubs,italy,As Livorno,Reggina Calcio,A,7538009d93ee0bad
+2006-11-26,clubs,italy,AC Siena,Acf Fiorentina,H,d56df66c0b1cc750
+2006-11-26,clubs,germany,Energie Cottbus,Bayer Leverkusen,A,48ed0687ee7d3601
+2006-11-26,clubs,france,Lens,Le Mans FC,A,b6cd71cad93bcccc
+2006-11-26,clubs,france,As Nancy,Valenciennes FC,A,1637d0f871dc31d6
+2006-11-26,clubs,england,Wigan Athletic,Tottenham Hotspur,A,4c5ed5bc7a063eb1
+2006-11-26,clubs,england,Portsmouth FC,Newcastle United,A,0e414e2940b2e00f
+2006-11-26,clubs,england,Manchester United,Chelsea,H,bbc299fe9fafd944
+2006-11-26,clubs,england,Chelsea,Manchester United,A,06e220eeec75bc9f
+2006-11-25,clubs,turkey,Sivasspor,Galatasaray,A,e07ffe741a58fbf2
+2006-11-25,clubs,turkey,Osmanlispor FK,Denizlispor,A,2b596f06b7272507
+2006-11-25,clubs,turkey,Konyaspor,Manisaspor,A,60810f5b599aa592
+2006-11-25,clubs,turkey,Denizlispor,Osmanlispor FK,H,c3fcaa907edfdea1
+2006-11-25,clubs,italy,Udinese,Chievo Verona,A,4e278bbd0184dafa
+2006-11-25,clubs,italy,Chievo Verona,Udinese,H,0dd0a7efca1c74ee
+2006-11-25,clubs,italy,Acr Messina,Milan,A,bba2d6621def6b04
+2006-11-25,clubs,germany,Wolfsburg,1 FC Nuernberg,H,193e6f3a65c9e26d
+2006-11-25,clubs,germany,Mainz 05,Hannover 96,A,209e72d24c4391ad
+2006-11-25,clubs,germany,Hannover 96,Mainz 05,H,a36582b1f6b9e3fd
+2006-11-25,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+2006-11-25,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,A,d5da04739b66c434
+2006-11-25,clubs,germany,1 FC Nuernberg,Wolfsburg,A,2d772881db7ee61e
+2006-11-25,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+2006-11-25,clubs,france,Rennes,Toulouse,A,3f73762ddb9ab63e
+2006-11-25,clubs,france,Olympique Marseille,Estac Troyes,A,45f969945a0ae252
+2006-11-25,clubs,france,Monaco,Lille,A,24bcdf7b1e67a5a9
+2006-11-25,clubs,france,FC Sochaux,FC Lorient,A,96a24f08840ded0b
+2006-11-25,clubs,france,FC Lorient,FC Sochaux,H,66e77091ce76b967
+2006-11-25,clubs,france,Estac Troyes,Olympique Marseille,H,8cfca02a985fede3
+2006-11-25,clubs,france,CS Sedan,Nice,A,b8993cad60f5b619
+2006-11-25,clubs,england,West Ham United,Sheffield United,H,c77255001a044529
+2006-11-25,clubs,england,Reading FC,Fulham,A,74f8f8040e872c60
+2006-11-25,clubs,england,Charlton Athletic,Everton,H,f6e2879beeb66a51
+2006-11-25,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+2006-11-24,clubs,turkey,Bursaspor,Beşiktaş,A,7b7562c06b8a1f4a
+2006-11-23,clubs,UEFA EL,US Palermo,Fenerbahçe,A,5cb8cfe5b39d2262
+2006-11-23,clubs,UEFA EL,Sporting Braga,Sevilla,A,22f7a813ad20fc8a
+2006-11-23,clubs,UEFA EL,Sevilla,Sporting Braga,H,ef97e4a2ea8c284e
+2006-11-23,clubs,UEFA EL,SV Zulte Waregem,Espanyol,A,c41de94c18fc833a
+2006-11-23,clubs,UEFA EL,Rapid Bucureşti,Mladá Boleslav,H,e711c72c81a1a714
+2006-11-23,clubs,UEFA EL,Rangers,Auxerre,A,33cfe3facc380ec0
+2006-11-23,clubs,UEFA EL,Partizan,Maccabi Haifa,A,f4f9bdfae92795bd
+2006-11-23,clubs,UEFA EL,Odense Bk,Lens,H,c39dcee128c93ca8
+2006-11-23,clubs,UEFA EL,Maccabi Haifa,Partizan,H,fc8b22f5254b2ab2
+2006-11-23,clubs,UEFA EL,Lens,Odense Bk,A,b6cd71cad93bcccc
+2006-11-23,clubs,UEFA EL,Hapoel Tel Aviv,PSG,A,9217d3c4aee93e1a
+2006-11-23,clubs,UEFA EL,Grasshoppers,Slovan Liberec,A,52de0be8c9d9ae6d
+2006-11-23,clubs,UEFA EL,Feyenoord,Blackburn Rovers,H,950a3dac343fe1d9
+2006-11-23,clubs,UEFA EL,Espanyol,SV Zulte Waregem,H,a5f4b83ebe727ff6
+2006-11-23,clubs,UEFA EL,Dinamo Bucureşti,Club Brugge,A,3d047f8a1c462581
+2006-11-23,clubs,UEFA EL,Club Brugge,Dinamo Bucureşti,H,5e38d613966d61f3
+2006-11-23,clubs,UEFA EL,Blackburn Rovers,Feyenoord,A,177b934add30b0cc
+2006-11-23,clubs,UEFA EL,Basel,As Nancy,H,714997fe6a44e9ef
+2006-11-23,clubs,UEFA EL,As Nancy,Basel,A,1637d0f871dc31d6
+2006-11-22,clubs,UEFA CL,Spartak Moskva,Bayern München,H,302b836939dee09c
+2006-11-22,clubs,UEFA CL,PSV,Liverpool,A,4b6c2d05910d1733
+2006-11-22,clubs,UEFA CL,Olympiakos Piraeus,Valencia,A,91f4d40bc200edee
+2006-11-22,clubs,UEFA CL,Chelsea,Werder Bremen,A,06e220eeec75bc9f
+2006-11-21,clubs,UEFA CL,Porto,CSKA Moskva,A,322ab9c19994c276
+2006-11-21,clubs,UEFA CL,Manchester United,Celtic,A,bbc299fe9fafd944
+2006-11-21,clubs,UEFA CL,København,Benfica,A,13555809ab935b53
+2006-11-21,clubs,UEFA CL,Hamburger SV,Arsenal FC,A,0dad850772c36082
+2006-11-21,clubs,UEFA CL,Dynamo Kyiv,FCSB,A,6998da47fb409b76
+2006-11-21,clubs,UEFA CL,Celtic,Manchester United,H,5ff21c31a72bcce9
+2006-11-21,clubs,UEFA CL,CSKA Moskva,Porto,H,e67085300493e4e9
+2006-11-21,clubs,UEFA CL,Anderlecht,Lille,A,8e6ad73138ba2487
+2006-11-21,clubs,UEFA CL,AEK Athens,Milan,H,d3b80b14d90643e3
+2006-11-19,clubs,turkey,Sivasspor,Trabzonspor,H,e07ffe741a58fbf2
+2006-11-19,clubs,turkey,Rizespor,Erciyesspor,H,53b531a39a4c94bc
+2006-11-19,clubs,turkey,Osmanlispor FK,Gaziantepspor,H,2b596f06b7272507
+2006-11-19,clubs,turkey,Erciyesspor,Rizespor,A,fc73821be616a68d
+2006-11-19,clubs,turkey,Denizlispor,Bursaspor,A,c3fcaa907edfdea1
+2006-11-19,clubs,turkey,Bursaspor,Denizlispor,H,7b7562c06b8a1f4a
+2006-11-19,clubs,spain,Recreativo Huelva,Osasuna,H,23335756b4034a7f
+2006-11-19,clubs,spain,Real Zaragoza,Gimnastic,H,3aaf22a01a31d948
+2006-11-19,clubs,spain,Real Betis,Real Sociedad,A,e806e84eefcce3ca
+2006-11-19,clubs,spain,Osasuna,Recreativo Huelva,A,d510ea77dea6daf2
+2006-11-19,clubs,spain,Mallorca,FC Barcelona,H,8c73dae68966f7e1
+2006-11-19,clubs,spain,Levante Ud,Atlético Madrid,H,3e9acec3e96c5fc5
+2006-11-19,clubs,spain,Gimnastic,Real Zaragoza,A,40e079dc57498b8e
+2006-11-19,clubs,spain,Getafe,Villarreal,A,c360238071a645bb
+2006-11-19,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+2006-11-19,clubs,spain,Athletic Club,Espanyol,A,3bb43948b1939e13
+2006-11-19,clubs,italy,Udinese,AC Siena,H,4e278bbd0184dafa
+2006-11-19,clubs,italy,Torino,Sampdoria,H,ed9b716a31c6b817
+2006-11-19,clubs,italy,Sampdoria,Torino,A,ec3f12672909af1d
+2006-11-19,clubs,italy,Reggina Calcio,Inter,A,48c3eac51ea31e73
+2006-11-19,clubs,italy,Lazio,Acr Messina,A,a3a101a6432a7b04
+2006-11-19,clubs,italy,Chievo Verona,Atalanta,H,0dd0a7efca1c74ee
+2006-11-19,clubs,italy,Ascoli Calcio,Acf Fiorentina,H,55fba681b4f8db29
+2006-11-19,clubs,italy,As Livorno,Parma,H,7538009d93ee0bad
+2006-11-19,clubs,italy,Acr Messina,Lazio,H,bba2d6621def6b04
+2006-11-19,clubs,italy,AC Siena,Udinese,A,d56df66c0b1cc750
+2006-11-19,clubs,germany,Wolfsburg,Arminia Bielefeld,A,193e6f3a65c9e26d
+2006-11-19,clubs,germany,Hannover 96,Borussia M'gladbach,A,a36582b1f6b9e3fd
+2006-11-19,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+2006-11-19,clubs,france,Olympique Marseille,Valenciennes FC,H,45f969945a0ae252
+2006-11-19,clubs,england,Wigan Athletic,Aston Villa,H,4c5ed5bc7a063eb1
+2006-11-19,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+2006-11-18,clubs,turkey,Sakaryaspor,Mke Ankaraguecue,H,875d3876f40ebba3
+2006-11-18,clubs,turkey,Mke Ankaraguecue,Sakaryaspor,A,507b1759dca82a20
+2006-11-18,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+2006-11-18,clubs,turkey,Antalyaspor,Galatasaray,H,0f331d8ff8f7030c
+2006-11-18,clubs,spain,Sevilla,Valencia,H,ef97e4a2ea8c284e
+2006-11-18,clubs,spain,Racing Santander,Real Madrid,A,9f3dd6df9820a704
+2006-11-18,clubs,italy,US Palermo,Cagliari,A,5cb8cfe5b39d2262
+2006-11-18,clubs,germany,Mainz 05,Hamburger SV,H,209e72d24c4391ad
+2006-11-18,clubs,germany,Hamburger SV,Mainz 05,A,0dad850772c36082
+2006-11-18,clubs,germany,Energie Cottbus,FC Schalke 04,H,48ed0687ee7d3601
+2006-11-18,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,H,d5da04739b66c434
+2006-11-18,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,H,2d772881db7ee61e
+2006-11-18,clubs,france,Rennes,Le Mans FC,H,3f73762ddb9ab63e
+2006-11-18,clubs,france,Monaco,FC Lorient,H,24bcdf7b1e67a5a9
+2006-11-18,clubs,france,Lens,Nantes,H,b6cd71cad93bcccc
+2006-11-18,clubs,france,FC Sochaux,Lille,H,96a24f08840ded0b
+2006-11-18,clubs,france,FC Lorient,Monaco,A,66e77091ce76b967
+2006-11-18,clubs,france,Estac Troyes,As Nancy,A,8cfca02a985fede3
+2006-11-18,clubs,france,CS Sedan,Olympique Lyon,H,b8993cad60f5b619
+2006-11-18,clubs,france,As Nancy,Estac Troyes,H,1637d0f871dc31d6
+2006-11-18,clubs,england,West Ham United,Chelsea,A,c77255001a044529
+2006-11-18,clubs,england,Reading FC,Charlton Athletic,H,74f8f8040e872c60
+2006-11-18,clubs,england,Portsmouth FC,Watford FC,H,0e414e2940b2e00f
+2006-11-18,clubs,england,Manchester United,Sheffield United,A,bbc299fe9fafd944
+2006-11-18,clubs,england,Chelsea,West Ham United,H,06e220eeec75bc9f
+2006-11-18,clubs,england,Charlton Athletic,Reading FC,A,f6e2879beeb66a51
+2006-11-18,clubs,england,Bolton Wanderers,Everton,A,cb1c90722e604be3
+2006-11-12,clubs,turkey,Sakaryaspor,Galatasaray,A,875d3876f40ebba3
+2006-11-12,clubs,turkey,Rizespor,Mke Ankaraguecue,A,53b531a39a4c94bc
+2006-11-12,clubs,turkey,Osmanlispor FK,Manisaspor,A,2b596f06b7272507
+2006-11-12,clubs,turkey,Mke Ankaraguecue,Rizespor,H,507b1759dca82a20
+2006-11-12,clubs,turkey,Konyaspor,Kayserispor,H,60810f5b599aa592
+2006-11-12,clubs,turkey,Erciyesspor,Genclerbirligi,H,fc73821be616a68d
+2006-11-12,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+2006-11-12,clubs,turkey,Antalyaspor,Trabzonspor,A,0f331d8ff8f7030c
+2006-11-12,clubs,spain,Sevilla,Racing Santander,A,ef97e4a2ea8c284e
+2006-11-12,clubs,spain,Recreativo Huelva,Celta de Vigo,A,23335756b4034a7f
+2006-11-12,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+2006-11-12,clubs,spain,Real Betis,Levante Ud,H,e806e84eefcce3ca
+2006-11-12,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2006-11-12,clubs,spain,Osasuna,Real Madrid,H,d510ea77dea6daf2
+2006-11-12,clubs,spain,Mallorca,Getafe,A,8c73dae68966f7e1
+2006-11-12,clubs,spain,Levante Ud,Real Betis,A,3e9acec3e96c5fc5
+2006-11-12,clubs,spain,Gimnastic,Deportivo La Coruna,H,40e079dc57498b8e
+2006-11-12,clubs,spain,Getafe,Mallorca,H,c360238071a645bb
+2006-11-12,clubs,spain,Espanyol,Real Sociedad,A,a5f4b83ebe727ff6
+2006-11-12,clubs,italy,Udinese,Lazio,A,4e278bbd0184dafa
+2006-11-12,clubs,italy,US Palermo,Torino,H,5cb8cfe5b39d2262
+2006-11-12,clubs,italy,Torino,US Palermo,A,ed9b716a31c6b817
+2006-11-12,clubs,italy,Sampdoria,Chievo Verona,H,ec3f12672909af1d
+2006-11-12,clubs,italy,Reggina Calcio,AC Siena,A,48c3eac51ea31e73
+2006-11-12,clubs,italy,Lazio,Udinese,H,a3a101a6432a7b04
+2006-11-12,clubs,italy,Chievo Verona,Sampdoria,A,0dd0a7efca1c74ee
+2006-11-12,clubs,italy,Ascoli Calcio,Empoli,H,55fba681b4f8db29
+2006-11-12,clubs,italy,As Livorno,Calcio Catania,A,7538009d93ee0bad
+2006-11-12,clubs,italy,Acr Messina,Cagliari,H,bba2d6621def6b04
+2006-11-12,clubs,italy,AC Siena,Reggina Calcio,H,d56df66c0b1cc750
+2006-11-12,clubs,germany,Hannover 96,Stuttgart,H,a36582b1f6b9e3fd
+2006-11-12,clubs,germany,1 FC Nuernberg,Alemannia Aachen,A,2d772881db7ee61e
+2006-11-12,clubs,france,Olympique Marseille,Lille,A,45f969945a0ae252
+2006-11-12,clubs,france,Monaco,Estac Troyes,A,24bcdf7b1e67a5a9
+2006-11-12,clubs,france,Estac Troyes,Monaco,H,8cfca02a985fede3
+2006-11-12,clubs,england,Reading FC,Tottenham Hotspur,H,74f8f8040e872c60
+2006-11-11,clubs,turkey,Sivasspor,Beşiktaş,A,e07ffe741a58fbf2
+2006-11-11,clubs,spain,Athletic Club,Valencia,A,3bb43948b1939e13
+2006-11-11,clubs,germany,Wolfsburg,Energie Cottbus,H,193e6f3a65c9e26d
+2006-11-11,clubs,germany,Mainz 05,FC Schalke 04,A,209e72d24c4391ad
+2006-11-11,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+2006-11-11,clubs,germany,Energie Cottbus,Wolfsburg,A,48ed0687ee7d3601
+2006-11-11,clubs,france,Toulouse,CS Sedan,H,b65339060b103baf
+2006-11-11,clubs,france,Rennes,Lens,A,3f73762ddb9ab63e
+2006-11-11,clubs,france,Lens,Rennes,H,b6cd71cad93bcccc
+2006-11-11,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+2006-11-11,clubs,france,FC Lorient,As Nancy,H,66e77091ce76b967
+2006-11-11,clubs,france,CS Sedan,Toulouse,A,b8993cad60f5b619
+2006-11-11,clubs,france,As Nancy,FC Lorient,A,1637d0f871dc31d6
+2006-11-11,clubs,england,Wigan Athletic,Charlton Athletic,H,4c5ed5bc7a063eb1
+2006-11-11,clubs,england,West Ham United,Middlesbrough FC,A,c77255001a044529
+2006-11-11,clubs,england,Portsmouth FC,Fulham,H,0e414e2940b2e00f
+2006-11-11,clubs,england,Manchester United,Blackburn Rovers,A,bbc299fe9fafd944
+2006-11-11,clubs,england,Chelsea,Watford FC,H,06e220eeec75bc9f
+2006-11-11,clubs,england,Charlton Athletic,Wigan Athletic,A,f6e2879beeb66a51
+2006-11-11,clubs,england,Bolton Wanderers,Sheffield United,A,cb1c90722e604be3
+2006-11-11,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+2006-11-10,clubs,turkey,Denizlispor,Fenerbahçe,H,c3fcaa907edfdea1
+2006-11-10,clubs,germany,Borussia Dortmund,Werder Bremen,A,d5da04739b66c434
+2006-11-08,clubs,germany,Hannover 96,Bayern München,A,a36582b1f6b9e3fd
+2006-11-08,clubs,germany,Energie Cottbus,Eintracht Frankfurt,H,48ed0687ee7d3601
+2006-11-07,clubs,germany,Wolfsburg,Mainz 05,A,193e6f3a65c9e26d
+2006-11-07,clubs,germany,Mainz 05,Wolfsburg,H,209e72d24c4391ad
+2006-11-07,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+2006-11-07,clubs,germany,Borussia Dortmund,Alemannia Aachen,H,d5da04739b66c434
+2006-11-07,clubs,germany,1 FC Nuernberg,Werder Bremen,H,2d772881db7ee61e
+2006-11-05,clubs,turkey,Rizespor,Galatasaray,H,53b531a39a4c94bc
+2006-11-05,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+2006-11-05,clubs,turkey,Bursaspor,Manisaspor,H,7b7562c06b8a1f4a
+2006-11-05,clubs,turkey,Antalyaspor,Beşiktaş,H,0f331d8ff8f7030c
+2006-11-05,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+2006-11-05,clubs,spain,Recreativo Huelva,Gimnastic,H,23335756b4034a7f
+2006-11-05,clubs,spain,Real Zaragoza,Getafe,H,3aaf22a01a31d948
+2006-11-05,clubs,spain,Real Betis,Villarreal,A,e806e84eefcce3ca
+2006-11-05,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+2006-11-05,clubs,spain,Osasuna,Sevilla,A,d510ea77dea6daf2
+2006-11-05,clubs,spain,Gimnastic,Recreativo Huelva,A,40e079dc57498b8e
+2006-11-05,clubs,spain,Getafe,Real Zaragoza,A,c360238071a645bb
+2006-11-05,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+2006-11-05,clubs,spain,Athletic Club,Racing Santander,H,3bb43948b1939e13
+2006-11-05,clubs,italy,Udinese,As Livorno,A,4e278bbd0184dafa
+2006-11-05,clubs,italy,US Palermo,Sampdoria,H,5cb8cfe5b39d2262
+2006-11-05,clubs,italy,Torino,Acr Messina,H,ed9b716a31c6b817
+2006-11-05,clubs,italy,Sampdoria,US Palermo,A,ec3f12672909af1d
+2006-11-05,clubs,italy,Lazio,Empoli,A,a3a101a6432a7b04
+2006-11-05,clubs,italy,Chievo Verona,Cagliari,H,0dd0a7efca1c74ee
+2006-11-05,clubs,italy,Ascoli Calcio,Inter,A,55fba681b4f8db29
+2006-11-05,clubs,italy,As Livorno,Udinese,H,7538009d93ee0bad
+2006-11-05,clubs,italy,Acr Messina,Torino,A,bba2d6621def6b04
+2006-11-05,clubs,france,Lens,PSG,A,b6cd71cad93bcccc
+2006-11-05,clubs,france,As Nancy,Girondins Bordeaux,H,1637d0f871dc31d6
+2006-11-05,clubs,england,West Ham United,Arsenal FC,H,c77255001a044529
+2006-11-05,clubs,england,Chelsea,Tottenham Hotspur,A,06e220eeec75bc9f
+2006-11-05,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+2006-11-04,clubs,turkey,Sivasspor,Denizlispor,H,e07ffe741a58fbf2
+2006-11-04,clubs,turkey,Sakaryaspor,Trabzonspor,H,875d3876f40ebba3
+2006-11-04,clubs,turkey,Osmanlispor FK,Kayserispor,H,2b596f06b7272507
+2006-11-04,clubs,turkey,Konyaspor,Erciyesspor,A,60810f5b599aa592
+2006-11-04,clubs,turkey,Erciyesspor,Konyaspor,H,fc73821be616a68d
+2006-11-04,clubs,turkey,Denizlispor,Sivasspor,A,c3fcaa907edfdea1
+2006-11-04,clubs,spain,Mallorca,Atlético Madrid,H,8c73dae68966f7e1
+2006-11-04,clubs,spain,Levante Ud,Real Sociedad,H,3e9acec3e96c5fc5
+2006-11-04,clubs,italy,Reggina Calcio,Calcio Catania,H,48c3eac51ea31e73
+2006-11-04,clubs,italy,AC Siena,Parma,H,d56df66c0b1cc750
+2006-11-04,clubs,germany,Wolfsburg,Hamburger SV,H,193e6f3a65c9e26d
+2006-11-04,clubs,germany,Mainz 05,Bayer Leverkusen,A,209e72d24c4391ad
+2006-11-04,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+2006-11-04,clubs,germany,Energie Cottbus,Werder Bremen,A,48ed0687ee7d3601
+2006-11-04,clubs,germany,Borussia Dortmund,Arminia Bielefeld,H,d5da04739b66c434
+2006-11-04,clubs,germany,1 FC Nuernberg,Hertha BSC Berlin,A,2d772881db7ee61e
+2006-11-04,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+2006-11-04,clubs,france,Rennes,Olympique Lyon,H,3f73762ddb9ab63e
+2006-11-04,clubs,france,Olympique Marseille,FC Lorient,H,45f969945a0ae252
+2006-11-04,clubs,france,Monaco,Nice,H,24bcdf7b1e67a5a9
+2006-11-04,clubs,france,FC Sochaux,Estac Troyes,H,96a24f08840ded0b
+2006-11-04,clubs,france,FC Lorient,Olympique Marseille,A,66e77091ce76b967
+2006-11-04,clubs,france,Estac Troyes,FC Sochaux,A,8cfca02a985fede3
+2006-11-04,clubs,france,CS Sedan,Nantes,H,b8993cad60f5b619
+2006-11-04,clubs,england,Wigan Athletic,Bolton Wanderers,A,4c5ed5bc7a063eb1
+2006-11-04,clubs,england,Reading FC,Liverpool,A,74f8f8040e872c60
+2006-11-04,clubs,england,Portsmouth FC,Manchester United,A,0e414e2940b2e00f
+2006-11-04,clubs,england,Manchester United,Portsmouth FC,H,bbc299fe9fafd944
+2006-11-04,clubs,england,Charlton Athletic,Manchester City,H,f6e2879beeb66a51
+2006-11-04,clubs,england,Bolton Wanderers,Wigan Athletic,H,cb1c90722e604be3
+2006-11-03,clubs,germany,Hannover 96,Bochum,H,a36582b1f6b9e3fd
+2006-11-02,clubs,UEFA EL,Wisla Krakow,As Nancy,A,442617a8e5b2e92f
+2006-11-02,clubs,UEFA EL,US Palermo,Newcastle United,H,5cb8cfe5b39d2262
+2006-11-02,clubs,UEFA EL,Sporting Braga,Slovan Liberec,H,22f7a813ad20fc8a
+2006-11-02,clubs,UEFA EL,SV Zulte Waregem,Sparta Praha,H,c41de94c18fc833a
+2006-11-02,clubs,UEFA EL,Rapid Bucureşti,Hapoel Tel Aviv,A,e711c72c81a1a714
+2006-11-02,clubs,UEFA EL,Rangers,Maccabi Haifa,H,33cfe3facc380ec0
+2006-11-02,clubs,UEFA EL,Partizan,As Livorno,H,f4f9bdfae92795bd
+2006-11-02,clubs,UEFA EL,Osasuna,Lens,A,d510ea77dea6daf2
+2006-11-02,clubs,UEFA EL,Odense Bk,Heerenveen,A,c39dcee128c93ca8
+2006-11-02,clubs,UEFA EL,Maccabi Haifa,Rangers,A,fc8b22f5254b2ab2
+2006-11-02,clubs,UEFA EL,Lens,Osasuna,H,b6cd71cad93bcccc
+2006-11-02,clubs,UEFA EL,Hapoel Tel Aviv,Rapid Bucureşti,H,9217d3c4aee93e1a
+2006-11-02,clubs,UEFA EL,Grasshoppers,AZ,H,52de0be8c9d9ae6d
+2006-11-02,clubs,UEFA EL,Dinamo Bucureşti,Beşiktaş,H,3d047f8a1c462581
+2006-11-02,clubs,UEFA EL,Club Brugge,Tottenham Hotspur,A,5e38d613966d61f3
+2006-11-02,clubs,UEFA EL,Blackburn Rovers,Basel,H,177b934add30b0cc
+2006-11-02,clubs,UEFA EL,Basel,Blackburn Rovers,A,714997fe6a44e9ef
+2006-11-02,clubs,UEFA EL,Austria Wien,Ajax,A,ec0a842888b6374b
+2006-11-02,clubs,UEFA EL,As Nancy,Wisla Krakow,H,1637d0f871dc31d6
+2006-11-02,clubs,UEFA EL,As Livorno,Partizan,A,7538009d93ee0bad
+2006-11-01,clubs,UEFA CL,Porto,Hamburger SV,A,322ab9c19994c276
+2006-11-01,clubs,UEFA CL,Manchester United,København,A,bbc299fe9fafd944
+2006-11-01,clubs,UEFA CL,København,Manchester United,H,13555809ab935b53
+2006-11-01,clubs,UEFA CL,Hamburger SV,Porto,H,0dad850772c36082
+2006-11-01,clubs,UEFA CL,Dynamo Kyiv,Olympique Lyon,A,6998da47fb409b76
+2006-11-01,clubs,UEFA CL,Celtic,Benfica,A,5ff21c31a72bcce9
+2006-11-01,clubs,UEFA CL,CSKA Moskva,Arsenal FC,A,e67085300493e4e9
+2006-11-01,clubs,UEFA CL,Anderlecht,Milan,A,8e6ad73138ba2487
+2006-11-01,clubs,UEFA CL,AEK Athens,Lille,H,d3b80b14d90643e3
+2006-10-31,clubs,UEFA CL,Spartak Moskva,Inter,H,302b836939dee09c
+2006-10-31,clubs,UEFA CL,PSV,Galatasaray,H,4b6c2d05910d1733
+2006-10-31,clubs,UEFA CL,Olympiakos Piraeus,Roma,A,91f4d40bc200edee
+2006-10-31,clubs,UEFA CL,Chelsea,FC Barcelona,A,06e220eeec75bc9f
+2006-10-30,clubs,turkey,Rizespor,Trabzonspor,A,53b531a39a4c94bc
+2006-10-29,clubs,turkey,Sivasspor,Gaziantepspor,A,e07ffe741a58fbf2
+2006-10-29,clubs,turkey,Sakaryaspor,Beşiktaş,A,875d3876f40ebba3
+2006-10-29,clubs,turkey,Osmanlispor FK,Konyaspor,A,2b596f06b7272507
+2006-10-29,clubs,turkey,Mke Ankaraguecue,Erciyesspor,H,507b1759dca82a20
+2006-10-29,clubs,turkey,Konyaspor,Osmanlispor FK,H,60810f5b599aa592
+2006-10-29,clubs,turkey,Erciyesspor,Mke Ankaraguecue,A,fc73821be616a68d
+2006-10-29,clubs,turkey,Denizlispor,Antalyaspor,H,c3fcaa907edfdea1
+2006-10-29,clubs,turkey,Bursaspor,Kayserispor,A,7b7562c06b8a1f4a
+2006-10-29,clubs,turkey,Antalyaspor,Denizlispor,A,0f331d8ff8f7030c
+2006-10-29,clubs,spain,Sevilla,Celta de Vigo,A,ef97e4a2ea8c284e
+2006-10-29,clubs,spain,Real Zaragoza,Atlético Madrid,A,3aaf22a01a31d948
+2006-10-29,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+2006-10-29,clubs,spain,Osasuna,Athletic Club,H,d510ea77dea6daf2
+2006-10-29,clubs,spain,Mallorca,Real Betis,A,8c73dae68966f7e1
+2006-10-29,clubs,spain,Levante Ud,Espanyol,H,3e9acec3e96c5fc5
+2006-10-29,clubs,spain,Getafe,Deportivo La Coruna,H,c360238071a645bb
+2006-10-29,clubs,spain,Espanyol,Levante Ud,A,a5f4b83ebe727ff6
+2006-10-29,clubs,spain,Athletic Club,Osasuna,A,3bb43948b1939e13
+2006-10-29,clubs,italy,US Palermo,Acf Fiorentina,A,5cb8cfe5b39d2262
+2006-10-29,clubs,italy,Torino,Calcio Catania,A,ed9b716a31c6b817
+2006-10-29,clubs,italy,Sampdoria,Cagliari,A,ec3f12672909af1d
+2006-10-29,clubs,italy,Reggina Calcio,Lazio,A,48c3eac51ea31e73
+2006-10-29,clubs,italy,Lazio,Reggina Calcio,H,a3a101a6432a7b04
+2006-10-29,clubs,italy,Chievo Verona,Acr Messina,A,0dd0a7efca1c74ee
+2006-10-29,clubs,italy,Ascoli Calcio,AC Siena,H,55fba681b4f8db29
+2006-10-29,clubs,italy,As Livorno,Empoli,H,7538009d93ee0bad
+2006-10-29,clubs,italy,Acr Messina,Chievo Verona,H,bba2d6621def6b04
+2006-10-29,clubs,italy,AC Siena,Ascoli Calcio,A,d56df66c0b1cc750
+2006-10-29,clubs,france,Olympique Marseille,Nice,A,45f969945a0ae252
+2006-10-29,clubs,france,As Nancy,Olympique Lyon,A,1637d0f871dc31d6
+2006-10-29,clubs,england,West Ham United,Blackburn Rovers,H,c77255001a044529
+2006-10-29,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+2006-10-28,clubs,spain,Recreativo Huelva,FC Barcelona,A,23335756b4034a7f
+2006-10-28,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+2006-10-28,clubs,spain,Gimnastic,Real Madrid,H,40e079dc57498b8e
+2006-10-28,clubs,italy,Udinese,Roma,H,4e278bbd0184dafa
+2006-10-28,clubs,germany,Wolfsburg,Bochum,A,193e6f3a65c9e26d
+2006-10-28,clubs,germany,Hannover 96,Hamburger SV,A,a36582b1f6b9e3fd
+2006-10-28,clubs,germany,Hamburger SV,Hannover 96,H,0dad850772c36082
+2006-10-28,clubs,germany,Energie Cottbus,Hertha BSC Berlin,H,48ed0687ee7d3601
+2006-10-28,clubs,germany,Borussia Dortmund,1 FC Nuernberg,A,d5da04739b66c434
+2006-10-28,clubs,germany,1 FC Nuernberg,Borussia Dortmund,H,2d772881db7ee61e
+2006-10-28,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+2006-10-28,clubs,france,Rennes,PSG,A,3f73762ddb9ab63e
+2006-10-28,clubs,france,Monaco,Nantes,A,24bcdf7b1e67a5a9
+2006-10-28,clubs,france,Lens,Auxerre,H,b6cd71cad93bcccc
+2006-10-28,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+2006-10-28,clubs,france,FC Lorient,Valenciennes FC,H,66e77091ce76b967
+2006-10-28,clubs,france,Estac Troyes,Saint-Étienne,H,8cfca02a985fede3
+2006-10-28,clubs,france,CS Sedan,Girondins Bordeaux,A,b8993cad60f5b619
+2006-10-28,clubs,england,Wigan Athletic,Fulham,A,4c5ed5bc7a063eb1
+2006-10-28,clubs,england,Reading FC,Portsmouth FC,A,74f8f8040e872c60
+2006-10-28,clubs,england,Portsmouth FC,Reading FC,H,0e414e2940b2e00f
+2006-10-28,clubs,england,Manchester United,Bolton Wanderers,A,bbc299fe9fafd944
+2006-10-28,clubs,england,Chelsea,Sheffield United,A,06e220eeec75bc9f
+2006-10-28,clubs,england,Charlton Athletic,Newcastle United,A,f6e2879beeb66a51
+2006-10-28,clubs,england,Bolton Wanderers,Manchester United,H,cb1c90722e604be3
+2006-10-27,clubs,germany,Mainz 05,Werder Bremen,H,209e72d24c4391ad
+2006-10-25,clubs,italy,Udinese,Empoli,A,4e278bbd0184dafa
+2006-10-25,clubs,italy,US Palermo,Acr Messina,H,5cb8cfe5b39d2262
+2006-10-25,clubs,italy,Torino,Acf Fiorentina,H,ed9b716a31c6b817
+2006-10-25,clubs,italy,Sampdoria,Lazio,H,ec3f12672909af1d
+2006-10-25,clubs,italy,Reggina Calcio,Parma,H,48c3eac51ea31e73
+2006-10-25,clubs,italy,Lazio,Sampdoria,A,a3a101a6432a7b04
+2006-10-25,clubs,italy,Chievo Verona,Milan,H,0dd0a7efca1c74ee
+2006-10-25,clubs,italy,Ascoli Calcio,Roma,A,55fba681b4f8db29
+2006-10-25,clubs,italy,As Livorno,Inter,A,7538009d93ee0bad
+2006-10-25,clubs,italy,Acr Messina,US Palermo,A,bba2d6621def6b04
+2006-10-25,clubs,italy,AC Siena,Calcio Catania,H,d56df66c0b1cc750
+2006-10-22,clubs,turkey,Rizespor,Beşiktaş,H,53b531a39a4c94bc
+2006-10-22,clubs,turkey,Mke Ankaraguecue,Konyaspor,H,507b1759dca82a20
+2006-10-22,clubs,turkey,Konyaspor,Mke Ankaraguecue,A,60810f5b599aa592
+2006-10-22,clubs,turkey,Antalyaspor,Gaziantepspor,H,0f331d8ff8f7030c
+2006-10-22,clubs,spain,Sevilla,Gimnastic,H,ef97e4a2ea8c284e
+2006-10-22,clubs,spain,Recreativo Huelva,Getafe,H,23335756b4034a7f
+2006-10-22,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+2006-10-22,clubs,spain,Osasuna,Valencia,A,d510ea77dea6daf2
+2006-10-22,clubs,spain,Mallorca,Real Sociedad,H,8c73dae68966f7e1
+2006-10-22,clubs,spain,Gimnastic,Sevilla,A,40e079dc57498b8e
+2006-10-22,clubs,spain,Getafe,Recreativo Huelva,A,c360238071a645bb
+2006-10-22,clubs,spain,Espanyol,Racing Santander,H,a5f4b83ebe727ff6
+2006-10-22,clubs,spain,Athletic Club,Celta de Vigo,H,3bb43948b1939e13
+2006-10-22,clubs,italy,Udinese,Inter,H,4e278bbd0184dafa
+2006-10-22,clubs,italy,US Palermo,Milan,A,5cb8cfe5b39d2262
+2006-10-22,clubs,italy,Sampdoria,Atalanta,A,ec3f12672909af1d
+2006-10-22,clubs,italy,Reggina Calcio,Acf Fiorentina,A,48c3eac51ea31e73
+2006-10-22,clubs,italy,Lazio,Calcio Catania,A,a3a101a6432a7b04
+2006-10-22,clubs,italy,Chievo Verona,Roma,A,0dd0a7efca1c74ee
+2006-10-22,clubs,italy,Ascoli Calcio,Parma,A,55fba681b4f8db29
+2006-10-22,clubs,italy,As Livorno,AC Siena,H,7538009d93ee0bad
+2006-10-22,clubs,italy,AC Siena,As Livorno,A,d56df66c0b1cc750
+2006-10-22,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+2006-10-22,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,A,2d772881db7ee61e
+2006-10-22,clubs,france,Olympique Marseille,Olympique Lyon,H,45f969945a0ae252
+2006-10-22,clubs,england,West Ham United,Tottenham Hotspur,A,c77255001a044529
+2006-10-22,clubs,england,Reading FC,Arsenal FC,H,74f8f8040e872c60
+2006-10-22,clubs,england,Manchester United,Liverpool,H,bbc299fe9fafd944
+2006-10-22,clubs,england,Bolton Wanderers,Blackburn Rovers,A,cb1c90722e604be3
+2006-10-22,clubs,england,Blackburn Rovers,Bolton Wanderers,H,177b934add30b0cc
+2006-10-21,clubs,turkey,Sakaryaspor,Denizlispor,H,875d3876f40ebba3
+2006-10-21,clubs,turkey,Osmanlispor FK,Bursaspor,A,2b596f06b7272507
+2006-10-21,clubs,turkey,Erciyesspor,Galatasaray,H,fc73821be616a68d
+2006-10-21,clubs,turkey,Denizlispor,Sakaryaspor,A,c3fcaa907edfdea1
+2006-10-21,clubs,turkey,Bursaspor,Osmanlispor FK,H,7b7562c06b8a1f4a
+2006-10-21,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+2006-10-21,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+2006-10-21,clubs,spain,Levante Ud,Villarreal,A,3e9acec3e96c5fc5
+2006-10-21,clubs,italy,Torino,Cagliari,A,ed9b716a31c6b817
+2006-10-21,clubs,italy,Acr Messina,Empoli,H,bba2d6621def6b04
+2006-10-21,clubs,germany,Wolfsburg,Stuttgart,H,193e6f3a65c9e26d
+2006-10-21,clubs,germany,Mainz 05,Arminia Bielefeld,A,209e72d24c4391ad
+2006-10-21,clubs,germany,Hannover 96,FC Schalke 04,A,a36582b1f6b9e3fd
+2006-10-21,clubs,germany,Energie Cottbus,Alemannia Aachen,A,48ed0687ee7d3601
+2006-10-21,clubs,france,Toulouse,Monaco,A,b65339060b103baf
+2006-10-21,clubs,france,Rennes,Nice,H,3f73762ddb9ab63e
+2006-10-21,clubs,france,Monaco,Toulouse,H,24bcdf7b1e67a5a9
+2006-10-21,clubs,france,Lens,CS Sedan,A,b6cd71cad93bcccc
+2006-10-21,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+2006-10-21,clubs,france,FC Lorient,Lille,A,66e77091ce76b967
+2006-10-21,clubs,france,Estac Troyes,Valenciennes FC,A,8cfca02a985fede3
+2006-10-21,clubs,france,CS Sedan,Lens,H,b8993cad60f5b619
+2006-10-21,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+2006-10-21,clubs,england,Wigan Athletic,Manchester City,H,4c5ed5bc7a063eb1
+2006-10-21,clubs,england,Portsmouth FC,Chelsea,A,0e414e2940b2e00f
+2006-10-21,clubs,england,Chelsea,Portsmouth FC,H,06e220eeec75bc9f
+2006-10-21,clubs,england,Charlton Athletic,Watford FC,H,f6e2879beeb66a51
+2006-10-20,clubs,turkey,Sivasspor,Manisaspor,H,e07ffe741a58fbf2
+2006-10-20,clubs,germany,Borussia Dortmund,Bochum,H,d5da04739b66c434
+2006-10-19,clubs,UEFA EL,Wisla Krakow,Blackburn Rovers,H,442617a8e5b2e92f
+2006-10-19,clubs,UEFA EL,US Palermo,Eintracht Frankfurt,A,5cb8cfe5b39d2262
+2006-10-19,clubs,UEFA EL,Sporting Braga,AZ,A,22f7a813ad20fc8a
+2006-10-19,clubs,UEFA EL,Sevilla,Slovan Liberec,A,ef97e4a2ea8c284e
+2006-10-19,clubs,UEFA EL,SV Zulte Waregem,Austria Wien,A,c41de94c18fc833a
+2006-10-19,clubs,UEFA EL,Rapid Bucureşti,PSG,H,e711c72c81a1a714
+2006-10-19,clubs,UEFA EL,Rangers,As Livorno,A,33cfe3facc380ec0
+2006-10-19,clubs,UEFA EL,Osasuna,Heerenveen,H,d510ea77dea6daf2
+2006-10-19,clubs,UEFA EL,Odense Bk,Parma,H,c39dcee128c93ca8
+2006-10-19,clubs,UEFA EL,Maccabi Haifa,Auxerre,H,fc8b22f5254b2ab2
+2006-10-19,clubs,UEFA EL,Hapoel Tel Aviv,Panathinaikos,A,9217d3c4aee93e1a
+2006-10-19,clubs,UEFA EL,Feyenoord,Basel,A,950a3dac343fe1d9
+2006-10-19,clubs,UEFA EL,Espanyol,Sparta Praha,A,a5f4b83ebe727ff6
+2006-10-19,clubs,UEFA EL,Club Brugge,Bayer Leverkusen,H,5e38d613966d61f3
+2006-10-19,clubs,UEFA EL,Blackburn Rovers,Wisla Krakow,A,177b934add30b0cc
+2006-10-19,clubs,UEFA EL,Basel,Feyenoord,H,714997fe6a44e9ef
+2006-10-19,clubs,UEFA EL,Austria Wien,SV Zulte Waregem,H,ec0a842888b6374b
+2006-10-19,clubs,UEFA EL,As Livorno,Rangers,H,7538009d93ee0bad
+2006-10-18,clubs,UEFA CL,Spartak Moskva,Inter,A,302b836939dee09c
+2006-10-18,clubs,UEFA CL,PSV,Galatasaray,A,4b6c2d05910d1733
+2006-10-18,clubs,UEFA CL,Olympiakos Piraeus,Roma,H,91f4d40bc200edee
+2006-10-18,clubs,UEFA CL,Chelsea,FC Barcelona,H,06e220eeec75bc9f
+2006-10-17,clubs,UEFA CL,Porto,Hamburger SV,H,322ab9c19994c276
+2006-10-17,clubs,UEFA CL,Manchester United,København,H,bbc299fe9fafd944
+2006-10-17,clubs,UEFA CL,København,Manchester United,A,13555809ab935b53
+2006-10-17,clubs,UEFA CL,Hamburger SV,Porto,A,0dad850772c36082
+2006-10-17,clubs,UEFA CL,Dynamo Kyiv,Olympique Lyon,H,6998da47fb409b76
+2006-10-17,clubs,UEFA CL,Celtic,Benfica,H,5ff21c31a72bcce9
+2006-10-17,clubs,UEFA CL,CSKA Moskva,Arsenal FC,H,e67085300493e4e9
+2006-10-17,clubs,UEFA CL,Anderlecht,Milan,H,8e6ad73138ba2487
+2006-10-17,clubs,UEFA CL,AEK Athens,Lille,A,d3b80b14d90643e3
+2006-10-16,clubs,england,Charlton Athletic,Fulham,A,f6e2879beeb66a51
+2006-10-15,clubs,turkey,Sivasspor,Kayserispor,A,e07ffe741a58fbf2
+2006-10-15,clubs,turkey,Rizespor,Denizlispor,A,53b531a39a4c94bc
+2006-10-15,clubs,turkey,Osmanlispor FK,Fenerbahçe,H,2b596f06b7272507
+2006-10-15,clubs,turkey,Denizlispor,Rizespor,H,c3fcaa907edfdea1
+2006-10-15,clubs,turkey,Antalyaspor,Manisaspor,A,0f331d8ff8f7030c
+2006-10-15,clubs,spain,Sevilla,FC Barcelona,A,ef97e4a2ea8c284e
+2006-10-15,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+2006-10-15,clubs,spain,Real Betis,Deportivo La Coruna,H,e806e84eefcce3ca
+2006-10-15,clubs,spain,Racing Santander,Osasuna,A,9f3dd6df9820a704
+2006-10-15,clubs,spain,Osasuna,Racing Santander,H,d510ea77dea6daf2
+2006-10-15,clubs,spain,Mallorca,Levante Ud,A,8c73dae68966f7e1
+2006-10-15,clubs,spain,Levante Ud,Mallorca,H,3e9acec3e96c5fc5
+2006-10-15,clubs,spain,Gimnastic,Athletic Club,H,40e079dc57498b8e
+2006-10-15,clubs,spain,Espanyol,Villarreal,A,a5f4b83ebe727ff6
+2006-10-15,clubs,spain,Athletic Club,Gimnastic,A,3bb43948b1939e13
+2006-10-15,clubs,italy,Udinese,Parma,A,4e278bbd0184dafa
+2006-10-15,clubs,italy,US Palermo,Atalanta,H,5cb8cfe5b39d2262
+2006-10-15,clubs,italy,Torino,Chievo Verona,H,ed9b716a31c6b817
+2006-10-15,clubs,italy,Reggina Calcio,Roma,H,48c3eac51ea31e73
+2006-10-15,clubs,italy,Lazio,Cagliari,H,a3a101a6432a7b04
+2006-10-15,clubs,italy,Chievo Verona,Torino,A,0dd0a7efca1c74ee
+2006-10-15,clubs,italy,Ascoli Calcio,As Livorno,H,55fba681b4f8db29
+2006-10-15,clubs,italy,As Livorno,Ascoli Calcio,A,7538009d93ee0bad
+2006-10-15,clubs,germany,Energie Cottbus,Borussia Dortmund,H,48ed0687ee7d3601
+2006-10-15,clubs,germany,Borussia Dortmund,Energie Cottbus,A,d5da04739b66c434
+2006-10-15,clubs,germany,1 FC Nuernberg,Arminia Bielefeld,H,2d772881db7ee61e
+2006-10-15,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+2006-10-15,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+2006-10-15,clubs,france,As Nancy,Le Mans FC,A,1637d0f871dc31d6
+2006-10-15,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2006-10-14,clubs,turkey,Sakaryaspor,Gaziantepspor,A,875d3876f40ebba3
+2006-10-14,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+2006-10-14,clubs,turkey,Konyaspor,Bursaspor,H,60810f5b599aa592
+2006-10-14,clubs,turkey,Erciyesspor,Trabzonspor,A,fc73821be616a68d
+2006-10-14,clubs,turkey,Bursaspor,Konyaspor,A,7b7562c06b8a1f4a
+2006-10-14,clubs,spain,Recreativo Huelva,Atlético Madrid,A,23335756b4034a7f
+2006-10-14,clubs,spain,Getafe,Real Madrid,H,c360238071a645bb
+2006-10-14,clubs,italy,Sampdoria,Milan,H,ec3f12672909af1d
+2006-10-14,clubs,italy,Acr Messina,AC Siena,A,bba2d6621def6b04
+2006-10-14,clubs,italy,AC Siena,Acr Messina,H,d56df66c0b1cc750
+2006-10-14,clubs,germany,Wolfsburg,Borussia M'gladbach,A,193e6f3a65c9e26d
+2006-10-14,clubs,germany,Hannover 96,Eintracht Frankfurt,H,a36582b1f6b9e3fd
+2006-10-14,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+2006-10-14,clubs,france,Toulouse,Valenciennes FC,H,b65339060b103baf
+2006-10-14,clubs,france,Rennes,Auxerre,H,3f73762ddb9ab63e
+2006-10-14,clubs,france,Monaco,Girondins Bordeaux,A,24bcdf7b1e67a5a9
+2006-10-14,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+2006-10-14,clubs,france,FC Lorient,Nice,A,66e77091ce76b967
+2006-10-14,clubs,france,Estac Troyes,Lille,H,8cfca02a985fede3
+2006-10-14,clubs,france,CS Sedan,PSG,A,b8993cad60f5b619
+2006-10-14,clubs,england,Wigan Athletic,Manchester United,H,4c5ed5bc7a063eb1
+2006-10-14,clubs,england,West Ham United,Portsmouth FC,A,c77255001a044529
+2006-10-14,clubs,england,Reading FC,Chelsea,H,74f8f8040e872c60
+2006-10-14,clubs,england,Portsmouth FC,West Ham United,H,0e414e2940b2e00f
+2006-10-14,clubs,england,Manchester United,Wigan Athletic,A,bbc299fe9fafd944
+2006-10-14,clubs,england,Chelsea,Reading FC,A,06e220eeec75bc9f
+2006-10-14,clubs,england,Blackburn Rovers,Liverpool,A,177b934add30b0cc
+2006-10-13,clubs,germany,Mainz 05,Alemannia Aachen,H,209e72d24c4391ad
+2006-10-02,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+2006-10-01,clubs,turkey,Sakaryaspor,Manisaspor,H,875d3876f40ebba3
+2006-10-01,clubs,turkey,Erciyesspor,Beşiktaş,H,fc73821be616a68d
+2006-10-01,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+2006-10-01,clubs,turkey,Antalyaspor,Kayserispor,H,0f331d8ff8f7030c
+2006-10-01,clubs,spain,Sevilla,Getafe,H,ef97e4a2ea8c284e
+2006-10-01,clubs,spain,Recreativo Huelva,Real Betis,H,23335756b4034a7f
+2006-10-01,clubs,spain,Real Zaragoza,Levante Ud,H,3aaf22a01a31d948
+2006-10-01,clubs,spain,Real Betis,Recreativo Huelva,A,e806e84eefcce3ca
+2006-10-01,clubs,spain,Racing Santander,Celta de Vigo,H,9f3dd6df9820a704
+2006-10-01,clubs,spain,Osasuna,Espanyol,A,d510ea77dea6daf2
+2006-10-01,clubs,spain,Mallorca,Villarreal,H,8c73dae68966f7e1
+2006-10-01,clubs,spain,Levante Ud,Real Zaragoza,A,3e9acec3e96c5fc5
+2006-10-01,clubs,spain,Gimnastic,Valencia,A,40e079dc57498b8e
+2006-10-01,clubs,spain,Getafe,Sevilla,A,c360238071a645bb
+2006-10-01,clubs,spain,Espanyol,Osasuna,H,a5f4b83ebe727ff6
+2006-10-01,clubs,italy,Udinese,Ascoli Calcio,H,4e278bbd0184dafa
+2006-10-01,clubs,italy,US Palermo,Chievo Verona,A,5cb8cfe5b39d2262
+2006-10-01,clubs,italy,Sampdoria,Parma,H,ec3f12672909af1d
+2006-10-01,clubs,italy,Chievo Verona,US Palermo,H,0dd0a7efca1c74ee
+2006-10-01,clubs,italy,Ascoli Calcio,Udinese,A,55fba681b4f8db29
+2006-10-01,clubs,italy,As Livorno,Acr Messina,A,7538009d93ee0bad
+2006-10-01,clubs,italy,Acr Messina,As Livorno,H,bba2d6621def6b04
+2006-10-01,clubs,italy,AC Siena,Milan,A,d56df66c0b1cc750
+2006-10-01,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+2006-10-01,clubs,france,Olympique Marseille,Toulouse,H,45f969945a0ae252
+2006-10-01,clubs,france,Lens,As Nancy,A,b6cd71cad93bcccc
+2006-10-01,clubs,france,As Nancy,Lens,H,1637d0f871dc31d6
+2006-10-01,clubs,england,Wigan Athletic,Blackburn Rovers,A,4c5ed5bc7a063eb1
+2006-10-01,clubs,england,West Ham United,Reading FC,H,c77255001a044529
+2006-10-01,clubs,england,Reading FC,West Ham United,A,74f8f8040e872c60
+2006-10-01,clubs,england,Portsmouth FC,Tottenham Hotspur,A,0e414e2940b2e00f
+2006-10-01,clubs,england,Manchester United,Newcastle United,H,bbc299fe9fafd944
+2006-10-01,clubs,england,Blackburn Rovers,Wigan Athletic,H,177b934add30b0cc
+2006-09-30,clubs,turkey,Sivasspor,Osmanlispor FK,H,e07ffe741a58fbf2
+2006-09-30,clubs,turkey,Rizespor,Gaziantepspor,H,53b531a39a4c94bc
+2006-09-30,clubs,turkey,Osmanlispor FK,Sivasspor,A,2b596f06b7272507
+2006-09-30,clubs,turkey,Konyaspor,Galatasaray,A,60810f5b599aa592
+2006-09-30,clubs,turkey,Denizlispor,Genclerbirligi,A,c3fcaa907edfdea1
+2006-09-30,clubs,spain,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+2006-09-30,clubs,italy,Torino,Lazio,H,ed9b716a31c6b817
+2006-09-30,clubs,italy,Reggina Calcio,Atalanta,A,48c3eac51ea31e73
+2006-09-30,clubs,italy,Lazio,Torino,A,a3a101a6432a7b04
+2006-09-30,clubs,germany,Wolfsburg,Bayern München,H,193e6f3a65c9e26d
+2006-09-30,clubs,germany,Mainz 05,1 FC Nuernberg,A,209e72d24c4391ad
+2006-09-30,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+2006-09-30,clubs,germany,Energie Cottbus,Arminia Bielefeld,A,48ed0687ee7d3601
+2006-09-30,clubs,germany,1 FC Nuernberg,Mainz 05,H,2d772881db7ee61e
+2006-09-30,clubs,france,Rennes,CS Sedan,A,3f73762ddb9ab63e
+2006-09-30,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+2006-09-30,clubs,france,FC Lorient,Estac Troyes,H,66e77091ce76b967
+2006-09-30,clubs,france,Estac Troyes,FC Lorient,A,8cfca02a985fede3
+2006-09-30,clubs,france,CS Sedan,Rennes,H,b8993cad60f5b619
+2006-09-30,clubs,england,Chelsea,Aston Villa,H,06e220eeec75bc9f
+2006-09-30,clubs,england,Charlton Athletic,Arsenal FC,H,f6e2879beeb66a51
+2006-09-30,clubs,england,Bolton Wanderers,Liverpool,H,cb1c90722e604be3
+2006-09-29,clubs,germany,Hannover 96,Borussia Dortmund,A,a36582b1f6b9e3fd
+2006-09-29,clubs,germany,Borussia Dortmund,Hannover 96,H,d5da04739b66c434
+2006-09-28,clubs,UEFA EL,Wisla Krakow,Aep Iraklis FC,A,442617a8e5b2e92f
+2006-09-28,clubs,UEFA EL,West Ham United,US Palermo,A,c77255001a044529
+2006-09-28,clubs,UEFA EL,Vitoria Setubal,Heerenveen,A,b5362d04e01eb03a
+2006-09-28,clubs,UEFA EL,US Palermo,West Ham United,H,5cb8cfe5b39d2262
+2006-09-28,clubs,UEFA EL,Standard Liège,Celta de Vigo,A,f779f2d1e24efa7f
+2006-09-28,clubs,UEFA EL,Sporting Braga,Chievo Verona,A,22f7a813ad20fc8a
+2006-09-28,clubs,UEFA EL,Skoda Xanthi,Dinamo Bucureşti,A,7e4be520610013a0
+2006-09-28,clubs,UEFA EL,Sk Austria Kaernten,As Livorno,H,928ef46e4bf87185
+2006-09-28,clubs,UEFA EL,Sion,Bayer Leverkusen,A,dbc100d0ca161cb1
+2006-09-28,clubs,UEFA EL,Sevilla,Atromitos,H,ef97e4a2ea8c284e
+2006-09-28,clubs,UEFA EL,SV Zulte Waregem,Lokomotiv Moskva,H,c41de94c18fc833a
+2006-09-28,clubs,UEFA EL,Ružomberok,Club Brugge,A,ecbaeced00c8e28d
+2006-09-28,clubs,UEFA EL,Rapid Bucureşti,Nacional,A,e711c72c81a1a714
+2006-09-28,clubs,UEFA EL,Rangers,Molde,H,33cfe3facc380ec0
+2006-09-28,clubs,UEFA EL,Randers,Fenerbahçe,H,983e889a393873c7
+2006-09-28,clubs,UEFA EL,Partizan,Groningen,A,f4f9bdfae92795bd
+2006-09-28,clubs,UEFA EL,PFC Litex Lovech,Maccabi Haifa,H,c7d0318edae1d0ae
+2006-09-28,clubs,UEFA EL,Osasuna,Trabzonspor,H,d510ea77dea6daf2
+2006-09-28,clubs,UEFA EL,Olympique Marseille,Mladá Boleslav,A,45f969945a0ae252
+2006-09-28,clubs,UEFA EL,Odense Bk,Hertha BSC Berlin,H,c39dcee128c93ca8
+2006-09-28,clubs,UEFA EL,Nacional,Rapid Bucureşti,H,9fb1d1b6f81e0c52
+2006-09-28,clubs,UEFA EL,Molde,Rangers,A,f741f37b8d106e08
+2006-09-28,clubs,UEFA EL,Metalurg Zaporizhya,Panathinaikos,H,0e7df88c916afb39
+2006-09-28,clubs,UEFA EL,Maccabi Haifa,PFC Litex Lovech,A,fc8b22f5254b2ab2
+2006-09-28,clubs,UEFA EL,Lokomotiv Sofia,Feyenoord,A,6d4765a2b5c07b2c
+2006-09-28,clubs,UEFA EL,Lokomotiv Moskva,SV Zulte Waregem,A,c7321805359be74e
+2006-09-28,clubs,UEFA EL,Lens,Ethnikos Achna,H,b6cd71cad93bcccc
+2006-09-28,clubs,UEFA EL,Ik Start,Ajax,A,a84d24821abe97f0
+2006-09-28,clubs,UEFA EL,Hearts,Sparta Praha,A,c86386cee80a8ac1
+2006-09-28,clubs,UEFA EL,Hapoel Tel Aviv,Chornomorets,H,9217d3c4aee93e1a
+2006-09-28,clubs,UEFA EL,Grasshoppers,Atvidabergs Ff,H,52de0be8c9d9ae6d
+2006-09-28,clubs,UEFA EL,Feyenoord,Lokomotiv Sofia,H,950a3dac343fe1d9
+2006-09-28,clubs,UEFA EL,FK Rabotnicki,Basel,H,de231b222ddc99ba
+2006-09-28,clubs,UEFA EL,FCI Levadia,Newcastle United,A,969d54befae4f281
+2006-09-28,clubs,UEFA EL,FC Petrzalka Akademia,Espanyol,A,8b771e406c2455db
+2006-09-28,clubs,UEFA EL,Ethnikos Achna,Lens,A,402076de75616156
+2006-09-28,clubs,UEFA EL,Espanyol,FC Petrzalka Akademia,H,a5f4b83ebe727ff6
+2006-09-28,clubs,UEFA EL,Dinamo Zagreb,Auxerre,A,4a4fac4b80fd2147
+2006-09-28,clubs,UEFA EL,Dinamo Bucureşti,Skoda Xanthi,H,3d047f8a1c462581
+2006-09-28,clubs,UEFA EL,Derry City,PSG,A,92f25bb6a95946a7
+2006-09-28,clubs,UEFA EL,Crvena zvezda,Slovan Liberec,H,60f41d4a1552df51
+2006-09-28,clubs,UEFA EL,Club Brugge,Ružomberok,H,5e38d613966d61f3
+2006-09-28,clubs,UEFA EL,Chornomorets,Hapoel Tel Aviv,A,adf3fc792a2263f8
+2006-09-28,clubs,UEFA EL,Chievo Verona,Sporting Braga,H,0dd0a7efca1c74ee
+2006-09-28,clubs,UEFA EL,CSKA Sofia,Beşiktaş,H,dac3a5dcc48cb13f
+2006-09-28,clubs,UEFA EL,Brøndby,Eintracht Frankfurt,H,0791c7761ef197dc
+2006-09-28,clubs,UEFA EL,Blackburn Rovers,Salzburg,H,177b934add30b0cc
+2006-09-28,clubs,UEFA EL,Basel,FK Rabotnicki,A,714997fe6a44e9ef
+2006-09-28,clubs,UEFA EL,Austria Wien,Legia Warszawa,H,ec0a842888b6374b
+2006-09-28,clubs,UEFA EL,Atvidabergs Ff,Grasshoppers,A,7e94c6413e060267
+2006-09-28,clubs,UEFA EL,Atromitos,Sevilla,A,4dc4a9a8d9f4513c
+2006-09-28,clubs,UEFA EL,As Nancy,FC Schalke 04,H,1637d0f871dc31d6
+2006-09-28,clubs,UEFA EL,As Livorno,Sk Austria Kaernten,A,7538009d93ee0bad
+2006-09-28,clubs,UEFA EL,Aep Iraklis FC,Wisla Krakow,H,ca9e8e1a3e8ca699
+2006-09-27,clubs,UEFA CL,Spartak Moskva,Sporting CP,H,302b836939dee09c
+2006-09-27,clubs,UEFA CL,PSV,Girondins Bordeaux,A,4b6c2d05910d1733
+2006-09-27,clubs,UEFA CL,Olympiakos Piraeus,Shakhtar Donetsk,A,91f4d40bc200edee
+2006-09-27,clubs,UEFA CL,Chelsea,Levski Sofia,A,06e220eeec75bc9f
+2006-09-26,clubs,UEFA CL,Porto,Arsenal FC,A,322ab9c19994c276
+2006-09-26,clubs,UEFA CL,Manchester United,Benfica,A,bbc299fe9fafd944
+2006-09-26,clubs,UEFA CL,København,Celtic,A,13555809ab935b53
+2006-09-26,clubs,UEFA CL,Hamburger SV,CSKA Moskva,A,0dad850772c36082
+2006-09-26,clubs,UEFA CL,Dynamo Kyiv,Real Madrid,A,6998da47fb409b76
+2006-09-26,clubs,UEFA CL,Celtic,København,H,5ff21c31a72bcce9
+2006-09-26,clubs,UEFA CL,CSKA Moskva,Hamburger SV,H,e67085300493e4e9
+2006-09-26,clubs,UEFA CL,Anderlecht,AEK Athens,A,8e6ad73138ba2487
+2006-09-26,clubs,UEFA CL,AEK Athens,Anderlecht,H,d3b80b14d90643e3
+2006-09-25,clubs,england,Portsmouth FC,Bolton Wanderers,H,0e414e2940b2e00f
+2006-09-25,clubs,england,Bolton Wanderers,Portsmouth FC,A,cb1c90722e604be3
+2006-09-24,clubs,turkey,Sivasspor,Bursaspor,A,e07ffe741a58fbf2
+2006-09-24,clubs,turkey,Sakaryaspor,Kayserispor,A,875d3876f40ebba3
+2006-09-24,clubs,turkey,Rizespor,Manisaspor,A,53b531a39a4c94bc
+2006-09-24,clubs,turkey,Osmanlispor FK,Antalyaspor,H,2b596f06b7272507
+2006-09-24,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+2006-09-24,clubs,turkey,Erciyesspor,Denizlispor,A,fc73821be616a68d
+2006-09-24,clubs,turkey,Denizlispor,Erciyesspor,H,c3fcaa907edfdea1
+2006-09-24,clubs,turkey,Bursaspor,Sivasspor,H,7b7562c06b8a1f4a
+2006-09-24,clubs,turkey,Antalyaspor,Osmanlispor FK,A,0f331d8ff8f7030c
+2006-09-24,clubs,spain,Sevilla,Atlético Madrid,A,ef97e4a2ea8c284e
+2006-09-24,clubs,spain,Recreativo Huelva,Real Sociedad,A,23335756b4034a7f
+2006-09-24,clubs,spain,Real Zaragoza,Villarreal,A,3aaf22a01a31d948
+2006-09-24,clubs,spain,Racing Santander,Gimnastic,A,9f3dd6df9820a704
+2006-09-24,clubs,spain,Osasuna,Celta de Vigo,A,d510ea77dea6daf2
+2006-09-24,clubs,spain,Mallorca,Espanyol,H,8c73dae68966f7e1
+2006-09-24,clubs,spain,Levante Ud,Deportivo La Coruna,H,3e9acec3e96c5fc5
+2006-09-24,clubs,spain,Gimnastic,Racing Santander,H,40e079dc57498b8e
+2006-09-24,clubs,spain,Getafe,Athletic Club,H,c360238071a645bb
+2006-09-24,clubs,spain,Espanyol,Mallorca,A,a5f4b83ebe727ff6
+2006-09-24,clubs,spain,Athletic Club,Getafe,A,3bb43948b1939e13
+2006-09-24,clubs,italy,Udinese,Acf Fiorentina,H,4e278bbd0184dafa
+2006-09-24,clubs,italy,US Palermo,Empoli,A,5cb8cfe5b39d2262
+2006-09-24,clubs,italy,Torino,Reggina Calcio,A,ed9b716a31c6b817
+2006-09-24,clubs,italy,Sampdoria,Ascoli Calcio,A,ec3f12672909af1d
+2006-09-24,clubs,italy,Reggina Calcio,Torino,H,48c3eac51ea31e73
+2006-09-24,clubs,italy,Lazio,Atalanta,H,a3a101a6432a7b04
+2006-09-24,clubs,italy,Chievo Verona,Inter,A,0dd0a7efca1c74ee
+2006-09-24,clubs,italy,Ascoli Calcio,Sampdoria,H,55fba681b4f8db29
+2006-09-24,clubs,italy,AC Siena,Cagliari,H,d56df66c0b1cc750
+2006-09-24,clubs,germany,Energie Cottbus,1 FC Nuernberg,H,48ed0687ee7d3601
+2006-09-24,clubs,germany,1 FC Nuernberg,Energie Cottbus,A,2d772881db7ee61e
+2006-09-24,clubs,france,Olympique Marseille,Nantes,A,45f969945a0ae252
+2006-09-24,clubs,france,Lens,Monaco,H,b6cd71cad93bcccc
+2006-09-23,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca
+2006-09-23,clubs,italy,As Livorno,Milan,H,7538009d93ee0bad
+2006-09-23,clubs,italy,Acr Messina,Calcio Catania,A,bba2d6621def6b04
+2006-09-23,clubs,germany,Wolfsburg,FC Schalke 04,A,193e6f3a65c9e26d
+2006-09-23,clubs,germany,Mainz 05,Hertha BSC Berlin,H,209e72d24c4391ad
+2006-09-23,clubs,germany,Hannover 96,Bayer Leverkusen,H,a36582b1f6b9e3fd
+2006-09-23,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2006-09-23,clubs,france,Toulouse,FC Lorient,H,b65339060b103baf
+2006-09-23,clubs,france,Rennes,Saint-Étienne,H,3f73762ddb9ab63e
+2006-09-23,clubs,france,FC Sochaux,Le Mans FC,A,96a24f08840ded0b
+2006-09-23,clubs,france,FC Lorient,Toulouse,A,66e77091ce76b967
+2006-09-23,clubs,france,Estac Troyes,Girondins Bordeaux,A,8cfca02a985fede3
+2006-09-23,clubs,france,CS Sedan,Auxerre,A,b8993cad60f5b619
+2006-09-23,clubs,france,As Nancy,PSG,A,1637d0f871dc31d6
+2006-09-23,clubs,england,Wigan Athletic,Watford FC,H,4c5ed5bc7a063eb1
+2006-09-23,clubs,england,West Ham United,Manchester City,A,c77255001a044529
+2006-09-23,clubs,england,Reading FC,Manchester United,H,74f8f8040e872c60
+2006-09-23,clubs,england,Manchester United,Reading FC,A,bbc299fe9fafd944
+2006-09-23,clubs,england,Chelsea,Fulham,A,06e220eeec75bc9f
+2006-09-23,clubs,england,Charlton Athletic,Aston Villa,A,f6e2879beeb66a51
+2006-09-23,clubs,england,Blackburn Rovers,Middlesbrough FC,A,177b934add30b0cc
+2006-09-22,clubs,turkey,Konyaspor,Fenerbahçe,H,60810f5b599aa592
+2006-09-22,clubs,germany,Borussia Dortmund,Borussia M'gladbach,A,d5da04739b66c434
+2006-09-20,clubs,italy,Udinese,Sampdoria,A,4e278bbd0184dafa
+2006-09-20,clubs,italy,US Palermo,Calcio Catania,H,5cb8cfe5b39d2262
+2006-09-20,clubs,italy,Torino,AC Siena,H,ed9b716a31c6b817
+2006-09-20,clubs,italy,Sampdoria,Udinese,H,ec3f12672909af1d
+2006-09-20,clubs,italy,Reggina Calcio,Acr Messina,A,48c3eac51ea31e73
+2006-09-20,clubs,italy,Lazio,Chievo Verona,A,a3a101a6432a7b04
+2006-09-20,clubs,italy,Chievo Verona,Lazio,H,0dd0a7efca1c74ee
+2006-09-20,clubs,italy,Ascoli Calcio,Milan,A,55fba681b4f8db29
+2006-09-20,clubs,italy,As Livorno,Cagliari,A,7538009d93ee0bad
+2006-09-20,clubs,italy,Acr Messina,Reggina Calcio,H,bba2d6621def6b04
+2006-09-20,clubs,italy,AC Siena,Torino,A,d56df66c0b1cc750
+2006-09-17,clubs,turkey,Sivasspor,Fenerbahçe,H,e07ffe741a58fbf2
+2006-09-17,clubs,turkey,Rizespor,Kayserispor,H,53b531a39a4c94bc
+2006-09-17,clubs,turkey,Konyaspor,Trabzonspor,A,60810f5b599aa592
+2006-09-17,clubs,turkey,Erciyesspor,Gaziantepspor,H,fc73821be616a68d
+2006-09-17,clubs,spain,Sevilla,Real Betis,H,ef97e4a2ea8c284e
+2006-09-17,clubs,spain,Recreativo Huelva,Levante Ud,H,23335756b4034a7f
+2006-09-17,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+2006-09-17,clubs,spain,Real Betis,Sevilla,A,e806e84eefcce3ca
+2006-09-17,clubs,spain,Racing Santander,FC Barcelona,H,9f3dd6df9820a704
+2006-09-17,clubs,spain,Osasuna,Gimnastic,H,d510ea77dea6daf2
+2006-09-17,clubs,spain,Mallorca,Real Zaragoza,A,8c73dae68966f7e1
+2006-09-17,clubs,spain,Levante Ud,Recreativo Huelva,A,3e9acec3e96c5fc5
+2006-09-17,clubs,spain,Gimnastic,Osasuna,A,40e079dc57498b8e
+2006-09-17,clubs,spain,Getafe,Valencia,A,c360238071a645bb
+2006-09-17,clubs,spain,Espanyol,Celta de Vigo,H,a5f4b83ebe727ff6
+2006-09-17,clubs,spain,Athletic Club,Atlético Madrid,H,3bb43948b1939e13
+2006-09-17,clubs,italy,Udinese,Torino,H,4e278bbd0184dafa
+2006-09-17,clubs,italy,US Palermo,Lazio,A,5cb8cfe5b39d2262
+2006-09-17,clubs,italy,Torino,Udinese,A,ed9b716a31c6b817
+2006-09-17,clubs,italy,Lazio,US Palermo,H,a3a101a6432a7b04
+2006-09-17,clubs,italy,Chievo Verona,Empoli,A,0dd0a7efca1c74ee
+2006-09-17,clubs,italy,Ascoli Calcio,Acr Messina,H,55fba681b4f8db29
+2006-09-17,clubs,italy,As Livorno,Acf Fiorentina,H,7538009d93ee0bad
+2006-09-17,clubs,italy,Acr Messina,Ascoli Calcio,A,bba2d6621def6b04
+2006-09-17,clubs,italy,AC Siena,Roma,H,d56df66c0b1cc750
+2006-09-17,clubs,france,Rennes,As Nancy,A,3f73762ddb9ab63e
+2006-09-17,clubs,france,Olympique Marseille,Girondins Bordeaux,H,45f969945a0ae252
+2006-09-17,clubs,france,Lens,FC Sochaux,A,b6cd71cad93bcccc
+2006-09-17,clubs,france,FC Sochaux,Lens,H,96a24f08840ded0b
+2006-09-17,clubs,france,As Nancy,Rennes,H,1637d0f871dc31d6
+2006-09-17,clubs,england,West Ham United,Newcastle United,H,c77255001a044529
+2006-09-17,clubs,england,Manchester United,Arsenal FC,H,bbc299fe9fafd944
+2006-09-17,clubs,england,Chelsea,Liverpool,H,06e220eeec75bc9f
+2006-09-17,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2006-09-16,clubs,turkey,Sakaryaspor,Osmanlispor FK,H,875d3876f40ebba3
+2006-09-16,clubs,turkey,Osmanlispor FK,Sakaryaspor,A,2b596f06b7272507
+2006-09-16,clubs,turkey,Mke Ankaraguecue,Denizlispor,H,507b1759dca82a20
+2006-09-16,clubs,turkey,Denizlispor,Mke Ankaraguecue,A,c3fcaa907edfdea1
+2006-09-16,clubs,turkey,Bursaspor,Antalyaspor,A,7b7562c06b8a1f4a
+2006-09-16,clubs,turkey,Antalyaspor,Bursaspor,H,0f331d8ff8f7030c
+2006-09-16,clubs,italy,Sampdoria,Inter,A,ec3f12672909af1d
+2006-09-16,clubs,italy,Reggina Calcio,Cagliari,H,48c3eac51ea31e73
+2006-09-16,clubs,germany,Mainz 05,Energie Cottbus,A,209e72d24c4391ad
+2006-09-16,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+2006-09-16,clubs,germany,Energie Cottbus,Mainz 05,H,48ed0687ee7d3601
+2006-09-16,clubs,germany,Borussia Dortmund,Hamburger SV,H,d5da04739b66c434
+2006-09-16,clubs,germany,1 FC Nuernberg,Bochum,H,2d772881db7ee61e
+2006-09-16,clubs,france,Toulouse,Lille,A,b65339060b103baf
+2006-09-16,clubs,france,FC Lorient,Olympique Lyon,H,66e77091ce76b967
+2006-09-16,clubs,france,Estac Troyes,Nice,H,8cfca02a985fede3
+2006-09-16,clubs,france,CS Sedan,Le Mans FC,H,b8993cad60f5b619
+2006-09-16,clubs,england,Wigan Athletic,Everton,A,4c5ed5bc7a063eb1
+2006-09-16,clubs,england,Reading FC,Sheffield United,A,74f8f8040e872c60
+2006-09-16,clubs,england,Portsmouth FC,Charlton Athletic,A,0e414e2940b2e00f
+2006-09-16,clubs,england,Charlton Athletic,Portsmouth FC,H,f6e2879beeb66a51
+2006-09-16,clubs,england,Bolton Wanderers,Middlesbrough FC,H,cb1c90722e604be3
+2006-09-15,clubs,germany,Wolfsburg,Hannover 96,H,193e6f3a65c9e26d
+2006-09-15,clubs,germany,Hannover 96,Wolfsburg,A,a36582b1f6b9e3fd
+2006-09-14,clubs,UEFA EL,Wisla Krakow,Aep Iraklis FC,H,442617a8e5b2e92f
+2006-09-14,clubs,UEFA EL,West Ham United,US Palermo,H,c77255001a044529
+2006-09-14,clubs,UEFA EL,Vitoria Setubal,Heerenveen,H,b5362d04e01eb03a
+2006-09-14,clubs,UEFA EL,US Palermo,West Ham United,A,5cb8cfe5b39d2262
+2006-09-14,clubs,UEFA EL,Standard Liège,Celta de Vigo,H,f779f2d1e24efa7f
+2006-09-14,clubs,UEFA EL,Sporting Braga,Chievo Verona,H,22f7a813ad20fc8a
+2006-09-14,clubs,UEFA EL,Skoda Xanthi,Dinamo Bucureşti,H,7e4be520610013a0
+2006-09-14,clubs,UEFA EL,Sk Austria Kaernten,As Livorno,A,928ef46e4bf87185
+2006-09-14,clubs,UEFA EL,Sion,Bayer Leverkusen,H,dbc100d0ca161cb1
+2006-09-14,clubs,UEFA EL,Sevilla,Atromitos,A,ef97e4a2ea8c284e
+2006-09-14,clubs,UEFA EL,SV Zulte Waregem,Lokomotiv Moskva,A,c41de94c18fc833a
+2006-09-14,clubs,UEFA EL,Ružomberok,Club Brugge,H,ecbaeced00c8e28d
+2006-09-14,clubs,UEFA EL,Rapid Bucureşti,Nacional,H,e711c72c81a1a714
+2006-09-14,clubs,UEFA EL,Rangers,Molde,A,33cfe3facc380ec0
+2006-09-14,clubs,UEFA EL,Randers,Fenerbahçe,A,983e889a393873c7
+2006-09-14,clubs,UEFA EL,Partizan,Groningen,H,f4f9bdfae92795bd
+2006-09-14,clubs,UEFA EL,PFC Litex Lovech,Maccabi Haifa,A,c7d0318edae1d0ae
+2006-09-14,clubs,UEFA EL,Osasuna,Trabzonspor,A,d510ea77dea6daf2
+2006-09-14,clubs,UEFA EL,Olympique Marseille,Mladá Boleslav,H,45f969945a0ae252
+2006-09-14,clubs,UEFA EL,Odense Bk,Hertha BSC Berlin,A,c39dcee128c93ca8
+2006-09-14,clubs,UEFA EL,Nacional,Rapid Bucureşti,A,9fb1d1b6f81e0c52
+2006-09-14,clubs,UEFA EL,Molde,Rangers,H,f741f37b8d106e08
+2006-09-14,clubs,UEFA EL,Metalurg Zaporizhya,Panathinaikos,A,0e7df88c916afb39
+2006-09-14,clubs,UEFA EL,Maccabi Haifa,PFC Litex Lovech,H,fc8b22f5254b2ab2
+2006-09-14,clubs,UEFA EL,Lokomotiv Sofia,Feyenoord,H,6d4765a2b5c07b2c
+2006-09-14,clubs,UEFA EL,Lokomotiv Moskva,SV Zulte Waregem,H,c7321805359be74e
+2006-09-14,clubs,UEFA EL,Lens,Ethnikos Achna,A,b6cd71cad93bcccc
+2006-09-14,clubs,UEFA EL,Ik Start,Ajax,H,a84d24821abe97f0
+2006-09-14,clubs,UEFA EL,Hearts,Sparta Praha,H,c86386cee80a8ac1
+2006-09-14,clubs,UEFA EL,Hapoel Tel Aviv,Chornomorets,A,9217d3c4aee93e1a
+2006-09-14,clubs,UEFA EL,Grasshoppers,Atvidabergs Ff,A,52de0be8c9d9ae6d
+2006-09-14,clubs,UEFA EL,Feyenoord,Lokomotiv Sofia,A,950a3dac343fe1d9
+2006-09-14,clubs,UEFA EL,FK Rabotnicki,Basel,A,de231b222ddc99ba
+2006-09-14,clubs,UEFA EL,FCI Levadia,Newcastle United,H,969d54befae4f281
+2006-09-14,clubs,UEFA EL,FC Petrzalka Akademia,Espanyol,H,8b771e406c2455db
+2006-09-14,clubs,UEFA EL,Ethnikos Achna,Lens,H,402076de75616156
+2006-09-14,clubs,UEFA EL,Espanyol,FC Petrzalka Akademia,A,a5f4b83ebe727ff6
+2006-09-14,clubs,UEFA EL,Dinamo Zagreb,Auxerre,H,4a4fac4b80fd2147
+2006-09-14,clubs,UEFA EL,Dinamo Bucureşti,Skoda Xanthi,A,3d047f8a1c462581
+2006-09-14,clubs,UEFA EL,Derry City,PSG,H,92f25bb6a95946a7
+2006-09-14,clubs,UEFA EL,Crvena zvezda,Slovan Liberec,A,60f41d4a1552df51
+2006-09-14,clubs,UEFA EL,Club Brugge,Ružomberok,A,5e38d613966d61f3
+2006-09-14,clubs,UEFA EL,Chornomorets,Hapoel Tel Aviv,H,adf3fc792a2263f8
+2006-09-14,clubs,UEFA EL,Chievo Verona,Sporting Braga,A,0dd0a7efca1c74ee
+2006-09-14,clubs,UEFA EL,CSKA Sofia,Beşiktaş,A,dac3a5dcc48cb13f
+2006-09-14,clubs,UEFA EL,Brøndby,Eintracht Frankfurt,A,0791c7761ef197dc
+2006-09-14,clubs,UEFA EL,Blackburn Rovers,Salzburg,A,177b934add30b0cc
+2006-09-14,clubs,UEFA EL,Basel,FK Rabotnicki,H,714997fe6a44e9ef
+2006-09-14,clubs,UEFA EL,Austria Wien,Legia Warszawa,A,ec0a842888b6374b
+2006-09-14,clubs,UEFA EL,Atvidabergs Ff,Grasshoppers,H,7e94c6413e060267
+2006-09-14,clubs,UEFA EL,Atromitos,Sevilla,H,4dc4a9a8d9f4513c
+2006-09-14,clubs,UEFA EL,As Nancy,FC Schalke 04,A,1637d0f871dc31d6
+2006-09-14,clubs,UEFA EL,As Livorno,Sk Austria Kaernten,H,7538009d93ee0bad
+2006-09-14,clubs,UEFA EL,Aep Iraklis FC,Wisla Krakow,A,ca9e8e1a3e8ca699
+2006-09-13,clubs,UEFA CL,Porto,CSKA Moskva,H,322ab9c19994c276
+2006-09-13,clubs,UEFA CL,Manchester United,Celtic,H,bbc299fe9fafd944
+2006-09-13,clubs,UEFA CL,København,Benfica,H,13555809ab935b53
+2006-09-13,clubs,UEFA CL,Hamburger SV,Arsenal FC,H,0dad850772c36082
+2006-09-13,clubs,UEFA CL,Dynamo Kyiv,FCSB,H,6998da47fb409b76
+2006-09-13,clubs,UEFA CL,Celtic,Manchester United,A,5ff21c31a72bcce9
+2006-09-13,clubs,UEFA CL,CSKA Moskva,Porto,A,e67085300493e4e9
+2006-09-13,clubs,UEFA CL,Anderlecht,Lille,H,8e6ad73138ba2487
+2006-09-13,clubs,UEFA CL,AEK Athens,Milan,A,d3b80b14d90643e3
+2006-09-12,clubs,UEFA CL,Spartak Moskva,Bayern München,A,302b836939dee09c
+2006-09-12,clubs,UEFA CL,PSV,Liverpool,H,4b6c2d05910d1733
+2006-09-12,clubs,UEFA CL,Olympiakos Piraeus,Valencia,H,91f4d40bc200edee
+2006-09-12,clubs,UEFA CL,Chelsea,Werder Bremen,H,06e220eeec75bc9f
+2006-09-11,clubs,england,Reading FC,Manchester City,H,74f8f8040e872c60
+2006-09-10,clubs,turkey,Sivasspor,Konyaspor,A,e07ffe741a58fbf2
+2006-09-10,clubs,turkey,Sakaryaspor,Bursaspor,A,875d3876f40ebba3
+2006-09-10,clubs,turkey,Rizespor,Osmanlispor FK,A,53b531a39a4c94bc
+2006-09-10,clubs,turkey,Osmanlispor FK,Rizespor,H,2b596f06b7272507
+2006-09-10,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+2006-09-10,clubs,turkey,Konyaspor,Sivasspor,H,60810f5b599aa592
+2006-09-10,clubs,turkey,Erciyesspor,Manisaspor,A,fc73821be616a68d
+2006-09-10,clubs,turkey,Bursaspor,Sakaryaspor,H,7b7562c06b8a1f4a
+2006-09-10,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+2006-09-10,clubs,spain,Recreativo Huelva,Villarreal,A,23335756b4034a7f
+2006-09-10,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+2006-09-10,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+2006-09-10,clubs,spain,Racing Santander,Getafe,A,9f3dd6df9820a704
+2006-09-10,clubs,spain,Mallorca,Deportivo La Coruna,H,8c73dae68966f7e1
+2006-09-10,clubs,spain,Levante Ud,Real Madrid,H,3e9acec3e96c5fc5
+2006-09-10,clubs,spain,Gimnastic,Celta de Vigo,H,40e079dc57498b8e
+2006-09-10,clubs,spain,Getafe,Racing Santander,H,c360238071a645bb
+2006-09-10,clubs,spain,Espanyol,Real Zaragoza,A,a5f4b83ebe727ff6
+2006-09-10,clubs,spain,Athletic Club,Real Betis,A,3bb43948b1939e13
+2006-09-10,clubs,italy,Udinese,Acr Messina,A,4e278bbd0184dafa
+2006-09-10,clubs,italy,US Palermo,Reggina Calcio,H,5cb8cfe5b39d2262
+2006-09-10,clubs,italy,Torino,Parma,H,ed9b716a31c6b817
+2006-09-10,clubs,italy,Sampdoria,Empoli,H,ec3f12672909af1d
+2006-09-10,clubs,italy,Reggina Calcio,US Palermo,A,48c3eac51ea31e73
+2006-09-10,clubs,italy,Lazio,Milan,A,a3a101a6432a7b04
+2006-09-10,clubs,italy,Chievo Verona,AC Siena,H,0dd0a7efca1c74ee
+2006-09-10,clubs,italy,Ascoli Calcio,Atalanta,A,55fba681b4f8db29
+2006-09-10,clubs,italy,Acr Messina,Udinese,H,bba2d6621def6b04
+2006-09-10,clubs,italy,AC Siena,Chievo Verona,A,d56df66c0b1cc750
+2006-09-10,clubs,france,Toulouse,As Nancy,H,b65339060b103baf
+2006-09-10,clubs,france,Olympique Marseille,PSG,A,45f969945a0ae252
+2006-09-10,clubs,france,As Nancy,Toulouse,A,1637d0f871dc31d6
+2006-09-10,clubs,england,West Ham United,Aston Villa,H,c77255001a044529
+2006-09-09,clubs,turkey,Denizlispor,Galatasaray,H,c3fcaa907edfdea1
+2006-09-09,clubs,turkey,Antalyaspor,Fenerbahçe,A,0f331d8ff8f7030c
+2006-09-09,clubs,spain,Osasuna,FC Barcelona,A,d510ea77dea6daf2
+2006-09-09,clubs,italy,As Livorno,Roma,A,7538009d93ee0bad
+2006-09-09,clubs,france,Rennes,FC Sochaux,H,3f73762ddb9ab63e
+2006-09-09,clubs,france,Lens,Valenciennes FC,H,b6cd71cad93bcccc
+2006-09-09,clubs,france,FC Sochaux,Rennes,A,96a24f08840ded0b
+2006-09-09,clubs,france,FC Lorient,Le Mans FC,A,66e77091ce76b967
+2006-09-09,clubs,france,Estac Troyes,Olympique Lyon,A,8cfca02a985fede3
+2006-09-09,clubs,france,CS Sedan,Saint-Étienne,H,b8993cad60f5b619
+2006-09-09,clubs,england,Wigan Athletic,Portsmouth FC,A,4c5ed5bc7a063eb1
+2006-09-09,clubs,england,Portsmouth FC,Wigan Athletic,H,0e414e2940b2e00f
+2006-09-09,clubs,england,Manchester United,Tottenham Hotspur,H,bbc299fe9fafd944
+2006-09-09,clubs,england,Chelsea,Charlton Athletic,H,06e220eeec75bc9f
+2006-09-09,clubs,england,Charlton Athletic,Chelsea,A,f6e2879beeb66a51
+2006-09-09,clubs,england,Bolton Wanderers,Watford FC,H,cb1c90722e604be3
+2006-09-09,clubs,england,Blackburn Rovers,Sheffield United,A,177b934add30b0cc
+2006-08-31,clubs,UEFA EL,FK Karvan Evlakh,Slavia Praha,H,f7daf6b7cca791e2
+2006-08-29,clubs,spain,Sevilla,Levante Ud,H,ef97e4a2ea8c284e
+2006-08-29,clubs,spain,Levante Ud,Sevilla,A,3e9acec3e96c5fc5
+2006-08-28,clubs,england,Portsmouth FC,Middlesbrough FC,A,0e414e2940b2e00f
+2006-08-27,clubs,turkey,Sivasspor,Antalyaspor,A,e07ffe741a58fbf2
+2006-08-27,clubs,turkey,Sakaryaspor,Fenerbahçe,H,875d3876f40ebba3
+2006-08-27,clubs,turkey,Rizespor,Bursaspor,H,53b531a39a4c94bc
+2006-08-27,clubs,turkey,Mke Ankaraguecue,Manisaspor,H,507b1759dca82a20
+2006-08-27,clubs,turkey,Erciyesspor,Kayserispor,H,fc73821be616a68d
+2006-08-27,clubs,turkey,Denizlispor,Trabzonspor,A,c3fcaa907edfdea1
+2006-08-27,clubs,turkey,Bursaspor,Rizespor,A,7b7562c06b8a1f4a
+2006-08-27,clubs,turkey,Antalyaspor,Sivasspor,H,0f331d8ff8f7030c
+2006-08-27,clubs,spain,Recreativo Huelva,Mallorca,H,23335756b4034a7f
+2006-08-27,clubs,spain,Real Zaragoza,Deportivo La Coruna,A,3aaf22a01a31d948
+2006-08-27,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+2006-08-27,clubs,spain,Osasuna,Getafe,H,d510ea77dea6daf2
+2006-08-27,clubs,spain,Mallorca,Recreativo Huelva,A,8c73dae68966f7e1
+2006-08-27,clubs,spain,Gimnastic,Espanyol,A,40e079dc57498b8e
+2006-08-27,clubs,spain,Getafe,Osasuna,A,c360238071a645bb
+2006-08-27,clubs,spain,Espanyol,Gimnastic,H,a5f4b83ebe727ff6
+2006-08-27,clubs,spain,Athletic Club,Real Sociedad,H,3bb43948b1939e13
+2006-08-27,clubs,germany,Mainz 05,Eintracht Frankfurt,H,209e72d24c4391ad
+2006-08-27,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+2006-08-27,clubs,france,Rennes,Valenciennes FC,A,3f73762ddb9ab63e
+2006-08-27,clubs,france,Olympique Marseille,Le Mans FC,H,45f969945a0ae252
+2006-08-27,clubs,france,Lens,Saint-Étienne,A,b6cd71cad93bcccc
+2006-08-27,clubs,france,CS Sedan,Monaco,A,b8993cad60f5b619
+2006-08-27,clubs,france,As Nancy,Auxerre,H,1637d0f871dc31d6
+2006-08-27,clubs,england,Chelsea,Blackburn Rovers,A,06e220eeec75bc9f
+2006-08-27,clubs,england,Blackburn Rovers,Chelsea,H,177b934add30b0cc
+2006-08-26,clubs,turkey,Osmanlispor FK,Genclerbirligi,A,2b596f06b7272507
+2006-08-26,clubs,spain,Real Betis,Valencia,A,e806e84eefcce3ca
+2006-08-26,clubs,germany,Wolfsburg,Bayer Leverkusen,A,193e6f3a65c9e26d
+2006-08-26,clubs,germany,Hannover 96,Alemannia Aachen,H,a36582b1f6b9e3fd
+2006-08-26,clubs,germany,Energie Cottbus,Bochum,A,48ed0687ee7d3601
+2006-08-26,clubs,germany,Borussia Dortmund,Stuttgart,A,d5da04739b66c434
+2006-08-26,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+2006-08-26,clubs,france,Toulouse,Estac Troyes,A,b65339060b103baf
+2006-08-26,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+2006-08-26,clubs,france,FC Lorient,Nantes,H,66e77091ce76b967
+2006-08-26,clubs,france,Estac Troyes,Toulouse,H,8cfca02a985fede3
+2006-08-26,clubs,england,Wigan Athletic,Reading FC,H,4c5ed5bc7a063eb1
+2006-08-26,clubs,england,West Ham United,Liverpool,A,c77255001a044529
+2006-08-26,clubs,england,Reading FC,Wigan Athletic,A,74f8f8040e872c60
+2006-08-26,clubs,england,Manchester United,Watford FC,A,bbc299fe9fafd944
+2006-08-26,clubs,england,Charlton Athletic,Bolton Wanderers,H,f6e2879beeb66a51
+2006-08-26,clubs,england,Bolton Wanderers,Charlton Athletic,A,cb1c90722e604be3
+2006-08-25,clubs,turkey,Konyaspor,Beşiktaş,A,60810f5b599aa592
+2006-08-24,clubs,UEFA EL,Zimbru,Metalurg Zaporizhya,A,362e777c72069396
+2006-08-24,clubs,UEFA EL,Young Boys,Olympique Marseille,A,f684f8becfff40e1
+2006-08-24,clubs,UEFA EL,Wisla Plock,Chornomorets,H,ec07453a46e3120a
+2006-08-24,clubs,UEFA EL,Wisla Krakow,SV Mattersburg,H,442617a8e5b2e92f
+2006-08-24,clubs,UEFA EL,Vaduz,Basel,H,a12a7d5000f74c8b
+2006-08-24,clubs,UEFA EL,Tirana,Kayserispor,A,6ea8413e427a4501
+2006-08-24,clubs,UEFA EL,Sūduva,Club Brugge,A,7ea99e6f916d9ad9
+2006-08-24,clubs,UEFA EL,Skonto FC,Molde,H,8ff260d22852860e
+2006-08-24,clubs,UEFA EL,Sion,SV Ried,H,dbc100d0ca161cb1
+2006-08-24,clubs,UEFA EL,SV Ried,Sion,A,84a982ce815bd7e2
+2006-08-24,clubs,UEFA EL,SV Mattersburg,Wisla Krakow,A,b7ed55cd539fbd6b
+2006-08-24,clubs,UEFA EL,Rapid Bucureşti,Sarajevo,H,e711c72c81a1a714
+2006-08-24,clubs,UEFA EL,Randers,Fbk Kaunas,A,983e889a393873c7
+2006-08-24,clubs,UEFA EL,Partizan,Maribor,A,f4f9bdfae92795bd
+2006-08-24,clubs,UEFA EL,PFC Litex Lovech,Omonia Nicosia,H,c7d0318edae1d0ae
+2006-08-24,clubs,UEFA EL,Olympique Marseille,Young Boys,H,45f969945a0ae252
+2006-08-24,clubs,UEFA EL,OFK Beograd,Auxerre,A,b902aaf8aad2b82b
+2006-08-24,clubs,UEFA EL,Molde,Skonto FC,A,f741f37b8d106e08
+2006-08-24,clubs,UEFA EL,Metalurg Zaporizhya,Zimbru,H,0e7df88c916afb39
+2006-08-24,clubs,UEFA EL,Maribor,Partizan,H,08803b56fb2ed427
+2006-08-24,clubs,UEFA EL,Lokomotiv Sofia,Bnei Yehuda Tel Aviv,H,6d4765a2b5c07b2c
+2006-08-24,clubs,UEFA EL,KSV Roeselare,Ethnikos Achna,A,b94b947fd782bfe6
+2006-08-24,clubs,UEFA EL,Hapoel Tel Aviv,Domžale,A,9217d3c4aee93e1a
+2006-08-24,clubs,UEFA EL,Gretna FC,Derry City,A,a521e9a29835e07d
+2006-08-24,clubs,UEFA EL,Grasshoppers,Fehérvár,H,52de0be8c9d9ae6d
+2006-08-24,clubs,UEFA EL,Flora,Brøndby,A,cab8d84f5f3df7e0
+2006-08-24,clubs,UEFA EL,Fehérvár,Grasshoppers,A,c298f290c2d34830
+2006-08-24,clubs,UEFA EL,Fbk Kaunas,Randers,H,663131d09b023a06
+2006-08-24,clubs,UEFA EL,FK Karvan Evlakh,Slavia Praha,A,f7daf6b7cca791e2
+2006-08-24,clubs,UEFA EL,FK Hajduk Kula,CSKA Sofia,H,3c71b717c8e47e96
+2006-08-24,clubs,UEFA EL,FCI Levadia,FC Twente,H,969d54befae4f281
+2006-08-24,clubs,UEFA EL,FC Petrzalka Akademia,Dinamo Minsk,A,8b771e406c2455db
+2006-08-24,clubs,UEFA EL,Ethnikos Achna,KSV Roeselare,H,402076de75616156
+2006-08-24,clubs,UEFA EL,Dinamo Bucureşti,Beitar Jerusalem,A,3d047f8a1c462581
+2006-08-24,clubs,UEFA EL,Derry City,Gretna FC,H,92f25bb6a95946a7
+2006-08-24,clubs,UEFA EL,Club Brugge,Sūduva,H,5e38d613966d61f3
+2006-08-24,clubs,UEFA EL,Chornomorets,Wisla Plock,A,adf3fc792a2263f8
+2006-08-24,clubs,UEFA EL,CSKA Sofia,FK Hajduk Kula,A,dac3a5dcc48cb13f
+2006-08-24,clubs,UEFA EL,Brøndby,Flora,H,0791c7761ef197dc
+2006-08-24,clubs,UEFA EL,Brann,Atvidabergs Ff,A,d6b2ee10f151060a
+2006-08-24,clubs,UEFA EL,Bnei Yehuda Tel Aviv,Lokomotiv Sofia,A,1481c43b1891a5b2
+2006-08-24,clubs,UEFA EL,Beitar Jerusalem,Dinamo Bucureşti,H,5efa58687385df62
+2006-08-24,clubs,UEFA EL,Basel,Vaduz,A,714997fe6a44e9ef
+2006-08-24,clubs,UEFA EL,Atvidabergs Ff,Brann,H,7e94c6413e060267
+2006-08-24,clubs,UEFA EL,Ameri Tbilisi,Hertha BSC Berlin,H,442b02a6ea821718
+2006-08-24,clubs,UEFA EL,APOEL,Trabzonspor,A,bd6e385088e4ef02
+2006-08-23,clubs,england,Reading FC,Aston Villa,A,74f8f8040e872c60
+2006-08-23,clubs,england,Portsmouth FC,Manchester City,A,0e414e2940b2e00f
+2006-08-23,clubs,england,Manchester United,Charlton Athletic,A,bbc299fe9fafd944
+2006-08-23,clubs,england,Chelsea,Middlesbrough FC,A,06e220eeec75bc9f
+2006-08-23,clubs,england,Charlton Athletic,Manchester United,H,f6e2879beeb66a51
+2006-08-23,clubs,england,Bolton Wanderers,Fulham,A,cb1c90722e604be3
+2006-08-23,clubs,england,Blackburn Rovers,Everton,H,177b934add30b0cc
+2006-08-23,clubs,UEFA CL,Standard Liège,FCSB,A,f779f2d1e24efa7f
+2006-08-22,clubs,england,West Ham United,Watford FC,A,c77255001a044529
+2006-08-22,clubs,UEFA CL,Crvena zvezda,Milan,H,60f41d4a1552df51
+2006-08-20,clubs,turkey,Sivasspor,Sakaryaspor,H,e07ffe741a58fbf2
+2006-08-20,clubs,turkey,Sakaryaspor,Sivasspor,A,875d3876f40ebba3
+2006-08-20,clubs,turkey,Mke Ankaraguecue,Kayserispor,A,507b1759dca82a20
+2006-08-20,clubs,turkey,Konyaspor,Antalyaspor,H,60810f5b599aa592
+2006-08-20,clubs,turkey,Denizlispor,Beşiktaş,H,c3fcaa907edfdea1
+2006-08-20,clubs,turkey,Bursaspor,Genclerbirligi,H,7b7562c06b8a1f4a
+2006-08-20,clubs,turkey,Antalyaspor,Konyaspor,A,0f331d8ff8f7030c
+2006-08-20,clubs,france,Toulouse,Nice,H,b65339060b103baf
+2006-08-20,clubs,england,Manchester United,Fulham,H,bbc299fe9fafd944
+2006-08-20,clubs,england,Chelsea,Manchester City,H,06e220eeec75bc9f
+2006-08-19,clubs,turkey,Rizespor,Fenerbahçe,A,53b531a39a4c94bc
+2006-08-19,clubs,turkey,Osmanlispor FK,Erciyesspor,H,2b596f06b7272507
+2006-08-19,clubs,turkey,Erciyesspor,Osmanlispor FK,A,fc73821be616a68d
+2006-08-19,clubs,germany,Wolfsburg,Eintracht Frankfurt,A,193e6f3a65c9e26d
+2006-08-19,clubs,germany,Mainz 05,Borussia Dortmund,A,209e72d24c4391ad
+2006-08-19,clubs,germany,Hannover 96,Hertha BSC Berlin,A,a36582b1f6b9e3fd
+2006-08-19,clubs,germany,Hamburger SV,Energie Cottbus,A,0dad850772c36082
+2006-08-19,clubs,germany,Energie Cottbus,Hamburger SV,H,48ed0687ee7d3601
+2006-08-19,clubs,germany,Borussia Dortmund,Mainz 05,H,d5da04739b66c434
+2006-08-19,clubs,france,Rennes,Monaco,H,3f73762ddb9ab63e
+2006-08-19,clubs,france,Olympique Marseille,Auxerre,A,45f969945a0ae252
+2006-08-19,clubs,france,Lens,FC Lorient,H,b6cd71cad93bcccc
+2006-08-19,clubs,france,FC Sochaux,CS Sedan,A,96a24f08840ded0b
+2006-08-19,clubs,france,FC Lorient,Lens,A,66e77091ce76b967
+2006-08-19,clubs,france,Estac Troyes,Nantes,A,8cfca02a985fede3
+2006-08-19,clubs,france,CS Sedan,FC Sochaux,H,b8993cad60f5b619
+2006-08-19,clubs,france,As Nancy,Saint-Étienne,A,1637d0f871dc31d6
+2006-08-19,clubs,england,Wigan Athletic,Newcastle United,A,4c5ed5bc7a063eb1
+2006-08-19,clubs,england,West Ham United,Charlton Athletic,H,c77255001a044529
+2006-08-19,clubs,england,Reading FC,Middlesbrough FC,H,74f8f8040e872c60
+2006-08-19,clubs,england,Portsmouth FC,Blackburn Rovers,H,0e414e2940b2e00f
+2006-08-19,clubs,england,Charlton Athletic,West Ham United,A,f6e2879beeb66a51
+2006-08-19,clubs,england,Bolton Wanderers,Tottenham Hotspur,H,cb1c90722e604be3
+2006-08-19,clubs,england,Blackburn Rovers,Portsmouth FC,A,177b934add30b0cc
+2006-08-18,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,H,2d772881db7ee61e
+2006-08-13,clubs,turkey,Sivasspor,Rizespor,A,e07ffe741a58fbf2
+2006-08-13,clubs,turkey,Sakaryaspor,Antalyaspor,H,875d3876f40ebba3
+2006-08-13,clubs,turkey,Rizespor,Sivasspor,H,53b531a39a4c94bc
+2006-08-13,clubs,turkey,Osmanlispor FK,Mke Ankaraguecue,A,2b596f06b7272507
+2006-08-13,clubs,turkey,Mke Ankaraguecue,Osmanlispor FK,H,507b1759dca82a20
+2006-08-13,clubs,turkey,Konyaspor,Denizlispor,A,60810f5b599aa592
+2006-08-13,clubs,turkey,Erciyesspor,Bursaspor,H,fc73821be616a68d
+2006-08-13,clubs,turkey,Denizlispor,Konyaspor,H,c3fcaa907edfdea1
+2006-08-13,clubs,turkey,Bursaspor,Erciyesspor,A,7b7562c06b8a1f4a
+2006-08-13,clubs,turkey,Antalyaspor,Sakaryaspor,A,0f331d8ff8f7030c
+2006-08-13,clubs,germany,Wolfsburg,Hertha BSC Berlin,H,193e6f3a65c9e26d
+2006-08-13,clubs,germany,Hannover 96,Werder Bremen,H,a36582b1f6b9e3fd
+2006-08-13,clubs,france,Rennes,Olympique Marseille,A,3f73762ddb9ab63e
+2006-08-13,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+2006-08-13,clubs,france,Lens,Lille,A,b6cd71cad93bcccc
+2006-08-12,clubs,germany,Mainz 05,Bochum,H,209e72d24c4391ad
+2006-08-12,clubs,germany,Hamburger SV,Arminia Bielefeld,H,0dad850772c36082
+2006-08-12,clubs,germany,Energie Cottbus,Borussia M'gladbach,A,48ed0687ee7d3601
+2006-08-12,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+2006-08-12,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+2006-08-12,clubs,france,FC Sochaux,Auxerre,H,96a24f08840ded0b
+2006-08-12,clubs,france,FC Lorient,Girondins Bordeaux,H,66e77091ce76b967
+2006-08-12,clubs,france,Estac Troyes,Le Mans FC,H,8cfca02a985fede3
+2006-08-12,clubs,france,CS Sedan,As Nancy,A,b8993cad60f5b619
+2006-08-12,clubs,france,As Nancy,CS Sedan,H,1637d0f871dc31d6
+2006-08-11,clubs,germany,Borussia Dortmund,Bayern München,A,d5da04739b66c434
+2006-08-10,clubs,UEFA EL,Zimbru,Metalurg Zaporizhya,H,362e777c72069396
+2006-08-10,clubs,UEFA EL,Young Boys,Olympique Marseille,H,f684f8becfff40e1
+2006-08-10,clubs,UEFA EL,Wisla Plock,Chornomorets,A,ec07453a46e3120a
+2006-08-10,clubs,UEFA EL,Wisla Krakow,SV Mattersburg,A,442617a8e5b2e92f
+2006-08-10,clubs,UEFA EL,Vaduz,Basel,A,a12a7d5000f74c8b
+2006-08-10,clubs,UEFA EL,Tirana,Kayserispor,H,6ea8413e427a4501
+2006-08-10,clubs,UEFA EL,Sūduva,Club Brugge,H,7ea99e6f916d9ad9
+2006-08-10,clubs,UEFA EL,Skonto FC,Molde,A,8ff260d22852860e
+2006-08-10,clubs,UEFA EL,Sion,SV Ried,A,dbc100d0ca161cb1
+2006-08-10,clubs,UEFA EL,SV Ried,Sion,H,84a982ce815bd7e2
+2006-08-10,clubs,UEFA EL,SV Mattersburg,Wisla Krakow,H,b7ed55cd539fbd6b
+2006-08-10,clubs,UEFA EL,Rapid Bucureşti,Sarajevo,A,e711c72c81a1a714
+2006-08-10,clubs,UEFA EL,Randers,Fbk Kaunas,H,983e889a393873c7
+2006-08-10,clubs,UEFA EL,Partizan,Maribor,H,f4f9bdfae92795bd
+2006-08-10,clubs,UEFA EL,Olympique Marseille,Young Boys,A,45f969945a0ae252
+2006-08-10,clubs,UEFA EL,Molde,Skonto FC,H,f741f37b8d106e08
+2006-08-10,clubs,UEFA EL,Metalurg Zaporizhya,Zimbru,A,0e7df88c916afb39
+2006-08-10,clubs,UEFA EL,Maribor,Partizan,A,08803b56fb2ed427
+2006-08-10,clubs,UEFA EL,Lokomotiv Sofia,Bnei Yehuda Tel Aviv,A,6d4765a2b5c07b2c
+2006-08-10,clubs,UEFA EL,KSV Roeselare,Ethnikos Achna,H,b94b947fd782bfe6
+2006-08-10,clubs,UEFA EL,Ik Start,Drogheda United,H,a84d24821abe97f0
+2006-08-10,clubs,UEFA EL,Hapoel Tel Aviv,Domžale,H,9217d3c4aee93e1a
+2006-08-10,clubs,UEFA EL,Gretna FC,Derry City,H,a521e9a29835e07d
+2006-08-10,clubs,UEFA EL,Grasshoppers,Fehérvár,A,52de0be8c9d9ae6d
+2006-08-10,clubs,UEFA EL,Flora,Brøndby,H,cab8d84f5f3df7e0
+2006-08-10,clubs,UEFA EL,Fehérvár,Grasshoppers,H,c298f290c2d34830
+2006-08-10,clubs,UEFA EL,Fbk Kaunas,Randers,A,663131d09b023a06
+2006-08-10,clubs,UEFA EL,FK Hajduk Kula,CSKA Sofia,A,3c71b717c8e47e96
+2006-08-10,clubs,UEFA EL,FCI Levadia,FC Twente,A,969d54befae4f281
+2006-08-10,clubs,UEFA EL,FC Petrzalka Akademia,Dinamo Minsk,H,8b771e406c2455db
+2006-08-10,clubs,UEFA EL,Ethnikos Achna,KSV Roeselare,A,402076de75616156
+2006-08-10,clubs,UEFA EL,Dinamo Bucureşti,Beitar Jerusalem,H,3d047f8a1c462581
+2006-08-10,clubs,UEFA EL,Derry City,Gretna FC,A,92f25bb6a95946a7
+2006-08-10,clubs,UEFA EL,Club Brugge,Sūduva,A,5e38d613966d61f3
+2006-08-10,clubs,UEFA EL,Chornomorets,Wisla Plock,H,adf3fc792a2263f8
+2006-08-10,clubs,UEFA EL,CSKA Sofia,FK Hajduk Kula,H,dac3a5dcc48cb13f
+2006-08-10,clubs,UEFA EL,Brøndby,Flora,A,0791c7761ef197dc
+2006-08-10,clubs,UEFA EL,Brann,Atvidabergs Ff,H,d6b2ee10f151060a
+2006-08-10,clubs,UEFA EL,Bnei Yehuda Tel Aviv,Lokomotiv Sofia,H,1481c43b1891a5b2
+2006-08-10,clubs,UEFA EL,Beitar Jerusalem,Dinamo Bucureşti,A,5efa58687385df62
+2006-08-10,clubs,UEFA EL,Basel,Vaduz,H,714997fe6a44e9ef
+2006-08-10,clubs,UEFA EL,Atvidabergs Ff,Brann,A,7e94c6413e060267
+2006-08-10,clubs,UEFA EL,Ameri Tbilisi,Hertha BSC Berlin,A,442b02a6ea821718
+2006-08-10,clubs,UEFA EL,APOEL,Trabzonspor,H,bd6e385088e4ef02
+2006-08-09,clubs,UEFA CL,Standard Liège,FCSB,H,f779f2d1e24efa7f
+2006-08-09,clubs,UEFA CL,Crvena zvezda,Milan,A,60f41d4a1552df51
+2006-08-08,clubs,UEFA EL,PFC Litex Lovech,Omonia Nicosia,A,c7d0318edae1d0ae
+2006-08-08,clubs,UEFA EL,OFK Beograd,Auxerre,H,b902aaf8aad2b82b
+2006-08-06,clubs,turkey,Sivasspor,Genclerbirligi,H,e07ffe741a58fbf2
+2006-08-06,clubs,turkey,Sakaryaspor,Konyaspor,A,875d3876f40ebba3
+2006-08-06,clubs,turkey,Rizespor,Antalyaspor,A,53b531a39a4c94bc
+2006-08-06,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+2006-08-06,clubs,turkey,Konyaspor,Sakaryaspor,H,60810f5b599aa592
+2006-08-06,clubs,turkey,Denizlispor,Gaziantepspor,A,c3fcaa907edfdea1
+2006-08-06,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+2006-08-06,clubs,turkey,Antalyaspor,Rizespor,H,0f331d8ff8f7030c
+2006-08-06,clubs,france,Olympique Marseille,CS Sedan,A,45f969945a0ae252
+2006-08-06,clubs,france,CS Sedan,Olympique Marseille,H,b8993cad60f5b619
+2006-08-05,clubs,turkey,Erciyesspor,Fenerbahçe,A,fc73821be616a68d
+2006-08-05,clubs,france,Toulouse,Girondins Bordeaux,A,b65339060b103baf
+2006-08-05,clubs,france,Rennes,Lille,H,3f73762ddb9ab63e
+2006-08-05,clubs,france,Lens,Estac Troyes,H,b6cd71cad93bcccc
+2006-08-05,clubs,france,FC Sochaux,Saint-Étienne,A,96a24f08840ded0b
+2006-08-05,clubs,france,FC Lorient,PSG,A,66e77091ce76b967
+2006-08-05,clubs,france,Estac Troyes,Lens,A,8cfca02a985fede3
+2006-08-05,clubs,france,As Nancy,Monaco,H,1637d0f871dc31d6
+2006-08-04,clubs,turkey,Osmanlispor FK,Galatasaray,H,2b596f06b7272507
+2006-08-02,clubs,UEFA CL,Ružomberok,Djurgården,H,ecbaeced00c8e28d
+2006-08-02,clubs,UEFA CL,Nd Gorica,FCSB,A,f90ce452ee2ba843
+2006-08-02,clubs,UEFA CL,Djurgården,Ružomberok,A,42f3994b19fdb64b
+2006-08-02,clubs,UEFA CL,Crvena zvezda,Cork City,H,60f41d4a1552df51
+2006-07-27,clubs,UEFA EL,Újpest,Vaduz,A,55570db96e713c6e
+2006-07-27,clubs,UEFA EL,ÍA,Randers,H,96fc05123dea8811
+2006-07-27,clubs,UEFA EL,Zimbru,Qarabağ,A,362e777c72069396
+2006-07-27,clubs,UEFA EL,Zagłębie Lubin,Dinamo Minsk,A,66af959a924485e0
+2006-07-27,clubs,UEFA EL,Young Boys,Mika FC,H,f684f8becfff40e1
+2006-07-27,clubs,UEFA EL,Wit Georgia,FC Petrzalka Akademia,H,28c178f6239f92e8
+2006-07-27,clubs,UEFA EL,Vardar Skopje,KSV Roeselare,A,8a3a7ae1a704023b
+2006-07-27,clubs,UEFA EL,Varaždin,Tirana,A,a8fd1b6bd31de04f
+2006-07-27,clubs,UEFA EL,Vaduz,Újpest,H,a12a7d5000f74c8b
+2006-07-27,clubs,UEFA EL,Urartu,Ameri Tbilisi,H,1d4ec9a33bc3da1c
+2006-07-27,clubs,UEFA EL,Tirana,Varaždin,H,6ea8413e427a4501
+2006-07-27,clubs,UEFA EL,Sūduva,Rhyl FC,H,7ea99e6f916d9ad9
+2006-07-27,clubs,UEFA EL,Spartak Trnava,FK Karvan Evlakh,H,8441a7a8b92b68d6
+2006-07-27,clubs,UEFA EL,Sliema Wanderers,Rapid Bucureşti,H,5688d3a781ae9a47
+2006-07-27,clubs,UEFA EL,Skonto FC,Jeunesse Esch,H,8ff260d22852860e
+2006-07-27,clubs,UEFA EL,Skala If,Ik Start,A,e506aa9b7639d0f3
+2006-07-27,clubs,UEFA EL,Rijeka,Omonia Nicosia,A,738f56ffbe1c027f
+2006-07-27,clubs,UEFA EL,Rhyl FC,Sūduva,A,174c25cd2a106d09
+2006-07-27,clubs,UEFA EL,Rapid Bucureşti,Sliema Wanderers,A,e711c72c81a1a714
+2006-07-27,clubs,UEFA EL,Ranger's,Sarajevo,H,8a80b6a4a618dd5d
+2006-07-27,clubs,UEFA EL,Randers,ÍA,A,983e889a393873c7
+2006-07-27,clubs,UEFA EL,Qarabağ,Zimbru,H,5430d4ac44ff3889
+2006-07-27,clubs,UEFA EL,Portadown,Fbk Kaunas,A,ca526a3f25483643
+2006-07-27,clubs,UEFA EL,PFC Litex Lovech,Koper,H,c7d0318edae1d0ae
+2006-07-27,clubs,UEFA EL,Nistru Otaci,BATE,H,7641d1ca2f68e6fe
+2006-07-27,clubs,UEFA EL,Murata,APOEL,H,803e06a3fa3b9b25
+2006-07-27,clubs,UEFA EL,Mika FC,Young Boys,A,20e81bd5ed0f643a
+2006-07-27,clubs,UEFA EL,Lyn Oslo,Flora,A,0747f823799cc7f1
+2006-07-27,clubs,UEFA EL,Lokomotiv Sofia,FK Makedonija SKopje,A,6d4765a2b5c07b2c
+2006-07-27,clubs,UEFA EL,Koper,PFC Litex Lovech,A,27f88e3709e4d838
+2006-07-27,clubs,UEFA EL,KSV Roeselare,Vardar Skopje,H,b94b947fd782bfe6
+2006-07-27,clubs,UEFA EL,Jeunesse Esch,Skonto FC,A,c2cd6932d68318ea
+2006-07-27,clubs,UEFA EL,Ik Start,Skala If,H,a84d24821abe97f0
+2006-07-27,clubs,UEFA EL,IFK Göteborg,Derry City,A,dba59b9581effe9e
+2006-07-27,clubs,UEFA EL,Hibernians,Dinamo Bucureşti,A,549376401b5ff70a
+2006-07-27,clubs,UEFA EL,HNK Orasje,Domžale,A,858fc7a0fdbae601
+2006-07-27,clubs,UEFA EL,HJK,Drogheda United,A,64c5c8f59a86938d
+2006-07-27,clubs,UEFA EL,Glentoran,Brann,A,ad051445c146d300
+2006-07-27,clubs,UEFA EL,Gi Goeta,FK Ventspils,H,b0c9f050b3a62666
+2006-07-27,clubs,UEFA EL,Flora,Lyn Oslo,H,cab8d84f5f3df7e0
+2006-07-27,clubs,UEFA EL,Fehérvár,FK Kairat,A,c298f290c2d34830
+2006-07-27,clubs,UEFA EL,Fbk Kaunas,Portadown,H,663131d09b023a06
+2006-07-27,clubs,UEFA EL,FK Makedonija SKopje,Lokomotiv Sofia,H,7ff823f5ad235dbb
+2006-07-27,clubs,UEFA EL,FK Karvan Evlakh,Spartak Trnava,A,f7daf6b7cca791e2
+2006-07-27,clubs,UEFA EL,FK Kairat,Fehérvár,H,22df462a20794148
+2006-07-27,clubs,UEFA EL,FCI Levadia,Haka,A,969d54befae4f281
+2006-07-27,clubs,UEFA EL,FC Petrzalka Akademia,Wit Georgia,A,8b771e406c2455db
+2006-07-27,clubs,UEFA EL,Etzella Ettelbruck,Atvidabergs Ff,H,fe4a05bed647c9e0
+2006-07-27,clubs,UEFA EL,Dinamo City,CSKA Sofia,A,561430cdaa68b0be
+2006-07-27,clubs,UEFA EL,Dinamo Bucureşti,Hibernians,H,3d047f8a1c462581
+2006-07-27,clubs,UEFA EL,Derry City,IFK Göteborg,H,92f25bb6a95946a7
+2006-07-27,clubs,UEFA EL,CSKA Sofia,Dinamo City,H,dac3a5dcc48cb13f
+2006-07-27,clubs,UEFA EL,Brøndby,Valur Reykjavik,A,0791c7761ef197dc
+2006-07-27,clubs,UEFA EL,Brann,Glentoran,H,d6b2ee10f151060a
+2006-07-27,clubs,UEFA EL,Basel,Tobyl Kostanay,A,714997fe6a44e9ef
+2006-07-27,clubs,UEFA EL,Atvidabergs Ff,Etzella Ettelbruck,A,7e94c6413e060267
+2006-07-27,clubs,UEFA EL,Ameri Tbilisi,Urartu,A,442b02a6ea821718
+2006-07-27,clubs,UEFA EL,APOEL,Murata,A,bd6e385088e4ef02
+2006-07-26,clubs,UEFA CL,Nd Gorica,FCSB,H,f90ce452ee2ba843
+2006-07-26,clubs,UEFA CL,Crvena zvezda,Cork City,A,60f41d4a1552df51
+2006-07-19,clubs,UEFA CL,Široki Brijeg,Shakhter Soligorsk,H,41d8f9bcb49dae44
+2006-07-19,clubs,UEFA CL,The New Saints,Mypa Kouvola,H,f4a5bd98c8690d69
+2006-07-19,clubs,UEFA CL,Shakhter Soligorsk,Široki Brijeg,A,bc025faf8663fc61
+2006-07-19,clubs,UEFA CL,Nd Gorica,Linfield,H,f90ce452ee2ba843
+2006-07-19,clubs,UEFA CL,Mypa Kouvola,The New Saints,A,08544b6c57365c33
+2006-07-19,clubs,UEFA CL,Linfield,Nd Gorica,A,032403a8bd2d987d
+2006-07-19,clubs,UEFA CL,FK Liepajas Metalurgs,Aktobe,A,24372eebbca7e57d
+2006-07-19,clubs,UEFA CL,FH,FC Tvmk,H,9119affc645da5f4
+2006-07-19,clubs,UEFA CL,FC Tvmk,FH,A,dc10694e4a0d996c
+2006-07-19,clubs,UEFA CL,Cork City,Apollon,A,a83a21bbdcc276d5
+2006-07-19,clubs,UEFA CL,Birkirkara FC,B36,A,13476a5edae6d820
+2006-07-19,clubs,UEFA CL,B36,Birkirkara FC,H,bd8fb3265acb9629
+2006-07-19,clubs,UEFA CL,Apollon,Cork City,H,6e38d2d68a1f27a2
+2006-07-19,clubs,UEFA CL,Aktobe,FK Liepajas Metalurgs,H,db534786c20126a9
+2006-07-18,clubs,UEFA CL,Sioni Bolnisi,FK Baku,A,70ad6e783baa0468
+2006-07-18,clubs,UEFA CL,Sheriff,Pyunik,H,4008a3f8e6287676
+2006-07-18,clubs,UEFA CL,Pyunik,Sheriff,A,cb1fa8599186a55c
+2006-07-18,clubs,UEFA CL,KS Elbasani,FK Ekranas,A,98e7c90415b8852d
+2006-07-18,clubs,UEFA CL,FK Rabotnicki,F91 Dudelange,H,de231b222ddc99ba
+2006-07-18,clubs,UEFA CL,FK Ekranas,KS Elbasani,H,21f0e2e112ef2baf
+2006-07-18,clubs,UEFA CL,FK Baku,Sioni Bolnisi,H,0646cf572e7b7ecf
+2006-07-18,clubs,UEFA CL,F91 Dudelange,FK Rabotnicki,A,c96405d380bd8499
+2006-07-13,clubs,UEFA EL,Újpest,Vaduz,H,55570db96e713c6e
+2006-07-13,clubs,UEFA EL,ÍA,Randers,A,96fc05123dea8811
+2006-07-13,clubs,UEFA EL,Zimbru,Qarabağ,H,362e777c72069396
+2006-07-13,clubs,UEFA EL,Zagłębie Lubin,Dinamo Minsk,H,66af959a924485e0
+2006-07-13,clubs,UEFA EL,Young Boys,Mika FC,A,f684f8becfff40e1
+2006-07-13,clubs,UEFA EL,Wit Georgia,FC Petrzalka Akademia,A,28c178f6239f92e8
+2006-07-13,clubs,UEFA EL,Vardar Skopje,KSV Roeselare,H,8a3a7ae1a704023b
+2006-07-13,clubs,UEFA EL,Varaždin,Tirana,H,a8fd1b6bd31de04f
+2006-07-13,clubs,UEFA EL,Vaduz,Újpest,A,a12a7d5000f74c8b
+2006-07-13,clubs,UEFA EL,Urartu,Ameri Tbilisi,A,1d4ec9a33bc3da1c
+2006-07-13,clubs,UEFA EL,Tirana,Varaždin,A,6ea8413e427a4501
+2006-07-13,clubs,UEFA EL,Sūduva,Rhyl FC,A,7ea99e6f916d9ad9
+2006-07-13,clubs,UEFA EL,Spartak Trnava,FK Karvan Evlakh,A,8441a7a8b92b68d6
+2006-07-13,clubs,UEFA EL,Sliema Wanderers,Rapid Bucureşti,A,5688d3a781ae9a47
+2006-07-13,clubs,UEFA EL,Skonto FC,Jeunesse Esch,A,8ff260d22852860e
+2006-07-13,clubs,UEFA EL,Skala If,Ik Start,H,e506aa9b7639d0f3
+2006-07-13,clubs,UEFA EL,Rijeka,Omonia Nicosia,H,738f56ffbe1c027f
+2006-07-13,clubs,UEFA EL,Rhyl FC,Sūduva,H,174c25cd2a106d09
+2006-07-13,clubs,UEFA EL,Rapid Bucureşti,Sliema Wanderers,H,e711c72c81a1a714
+2006-07-13,clubs,UEFA EL,Ranger's,Sarajevo,A,8a80b6a4a618dd5d
+2006-07-13,clubs,UEFA EL,Randers,ÍA,H,983e889a393873c7
+2006-07-13,clubs,UEFA EL,Qarabağ,Zimbru,A,5430d4ac44ff3889
+2006-07-13,clubs,UEFA EL,Portadown,Fbk Kaunas,H,ca526a3f25483643
+2006-07-13,clubs,UEFA EL,PFC Litex Lovech,Koper,A,c7d0318edae1d0ae
+2006-07-13,clubs,UEFA EL,Nistru Otaci,BATE,A,7641d1ca2f68e6fe
+2006-07-13,clubs,UEFA EL,Murata,APOEL,A,803e06a3fa3b9b25
+2006-07-13,clubs,UEFA EL,Mika FC,Young Boys,H,20e81bd5ed0f643a
+2006-07-13,clubs,UEFA EL,Lyn Oslo,Flora,H,0747f823799cc7f1
+2006-07-13,clubs,UEFA EL,Lokomotiv Sofia,FK Makedonija SKopje,H,6d4765a2b5c07b2c
+2006-07-13,clubs,UEFA EL,Koper,PFC Litex Lovech,H,27f88e3709e4d838
+2006-07-13,clubs,UEFA EL,KSV Roeselare,Vardar Skopje,A,b94b947fd782bfe6
+2006-07-13,clubs,UEFA EL,Jeunesse Esch,Skonto FC,H,c2cd6932d68318ea
+2006-07-13,clubs,UEFA EL,Ik Start,Skala If,A,a84d24821abe97f0
+2006-07-13,clubs,UEFA EL,IFK Göteborg,Derry City,H,dba59b9581effe9e
+2006-07-13,clubs,UEFA EL,Hibernians,Dinamo Bucureşti,H,549376401b5ff70a
+2006-07-13,clubs,UEFA EL,HNK Orasje,Domžale,H,858fc7a0fdbae601
+2006-07-13,clubs,UEFA EL,HJK,Drogheda United,H,64c5c8f59a86938d
+2006-07-13,clubs,UEFA EL,Glentoran,Brann,H,ad051445c146d300
+2006-07-13,clubs,UEFA EL,Gi Goeta,FK Ventspils,A,b0c9f050b3a62666
+2006-07-13,clubs,UEFA EL,Flora,Lyn Oslo,A,cab8d84f5f3df7e0
+2006-07-13,clubs,UEFA EL,Fehérvár,FK Kairat,H,c298f290c2d34830
+2006-07-13,clubs,UEFA EL,Fbk Kaunas,Portadown,A,663131d09b023a06
+2006-07-13,clubs,UEFA EL,FK Makedonija SKopje,Lokomotiv Sofia,A,7ff823f5ad235dbb
+2006-07-13,clubs,UEFA EL,FK Karvan Evlakh,Spartak Trnava,H,f7daf6b7cca791e2
+2006-07-13,clubs,UEFA EL,FK Kairat,Fehérvár,A,22df462a20794148
+2006-07-13,clubs,UEFA EL,FCI Levadia,Haka,H,969d54befae4f281
+2006-07-13,clubs,UEFA EL,FC Petrzalka Akademia,Wit Georgia,H,8b771e406c2455db
+2006-07-13,clubs,UEFA EL,Etzella Ettelbruck,Atvidabergs Ff,A,fe4a05bed647c9e0
+2006-07-13,clubs,UEFA EL,Dinamo City,CSKA Sofia,H,561430cdaa68b0be
+2006-07-13,clubs,UEFA EL,Dinamo Bucureşti,Hibernians,A,3d047f8a1c462581
+2006-07-13,clubs,UEFA EL,Derry City,IFK Göteborg,A,92f25bb6a95946a7
+2006-07-13,clubs,UEFA EL,CSKA Sofia,Dinamo City,A,dac3a5dcc48cb13f
+2006-07-13,clubs,UEFA EL,Brøndby,Valur Reykjavik,H,0791c7761ef197dc
+2006-07-13,clubs,UEFA EL,Brann,Glentoran,A,d6b2ee10f151060a
+2006-07-13,clubs,UEFA EL,Basel,Tobyl Kostanay,H,714997fe6a44e9ef
+2006-07-13,clubs,UEFA EL,Atvidabergs Ff,Etzella Ettelbruck,H,7e94c6413e060267
+2006-07-13,clubs,UEFA EL,Ameri Tbilisi,Urartu,H,442b02a6ea821718
+2006-07-13,clubs,UEFA EL,APOEL,Murata,H,bd6e385088e4ef02
+2006-07-12,clubs,UEFA CL,Široki Brijeg,Shakhter Soligorsk,A,41d8f9bcb49dae44
+2006-07-12,clubs,UEFA CL,Shakhter Soligorsk,Široki Brijeg,H,bc025faf8663fc61
+2006-07-12,clubs,UEFA CL,FK Liepajas Metalurgs,Aktobe,H,24372eebbca7e57d
+2006-07-12,clubs,UEFA CL,Cork City,Apollon,H,a83a21bbdcc276d5
+2006-07-12,clubs,UEFA CL,Apollon,Cork City,A,6e38d2d68a1f27a2
+2006-07-12,clubs,UEFA CL,Aktobe,FK Liepajas Metalurgs,A,db534786c20126a9
+2006-07-11,clubs,UEFA CL,Sioni Bolnisi,FK Baku,H,70ad6e783baa0468
+2006-07-11,clubs,UEFA CL,Sheriff,Pyunik,A,4008a3f8e6287676
+2006-07-11,clubs,UEFA CL,Pyunik,Sheriff,H,cb1fa8599186a55c
+2006-07-11,clubs,UEFA CL,Nd Gorica,Linfield,A,f90ce452ee2ba843
+2006-07-11,clubs,UEFA CL,Linfield,Nd Gorica,H,032403a8bd2d987d
+2006-07-11,clubs,UEFA CL,KS Elbasani,FK Ekranas,H,98e7c90415b8852d
+2006-07-11,clubs,UEFA CL,FK Rabotnicki,F91 Dudelange,A,de231b222ddc99ba
+2006-07-11,clubs,UEFA CL,FK Ekranas,KS Elbasani,A,21f0e2e112ef2baf
+2006-07-11,clubs,UEFA CL,FK Baku,Sioni Bolnisi,A,0646cf572e7b7ecf
+2006-07-11,clubs,UEFA CL,FH,FC Tvmk,A,9119affc645da5f4
+2006-07-11,clubs,UEFA CL,FC Tvmk,FH,H,dc10694e4a0d996c
+2006-07-11,clubs,UEFA CL,F91 Dudelange,FK Rabotnicki,H,c96405d380bd8499
+2006-07-11,clubs,UEFA CL,Birkirkara FC,B36,H,13476a5edae6d820
+2006-07-11,clubs,UEFA CL,B36,Birkirkara FC,A,bd8fb3265acb9629
+2006-05-20,clubs,spain,Athletic Club,FC Barcelona,H,3bb43948b1939e13
+2006-05-16,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+2006-05-14,clubs,turkey,Samsunspor,Diyarbakirspor,H,ae9156800b369f56
+2006-05-14,clubs,turkey,Rizespor,Genclerbirligi,A,53b531a39a4c94bc
+2006-05-14,clubs,turkey,Osmanlispor FK,Erciyesspor,A,2b596f06b7272507
+2006-05-14,clubs,turkey,Malatyaspor,Gaziantepspor,A,14ce8fc919d0ec21
+2006-05-14,clubs,turkey,Gaziantepspor,Malatyaspor,H,8c2efdad726cc7f7
+2006-05-14,clubs,turkey,Erciyesspor,Osmanlispor FK,H,fc73821be616a68d
+2006-05-14,clubs,turkey,Diyarbakirspor,Samsunspor,A,3829e93988345711
+2006-05-14,clubs,turkey,Denizlispor,Fenerbahçe,H,c3fcaa907edfdea1
+2006-05-14,clubs,italy,Udinese,FC Treviso,A,4e278bbd0184dafa
+2006-05-14,clubs,italy,US Palermo,Acr Messina,H,5cb8cfe5b39d2262
+2006-05-14,clubs,italy,Sampdoria,Lecce,H,ec3f12672909af1d
+2006-05-14,clubs,italy,Reggina Calcio,Juventus FC,H,48c3eac51ea31e73
+2006-05-14,clubs,italy,Parma,Lazio,A,2b8e14b5da096260
+2006-05-14,clubs,italy,Lecce,Sampdoria,A,a89b8409c1616393
+2006-05-14,clubs,italy,Lazio,Parma,H,a3a101a6432a7b04
+2006-05-14,clubs,italy,FC Treviso,Udinese,H,68df5c31b8423813
+2006-05-14,clubs,italy,Chievo Verona,Acf Fiorentina,H,0dd0a7efca1c74ee
+2006-05-14,clubs,italy,Ascoli Calcio,Empoli,A,55fba681b4f8db29
+2006-05-14,clubs,italy,As Livorno,AC Siena,A,7538009d93ee0bad
+2006-05-14,clubs,italy,AC Siena,As Livorno,H,d56df66c0b1cc750
+2006-05-13,clubs,turkey,Sivasspor,Mke Ankaraguecue,H,e07ffe741a58fbf2
+2006-05-13,clubs,turkey,Mke Ankaraguecue,Sivasspor,A,507b1759dca82a20
+2006-05-13,clubs,turkey,Konyaspor,Manisaspor,A,60810f5b599aa592
+2006-05-13,clubs,spain,Sevilla,FC Barcelona,H,ef97e4a2ea8c284e
+2006-05-13,clubs,spain,Real Zaragoza,Mallorca,A,3aaf22a01a31d948
+2006-05-13,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+2006-05-13,clubs,spain,Racing Santander,Villarreal,A,9f3dd6df9820a704
+2006-05-13,clubs,spain,Mallorca,Real Zaragoza,H,8c73dae68966f7e1
+2006-05-13,clubs,spain,Malaga CF,Cadiz CF,A,910a80f25c09dd58
+2006-05-13,clubs,spain,Getafe,Celta de Vigo,A,c360238071a645bb
+2006-05-13,clubs,spain,Deportivo Alavés,Deportivo La Coruna,H,f4d7f7b76713f15e
+2006-05-13,clubs,spain,Cadiz CF,Malaga CF,H,bd65d0e716a72833
+2006-05-13,clubs,spain,Atlético Madrid,Real Betis,H,1ef82b6cf3def52f
+2006-05-13,clubs,germany,Wolfsburg,1 FC Kaiserslautern,H,193e6f3a65c9e26d
+2006-05-13,clubs,germany,Mainz 05,MSV Duisburg,A,209e72d24c4391ad
+2006-05-13,clubs,germany,MSV Duisburg,Mainz 05,H,f27b2943fd2e8983
+2006-05-13,clubs,germany,Hannover 96,Bayer Leverkusen,H,a36582b1f6b9e3fd
+2006-05-13,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2006-05-13,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,A,ece04803587fb1db
+2006-05-13,clubs,germany,Borussia Dortmund,Bayern München,A,d5da04739b66c434
+2006-05-13,clubs,germany,1 FC Nuernberg,Hertha BSC Berlin,H,2d772881db7ee61e
+2006-05-13,clubs,germany,1 FC Koeln,Arminia Bielefeld,H,636145dd661f95ad
+2006-05-13,clubs,germany,1 FC Kaiserslautern,Wolfsburg,A,72eeed5d54256544
+2006-05-13,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+2006-05-13,clubs,france,Strasbourg,Auxerre,A,989ee598a807eef9
+2006-05-13,clubs,france,Saint-Étienne,AC Ajaccio,A,3f47b14ab780ae8f
+2006-05-13,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+2006-05-13,clubs,france,Monaco,As Nancy,H,24bcdf7b1e67a5a9
+2006-05-13,clubs,france,Lens,Nantes,H,b6cd71cad93bcccc
+2006-05-13,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+2006-05-13,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+2006-05-13,clubs,france,Estac Troyes,Nice,H,8cfca02a985fede3
+2006-05-13,clubs,france,As Nancy,Monaco,A,1637d0f871dc31d6
+2006-05-13,clubs,france,AC Ajaccio,Saint-Étienne,H,ec0766c771a3e41f
+2006-05-10,clubs,UEFA EL,Sevilla,Middlesbrough FC,A,ef97e4a2ea8c284e
+2006-05-07,clubs,turkey,Sivasspor,Konyaspor,A,e07ffe741a58fbf2
+2006-05-07,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,H,507b1759dca82a20
+2006-05-07,clubs,turkey,Konyaspor,Sivasspor,H,60810f5b599aa592
+2006-05-07,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,A,8c2efdad726cc7f7
+2006-05-07,clubs,turkey,Erciyesspor,Fenerbahçe,A,fc73821be616a68d
+2006-05-07,clubs,spain,Real Zaragoza,Deportivo Alavés,H,3aaf22a01a31d948
+2006-05-07,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+2006-05-07,clubs,spain,Racing Santander,Osasuna,H,9f3dd6df9820a704
+2006-05-07,clubs,spain,Mallorca,Real Betis,A,8c73dae68966f7e1
+2006-05-07,clubs,spain,Getafe,Cadiz CF,H,c360238071a645bb
+2006-05-07,clubs,spain,Deportivo Alavés,Real Zaragoza,A,f4d7f7b76713f15e
+2006-05-07,clubs,spain,Cadiz CF,Getafe,A,bd65d0e716a72833
+2006-05-07,clubs,spain,Athletic Club,Deportivo La Coruna,A,3bb43948b1939e13
+2006-05-07,clubs,italy,Udinese,Cagliari,H,4e278bbd0184dafa
+2006-05-07,clubs,italy,US Palermo,Juventus FC,A,5cb8cfe5b39d2262
+2006-05-07,clubs,italy,Sampdoria,As Livorno,A,ec3f12672909af1d
+2006-05-07,clubs,italy,Reggina Calcio,Acf Fiorentina,A,48c3eac51ea31e73
+2006-05-07,clubs,italy,Parma,Milan,H,2b8e14b5da096260
+2006-05-07,clubs,italy,Lecce,Chievo Verona,H,a89b8409c1616393
+2006-05-07,clubs,italy,Lazio,Ascoli Calcio,A,a3a101a6432a7b04
+2006-05-07,clubs,italy,FC Treviso,Roma,A,68df5c31b8423813
+2006-05-07,clubs,italy,Chievo Verona,Lecce,A,0dd0a7efca1c74ee
+2006-05-07,clubs,italy,Ascoli Calcio,Lazio,H,55fba681b4f8db29
+2006-05-07,clubs,italy,As Livorno,Sampdoria,H,7538009d93ee0bad
+2006-05-07,clubs,italy,AC Siena,Inter,A,d56df66c0b1cc750
+2006-05-07,clubs,england,Wigan Athletic,Arsenal FC,A,4c5ed5bc7a063eb1
+2006-05-07,clubs,england,West Ham United,Tottenham Hotspur,H,c77255001a044529
+2006-05-07,clubs,england,West Bromwich Albion,Everton,A,bb5f2dde4d524fbe
+2006-05-07,clubs,england,Sunderland AFC,Aston Villa,A,1c0494cfc987fbe2
+2006-05-07,clubs,england,Portsmouth FC,Liverpool,H,0e414e2940b2e00f
+2006-05-07,clubs,england,Manchester United,Charlton Athletic,H,bbc299fe9fafd944
+2006-05-07,clubs,england,Chelsea,Newcastle United,A,06e220eeec75bc9f
+2006-05-07,clubs,england,Charlton Athletic,Manchester United,A,f6e2879beeb66a51
+2006-05-07,clubs,england,Bolton Wanderers,Birmingham City,H,cb1c90722e604be3
+2006-05-07,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2006-05-07,clubs,england,Birmingham City,Bolton Wanderers,A,8844a67a774f7f08
+2006-05-06,clubs,turkey,Samsunspor,Malatyaspor,A,ae9156800b369f56
+2006-05-06,clubs,turkey,Rizespor,Denizlispor,H,53b531a39a4c94bc
+2006-05-06,clubs,turkey,Osmanlispor FK,Trabzonspor,H,2b596f06b7272507
+2006-05-06,clubs,turkey,Malatyaspor,Samsunspor,H,14ce8fc919d0ec21
+2006-05-06,clubs,turkey,Diyarbakirspor,Genclerbirligi,H,3829e93988345711
+2006-05-06,clubs,turkey,Denizlispor,Rizespor,A,c3fcaa907edfdea1
+2006-05-06,clubs,spain,Sevilla,Malaga CF,A,ef97e4a2ea8c284e
+2006-05-06,clubs,spain,Malaga CF,Sevilla,H,910a80f25c09dd58
+2006-05-06,clubs,spain,Atlético Madrid,Valencia,A,1ef82b6cf3def52f
+2006-05-06,clubs,germany,Wolfsburg,Stuttgart,A,193e6f3a65c9e26d
+2006-05-06,clubs,germany,Mainz 05,FC Schalke 04,H,209e72d24c4391ad
+2006-05-06,clubs,germany,MSV Duisburg,Arminia Bielefeld,A,f27b2943fd2e8983
+2006-05-06,clubs,germany,Hannover 96,Borussia M'gladbach,A,a36582b1f6b9e3fd
+2006-05-06,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+2006-05-06,clubs,germany,Borussia M'gladbach,Hannover 96,H,ece04803587fb1db
+2006-05-06,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,H,d5da04739b66c434
+2006-05-06,clubs,germany,1 FC Nuernberg,Bayer Leverkusen,A,2d772881db7ee61e
+2006-05-06,clubs,germany,1 FC Koeln,Werder Bremen,A,636145dd661f95ad
+2006-05-06,clubs,germany,1 FC Kaiserslautern,Bayern München,H,72eeed5d54256544
+2006-05-06,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+2006-05-06,clubs,france,Strasbourg,Olympique Marseille,A,989ee598a807eef9
+2006-05-06,clubs,france,Saint-Étienne,Rennes,H,3f47b14ab780ae8f
+2006-05-06,clubs,france,Olympique Marseille,Strasbourg,H,45f969945a0ae252
+2006-05-06,clubs,france,Monaco,Toulouse,A,24bcdf7b1e67a5a9
+2006-05-06,clubs,france,Lens,Le Mans FC,A,b6cd71cad93bcccc
+2006-05-06,clubs,france,FC Sochaux,Estac Troyes,H,96a24f08840ded0b
+2006-05-06,clubs,france,FC Metz,Nice,A,31dceea6663d8e3c
+2006-05-06,clubs,france,Estac Troyes,FC Sochaux,A,8cfca02a985fede3
+2006-05-06,clubs,france,As Nancy,Auxerre,H,1637d0f871dc31d6
+2006-05-06,clubs,france,AC Ajaccio,PSG,A,ec0766c771a3e41f
+2006-05-04,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+2006-05-04,clubs,england,Sunderland AFC,Fulham,H,1c0494cfc987fbe2
+2006-05-03,clubs,spain,Sevilla,Getafe,H,ef97e4a2ea8c284e
+2006-05-03,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+2006-05-03,clubs,spain,Real Betis,Deportivo Alavés,A,e806e84eefcce3ca
+2006-05-03,clubs,spain,Mallorca,Valencia,H,8c73dae68966f7e1
+2006-05-03,clubs,spain,Malaga CF,Villarreal,A,910a80f25c09dd58
+2006-05-03,clubs,spain,Getafe,Sevilla,A,c360238071a645bb
+2006-05-03,clubs,spain,Deportivo Alavés,Real Betis,H,f4d7f7b76713f15e
+2006-05-03,clubs,spain,Cadiz CF,Real Sociedad,H,bd65d0e716a72833
+2006-05-03,clubs,spain,Atlético Madrid,Osasuna,H,1ef82b6cf3def52f
+2006-05-03,clubs,spain,Athletic Club,Real Zaragoza,H,3bb43948b1939e13
+2006-05-03,clubs,germany,Wolfsburg,Mainz 05,H,193e6f3a65c9e26d
+2006-05-03,clubs,germany,Mainz 05,Wolfsburg,A,209e72d24c4391ad
+2006-05-03,clubs,germany,MSV Duisburg,Werder Bremen,H,f27b2943fd2e8983
+2006-05-03,clubs,germany,1 FC Kaiserslautern,Eintracht Frankfurt,A,72eeed5d54256544
+2006-05-03,clubs,france,Olympique Marseille,Auxerre,A,45f969945a0ae252
+2006-05-03,clubs,england,Bolton Wanderers,Middlesbrough FC,H,cb1c90722e604be3
+2006-05-02,clubs,germany,Hannover 96,Borussia Dortmund,H,a36582b1f6b9e3fd
+2006-05-02,clubs,germany,Hamburger SV,1 FC Koeln,A,0dad850772c36082
+2006-05-02,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,A,ece04803587fb1db
+2006-05-02,clubs,germany,Borussia Dortmund,Hannover 96,A,d5da04739b66c434
+2006-05-02,clubs,germany,1 FC Nuernberg,Borussia M'gladbach,H,2d772881db7ee61e
+2006-05-02,clubs,germany,1 FC Koeln,Hamburger SV,H,636145dd661f95ad
+2006-05-02,clubs,england,Chelsea,Blackburn Rovers,A,06e220eeec75bc9f
+2006-05-02,clubs,england,Blackburn Rovers,Chelsea,H,177b934add30b0cc
+2006-05-01,clubs,england,West Ham United,West Bromwich Albion,A,c77255001a044529
+2006-05-01,clubs,england,West Bromwich Albion,West Ham United,H,bb5f2dde4d524fbe
+2006-05-01,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+2006-05-01,clubs,england,Manchester United,Middlesbrough FC,H,bbc299fe9fafd944
+2006-04-30,clubs,turkey,Sivasspor,Kayserispor,H,e07ffe741a58fbf2
+2006-04-30,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+2006-04-30,clubs,spain,Real Zaragoza,Espanyol,H,3aaf22a01a31d948
+2006-04-30,clubs,spain,Racing Santander,Malaga CF,A,9f3dd6df9820a704
+2006-04-30,clubs,spain,Mallorca,Atlético Madrid,A,8c73dae68966f7e1
+2006-04-30,clubs,spain,Malaga CF,Racing Santander,H,910a80f25c09dd58
+2006-04-30,clubs,spain,Getafe,Villarreal,H,c360238071a645bb
+2006-04-30,clubs,spain,Deportivo Alavés,Valencia,A,f4d7f7b76713f15e
+2006-04-30,clubs,spain,Atlético Madrid,Mallorca,H,1ef82b6cf3def52f
+2006-04-30,clubs,italy,Udinese,Sampdoria,A,4e278bbd0184dafa
+2006-04-30,clubs,italy,US Palermo,Acf Fiorentina,H,5cb8cfe5b39d2262
+2006-04-30,clubs,italy,Sampdoria,Udinese,H,ec3f12672909af1d
+2006-04-30,clubs,italy,Reggina Calcio,Acr Messina,H,48c3eac51ea31e73
+2006-04-30,clubs,italy,Parma,Cagliari,A,2b8e14b5da096260
+2006-04-30,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+2006-04-30,clubs,italy,Lazio,Lecce,H,a3a101a6432a7b04
+2006-04-30,clubs,italy,FC Treviso,Ascoli Calcio,H,68df5c31b8423813
+2006-04-30,clubs,italy,Chievo Verona,Roma,H,0dd0a7efca1c74ee
+2006-04-30,clubs,italy,Ascoli Calcio,FC Treviso,A,55fba681b4f8db29
+2006-04-30,clubs,italy,As Livorno,Milan,A,7538009d93ee0bad
+2006-04-30,clubs,italy,AC Siena,Juventus FC,H,d56df66c0b1cc750
+2006-04-30,clubs,france,Toulouse,Estac Troyes,A,b65339060b103baf
+2006-04-30,clubs,france,Strasbourg,As Nancy,H,989ee598a807eef9
+2006-04-30,clubs,france,Saint-Étienne,Olympique Lyon,A,3f47b14ab780ae8f
+2006-04-30,clubs,france,Monaco,Nantes,H,24bcdf7b1e67a5a9
+2006-04-30,clubs,france,FC Sochaux,FC Metz,A,96a24f08840ded0b
+2006-04-30,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+2006-04-30,clubs,france,Estac Troyes,Toulouse,H,8cfca02a985fede3
+2006-04-30,clubs,france,As Nancy,Strasbourg,A,1637d0f871dc31d6
+2006-04-30,clubs,france,AC Ajaccio,Nice,H,ec0766c771a3e41f
+2006-04-30,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+2006-04-29,clubs,turkey,Samsunspor,Genclerbirligi,H,ae9156800b369f56
+2006-04-29,clubs,turkey,Rizespor,Erciyesspor,A,53b531a39a4c94bc
+2006-04-29,clubs,turkey,Osmanlispor FK,Galatasaray,A,2b596f06b7272507
+2006-04-29,clubs,turkey,Mke Ankaraguecue,Malatyaspor,H,507b1759dca82a20
+2006-04-29,clubs,turkey,Malatyaspor,Mke Ankaraguecue,A,14ce8fc919d0ec21
+2006-04-29,clubs,turkey,Konyaspor,Gaziantepspor,A,60810f5b599aa592
+2006-04-29,clubs,turkey,Gaziantepspor,Konyaspor,H,8c2efdad726cc7f7
+2006-04-29,clubs,turkey,Erciyesspor,Rizespor,H,fc73821be616a68d
+2006-04-29,clubs,turkey,Diyarbakirspor,Denizlispor,A,3829e93988345711
+2006-04-29,clubs,turkey,Denizlispor,Diyarbakirspor,H,c3fcaa907edfdea1
+2006-04-29,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+2006-04-29,clubs,spain,Cadiz CF,FC Barcelona,A,bd65d0e716a72833
+2006-04-29,clubs,spain,Athletic Club,Real Betis,A,3bb43948b1939e13
+2006-04-29,clubs,france,Lens,Lille,H,b6cd71cad93bcccc
+2006-04-29,clubs,england,Wigan Athletic,Portsmouth FC,H,4c5ed5bc7a063eb1
+2006-04-29,clubs,england,Portsmouth FC,Wigan Athletic,A,0e414e2940b2e00f
+2006-04-29,clubs,england,Manchester United,Chelsea,A,bbc299fe9fafd944
+2006-04-29,clubs,england,Chelsea,Manchester United,H,06e220eeec75bc9f
+2006-04-29,clubs,england,Charlton Athletic,Blackburn Rovers,H,f6e2879beeb66a51
+2006-04-29,clubs,england,Blackburn Rovers,Charlton Athletic,A,177b934add30b0cc
+2006-04-29,clubs,england,Birmingham City,Newcastle United,H,8844a67a774f7f08
+2006-04-27,clubs,UEFA EL,Sevilla,FC Schalke 04,H,ef97e4a2ea8c284e
+2006-04-26,clubs,england,West Ham United,Liverpool,H,c77255001a044529
+2006-04-24,clubs,england,Wigan Athletic,Fulham,A,4c5ed5bc7a063eb1
+2006-04-23,clubs,turkey,Sivasspor,Beşiktaş,A,e07ffe741a58fbf2
+2006-04-23,clubs,turkey,Samsunspor,Mke Ankaraguecue,H,ae9156800b369f56
+2006-04-23,clubs,turkey,Rizespor,Trabzonspor,H,53b531a39a4c94bc
+2006-04-23,clubs,turkey,Mke Ankaraguecue,Samsunspor,A,507b1759dca82a20
+2006-04-23,clubs,turkey,Malatyaspor,Konyaspor,A,14ce8fc919d0ec21
+2006-04-23,clubs,turkey,Konyaspor,Malatyaspor,H,60810f5b599aa592
+2006-04-23,clubs,turkey,Gaziantepspor,Kayserispor,A,8c2efdad726cc7f7
+2006-04-23,clubs,turkey,Erciyesspor,Diyarbakirspor,A,fc73821be616a68d
+2006-04-23,clubs,turkey,Diyarbakirspor,Erciyesspor,H,3829e93988345711
+2006-04-23,clubs,turkey,Denizlispor,Genclerbirligi,A,c3fcaa907edfdea1
+2006-04-23,clubs,spain,Real Betis,Espanyol,A,e806e84eefcce3ca
+2006-04-23,clubs,spain,Racing Santander,Getafe,H,9f3dd6df9820a704
+2006-04-23,clubs,spain,Mallorca,Osasuna,H,8c73dae68966f7e1
+2006-04-23,clubs,spain,Malaga CF,Real Madrid,A,910a80f25c09dd58
+2006-04-23,clubs,spain,Getafe,Racing Santander,A,c360238071a645bb
+2006-04-23,clubs,spain,Cadiz CF,Deportivo La Coruna,H,bd65d0e716a72833
+2006-04-23,clubs,spain,Athletic Club,Valencia,H,3bb43948b1939e13
+2006-04-23,clubs,germany,Mainz 05,Bayern München,H,209e72d24c4391ad
+2006-04-23,clubs,france,Monaco,Olympique Lyon,H,24bcdf7b1e67a5a9
+2006-04-23,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+2006-04-22,clubs,turkey,Osmanlispor FK,Manisaspor,H,2b596f06b7272507
+2006-04-22,clubs,spain,Real Zaragoza,Celta de Vigo,A,3aaf22a01a31d948
+2006-04-22,clubs,spain,Deportivo Alavés,Atlético Madrid,H,f4d7f7b76713f15e
+2006-04-22,clubs,spain,Atlético Madrid,Deportivo Alavés,A,1ef82b6cf3def52f
+2006-04-22,clubs,italy,Udinese,Chievo Verona,H,4e278bbd0184dafa
+2006-04-22,clubs,italy,US Palermo,As Livorno,A,5cb8cfe5b39d2262
+2006-04-22,clubs,italy,Sampdoria,Roma,A,ec3f12672909af1d
+2006-04-22,clubs,italy,Reggina Calcio,Inter,A,48c3eac51ea31e73
+2006-04-22,clubs,italy,Parma,AC Siena,H,2b8e14b5da096260
+2006-04-22,clubs,italy,Lecce,FC Treviso,H,a89b8409c1616393
+2006-04-22,clubs,italy,Lazio,Juventus FC,A,a3a101a6432a7b04
+2006-04-22,clubs,italy,FC Treviso,Lecce,A,68df5c31b8423813
+2006-04-22,clubs,italy,Chievo Verona,Udinese,A,0dd0a7efca1c74ee
+2006-04-22,clubs,italy,Ascoli Calcio,Cagliari,H,55fba681b4f8db29
+2006-04-22,clubs,italy,As Livorno,US Palermo,H,7538009d93ee0bad
+2006-04-22,clubs,italy,AC Siena,Parma,A,d56df66c0b1cc750
+2006-04-22,clubs,germany,Wolfsburg,Arminia Bielefeld,A,193e6f3a65c9e26d
+2006-04-22,clubs,germany,MSV Duisburg,1 FC Koeln,A,f27b2943fd2e8983
+2006-04-22,clubs,germany,Hannover 96,1 FC Kaiserslautern,A,a36582b1f6b9e3fd
+2006-04-22,clubs,germany,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+2006-04-22,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,H,ece04803587fb1db
+2006-04-22,clubs,germany,Borussia Dortmund,1 FC Nuernberg,H,d5da04739b66c434
+2006-04-22,clubs,germany,1 FC Nuernberg,Borussia Dortmund,A,2d772881db7ee61e
+2006-04-22,clubs,germany,1 FC Koeln,MSV Duisburg,H,636145dd661f95ad
+2006-04-22,clubs,germany,1 FC Kaiserslautern,Hannover 96,H,72eeed5d54256544
+2006-04-22,clubs,england,West Bromwich Albion,Newcastle United,A,bb5f2dde4d524fbe
+2006-04-22,clubs,england,Sunderland AFC,Portsmouth FC,A,1c0494cfc987fbe2
+2006-04-22,clubs,england,Portsmouth FC,Sunderland AFC,H,0e414e2940b2e00f
+2006-04-22,clubs,england,Charlton Athletic,Bolton Wanderers,A,f6e2879beeb66a51
+2006-04-22,clubs,england,Bolton Wanderers,Charlton Athletic,H,cb1c90722e604be3
+2006-04-22,clubs,england,Birmingham City,Everton,A,8844a67a774f7f08
+2006-04-20,clubs,UEFA EL,Sevilla,FC Schalke 04,A,ef97e4a2ea8c284e
+2006-04-19,clubs,england,Blackburn Rovers,Birmingham City,A,177b934add30b0cc
+2006-04-19,clubs,england,Birmingham City,Blackburn Rovers,H,8844a67a774f7f08
+2006-04-18,clubs,england,Wigan Athletic,Aston Villa,H,4c5ed5bc7a063eb1
+2006-04-17,clubs,turkey,Diyarbakirspor,Trabzonspor,A,3829e93988345711
+2006-04-17,clubs,england,West Ham United,Middlesbrough FC,A,c77255001a044529
+2006-04-17,clubs,england,West Bromwich Albion,Bolton Wanderers,H,bb5f2dde4d524fbe
+2006-04-17,clubs,england,Sunderland AFC,Newcastle United,H,1c0494cfc987fbe2
+2006-04-17,clubs,england,Portsmouth FC,Charlton Athletic,A,0e414e2940b2e00f
+2006-04-17,clubs,england,Manchester United,Tottenham Hotspur,A,bbc299fe9fafd944
+2006-04-17,clubs,england,Chelsea,Everton,H,06e220eeec75bc9f
+2006-04-17,clubs,england,Charlton Athletic,Portsmouth FC,H,f6e2879beeb66a51
+2006-04-17,clubs,england,Bolton Wanderers,West Bromwich Albion,A,cb1c90722e604be3
+2006-04-16,clubs,turkey,Sivasspor,Osmanlispor FK,H,e07ffe741a58fbf2
+2006-04-16,clubs,turkey,Rizespor,Galatasaray,A,53b531a39a4c94bc
+2006-04-16,clubs,turkey,Osmanlispor FK,Sivasspor,A,2b596f06b7272507
+2006-04-16,clubs,turkey,Mke Ankaraguecue,Konyaspor,H,507b1759dca82a20
+2006-04-16,clubs,turkey,Konyaspor,Mke Ankaraguecue,A,60810f5b599aa592
+2006-04-16,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+2006-04-16,clubs,turkey,Erciyesspor,Genclerbirligi,H,fc73821be616a68d
+2006-04-16,clubs,spain,Real Zaragoza,Cadiz CF,H,3aaf22a01a31d948
+2006-04-16,clubs,spain,Real Betis,Celta de Vigo,H,e806e84eefcce3ca
+2006-04-16,clubs,spain,Malaga CF,Osasuna,A,910a80f25c09dd58
+2006-04-16,clubs,spain,Getafe,Real Madrid,H,c360238071a645bb
+2006-04-16,clubs,spain,Cadiz CF,Real Zaragoza,A,bd65d0e716a72833
+2006-04-16,clubs,spain,Atlético Madrid,Athletic Club,H,1ef82b6cf3def52f
+2006-04-16,clubs,spain,Athletic Club,Atlético Madrid,A,3bb43948b1939e13
+2006-04-16,clubs,germany,Hannover 96,Stuttgart,H,a36582b1f6b9e3fd
+2006-04-16,clubs,germany,1 FC Nuernberg,1 FC Kaiserslautern,H,2d772881db7ee61e
+2006-04-16,clubs,germany,1 FC Kaiserslautern,1 FC Nuernberg,A,72eeed5d54256544
+2006-04-16,clubs,england,Blackburn Rovers,Liverpool,H,177b934add30b0cc
+2006-04-16,clubs,england,Birmingham City,Aston Villa,A,8844a67a774f7f08
+2006-04-15,clubs,turkey,Samsunspor,Denizlispor,A,ae9156800b369f56
+2006-04-15,clubs,turkey,Malatyaspor,Kayserispor,H,14ce8fc919d0ec21
+2006-04-15,clubs,turkey,Denizlispor,Samsunspor,H,c3fcaa907edfdea1
+2006-04-15,clubs,spain,Sevilla,Deportivo La Coruna,A,ef97e4a2ea8c284e
+2006-04-15,clubs,spain,Racing Santander,Real Sociedad,A,9f3dd6df9820a704
+2006-04-15,clubs,spain,Mallorca,Deportivo Alavés,H,8c73dae68966f7e1
+2006-04-15,clubs,spain,Deportivo Alavés,Mallorca,A,f4d7f7b76713f15e
+2006-04-15,clubs,italy,Udinese,Lecce,A,4e278bbd0184dafa
+2006-04-15,clubs,italy,US Palermo,Roma,H,5cb8cfe5b39d2262
+2006-04-15,clubs,italy,Sampdoria,Parma,H,ec3f12672909af1d
+2006-04-15,clubs,italy,Reggina Calcio,Ascoli Calcio,H,48c3eac51ea31e73
+2006-04-15,clubs,italy,Parma,Sampdoria,A,2b8e14b5da096260
+2006-04-15,clubs,italy,Lecce,Udinese,H,a89b8409c1616393
+2006-04-15,clubs,italy,Lazio,As Livorno,H,a3a101a6432a7b04
+2006-04-15,clubs,italy,FC Treviso,Acf Fiorentina,H,68df5c31b8423813
+2006-04-15,clubs,italy,Chievo Verona,Acr Messina,H,0dd0a7efca1c74ee
+2006-04-15,clubs,italy,Ascoli Calcio,Reggina Calcio,A,55fba681b4f8db29
+2006-04-15,clubs,italy,As Livorno,Lazio,A,7538009d93ee0bad
+2006-04-15,clubs,italy,AC Siena,Empoli,A,d56df66c0b1cc750
+2006-04-15,clubs,germany,Wolfsburg,Werder Bremen,H,193e6f3a65c9e26d
+2006-04-15,clubs,germany,Mainz 05,Eintracht Frankfurt,A,209e72d24c4391ad
+2006-04-15,clubs,germany,MSV Duisburg,Hamburger SV,H,f27b2943fd2e8983
+2006-04-15,clubs,germany,Hamburger SV,MSV Duisburg,A,0dad850772c36082
+2006-04-15,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,A,ece04803587fb1db
+2006-04-15,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,A,d5da04739b66c434
+2006-04-15,clubs,germany,1 FC Koeln,FC Schalke 04,A,636145dd661f95ad
+2006-04-15,clubs,france,Strasbourg,FC Sochaux,A,989ee598a807eef9
+2006-04-15,clubs,france,Saint-Étienne,Lens,H,3f47b14ab780ae8f
+2006-04-15,clubs,france,Olympique Marseille,As Nancy,H,45f969945a0ae252
+2006-04-15,clubs,france,Monaco,Le Mans FC,A,24bcdf7b1e67a5a9
+2006-04-15,clubs,france,Lens,Saint-Étienne,A,b6cd71cad93bcccc
+2006-04-15,clubs,france,FC Sochaux,Strasbourg,H,96a24f08840ded0b
+2006-04-15,clubs,france,Estac Troyes,AC Ajaccio,H,8cfca02a985fede3
+2006-04-15,clubs,france,As Nancy,Olympique Marseille,A,1637d0f871dc31d6
+2006-04-15,clubs,france,AC Ajaccio,Estac Troyes,A,ec0766c771a3e41f
+2006-04-15,clubs,england,Wigan Athletic,Newcastle United,A,4c5ed5bc7a063eb1
+2006-04-15,clubs,england,West Ham United,Manchester City,H,c77255001a044529
+2006-04-15,clubs,england,West Bromwich Albion,Arsenal FC,A,bb5f2dde4d524fbe
+2006-04-15,clubs,england,Portsmouth FC,Middlesbrough FC,H,0e414e2940b2e00f
+2006-04-15,clubs,england,Chelsea,Bolton Wanderers,A,06e220eeec75bc9f
+2006-04-15,clubs,england,Charlton Athletic,Fulham,A,f6e2879beeb66a51
+2006-04-15,clubs,england,Bolton Wanderers,Chelsea,H,cb1c90722e604be3
+2006-04-14,clubs,france,Toulouse,FC Metz,H,b65339060b103baf
+2006-04-14,clubs,france,FC Metz,Toulouse,A,31dceea6663d8e3c
+2006-04-14,clubs,england,Sunderland AFC,Manchester United,A,1c0494cfc987fbe2
+2006-04-14,clubs,england,Manchester United,Sunderland AFC,H,bbc299fe9fafd944
+2006-04-12,clubs,england,Portsmouth FC,Arsenal FC,H,0e414e2940b2e00f
+2006-04-09,clubs,turkey,Sivasspor,Fenerbahçe,A,e07ffe741a58fbf2
+2006-04-09,clubs,turkey,Samsunspor,Konyaspor,H,ae9156800b369f56
+2006-04-09,clubs,turkey,Rizespor,Manisaspor,H,53b531a39a4c94bc
+2006-04-09,clubs,turkey,Mke Ankaraguecue,Kayserispor,A,507b1759dca82a20
+2006-04-09,clubs,turkey,Konyaspor,Samsunspor,A,60810f5b599aa592
+2006-04-09,clubs,turkey,Erciyesspor,Denizlispor,A,fc73821be616a68d
+2006-04-09,clubs,turkey,Denizlispor,Erciyesspor,H,c3fcaa907edfdea1
+2006-04-09,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+2006-04-09,clubs,spain,Real Zaragoza,Sevilla,A,3aaf22a01a31d948
+2006-04-09,clubs,spain,Racing Santander,FC Barcelona,H,9f3dd6df9820a704
+2006-04-09,clubs,spain,Mallorca,Athletic Club,A,8c73dae68966f7e1
+2006-04-09,clubs,spain,Deportivo Alavés,Osasuna,H,f4d7f7b76713f15e
+2006-04-09,clubs,spain,Atlético Madrid,Espanyol,A,1ef82b6cf3def52f
+2006-04-09,clubs,spain,Athletic Club,Mallorca,H,3bb43948b1939e13
+2006-04-09,clubs,italy,US Palermo,Cagliari,A,5cb8cfe5b39d2262
+2006-04-09,clubs,italy,Sampdoria,Empoli,A,ec3f12672909af1d
+2006-04-09,clubs,italy,Reggina Calcio,Parma,A,48c3eac51ea31e73
+2006-04-09,clubs,italy,Parma,Reggina Calcio,H,2b8e14b5da096260
+2006-04-09,clubs,italy,Lecce,Roma,A,a89b8409c1616393
+2006-04-09,clubs,italy,Lazio,AC Siena,A,a3a101a6432a7b04
+2006-04-09,clubs,italy,FC Treviso,Acr Messina,A,68df5c31b8423813
+2006-04-09,clubs,italy,Chievo Verona,Milan,A,0dd0a7efca1c74ee
+2006-04-09,clubs,italy,AC Siena,Lazio,H,d56df66c0b1cc750
+2006-04-09,clubs,germany,MSV Duisburg,FC Schalke 04,H,f27b2943fd2e8983
+2006-04-09,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+2006-04-09,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+2006-04-09,clubs,france,FC Sochaux,Rennes,A,96a24f08840ded0b
+2006-04-09,clubs,england,West Ham United,Chelsea,A,c77255001a044529
+2006-04-09,clubs,england,West Bromwich Albion,Aston Villa,A,bb5f2dde4d524fbe
+2006-04-09,clubs,england,Manchester United,Arsenal FC,H,bbc299fe9fafd944
+2006-04-09,clubs,england,Chelsea,West Ham United,H,06e220eeec75bc9f
+2006-04-09,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+2006-04-08,clubs,turkey,Osmanlispor FK,Gaziantepspor,H,2b596f06b7272507
+2006-04-08,clubs,turkey,Malatyaspor,Beşiktaş,A,14ce8fc919d0ec21
+2006-04-08,clubs,turkey,Gaziantepspor,Osmanlispor FK,A,8c2efdad726cc7f7
+2006-04-08,clubs,spain,Real Betis,Cadiz CF,A,e806e84eefcce3ca
+2006-04-08,clubs,spain,Malaga CF,Getafe,H,910a80f25c09dd58
+2006-04-08,clubs,spain,Getafe,Malaga CF,A,c360238071a645bb
+2006-04-08,clubs,spain,Cadiz CF,Real Betis,H,bd65d0e716a72833
+2006-04-08,clubs,italy,Udinese,As Livorno,A,4e278bbd0184dafa
+2006-04-08,clubs,italy,Ascoli Calcio,Inter,H,55fba681b4f8db29
+2006-04-08,clubs,italy,As Livorno,Udinese,H,7538009d93ee0bad
+2006-04-08,clubs,germany,Wolfsburg,1 FC Koeln,A,193e6f3a65c9e26d
+2006-04-08,clubs,germany,Mainz 05,Hannover 96,H,209e72d24c4391ad
+2006-04-08,clubs,germany,Hannover 96,Mainz 05,A,a36582b1f6b9e3fd
+2006-04-08,clubs,germany,Borussia Dortmund,Bayer Leverkusen,H,d5da04739b66c434
+2006-04-08,clubs,germany,1 FC Nuernberg,Stuttgart,A,2d772881db7ee61e
+2006-04-08,clubs,germany,1 FC Koeln,Wolfsburg,H,636145dd661f95ad
+2006-04-08,clubs,germany,1 FC Kaiserslautern,Hertha BSC Berlin,H,72eeed5d54256544
+2006-04-08,clubs,france,Toulouse,AC Ajaccio,A,b65339060b103baf
+2006-04-08,clubs,france,Strasbourg,Nantes,H,989ee598a807eef9
+2006-04-08,clubs,france,Saint-Étienne,Girondins Bordeaux,A,3f47b14ab780ae8f
+2006-04-08,clubs,france,Olympique Marseille,Monaco,A,45f969945a0ae252
+2006-04-08,clubs,france,Monaco,Olympique Marseille,H,24bcdf7b1e67a5a9
+2006-04-08,clubs,france,Lens,PSG,H,b6cd71cad93bcccc
+2006-04-08,clubs,france,FC Metz,Estac Troyes,H,31dceea6663d8e3c
+2006-04-08,clubs,france,Estac Troyes,FC Metz,A,8cfca02a985fede3
+2006-04-08,clubs,france,As Nancy,Lille,H,1637d0f871dc31d6
+2006-04-08,clubs,france,AC Ajaccio,Toulouse,H,ec0766c771a3e41f
+2006-04-08,clubs,england,Wigan Athletic,Birmingham City,H,4c5ed5bc7a063eb1
+2006-04-08,clubs,england,Portsmouth FC,Blackburn Rovers,H,0e414e2940b2e00f
+2006-04-08,clubs,england,Charlton Athletic,Everton,H,f6e2879beeb66a51
+2006-04-08,clubs,england,Blackburn Rovers,Portsmouth FC,A,177b934add30b0cc
+2006-04-08,clubs,england,Birmingham City,Wigan Athletic,A,8844a67a774f7f08
+2006-04-07,clubs,turkey,Diyarbakirspor,Galatasaray,H,3829e93988345711
+2006-04-06,clubs,UEFA EL,Zenit,Sevilla,H,5d5d2bfa8962df8a
+2006-04-06,clubs,UEFA EL,Sevilla,Zenit,A,ef97e4a2ea8c284e
+2006-04-06,clubs,UEFA EL,Rapid Bucureşti,FCSB,A,e711c72c81a1a714
+2006-04-06,clubs,UEFA EL,Basel,Middlesbrough FC,A,714997fe6a44e9ef
+2006-04-04,clubs,england,Bolton Wanderers,Birmingham City,A,cb1c90722e604be3
+2006-04-04,clubs,england,Birmingham City,Bolton Wanderers,H,8844a67a774f7f08
+2006-04-03,clubs,england,Wigan Athletic,Blackburn Rovers,A,4c5ed5bc7a063eb1
+2006-04-03,clubs,england,Blackburn Rovers,Wigan Athletic,H,177b934add30b0cc
+2006-04-02,clubs,turkey,Sivasspor,Rizespor,H,e07ffe741a58fbf2
+2006-04-02,clubs,turkey,Samsunspor,Erciyesspor,A,ae9156800b369f56
+2006-04-02,clubs,turkey,Rizespor,Sivasspor,A,53b531a39a4c94bc
+2006-04-02,clubs,turkey,Osmanlispor FK,Malatyaspor,A,2b596f06b7272507
+2006-04-02,clubs,turkey,Malatyaspor,Osmanlispor FK,H,14ce8fc919d0ec21
+2006-04-02,clubs,turkey,Konyaspor,Kayserispor,H,60810f5b599aa592
+2006-04-02,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+2006-04-02,clubs,turkey,Erciyesspor,Samsunspor,H,fc73821be616a68d
+2006-04-02,clubs,turkey,Diyarbakirspor,Manisaspor,A,3829e93988345711
+2006-04-02,clubs,turkey,Denizlispor,Trabzonspor,A,c3fcaa907edfdea1
+2006-04-02,clubs,spain,Sevilla,Real Betis,A,ef97e4a2ea8c284e
+2006-04-02,clubs,spain,Real Betis,Sevilla,H,e806e84eefcce3ca
+2006-04-02,clubs,spain,Racing Santander,Deportivo La Coruna,A,9f3dd6df9820a704
+2006-04-02,clubs,spain,Mallorca,Espanyol,H,8c73dae68966f7e1
+2006-04-02,clubs,spain,Getafe,Osasuna,A,c360238071a645bb
+2006-04-02,clubs,spain,Deportivo Alavés,Athletic Club,H,f4d7f7b76713f15e
+2006-04-02,clubs,spain,Cadiz CF,Valencia,A,bd65d0e716a72833
+2006-04-02,clubs,spain,Atlético Madrid,Celta de Vigo,H,1ef82b6cf3def52f
+2006-04-02,clubs,spain,Athletic Club,Deportivo Alavés,A,3bb43948b1939e13
+2006-04-02,clubs,italy,Udinese,Parma,H,4e278bbd0184dafa
+2006-04-02,clubs,italy,US Palermo,Ascoli Calcio,H,5cb8cfe5b39d2262
+2006-04-02,clubs,italy,Sampdoria,Cagliari,H,ec3f12672909af1d
+2006-04-02,clubs,italy,Reggina Calcio,AC Siena,H,48c3eac51ea31e73
+2006-04-02,clubs,italy,Parma,Udinese,A,2b8e14b5da096260
+2006-04-02,clubs,italy,Lazio,Empoli,H,a3a101a6432a7b04
+2006-04-02,clubs,italy,Chievo Verona,As Livorno,H,0dd0a7efca1c74ee
+2006-04-02,clubs,italy,Ascoli Calcio,US Palermo,A,55fba681b4f8db29
+2006-04-02,clubs,italy,As Livorno,Chievo Verona,A,7538009d93ee0bad
+2006-04-02,clubs,italy,AC Siena,Reggina Calcio,A,d56df66c0b1cc750
+2006-04-02,clubs,germany,Hannover 96,Arminia Bielefeld,H,a36582b1f6b9e3fd
+2006-04-02,clubs,germany,Hamburger SV,FC Schalke 04,A,0dad850772c36082
+2006-04-02,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+2006-04-02,clubs,france,As Nancy,Le Mans FC,A,1637d0f871dc31d6
+2006-04-02,clubs,england,West Ham United,Charlton Athletic,H,c77255001a044529
+2006-04-02,clubs,england,Charlton Athletic,West Ham United,A,f6e2879beeb66a51
+2006-04-01,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+2006-04-01,clubs,spain,Real Zaragoza,Villarreal,H,3aaf22a01a31d948
+2006-04-01,clubs,spain,Malaga CF,Real Sociedad,A,910a80f25c09dd58
+2006-04-01,clubs,italy,Lecce,Milan,H,a89b8409c1616393
+2006-04-01,clubs,italy,FC Treviso,Juventus FC,H,68df5c31b8423813
+2006-04-01,clubs,germany,Wolfsburg,MSV Duisburg,H,193e6f3a65c9e26d
+2006-04-01,clubs,germany,Mainz 05,1 FC Nuernberg,A,209e72d24c4391ad
+2006-04-01,clubs,germany,MSV Duisburg,Wolfsburg,A,f27b2943fd2e8983
+2006-04-01,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+2006-04-01,clubs,germany,Borussia Dortmund,Borussia M'gladbach,A,d5da04739b66c434
+2006-04-01,clubs,germany,1 FC Nuernberg,Mainz 05,H,2d772881db7ee61e
+2006-04-01,clubs,germany,1 FC Koeln,Bayern München,A,636145dd661f95ad
+2006-04-01,clubs,germany,1 FC Kaiserslautern,Bayer Leverkusen,A,72eeed5d54256544
+2006-04-01,clubs,france,Strasbourg,Nice,A,989ee598a807eef9
+2006-04-01,clubs,france,Saint-Étienne,Monaco,H,3f47b14ab780ae8f
+2006-04-01,clubs,france,Olympique Marseille,Nantes,A,45f969945a0ae252
+2006-04-01,clubs,france,Monaco,Saint-Étienne,A,24bcdf7b1e67a5a9
+2006-04-01,clubs,france,Lens,FC Metz,A,b6cd71cad93bcccc
+2006-04-01,clubs,france,FC Sochaux,AC Ajaccio,H,96a24f08840ded0b
+2006-04-01,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+2006-04-01,clubs,france,Estac Troyes,Olympique Lyon,H,8cfca02a985fede3
+2006-04-01,clubs,france,AC Ajaccio,FC Sochaux,A,ec0766c771a3e41f
+2006-04-01,clubs,england,West Bromwich Albion,Liverpool,H,bb5f2dde4d524fbe
+2006-04-01,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+2006-04-01,clubs,england,Portsmouth FC,Fulham,A,0e414e2940b2e00f
+2006-04-01,clubs,england,Manchester United,Bolton Wanderers,A,bbc299fe9fafd944
+2006-04-01,clubs,england,Chelsea,Birmingham City,A,06e220eeec75bc9f
+2006-04-01,clubs,england,Bolton Wanderers,Manchester United,H,cb1c90722e604be3
+2006-04-01,clubs,england,Birmingham City,Chelsea,H,8844a67a774f7f08
+2006-03-30,clubs,turkey,Konyaspor,Trabzonspor,A,60810f5b599aa592
+2006-03-30,clubs,turkey,Diyarbakirspor,Fenerbahçe,H,3829e93988345711
+2006-03-30,clubs,UEFA EL,Zenit,Sevilla,A,5d5d2bfa8962df8a
+2006-03-30,clubs,UEFA EL,Sevilla,Zenit,H,ef97e4a2ea8c284e
+2006-03-30,clubs,UEFA EL,Rapid Bucureşti,FCSB,H,e711c72c81a1a714
+2006-03-30,clubs,UEFA EL,Basel,Middlesbrough FC,H,714997fe6a44e9ef
+2006-03-29,clubs,turkey,Sivasspor,Gaziantepspor,H,e07ffe741a58fbf2
+2006-03-29,clubs,turkey,Samsunspor,Rizespor,H,ae9156800b369f56
+2006-03-29,clubs,turkey,Rizespor,Samsunspor,A,53b531a39a4c94bc
+2006-03-29,clubs,turkey,Osmanlispor FK,Genclerbirligi,A,2b596f06b7272507
+2006-03-29,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+2006-03-29,clubs,turkey,Malatyaspor,Manisaspor,A,14ce8fc919d0ec21
+2006-03-29,clubs,turkey,Gaziantepspor,Sivasspor,A,8c2efdad726cc7f7
+2006-03-29,clubs,turkey,Erciyesspor,Kayserispor,H,fc73821be616a68d
+2006-03-29,clubs,turkey,Denizlispor,Beşiktaş,H,c3fcaa907edfdea1
+2006-03-29,clubs,england,West Ham United,Manchester United,A,c77255001a044529
+2006-03-29,clubs,england,Manchester United,West Ham United,H,bbc299fe9fafd944
+2006-03-27,clubs,england,West Bromwich Albion,Tottenham Hotspur,A,bb5f2dde4d524fbe
+2006-03-26,clubs,turkey,Samsunspor,Kayserispor,H,ae9156800b369f56
+2006-03-26,clubs,turkey,Rizespor,Gaziantepspor,H,53b531a39a4c94bc
+2006-03-26,clubs,turkey,Osmanlispor FK,Mke Ankaraguecue,H,2b596f06b7272507
+2006-03-26,clubs,turkey,Mke Ankaraguecue,Osmanlispor FK,A,507b1759dca82a20
+2006-03-26,clubs,turkey,Malatyaspor,Fenerbahçe,A,14ce8fc919d0ec21
+2006-03-26,clubs,turkey,Gaziantepspor,Rizespor,A,8c2efdad726cc7f7
+2006-03-26,clubs,turkey,Erciyesspor,Trabzonspor,H,fc73821be616a68d
+2006-03-26,clubs,spain,Sevilla,Valencia,H,ef97e4a2ea8c284e
+2006-03-26,clubs,spain,Real Zaragoza,Racing Santander,A,3aaf22a01a31d948
+2006-03-26,clubs,spain,Racing Santander,Real Zaragoza,H,9f3dd6df9820a704
+2006-03-26,clubs,spain,Mallorca,Celta de Vigo,A,8c73dae68966f7e1
+2006-03-26,clubs,spain,Getafe,Real Sociedad,H,c360238071a645bb
+2006-03-26,clubs,spain,Deportivo Alavés,Espanyol,A,f4d7f7b76713f15e
+2006-03-26,clubs,spain,Cadiz CF,Atlético Madrid,H,bd65d0e716a72833
+2006-03-26,clubs,spain,Atlético Madrid,Cadiz CF,A,1ef82b6cf3def52f
+2006-03-26,clubs,italy,Udinese,Acr Messina,A,4e278bbd0184dafa
+2006-03-26,clubs,italy,US Palermo,FC Treviso,H,5cb8cfe5b39d2262
+2006-03-26,clubs,italy,Sampdoria,Lazio,A,ec3f12672909af1d
+2006-03-26,clubs,italy,Reggina Calcio,Cagliari,A,48c3eac51ea31e73
+2006-03-26,clubs,italy,Lecce,AC Siena,A,a89b8409c1616393
+2006-03-26,clubs,italy,Lazio,Sampdoria,H,a3a101a6432a7b04
+2006-03-26,clubs,italy,FC Treviso,US Palermo,A,68df5c31b8423813
+2006-03-26,clubs,italy,Chievo Verona,Ascoli Calcio,A,0dd0a7efca1c74ee
+2006-03-26,clubs,italy,Ascoli Calcio,Chievo Verona,H,55fba681b4f8db29
+2006-03-26,clubs,italy,As Livorno,Empoli,A,7538009d93ee0bad
+2006-03-26,clubs,italy,Acr Messina,Udinese,H,bba2d6621def6b04
+2006-03-26,clubs,italy,AC Siena,Lecce,H,d56df66c0b1cc750
+2006-03-26,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,A,ece04803587fb1db
+2006-03-26,clubs,germany,1 FC Nuernberg,Arminia Bielefeld,A,2d772881db7ee61e
+2006-03-26,clubs,germany,1 FC Kaiserslautern,Borussia M'gladbach,H,72eeed5d54256544
+2006-03-26,clubs,france,Monaco,PSG,H,24bcdf7b1e67a5a9
+2006-03-26,clubs,england,Manchester United,Birmingham City,H,bbc299fe9fafd944
+2006-03-26,clubs,england,Charlton Athletic,Newcastle United,H,f6e2879beeb66a51
+2006-03-26,clubs,england,Bolton Wanderers,Middlesbrough FC,A,cb1c90722e604be3
+2006-03-26,clubs,england,Birmingham City,Manchester United,A,8844a67a774f7f08
+2006-03-25,clubs,turkey,Sivasspor,Diyarbakirspor,A,e07ffe741a58fbf2
+2006-03-25,clubs,turkey,Diyarbakirspor,Sivasspor,H,3829e93988345711
+2006-03-25,clubs,turkey,Denizlispor,Galatasaray,H,c3fcaa907edfdea1
+2006-03-25,clubs,spain,Real Betis,Villarreal,A,e806e84eefcce3ca
+2006-03-25,clubs,spain,Malaga CF,FC Barcelona,H,910a80f25c09dd58
+2006-03-25,clubs,spain,Athletic Club,Osasuna,H,3bb43948b1939e13
+2006-03-25,clubs,italy,Parma,Inter,H,2b8e14b5da096260
+2006-03-25,clubs,germany,Wolfsburg,FC Schalke 04,A,193e6f3a65c9e26d
+2006-03-25,clubs,germany,Mainz 05,Hertha BSC Berlin,H,209e72d24c4391ad
+2006-03-25,clubs,germany,MSV Duisburg,Bayern München,H,f27b2943fd2e8983
+2006-03-25,clubs,germany,Hannover 96,Werder Bremen,A,a36582b1f6b9e3fd
+2006-03-25,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+2006-03-25,clubs,germany,Borussia Dortmund,Hamburger SV,A,d5da04739b66c434
+2006-03-25,clubs,germany,1 FC Koeln,Eintracht Frankfurt,H,636145dd661f95ad
+2006-03-25,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+2006-03-25,clubs,france,Strasbourg,Lille,H,989ee598a807eef9
+2006-03-25,clubs,france,Saint-Étienne,Auxerre,A,3f47b14ab780ae8f
+2006-03-25,clubs,france,Olympique Marseille,Le Mans FC,H,45f969945a0ae252
+2006-03-25,clubs,france,Lens,FC Sochaux,H,b6cd71cad93bcccc
+2006-03-25,clubs,france,FC Sochaux,Lens,A,96a24f08840ded0b
+2006-03-25,clubs,france,FC Metz,AC Ajaccio,A,31dceea6663d8e3c
+2006-03-25,clubs,france,Estac Troyes,Rennes,A,8cfca02a985fede3
+2006-03-25,clubs,france,As Nancy,Nantes,H,1637d0f871dc31d6
+2006-03-25,clubs,france,AC Ajaccio,FC Metz,H,ec0766c771a3e41f
+2006-03-25,clubs,england,Wigan Athletic,West Ham United,H,4c5ed5bc7a063eb1
+2006-03-25,clubs,england,West Ham United,Wigan Athletic,A,c77255001a044529
+2006-03-25,clubs,england,Sunderland AFC,Blackburn Rovers,H,1c0494cfc987fbe2
+2006-03-25,clubs,england,Chelsea,Manchester City,H,06e220eeec75bc9f
+2006-03-25,clubs,england,Blackburn Rovers,Sunderland AFC,A,177b934add30b0cc
+2006-03-24,clubs,turkey,Konyaspor,Beşiktaş,A,60810f5b599aa592
+2006-03-23,clubs,spain,Sevilla,Atlético Madrid,A,ef97e4a2ea8c284e
+2006-03-23,clubs,spain,Atlético Madrid,Sevilla,H,1ef82b6cf3def52f
+2006-03-22,clubs,spain,Real Zaragoza,Real Madrid,H,3aaf22a01a31d948
+2006-03-22,clubs,spain,Real Betis,Racing Santander,H,e806e84eefcce3ca
+2006-03-22,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+2006-03-22,clubs,spain,Mallorca,Cadiz CF,H,8c73dae68966f7e1
+2006-03-22,clubs,spain,Malaga CF,Deportivo La Coruna,A,910a80f25c09dd58
+2006-03-22,clubs,spain,Deportivo Alavés,Celta de Vigo,H,f4d7f7b76713f15e
+2006-03-22,clubs,spain,Cadiz CF,Mallorca,A,bd65d0e716a72833
+2006-03-22,clubs,spain,Athletic Club,Espanyol,H,3bb43948b1939e13
+2006-03-21,clubs,spain,Getafe,FC Barcelona,A,c360238071a645bb
+2006-03-19,clubs,turkey,Sivasspor,Genclerbirligi,H,e07ffe741a58fbf2
+2006-03-19,clubs,turkey,Samsunspor,Trabzonspor,A,ae9156800b369f56
+2006-03-19,clubs,turkey,Rizespor,Malatyaspor,A,53b531a39a4c94bc
+2006-03-19,clubs,turkey,Osmanlispor FK,Konyaspor,A,2b596f06b7272507
+2006-03-19,clubs,turkey,Malatyaspor,Rizespor,H,14ce8fc919d0ec21
+2006-03-19,clubs,turkey,Konyaspor,Osmanlispor FK,H,60810f5b599aa592
+2006-03-19,clubs,turkey,Gaziantepspor,Diyarbakirspor,H,8c2efdad726cc7f7
+2006-03-19,clubs,turkey,Erciyesspor,Galatasaray,A,fc73821be616a68d
+2006-03-19,clubs,turkey,Diyarbakirspor,Gaziantepspor,A,3829e93988345711
+2006-03-19,clubs,spain,Sevilla,Mallorca,H,ef97e4a2ea8c284e
+2006-03-19,clubs,spain,Real Zaragoza,Malaga CF,A,3aaf22a01a31d948
+2006-03-19,clubs,spain,Real Betis,Real Madrid,A,e806e84eefcce3ca
+2006-03-19,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+2006-03-19,clubs,spain,Mallorca,Sevilla,A,8c73dae68966f7e1
+2006-03-19,clubs,spain,Malaga CF,Real Zaragoza,H,910a80f25c09dd58
+2006-03-19,clubs,spain,Deportivo Alavés,Cadiz CF,A,f4d7f7b76713f15e
+2006-03-19,clubs,spain,Cadiz CF,Deportivo Alavés,H,bd65d0e716a72833
+2006-03-19,clubs,spain,Athletic Club,Celta de Vigo,A,3bb43948b1939e13
+2006-03-19,clubs,italy,Udinese,Milan,H,4e278bbd0184dafa
+2006-03-19,clubs,italy,US Palermo,Sampdoria,A,5cb8cfe5b39d2262
+2006-03-19,clubs,italy,Sampdoria,US Palermo,H,ec3f12672909af1d
+2006-03-19,clubs,italy,Reggina Calcio,Empoli,H,48c3eac51ea31e73
+2006-03-19,clubs,italy,Parma,Lecce,A,2b8e14b5da096260
+2006-03-19,clubs,italy,Lecce,Parma,H,a89b8409c1616393
+2006-03-19,clubs,italy,Lazio,Inter,A,a3a101a6432a7b04
+2006-03-19,clubs,italy,Chievo Verona,AC Siena,H,0dd0a7efca1c74ee
+2006-03-19,clubs,italy,Ascoli Calcio,Acf Fiorentina,A,55fba681b4f8db29
+2006-03-19,clubs,italy,Acr Messina,Roma,A,bba2d6621def6b04
+2006-03-19,clubs,italy,AC Siena,Chievo Verona,A,d56df66c0b1cc750
+2006-03-19,clubs,france,Strasbourg,Saint-Étienne,A,989ee598a807eef9
+2006-03-19,clubs,france,Saint-Étienne,Strasbourg,H,3f47b14ab780ae8f
+2006-03-19,clubs,france,Olympique Marseille,Lille,A,45f969945a0ae252
+2006-03-19,clubs,england,Chelsea,Fulham,A,06e220eeec75bc9f
+2006-03-18,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+2006-03-18,clubs,turkey,Denizlispor,Manisaspor,A,c3fcaa907edfdea1
+2006-03-18,clubs,spain,Getafe,Deportivo La Coruna,H,c360238071a645bb
+2006-03-18,clubs,spain,Atlético Madrid,Villarreal,A,1ef82b6cf3def52f
+2006-03-18,clubs,italy,FC Treviso,Cagliari,H,68df5c31b8423813
+2006-03-18,clubs,italy,As Livorno,Juventus FC,H,7538009d93ee0bad
+2006-03-18,clubs,germany,Wolfsburg,Hamburger SV,H,193e6f3a65c9e26d
+2006-03-18,clubs,germany,Mainz 05,Bayer Leverkusen,A,209e72d24c4391ad
+2006-03-18,clubs,germany,MSV Duisburg,Eintracht Frankfurt,A,f27b2943fd2e8983
+2006-03-18,clubs,germany,Hannover 96,1 FC Koeln,H,a36582b1f6b9e3fd
+2006-03-18,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+2006-03-18,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+2006-03-18,clubs,germany,Borussia Dortmund,1 FC Kaiserslautern,H,d5da04739b66c434
+2006-03-18,clubs,germany,1 FC Nuernberg,Werder Bremen,H,2d772881db7ee61e
+2006-03-18,clubs,germany,1 FC Koeln,Hannover 96,A,636145dd661f95ad
+2006-03-18,clubs,germany,1 FC Kaiserslautern,Borussia Dortmund,A,72eeed5d54256544
+2006-03-18,clubs,france,Toulouse,Lens,H,b65339060b103baf
+2006-03-18,clubs,france,Monaco,AC Ajaccio,A,24bcdf7b1e67a5a9
+2006-03-18,clubs,france,Lens,Toulouse,A,b6cd71cad93bcccc
+2006-03-18,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+2006-03-18,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+2006-03-18,clubs,france,Estac Troyes,Girondins Bordeaux,H,8cfca02a985fede3
+2006-03-18,clubs,france,As Nancy,Nice,A,1637d0f871dc31d6
+2006-03-18,clubs,france,AC Ajaccio,Monaco,H,ec0766c771a3e41f
+2006-03-18,clubs,england,Wigan Athletic,Manchester City,A,4c5ed5bc7a063eb1
+2006-03-18,clubs,england,West Ham United,Portsmouth FC,H,c77255001a044529
+2006-03-18,clubs,england,West Bromwich Albion,Manchester United,H,bb5f2dde4d524fbe
+2006-03-18,clubs,england,Sunderland AFC,Bolton Wanderers,A,1c0494cfc987fbe2
+2006-03-18,clubs,england,Portsmouth FC,West Ham United,A,0e414e2940b2e00f
+2006-03-18,clubs,england,Manchester United,West Bromwich Albion,A,bbc299fe9fafd944
+2006-03-18,clubs,england,Charlton Athletic,Arsenal FC,A,f6e2879beeb66a51
+2006-03-18,clubs,england,Bolton Wanderers,Sunderland AFC,H,cb1c90722e604be3
+2006-03-18,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+2006-03-18,clubs,england,Birmingham City,Tottenham Hotspur,H,8844a67a774f7f08
+2006-03-16,clubs,UEFA EL,Zenit,Olympique Marseille,H,5d5d2bfa8962df8a
+2006-03-16,clubs,UEFA EL,Udinese,Levski Sofia,A,4e278bbd0184dafa
+2006-03-16,clubs,UEFA EL,US Palermo,FC Schalke 04,A,5cb8cfe5b39d2262
+2006-03-16,clubs,UEFA EL,Strasbourg,Basel,H,989ee598a807eef9
+2006-03-16,clubs,UEFA EL,Real Betis,FCSB,H,e806e84eefcce3ca
+2006-03-16,clubs,UEFA EL,Olympique Marseille,Zenit,A,45f969945a0ae252
+2006-03-16,clubs,UEFA EL,Basel,Strasbourg,A,714997fe6a44e9ef
+2006-03-15,clubs,UEFA EL,Sevilla,Lille,H,ef97e4a2ea8c284e
+2006-03-15,clubs,UEFA EL,Rapid Bucureşti,Hamburger SV,A,e711c72c81a1a714
+2006-03-15,clubs,UEFA EL,Hamburger SV,Rapid Bucureşti,H,0dad850772c36082
+2006-03-12,clubs,turkey,Sivasspor,Denizlispor,A,e07ffe741a58fbf2
+2006-03-12,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+2006-03-12,clubs,turkey,Osmanlispor FK,Kayserispor,H,2b596f06b7272507
+2006-03-12,clubs,turkey,Malatyaspor,Diyarbakirspor,A,14ce8fc919d0ec21
+2006-03-12,clubs,turkey,Diyarbakirspor,Malatyaspor,H,3829e93988345711
+2006-03-12,clubs,turkey,Denizlispor,Sivasspor,H,c3fcaa907edfdea1
+2006-03-12,clubs,spain,Sevilla,Deportivo Alavés,A,ef97e4a2ea8c284e
+2006-03-12,clubs,spain,Real Zaragoza,Getafe,H,3aaf22a01a31d948
+2006-03-12,clubs,spain,Real Betis,Malaga CF,H,e806e84eefcce3ca
+2006-03-12,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+2006-03-12,clubs,spain,Mallorca,Villarreal,H,8c73dae68966f7e1
+2006-03-12,clubs,spain,Malaga CF,Real Betis,A,910a80f25c09dd58
+2006-03-12,clubs,spain,Getafe,Real Zaragoza,A,c360238071a645bb
+2006-03-12,clubs,spain,Deportivo Alavés,Sevilla,H,f4d7f7b76713f15e
+2006-03-12,clubs,spain,Cadiz CF,Athletic Club,A,bd65d0e716a72833
+2006-03-12,clubs,spain,Atlético Madrid,Racing Santander,H,1ef82b6cf3def52f
+2006-03-12,clubs,spain,Athletic Club,Cadiz CF,H,3bb43948b1939e13
+2006-03-12,clubs,italy,Udinese,US Palermo,A,4e278bbd0184dafa
+2006-03-12,clubs,italy,US Palermo,Udinese,H,5cb8cfe5b39d2262
+2006-03-12,clubs,italy,Reggina Calcio,Lazio,A,48c3eac51ea31e73
+2006-03-12,clubs,italy,Parma,As Livorno,H,2b8e14b5da096260
+2006-03-12,clubs,italy,Lecce,Acr Messina,A,a89b8409c1616393
+2006-03-12,clubs,italy,Lazio,Reggina Calcio,H,a3a101a6432a7b04
+2006-03-12,clubs,italy,Chievo Verona,Empoli,A,0dd0a7efca1c74ee
+2006-03-12,clubs,italy,Ascoli Calcio,Roma,H,55fba681b4f8db29
+2006-03-12,clubs,italy,As Livorno,Parma,A,7538009d93ee0bad
+2006-03-12,clubs,italy,Acr Messina,Lecce,H,bba2d6621def6b04
+2006-03-12,clubs,germany,Hamburger SV,1 FC Kaiserslautern,H,0dad850772c36082
+2006-03-12,clubs,germany,1 FC Kaiserslautern,Hamburger SV,A,72eeed5d54256544
+2006-03-12,clubs,france,Strasbourg,Le Mans FC,H,989ee598a807eef9
+2006-03-12,clubs,france,Saint-Étienne,Olympique Marseille,A,3f47b14ab780ae8f
+2006-03-12,clubs,france,Olympique Marseille,Saint-Étienne,H,45f969945a0ae252
+2006-03-12,clubs,england,Manchester United,Newcastle United,H,bbc299fe9fafd944
+2006-03-12,clubs,england,Charlton Athletic,Middlesbrough FC,H,f6e2879beeb66a51
+2006-03-11,clubs,turkey,Rizespor,Mke Ankaraguecue,H,53b531a39a4c94bc
+2006-03-11,clubs,turkey,Mke Ankaraguecue,Rizespor,A,507b1759dca82a20
+2006-03-11,clubs,turkey,Konyaspor,Fenerbahçe,A,60810f5b599aa592
+2006-03-11,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+2006-03-11,clubs,italy,Sampdoria,Inter,A,ec3f12672909af1d
+2006-03-11,clubs,italy,FC Treviso,AC Siena,A,68df5c31b8423813
+2006-03-11,clubs,italy,AC Siena,FC Treviso,H,d56df66c0b1cc750
+2006-03-11,clubs,germany,Wolfsburg,Bayern München,H,193e6f3a65c9e26d
+2006-03-11,clubs,germany,Mainz 05,Borussia M'gladbach,H,209e72d24c4391ad
+2006-03-11,clubs,germany,MSV Duisburg,Hannover 96,H,f27b2943fd2e8983
+2006-03-11,clubs,germany,Hannover 96,MSV Duisburg,A,a36582b1f6b9e3fd
+2006-03-11,clubs,germany,Borussia M'gladbach,Mainz 05,A,ece04803587fb1db
+2006-03-11,clubs,germany,Borussia Dortmund,Stuttgart,A,d5da04739b66c434
+2006-03-11,clubs,germany,1 FC Nuernberg,1 FC Koeln,A,2d772881db7ee61e
+2006-03-11,clubs,germany,1 FC Koeln,1 FC Nuernberg,H,636145dd661f95ad
+2006-03-11,clubs,france,Toulouse,Girondins Bordeaux,A,b65339060b103baf
+2006-03-11,clubs,france,Monaco,FC Sochaux,H,24bcdf7b1e67a5a9
+2006-03-11,clubs,france,Lens,Estac Troyes,H,b6cd71cad93bcccc
+2006-03-11,clubs,france,FC Sochaux,Monaco,A,96a24f08840ded0b
+2006-03-11,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+2006-03-11,clubs,france,Estac Troyes,Lens,A,8cfca02a985fede3
+2006-03-11,clubs,france,As Nancy,PSG,H,1637d0f871dc31d6
+2006-03-11,clubs,france,AC Ajaccio,Rennes,A,ec0766c771a3e41f
+2006-03-11,clubs,england,Wigan Athletic,Sunderland AFC,A,4c5ed5bc7a063eb1
+2006-03-11,clubs,england,West Ham United,Bolton Wanderers,A,c77255001a044529
+2006-03-11,clubs,england,West Bromwich Albion,Birmingham City,A,bb5f2dde4d524fbe
+2006-03-11,clubs,england,Sunderland AFC,Wigan Athletic,H,1c0494cfc987fbe2
+2006-03-11,clubs,england,Portsmouth FC,Manchester City,H,0e414e2940b2e00f
+2006-03-11,clubs,england,Chelsea,Tottenham Hotspur,H,06e220eeec75bc9f
+2006-03-11,clubs,england,Bolton Wanderers,West Ham United,H,cb1c90722e604be3
+2006-03-11,clubs,england,Blackburn Rovers,Aston Villa,H,177b934add30b0cc
+2006-03-11,clubs,england,Birmingham City,West Bromwich Albion,H,8844a67a774f7f08
+2006-03-10,clubs,turkey,Erciyesspor,Manisaspor,H,fc73821be616a68d
+2006-03-09,clubs,UEFA EL,Zenit,Olympique Marseille,A,5d5d2bfa8962df8a
+2006-03-09,clubs,UEFA EL,Udinese,Levski Sofia,H,4e278bbd0184dafa
+2006-03-09,clubs,UEFA EL,US Palermo,FC Schalke 04,H,5cb8cfe5b39d2262
+2006-03-09,clubs,UEFA EL,Strasbourg,Basel,A,989ee598a807eef9
+2006-03-09,clubs,UEFA EL,Sevilla,Lille,A,ef97e4a2ea8c284e
+2006-03-09,clubs,UEFA EL,Real Betis,FCSB,A,e806e84eefcce3ca
+2006-03-09,clubs,UEFA EL,Rapid Bucureşti,Hamburger SV,H,e711c72c81a1a714
+2006-03-09,clubs,UEFA EL,Olympique Marseille,Zenit,H,45f969945a0ae252
+2006-03-09,clubs,UEFA EL,Hamburger SV,Rapid Bucureşti,A,0dad850772c36082
+2006-03-09,clubs,UEFA EL,Basel,Strasbourg,H,714997fe6a44e9ef
+2006-03-07,clubs,germany,1 FC Kaiserslautern,Stuttgart,H,72eeed5d54256544
+2006-03-07,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+2006-03-07,clubs,france,As Nancy,FC Metz,A,1637d0f871dc31d6
+2006-03-07,clubs,UEFA CL,Rangers,Villarreal,A,33cfe3facc380ec0
+2006-03-07,clubs,UEFA CL,Chelsea,FC Barcelona,A,06e220eeec75bc9f
+2006-03-06,clubs,england,Wigan Athletic,Manchester United,H,4c5ed5bc7a063eb1
+2006-03-06,clubs,england,Manchester United,Wigan Athletic,A,bbc299fe9fafd944
+2006-03-05,clubs,turkey,Sivasspor,Erciyesspor,H,e07ffe741a58fbf2
+2006-03-05,clubs,turkey,Rizespor,Konyaspor,A,53b531a39a4c94bc
+2006-03-05,clubs,turkey,Osmanlispor FK,Beşiktaş,A,2b596f06b7272507
+2006-03-05,clubs,turkey,Mke Ankaraguecue,Diyarbakirspor,H,507b1759dca82a20
+2006-03-05,clubs,turkey,Malatyaspor,Genclerbirligi,H,14ce8fc919d0ec21
+2006-03-05,clubs,turkey,Konyaspor,Rizespor,H,60810f5b599aa592
+2006-03-05,clubs,turkey,Gaziantepspor,Denizlispor,H,8c2efdad726cc7f7
+2006-03-05,clubs,turkey,Erciyesspor,Sivasspor,A,fc73821be616a68d
+2006-03-05,clubs,turkey,Diyarbakirspor,Mke Ankaraguecue,A,3829e93988345711
+2006-03-05,clubs,turkey,Denizlispor,Gaziantepspor,A,c3fcaa907edfdea1
+2006-03-05,clubs,spain,Sevilla,Athletic Club,H,ef97e4a2ea8c284e
+2006-03-05,clubs,spain,Real Zaragoza,Real Sociedad,A,3aaf22a01a31d948
+2006-03-05,clubs,spain,Real Betis,Getafe,A,e806e84eefcce3ca
+2006-03-05,clubs,spain,Racing Santander,Mallorca,H,9f3dd6df9820a704
+2006-03-05,clubs,spain,Mallorca,Racing Santander,A,8c73dae68966f7e1
+2006-03-05,clubs,spain,Malaga CF,Valencia,H,910a80f25c09dd58
+2006-03-05,clubs,spain,Getafe,Real Betis,H,c360238071a645bb
+2006-03-05,clubs,spain,Athletic Club,Sevilla,A,3bb43948b1939e13
+2006-03-05,clubs,italy,Udinese,Ascoli Calcio,H,4e278bbd0184dafa
+2006-03-05,clubs,italy,US Palermo,Lecce,A,5cb8cfe5b39d2262
+2006-03-05,clubs,italy,Reggina Calcio,FC Treviso,A,48c3eac51ea31e73
+2006-03-05,clubs,italy,Parma,Acr Messina,A,2b8e14b5da096260
+2006-03-05,clubs,italy,Lecce,US Palermo,H,a89b8409c1616393
+2006-03-05,clubs,italy,Lazio,Chievo Verona,A,a3a101a6432a7b04
+2006-03-05,clubs,italy,FC Treviso,Reggina Calcio,H,68df5c31b8423813
+2006-03-05,clubs,italy,Chievo Verona,Lazio,H,0dd0a7efca1c74ee
+2006-03-05,clubs,italy,Ascoli Calcio,Udinese,A,55fba681b4f8db29
+2006-03-05,clubs,italy,As Livorno,Cagliari,H,7538009d93ee0bad
+2006-03-05,clubs,italy,Acr Messina,Parma,H,bba2d6621def6b04
+2006-03-05,clubs,italy,AC Siena,Acf Fiorentina,A,d56df66c0b1cc750
+2006-03-05,clubs,germany,Wolfsburg,Eintracht Frankfurt,A,193e6f3a65c9e26d
+2006-03-05,clubs,germany,Borussia M'gladbach,Arminia Bielefeld,H,ece04803587fb1db
+2006-03-05,clubs,france,Saint-Étienne,Nantes,H,3f47b14ab780ae8f
+2006-03-05,clubs,france,Olympique Marseille,PSG,A,45f969945a0ae252
+2006-03-05,clubs,france,Estac Troyes,Auxerre,H,8cfca02a985fede3
+2006-03-05,clubs,england,Sunderland AFC,Manchester City,A,1c0494cfc987fbe2
+2006-03-05,clubs,england,Blackburn Rovers,Tottenham Hotspur,A,177b934add30b0cc
+2006-03-04,clubs,turkey,Samsunspor,Galatasaray,A,ae9156800b369f56
+2006-03-04,clubs,spain,Deportivo Alavés,Villarreal,A,f4d7f7b76713f15e
+2006-03-04,clubs,spain,Cadiz CF,Espanyol,H,bd65d0e716a72833
+2006-03-04,clubs,spain,Atlético Madrid,Real Madrid,A,1ef82b6cf3def52f
+2006-03-04,clubs,italy,Sampdoria,Juventus FC,H,ec3f12672909af1d
+2006-03-04,clubs,germany,Mainz 05,Borussia Dortmund,A,209e72d24c4391ad
+2006-03-04,clubs,germany,MSV Duisburg,1 FC Nuernberg,A,f27b2943fd2e8983
+2006-03-04,clubs,germany,Hannover 96,FC Schalke 04,H,a36582b1f6b9e3fd
+2006-03-04,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+2006-03-04,clubs,germany,Borussia Dortmund,Mainz 05,H,d5da04739b66c434
+2006-03-04,clubs,germany,1 FC Nuernberg,MSV Duisburg,H,2d772881db7ee61e
+2006-03-04,clubs,germany,1 FC Koeln,Hertha BSC Berlin,A,636145dd661f95ad
+2006-03-04,clubs,france,Toulouse,As Nancy,H,b65339060b103baf
+2006-03-04,clubs,france,Strasbourg,Rennes,A,989ee598a807eef9
+2006-03-04,clubs,france,Monaco,FC Metz,A,24bcdf7b1e67a5a9
+2006-03-04,clubs,france,Lens,Nice,A,b6cd71cad93bcccc
+2006-03-04,clubs,france,FC Metz,Monaco,H,31dceea6663d8e3c
+2006-03-04,clubs,france,As Nancy,Toulouse,A,1637d0f871dc31d6
+2006-03-04,clubs,france,AC Ajaccio,Olympique Lyon,H,ec0766c771a3e41f
+2006-03-04,clubs,england,West Ham United,Everton,H,c77255001a044529
+2006-03-04,clubs,england,West Bromwich Albion,Chelsea,H,bb5f2dde4d524fbe
+2006-03-04,clubs,england,Portsmouth FC,Aston Villa,A,0e414e2940b2e00f
+2006-03-04,clubs,england,Chelsea,West Bromwich Albion,A,06e220eeec75bc9f
+2006-03-04,clubs,england,Charlton Athletic,Liverpool,A,f6e2879beeb66a51
+2006-03-04,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2006-03-04,clubs,england,Birmingham City,Middlesbrough FC,A,8844a67a774f7f08
+2006-02-26,clubs,turkey,Sivasspor,Trabzonspor,A,e07ffe741a58fbf2
+2006-02-26,clubs,turkey,Samsunspor,Osmanlispor FK,H,ae9156800b369f56
+2006-02-26,clubs,turkey,Rizespor,Kayserispor,H,53b531a39a4c94bc
+2006-02-26,clubs,turkey,Osmanlispor FK,Samsunspor,A,2b596f06b7272507
+2006-02-26,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+2006-02-26,clubs,turkey,Malatyaspor,Denizlispor,A,14ce8fc919d0ec21
+2006-02-26,clubs,turkey,Konyaspor,Diyarbakirspor,A,60810f5b599aa592
+2006-02-26,clubs,turkey,Diyarbakirspor,Konyaspor,H,3829e93988345711
+2006-02-26,clubs,turkey,Denizlispor,Malatyaspor,H,c3fcaa907edfdea1
+2006-02-26,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+2006-02-26,clubs,spain,Real Betis,Real Sociedad,H,e806e84eefcce3ca
+2006-02-26,clubs,spain,Racing Santander,Deportivo Alavés,A,9f3dd6df9820a704
+2006-02-26,clubs,spain,Mallorca,Real Madrid,H,8c73dae68966f7e1
+2006-02-26,clubs,spain,Getafe,Valencia,A,c360238071a645bb
+2006-02-26,clubs,spain,Deportivo Alavés,Racing Santander,H,f4d7f7b76713f15e
+2006-02-26,clubs,spain,Cadiz CF,Celta de Vigo,A,bd65d0e716a72833
+2006-02-26,clubs,spain,Athletic Club,Villarreal,H,3bb43948b1939e13
+2006-02-26,clubs,italy,Udinese,Inter,A,4e278bbd0184dafa
+2006-02-26,clubs,italy,US Palermo,Milan,H,5cb8cfe5b39d2262
+2006-02-26,clubs,italy,Sampdoria,AC Siena,A,ec3f12672909af1d
+2006-02-26,clubs,italy,Lecce,Juventus FC,A,a89b8409c1616393
+2006-02-26,clubs,italy,Lazio,Roma,H,a3a101a6432a7b04
+2006-02-26,clubs,italy,FC Treviso,Empoli,A,68df5c31b8423813
+2006-02-26,clubs,italy,Chievo Verona,Cagliari,A,0dd0a7efca1c74ee
+2006-02-26,clubs,italy,Ascoli Calcio,Acr Messina,H,55fba681b4f8db29
+2006-02-26,clubs,italy,Acr Messina,Ascoli Calcio,A,bba2d6621def6b04
+2006-02-26,clubs,italy,AC Siena,Sampdoria,H,d56df66c0b1cc750
+2006-02-26,clubs,germany,MSV Duisburg,Hertha BSC Berlin,H,f27b2943fd2e8983
+2006-02-26,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+2006-02-26,clubs,france,Strasbourg,Estac Troyes,H,989ee598a807eef9
+2006-02-26,clubs,france,Olympique Marseille,Nice,H,45f969945a0ae252
+2006-02-26,clubs,france,Monaco,Lille,H,24bcdf7b1e67a5a9
+2006-02-26,clubs,france,Lens,AC Ajaccio,H,b6cd71cad93bcccc
+2006-02-26,clubs,france,Estac Troyes,Strasbourg,A,8cfca02a985fede3
+2006-02-26,clubs,france,AC Ajaccio,Lens,A,ec0766c771a3e41f
+2006-02-26,clubs,england,West Bromwich Albion,Middlesbrough FC,H,bb5f2dde4d524fbe
+2006-02-26,clubs,england,Bolton Wanderers,Fulham,H,cb1c90722e604be3
+2006-02-25,clubs,turkey,Gaziantepspor,Erciyesspor,A,8c2efdad726cc7f7
+2006-02-25,clubs,turkey,Erciyesspor,Gaziantepspor,H,fc73821be616a68d
+2006-02-25,clubs,spain,Real Zaragoza,FC Barcelona,H,3aaf22a01a31d948
+2006-02-25,clubs,spain,Malaga CF,Atlético Madrid,A,910a80f25c09dd58
+2006-02-25,clubs,spain,Atlético Madrid,Malaga CF,H,1ef82b6cf3def52f
+2006-02-25,clubs,italy,Reggina Calcio,As Livorno,H,48c3eac51ea31e73
+2006-02-25,clubs,italy,Parma,Acf Fiorentina,H,2b8e14b5da096260
+2006-02-25,clubs,italy,As Livorno,Reggina Calcio,A,7538009d93ee0bad
+2006-02-25,clubs,germany,Wolfsburg,Hannover 96,H,193e6f3a65c9e26d
+2006-02-25,clubs,germany,Mainz 05,1 FC Kaiserslautern,H,209e72d24c4391ad
+2006-02-25,clubs,germany,Hannover 96,Wolfsburg,A,a36582b1f6b9e3fd
+2006-02-25,clubs,germany,Borussia M'gladbach,Werder Bremen,A,ece04803587fb1db
+2006-02-25,clubs,germany,Borussia Dortmund,Arminia Bielefeld,A,d5da04739b66c434
+2006-02-25,clubs,germany,1 FC Nuernberg,FC Schalke 04,A,2d772881db7ee61e
+2006-02-25,clubs,germany,1 FC Koeln,Bayer Leverkusen,H,636145dd661f95ad
+2006-02-25,clubs,germany,1 FC Kaiserslautern,Mainz 05,A,72eeed5d54256544
+2006-02-25,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+2006-02-25,clubs,france,Saint-Étienne,Le Mans FC,A,3f47b14ab780ae8f
+2006-02-25,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+2006-02-25,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+2006-02-25,clubs,france,As Nancy,FC Sochaux,H,1637d0f871dc31d6
+2006-02-25,clubs,england,Sunderland AFC,Birmingham City,A,1c0494cfc987fbe2
+2006-02-25,clubs,england,Portsmouth FC,Chelsea,A,0e414e2940b2e00f
+2006-02-25,clubs,england,Chelsea,Portsmouth FC,H,06e220eeec75bc9f
+2006-02-25,clubs,england,Charlton Athletic,Aston Villa,H,f6e2879beeb66a51
+2006-02-25,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+2006-02-25,clubs,england,Birmingham City,Sunderland AFC,H,8844a67a774f7f08
+2006-02-23,clubs,UEFA EL,Zenit,Rosenborg,H,5d5d2bfa8962df8a
+2006-02-23,clubs,UEFA EL,Udinese,Lens,A,4e278bbd0184dafa
+2006-02-23,clubs,UEFA EL,US Palermo,Slavia Praha,H,5cb8cfe5b39d2262
+2006-02-23,clubs,UEFA EL,Strasbourg,PFC Litex Lovech,H,989ee598a807eef9
+2006-02-23,clubs,UEFA EL,Sevilla,Lokomotiv Moskva,H,ef97e4a2ea8c284e
+2006-02-23,clubs,UEFA EL,Rosenborg,Zenit,A,839e04def0cc0ebb
+2006-02-23,clubs,UEFA EL,Real Betis,AZ,A,e806e84eefcce3ca
+2006-02-23,clubs,UEFA EL,Rapid Bucureşti,Hertha BSC Berlin,H,e711c72c81a1a714
+2006-02-23,clubs,UEFA EL,PFC Litex Lovech,Strasbourg,A,c7d0318edae1d0ae
+2006-02-23,clubs,UEFA EL,Olympique Marseille,Bolton Wanderers,H,45f969945a0ae252
+2006-02-23,clubs,UEFA EL,Monaco,Basel,H,24bcdf7b1e67a5a9
+2006-02-23,clubs,UEFA EL,Lokomotiv Moskva,Sevilla,A,c7321805359be74e
+2006-02-23,clubs,UEFA EL,Lens,Udinese,H,b6cd71cad93bcccc
+2006-02-23,clubs,UEFA EL,Hamburger SV,FC Thun,H,0dad850772c36082
+2006-02-23,clubs,UEFA EL,FC Thun,Hamburger SV,A,bad56708c35f735b
+2006-02-23,clubs,UEFA EL,FC Petrzalka Akademia,Levski Sofia,A,8b771e406c2455db
+2006-02-23,clubs,UEFA EL,Club Brugge,Roma,A,5e38d613966d61f3
+2006-02-23,clubs,UEFA EL,Bolton Wanderers,Olympique Marseille,A,cb1c90722e604be3
+2006-02-23,clubs,UEFA EL,Basel,Monaco,A,714997fe6a44e9ef
+2006-02-22,clubs,england,Charlton Athletic,Newcastle United,A,f6e2879beeb66a51
+2006-02-22,clubs,UEFA CL,Rangers,Villarreal,H,33cfe3facc380ec0
+2006-02-22,clubs,UEFA CL,Chelsea,FC Barcelona,H,06e220eeec75bc9f
+2006-02-19,clubs,turkey,Sivasspor,Galatasaray,H,e07ffe741a58fbf2
+2006-02-19,clubs,turkey,Samsunspor,Manisaspor,A,ae9156800b369f56
+2006-02-19,clubs,turkey,Mke Ankaraguecue,Denizlispor,H,507b1759dca82a20
+2006-02-19,clubs,turkey,Malatyaspor,Erciyesspor,H,14ce8fc919d0ec21
+2006-02-19,clubs,turkey,Konyaspor,Genclerbirligi,H,60810f5b599aa592
+2006-02-19,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+2006-02-19,clubs,turkey,Erciyesspor,Malatyaspor,A,fc73821be616a68d
+2006-02-19,clubs,turkey,Diyarbakirspor,Kayserispor,A,3829e93988345711
+2006-02-19,clubs,turkey,Denizlispor,Mke Ankaraguecue,A,c3fcaa907edfdea1
+2006-02-19,clubs,spain,Real Zaragoza,Deportivo La Coruna,A,3aaf22a01a31d948
+2006-02-19,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+2006-02-19,clubs,spain,Mallorca,Malaga CF,A,8c73dae68966f7e1
+2006-02-19,clubs,spain,Malaga CF,Mallorca,H,910a80f25c09dd58
+2006-02-19,clubs,spain,Getafe,Atlético Madrid,H,c360238071a645bb
+2006-02-19,clubs,spain,Cadiz CF,Osasuna,H,bd65d0e716a72833
+2006-02-19,clubs,spain,Atlético Madrid,Getafe,A,1ef82b6cf3def52f
+2006-02-19,clubs,spain,Athletic Club,Racing Santander,A,3bb43948b1939e13
+2006-02-19,clubs,italy,Udinese,AC Siena,H,4e278bbd0184dafa
+2006-02-19,clubs,italy,US Palermo,Chievo Verona,A,5cb8cfe5b39d2262
+2006-02-19,clubs,italy,Sampdoria,Ascoli Calcio,H,ec3f12672909af1d
+2006-02-19,clubs,italy,Reggina Calcio,Lecce,A,48c3eac51ea31e73
+2006-02-19,clubs,italy,Parma,FC Treviso,A,2b8e14b5da096260
+2006-02-19,clubs,italy,Lecce,Reggina Calcio,H,a89b8409c1616393
+2006-02-19,clubs,italy,Lazio,Acf Fiorentina,A,a3a101a6432a7b04
+2006-02-19,clubs,italy,FC Treviso,Parma,H,68df5c31b8423813
+2006-02-19,clubs,italy,Chievo Verona,US Palermo,H,0dd0a7efca1c74ee
+2006-02-19,clubs,italy,Ascoli Calcio,Sampdoria,A,55fba681b4f8db29
+2006-02-19,clubs,italy,AC Siena,Udinese,A,d56df66c0b1cc750
+2006-02-19,clubs,germany,Mainz 05,Stuttgart,A,209e72d24c4391ad
+2006-02-19,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+2006-02-19,clubs,france,Olympique Marseille,FC Metz,A,45f969945a0ae252
+2006-02-19,clubs,france,FC Metz,Olympique Marseille,H,31dceea6663d8e3c
+2006-02-19,clubs,england,Wigan Athletic,Tottenham Hotspur,A,4c5ed5bc7a063eb1
+2006-02-18,clubs,turkey,Osmanlispor FK,Fenerbahçe,H,2b596f06b7272507
+2006-02-18,clubs,spain,Sevilla,Celta de Vigo,H,ef97e4a2ea8c284e
+2006-02-18,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+2006-02-18,clubs,spain,Deportivo Alavés,Real Madrid,A,f4d7f7b76713f15e
+2006-02-18,clubs,italy,As Livorno,Inter,H,7538009d93ee0bad
+2006-02-18,clubs,italy,Acr Messina,Juventus FC,H,bba2d6621def6b04
+2006-02-18,clubs,germany,Wolfsburg,1 FC Nuernberg,A,193e6f3a65c9e26d
+2006-02-18,clubs,germany,MSV Duisburg,Bayer Leverkusen,A,f27b2943fd2e8983
+2006-02-18,clubs,germany,Hannover 96,Bayern München,H,a36582b1f6b9e3fd
+2006-02-18,clubs,germany,Borussia M'gladbach,1 FC Koeln,H,ece04803587fb1db
+2006-02-18,clubs,germany,Borussia Dortmund,Werder Bremen,H,d5da04739b66c434
+2006-02-18,clubs,germany,1 FC Nuernberg,Wolfsburg,H,2d772881db7ee61e
+2006-02-18,clubs,germany,1 FC Koeln,Borussia M'gladbach,A,636145dd661f95ad
+2006-02-18,clubs,germany,1 FC Kaiserslautern,Arminia Bielefeld,H,72eeed5d54256544
+2006-02-18,clubs,france,Toulouse,Strasbourg,H,b65339060b103baf
+2006-02-18,clubs,france,Strasbourg,Toulouse,A,989ee598a807eef9
+2006-02-18,clubs,france,Saint-Étienne,Lille,H,3f47b14ab780ae8f
+2006-02-18,clubs,france,Monaco,Nice,A,24bcdf7b1e67a5a9
+2006-02-18,clubs,france,Lens,Rennes,A,b6cd71cad93bcccc
+2006-02-18,clubs,france,FC Sochaux,Auxerre,H,96a24f08840ded0b
+2006-02-18,clubs,france,Estac Troyes,As Nancy,H,8cfca02a985fede3
+2006-02-18,clubs,france,As Nancy,Estac Troyes,A,1637d0f871dc31d6
+2006-02-18,clubs,france,AC Ajaccio,Girondins Bordeaux,H,ec0766c771a3e41f
+2006-02-17,clubs,turkey,Rizespor,Beşiktaş,A,53b531a39a4c94bc
+2006-02-16,clubs,UEFA EL,US Palermo,Slavia Praha,A,5cb8cfe5b39d2262
+2006-02-16,clubs,UEFA EL,Hamburger SV,FC Thun,A,0dad850772c36082
+2006-02-16,clubs,UEFA EL,FC Thun,Hamburger SV,H,bad56708c35f735b
+2006-02-15,clubs,england,Sunderland AFC,Blackburn Rovers,A,1c0494cfc987fbe2
+2006-02-15,clubs,england,Blackburn Rovers,Sunderland AFC,H,177b934add30b0cc
+2006-02-15,clubs,UEFA EL,Zenit,Rosenborg,A,5d5d2bfa8962df8a
+2006-02-15,clubs,UEFA EL,Udinese,Lens,H,4e278bbd0184dafa
+2006-02-15,clubs,UEFA EL,Strasbourg,PFC Litex Lovech,A,989ee598a807eef9
+2006-02-15,clubs,UEFA EL,Sevilla,Lokomotiv Moskva,A,ef97e4a2ea8c284e
+2006-02-15,clubs,UEFA EL,Rosenborg,Zenit,H,839e04def0cc0ebb
+2006-02-15,clubs,UEFA EL,Real Betis,AZ,H,e806e84eefcce3ca
+2006-02-15,clubs,UEFA EL,Rapid Bucureşti,Hertha BSC Berlin,A,e711c72c81a1a714
+2006-02-15,clubs,UEFA EL,PFC Litex Lovech,Strasbourg,H,c7d0318edae1d0ae
+2006-02-15,clubs,UEFA EL,Olympique Marseille,Bolton Wanderers,A,45f969945a0ae252
+2006-02-15,clubs,UEFA EL,Monaco,Basel,A,24bcdf7b1e67a5a9
+2006-02-15,clubs,UEFA EL,Lokomotiv Moskva,Sevilla,H,c7321805359be74e
+2006-02-15,clubs,UEFA EL,Lens,Udinese,A,b6cd71cad93bcccc
+2006-02-15,clubs,UEFA EL,FC Petrzalka Akademia,Levski Sofia,H,8b771e406c2455db
+2006-02-15,clubs,UEFA EL,Club Brugge,Roma,H,5e38d613966d61f3
+2006-02-15,clubs,UEFA EL,Bolton Wanderers,Olympique Marseille,H,cb1c90722e604be3
+2006-02-15,clubs,UEFA EL,Basel,Monaco,H,714997fe6a44e9ef
+2006-02-14,clubs,france,Saint-Étienne,Nice,H,3f47b14ab780ae8f
+2006-02-14,clubs,france,Estac Troyes,Nantes,A,8cfca02a985fede3
+2006-02-13,clubs,england,West Ham United,Birmingham City,H,c77255001a044529
+2006-02-13,clubs,england,Birmingham City,West Ham United,A,8844a67a774f7f08
+2006-02-12,clubs,turkey,Rizespor,Osmanlispor FK,H,53b531a39a4c94bc
+2006-02-12,clubs,turkey,Osmanlispor FK,Rizespor,A,2b596f06b7272507
+2006-02-12,clubs,turkey,Malatyaspor,Trabzonspor,A,14ce8fc919d0ec21
+2006-02-12,clubs,turkey,Konyaspor,Denizlispor,A,60810f5b599aa592
+2006-02-12,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+2006-02-12,clubs,turkey,Denizlispor,Konyaspor,H,c3fcaa907edfdea1
+2006-02-12,clubs,spain,Real Betis,Deportivo La Coruna,H,e806e84eefcce3ca
+2006-02-12,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+2006-02-12,clubs,spain,Mallorca,Getafe,H,8c73dae68966f7e1
+2006-02-12,clubs,spain,Malaga CF,Deportivo Alavés,A,910a80f25c09dd58
+2006-02-12,clubs,spain,Getafe,Mallorca,A,c360238071a645bb
+2006-02-12,clubs,spain,Deportivo Alavés,Malaga CF,H,f4d7f7b76713f15e
+2006-02-12,clubs,spain,Atlético Madrid,Real Sociedad,H,1ef82b6cf3def52f
+2006-02-12,clubs,italy,US Palermo,Empoli,A,5cb8cfe5b39d2262
+2006-02-12,clubs,italy,Sampdoria,Acr Messina,H,ec3f12672909af1d
+2006-02-12,clubs,italy,Reggina Calcio,Milan,H,48c3eac51ea31e73
+2006-02-12,clubs,italy,Parma,Ascoli Calcio,H,2b8e14b5da096260
+2006-02-12,clubs,italy,Lecce,Cagliari,A,a89b8409c1616393
+2006-02-12,clubs,italy,Ascoli Calcio,Parma,A,55fba681b4f8db29
+2006-02-12,clubs,italy,As Livorno,Acf Fiorentina,H,7538009d93ee0bad
+2006-02-12,clubs,italy,Acr Messina,Sampdoria,A,bba2d6621def6b04
+2006-02-12,clubs,italy,AC Siena,Roma,H,d56df66c0b1cc750
+2006-02-12,clubs,germany,Borussia Dortmund,1 FC Koeln,A,d5da04739b66c434
+2006-02-12,clubs,germany,1 FC Nuernberg,Bayern München,A,2d772881db7ee61e
+2006-02-12,clubs,germany,1 FC Koeln,Borussia Dortmund,H,636145dd661f95ad
+2006-02-12,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+2006-02-12,clubs,france,Olympique Marseille,Toulouse,H,45f969945a0ae252
+2006-02-12,clubs,england,Sunderland AFC,Tottenham Hotspur,H,1c0494cfc987fbe2
+2006-02-12,clubs,england,Charlton Athletic,Manchester City,A,f6e2879beeb66a51
+2006-02-11,clubs,turkey,Sivasspor,Manisaspor,A,e07ffe741a58fbf2
+2006-02-11,clubs,turkey,Samsunspor,Fenerbahçe,H,ae9156800b369f56
+2006-02-11,clubs,turkey,Mke Ankaraguecue,Erciyesspor,A,507b1759dca82a20
+2006-02-11,clubs,turkey,Erciyesspor,Mke Ankaraguecue,H,fc73821be616a68d
+2006-02-11,clubs,spain,Sevilla,Cadiz CF,A,ef97e4a2ea8c284e
+2006-02-11,clubs,spain,Real Zaragoza,Osasuna,A,3aaf22a01a31d948
+2006-02-11,clubs,spain,Cadiz CF,Sevilla,H,bd65d0e716a72833
+2006-02-11,clubs,spain,Athletic Club,Real Madrid,H,3bb43948b1939e13
+2006-02-11,clubs,italy,Udinese,Lazio,A,4e278bbd0184dafa
+2006-02-11,clubs,italy,Lazio,Udinese,H,a3a101a6432a7b04
+2006-02-11,clubs,italy,FC Treviso,Chievo Verona,H,68df5c31b8423813
+2006-02-11,clubs,italy,Chievo Verona,FC Treviso,A,0dd0a7efca1c74ee
+2006-02-11,clubs,germany,Wolfsburg,Hertha BSC Berlin,H,193e6f3a65c9e26d
+2006-02-11,clubs,germany,Mainz 05,Hamburger SV,A,209e72d24c4391ad
+2006-02-11,clubs,germany,MSV Duisburg,Borussia M'gladbach,H,f27b2943fd2e8983
+2006-02-11,clubs,germany,Hannover 96,Eintracht Frankfurt,A,a36582b1f6b9e3fd
+2006-02-11,clubs,germany,Hamburger SV,Mainz 05,H,0dad850772c36082
+2006-02-11,clubs,germany,Borussia M'gladbach,MSV Duisburg,A,ece04803587fb1db
+2006-02-11,clubs,germany,1 FC Kaiserslautern,Werder Bremen,A,72eeed5d54256544
+2006-02-11,clubs,france,Strasbourg,AC Ajaccio,H,989ee598a807eef9
+2006-02-11,clubs,france,Saint-Étienne,As Nancy,A,3f47b14ab780ae8f
+2006-02-11,clubs,france,Monaco,Estac Troyes,H,24bcdf7b1e67a5a9
+2006-02-11,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+2006-02-11,clubs,france,FC Sochaux,Nantes,A,96a24f08840ded0b
+2006-02-11,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+2006-02-11,clubs,france,Estac Troyes,Monaco,A,8cfca02a985fede3
+2006-02-11,clubs,france,As Nancy,Saint-Étienne,H,1637d0f871dc31d6
+2006-02-11,clubs,france,AC Ajaccio,Strasbourg,A,ec0766c771a3e41f
+2006-02-11,clubs,england,Wigan Athletic,Liverpool,H,4c5ed5bc7a063eb1
+2006-02-11,clubs,england,West Bromwich Albion,Fulham,A,bb5f2dde4d524fbe
+2006-02-11,clubs,england,Portsmouth FC,Manchester United,H,0e414e2940b2e00f
+2006-02-11,clubs,england,Manchester United,Portsmouth FC,A,bbc299fe9fafd944
+2006-02-11,clubs,england,Chelsea,Middlesbrough FC,A,06e220eeec75bc9f
+2006-02-11,clubs,england,Bolton Wanderers,Arsenal FC,A,cb1c90722e604be3
+2006-02-11,clubs,england,Blackburn Rovers,Everton,A,177b934add30b0cc
+2006-02-10,clubs,turkey,Diyarbakirspor,Beşiktaş,H,3829e93988345711
+2006-02-08,clubs,italy,Udinese,Reggina Calcio,H,4e278bbd0184dafa
+2006-02-08,clubs,italy,US Palermo,Lazio,H,5cb8cfe5b39d2262
+2006-02-08,clubs,italy,Sampdoria,Chievo Verona,A,ec3f12672909af1d
+2006-02-08,clubs,italy,Reggina Calcio,Udinese,A,48c3eac51ea31e73
+2006-02-08,clubs,italy,Parma,Juventus FC,A,2b8e14b5da096260
+2006-02-08,clubs,italy,Lecce,Empoli,H,a89b8409c1616393
+2006-02-08,clubs,italy,Lazio,US Palermo,A,a3a101a6432a7b04
+2006-02-08,clubs,italy,FC Treviso,Milan,A,68df5c31b8423813
+2006-02-08,clubs,italy,Chievo Verona,Sampdoria,H,0dd0a7efca1c74ee
+2006-02-08,clubs,italy,Ascoli Calcio,As Livorno,H,55fba681b4f8db29
+2006-02-08,clubs,italy,As Livorno,Ascoli Calcio,A,7538009d93ee0bad
+2006-02-08,clubs,italy,Acr Messina,AC Siena,H,bba2d6621def6b04
+2006-02-08,clubs,italy,AC Siena,Acr Messina,A,d56df66c0b1cc750
+2006-02-08,clubs,germany,Wolfsburg,Bayer Leverkusen,A,193e6f3a65c9e26d
+2006-02-08,clubs,germany,Stuttgart,Werder Bremen,H,b51c28406af491db
+2006-02-08,clubs,germany,Hannover 96,Hamburger SV,H,a36582b1f6b9e3fd
+2006-02-08,clubs,germany,Hamburger SV,Hannover 96,A,0dad850772c36082
+2006-02-08,clubs,germany,Borussia M'gladbach,FC Schalke 04,H,ece04803587fb1db
+2006-02-08,clubs,germany,1 FC Nuernberg,Eintracht Frankfurt,H,2d772881db7ee61e
+2006-02-08,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+2006-02-08,clubs,england,Charlton Athletic,Liverpool,H,f6e2879beeb66a51
+2006-02-07,clubs,germany,Mainz 05,Arminia Bielefeld,H,209e72d24c4391ad
+2006-02-07,clubs,germany,MSV Duisburg,Borussia Dortmund,A,f27b2943fd2e8983
+2006-02-07,clubs,germany,Borussia Dortmund,MSV Duisburg,H,d5da04739b66c434
+2006-02-07,clubs,germany,1 FC Koeln,1 FC Kaiserslautern,A,636145dd661f95ad
+2006-02-07,clubs,germany,1 FC Kaiserslautern,1 FC Koeln,H,72eeed5d54256544
+2006-02-05,clubs,turkey,Sivasspor,Samsunspor,H,e07ffe741a58fbf2
+2006-02-05,clubs,turkey,Samsunspor,Sivasspor,A,ae9156800b369f56
+2006-02-05,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+2006-02-05,clubs,turkey,Malatyaspor,Galatasaray,H,14ce8fc919d0ec21
+2006-02-05,clubs,turkey,Konyaspor,Erciyesspor,H,60810f5b599aa592
+2006-02-05,clubs,turkey,Gaziantepspor,Manisaspor,H,8c2efdad726cc7f7
+2006-02-05,clubs,turkey,Erciyesspor,Konyaspor,A,fc73821be616a68d
+2006-02-05,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+2006-02-05,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+2006-02-05,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+2006-02-05,clubs,spain,Racing Santander,Celta de Vigo,H,9f3dd6df9820a704
+2006-02-05,clubs,spain,Mallorca,Real Sociedad,A,8c73dae68966f7e1
+2006-02-05,clubs,spain,Getafe,Deportivo Alavés,H,c360238071a645bb
+2006-02-05,clubs,spain,Deportivo Alavés,Getafe,A,f4d7f7b76713f15e
+2006-02-05,clubs,spain,Cadiz CF,Villarreal,A,bd65d0e716a72833
+2006-02-05,clubs,spain,Atlético Madrid,FC Barcelona,A,1ef82b6cf3def52f
+2006-02-05,clubs,italy,Udinese,Juventus FC,A,4e278bbd0184dafa
+2006-02-05,clubs,italy,US Palermo,Reggina Calcio,A,5cb8cfe5b39d2262
+2006-02-05,clubs,italy,Sampdoria,FC Treviso,H,ec3f12672909af1d
+2006-02-05,clubs,italy,Reggina Calcio,US Palermo,H,48c3eac51ea31e73
+2006-02-05,clubs,italy,Lecce,Acf Fiorentina,A,a89b8409c1616393
+2006-02-05,clubs,italy,Lazio,Milan,H,a3a101a6432a7b04
+2006-02-05,clubs,italy,FC Treviso,Sampdoria,A,68df5c31b8423813
+2006-02-05,clubs,italy,Chievo Verona,Inter,A,0dd0a7efca1c74ee
+2006-02-05,clubs,italy,Acr Messina,As Livorno,A,bba2d6621def6b04
+2006-02-05,clubs,germany,Wolfsburg,Borussia M'gladbach,H,193e6f3a65c9e26d
+2006-02-05,clubs,germany,Hannover 96,1 FC Nuernberg,H,a36582b1f6b9e3fd
+2006-02-05,clubs,germany,Borussia M'gladbach,Wolfsburg,A,ece04803587fb1db
+2006-02-05,clubs,germany,1 FC Nuernberg,Hannover 96,A,2d772881db7ee61e
+2006-02-05,clubs,france,Olympique Marseille,Estac Troyes,A,45f969945a0ae252
+2006-02-05,clubs,france,Estac Troyes,Olympique Marseille,H,8cfca02a985fede3
+2006-02-05,clubs,england,Chelsea,Liverpool,H,06e220eeec75bc9f
+2006-02-05,clubs,england,Charlton Athletic,Tottenham Hotspur,A,f6e2879beeb66a51
+2006-02-04,clubs,turkey,Osmanlispor FK,Diyarbakirspor,H,2b596f06b7272507
+2006-02-04,clubs,turkey,Diyarbakirspor,Osmanlispor FK,A,3829e93988345711
+2006-02-04,clubs,turkey,Denizlispor,Kayserispor,A,c3fcaa907edfdea1
+2006-02-04,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+2006-02-04,clubs,spain,Athletic Club,Malaga CF,A,3bb43948b1939e13
+2006-02-04,clubs,italy,Parma,Roma,H,2b8e14b5da096260
+2006-02-04,clubs,italy,Ascoli Calcio,AC Siena,A,55fba681b4f8db29
+2006-02-04,clubs,italy,AC Siena,Ascoli Calcio,H,d56df66c0b1cc750
+2006-02-04,clubs,germany,Stuttgart,1 FC Koeln,A,b51c28406af491db
+2006-02-04,clubs,germany,Mainz 05,Werder Bremen,A,209e72d24c4391ad
+2006-02-04,clubs,germany,MSV Duisburg,1 FC Kaiserslautern,H,f27b2943fd2e8983
+2006-02-04,clubs,germany,Hamburger SV,Arminia Bielefeld,H,0dad850772c36082
+2006-02-04,clubs,germany,Borussia Dortmund,FC Schalke 04,A,d5da04739b66c434
+2006-02-04,clubs,germany,1 FC Koeln,Stuttgart,H,636145dd661f95ad
+2006-02-04,clubs,germany,1 FC Kaiserslautern,MSV Duisburg,A,72eeed5d54256544
+2006-02-04,clubs,france,Toulouse,Nantes,H,b65339060b103baf
+2006-02-04,clubs,france,Strasbourg,Lens,A,989ee598a807eef9
+2006-02-04,clubs,france,Saint-Étienne,PSG,A,3f47b14ab780ae8f
+2006-02-04,clubs,france,Monaco,Rennes,A,24bcdf7b1e67a5a9
+2006-02-04,clubs,france,Lens,Strasbourg,H,b6cd71cad93bcccc
+2006-02-04,clubs,france,FC Sochaux,Le Mans FC,H,96a24f08840ded0b
+2006-02-04,clubs,france,AC Ajaccio,Auxerre,H,ec0766c771a3e41f
+2006-02-04,clubs,england,Wigan Athletic,Bolton Wanderers,A,4c5ed5bc7a063eb1
+2006-02-04,clubs,england,West Ham United,Sunderland AFC,H,c77255001a044529
+2006-02-04,clubs,england,West Bromwich Albion,Blackburn Rovers,H,bb5f2dde4d524fbe
+2006-02-04,clubs,england,Sunderland AFC,West Ham United,A,1c0494cfc987fbe2
+2006-02-04,clubs,england,Portsmouth FC,Newcastle United,A,0e414e2940b2e00f
+2006-02-04,clubs,england,Manchester United,Fulham,H,bbc299fe9fafd944
+2006-02-04,clubs,england,Bolton Wanderers,Wigan Athletic,H,cb1c90722e604be3
+2006-02-04,clubs,england,Blackburn Rovers,West Bromwich Albion,A,177b934add30b0cc
+2006-02-04,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08
+2006-02-03,clubs,turkey,Rizespor,Fenerbahçe,A,53b531a39a4c94bc
+2006-02-01,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+2006-02-01,clubs,france,Saint-Étienne,Toulouse,H,3f47b14ab780ae8f
+2006-02-01,clubs,england,West Ham United,Arsenal FC,A,c77255001a044529
+2006-02-01,clubs,england,Portsmouth FC,Bolton Wanderers,H,0e414e2940b2e00f
+2006-02-01,clubs,england,Manchester United,Blackburn Rovers,A,bbc299fe9fafd944
+2006-02-01,clubs,england,Chelsea,Aston Villa,A,06e220eeec75bc9f
+2006-02-01,clubs,england,Bolton Wanderers,Portsmouth FC,A,cb1c90722e604be3
+2006-02-01,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+2006-02-01,clubs,england,Birmingham City,Liverpool,A,8844a67a774f7f08
+2006-01-31,clubs,england,Wigan Athletic,Everton,H,4c5ed5bc7a063eb1
+2006-01-31,clubs,england,West Bromwich Albion,Charlton Athletic,A,bb5f2dde4d524fbe
+2006-01-31,clubs,england,Sunderland AFC,Middlesbrough FC,H,1c0494cfc987fbe2
+2006-01-31,clubs,england,Charlton Athletic,West Bromwich Albion,H,f6e2879beeb66a51
+2006-01-29,clubs,spain,Sevilla,Villarreal,H,ef97e4a2ea8c284e
+2006-01-29,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+2006-01-29,clubs,spain,Real Betis,Osasuna,A,e806e84eefcce3ca
+2006-01-29,clubs,spain,Mallorca,FC Barcelona,H,8c73dae68966f7e1
+2006-01-29,clubs,spain,Malaga CF,Espanyol,A,910a80f25c09dd58
+2006-01-29,clubs,spain,Deportivo Alavés,Real Sociedad,H,f4d7f7b76713f15e
+2006-01-29,clubs,italy,Udinese,Acf Fiorentina,H,4e278bbd0184dafa
+2006-01-29,clubs,italy,Reggina Calcio,Chievo Verona,A,48c3eac51ea31e73
+2006-01-29,clubs,italy,Parma,Empoli,A,2b8e14b5da096260
+2006-01-29,clubs,italy,Lecce,Inter,H,a89b8409c1616393
+2006-01-29,clubs,italy,Lazio,FC Treviso,A,a3a101a6432a7b04
+2006-01-29,clubs,italy,FC Treviso,Lazio,H,68df5c31b8423813
+2006-01-29,clubs,italy,Chievo Verona,Reggina Calcio,H,0dd0a7efca1c74ee
+2006-01-29,clubs,italy,Ascoli Calcio,Juventus FC,H,55fba681b4f8db29
+2006-01-29,clubs,italy,Acr Messina,Cagliari,H,bba2d6621def6b04
+2006-01-29,clubs,germany,1 FC Kaiserslautern,FC Schalke 04,H,72eeed5d54256544
+2006-01-29,clubs,france,FC Metz,Lille,A,31dceea6663d8e3c
+2006-01-28,clubs,spain,Racing Santander,Cadiz CF,A,9f3dd6df9820a704
+2006-01-28,clubs,spain,Getafe,Athletic Club,A,c360238071a645bb
+2006-01-28,clubs,spain,Cadiz CF,Racing Santander,H,bd65d0e716a72833
+2006-01-28,clubs,spain,Atlético Madrid,Deportivo La Coruna,H,1ef82b6cf3def52f
+2006-01-28,clubs,spain,Athletic Club,Getafe,H,3bb43948b1939e13
+2006-01-28,clubs,italy,US Palermo,AC Siena,H,5cb8cfe5b39d2262
+2006-01-28,clubs,italy,Sampdoria,Milan,A,ec3f12672909af1d
+2006-01-28,clubs,italy,AC Siena,US Palermo,A,d56df66c0b1cc750
+2006-01-28,clubs,germany,Wolfsburg,Borussia Dortmund,A,193e6f3a65c9e26d
+2006-01-28,clubs,germany,Stuttgart,MSV Duisburg,H,b51c28406af491db
+2006-01-28,clubs,germany,Mainz 05,1 FC Koeln,H,209e72d24c4391ad
+2006-01-28,clubs,germany,MSV Duisburg,Stuttgart,A,f27b2943fd2e8983
+2006-01-28,clubs,germany,Hannover 96,Hertha BSC Berlin,A,a36582b1f6b9e3fd
+2006-01-28,clubs,germany,Hamburger SV,1 FC Nuernberg,A,0dad850772c36082
+2006-01-28,clubs,germany,Borussia Dortmund,Wolfsburg,H,d5da04739b66c434
+2006-01-28,clubs,germany,1 FC Nuernberg,Hamburger SV,H,2d772881db7ee61e
+2006-01-28,clubs,germany,1 FC Koeln,Mainz 05,A,636145dd661f95ad
+2006-01-28,clubs,france,Toulouse,Le Mans FC,A,b65339060b103baf
+2006-01-28,clubs,france,Olympique Marseille,FC Sochaux,H,45f969945a0ae252
+2006-01-28,clubs,france,Lens,Girondins Bordeaux,A,b6cd71cad93bcccc
+2006-01-28,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+2006-01-28,clubs,france,As Nancy,AC Ajaccio,H,1637d0f871dc31d6
+2006-01-28,clubs,france,AC Ajaccio,As Nancy,A,ec0766c771a3e41f
+2006-01-27,clubs,germany,Borussia M'gladbach,Bayern München,H,ece04803587fb1db
+2006-01-23,clubs,england,West Ham United,Fulham,H,c77255001a044529
+2006-01-22,clubs,turkey,Sivasspor,Malatyaspor,A,e07ffe741a58fbf2
+2006-01-22,clubs,turkey,Samsunspor,Gaziantepspor,A,ae9156800b369f56
+2006-01-22,clubs,turkey,Rizespor,Diyarbakirspor,H,53b531a39a4c94bc
+2006-01-22,clubs,turkey,Osmanlispor FK,Denizlispor,H,2b596f06b7272507
+2006-01-22,clubs,turkey,Malatyaspor,Sivasspor,H,14ce8fc919d0ec21
+2006-01-22,clubs,turkey,Konyaspor,Galatasaray,H,60810f5b599aa592
+2006-01-22,clubs,turkey,Gaziantepspor,Samsunspor,H,8c2efdad726cc7f7
+2006-01-22,clubs,turkey,Diyarbakirspor,Rizespor,A,3829e93988345711
+2006-01-22,clubs,turkey,Denizlispor,Osmanlispor FK,A,c3fcaa907edfdea1
+2006-01-22,clubs,spain,Sevilla,Racing Santander,A,ef97e4a2ea8c284e
+2006-01-22,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+2006-01-22,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2006-01-22,clubs,spain,Mallorca,Deportivo La Coruna,A,8c73dae68966f7e1
+2006-01-22,clubs,spain,Malaga CF,Celta de Vigo,H,910a80f25c09dd58
+2006-01-22,clubs,spain,Getafe,Espanyol,H,c360238071a645bb
+2006-01-22,clubs,spain,Deportivo Alavés,FC Barcelona,A,f4d7f7b76713f15e
+2006-01-22,clubs,spain,Athletic Club,Real Sociedad,A,3bb43948b1939e13
+2006-01-22,clubs,italy,Udinese,Roma,H,4e278bbd0184dafa
+2006-01-22,clubs,italy,Sampdoria,Reggina Calcio,A,ec3f12672909af1d
+2006-01-22,clubs,italy,Reggina Calcio,Sampdoria,H,48c3eac51ea31e73
+2006-01-22,clubs,italy,Parma,Chievo Verona,H,2b8e14b5da096260
+2006-01-22,clubs,italy,Lecce,Ascoli Calcio,A,a89b8409c1616393
+2006-01-22,clubs,italy,FC Treviso,As Livorno,A,68df5c31b8423813
+2006-01-22,clubs,italy,Chievo Verona,Parma,A,0dd0a7efca1c74ee
+2006-01-22,clubs,italy,Ascoli Calcio,Lecce,H,55fba681b4f8db29
+2006-01-22,clubs,italy,Acr Messina,Acf Fiorentina,A,bba2d6621def6b04
+2006-01-22,clubs,italy,AC Siena,Milan,H,d56df66c0b1cc750
+2006-01-22,clubs,france,Monaco,Lens,A,24bcdf7b1e67a5a9
+2006-01-22,clubs,france,Lens,Monaco,H,b6cd71cad93bcccc
+2006-01-22,clubs,england,Manchester United,Liverpool,H,bbc299fe9fafd944
+2006-01-22,clubs,england,Chelsea,Charlton Athletic,H,06e220eeec75bc9f
+2006-01-22,clubs,england,Charlton Athletic,Chelsea,A,f6e2879beeb66a51
+2006-01-21,clubs,turkey,Mke Ankaraguecue,Manisaspor,H,507b1759dca82a20
+2006-01-21,clubs,turkey,Erciyesspor,Beşiktaş,A,fc73821be616a68d
+2006-01-21,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+2006-01-21,clubs,spain,Cadiz CF,Real Madrid,A,bd65d0e716a72833
+2006-01-21,clubs,spain,Atlético Madrid,Real Zaragoza,A,1ef82b6cf3def52f
+2006-01-21,clubs,italy,US Palermo,Inter,A,5cb8cfe5b39d2262
+2006-01-21,clubs,italy,Lazio,Cagliari,H,a3a101a6432a7b04
+2006-01-21,clubs,france,Toulouse,Lille,H,b65339060b103baf
+2006-01-21,clubs,france,Strasbourg,Girondins Bordeaux,A,989ee598a807eef9
+2006-01-21,clubs,france,Saint-Étienne,FC Sochaux,A,3f47b14ab780ae8f
+2006-01-21,clubs,france,Olympique Marseille,AC Ajaccio,A,45f969945a0ae252
+2006-01-21,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+2006-01-21,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+2006-01-21,clubs,france,Estac Troyes,Le Mans FC,H,8cfca02a985fede3
+2006-01-21,clubs,france,As Nancy,Rennes,A,1637d0f871dc31d6
+2006-01-21,clubs,france,AC Ajaccio,Olympique Marseille,H,ec0766c771a3e41f
+2006-01-21,clubs,england,Wigan Athletic,Middlesbrough FC,A,4c5ed5bc7a063eb1
+2006-01-21,clubs,england,West Bromwich Albion,Sunderland AFC,H,bb5f2dde4d524fbe
+2006-01-21,clubs,england,Sunderland AFC,West Bromwich Albion,A,1c0494cfc987fbe2
+2006-01-21,clubs,england,Portsmouth FC,Birmingham City,A,0e414e2940b2e00f
+2006-01-21,clubs,england,Bolton Wanderers,Manchester City,H,cb1c90722e604be3
+2006-01-21,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+2006-01-21,clubs,england,Birmingham City,Portsmouth FC,H,8844a67a774f7f08
+2006-01-18,clubs,italy,Udinese,Empoli,A,4e278bbd0184dafa
+2006-01-18,clubs,italy,US Palermo,Parma,H,5cb8cfe5b39d2262
+2006-01-18,clubs,italy,Sampdoria,Acf Fiorentina,H,ec3f12672909af1d
+2006-01-18,clubs,italy,Reggina Calcio,Roma,A,48c3eac51ea31e73
+2006-01-18,clubs,italy,Parma,US Palermo,A,2b8e14b5da096260
+2006-01-18,clubs,italy,Lecce,As Livorno,H,a89b8409c1616393
+2006-01-18,clubs,italy,Lazio,Acr Messina,A,a3a101a6432a7b04
+2006-01-18,clubs,italy,FC Treviso,Inter,H,68df5c31b8423813
+2006-01-18,clubs,italy,Empoli,Udinese,H,a41dcbdf856bdb5a
+2006-01-18,clubs,italy,Chievo Verona,Juventus FC,H,0dd0a7efca1c74ee
+2006-01-18,clubs,italy,Ascoli Calcio,Milan,A,55fba681b4f8db29
+2006-01-18,clubs,italy,Acr Messina,Lazio,H,bba2d6621def6b04
+2006-01-18,clubs,italy,AC Siena,Cagliari,A,d56df66c0b1cc750
+2006-01-15,clubs,spain,Sevilla,Real Madrid,A,ef97e4a2ea8c284e
+2006-01-15,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+2006-01-15,clubs,spain,Racing Santander,Villarreal,H,9f3dd6df9820a704
+2006-01-15,clubs,spain,Mallorca,Real Zaragoza,A,8c73dae68966f7e1
+2006-01-15,clubs,spain,Malaga CF,Cadiz CF,H,910a80f25c09dd58
+2006-01-15,clubs,spain,Getafe,Celta de Vigo,H,c360238071a645bb
+2006-01-15,clubs,spain,Deportivo Alavés,Deportivo La Coruna,A,f4d7f7b76713f15e
+2006-01-15,clubs,spain,Cadiz CF,Malaga CF,A,bd65d0e716a72833
+2006-01-15,clubs,spain,Athletic Club,FC Barcelona,A,3bb43948b1939e13
+2006-01-15,clubs,italy,Udinese,FC Treviso,H,4e278bbd0184dafa
+2006-01-15,clubs,italy,Reggina Calcio,Juventus FC,A,48c3eac51ea31e73
+2006-01-15,clubs,italy,Parma,Lazio,H,2b8e14b5da096260
+2006-01-15,clubs,italy,Lazio,Parma,A,a3a101a6432a7b04
+2006-01-15,clubs,italy,FC Treviso,Udinese,A,68df5c31b8423813
+2006-01-15,clubs,italy,Empoli,Ascoli Calcio,A,a41dcbdf856bdb5a
+2006-01-15,clubs,italy,Chievo Verona,Acf Fiorentina,A,0dd0a7efca1c74ee
+2006-01-15,clubs,italy,Ascoli Calcio,Empoli,H,55fba681b4f8db29
+2006-01-15,clubs,italy,AC Siena,As Livorno,A,d56df66c0b1cc750
+2006-01-15,clubs,france,Olympique Marseille,Rennes,H,45f969945a0ae252
+2006-01-15,clubs,france,Estac Troyes,PSG,A,8cfca02a985fede3
+2006-01-15,clubs,england,Wigan Athletic,West Bromwich Albion,H,4c5ed5bc7a063eb1
+2006-01-15,clubs,england,West Bromwich Albion,Wigan Athletic,A,bb5f2dde4d524fbe
+2006-01-15,clubs,england,Sunderland AFC,Chelsea,H,1c0494cfc987fbe2
+2006-01-15,clubs,england,Chelsea,Sunderland AFC,A,06e220eeec75bc9f
+2006-01-14,clubs,spain,Real Betis,Atlético Madrid,H,e806e84eefcce3ca
+2006-01-14,clubs,spain,Atlético Madrid,Real Betis,A,1ef82b6cf3def52f
+2006-01-14,clubs,italy,US Palermo,Acr Messina,A,5cb8cfe5b39d2262
+2006-01-14,clubs,italy,Sampdoria,Lecce,A,ec3f12672909af1d
+2006-01-14,clubs,italy,Lecce,Sampdoria,H,a89b8409c1616393
+2006-01-14,clubs,italy,Acr Messina,US Palermo,H,bba2d6621def6b04
+2006-01-14,clubs,france,Strasbourg,FC Metz,H,989ee598a807eef9
+2006-01-14,clubs,france,Monaco,Girondins Bordeaux,H,24bcdf7b1e67a5a9
+2006-01-14,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+2006-01-14,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+2006-01-14,clubs,france,FC Metz,Strasbourg,A,31dceea6663d8e3c
+2006-01-14,clubs,france,As Nancy,Olympique Lyon,H,1637d0f871dc31d6
+2006-01-14,clubs,france,AC Ajaccio,Le Mans FC,A,ec0766c771a3e41f
+2006-01-14,clubs,england,West Ham United,Aston Villa,A,c77255001a044529
+2006-01-14,clubs,england,Portsmouth FC,Everton,H,0e414e2940b2e00f
+2006-01-14,clubs,england,Manchester United,Manchester City,A,bbc299fe9fafd944
+2006-01-14,clubs,england,Charlton Athletic,Birmingham City,H,f6e2879beeb66a51
+2006-01-14,clubs,england,Bolton Wanderers,Blackburn Rovers,A,cb1c90722e604be3
+2006-01-14,clubs,england,Blackburn Rovers,Bolton Wanderers,H,177b934add30b0cc
+2006-01-14,clubs,england,Birmingham City,Charlton Athletic,A,8844a67a774f7f08
+2006-01-12,clubs,france,Toulouse,PSG,H,b65339060b103baf
+2006-01-11,clubs,france,Strasbourg,Monaco,A,989ee598a807eef9
+2006-01-11,clubs,france,Saint-Étienne,FC Metz,A,3f47b14ab780ae8f
+2006-01-11,clubs,france,Olympique Marseille,Olympique Lyon,A,45f969945a0ae252
+2006-01-11,clubs,france,Monaco,Strasbourg,H,24bcdf7b1e67a5a9
+2006-01-11,clubs,france,Lens,As Nancy,H,b6cd71cad93bcccc
+2006-01-11,clubs,france,FC Sochaux,Nice,H,96a24f08840ded0b
+2006-01-11,clubs,france,FC Metz,Saint-Étienne,H,31dceea6663d8e3c
+2006-01-11,clubs,france,Estac Troyes,Lille,H,8cfca02a985fede3
+2006-01-11,clubs,france,As Nancy,Lens,A,1637d0f871dc31d6
+2006-01-11,clubs,france,AC Ajaccio,Nantes,H,ec0766c771a3e41f
+2006-01-08,clubs,spain,Sevilla,Malaga CF,H,ef97e4a2ea8c284e
+2006-01-08,clubs,spain,Real Zaragoza,Deportivo Alavés,A,3aaf22a01a31d948
+2006-01-08,clubs,spain,Real Betis,Mallorca,A,e806e84eefcce3ca
+2006-01-08,clubs,spain,Racing Santander,Osasuna,A,9f3dd6df9820a704
+2006-01-08,clubs,spain,Mallorca,Real Betis,H,8c73dae68966f7e1
+2006-01-08,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+2006-01-08,clubs,spain,Getafe,Cadiz CF,A,c360238071a645bb
+2006-01-08,clubs,spain,Deportivo Alavés,Real Zaragoza,H,f4d7f7b76713f15e
+2006-01-08,clubs,spain,Cadiz CF,Getafe,H,bd65d0e716a72833
+2006-01-08,clubs,spain,Atlético Madrid,Valencia,H,1ef82b6cf3def52f
+2006-01-08,clubs,italy,Udinese,Cagliari,A,4e278bbd0184dafa
+2006-01-08,clubs,italy,Sampdoria,As Livorno,H,ec3f12672909af1d
+2006-01-08,clubs,italy,Parma,Milan,A,2b8e14b5da096260
+2006-01-08,clubs,italy,Lecce,Chievo Verona,A,a89b8409c1616393
+2006-01-08,clubs,italy,Lazio,Ascoli Calcio,H,a3a101a6432a7b04
+2006-01-08,clubs,italy,FC Treviso,Roma,H,68df5c31b8423813
+2006-01-08,clubs,italy,Empoli,Acr Messina,H,a41dcbdf856bdb5a
+2006-01-08,clubs,italy,Chievo Verona,Lecce,H,0dd0a7efca1c74ee
+2006-01-08,clubs,italy,Ascoli Calcio,Lazio,A,55fba681b4f8db29
+2006-01-08,clubs,italy,Acr Messina,Empoli,A,bba2d6621def6b04
+2006-01-08,clubs,italy,AC Siena,Inter,H,d56df66c0b1cc750
+2006-01-07,clubs,spain,Athletic Club,Deportivo La Coruna,H,3bb43948b1939e13
+2006-01-07,clubs,italy,US Palermo,Juventus FC,H,5cb8cfe5b39d2262
+2006-01-07,clubs,italy,Reggina Calcio,Acf Fiorentina,H,48c3eac51ea31e73
+2006-01-05,clubs,france,Monaco,Auxerre,A,24bcdf7b1e67a5a9
+2006-01-04,clubs,france,Toulouse,Nice,A,b65339060b103baf
+2006-01-04,clubs,france,Strasbourg,Olympique Lyon,H,989ee598a807eef9
+2006-01-04,clubs,france,Saint-Étienne,Estac Troyes,H,3f47b14ab780ae8f
+2006-01-04,clubs,france,Olympique Marseille,Lens,H,45f969945a0ae252
+2006-01-04,clubs,france,Lens,Olympique Marseille,A,b6cd71cad93bcccc
+2006-01-04,clubs,france,FC Sochaux,PSG,A,96a24f08840ded0b
+2006-01-04,clubs,france,FC Metz,Le Mans FC,A,31dceea6663d8e3c
+2006-01-04,clubs,france,Estac Troyes,Saint-Étienne,A,8cfca02a985fede3
+2006-01-04,clubs,france,As Nancy,Girondins Bordeaux,H,1637d0f871dc31d6
+2006-01-04,clubs,france,AC Ajaccio,Lille,A,ec0766c771a3e41f
+2006-01-03,clubs,england,Manchester United,Arsenal FC,A,bbc299fe9fafd944
+2006-01-02,clubs,england,Wigan Athletic,Birmingham City,A,4c5ed5bc7a063eb1
+2006-01-02,clubs,england,West Ham United,Chelsea,H,c77255001a044529
+2006-01-02,clubs,england,West Bromwich Albion,Aston Villa,H,bb5f2dde4d524fbe
+2006-01-02,clubs,england,Sunderland AFC,Fulham,A,1c0494cfc987fbe2
+2006-01-02,clubs,england,Portsmouth FC,Blackburn Rovers,A,0e414e2940b2e00f
+2006-01-02,clubs,england,Chelsea,West Ham United,A,06e220eeec75bc9f
+2006-01-02,clubs,england,Charlton Athletic,Everton,A,f6e2879beeb66a51
+2006-01-02,clubs,england,Bolton Wanderers,Liverpool,H,cb1c90722e604be3
+2006-01-02,clubs,england,Blackburn Rovers,Portsmouth FC,H,177b934add30b0cc
+2006-01-02,clubs,england,Birmingham City,Wigan Athletic,H,8844a67a774f7f08

@@ -1,0 +1,1970 @@
+[
+  {
+    "date": "2026-08-27",
+    "team": "Inter Club d'Escaldes",
+    "opponent": "Drita",
+    "coach": "Felip Ortiz",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049272/lineups"
+  },
+  {
+    "date": "2026-08-27",
+    "team": "Drita",
+    "opponent": "Inter Club d'Escaldes",
+    "coach": "Ardijan Nuhiji",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049272/lineups"
+  },
+  {
+    "date": "2026-08-27",
+    "team": "Jablonec",
+    "opponent": "Rangers",
+    "coach": "Luboš Kozel",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049286/lineups"
+  },
+  {
+    "date": "2026-08-27",
+    "team": "Rangers",
+    "opponent": "Jablonec",
+    "coach": "Derek McInnes",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049286/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "CSKA Sofia",
+    "opponent": "Qarabağ",
+    "coach": "Hristo Yanev",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2048750/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Qarabağ",
+    "opponent": "CSKA Sofia",
+    "coach": "Gurban Gurbanov",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2048750/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Koper",
+    "opponent": "NSÍ",
+    "coach": "Zoran Zeljković",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048808/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "NSÍ",
+    "opponent": "Koper",
+    "coach": "Sigurdur Eyjolfsson",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048808/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Gent",
+    "opponent": "LNZ Cherkasy",
+    "coach": "Rik De Mil",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048800/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "LNZ Cherkasy",
+    "opponent": "Gent",
+    "coach": "Vitaliy Ponomarov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048800/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Ballkani",
+    "opponent": "Bohemians",
+    "coach": "Mislav Karoglan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048804/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Bohemians",
+    "opponent": "Ballkani",
+    "coach": "Alan Reynolds",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048804/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "The New Saints",
+    "opponent": "Flora",
+    "coach": "Craig Harrison",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048765/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Flora",
+    "opponent": "The New Saints",
+    "coach": "Konstantin Vassiljev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048765/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Ilves",
+    "opponent": "Stjarnan",
+    "coach": "Camilo Speranza",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048791/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Stjarnan",
+    "opponent": "Ilves",
+    "coach": "Jón Þór Hauksson",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048791/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "FC Universitatea Cluj",
+    "opponent": "Dynamo Kyiv",
+    "coach": "Cristiano Bergodi",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2048655/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "Dynamo Kyiv",
+    "opponent": "FC Universitatea Cluj",
+    "coach": "Igor Kostiuk",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2048655/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "Sileks",
+    "opponent": "Dinamo Minsk",
+    "coach": "Aleksandar Vasoski",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048693/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "Dinamo Minsk",
+    "opponent": "Sileks",
+    "coach": "Aleksandr Shagoyko",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048693/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "BATE",
+    "opponent": "AF Elbasani",
+    "coach": "Vitali Rogozhkin",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048695/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "AF Elbasani",
+    "opponent": "BATE",
+    "coach": "Ivan Gvozdenovic",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048695/lineups"
+  },
+  {
+    "date": "2026-02-26",
+    "team": "Viktoria Plzeň",
+    "opponent": "Panathinaikos",
+    "coach": "Martin Hyský",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2047786/lineups"
+  },
+  {
+    "date": "2026-02-26",
+    "team": "Panathinaikos",
+    "opponent": "Viktoria Plzeň",
+    "coach": "Rafael Benítez",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2047786/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Sigma Olomouc",
+    "opponent": "Malmö FF",
+    "coach": "Tomáš Janotka",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045840/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Santa Clara",
+    "opponent": "Shamrock Rovers",
+    "coach": "Vasco Matos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045892/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Servette",
+    "opponent": "Shakhtar Donetsk",
+    "coach": "Jocelyn Gourvennec",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045880/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Shakhtar Donetsk",
+    "opponent": "Servette",
+    "coach": "Arda Turan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045880/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Polissya",
+    "opponent": "Acf Fiorentina",
+    "coach": "Ruslan Rotan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045888/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Baník Ostrava",
+    "opponent": "Celje",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045884/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Lausanne-Sport",
+    "opponent": "Beşiktaş",
+    "coach": "Peter Zeidler",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045891/lineups"
+  },
+  {
+    "date": "2025-08-28",
+    "team": "Fredrikstad",
+    "opponent": "Crystal Palace",
+    "coach": "Andreas Hagen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045883/lineups"
+  },
+  {
+    "date": "2025-08-21",
+    "team": "Sigma Olomouc",
+    "opponent": "Malmö FF",
+    "coach": "Tomáš Janotka",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045828/lineups"
+  },
+  {
+    "date": "2025-08-21",
+    "team": "Santa Clara",
+    "opponent": "Shamrock Rovers",
+    "coach": "Leandro Garcia Azevedo Pires",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045868/lineups"
+  },
+  {
+    "date": "2025-08-21",
+    "team": "Fredrikstad",
+    "opponent": "Crystal Palace",
+    "coach": "Andreas Hagen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045859/lineups"
+  },
+  {
+    "date": "2025-08-21",
+    "team": "Lausanne-Sport",
+    "opponent": "Beşiktaş",
+    "coach": "Peter Zeidler",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045867/lineups"
+  },
+  {
+    "date": "2025-08-21",
+    "team": "Polissya",
+    "opponent": "Acf Fiorentina",
+    "coach": "Ruslan Rotan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045864/lineups"
+  },
+  {
+    "date": "2025-08-21",
+    "team": "Baník Ostrava",
+    "opponent": "Celje",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045860/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Shakhtar Donetsk",
+    "opponent": "Panathinaikos",
+    "coach": "Arda Turan",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045748/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Fredrikstad",
+    "opponent": "Midtjylland",
+    "coach": "Andreas Hagen",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045743/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Baník Ostrava",
+    "opponent": "Austria Wien",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045805/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Partizan",
+    "opponent": "Hibernian",
+    "coach": "Srdjan Blagojević",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045804/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Santa Clara",
+    "opponent": "Larne",
+    "coach": "Vasco Matos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045793/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Dinamo City",
+    "opponent": "Hajduk Split",
+    "coach": "Ilir Daja",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045790/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Hajduk Split",
+    "opponent": "Dinamo City",
+    "coach": "Gonzalo García",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045790/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Spartak Trnava",
+    "opponent": "Universitatea Craiova",
+    "coach": "Michal Šcasný",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045800/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "AEK Athens",
+    "opponent": "Aris Limassol",
+    "coach": "Marko Nikolić",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045794/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Polissya",
+    "opponent": "Paks",
+    "coach": "Ruslan Rotan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045801/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Győri ETO",
+    "opponent": "AIK",
+    "coach": "Balázs Borbély",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045799/lineups"
+  },
+  {
+    "date": "2025-08-14",
+    "team": "Lausanne-Sport",
+    "opponent": "Astana",
+    "coach": "Peter Zeidler",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045792/lineups"
+  },
+  {
+    "date": "2025-08-07",
+    "team": "Fredrikstad",
+    "opponent": "Midtjylland",
+    "coach": "Andreas Hagen",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045730/lineups"
+  },
+  {
+    "date": "2025-08-07",
+    "team": "Santa Clara",
+    "opponent": "Larne",
+    "coach": "Vasco Matos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045763/lineups"
+  },
+  {
+    "date": "2025-08-07",
+    "team": "Lausanne-Sport",
+    "opponent": "Astana",
+    "coach": "Peter Zeidler",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045762/lineups"
+  },
+  {
+    "date": "2025-08-07",
+    "team": "Polissya",
+    "opponent": "Paks",
+    "coach": "Ruslan Rotan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045771/lineups"
+  },
+  {
+    "date": "2025-08-07",
+    "team": "Győri ETO",
+    "opponent": "AIK",
+    "coach": "Balázs Borbély",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045769/lineups"
+  },
+  {
+    "date": "2025-08-07",
+    "team": "Baník Ostrava",
+    "opponent": "Austria Wien",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045775/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Baník Ostrava",
+    "opponent": "Legia Warszawa",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045408/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Lugano",
+    "opponent": "CFR Cluj",
+    "coach": "Mattia Croci-Torti",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045405/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Häcken",
+    "opponent": "Anderlecht",
+    "coach": "Jens Gustafsson",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045409/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Hajduk Split",
+    "opponent": "Zira",
+    "coach": "Gonzalo García",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045503/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Zira",
+    "opponent": "Hajduk Split",
+    "coach": "Rashad F. Sadigov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045503/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Aris",
+    "opponent": "Araz Naxçıvan",
+    "coach": "Marinos Ouzounidis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045509/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Araz Naxçıvan",
+    "opponent": "Aris",
+    "coach": "Elmar Bakhshiyev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045509/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Santa Clara",
+    "opponent": "Varaždin",
+    "coach": "Vasco Matos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045485/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Varaždin",
+    "opponent": "Santa Clara",
+    "coach": "Nikola Šafarić",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045485/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Prishtina",
+    "opponent": "Larne",
+    "coach": "Arsim Thaci",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045470/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Larne",
+    "opponent": "Prishtina",
+    "coach": "Nathan Rooney",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045470/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Ilves",
+    "opponent": "AZ",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045502/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Polissya",
+    "opponent": "FC Santa Coloma",
+    "coach": "Ruslan Rotan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045492/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Győri ETO",
+    "opponent": "Pyunik",
+    "coach": "Balázs Borbély",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045480/lineups"
+  },
+  {
+    "date": "2025-07-31",
+    "team": "Banga",
+    "opponent": "Rosenborg",
+    "coach": "David Afonso",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045474/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Baník Ostrava",
+    "opponent": "Legia Warszawa",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045400/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Varaždin",
+    "opponent": "Santa Clara",
+    "coach": "Nikola Šafarić",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045435/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Santa Clara",
+    "opponent": "Varaždin",
+    "coach": "Vasco Matos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045435/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Polissya",
+    "opponent": "FC Santa Coloma",
+    "coach": "Ruslan Rotan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045442/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Araz Naxçıvan",
+    "opponent": "Aris",
+    "coach": "Elmar Bakhshiyev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045459/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Aris",
+    "opponent": "Araz Naxçıvan",
+    "coach": "Marinos Ouzounidis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045459/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Ilves",
+    "opponent": "AZ",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045452/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Győri ETO",
+    "opponent": "Pyunik",
+    "coach": "Balázs Borbély",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045430/lineups"
+  },
+  {
+    "date": "2025-07-24",
+    "team": "Banga",
+    "opponent": "Rosenborg",
+    "coach": "David Afonso",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045424/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "Partizan",
+    "opponent": "AEK Larnaca",
+    "coach": "Srdjan Blagojević",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045317/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "AEK Larnaca",
+    "opponent": "Partizan",
+    "coach": "Imanol Idiakez",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045317/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "Sabah",
+    "opponent": "Celje",
+    "coach": "Valdas Dambrauskas",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045314/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "Ilves",
+    "opponent": "Shakhtar Donetsk",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045311/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "Cliftonville",
+    "opponent": "St Joseph's",
+    "coach": "Jim Magilton",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045365/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "St Joseph's",
+    "opponent": "Cliftonville",
+    "coach": "Abraham Paz",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045365/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "Dinamo Brest",
+    "opponent": "Sutjeska",
+    "coach": " Aleksandr Sednev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045351/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "Sileks",
+    "opponent": "Dečić",
+    "coach": "Aleksandar Vasoski",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045350/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "HJK",
+    "opponent": "NSÍ",
+    "coach": "Miika Nuutinen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045343/lineups"
+  },
+  {
+    "date": "2025-07-17",
+    "team": "NSÍ",
+    "opponent": "HJK",
+    "coach": "Jens Wedeborg",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045343/lineups"
+  },
+  {
+    "date": "2025-07-16",
+    "team": "Larne",
+    "opponent": "Auda",
+    "coach": "Nathan Rooney",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045352/lineups"
+  },
+  {
+    "date": "2025-07-10",
+    "team": "Ilves",
+    "opponent": "Shakhtar Donetsk",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2045303/lineups"
+  },
+  {
+    "date": "2025-07-10",
+    "team": "Dinamo Brest",
+    "opponent": "Sutjeska",
+    "coach": " Aleksandr Sednev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045327/lineups"
+  },
+  {
+    "date": "2025-07-10",
+    "team": "Sileks",
+    "opponent": "Dečić",
+    "coach": "Aleksandar Vasoski",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2045326/lineups"
+  },
+  {
+    "date": "2025-04-17",
+    "team": "Bodø / Glimt",
+    "opponent": "Lazio",
+    "coach": "Kjetil Knutsen",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2044828/lineups"
+  },
+  {
+    "date": "2025-03-13",
+    "team": "Rangers",
+    "opponent": "Fenerbahçe",
+    "coach": "Barry Ferguson",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2044798/lineups"
+  },
+  {
+    "date": "2025-03-13",
+    "team": "Lugano",
+    "opponent": "Celje",
+    "coach": "Mattia Croci-Torti",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2044810/lineups"
+  },
+  {
+    "date": "2025-02-20",
+    "team": "Shamrock Rovers",
+    "opponent": "Molde",
+    "coach": "Stephen Bradley",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2044414/lineups"
+  },
+  {
+    "date": "2024-08-29",
+    "team": "St.Gallen",
+    "opponent": "Trabzonspor",
+    "coach": "Enrico Maassen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041914/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Dečić",
+    "opponent": "HJK",
+    "coach": "Milorad Peković",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041758/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "HJK",
+    "opponent": "Dečić",
+    "coach": "Toni Korkeakunnas",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041758/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Larne",
+    "opponent": "Ballkani",
+    "coach": "Tiernan Lynch",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041757/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Vojvodina",
+    "opponent": "Maribor",
+    "coach": "Božidar Bandović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041765/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Ilves",
+    "opponent": "Djurgården",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041770/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Tromsø",
+    "opponent": "Kilmarnock",
+    "coach": "Gard Johan Holme",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041760/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Zira",
+    "opponent": "Osijek",
+    "coach": "Rashad F. Sadigov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041779/lineups"
+  },
+  {
+    "date": "2024-08-15",
+    "team": "Osijek",
+    "opponent": "Zira",
+    "coach": "Federico Coppitelli",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041779/lineups"
+  },
+  {
+    "date": "2024-08-13",
+    "team": "Mornar",
+    "opponent": "Paks",
+    "coach": "Simo Medigović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041763/lineups"
+  },
+  {
+    "date": "2024-08-08",
+    "team": "Osijek",
+    "opponent": "Zira",
+    "coach": "Federico Coppitelli",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041749/lineups"
+  },
+  {
+    "date": "2024-08-08",
+    "team": "Tromsø",
+    "opponent": "Kilmarnock",
+    "coach": "Gard Johan Holme",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041730/lineups"
+  },
+  {
+    "date": "2024-08-08",
+    "team": "Ilves",
+    "opponent": "Djurgården",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041740/lineups"
+  },
+  {
+    "date": "2024-08-07",
+    "team": "Mornar",
+    "opponent": "Paks",
+    "coach": "Simo Medigović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041733/lineups"
+  },
+  {
+    "date": "2024-08-01",
+    "team": "Tromsø",
+    "opponent": "KuPS",
+    "coach": "Gard Johan Holme",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041164/lineups"
+  },
+  {
+    "date": "2024-08-01",
+    "team": "Polissya",
+    "opponent": "Olimpija",
+    "coach": "Imad Ashur",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041162/lineups"
+  },
+  {
+    "date": "2024-08-01",
+    "team": "Baník Ostrava",
+    "opponent": "Urartu",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041190/lineups"
+  },
+  {
+    "date": "2024-08-01",
+    "team": "Bravo",
+    "opponent": "Zrinjski",
+    "coach": "Aleš Arnol",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041182/lineups"
+  },
+  {
+    "date": "2024-07-31",
+    "team": "Austria Wien",
+    "opponent": "Ilves",
+    "coach": "Stephan Helm",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041167/lineups"
+  },
+  {
+    "date": "2024-07-31",
+    "team": "Ilves",
+    "opponent": "Austria Wien",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041167/lineups"
+  },
+  {
+    "date": "2024-07-31",
+    "team": "Sumqayıt",
+    "opponent": "Fehérvár",
+    "coach": "Samir Abasov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041166/lineups"
+  },
+  {
+    "date": "2024-07-25",
+    "team": "Tromsø",
+    "opponent": "KuPS",
+    "coach": "Gard Johan Holme",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041115/lineups"
+  },
+  {
+    "date": "2024-07-25",
+    "team": "Bravo",
+    "opponent": "Zrinjski",
+    "coach": "Aleš Arnol",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041133/lineups"
+  },
+  {
+    "date": "2024-07-25",
+    "team": "Baník Ostrava",
+    "opponent": "Urartu",
+    "coach": "Pavel Hapal",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041141/lineups"
+  },
+  {
+    "date": "2024-07-25",
+    "team": "Polissya",
+    "opponent": "Olimpija",
+    "coach": "Imad Ashur",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041113/lineups"
+  },
+  {
+    "date": "2024-07-25",
+    "team": "Ilves",
+    "opponent": "Austria Wien",
+    "coach": "Joonas Rantanen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041118/lineups"
+  },
+  {
+    "date": "2024-07-25",
+    "team": "Sumqayıt",
+    "opponent": "Fehérvár",
+    "coach": "Samir Abasov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041117/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Zira",
+    "opponent": "Sheriff",
+    "coach": "Rashad F. Sadigov",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2041004/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Sheriff",
+    "opponent": "Zira",
+    "coach": "Yurii Hura",
+    "competition": "UEFA EL",
+    "source": "https://match.uefa.com/v5/matches/2041004/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Bravo",
+    "opponent": "Connah's Quay",
+    "coach": "Aleš Arnol",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041050/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Isloch",
+    "opponent": "La Fiorita",
+    "coach": "Sergei Borovski",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041037/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "La Fiorita",
+    "opponent": "Isloch",
+    "coach": "Thomas Manfredini",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041037/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Mornar",
+    "opponent": "Dinamo Tbilisi",
+    "coach": "Simo Medigović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041054/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "VPS",
+    "opponent": "Žalgiris",
+    "coach": "Jussi Nuorela",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041056/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Velež",
+    "opponent": "Inter Club d'Escaldes",
+    "coach": "Damir Canadi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041032/lineups"
+  },
+  {
+    "date": "2024-07-18",
+    "team": "Tallinna Kalev",
+    "opponent": "Urartu",
+    "coach": "Daniel Meijel",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041039/lineups"
+  },
+  {
+    "date": "2024-07-11",
+    "team": "Mornar",
+    "opponent": "Dinamo Tbilisi",
+    "coach": "Simo Medigović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041029/lineups"
+  },
+  {
+    "date": "2024-07-11",
+    "team": "Isloch",
+    "opponent": "La Fiorita",
+    "coach": "Sergei Borovski",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041012/lineups"
+  },
+  {
+    "date": "2024-07-11",
+    "team": "VPS",
+    "opponent": "Žalgiris",
+    "coach": "Jussi Nuorela",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041031/lineups"
+  },
+  {
+    "date": "2024-07-11",
+    "team": "Tallinna Kalev",
+    "opponent": "Urartu",
+    "coach": "Daniel Meijel",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041014/lineups"
+  },
+  {
+    "date": "2024-07-11",
+    "team": "Bravo",
+    "opponent": "Connah's Quay",
+    "coach": "Aleš Arnol",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041025/lineups"
+  },
+  {
+    "date": "2024-07-10",
+    "team": "Velež",
+    "opponent": "Inter Club d'Escaldes",
+    "coach": "Damir Canadi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2041007/lineups"
+  },
+  {
+    "date": "2024-04-18",
+    "team": "Aston Villa",
+    "opponent": "Lille",
+    "coach": "Unai Emery",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2040510/lineups"
+  },
+  {
+    "date": "2023-08-17",
+    "team": "Osijek",
+    "opponent": "Adana Demirspor",
+    "coach": "Stjepan Tomas",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038984/lineups"
+  },
+  {
+    "date": "2023-08-17",
+    "team": "Aris",
+    "opponent": "Dynamo Kyiv",
+    "coach": "Apostolos Terzis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038977/lineups"
+  },
+  {
+    "date": "2023-08-10",
+    "team": "Aris",
+    "opponent": "Dynamo Kyiv",
+    "coach": "Apostolos Terzis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038946/lineups"
+  },
+  {
+    "date": "2023-08-10",
+    "team": "Osijek",
+    "opponent": "Adana Demirspor",
+    "coach": "Stjepan Tomas",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038953/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Debrecen",
+    "opponent": "Alashkert",
+    "coach": "Srdjan Blagojević",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038695/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Alashkert",
+    "opponent": "Debrecen",
+    "coach": "Vahe Gevorgyan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038695/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Rijeka",
+    "opponent": "Dukagjini",
+    "coach": "Sergej Jakirović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038681/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Dukagjini",
+    "opponent": "Rijeka",
+    "coach": "Agoni Ramadani",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038681/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Bohemians 1905",
+    "opponent": "Bodø / Glimt",
+    "coach": "Jaroslav Veselý",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038698/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Kecskemét",
+    "opponent": "Riga",
+    "coach": "István Lóczi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038719/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Zalaegerszeg",
+    "opponent": "Osijek",
+    "coach": "Gábor Boér",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038700/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Osijek",
+    "opponent": "Zalaegerszeg",
+    "coach": "Stjepan Tomas",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038700/lineups"
+  },
+  {
+    "date": "2023-08-03",
+    "team": "Kalmar Ff",
+    "opponent": "Pyunik",
+    "coach": "Henrik Jensen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038697/lineups"
+  },
+  {
+    "date": "2023-07-27",
+    "team": "Osijek",
+    "opponent": "Zalaegerszeg",
+    "coach": "Stjepan Tomas",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038647/lineups"
+  },
+  {
+    "date": "2023-07-27",
+    "team": "Zalaegerszeg",
+    "opponent": "Osijek",
+    "coach": "Gábor Boér",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038647/lineups"
+  },
+  {
+    "date": "2023-07-27",
+    "team": "Dukagjini",
+    "opponent": "Rijeka",
+    "coach": "Armend Dallku",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038628/lineups"
+  },
+  {
+    "date": "2023-07-27",
+    "team": "Kecskemét",
+    "opponent": "Riga",
+    "coach": "István Lóczi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038666/lineups"
+  },
+  {
+    "date": "2023-07-27",
+    "team": "Kalmar Ff",
+    "opponent": "Pyunik",
+    "coach": "Henrik Jensen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038644/lineups"
+  },
+  {
+    "date": "2023-07-27",
+    "team": "Bohemians 1905",
+    "opponent": "Bodø / Glimt",
+    "coach": "Jaroslav Veselý",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038645/lineups"
+  },
+  {
+    "date": "2023-07-20",
+    "team": "Cosmos",
+    "opponent": "Sutjeska",
+    "coach": "Nicola Berardi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038565/lineups"
+  },
+  {
+    "date": "2023-07-20",
+    "team": "Dukagjini",
+    "opponent": "Europa",
+    "coach": "Armend Dallku",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038590/lineups"
+  },
+  {
+    "date": "2023-07-13",
+    "team": "Cosmos",
+    "opponent": "Sutjeska",
+    "coach": "Nicola Berardi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038534/lineups"
+  },
+  {
+    "date": "2023-07-13",
+    "team": "Dukagjini",
+    "opponent": "Europa",
+    "coach": "Armend Dallku",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2038559/lineups"
+  },
+  {
+    "date": "2023-02-23",
+    "team": "Qarabağ",
+    "opponent": "Gent",
+    "coach": "Gurban Gurbanov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2036626/lineups"
+  },
+  {
+    "date": "2022-08-25",
+    "team": "Slovan Bratislava",
+    "opponent": "Zrinjski",
+    "coach": "Vladimír Weiss",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035538/lineups"
+  },
+  {
+    "date": "2022-08-25",
+    "team": "Zrinjski",
+    "opponent": "Slovan Bratislava",
+    "coach": "Sergej Jakirović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035538/lineups"
+  },
+  {
+    "date": "2022-08-25",
+    "team": "Anderlecht",
+    "opponent": "Young Boys",
+    "coach": "Felice Mazzu",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035552/lineups"
+  },
+  {
+    "date": "2022-08-25",
+    "team": "Young Boys",
+    "opponent": "Anderlecht",
+    "coach": "Raphael Wicky",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035552/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "Levski Sofia",
+    "opponent": "Hamrun Spartans",
+    "coach": "Stanimir Stoilov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035450/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "Hamrun Spartans",
+    "opponent": "Levski Sofia",
+    "coach": "Branko Nišević",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035450/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "Shkendija",
+    "opponent": "AIK",
+    "coach": "Artim Shakjiri",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035431/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "AIK",
+    "opponent": "Shkendija",
+    "coach": "Bartozs Grzelak",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035431/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "Basel",
+    "opponent": "Brøndby",
+    "coach": "Alexander Frei",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035438/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "Brøndby",
+    "opponent": "Basel",
+    "coach": "Alexander Frei",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035438/lineups"
+  },
+  {
+    "date": "2022-08-11",
+    "team": "Kyzyl-Zhar",
+    "opponent": "APOEL",
+    "coach": "Ali Aliev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035442/lineups"
+  },
+  {
+    "date": "2022-08-09",
+    "team": "Viborg",
+    "opponent": "B36",
+    "coach": "Jacob Fischer Friis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035436/lineups"
+  },
+  {
+    "date": "2022-08-04",
+    "team": "Kyzyl-Zhar",
+    "opponent": "APOEL",
+    "coach": "Ali Aliev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035411/lineups"
+  },
+  {
+    "date": "2022-08-03",
+    "team": "Viborg",
+    "opponent": "B36",
+    "coach": "Jacob Fischer Friis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035405/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Osijek",
+    "opponent": "Kyzyl-Zhar",
+    "coach": "Nenad Bjelica",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035137/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Kyzyl-Zhar",
+    "opponent": "Osijek",
+    "coach": "Ali Aliev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035137/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Mura",
+    "opponent": "St Patrick's Athletic",
+    "coach": "Damir Čontala",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035142/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "St Patrick's Athletic",
+    "opponent": "Mura",
+    "coach": "Tim Clancy",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035142/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Velež",
+    "opponent": "Hamrun Spartans",
+    "coach": "Amar Osim",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035127/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Viborg",
+    "opponent": "Sūduva",
+    "coach": "Jacob Fischer Friis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035145/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Olimpija",
+    "opponent": "Sepsi",
+    "coach": "Albert Riera",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035136/lineups"
+  },
+  {
+    "date": "2022-07-28",
+    "team": "Sepsi",
+    "opponent": "Olimpija",
+    "coach": "Cristiano Bergodi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035136/lineups"
+  },
+  {
+    "date": "2022-07-27",
+    "team": "Aris",
+    "opponent": "Gomel",
+    "coach": "Germán Burgos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035122/lineups"
+  },
+  {
+    "date": "2022-07-21",
+    "team": "Velež",
+    "opponent": "Hamrun Spartans",
+    "coach": "Amar Osim",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035074/lineups"
+  },
+  {
+    "date": "2022-07-21",
+    "team": "Aris",
+    "opponent": "Gomel",
+    "coach": "Germán Burgos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035069/lineups"
+  },
+  {
+    "date": "2022-07-21",
+    "team": "Viborg",
+    "opponent": "Sūduva",
+    "coach": "Jacob Fischer Friis",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035092/lineups"
+  },
+  {
+    "date": "2022-07-21",
+    "team": "Kyzyl-Zhar",
+    "opponent": "Osijek",
+    "coach": "Ali Aliev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035084/lineups"
+  },
+  {
+    "date": "2022-07-21",
+    "team": "Osijek",
+    "opponent": "Kyzyl-Zhar",
+    "coach": "Nenad Bjelica",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035084/lineups"
+  },
+  {
+    "date": "2022-07-14",
+    "team": "FC Sfintul Gheorghe",
+    "opponent": "Mura",
+    "coach": "Nicolai Mandricenco",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035013/lineups"
+  },
+  {
+    "date": "2022-07-14",
+    "team": "Paide",
+    "opponent": "Dinamo Tbilisi",
+    "coach": "Karel Voolaid",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035009/lineups"
+  },
+  {
+    "date": "2022-07-14",
+    "team": "Dinamo Tbilisi",
+    "opponent": "Paide",
+    "coach": "Giorgi Chiabrishvili",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2035009/lineups"
+  },
+  {
+    "date": "2022-07-07",
+    "team": "FC Sfintul Gheorghe",
+    "opponent": "Mura",
+    "coach": "Nicolai Mandricenco",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2034983/lineups"
+  },
+  {
+    "date": "2022-02-24",
+    "team": "PAOK",
+    "opponent": "Midtjylland",
+    "coach": "Răzvan Lucescu",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033389/lineups"
+  },
+  {
+    "date": "2022-02-24",
+    "team": "Midtjylland",
+    "opponent": "PAOK",
+    "coach": "Bo Henriksen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033389/lineups"
+  },
+  {
+    "date": "2021-08-26",
+    "team": "Santa Clara",
+    "opponent": "Partizan",
+    "coach": "Daniel Ramos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033160/lineups"
+  },
+  {
+    "date": "2021-08-26",
+    "team": "Hammarby",
+    "opponent": "Basel",
+    "coach": "Miloš Milojević",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033148/lineups"
+  },
+  {
+    "date": "2021-08-26",
+    "team": "Basel",
+    "opponent": "Hammarby",
+    "coach": "Patrick Rahmen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033148/lineups"
+  },
+  {
+    "date": "2021-08-19",
+    "team": "Santa Clara",
+    "opponent": "Partizan",
+    "coach": "Daniel Ramos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033138/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Osijek",
+    "opponent": "CSKA Sofia",
+    "coach": "Nenad Bjelica",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033088/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Velež",
+    "opponent": "Elfsborg",
+    "coach": "Feđa Dudić",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033074/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Santa Clara",
+    "opponent": "Olimpija",
+    "coach": "Daniel Ramos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033072/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Viktoria Plzeň",
+    "opponent": "The New Saints",
+    "coach": "Michal Bílek",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033083/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "The New Saints",
+    "opponent": "Viktoria Plzeň",
+    "coach": "Anthony Limbrick",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033083/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Bohemians",
+    "opponent": "PAOK",
+    "coach": "Keith Long",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033082/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Molde",
+    "opponent": "Trabzonspor",
+    "coach": "Erling Moe",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033081/lineups"
+  },
+  {
+    "date": "2021-08-12",
+    "team": "Trabzonspor",
+    "opponent": "Molde",
+    "coach": "Abdullah Avcı",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033081/lineups"
+  },
+  {
+    "date": "2021-08-10",
+    "team": "FC Shakhter Karagandy",
+    "opponent": "Kolos Kovalivka",
+    "coach": "Magomed Adiev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033075/lineups"
+  },
+  {
+    "date": "2021-08-10",
+    "team": "Kolos Kovalivka",
+    "opponent": "FC Shakhter Karagandy",
+    "coach": "Ruslan Kostyshyn",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033075/lineups"
+  },
+  {
+    "date": "2021-08-05",
+    "team": "Santa Clara",
+    "opponent": "Olimpija",
+    "coach": "Daniel Ramos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033041/lineups"
+  },
+  {
+    "date": "2021-08-05",
+    "team": "Osijek",
+    "opponent": "CSKA Sofia",
+    "coach": "Nenad Bjelica",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033057/lineups"
+  },
+  {
+    "date": "2021-08-05",
+    "team": "Velež",
+    "opponent": "Elfsborg",
+    "coach": "Feđa Dudić",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033043/lineups"
+  },
+  {
+    "date": "2021-08-03",
+    "team": "Bohemians",
+    "opponent": "PAOK",
+    "coach": "Keith Long",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2033051/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Santa Clara",
+    "opponent": "Shkupi",
+    "coach": "Daniel Ramos",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032885/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Aris",
+    "opponent": "Astana",
+    "coach": "Apostolos Mantzios",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032871/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "AEK Athens",
+    "opponent": "Velež",
+    "coach": "Vladan Milojević",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032890/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Velež",
+    "opponent": "AEK Athens",
+    "coach": "Feđa Dudić",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032890/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Raków Częstochowa",
+    "opponent": "Sūduva",
+    "coach": "Marek Papszun",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032903/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Sūduva",
+    "opponent": "Raków Częstochowa",
+    "coach": "Victor Basadre",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032903/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Slovácko",
+    "opponent": "Lokomotiv Plovdiv",
+    "coach": "Martin Svědík",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032892/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Lokomotiv Plovdiv",
+    "opponent": "Slovácko",
+    "coach": "Alexander Tunchev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032892/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Vålerenga",
+    "opponent": "Gent",
+    "coach": "Dag-Eilev Fagermo",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032888/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Sepsi",
+    "opponent": "Spartak Trnava",
+    "coach": "Leontin Grozavu",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032904/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Spartak Trnava",
+    "opponent": "Sepsi",
+    "coach": "Michal Gašparík",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032904/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Birkirkara FC",
+    "opponent": "Olimpija",
+    "coach": "Andre Paus",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032899/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Olimpija",
+    "opponent": "Birkirkara FC",
+    "coach": "Savo Milošević",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032899/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Dinamo Brest",
+    "opponent": "Viktoria Plzeň",
+    "coach": "Siarhei Kavalchuk",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032881/lineups"
+  },
+  {
+    "date": "2021-07-29",
+    "team": "Sumqayıt",
+    "opponent": "Čukarički",
+    "coach": "Aykhan Abbasov",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2032869/lineups"
+  },
+  {
+    "date": "2026-08-26",
+    "team": "Rapid",
+    "opponent": "Hearts",
+    "coach": "Johannes Hoff Thorup",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049278/lineups"
+  },
+  {
+    "date": "2026-08-26",
+    "team": "Hearts",
+    "opponent": "Rapid",
+    "coach": "Wouter Vrancken",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049278/lineups"
+  },
+  {
+    "date": "2026-08-13",
+    "team": "Austria Wien",
+    "opponent": "Beitar Jerusalem",
+    "coach": "Stephan Helm",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049190/lineups"
+  },
+  {
+    "date": "2026-08-13",
+    "team": "Beitar Jerusalem",
+    "opponent": "Austria Wien",
+    "coach": "Almog Choen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049190/lineups"
+  },
+  {
+    "date": "2026-08-13",
+    "team": "ML Vitebsk",
+    "opponent": "Borac Banja Luka",
+    "coach": "Filipp Sokolinskii",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049176/lineups"
+  },
+  {
+    "date": "2026-08-13",
+    "team": "Borac Banja Luka",
+    "opponent": "ML Vitebsk",
+    "coach": "Vinko Marinović",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2049176/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Beitar Jerusalem",
+    "opponent": "AEK Larnaca",
+    "coach": "Almog Choen",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048809/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "AEK Larnaca",
+    "opponent": "Beitar Jerusalem",
+    "coach": "Mauro Camoranesi",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048809/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Tobyl Kostanay",
+    "opponent": "Panevėžys",
+    "coach": "Miroslav Romashchenko",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048793/lineups"
+  },
+  {
+    "date": "2026-07-30",
+    "team": "Panevėžys",
+    "opponent": "Tobyl Kostanay",
+    "coach": "Toni Korkeakunnas",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048793/lineups"
+  },
+  {
+    "date": "2026-07-28",
+    "team": "CSKA 1948 Sofia",
+    "opponent": "Spartak Trnava",
+    "coach": "Yuriy Vasev",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048807/lineups"
+  },
+  {
+    "date": "2026-07-28",
+    "team": "Spartak Trnava",
+    "opponent": "CSKA 1948 Sofia",
+    "coach": "Antonio Muñoz",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048807/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "Yelimay Semey",
+    "opponent": "Alashkert",
+    "coach": "Andrey Karpovich",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048703/lineups"
+  },
+  {
+    "date": "2026-07-16",
+    "team": "Alashkert",
+    "opponent": "Yelimay Semey",
+    "coach": "Vahe Gevorgyan",
+    "competition": "UEFA CONF L",
+    "source": "https://match.uefa.com/v5/matches/2048703/lineups"
+  }
+]

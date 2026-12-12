@@ -1,0 +1,85 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2025-12-18,clubs,UEFA CONF L,Universitatea Craiova,AEK Athens,A,e0bb4e87c178ad92
+2025-12-18,clubs,UEFA CONF L,Sigma Olomouc,Lech Poznań,H,64648ab43d848de3
+2025-12-18,clubs,UEFA CONF L,Lech Poznań,Sigma Olomouc,A,e2e206058c8e7382
+2025-12-18,clubs,UEFA CONF L,Lausanne-Sport,Acf Fiorentina,H,dd7462b00afea2b6
+2025-12-18,clubs,UEFA CONF L,Acf Fiorentina,Lausanne-Sport,A,3fd67f300580973e
+2025-12-18,clubs,UEFA CONF L,AEK Athens,Universitatea Craiova,H,d3b80b14d90643e3
+2025-12-11,clubs,UEFA CONF L,Universitatea Craiova,Sparta Praha,H,e0bb4e87c178ad92
+2025-12-11,clubs,UEFA CONF L,Sparta Praha,Universitatea Craiova,A,22acc595793c65e8
+2025-12-11,clubs,UEFA CONF L,Sigma Olomouc,Lincoln Red Imps,A,64648ab43d848de3
+2025-12-11,clubs,UEFA CONF L,Lincoln Red Imps,Sigma Olomouc,H,473cb1ef44305e4e
+2025-12-11,clubs,UEFA CONF L,Lausanne-Sport,KuPS,A,dd7462b00afea2b6
+2025-12-11,clubs,UEFA CONF L,KuPS,Lausanne-Sport,H,7a73ad5d03bed958
+2025-11-27,clubs,UEFA CONF L,Universitatea Craiova,Mainz 05,H,e0bb4e87c178ad92
+2025-11-27,clubs,UEFA CONF L,Sigma Olomouc,Celje,H,64648ab43d848de3
+2025-11-27,clubs,UEFA CONF L,Mainz 05,Universitatea Craiova,A,209e72d24c4391ad
+2025-11-27,clubs,UEFA CONF L,Lech Poznań,Lausanne-Sport,H,e2e206058c8e7382
+2025-11-27,clubs,UEFA CONF L,Lausanne-Sport,Lech Poznań,A,dd7462b00afea2b6
+2025-11-27,clubs,UEFA CONF L,Celje,Sigma Olomouc,A,a5a8723b34f06286
+2025-11-06,clubs,UEFA CONF L,Universitatea Craiova,Rapid,A,e0bb4e87c178ad92
+2025-11-06,clubs,UEFA CONF L,Sigma Olomouc,Noah,A,64648ab43d848de3
+2025-11-06,clubs,UEFA CONF L,Rapid,Universitatea Craiova,H,9e6d3bf81ac871b7
+2025-11-06,clubs,UEFA CONF L,Omonia Nicosia,Lausanne-Sport,A,af37f7ccc36d78cf
+2025-11-06,clubs,UEFA CONF L,Noah,Sigma Olomouc,H,94880d8f81512b23
+2025-11-06,clubs,UEFA CONF L,Lausanne-Sport,Omonia Nicosia,H,dd7462b00afea2b6
+2025-10-23,clubs,UEFA CONF L,Universitatea Craiova,Noah,H,e0bb4e87c178ad92
+2025-10-23,clubs,UEFA CONF L,Sigma Olomouc,Raków Częstochowa,H,64648ab43d848de3
+2025-10-23,clubs,UEFA CONF L,Raków Częstochowa,Sigma Olomouc,A,0084410637606cf0
+2025-10-23,clubs,UEFA CONF L,Noah,Universitatea Craiova,A,94880d8f81512b23
+2025-10-23,clubs,UEFA CONF L,Lausanne-Sport,Hamrun Spartans,A,dd7462b00afea2b6
+2025-10-23,clubs,UEFA CONF L,Hamrun Spartans,Lausanne-Sport,H,52f95435f28a5ec1
+2025-10-02,clubs,UEFA CONF L,Universitatea Craiova,Raków Częstochowa,A,e0bb4e87c178ad92
+2025-10-02,clubs,UEFA CONF L,Sigma Olomouc,Acf Fiorentina,A,64648ab43d848de3
+2025-10-02,clubs,UEFA CONF L,Raków Częstochowa,Universitatea Craiova,H,0084410637606cf0
+2025-10-02,clubs,UEFA CONF L,Lausanne-Sport,Breidablik,H,dd7462b00afea2b6
+2025-10-02,clubs,UEFA CONF L,Breidablik,Lausanne-Sport,A,cc2f498461544721
+2025-10-02,clubs,UEFA CONF L,Acf Fiorentina,Sigma Olomouc,H,3fd67f300580973e
+2025-08-28,clubs,UEFA CONF L,Santa Clara,Shamrock Rovers,A,09337e5bea3eb5fa
+2025-08-28,clubs,UEFA CONF L,Győri ETO,Rapid,A,61338994f78b5be6
+2025-08-21,clubs,UEFA CONF L,Santa Clara,Shamrock Rovers,H,09337e5bea3eb5fa
+2025-08-21,clubs,UEFA CONF L,Győri ETO,Rapid,H,61338994f78b5be6
+2025-08-14,clubs,UEFA CONF L,Santa Clara,Larne,H,09337e5bea3eb5fa
+2025-08-14,clubs,UEFA CONF L,Olimpija,Egnatia Rrogozhinë,A,46987507449139f8
+2025-08-14,clubs,UEFA CONF L,FC Differdange 03,FCI Levadia,A,cf5671dcf8a6a95b
+2025-08-14,clubs,UEFA CONF L,Egnatia Rrogozhinë,Olimpija,H,c1ed2b71c792d2fc
+2025-08-14,clubs,UEFA CONF L,Araz Naxçıvan,Omonia Nicosia,A,0357354ec0e67178
+2025-08-07,clubs,UEFA CONF L,Santa Clara,Larne,A,09337e5bea3eb5fa
+2025-08-07,clubs,UEFA CONF L,Egnatia Rrogozhinë,Olimpija,A,c1ed2b71c792d2fc
+2025-08-07,clubs,UEFA CONF L,Araz Naxçıvan,Omonia Nicosia,H,0357354ec0e67178
+2025-07-31,clubs,UEFA EL,Sporting Braga,Levski Sofia,H,22f7a813ad20fc8a
+2025-07-31,clubs,UEFA EL,Levski Sofia,Sporting Braga,A,9d30034c2a0948c6
+2025-07-31,clubs,UEFA CONF L,Víkingur Reykjavík,Vllaznia Shkodër,H,daeb2f0ab2c91bf5
+2025-07-31,clubs,UEFA CONF L,Vllaznia Shkodër,Víkingur Reykjavík,A,bbb2a593abb2a88b
+2025-07-31,clubs,UEFA CONF L,Vaduz,Dungannon Swifts,A,a12a7d5000f74c8b
+2025-07-31,clubs,UEFA CONF L,St Patrick's Athletic,Nõmme Kalju,A,ab89c0b35d4f8bfb
+2025-07-31,clubs,UEFA CONF L,Spaeri,Austria Wien,H,3e1dac8076db9ad0
+2025-07-31,clubs,UEFA CONF L,Santa Clara,Varaždin,H,09337e5bea3eb5fa
+2025-07-31,clubs,UEFA CONF L,Radnički Kragujevac,KÍ,A,4045f57dab9817f6
+2025-07-31,clubs,UEFA CONF L,Puskás,Aris Limassol,H,eb9e6fe1590b1412
+2025-07-31,clubs,UEFA CONF L,Oleksandria,Partizan,A,8e95f09eacb7842b
+2025-07-31,clubs,UEFA CONF L,Nõmme Kalju,St Patrick's Athletic,H,d9a5fdb1bdb8ab67
+2025-07-31,clubs,UEFA CONF L,Lausanne-Sport,Vardar Skopje,H,dd7462b00afea2b6
+2025-07-31,clubs,UEFA CONF L,KA,Silkeborg,H,b0eeed0771c21419
+2025-07-31,clubs,UEFA CONF L,Hammarby,Sporting Charleroi,A,cc10107c50768c44
+2025-07-31,clubs,UEFA CONF L,FC Universitatea Cluj,Ararat-Armenia FC,H,7a4cca8929b6e4e3
+2025-07-31,clubs,UEFA CONF L,Egnatia Rrogozhinë,Dinamo Minsk,H,c1ed2b71c792d2fc
+2025-07-31,clubs,UEFA CONF L,Dungannon Swifts,Vaduz,H,f117ee8db8e9a2cf
+2025-07-31,clubs,UEFA CONF L,Austria Wien,Spaeri,A,ec0a842888b6374b
+2025-07-31,clubs,UEFA CONF L,Ararat-Armenia FC,FC Universitatea Cluj,A,1e0da8252639896a
+2025-07-29,clubs,UEFA CONF L,Iberia 1999,FCI Levadia,H,526ea7696da60d03
+2025-07-24,clubs,UEFA CONF L,Spaeri,Austria Wien,A,3e1dac8076db9ad0
+2025-07-24,clubs,UEFA CONF L,Santa Clara,Varaždin,A,09337e5bea3eb5fa
+2025-07-24,clubs,UEFA CONF L,Radnički Kragujevac,KÍ,H,4045f57dab9817f6
+2025-07-24,clubs,UEFA CONF L,Puskás,Aris Limassol,A,eb9e6fe1590b1412
+2025-07-24,clubs,UEFA CONF L,Oleksandria,Partizan,H,8e95f09eacb7842b
+2025-07-24,clubs,UEFA CONF L,Lausanne-Sport,Vardar Skopje,A,dd7462b00afea2b6
+2025-07-24,clubs,UEFA CONF L,FC Universitatea Cluj,Ararat-Armenia FC,A,7a4cca8929b6e4e3
+2025-07-24,clubs,UEFA CONF L,Egnatia Rrogozhinë,Dinamo Minsk,A,c1ed2b71c792d2fc
+2025-07-24,clubs,UEFA CONF L,Dungannon Swifts,Vaduz,A,f117ee8db8e9a2cf
+2025-07-24,clubs,UEFA CONF L,Austria Wien,Spaeri,H,ec0a842888b6374b
+2025-07-23,clubs,UEFA CONF L,KA,Silkeborg,A,b0eeed0771c21419
+2025-07-17,clubs,UEFA CONF L,Racing FC Union Luxemburg,Dila,A,875b9ff97210331c
+2025-07-17,clubs,UEFA CONF L,Partizani Tirana,Nõmme Kalju,H,fd2bf445430a065d
+2025-07-17,clubs,UEFA CONF L,Nõmme Kalju,Partizani Tirana,A,d9a5fdb1bdb8ab67
+2025-07-10,clubs,UEFA CONF L,Racing FC Union Luxemburg,Dila,H,875b9ff97210331c

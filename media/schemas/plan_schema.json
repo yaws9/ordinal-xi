@@ -1,0 +1,326 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "source_hash",
+    "format_version",
+    "locale",
+    "as_of",
+    "timing_status",
+    "hook",
+    "facts",
+    "scenes",
+    "video",
+    "platforms"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "source_hash": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "format_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 40
+    },
+    "locale": {
+      "type": "string",
+      "enum": [
+        "tr",
+        "en",
+        "es",
+        "fr",
+        "ar",
+        "pt",
+        "de",
+        "it",
+        "nl"
+      ]
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "timing_status": {
+      "type": "string",
+      "enum": [
+        "estimated"
+      ]
+    },
+    "hook": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fact"
+      },
+      "minItems": 1,
+      "maxItems": 12
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/scene"
+      },
+      "minItems": 2,
+      "maxItems": 8
+    },
+    "video": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "fps",
+        "duration_frames"
+      ],
+      "properties": {
+        "width": {
+          "const": 1080
+        },
+        "height": {
+          "const": 1920
+        },
+        "fps": {
+          "const": 30
+        },
+        "duration_frames": {
+          "type": "integer",
+          "minimum": 60,
+          "maximum": 1800
+        }
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/platform"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    }
+  },
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "label",
+        "value",
+        "unit",
+        "display",
+        "source",
+        "source_date"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90
+        },
+        "value": {
+          "type": "number"
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "elo",
+            "rank",
+            "places",
+            "expected_score",
+            "coach_impact",
+            "matches"
+          ]
+        },
+        "display": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "source_date": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "caption": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start_frame",
+        "end_frame",
+        "text"
+      ],
+      "properties": {
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1800
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1800
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "start_frame",
+        "duration_frames",
+        "template",
+        "headline",
+        "fact_ids",
+        "narration",
+        "captions"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1800
+        },
+        "duration_frames": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 900
+        },
+        "template": {
+          "type": "string",
+          "enum": [
+            "hook",
+            "metric",
+            "comparison",
+            "closing"
+          ]
+        },
+        "headline": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "fact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "minItems": 1,
+          "maxItems": 4
+        },
+        "narration": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 650
+        },
+        "captions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/caption"
+          },
+          "minItems": 1,
+          "maxItems": 12
+        }
+      }
+    },
+    "platform": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "scene_ids",
+        "title_max_chars",
+        "caption_max_chars",
+        "hashtag_max",
+        "safe_top_px",
+        "safe_bottom_px"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "enum": [
+            "shorts",
+            "reels",
+            "tiktok",
+            "x"
+          ]
+        },
+        "scene_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "minItems": 1,
+          "maxItems": 8
+        },
+        "title_max_chars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 150
+        },
+        "caption_max_chars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "hashtag_max": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "safe_top_px": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 500
+        },
+        "safe_bottom_px": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 600
+        }
+      }
+    }
+  }
+}

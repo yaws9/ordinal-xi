@@ -1,0 +1,2634 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+2011-12-31,clubs,england,Wigan Athletic,Stoke City,A,4c5ed5bc7a063eb1
+2011-12-31,clubs,england,Swansea City,Tottenham Hotspur,H,ca479f36aa538ac9
+2011-12-31,clubs,england,Fulham,Norwich City,A,7af53c867a8e37e0
+2011-12-31,clubs,england,Bolton Wanderers,Wolverhampton Wanderers,H,cb1c90722e604be3
+2011-12-31,clubs,england,Blackburn Rovers,Manchester United,A,177b934add30b0cc
+2011-12-27,clubs,england,Swansea City,Queens Park Rangers,H,ca479f36aa538ac9
+2011-12-26,clubs,england,Wigan Athletic,Manchester United,A,4c5ed5bc7a063eb1
+2011-12-26,clubs,england,Fulham,Chelsea,A,7af53c867a8e37e0
+2011-12-26,clubs,england,Bolton Wanderers,Newcastle United,H,cb1c90722e604be3
+2011-12-26,clubs,england,Blackburn Rovers,Liverpool,A,177b934add30b0cc
+2011-12-22,clubs,turkey,İstanbul Başakşehir,Genclerbirligi,A,6012a058899eac80
+2011-12-22,clubs,turkey,Orduspor,Trabzonspor,A,1bfd12cf76161720
+2011-12-22,clubs,turkey,Karabuekspor,Beşiktaş,A,e8b3c5f69b44df9b
+2011-12-22,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+2011-12-22,clubs,turkey,Beşiktaş,Karabuekspor,H,300d2235840cd74a
+2011-12-21,clubs,turkey,Samsunspor,Sivasspor,A,ae9156800b369f56
+2011-12-21,clubs,turkey,Mke Ankaraguecue,Kayserispor,A,507b1759dca82a20
+2011-12-21,clubs,turkey,Mersin Idmanyurdu,Eskisehirspor,H,4a153fe68369ba52
+2011-12-21,clubs,turkey,Manisaspor,Galatasaray,A,b4f9f0e50fe7de98
+2011-12-21,clubs,turkey,Eskisehirspor,Mersin Idmanyurdu,A,5be531bc6f520119
+2011-12-21,clubs,italy,Udinese,Juventus FC,H,4e278bbd0184dafa
+2011-12-21,clubs,italy,US Palermo,Novara Calcio,A,5cb8cfe5b39d2262
+2011-12-21,clubs,italy,Parma,Calcio Catania,H,2b8e14b5da096260
+2011-12-21,clubs,italy,Lecce,Inter,A,a89b8409c1616393
+2011-12-21,clubs,italy,Genoa,Napoli,A,71bb1761b09d38c9
+2011-12-21,clubs,italy,Chievo Verona,Lazio,A,0dd0a7efca1c74ee
+2011-12-21,clubs,italy,Ac Cesena,Atalanta,A,b3226beb90ae2c02
+2011-12-21,clubs,france,Valenciennes FC,Olympique Lyon,H,0a7b1c31db8ffe0d
+2011-12-21,clubs,france,Toulouse,Brest,H,b65339060b103baf
+2011-12-21,clubs,france,SM Caen,FC Lorient,A,e3ba7ed771d170c5
+2011-12-21,clubs,france,Olympique Lyon,Valenciennes FC,A,68b0af9d16efc74c
+2011-12-21,clubs,france,Nice,Lille,A,37fff448d1b95903
+2011-12-21,clubs,france,Girondins Bordeaux,Rennes,A,a890d5fcea13fd8f
+2011-12-21,clubs,france,FC Sochaux,AC Ajaccio,H,96a24f08840ded0b
+2011-12-21,clubs,france,FC Lorient,SM Caen,H,66e77091ce76b967
+2011-12-21,clubs,france,Evian Thonon Gaillard,Montpellier,H,82b08fb190ad6922
+2011-12-21,clubs,france,Brest,Toulouse,A,637a68f0a5a87285
+2011-12-21,clubs,france,Auxerre,Dijon FCO,H,d7af7b19f7f8def1
+2011-12-21,clubs,england,Wigan Athletic,Liverpool,H,4c5ed5bc7a063eb1
+2011-12-21,clubs,england,Swansea City,Everton,A,ca479f36aa538ac9
+2011-12-21,clubs,england,Fulham,Manchester United,H,7af53c867a8e37e0
+2011-12-20,clubs,italy,Acf Fiorentina,AC Siena,A,3fd67f300580973e
+2011-12-20,clubs,italy,AC Siena,Acf Fiorentina,H,d56df66c0b1cc750
+2011-12-20,clubs,england,Bolton Wanderers,Blackburn Rovers,A,cb1c90722e604be3
+2011-12-20,clubs,england,Blackburn Rovers,Bolton Wanderers,H,177b934add30b0cc
+2011-12-18,clubs,turkey,İstanbul Başakşehir,Sivasspor,H,6012a058899eac80
+2011-12-18,clubs,turkey,Samsunspor,Beşiktaş,H,ae9156800b369f56
+2011-12-18,clubs,turkey,Manisaspor,Genclerbirligi,H,b4f9f0e50fe7de98
+2011-12-18,clubs,turkey,Beşiktaş,Samsunspor,A,300d2235840cd74a
+2011-12-18,clubs,spain,Villarreal,Osasuna,A,8aa52fc18a48caea
+2011-12-18,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+2011-12-18,clubs,spain,Osasuna,Villarreal,H,d510ea77dea6daf2
+2011-12-18,clubs,spain,Malaga CF,Valencia,A,910a80f25c09dd58
+2011-12-18,clubs,spain,Levante Ud,Granada CF,A,3e9acec3e96c5fc5
+2011-12-18,clubs,italy,Udinese,Lazio,A,4e278bbd0184dafa
+2011-12-18,clubs,italy,US Palermo,Calcio Catania,A,5cb8cfe5b39d2262
+2011-12-18,clubs,italy,Parma,Lecce,H,2b8e14b5da096260
+2011-12-18,clubs,italy,Lecce,Parma,A,a89b8409c1616393
+2011-12-18,clubs,italy,Genoa,Bologna,H,71bb1761b09d38c9
+2011-12-18,clubs,italy,Ac Cesena,Inter,H,b3226beb90ae2c02
+2011-12-18,clubs,germany,Hannover 96,1 FC Kaiserslautern,A,a36582b1f6b9e3fd
+2011-12-18,clubs,germany,Borussia M'gladbach,Mainz 05,H,ece04803587fb1db
+2011-12-18,clubs,germany,1 FC Kaiserslautern,Hannover 96,H,72eeed5d54256544
+2011-12-18,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+2011-12-18,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+2011-12-17,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,H,507b1759dca82a20
+2011-12-17,clubs,turkey,Mersin Idmanyurdu,Karabuekspor,A,4a153fe68369ba52
+2011-12-17,clubs,turkey,Karabuekspor,Mersin Idmanyurdu,H,e8b3c5f69b44df9b
+2011-12-17,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,A,8c2efdad726cc7f7
+2011-12-17,clubs,turkey,Eskisehirspor,Kayserispor,H,5be531bc6f520119
+2011-12-17,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+2011-12-17,clubs,spain,Real Madrid,Sevilla,A,e131552fc65bd85a
+2011-12-17,clubs,spain,Mallorca,Getafe,H,8c73dae68966f7e1
+2011-12-17,clubs,spain,Getafe,Mallorca,A,c360238071a645bb
+2011-12-17,clubs,italy,Chievo Verona,Cagliari,H,0dd0a7efca1c74ee
+2011-12-17,clubs,italy,Acf Fiorentina,Atalanta,H,3fd67f300580973e
+2011-12-17,clubs,italy,AC Siena,Milan,A,d56df66c0b1cc750
+2011-12-17,clubs,germany,Hertha BSC Berlin,Hoffenheim,A,ab41d274d5082610
+2011-12-17,clubs,germany,Borussia Dortmund,Freiburg,A,d5da04739b66c434
+2011-12-17,clubs,germany,Bayer Leverkusen,1 FC Nuernberg,H,570bcf3e433ddfaa
+2011-12-17,clubs,france,Valenciennes FC,Nice,A,0a7b1c31db8ffe0d
+2011-12-17,clubs,france,Toulouse,Montpellier,A,b65339060b103baf
+2011-12-17,clubs,france,SM Caen,As Nancy,H,e3ba7ed771d170c5
+2011-12-17,clubs,france,Olympique Lyon,Evian Thonon Gaillard,H,68b0af9d16efc74c
+2011-12-17,clubs,france,Nice,Valenciennes FC,H,37fff448d1b95903
+2011-12-17,clubs,france,FC Lorient,Olympique Marseille,A,66e77091ce76b967
+2011-12-17,clubs,france,Evian Thonon Gaillard,Olympique Lyon,A,82b08fb190ad6922
+2011-12-17,clubs,france,Brest,Auxerre,H,637a68f0a5a87285
+2011-12-17,clubs,france,Auxerre,Brest,A,d7af7b19f7f8def1
+2011-12-17,clubs,england,Wigan Athletic,Chelsea,H,4c5ed5bc7a063eb1
+2011-12-17,clubs,england,Swansea City,Newcastle United,A,ca479f36aa538ac9
+2011-12-17,clubs,england,Fulham,Bolton Wanderers,H,7af53c867a8e37e0
+2011-12-17,clubs,england,Bolton Wanderers,Fulham,A,cb1c90722e604be3
+2011-12-17,clubs,england,Blackburn Rovers,West Bromwich Albion,H,177b934add30b0cc
+2011-12-16,clubs,turkey,Orduspor,Galatasaray,H,1bfd12cf76161720
+2011-12-15,clubs,UEFA EL,Udinese,Celtic,H,4e278bbd0184dafa
+2011-12-15,clubs,UEFA EL,Shamrock Rovers,Tottenham Hotspur,H,7b17ec92c972ecd5
+2011-12-15,clubs,UEFA EL,Rubin Kazan,PAOK,A,c9279c92a93799b9
+2011-12-15,clubs,UEFA EL,Rapid Bucureşti,PSV,A,e711c72c81a1a714
+2011-12-15,clubs,UEFA EL,PAOK,Rubin Kazan,H,f7b8af3fa00ec36f
+2011-12-15,clubs,UEFA EL,Metalist Kharkov,AZ,A,eef966d3ce9e3692
+2011-12-15,clubs,UEFA EL,Malmö FF,Austria Wien,A,da07fb8120185a5c
+2011-12-15,clubs,UEFA EL,København,Standard Liège,H,13555809ab935b53
+2011-12-15,clubs,UEFA EL,Hapoel Tel Aviv,Legia Warszawa,H,9217d3c4aee93e1a
+2011-12-15,clubs,UEFA EL,Hannover 96,Vorskla,H,a36582b1f6b9e3fd
+2011-12-15,clubs,UEFA EL,Club Brugge,Sporting Braga,H,5e38d613966d61f3
+2011-12-15,clubs,UEFA EL,Celtic,Udinese,A,5ff21c31a72bcce9
+2011-12-15,clubs,UEFA EL,Birmingham City,Maribor,H,8844a67a774f7f08
+2011-12-15,clubs,UEFA EL,Austria Wien,Malmö FF,H,ec0a842888b6374b
+2011-12-15,clubs,UEFA EL,AZ,Metalist Kharkov,H,7662ff6cc56b76a5
+2011-12-14,clubs,UEFA EL,Slovan Bratislava,Salzburg,H,5a825ff1d36b30e2
+2011-12-14,clubs,UEFA EL,Salzburg,Slovan Bratislava,A,27108673e530744a
+2011-12-14,clubs,UEFA EL,Odense Bk,Fulham,A,c39dcee128c93ca8
+2011-12-14,clubs,UEFA EL,Lokomotiv Moskva,Anderlecht,A,c7321805359be74e
+2011-12-14,clubs,UEFA EL,Fulham,Odense Bk,H,7af53c867a8e37e0
+2011-12-14,clubs,UEFA EL,FCSB,AEK Larnaca,H,61f61d9c3b2878c0
+2011-12-14,clubs,UEFA EL,FC Vaslui,Zürich,A,a13f5e2bba403134
+2011-12-14,clubs,UEFA EL,FC Twente,Wisla Krakow,A,6dedc271b0356e80
+2011-12-14,clubs,UEFA EL,Beşiktaş,Stoke City,H,300d2235840cd74a
+2011-12-14,clubs,UEFA EL,Anderlecht,Lokomotiv Moskva,H,8e6ad73138ba2487
+2011-12-14,clubs,UEFA EL,AEK Larnaca,FCSB,A,78d4433325d2bff1
+2011-12-14,clubs,UEFA EL,AEK Athens,Sturm Graz,A,d3b80b14d90643e3
+2011-12-13,clubs,italy,Genoa,Inter,H,71bb1761b09d38c9
+2011-12-12,clubs,turkey,Manisaspor,Sivasspor,A,b4f9f0e50fe7de98
+2011-12-12,clubs,turkey,Karabuekspor,Kayserispor,A,e8b3c5f69b44df9b
+2011-12-11,clubs,turkey,İstanbul Başakşehir,Beşiktaş,A,6012a058899eac80
+2011-12-11,clubs,turkey,Samsunspor,Mersin Idmanyurdu,A,ae9156800b369f56
+2011-12-11,clubs,turkey,Orduspor,Genclerbirligi,A,1bfd12cf76161720
+2011-12-11,clubs,turkey,Mke Ankaraguecue,Antalyaspor,A,507b1759dca82a20
+2011-12-11,clubs,turkey,Mersin Idmanyurdu,Samsunspor,H,4a153fe68369ba52
+2011-12-11,clubs,turkey,Beşiktaş,İstanbul Başakşehir,H,300d2235840cd74a
+2011-12-11,clubs,spain,Villarreal,Real Sociedad,H,8aa52fc18a48caea
+2011-12-11,clubs,spain,Sporting Gijon,Rayo Vallecano,A,23692ccd7bf0969e
+2011-12-11,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+2011-12-11,clubs,spain,Osasuna,Malaga CF,A,d510ea77dea6daf2
+2011-12-11,clubs,spain,Mallorca,Real Zaragoza,A,8c73dae68966f7e1
+2011-12-11,clubs,spain,Malaga CF,Osasuna,H,910a80f25c09dd58
+2011-12-11,clubs,spain,Getafe,Granada CF,H,c360238071a645bb
+2011-12-11,clubs,italy,Udinese,Chievo Verona,H,4e278bbd0184dafa
+2011-12-11,clubs,italy,Parma,Cagliari,A,2b8e14b5da096260
+2011-12-11,clubs,italy,Chievo Verona,Udinese,A,0dd0a7efca1c74ee
+2011-12-11,clubs,germany,Borussia Dortmund,1 FC Kaiserslautern,H,d5da04739b66c434
+2011-12-11,clubs,germany,1 FC Kaiserslautern,Borussia Dortmund,A,72eeed5d54256544
+2011-12-11,clubs,france,Olympique Lyon,FC Lorient,A,68b0af9d16efc74c
+2011-12-11,clubs,france,Nice,Auxerre,A,37fff448d1b95903
+2011-12-11,clubs,france,FC Lorient,Olympique Lyon,H,66e77091ce76b967
+2011-12-11,clubs,france,Auxerre,Nice,H,d7af7b19f7f8def1
+2011-12-11,clubs,england,Blackburn Rovers,Sunderland AFC,A,177b934add30b0cc
+2011-12-10,clubs,turkey,Gaziantepspor,Eskisehirspor,H,8c2efdad726cc7f7
+2011-12-10,clubs,turkey,Eskisehirspor,Gaziantepspor,A,5be531bc6f520119
+2011-12-10,clubs,spain,Real Madrid,FC Barcelona,H,e131552fc65bd85a
+2011-12-10,clubs,spain,Levante Ud,Sevilla,H,3e9acec3e96c5fc5
+2011-12-10,clubs,spain,FC Barcelona,Real Madrid,A,cda1ea80c0f786c0
+2011-12-10,clubs,italy,US Palermo,Ac Cesena,H,5cb8cfe5b39d2262
+2011-12-10,clubs,italy,Lecce,Lazio,H,a89b8409c1616393
+2011-12-10,clubs,italy,Genoa,AC Siena,A,71bb1761b09d38c9
+2011-12-10,clubs,italy,Acf Fiorentina,Inter,A,3fd67f300580973e
+2011-12-10,clubs,italy,Ac Cesena,US Palermo,A,b3226beb90ae2c02
+2011-12-10,clubs,italy,AC Siena,Genoa,H,d56df66c0b1cc750
+2011-12-10,clubs,germany,Hannover 96,Bayer Leverkusen,H,a36582b1f6b9e3fd
+2011-12-10,clubs,germany,Borussia M'gladbach,Augsburg,A,ece04803587fb1db
+2011-12-10,clubs,germany,Bayer Leverkusen,Hannover 96,A,570bcf3e433ddfaa
+2011-12-10,clubs,france,Valenciennes FC,Montpellier,H,0a7b1c31db8ffe0d
+2011-12-10,clubs,france,Toulouse,Evian Thonon Gaillard,H,b65339060b103baf
+2011-12-10,clubs,france,SM Caen,Saint-Étienne,A,e3ba7ed771d170c5
+2011-12-10,clubs,france,Girondins Bordeaux,Olympique Marseille,A,a890d5fcea13fd8f
+2011-12-10,clubs,france,FC Sochaux,PSG,H,96a24f08840ded0b
+2011-12-10,clubs,france,Evian Thonon Gaillard,Toulouse,A,82b08fb190ad6922
+2011-12-10,clubs,france,Brest,Rennes,A,637a68f0a5a87285
+2011-12-10,clubs,england,Wigan Athletic,West Bromwich Albion,A,4c5ed5bc7a063eb1
+2011-12-10,clubs,england,Swansea City,Fulham,H,ca479f36aa538ac9
+2011-12-10,clubs,england,Fulham,Swansea City,A,7af53c867a8e37e0
+2011-12-10,clubs,england,Bolton Wanderers,Aston Villa,H,cb1c90722e604be3
+2011-12-09,clubs,germany,Hertha BSC Berlin,FC Schalke 04,H,ab41d274d5082610
+2011-12-08,clubs,turkey,İstanbul Başakşehir,Mersin Idmanyurdu,H,6012a058899eac80
+2011-12-08,clubs,turkey,Samsunspor,Kayserispor,H,ae9156800b369f56
+2011-12-08,clubs,turkey,Orduspor,Sivasspor,H,1bfd12cf76161720
+2011-12-08,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+2011-12-08,clubs,turkey,Mersin Idmanyurdu,İstanbul Başakşehir,A,4a153fe68369ba52
+2011-12-08,clubs,turkey,Manisaspor,Beşiktaş,H,b4f9f0e50fe7de98
+2011-12-08,clubs,turkey,Beşiktaş,Manisaspor,A,300d2235840cd74a
+2011-12-07,clubs,turkey,Karabuekspor,Gaziantepspor,H,e8b3c5f69b44df9b
+2011-12-07,clubs,turkey,Gaziantepspor,Karabuekspor,A,8c2efdad726cc7f7
+2011-12-07,clubs,turkey,Eskisehirspor,Antalyaspor,H,5be531bc6f520119
+2011-12-07,clubs,spain,Mallorca,Granada CF,A,8c73dae68966f7e1
+2011-12-05,clubs,turkey,Orduspor,Beşiktaş,A,1bfd12cf76161720
+2011-12-05,clubs,turkey,Beşiktaş,Orduspor,H,300d2235840cd74a
+2011-12-05,clubs,spain,Getafe,Sevilla,A,c360238071a645bb
+2011-12-05,clubs,england,Fulham,Liverpool,H,7af53c867a8e37e0
+2011-12-04,clubs,turkey,İstanbul Başakşehir,Kayserispor,A,6012a058899eac80
+2011-12-04,clubs,turkey,Mersin Idmanyurdu,Manisaspor,H,4a153fe68369ba52
+2011-12-04,clubs,turkey,Manisaspor,Mersin Idmanyurdu,A,b4f9f0e50fe7de98
+2011-12-04,clubs,turkey,Karabuekspor,Antalyaspor,A,e8b3c5f69b44df9b
+2011-12-04,clubs,turkey,Eskisehirspor,Bursaspor,A,5be531bc6f520119
+2011-12-04,clubs,spain,Osasuna,Real Betis,H,d510ea77dea6daf2
+2011-12-04,clubs,spain,Mallorca,Athletic Club,H,8c73dae68966f7e1
+2011-12-04,clubs,spain,Malaga CF,Real Sociedad,A,910a80f25c09dd58
+2011-12-04,clubs,italy,US Palermo,Parma,A,5cb8cfe5b39d2262
+2011-12-04,clubs,italy,Parma,US Palermo,H,2b8e14b5da096260
+2011-12-04,clubs,italy,Chievo Verona,Atalanta,H,0dd0a7efca1c74ee
+2011-12-04,clubs,italy,Acf Fiorentina,Roma,H,3fd67f300580973e
+2011-12-04,clubs,italy,Ac Cesena,Juventus FC,A,b3226beb90ae2c02
+2011-12-04,clubs,italy,AC Siena,Bologna,A,d56df66c0b1cc750
+2011-12-04,clubs,france,Toulouse,Olympique Lyon,A,b65339060b103baf
+2011-12-04,clubs,france,Olympique Lyon,Toulouse,H,68b0af9d16efc74c
+2011-12-04,clubs,france,Girondins Bordeaux,As Nancy,H,a890d5fcea13fd8f
+2011-12-04,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+2011-12-03,clubs,turkey,Samsunspor,Gaziantepspor,A,ae9156800b369f56
+2011-12-03,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,A,507b1759dca82a20
+2011-12-03,clubs,turkey,Gaziantepspor,Samsunspor,H,8c2efdad726cc7f7
+2011-12-03,clubs,spain,Villarreal,Racing Santander,A,8aa52fc18a48caea
+2011-12-03,clubs,spain,Sporting Gijon,Real Madrid,H,23692ccd7bf0969e
+2011-12-03,clubs,spain,Real Madrid,Sporting Gijon,A,e131552fc65bd85a
+2011-12-03,clubs,spain,Racing Santander,Villarreal,H,9f3dd6df9820a704
+2011-12-03,clubs,spain,Levante Ud,FC Barcelona,A,3e9acec3e96c5fc5
+2011-12-03,clubs,spain,FC Barcelona,Levante Ud,H,cda1ea80c0f786c0
+2011-12-03,clubs,italy,Udinese,Inter,A,4e278bbd0184dafa
+2011-12-03,clubs,germany,Hertha BSC Berlin,1 FC Kaiserslautern,A,ab41d274d5082610
+2011-12-03,clubs,germany,Hannover 96,Freiburg,A,a36582b1f6b9e3fd
+2011-12-03,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+2011-12-03,clubs,germany,Borussia Dortmund,Borussia M'gladbach,A,d5da04739b66c434
+2011-12-03,clubs,germany,1 FC Kaiserslautern,Hertha BSC Berlin,H,72eeed5d54256544
+2011-12-03,clubs,france,Valenciennes FC,Evian Thonon Gaillard,A,0a7b1c31db8ffe0d
+2011-12-03,clubs,france,Nice,Rennes,H,37fff448d1b95903
+2011-12-03,clubs,france,FC Sochaux,Dijon FCO,A,96a24f08840ded0b
+2011-12-03,clubs,france,FC Lorient,Montpellier,A,66e77091ce76b967
+2011-12-03,clubs,france,Evian Thonon Gaillard,Valenciennes FC,H,82b08fb190ad6922
+2011-12-03,clubs,france,Brest,Saint-Étienne,H,637a68f0a5a87285
+2011-12-03,clubs,england,Wigan Athletic,Arsenal FC,H,4c5ed5bc7a063eb1
+2011-12-03,clubs,england,Swansea City,Blackburn Rovers,A,ca479f36aa538ac9
+2011-12-03,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+2011-12-03,clubs,england,Blackburn Rovers,Swansea City,H,177b934add30b0cc
+2011-12-02,clubs,italy,Genoa,Milan,H,71bb1761b09d38c9
+2011-12-02,clubs,germany,Bayer Leverkusen,Hoffenheim,H,570bcf3e433ddfaa
+2011-12-02,clubs,france,SM Caen,Olympique Marseille,H,e3ba7ed771d170c5
+2011-12-01,clubs,UEFA EL,Slovan Bratislava,Athletic Club,A,5a825ff1d36b30e2
+2011-12-01,clubs,UEFA EL,Salzburg,PSG,H,27108673e530744a
+2011-12-01,clubs,UEFA EL,Odense Bk,Wisla Krakow,H,c39dcee128c93ca8
+2011-12-01,clubs,UEFA EL,Lokomotiv Moskva,Sturm Graz,H,c7321805359be74e
+2011-12-01,clubs,UEFA EL,Fulham,FC Twente,A,7af53c867a8e37e0
+2011-12-01,clubs,UEFA EL,FCSB,FC Schalke 04,A,61f61d9c3b2878c0
+2011-12-01,clubs,UEFA EL,FC Vaslui,Lazio,H,a13f5e2bba403134
+2011-12-01,clubs,UEFA EL,FC Twente,Fulham,H,6dedc271b0356e80
+2011-12-01,clubs,UEFA EL,Beşiktaş,Maccabi Tel Aviv,A,300d2235840cd74a
+2011-12-01,clubs,UEFA EL,Anderlecht,AEK Athens,A,8e6ad73138ba2487
+2011-12-01,clubs,UEFA EL,AEK Larnaca,Maccabi Haifa,H,78d4433325d2bff1
+2011-12-01,clubs,UEFA EL,AEK Athens,Anderlecht,H,d3b80b14d90643e3
+2011-11-30,clubs,UEFA EL,Udinese,Rennes,A,4e278bbd0184dafa
+2011-11-30,clubs,UEFA EL,Shamrock Rovers,Rubin Kazan,A,7b17ec92c972ecd5
+2011-11-30,clubs,UEFA EL,Rubin Kazan,Shamrock Rovers,H,c9279c92a93799b9
+2011-11-30,clubs,UEFA EL,Rapid Bucureşti,Hapoel Tel Aviv,H,e711c72c81a1a714
+2011-11-30,clubs,UEFA EL,PAOK,Tottenham Hotspur,A,f7b8af3fa00ec36f
+2011-11-30,clubs,UEFA EL,Metalist Kharkov,Austria Wien,H,eef966d3ce9e3692
+2011-11-30,clubs,UEFA EL,Malmö FF,AZ,H,da07fb8120185a5c
+2011-11-30,clubs,UEFA EL,København,Vorskla,A,13555809ab935b53
+2011-11-30,clubs,UEFA EL,Hapoel Tel Aviv,Rapid Bucureşti,A,9217d3c4aee93e1a
+2011-11-30,clubs,UEFA EL,Hannover 96,Standard Liège,A,a36582b1f6b9e3fd
+2011-11-30,clubs,UEFA EL,Club Brugge,Maribor,A,5e38d613966d61f3
+2011-11-30,clubs,UEFA EL,Celtic,Atlético Madrid,H,5ff21c31a72bcce9
+2011-11-30,clubs,UEFA EL,Birmingham City,Sporting Braga,A,8844a67a774f7f08
+2011-11-30,clubs,UEFA EL,Austria Wien,Metalist Kharkov,A,ec0a842888b6374b
+2011-11-30,clubs,UEFA EL,AZ,Malmö FF,A,7662ff6cc56b76a5
+2011-11-29,clubs,spain,FC Barcelona,Rayo Vallecano,H,cda1ea80c0f786c0
+2011-11-28,clubs,turkey,Karabuekspor,Bursaspor,H,e8b3c5f69b44df9b
+2011-11-28,clubs,spain,Villarreal,Malaga CF,A,8aa52fc18a48caea
+2011-11-28,clubs,spain,Malaga CF,Villarreal,H,910a80f25c09dd58
+2011-11-27,clubs,turkey,İstanbul Başakşehir,Gaziantepspor,H,6012a058899eac80
+2011-11-27,clubs,turkey,Mke Ankaraguecue,Eskisehirspor,A,507b1759dca82a20
+2011-11-27,clubs,turkey,Manisaspor,Kayserispor,H,b4f9f0e50fe7de98
+2011-11-27,clubs,turkey,Gaziantepspor,İstanbul Başakşehir,A,8c2efdad726cc7f7
+2011-11-27,clubs,turkey,Eskisehirspor,Mke Ankaraguecue,H,5be531bc6f520119
+2011-11-27,clubs,turkey,Beşiktaş,Trabzonspor,A,300d2235840cd74a
+2011-11-27,clubs,spain,Sporting Gijon,Levante Ud,A,23692ccd7bf0969e
+2011-11-27,clubs,spain,Racing Santander,Mallorca,A,9f3dd6df9820a704
+2011-11-27,clubs,spain,Osasuna,Espanyol,A,d510ea77dea6daf2
+2011-11-27,clubs,spain,Mallorca,Racing Santander,H,8c73dae68966f7e1
+2011-11-27,clubs,spain,Levante Ud,Sporting Gijon,H,3e9acec3e96c5fc5
+2011-11-27,clubs,italy,US Palermo,Acf Fiorentina,H,5cb8cfe5b39d2262
+2011-11-27,clubs,italy,Genoa,Ac Cesena,A,71bb1761b09d38c9
+2011-11-27,clubs,italy,Chievo Verona,Milan,A,0dd0a7efca1c74ee
+2011-11-27,clubs,italy,Acf Fiorentina,US Palermo,A,3fd67f300580973e
+2011-11-27,clubs,italy,Ac Cesena,Genoa,H,b3226beb90ae2c02
+2011-11-27,clubs,italy,AC Siena,Inter,H,d56df66c0b1cc750
+2011-11-27,clubs,france,Olympique Lyon,Auxerre,A,68b0af9d16efc74c
+2011-11-27,clubs,france,Nice,FC Lorient,A,37fff448d1b95903
+2011-11-27,clubs,france,FC Lorient,Nice,H,66e77091ce76b967
+2011-11-27,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+2011-11-27,clubs,england,Swansea City,Aston Villa,H,ca479f36aa538ac9
+2011-11-26,clubs,turkey,Samsunspor,Antalyaspor,H,ae9156800b369f56
+2011-11-26,clubs,turkey,Orduspor,Mersin Idmanyurdu,H,1bfd12cf76161720
+2011-11-26,clubs,turkey,Mersin Idmanyurdu,Orduspor,A,4a153fe68369ba52
+2011-11-26,clubs,spain,Real Madrid,Atlético Madrid,H,e131552fc65bd85a
+2011-11-26,clubs,spain,Getafe,FC Barcelona,H,c360238071a645bb
+2011-11-26,clubs,spain,FC Barcelona,Getafe,A,cda1ea80c0f786c0
+2011-11-26,clubs,italy,Parma,Novara Calcio,A,2b8e14b5da096260
+2011-11-26,clubs,germany,Hertha BSC Berlin,Bayer Leverkusen,H,ab41d274d5082610
+2011-11-26,clubs,germany,Hannover 96,Hamburger SV,H,a36582b1f6b9e3fd
+2011-11-26,clubs,germany,Borussia Dortmund,FC Schalke 04,H,d5da04739b66c434
+2011-11-26,clubs,germany,Bayer Leverkusen,Hertha BSC Berlin,A,570bcf3e433ddfaa
+2011-11-26,clubs,germany,1 FC Kaiserslautern,1 FC Nuernberg,A,72eeed5d54256544
+2011-11-26,clubs,france,Valenciennes FC,Toulouse,A,0a7b1c31db8ffe0d
+2011-11-26,clubs,france,Toulouse,Valenciennes FC,H,b65339060b103baf
+2011-11-26,clubs,france,SM Caen,Girondins Bordeaux,A,e3ba7ed771d170c5
+2011-11-26,clubs,france,Girondins Bordeaux,SM Caen,H,a890d5fcea13fd8f
+2011-11-26,clubs,france,FC Sochaux,Montpellier,H,96a24f08840ded0b
+2011-11-26,clubs,france,Evian Thonon Gaillard,Rennes,A,82b08fb190ad6922
+2011-11-26,clubs,france,Brest,Lille,A,637a68f0a5a87285
+2011-11-26,clubs,england,Wigan Athletic,Sunderland AFC,A,4c5ed5bc7a063eb1
+2011-11-26,clubs,england,Fulham,Arsenal FC,A,7af53c867a8e37e0
+2011-11-26,clubs,england,Bolton Wanderers,Everton,H,cb1c90722e604be3
+2011-11-26,clubs,england,Blackburn Rovers,Stoke City,A,177b934add30b0cc
+2011-11-25,clubs,italy,Udinese,Roma,H,4e278bbd0184dafa
+2011-11-25,clubs,germany,Borussia M'gladbach,1 FC Koeln,A,ece04803587fb1db
+2011-11-21,clubs,turkey,Samsunspor,Bursaspor,A,ae9156800b369f56
+2011-11-21,clubs,spain,Racing Santander,Malaga CF,H,9f3dd6df9820a704
+2011-11-21,clubs,spain,Malaga CF,Racing Santander,A,910a80f25c09dd58
+2011-11-20,clubs,turkey,İstanbul Başakşehir,Antalyaspor,A,6012a058899eac80
+2011-11-20,clubs,turkey,Manisaspor,Gaziantepspor,A,b4f9f0e50fe7de98
+2011-11-20,clubs,turkey,Gaziantepspor,Manisaspor,H,8c2efdad726cc7f7
+2011-11-20,clubs,turkey,Beşiktaş,Galatasaray,H,300d2235840cd74a
+2011-11-20,clubs,spain,Sporting Gijon,Getafe,H,23692ccd7bf0969e
+2011-11-20,clubs,spain,Osasuna,Rayo Vallecano,H,d510ea77dea6daf2
+2011-11-20,clubs,spain,Levante Ud,Atlético Madrid,A,3e9acec3e96c5fc5
+2011-11-20,clubs,spain,Getafe,Sporting Gijon,A,c360238071a645bb
+2011-11-20,clubs,italy,Udinese,Parma,A,4e278bbd0184dafa
+2011-11-20,clubs,italy,US Palermo,Juventus FC,A,5cb8cfe5b39d2262
+2011-11-20,clubs,italy,Parma,Udinese,H,2b8e14b5da096260
+2011-11-20,clubs,italy,Genoa,Novara Calcio,H,71bb1761b09d38c9
+2011-11-20,clubs,italy,Chievo Verona,Calcio Catania,A,0dd0a7efca1c74ee
+2011-11-20,clubs,italy,Ac Cesena,Bologna,A,b3226beb90ae2c02
+2011-11-20,clubs,italy,AC Siena,Atalanta,H,d56df66c0b1cc750
+2011-11-20,clubs,france,Valenciennes FC,Auxerre,H,0a7b1c31db8ffe0d
+2011-11-20,clubs,france,FC Sochaux,Brest,A,96a24f08840ded0b
+2011-11-20,clubs,france,Brest,FC Sochaux,H,637a68f0a5a87285
+2011-11-20,clubs,france,Auxerre,Valenciennes FC,A,d7af7b19f7f8def1
+2011-11-19,clubs,turkey,Orduspor,Kayserispor,A,1bfd12cf76161720
+2011-11-19,clubs,turkey,Mke Ankaraguecue,Karabuekspor,H,507b1759dca82a20
+2011-11-19,clubs,turkey,Karabuekspor,Mke Ankaraguecue,A,e8b3c5f69b44df9b
+2011-11-19,clubs,turkey,Eskisehirspor,Fenerbahçe,A,5be531bc6f520119
+2011-11-19,clubs,spain,Villarreal,Real Betis,H,8aa52fc18a48caea
+2011-11-19,clubs,spain,Real Madrid,Valencia,A,e131552fc65bd85a
+2011-11-19,clubs,spain,FC Barcelona,Real Zaragoza,H,cda1ea80c0f786c0
+2011-11-19,clubs,italy,Acf Fiorentina,Milan,H,3fd67f300580973e
+2011-11-19,clubs,germany,Hertha BSC Berlin,Freiburg,A,ab41d274d5082610
+2011-11-19,clubs,germany,Hannover 96,Wolfsburg,A,a36582b1f6b9e3fd
+2011-11-19,clubs,germany,Borussia M'gladbach,Werder Bremen,H,ece04803587fb1db
+2011-11-19,clubs,germany,Borussia Dortmund,Bayern München,A,d5da04739b66c434
+2011-11-19,clubs,france,SM Caen,AC Ajaccio,A,e3ba7ed771d170c5
+2011-11-19,clubs,france,Nice,Saint-Étienne,H,37fff448d1b95903
+2011-11-19,clubs,france,Girondins Bordeaux,Dijon FCO,A,a890d5fcea13fd8f
+2011-11-19,clubs,france,FC Lorient,Evian Thonon Gaillard,A,66e77091ce76b967
+2011-11-19,clubs,france,Evian Thonon Gaillard,FC Lorient,H,82b08fb190ad6922
+2011-11-19,clubs,england,Wigan Athletic,Blackburn Rovers,H,4c5ed5bc7a063eb1
+2011-11-19,clubs,england,Swansea City,Manchester United,H,ca479f36aa538ac9
+2011-11-19,clubs,england,Fulham,Sunderland AFC,A,7af53c867a8e37e0
+2011-11-19,clubs,england,Bolton Wanderers,West Bromwich Albion,A,cb1c90722e604be3
+2011-11-19,clubs,england,Blackburn Rovers,Wigan Athletic,A,177b934add30b0cc
+2011-11-18,clubs,turkey,Mersin Idmanyurdu,Trabzonspor,H,4a153fe68369ba52
+2011-11-18,clubs,germany,Bayer Leverkusen,1 FC Kaiserslautern,A,570bcf3e433ddfaa
+2011-11-18,clubs,germany,1 FC Kaiserslautern,Bayer Leverkusen,H,72eeed5d54256544
+2011-11-18,clubs,france,Toulouse,Lille,H,b65339060b103baf
+2011-11-18,clubs,france,Olympique Lyon,Rennes,H,68b0af9d16efc74c
+2011-11-06,clubs,turkey,İstanbul Başakşehir,Bursaspor,H,6012a058899eac80
+2011-11-06,clubs,turkey,Beşiktaş,Genclerbirligi,A,300d2235840cd74a
+2011-11-06,clubs,spain,Villarreal,Espanyol,A,8aa52fc18a48caea
+2011-11-06,clubs,spain,Sporting Gijon,Real Zaragoza,A,23692ccd7bf0969e
+2011-11-06,clubs,spain,Real Madrid,Osasuna,H,e131552fc65bd85a
+2011-11-06,clubs,spain,Racing Santander,Granada CF,A,9f3dd6df9820a704
+2011-11-06,clubs,spain,Osasuna,Real Madrid,A,d510ea77dea6daf2
+2011-11-06,clubs,spain,Getafe,Atlético Madrid,H,c360238071a645bb
+2011-11-06,clubs,spain,FC Barcelona,Athletic Club,A,cda1ea80c0f786c0
+2011-11-06,clubs,italy,Udinese,AC Siena,H,4e278bbd0184dafa
+2011-11-06,clubs,italy,Parma,Lazio,A,2b8e14b5da096260
+2011-11-06,clubs,italy,Chievo Verona,Acf Fiorentina,H,0dd0a7efca1c74ee
+2011-11-06,clubs,italy,Ac Cesena,Lecce,H,b3226beb90ae2c02
+2011-11-06,clubs,italy,AC Siena,Udinese,A,d56df66c0b1cc750
+2011-11-06,clubs,germany,Hannover 96,FC Schalke 04,H,a36582b1f6b9e3fd
+2011-11-06,clubs,france,Valenciennes FC,Rennes,A,0a7b1c31db8ffe0d
+2011-11-06,clubs,france,Toulouse,Auxerre,A,b65339060b103baf
+2011-11-06,clubs,france,SM Caen,Dijon FCO,H,e3ba7ed771d170c5
+2011-11-06,clubs,france,Olympique Lyon,FC Sochaux,A,68b0af9d16efc74c
+2011-11-06,clubs,france,Nice,Olympique Marseille,A,37fff448d1b95903
+2011-11-06,clubs,france,Girondins Bordeaux,PSG,H,a890d5fcea13fd8f
+2011-11-06,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+2011-11-06,clubs,france,FC Lorient,AC Ajaccio,H,66e77091ce76b967
+2011-11-06,clubs,france,Brest,As Nancy,A,637a68f0a5a87285
+2011-11-06,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+2011-11-06,clubs,england,Wigan Athletic,Wolverhampton Wanderers,A,4c5ed5bc7a063eb1
+2011-11-06,clubs,england,Fulham,Tottenham Hotspur,H,7af53c867a8e37e0
+2011-11-06,clubs,england,Bolton Wanderers,Stoke City,H,cb1c90722e604be3
+2011-11-05,clubs,turkey,Orduspor,Gaziantepspor,H,1bfd12cf76161720
+2011-11-05,clubs,turkey,Mersin Idmanyurdu,Galatasaray,A,4a153fe68369ba52
+2011-11-05,clubs,turkey,Manisaspor,Antalyaspor,H,b4f9f0e50fe7de98
+2011-11-05,clubs,turkey,Karabuekspor,Eskisehirspor,H,e8b3c5f69b44df9b
+2011-11-05,clubs,turkey,Gaziantepspor,Orduspor,A,8c2efdad726cc7f7
+2011-11-05,clubs,turkey,Eskisehirspor,Karabuekspor,A,5be531bc6f520119
+2011-11-05,clubs,spain,Mallorca,Sevilla,H,8c73dae68966f7e1
+2011-11-05,clubs,spain,Malaga CF,Real Betis,A,910a80f25c09dd58
+2011-11-05,clubs,spain,Levante Ud,Valencia,H,3e9acec3e96c5fc5
+2011-11-05,clubs,italy,US Palermo,Bologna,H,5cb8cfe5b39d2262
+2011-11-05,clubs,germany,Hertha BSC Berlin,Borussia M'gladbach,H,ab41d274d5082610
+2011-11-05,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,A,ece04803587fb1db
+2011-11-05,clubs,germany,Borussia Dortmund,Wolfsburg,H,d5da04739b66c434
+2011-11-05,clubs,germany,Bayer Leverkusen,Hamburger SV,H,570bcf3e433ddfaa
+2011-11-05,clubs,germany,1 FC Kaiserslautern,Hoffenheim,A,72eeed5d54256544
+2011-11-05,clubs,france,Evian Thonon Gaillard,Lille,A,82b08fb190ad6922
+2011-11-05,clubs,england,Swansea City,Liverpool,A,ca479f36aa538ac9
+2011-11-05,clubs,england,Blackburn Rovers,Chelsea,H,177b934add30b0cc
+2011-11-04,clubs,turkey,Samsunspor,Mke Ankaraguecue,H,ae9156800b369f56
+2011-11-04,clubs,turkey,Mke Ankaraguecue,Samsunspor,A,507b1759dca82a20
+2011-11-03,clubs,UEFA EL,Udinese,Atlético Madrid,A,4e278bbd0184dafa
+2011-11-03,clubs,UEFA EL,Slovan Bratislava,PSG,A,5a825ff1d36b30e2
+2011-11-03,clubs,UEFA EL,Shamrock Rovers,PAOK,H,7b17ec92c972ecd5
+2011-11-03,clubs,UEFA EL,Salzburg,Athletic Club,H,27108673e530744a
+2011-11-03,clubs,UEFA EL,Rubin Kazan,Tottenham Hotspur,H,c9279c92a93799b9
+2011-11-03,clubs,UEFA EL,Rapid Bucureşti,Legia Warszawa,A,e711c72c81a1a714
+2011-11-03,clubs,UEFA EL,PAOK,Shamrock Rovers,A,f7b8af3fa00ec36f
+2011-11-03,clubs,UEFA EL,Odense Bk,FC Twente,A,c39dcee128c93ca8
+2011-11-03,clubs,UEFA EL,Metalist Kharkov,Malmö FF,H,eef966d3ce9e3692
+2011-11-03,clubs,UEFA EL,Malmö FF,Metalist Kharkov,A,da07fb8120185a5c
+2011-11-03,clubs,UEFA EL,Lokomotiv Moskva,AEK Athens,A,c7321805359be74e
+2011-11-03,clubs,UEFA EL,København,Hannover 96,H,13555809ab935b53
+2011-11-03,clubs,UEFA EL,Hapoel Tel Aviv,PSV,A,9217d3c4aee93e1a
+2011-11-03,clubs,UEFA EL,Hannover 96,København,A,a36582b1f6b9e3fd
+2011-11-03,clubs,UEFA EL,Fulham,Wisla Krakow,H,7af53c867a8e37e0
+2011-11-03,clubs,UEFA EL,FCSB,Maccabi Haifa,H,61f61d9c3b2878c0
+2011-11-03,clubs,UEFA EL,FC Vaslui,Sporting CP,H,a13f5e2bba403134
+2011-11-03,clubs,UEFA EL,FC Twente,Odense Bk,H,6dedc271b0356e80
+2011-11-03,clubs,UEFA EL,Club Brugge,Birmingham City,A,5e38d613966d61f3
+2011-11-03,clubs,UEFA EL,Celtic,Rennes,H,5ff21c31a72bcce9
+2011-11-03,clubs,UEFA EL,Birmingham City,Club Brugge,H,8844a67a774f7f08
+2011-11-03,clubs,UEFA EL,Beşiktaş,Dynamo Kyiv,H,300d2235840cd74a
+2011-11-03,clubs,UEFA EL,Austria Wien,AZ,H,ec0a842888b6374b
+2011-11-03,clubs,UEFA EL,Anderlecht,Sturm Graz,H,8e6ad73138ba2487
+2011-11-03,clubs,UEFA EL,AZ,Austria Wien,A,7662ff6cc56b76a5
+2011-11-03,clubs,UEFA EL,AEK Larnaca,FC Schalke 04,A,78d4433325d2bff1
+2011-11-03,clubs,UEFA EL,AEK Athens,Lokomotiv Moskva,H,d3b80b14d90643e3
+2011-10-31,clubs,turkey,Mersin Idmanyurdu,Genclerbirligi,H,4a153fe68369ba52
+2011-10-31,clubs,turkey,Karabuekspor,Fenerbahçe,A,e8b3c5f69b44df9b
+2011-10-30,clubs,turkey,İstanbul Başakşehir,Mke Ankaraguecue,A,6012a058899eac80
+2011-10-30,clubs,turkey,Mke Ankaraguecue,İstanbul Başakşehir,H,507b1759dca82a20
+2011-10-30,clubs,turkey,Manisaspor,Bursaspor,A,b4f9f0e50fe7de98
+2011-10-30,clubs,turkey,Beşiktaş,Sivasspor,H,300d2235840cd74a
+2011-10-30,clubs,spain,Sporting Gijon,Athletic Club,H,23692ccd7bf0969e
+2011-10-30,clubs,spain,Racing Santander,Real Betis,H,9f3dd6df9820a704
+2011-10-30,clubs,spain,Osasuna,Levante Ud,H,d510ea77dea6daf2
+2011-10-30,clubs,spain,Malaga CF,Espanyol,H,910a80f25c09dd58
+2011-10-30,clubs,spain,Levante Ud,Osasuna,A,3e9acec3e96c5fc5
+2011-10-30,clubs,italy,Udinese,US Palermo,H,4e278bbd0184dafa
+2011-10-30,clubs,italy,US Palermo,Udinese,A,5cb8cfe5b39d2262
+2011-10-30,clubs,italy,Parma,Ac Cesena,H,2b8e14b5da096260
+2011-10-30,clubs,italy,Genoa,Acf Fiorentina,A,71bb1761b09d38c9
+2011-10-30,clubs,italy,Chievo Verona,AC Siena,A,0dd0a7efca1c74ee
+2011-10-30,clubs,italy,AC Siena,Chievo Verona,H,d56df66c0b1cc750
+2011-10-30,clubs,germany,1 FC Kaiserslautern,Hamburger SV,A,72eeed5d54256544
+2011-10-30,clubs,france,Valenciennes FC,Lille,H,0a7b1c31db8ffe0d
+2011-10-30,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+2011-10-30,clubs,france,Nice,FC Sochaux,H,37fff448d1b95903
+2011-10-30,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+2011-10-29,clubs,turkey,Samsunspor,Eskisehirspor,A,ae9156800b369f56
+2011-10-29,clubs,turkey,Orduspor,Antalyaspor,A,1bfd12cf76161720
+2011-10-29,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+2011-10-29,clubs,turkey,Eskisehirspor,Samsunspor,H,5be531bc6f520119
+2011-10-29,clubs,spain,Villarreal,Rayo Vallecano,H,8aa52fc18a48caea
+2011-10-29,clubs,spain,Real Madrid,Real Sociedad,A,e131552fc65bd85a
+2011-10-29,clubs,spain,Mallorca,FC Barcelona,A,8c73dae68966f7e1
+2011-10-29,clubs,spain,Getafe,Valencia,A,c360238071a645bb
+2011-10-29,clubs,spain,FC Barcelona,Mallorca,H,cda1ea80c0f786c0
+2011-10-29,clubs,germany,Hertha BSC Berlin,Wolfsburg,A,ab41d274d5082610
+2011-10-29,clubs,germany,Hannover 96,Borussia M'gladbach,A,a36582b1f6b9e3fd
+2011-10-29,clubs,germany,Borussia M'gladbach,Hannover 96,H,ece04803587fb1db
+2011-10-29,clubs,germany,Borussia Dortmund,Stuttgart,A,d5da04739b66c434
+2011-10-29,clubs,france,SM Caen,PSG,A,e3ba7ed771d170c5
+2011-10-29,clubs,france,Olympique Lyon,Saint-Étienne,H,68b0af9d16efc74c
+2011-10-29,clubs,france,Girondins Bordeaux,AC Ajaccio,A,a890d5fcea13fd8f
+2011-10-29,clubs,france,FC Lorient,Brest,A,66e77091ce76b967
+2011-10-29,clubs,france,Evian Thonon Gaillard,Auxerre,H,82b08fb190ad6922
+2011-10-29,clubs,france,Brest,FC Lorient,H,637a68f0a5a87285
+2011-10-29,clubs,france,Auxerre,Evian Thonon Gaillard,A,d7af7b19f7f8def1
+2011-10-29,clubs,england,Wigan Athletic,Fulham,H,4c5ed5bc7a063eb1
+2011-10-29,clubs,england,Swansea City,Bolton Wanderers,H,ca479f36aa538ac9
+2011-10-29,clubs,england,Fulham,Wigan Athletic,A,7af53c867a8e37e0
+2011-10-29,clubs,england,Bolton Wanderers,Swansea City,A,cb1c90722e604be3
+2011-10-29,clubs,england,Blackburn Rovers,Norwich City,A,177b934add30b0cc
+2011-10-28,clubs,germany,Bayer Leverkusen,Freiburg,A,570bcf3e433ddfaa
+2011-10-27,clubs,turkey,Mke Ankaraguecue,Manisaspor,A,507b1759dca82a20
+2011-10-27,clubs,turkey,Mersin Idmanyurdu,Sivasspor,A,4a153fe68369ba52
+2011-10-27,clubs,turkey,Manisaspor,Mke Ankaraguecue,H,b4f9f0e50fe7de98
+2011-10-27,clubs,turkey,Beşiktaş,Fenerbahçe,H,300d2235840cd74a
+2011-10-27,clubs,italy,US Palermo,Lecce,H,5cb8cfe5b39d2262
+2011-10-26,clubs,turkey,İstanbul Başakşehir,Eskisehirspor,H,6012a058899eac80
+2011-10-26,clubs,turkey,Samsunspor,Karabuekspor,H,ae9156800b369f56
+2011-10-26,clubs,turkey,Orduspor,Bursaspor,H,1bfd12cf76161720
+2011-10-26,clubs,turkey,Karabuekspor,Samsunspor,A,e8b3c5f69b44df9b
+2011-10-26,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+2011-10-26,clubs,turkey,Eskisehirspor,İstanbul Başakşehir,A,5be531bc6f520119
+2011-10-26,clubs,spain,Villarreal,Real Madrid,A,8aa52fc18a48caea
+2011-10-26,clubs,spain,Sporting Gijon,Mallorca,A,23692ccd7bf0969e
+2011-10-26,clubs,spain,Real Madrid,Villarreal,H,e131552fc65bd85a
+2011-10-26,clubs,spain,Osasuna,Getafe,A,d510ea77dea6daf2
+2011-10-26,clubs,spain,Mallorca,Sporting Gijon,H,8c73dae68966f7e1
+2011-10-26,clubs,spain,Malaga CF,Rayo Vallecano,A,910a80f25c09dd58
+2011-10-26,clubs,spain,Levante Ud,Real Sociedad,H,3e9acec3e96c5fc5
+2011-10-26,clubs,spain,Getafe,Osasuna,H,c360238071a645bb
+2011-10-26,clubs,italy,Udinese,Napoli,A,4e278bbd0184dafa
+2011-10-26,clubs,italy,Parma,Milan,A,2b8e14b5da096260
+2011-10-26,clubs,italy,Genoa,Roma,H,71bb1761b09d38c9
+2011-10-26,clubs,italy,Chievo Verona,Bologna,H,0dd0a7efca1c74ee
+2011-10-26,clubs,italy,AC Siena,Novara Calcio,A,d56df66c0b1cc750
+2011-10-25,clubs,spain,Racing Santander,Sevilla,A,9f3dd6df9820a704
+2011-10-25,clubs,spain,FC Barcelona,Granada CF,A,cda1ea80c0f786c0
+2011-10-24,clubs,turkey,Mersin Idmanyurdu,Beşiktaş,H,4a153fe68369ba52
+2011-10-24,clubs,turkey,Beşiktaş,Mersin Idmanyurdu,A,300d2235840cd74a
+2011-10-23,clubs,turkey,Samsunspor,Fenerbahçe,A,ae9156800b369f56
+2011-10-23,clubs,turkey,Orduspor,Mke Ankaraguecue,A,1bfd12cf76161720
+2011-10-23,clubs,turkey,Mke Ankaraguecue,Orduspor,H,507b1759dca82a20
+2011-10-23,clubs,turkey,Gaziantepspor,Genclerbirligi,H,8c2efdad726cc7f7
+2011-10-23,clubs,spain,Villarreal,Levante Ud,H,8aa52fc18a48caea
+2011-10-23,clubs,spain,Osasuna,Real Zaragoza,H,d510ea77dea6daf2
+2011-10-23,clubs,spain,Mallorca,Atlético Madrid,A,8c73dae68966f7e1
+2011-10-23,clubs,spain,Levante Ud,Villarreal,A,3e9acec3e96c5fc5
+2011-10-23,clubs,spain,Getafe,Real Sociedad,A,c360238071a645bb
+2011-10-23,clubs,italy,Udinese,Novara Calcio,H,4e278bbd0184dafa
+2011-10-23,clubs,italy,US Palermo,Roma,A,5cb8cfe5b39d2262
+2011-10-23,clubs,italy,Parma,Atalanta,H,2b8e14b5da096260
+2011-10-23,clubs,italy,Chievo Verona,Inter,A,0dd0a7efca1c74ee
+2011-10-23,clubs,italy,AC Siena,Ac Cesena,H,d56df66c0b1cc750
+2011-10-23,clubs,germany,Hannover 96,Bayern München,H,a36582b1f6b9e3fd
+2011-10-23,clubs,germany,Bayer Leverkusen,FC Schalke 04,H,570bcf3e433ddfaa
+2011-10-23,clubs,france,Olympique Lyon,Lille,A,68b0af9d16efc74c
+2011-10-23,clubs,france,Auxerre,Rennes,H,d7af7b19f7f8def1
+2011-10-23,clubs,england,Fulham,Everton,H,7af53c867a8e37e0
+2011-10-23,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+2011-10-22,clubs,turkey,İstanbul Başakşehir,Karabuekspor,A,6012a058899eac80
+2011-10-22,clubs,turkey,Manisaspor,Eskisehirspor,A,b4f9f0e50fe7de98
+2011-10-22,clubs,turkey,Karabuekspor,İstanbul Başakşehir,H,e8b3c5f69b44df9b
+2011-10-22,clubs,turkey,Eskisehirspor,Manisaspor,H,5be531bc6f520119
+2011-10-22,clubs,spain,Sporting Gijon,Granada CF,H,23692ccd7bf0969e
+2011-10-22,clubs,spain,Real Madrid,Malaga CF,A,e131552fc65bd85a
+2011-10-22,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+2011-10-22,clubs,spain,Malaga CF,Real Madrid,H,910a80f25c09dd58
+2011-10-22,clubs,spain,FC Barcelona,Sevilla,H,cda1ea80c0f786c0
+2011-10-22,clubs,italy,Genoa,Juventus FC,A,71bb1761b09d38c9
+2011-10-22,clubs,germany,Hertha BSC Berlin,Mainz 05,H,ab41d274d5082610
+2011-10-22,clubs,germany,Borussia M'gladbach,Hoffenheim,A,ece04803587fb1db
+2011-10-22,clubs,germany,Borussia Dortmund,1 FC Koeln,H,d5da04739b66c434
+2011-10-22,clubs,germany,1 FC Kaiserslautern,Freiburg,H,72eeed5d54256544
+2011-10-22,clubs,france,Valenciennes FC,Saint-Étienne,A,0a7b1c31db8ffe0d
+2011-10-22,clubs,france,Toulouse,FC Lorient,A,b65339060b103baf
+2011-10-22,clubs,france,SM Caen,Montpellier,H,e3ba7ed771d170c5
+2011-10-22,clubs,france,Nice,As Nancy,A,37fff448d1b95903
+2011-10-22,clubs,france,Girondins Bordeaux,Brest,H,a890d5fcea13fd8f
+2011-10-22,clubs,france,FC Sochaux,Evian Thonon Gaillard,H,96a24f08840ded0b
+2011-10-22,clubs,france,FC Lorient,Toulouse,H,66e77091ce76b967
+2011-10-22,clubs,france,Evian Thonon Gaillard,FC Sochaux,A,82b08fb190ad6922
+2011-10-22,clubs,france,Brest,Girondins Bordeaux,A,637a68f0a5a87285
+2011-10-22,clubs,england,Wigan Athletic,Newcastle United,A,4c5ed5bc7a063eb1
+2011-10-22,clubs,england,Swansea City,Wolverhampton Wanderers,A,ca479f36aa538ac9
+2011-10-22,clubs,england,Bolton Wanderers,Sunderland AFC,H,cb1c90722e604be3
+2011-10-20,clubs,UEFA EL,Udinese,Atlético Madrid,H,4e278bbd0184dafa
+2011-10-20,clubs,UEFA EL,Slovan Bratislava,PSG,H,5a825ff1d36b30e2
+2011-10-20,clubs,UEFA EL,Shamrock Rovers,PAOK,A,7b17ec92c972ecd5
+2011-10-20,clubs,UEFA EL,Salzburg,Athletic Club,A,27108673e530744a
+2011-10-20,clubs,UEFA EL,Rubin Kazan,Tottenham Hotspur,A,c9279c92a93799b9
+2011-10-20,clubs,UEFA EL,Rapid Bucureşti,Legia Warszawa,H,e711c72c81a1a714
+2011-10-20,clubs,UEFA EL,PAOK,Shamrock Rovers,H,f7b8af3fa00ec36f
+2011-10-20,clubs,UEFA EL,Odense Bk,FC Twente,H,c39dcee128c93ca8
+2011-10-20,clubs,UEFA EL,Metalist Kharkov,Malmö FF,A,eef966d3ce9e3692
+2011-10-20,clubs,UEFA EL,Malmö FF,Metalist Kharkov,H,da07fb8120185a5c
+2011-10-20,clubs,UEFA EL,Lokomotiv Moskva,AEK Athens,H,c7321805359be74e
+2011-10-20,clubs,UEFA EL,København,Hannover 96,A,13555809ab935b53
+2011-10-20,clubs,UEFA EL,Hapoel Tel Aviv,PSV,H,9217d3c4aee93e1a
+2011-10-20,clubs,UEFA EL,Hannover 96,København,H,a36582b1f6b9e3fd
+2011-10-20,clubs,UEFA EL,Fulham,Wisla Krakow,A,7af53c867a8e37e0
+2011-10-20,clubs,UEFA EL,FCSB,Maccabi Haifa,A,61f61d9c3b2878c0
+2011-10-20,clubs,UEFA EL,FC Vaslui,Sporting CP,A,a13f5e2bba403134
+2011-10-20,clubs,UEFA EL,FC Twente,Odense Bk,A,6dedc271b0356e80
+2011-10-20,clubs,UEFA EL,Club Brugge,Birmingham City,H,5e38d613966d61f3
+2011-10-20,clubs,UEFA EL,Celtic,Rennes,A,5ff21c31a72bcce9
+2011-10-20,clubs,UEFA EL,Birmingham City,Club Brugge,A,8844a67a774f7f08
+2011-10-20,clubs,UEFA EL,Beşiktaş,Dynamo Kyiv,A,300d2235840cd74a
+2011-10-20,clubs,UEFA EL,Austria Wien,AZ,A,ec0a842888b6374b
+2011-10-20,clubs,UEFA EL,Anderlecht,Sturm Graz,A,8e6ad73138ba2487
+2011-10-20,clubs,UEFA EL,AZ,Austria Wien,H,7662ff6cc56b76a5
+2011-10-20,clubs,UEFA EL,AEK Larnaca,FC Schalke 04,H,78d4433325d2bff1
+2011-10-20,clubs,UEFA EL,AEK Athens,Lokomotiv Moskva,A,d3b80b14d90643e3
+2011-10-17,clubs,turkey,Mersin Idmanyurdu,Fenerbahçe,H,4a153fe68369ba52
+2011-10-17,clubs,spain,Osasuna,Athletic Club,A,d510ea77dea6daf2
+2011-10-16,clubs,turkey,İstanbul Başakşehir,Samsunspor,H,6012a058899eac80
+2011-10-16,clubs,turkey,Samsunspor,İstanbul Başakşehir,A,ae9156800b369f56
+2011-10-16,clubs,turkey,Manisaspor,Karabuekspor,H,b4f9f0e50fe7de98
+2011-10-16,clubs,turkey,Karabuekspor,Manisaspor,A,e8b3c5f69b44df9b
+2011-10-16,clubs,spain,Sporting Gijon,Sevilla,A,23692ccd7bf0969e
+2011-10-16,clubs,spain,Malaga CF,Levante Ud,A,910a80f25c09dd58
+2011-10-16,clubs,spain,Levante Ud,Malaga CF,H,3e9acec3e96c5fc5
+2011-10-16,clubs,italy,Udinese,Atalanta,A,4e278bbd0184dafa
+2011-10-16,clubs,italy,Genoa,Lecce,H,71bb1761b09d38c9
+2011-10-16,clubs,italy,Chievo Verona,Juventus FC,H,0dd0a7efca1c74ee
+2011-10-16,clubs,italy,AC Siena,Cagliari,A,d56df66c0b1cc750
+2011-10-16,clubs,germany,Hannover 96,1 FC Koeln,A,a36582b1f6b9e3fd
+2011-10-16,clubs,germany,Hamburger SV,Freiburg,A,0dad850772c36082
+2011-10-16,clubs,france,Valenciennes FC,FC Sochaux,H,0a7b1c31db8ffe0d
+2011-10-16,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+2011-10-16,clubs,france,FC Lorient,Rennes,A,66e77091ce76b967
+2011-10-15,clubs,turkey,Orduspor,Eskisehirspor,H,1bfd12cf76161720
+2011-10-15,clubs,turkey,Gaziantepspor,Sivasspor,A,8c2efdad726cc7f7
+2011-10-15,clubs,turkey,Eskisehirspor,Orduspor,A,5be531bc6f520119
+2011-10-15,clubs,turkey,Beşiktaş,Kayserispor,H,300d2235840cd74a
+2011-10-15,clubs,spain,Villarreal,Getafe,A,8aa52fc18a48caea
+2011-10-15,clubs,spain,Real Madrid,Real Betis,H,e131552fc65bd85a
+2011-10-15,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+2011-10-15,clubs,spain,Mallorca,Valencia,H,8c73dae68966f7e1
+2011-10-15,clubs,spain,Getafe,Villarreal,H,c360238071a645bb
+2011-10-15,clubs,spain,FC Barcelona,Racing Santander,H,cda1ea80c0f786c0
+2011-10-15,clubs,italy,US Palermo,Milan,A,5cb8cfe5b39d2262
+2011-10-15,clubs,italy,Parma,Napoli,A,2b8e14b5da096260
+2011-10-15,clubs,germany,Hertha BSC Berlin,Bayern München,A,ab41d274d5082610
+2011-10-15,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+2011-10-15,clubs,germany,Bayer Leverkusen,Borussia M'gladbach,A,570bcf3e433ddfaa
+2011-10-15,clubs,germany,1 FC Kaiserslautern,FC Schalke 04,A,72eeed5d54256544
+2011-10-15,clubs,france,Toulouse,Olympique Marseille,H,b65339060b103baf
+2011-10-15,clubs,france,SM Caen,Brest,A,e3ba7ed771d170c5
+2011-10-15,clubs,france,Olympique Lyon,As Nancy,H,68b0af9d16efc74c
+2011-10-15,clubs,france,Nice,Girondins Bordeaux,H,37fff448d1b95903
+2011-10-15,clubs,france,Girondins Bordeaux,Nice,A,a890d5fcea13fd8f
+2011-10-15,clubs,france,Evian Thonon Gaillard,Saint-Étienne,H,82b08fb190ad6922
+2011-10-15,clubs,france,Brest,SM Caen,H,637a68f0a5a87285
+2011-10-15,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+2011-10-15,clubs,england,Wigan Athletic,Bolton Wanderers,H,4c5ed5bc7a063eb1
+2011-10-15,clubs,england,Swansea City,Norwich City,A,ca479f36aa538ac9
+2011-10-15,clubs,england,Fulham,Stoke City,A,7af53c867a8e37e0
+2011-10-15,clubs,england,Bolton Wanderers,Wigan Athletic,A,cb1c90722e604be3
+2011-10-15,clubs,england,Blackburn Rovers,Queens Park Rangers,A,177b934add30b0cc
+2011-10-14,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+2011-10-14,clubs,germany,Borussia Dortmund,Werder Bremen,A,d5da04739b66c434
+2011-10-03,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+2011-10-03,clubs,turkey,Beşiktaş,Gaziantepspor,A,300d2235840cd74a
+2011-10-02,clubs,turkey,Samsunspor,Manisaspor,H,ae9156800b369f56
+2011-10-02,clubs,turkey,Mke Ankaraguecue,Galatasaray,H,507b1759dca82a20
+2011-10-02,clubs,turkey,Mersin Idmanyurdu,Kayserispor,A,4a153fe68369ba52
+2011-10-02,clubs,turkey,Manisaspor,Samsunspor,A,b4f9f0e50fe7de98
+2011-10-02,clubs,turkey,Eskisehirspor,Trabzonspor,H,5be531bc6f520119
+2011-10-02,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+2011-10-02,clubs,spain,Real Madrid,Espanyol,A,e131552fc65bd85a
+2011-10-02,clubs,spain,Levante Ud,Real Betis,A,3e9acec3e96c5fc5
+2011-10-02,clubs,spain,FC Barcelona,Sporting Gijon,A,cda1ea80c0f786c0
+2011-10-02,clubs,italy,Udinese,Bologna,H,4e278bbd0184dafa
+2011-10-02,clubs,italy,US Palermo,AC Siena,H,5cb8cfe5b39d2262
+2011-10-02,clubs,italy,Parma,Genoa,H,2b8e14b5da096260
+2011-10-02,clubs,italy,Genoa,Parma,A,71bb1761b09d38c9
+2011-10-02,clubs,italy,Chievo Verona,Ac Cesena,A,0dd0a7efca1c74ee
+2011-10-02,clubs,italy,Bologna,Udinese,A,6f8799f9a814f326
+2011-10-02,clubs,italy,AC Siena,US Palermo,A,d56df66c0b1cc750
+2011-10-02,clubs,germany,Hannover 96,Werder Bremen,H,a36582b1f6b9e3fd
+2011-10-02,clubs,germany,Hamburger SV,FC Schalke 04,H,0dad850772c36082
+2011-10-02,clubs,france,Olympique Lyon,PSG,A,68b0af9d16efc74c
+2011-10-02,clubs,france,Brest,Olympique Marseille,A,637a68f0a5a87285
+2011-10-02,clubs,england,Swansea City,Stoke City,H,ca479f36aa538ac9
+2011-10-02,clubs,england,Fulham,Queens Park Rangers,H,7af53c867a8e37e0
+2011-10-02,clubs,england,Bolton Wanderers,Chelsea,H,cb1c90722e604be3
+2011-10-01,clubs,turkey,İstanbul Başakşehir,Fenerbahçe,A,6012a058899eac80
+2011-10-01,clubs,turkey,Orduspor,Karabuekspor,A,1bfd12cf76161720
+2011-10-01,clubs,turkey,Karabuekspor,Orduspor,H,e8b3c5f69b44df9b
+2011-10-01,clubs,spain,Villarreal,Real Zaragoza,H,8aa52fc18a48caea
+2011-10-01,clubs,spain,Racing Santander,Rayo Vallecano,H,9f3dd6df9820a704
+2011-10-01,clubs,spain,Osasuna,Mallorca,H,d510ea77dea6daf2
+2011-10-01,clubs,spain,Mallorca,Osasuna,A,8c73dae68966f7e1
+2011-10-01,clubs,spain,Malaga CF,Getafe,H,910a80f25c09dd58
+2011-10-01,clubs,spain,Getafe,Malaga CF,A,c360238071a645bb
+2011-10-01,clubs,germany,Hertha BSC Berlin,1 FC Koeln,H,ab41d274d5082610
+2011-10-01,clubs,germany,Borussia M'gladbach,Freiburg,A,ece04803587fb1db
+2011-10-01,clubs,germany,Borussia Dortmund,Augsburg,H,d5da04739b66c434
+2011-10-01,clubs,germany,Bayer Leverkusen,Wolfsburg,H,570bcf3e433ddfaa
+2011-10-01,clubs,france,Valenciennes FC,FC Lorient,A,0a7b1c31db8ffe0d
+2011-10-01,clubs,france,Toulouse,FC Sochaux,A,b65339060b103baf
+2011-10-01,clubs,france,SM Caen,Nice,H,e3ba7ed771d170c5
+2011-10-01,clubs,france,Nice,SM Caen,A,37fff448d1b95903
+2011-10-01,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+2011-10-01,clubs,france,FC Sochaux,Toulouse,H,96a24f08840ded0b
+2011-10-01,clubs,france,FC Lorient,Valenciennes FC,H,66e77091ce76b967
+2011-10-01,clubs,france,Evian Thonon Gaillard,As Nancy,A,82b08fb190ad6922
+2011-10-01,clubs,france,Auxerre,Saint-Étienne,A,d7af7b19f7f8def1
+2011-10-01,clubs,england,Wigan Athletic,Aston Villa,A,4c5ed5bc7a063eb1
+2011-10-01,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2011-09-30,clubs,germany,1 FC Kaiserslautern,Stuttgart,H,72eeed5d54256544
+2011-09-29,clubs,UEFA EL,Udinese,Celtic,A,4e278bbd0184dafa
+2011-09-29,clubs,UEFA EL,Slovan Bratislava,Salzburg,A,5a825ff1d36b30e2
+2011-09-29,clubs,UEFA EL,Shamrock Rovers,Tottenham Hotspur,A,7b17ec92c972ecd5
+2011-09-29,clubs,UEFA EL,Salzburg,Slovan Bratislava,H,27108673e530744a
+2011-09-29,clubs,UEFA EL,Rubin Kazan,PAOK,H,c9279c92a93799b9
+2011-09-29,clubs,UEFA EL,Rapid Bucureşti,PSV,H,e711c72c81a1a714
+2011-09-29,clubs,UEFA EL,PAOK,Rubin Kazan,A,f7b8af3fa00ec36f
+2011-09-29,clubs,UEFA EL,Odense Bk,Fulham,H,c39dcee128c93ca8
+2011-09-29,clubs,UEFA EL,Metalist Kharkov,AZ,H,eef966d3ce9e3692
+2011-09-29,clubs,UEFA EL,Malmö FF,Austria Wien,H,da07fb8120185a5c
+2011-09-29,clubs,UEFA EL,Lokomotiv Moskva,Anderlecht,H,c7321805359be74e
+2011-09-29,clubs,UEFA EL,København,Standard Liège,A,13555809ab935b53
+2011-09-29,clubs,UEFA EL,Hapoel Tel Aviv,Legia Warszawa,A,9217d3c4aee93e1a
+2011-09-29,clubs,UEFA EL,Hannover 96,Vorskla,A,a36582b1f6b9e3fd
+2011-09-29,clubs,UEFA EL,Fulham,Odense Bk,A,7af53c867a8e37e0
+2011-09-29,clubs,UEFA EL,FCSB,AEK Larnaca,A,61f61d9c3b2878c0
+2011-09-29,clubs,UEFA EL,FC Vaslui,Zürich,H,a13f5e2bba403134
+2011-09-29,clubs,UEFA EL,FC Twente,Wisla Krakow,H,6dedc271b0356e80
+2011-09-29,clubs,UEFA EL,Club Brugge,Sporting Braga,A,5e38d613966d61f3
+2011-09-29,clubs,UEFA EL,Celtic,Udinese,H,5ff21c31a72bcce9
+2011-09-29,clubs,UEFA EL,Birmingham City,Maribor,A,8844a67a774f7f08
+2011-09-29,clubs,UEFA EL,Beşiktaş,Stoke City,A,300d2235840cd74a
+2011-09-29,clubs,UEFA EL,Austria Wien,Malmö FF,A,ec0a842888b6374b
+2011-09-29,clubs,UEFA EL,Anderlecht,Lokomotiv Moskva,A,8e6ad73138ba2487
+2011-09-29,clubs,UEFA EL,AZ,Metalist Kharkov,A,7662ff6cc56b76a5
+2011-09-29,clubs,UEFA EL,AEK Larnaca,FCSB,H,78d4433325d2bff1
+2011-09-29,clubs,UEFA EL,AEK Athens,Sturm Graz,H,d3b80b14d90643e3
+2011-09-26,clubs,turkey,Eskisehirspor,Galatasaray,A,5be531bc6f520119
+2011-09-26,clubs,spain,Getafe,Real Betis,H,c360238071a645bb
+2011-09-25,clubs,turkey,Samsunspor,Orduspor,A,ae9156800b369f56
+2011-09-25,clubs,turkey,Orduspor,Samsunspor,H,1bfd12cf76161720
+2011-09-25,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+2011-09-25,clubs,turkey,Beşiktaş,Antalyaspor,H,300d2235840cd74a
+2011-09-25,clubs,spain,Sporting Gijon,Racing Santander,H,23692ccd7bf0969e
+2011-09-25,clubs,spain,Racing Santander,Sporting Gijon,A,9f3dd6df9820a704
+2011-09-25,clubs,spain,Osasuna,Granada CF,A,d510ea77dea6daf2
+2011-09-25,clubs,spain,Mallorca,Real Sociedad,H,8c73dae68966f7e1
+2011-09-25,clubs,spain,Malaga CF,Real Zaragoza,A,910a80f25c09dd58
+2011-09-25,clubs,spain,Levante Ud,Espanyol,H,3e9acec3e96c5fc5
+2011-09-25,clubs,italy,Udinese,Cagliari,A,4e278bbd0184dafa
+2011-09-25,clubs,italy,US Palermo,Lazio,A,5cb8cfe5b39d2262
+2011-09-25,clubs,italy,Parma,Roma,H,2b8e14b5da096260
+2011-09-25,clubs,italy,Genoa,Chievo Verona,A,71bb1761b09d38c9
+2011-09-25,clubs,italy,Chievo Verona,Genoa,H,0dd0a7efca1c74ee
+2011-09-25,clubs,italy,AC Siena,Lecce,H,d56df66c0b1cc750
+2011-09-25,clubs,germany,Hertha BSC Berlin,Werder Bremen,A,ab41d274d5082610
+2011-09-25,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+2011-09-25,clubs,france,Brest,AC Ajaccio,H,637a68f0a5a87285
+2011-09-25,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+2011-09-24,clubs,turkey,İstanbul Başakşehir,Manisaspor,A,6012a058899eac80
+2011-09-24,clubs,turkey,Mersin Idmanyurdu,Gaziantepspor,H,4a153fe68369ba52
+2011-09-24,clubs,turkey,Manisaspor,İstanbul Başakşehir,H,b4f9f0e50fe7de98
+2011-09-24,clubs,turkey,Karabuekspor,Trabzonspor,A,e8b3c5f69b44df9b
+2011-09-24,clubs,turkey,Gaziantepspor,Mersin Idmanyurdu,A,8c2efdad726cc7f7
+2011-09-24,clubs,spain,Villarreal,Athletic Club,A,8aa52fc18a48caea
+2011-09-24,clubs,spain,Real Madrid,Rayo Vallecano,H,e131552fc65bd85a
+2011-09-24,clubs,spain,FC Barcelona,Atlético Madrid,H,cda1ea80c0f786c0
+2011-09-24,clubs,italy,Bologna,Inter,H,6f8799f9a814f326
+2011-09-24,clubs,germany,Hannover 96,Augsburg,A,a36582b1f6b9e3fd
+2011-09-24,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,H,ece04803587fb1db
+2011-09-24,clubs,germany,Borussia Dortmund,Mainz 05,A,d5da04739b66c434
+2011-09-24,clubs,germany,Bayer Leverkusen,Bayern München,A,570bcf3e433ddfaa
+2011-09-24,clubs,germany,1 FC Kaiserslautern,Wolfsburg,A,72eeed5d54256544
+2011-09-24,clubs,france,Valenciennes FC,Olympique Marseille,H,0a7b1c31db8ffe0d
+2011-09-24,clubs,france,Toulouse,As Nancy,H,b65339060b103baf
+2011-09-24,clubs,france,SM Caen,Evian Thonon Gaillard,A,e3ba7ed771d170c5
+2011-09-24,clubs,france,Olympique Lyon,Girondins Bordeaux,H,68b0af9d16efc74c
+2011-09-24,clubs,france,Nice,Dijon FCO,H,37fff448d1b95903
+2011-09-24,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+2011-09-24,clubs,france,FC Lorient,Lille,A,66e77091ce76b967
+2011-09-24,clubs,france,Evian Thonon Gaillard,SM Caen,H,82b08fb190ad6922
+2011-09-24,clubs,england,Wigan Athletic,Tottenham Hotspur,H,4c5ed5bc7a063eb1
+2011-09-24,clubs,england,Swansea City,Chelsea,A,ca479f36aa538ac9
+2011-09-24,clubs,england,Fulham,West Bromwich Albion,A,7af53c867a8e37e0
+2011-09-24,clubs,england,Bolton Wanderers,Arsenal FC,A,cb1c90722e604be3
+2011-09-24,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+2011-09-23,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+2011-09-22,clubs,turkey,Mke Ankaraguecue,Sivasspor,H,507b1759dca82a20
+2011-09-22,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+2011-09-22,clubs,spain,Getafe,Espanyol,A,c360238071a645bb
+2011-09-22,clubs,italy,AC Siena,Roma,A,d56df66c0b1cc750
+2011-09-21,clubs,turkey,Samsunspor,Trabzonspor,H,ae9156800b369f56
+2011-09-21,clubs,turkey,Mersin Idmanyurdu,Antalyaspor,A,4a153fe68369ba52
+2011-09-21,clubs,turkey,Karabuekspor,Galatasaray,H,e8b3c5f69b44df9b
+2011-09-21,clubs,turkey,Eskisehirspor,Genclerbirligi,H,5be531bc6f520119
+2011-09-21,clubs,spain,Sporting Gijon,Atlético Madrid,A,23692ccd7bf0969e
+2011-09-21,clubs,spain,Real Madrid,Racing Santander,A,e131552fc65bd85a
+2011-09-21,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+2011-09-21,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+2011-09-21,clubs,spain,Levante Ud,Rayo Vallecano,A,3e9acec3e96c5fc5
+2011-09-21,clubs,spain,FC Barcelona,Valencia,A,cda1ea80c0f786c0
+2011-09-21,clubs,italy,Udinese,Milan,A,4e278bbd0184dafa
+2011-09-21,clubs,italy,US Palermo,Cagliari,H,5cb8cfe5b39d2262
+2011-09-21,clubs,italy,Parma,Acf Fiorentina,A,2b8e14b5da096260
+2011-09-21,clubs,italy,Genoa,Calcio Catania,H,71bb1761b09d38c9
+2011-09-21,clubs,italy,Chievo Verona,Napoli,H,0dd0a7efca1c74ee
+2011-09-21,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+2011-09-21,clubs,france,Valenciennes FC,As Nancy,A,0a7b1c31db8ffe0d
+2011-09-21,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+2011-09-21,clubs,france,SM Caen,Olympique Lyon,H,e3ba7ed771d170c5
+2011-09-21,clubs,france,Olympique Lyon,SM Caen,A,68b0af9d16efc74c
+2011-09-21,clubs,france,Nice,PSG,A,37fff448d1b95903
+2011-09-21,clubs,france,FC Sochaux,Rennes,H,96a24f08840ded0b
+2011-09-21,clubs,france,FC Lorient,Auxerre,H,66e77091ce76b967
+2011-09-21,clubs,france,Evian Thonon Gaillard,Olympique Marseille,A,82b08fb190ad6922
+2011-09-21,clubs,france,Brest,Dijon FCO,A,637a68f0a5a87285
+2011-09-21,clubs,france,Auxerre,FC Lorient,A,d7af7b19f7f8def1
+2011-09-20,clubs,turkey,İstanbul Başakşehir,Orduspor,H,6012a058899eac80
+2011-09-20,clubs,turkey,Orduspor,İstanbul Başakşehir,A,1bfd12cf76161720
+2011-09-20,clubs,turkey,Manisaspor,Fenerbahçe,A,b4f9f0e50fe7de98
+2011-09-20,clubs,turkey,Gaziantepspor,Kayserispor,H,8c2efdad726cc7f7
+2011-09-20,clubs,spain,Villarreal,Mallorca,H,8aa52fc18a48caea
+2011-09-20,clubs,spain,Osasuna,Sevilla,H,d510ea77dea6daf2
+2011-09-20,clubs,spain,Mallorca,Villarreal,A,8c73dae68966f7e1
+2011-09-20,clubs,france,Girondins Bordeaux,Lille,H,a890d5fcea13fd8f
+2011-09-19,clubs,turkey,Mke Ankaraguecue,Beşiktaş,A,507b1759dca82a20
+2011-09-19,clubs,turkey,Beşiktaş,Mke Ankaraguecue,H,300d2235840cd74a
+2011-09-18,clubs,turkey,Samsunspor,Galatasaray,A,ae9156800b369f56
+2011-09-18,clubs,turkey,Mersin Idmanyurdu,Bursaspor,H,4a153fe68369ba52
+2011-09-18,clubs,turkey,Eskisehirspor,Sivasspor,A,5be531bc6f520119
+2011-09-18,clubs,spain,Real Madrid,Levante Ud,A,e131552fc65bd85a
+2011-09-18,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+2011-09-18,clubs,spain,Levante Ud,Real Madrid,H,3e9acec3e96c5fc5
+2011-09-18,clubs,spain,Getafe,Rayo Vallecano,H,c360238071a645bb
+2011-09-18,clubs,italy,Udinese,Acf Fiorentina,H,4e278bbd0184dafa
+2011-09-18,clubs,italy,US Palermo,Atalanta,A,5cb8cfe5b39d2262
+2011-09-18,clubs,italy,Parma,Chievo Verona,H,2b8e14b5da096260
+2011-09-18,clubs,italy,Genoa,Lazio,A,71bb1761b09d38c9
+2011-09-18,clubs,italy,Chievo Verona,Parma,A,0dd0a7efca1c74ee
+2011-09-18,clubs,italy,Bologna,Lecce,H,6f8799f9a814f326
+2011-09-18,clubs,italy,AC Siena,Juventus FC,H,d56df66c0b1cc750
+2011-09-18,clubs,germany,Hannover 96,Borussia Dortmund,H,a36582b1f6b9e3fd
+2011-09-18,clubs,germany,Borussia Dortmund,Hannover 96,A,d5da04739b66c434
+2011-09-18,clubs,france,Olympique Lyon,Olympique Marseille,H,68b0af9d16efc74c
+2011-09-18,clubs,france,Evian Thonon Gaillard,PSG,H,82b08fb190ad6922
+2011-09-18,clubs,england,Fulham,Manchester City,H,7af53c867a8e37e0
+2011-09-17,clubs,turkey,İstanbul Başakşehir,Trabzonspor,A,6012a058899eac80
+2011-09-17,clubs,turkey,Orduspor,Manisaspor,H,1bfd12cf76161720
+2011-09-17,clubs,turkey,Manisaspor,Orduspor,A,b4f9f0e50fe7de98
+2011-09-17,clubs,turkey,Karabuekspor,Genclerbirligi,A,e8b3c5f69b44df9b
+2011-09-17,clubs,spain,Villarreal,Granada CF,A,8aa52fc18a48caea
+2011-09-17,clubs,spain,Sporting Gijon,Valencia,H,23692ccd7bf0969e
+2011-09-17,clubs,spain,Osasuna,FC Barcelona,A,d510ea77dea6daf2
+2011-09-17,clubs,spain,Mallorca,Malaga CF,H,8c73dae68966f7e1
+2011-09-17,clubs,spain,Malaga CF,Mallorca,A,910a80f25c09dd58
+2011-09-17,clubs,spain,FC Barcelona,Osasuna,H,cda1ea80c0f786c0
+2011-09-17,clubs,germany,Hertha BSC Berlin,Augsburg,H,ab41d274d5082610
+2011-09-17,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+2011-09-17,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+2011-09-17,clubs,germany,Bayer Leverkusen,1 FC Koeln,H,570bcf3e433ddfaa
+2011-09-17,clubs,germany,1 FC Kaiserslautern,Mainz 05,H,72eeed5d54256544
+2011-09-17,clubs,france,Valenciennes FC,Dijon FCO,H,0a7b1c31db8ffe0d
+2011-09-17,clubs,france,Toulouse,Girondins Bordeaux,H,b65339060b103baf
+2011-09-17,clubs,france,SM Caen,Auxerre,A,e3ba7ed771d170c5
+2011-09-17,clubs,france,Nice,AC Ajaccio,H,37fff448d1b95903
+2011-09-17,clubs,france,Girondins Bordeaux,Toulouse,A,a890d5fcea13fd8f
+2011-09-17,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+2011-09-17,clubs,france,FC Lorient,Saint-Étienne,H,66e77091ce76b967
+2011-09-17,clubs,france,Brest,Montpellier,H,637a68f0a5a87285
+2011-09-17,clubs,france,Auxerre,SM Caen,H,d7af7b19f7f8def1
+2011-09-17,clubs,england,Wigan Athletic,Everton,A,4c5ed5bc7a063eb1
+2011-09-17,clubs,england,Swansea City,West Bromwich Albion,H,ca479f36aa538ac9
+2011-09-17,clubs,england,Bolton Wanderers,Norwich City,H,cb1c90722e604be3
+2011-09-17,clubs,england,Blackburn Rovers,Arsenal FC,H,177b934add30b0cc
+2011-09-16,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+2011-09-15,clubs,UEFA EL,Udinese,Rennes,H,4e278bbd0184dafa
+2011-09-15,clubs,UEFA EL,Slovan Bratislava,Athletic Club,H,5a825ff1d36b30e2
+2011-09-15,clubs,UEFA EL,Shamrock Rovers,Rubin Kazan,H,7b17ec92c972ecd5
+2011-09-15,clubs,UEFA EL,Salzburg,PSG,A,27108673e530744a
+2011-09-15,clubs,UEFA EL,Rubin Kazan,Shamrock Rovers,A,c9279c92a93799b9
+2011-09-15,clubs,UEFA EL,Rapid Bucureşti,Hapoel Tel Aviv,A,e711c72c81a1a714
+2011-09-15,clubs,UEFA EL,PAOK,Tottenham Hotspur,H,f7b8af3fa00ec36f
+2011-09-15,clubs,UEFA EL,Odense Bk,Wisla Krakow,A,c39dcee128c93ca8
+2011-09-15,clubs,UEFA EL,Metalist Kharkov,Austria Wien,A,eef966d3ce9e3692
+2011-09-15,clubs,UEFA EL,Malmö FF,AZ,A,da07fb8120185a5c
+2011-09-15,clubs,UEFA EL,Lokomotiv Moskva,Sturm Graz,A,c7321805359be74e
+2011-09-15,clubs,UEFA EL,København,Vorskla,H,13555809ab935b53
+2011-09-15,clubs,UEFA EL,Hapoel Tel Aviv,Rapid Bucureşti,H,9217d3c4aee93e1a
+2011-09-15,clubs,UEFA EL,Hannover 96,Standard Liège,H,a36582b1f6b9e3fd
+2011-09-15,clubs,UEFA EL,Fulham,FC Twente,H,7af53c867a8e37e0
+2011-09-15,clubs,UEFA EL,FCSB,FC Schalke 04,H,61f61d9c3b2878c0
+2011-09-15,clubs,UEFA EL,FC Vaslui,Lazio,A,a13f5e2bba403134
+2011-09-15,clubs,UEFA EL,FC Twente,Fulham,A,6dedc271b0356e80
+2011-09-15,clubs,UEFA EL,Club Brugge,Maribor,H,5e38d613966d61f3
+2011-09-15,clubs,UEFA EL,Celtic,Atlético Madrid,A,5ff21c31a72bcce9
+2011-09-15,clubs,UEFA EL,Birmingham City,Sporting Braga,H,8844a67a774f7f08
+2011-09-15,clubs,UEFA EL,Beşiktaş,Maccabi Tel Aviv,H,300d2235840cd74a
+2011-09-15,clubs,UEFA EL,Austria Wien,Metalist Kharkov,H,ec0a842888b6374b
+2011-09-15,clubs,UEFA EL,Anderlecht,AEK Athens,H,8e6ad73138ba2487
+2011-09-15,clubs,UEFA EL,AZ,Malmö FF,H,7662ff6cc56b76a5
+2011-09-15,clubs,UEFA EL,AEK Larnaca,Maccabi Haifa,A,78d4433325d2bff1
+2011-09-15,clubs,UEFA EL,AEK Athens,Anderlecht,A,d3b80b14d90643e3
+2011-09-12,clubs,turkey,Orduspor,Fenerbahçe,A,1bfd12cf76161720
+2011-09-12,clubs,spain,Malaga CF,Granada CF,H,910a80f25c09dd58
+2011-09-11,clubs,turkey,İstanbul Başakşehir,Galatasaray,H,6012a058899eac80
+2011-09-11,clubs,turkey,Karabuekspor,Sivasspor,H,e8b3c5f69b44df9b
+2011-09-11,clubs,turkey,Gaziantepspor,Antalyaspor,A,8c2efdad726cc7f7
+2011-09-11,clubs,spain,Sporting Gijon,Osasuna,A,23692ccd7bf0969e
+2011-09-11,clubs,spain,Racing Santander,Levante Ud,H,9f3dd6df9820a704
+2011-09-11,clubs,spain,Osasuna,Sporting Gijon,H,d510ea77dea6daf2
+2011-09-11,clubs,spain,Mallorca,Real Betis,A,8c73dae68966f7e1
+2011-09-11,clubs,spain,Levante Ud,Racing Santander,A,3e9acec3e96c5fc5
+2011-09-11,clubs,italy,Udinese,Lecce,A,4e278bbd0184dafa
+2011-09-11,clubs,italy,US Palermo,Inter,H,5cb8cfe5b39d2262
+2011-09-11,clubs,italy,Parma,Juventus FC,A,2b8e14b5da096260
+2011-09-11,clubs,italy,Genoa,Atalanta,H,71bb1761b09d38c9
+2011-09-11,clubs,italy,Chievo Verona,Novara Calcio,H,0dd0a7efca1c74ee
+2011-09-11,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+2011-09-11,clubs,italy,AC Siena,Calcio Catania,A,d56df66c0b1cc750
+2011-09-11,clubs,france,Nice,Montpellier,A,37fff448d1b95903
+2011-09-11,clubs,france,Brest,PSG,A,637a68f0a5a87285
+2011-09-11,clubs,france,Auxerre,As Nancy,A,d7af7b19f7f8def1
+2011-09-11,clubs,england,Fulham,Blackburn Rovers,H,7af53c867a8e37e0
+2011-09-11,clubs,england,Blackburn Rovers,Fulham,A,177b934add30b0cc
+2011-09-10,clubs,turkey,Samsunspor,Genclerbirligi,H,ae9156800b369f56
+2011-09-10,clubs,turkey,Mke Ankaraguecue,Mersin Idmanyurdu,H,507b1759dca82a20
+2011-09-10,clubs,turkey,Mersin Idmanyurdu,Mke Ankaraguecue,A,4a153fe68369ba52
+2011-09-10,clubs,turkey,Manisaspor,Trabzonspor,H,b4f9f0e50fe7de98
+2011-09-10,clubs,turkey,Eskisehirspor,Beşiktaş,H,5be531bc6f520119
+2011-09-10,clubs,turkey,Beşiktaş,Eskisehirspor,A,300d2235840cd74a
+2011-09-10,clubs,spain,Villarreal,Sevilla,H,8aa52fc18a48caea
+2011-09-10,clubs,spain,Real Madrid,Getafe,H,e131552fc65bd85a
+2011-09-10,clubs,spain,Getafe,Real Madrid,A,c360238071a645bb
+2011-09-10,clubs,spain,FC Barcelona,Real Sociedad,A,cda1ea80c0f786c0
+2011-09-10,clubs,germany,Hertha BSC Berlin,Borussia Dortmund,A,ab41d274d5082610
+2011-09-10,clubs,germany,Hannover 96,Stuttgart,A,a36582b1f6b9e3fd
+2011-09-10,clubs,germany,Hamburger SV,Werder Bremen,A,0dad850772c36082
+2011-09-10,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,H,ece04803587fb1db
+2011-09-10,clubs,germany,Borussia Dortmund,Hertha BSC Berlin,H,d5da04739b66c434
+2011-09-10,clubs,germany,1 FC Kaiserslautern,Borussia M'gladbach,A,72eeed5d54256544
+2011-09-10,clubs,france,Valenciennes FC,AC Ajaccio,A,0a7b1c31db8ffe0d
+2011-09-10,clubs,france,Toulouse,SM Caen,A,b65339060b103baf
+2011-09-10,clubs,france,SM Caen,Toulouse,H,e3ba7ed771d170c5
+2011-09-10,clubs,france,Olympique Lyon,Dijon FCO,A,68b0af9d16efc74c
+2011-09-10,clubs,france,Girondins Bordeaux,Evian Thonon Gaillard,H,a890d5fcea13fd8f
+2011-09-10,clubs,france,FC Sochaux,FC Lorient,H,96a24f08840ded0b
+2011-09-10,clubs,france,FC Lorient,FC Sochaux,A,66e77091ce76b967
+2011-09-10,clubs,france,Evian Thonon Gaillard,Girondins Bordeaux,A,82b08fb190ad6922
+2011-09-10,clubs,england,Wigan Athletic,Manchester City,A,4c5ed5bc7a063eb1
+2011-09-10,clubs,england,Swansea City,Arsenal FC,A,ca479f36aa538ac9
+2011-09-10,clubs,england,Bolton Wanderers,Manchester United,H,cb1c90722e604be3
+2011-09-09,clubs,germany,Bayer Leverkusen,Augsburg,A,570bcf3e433ddfaa
+2011-08-29,clubs,spain,Villarreal,FC Barcelona,A,8aa52fc18a48caea
+2011-08-29,clubs,spain,FC Barcelona,Villarreal,H,cda1ea80c0f786c0
+2011-08-28,clubs,spain,Real Madrid,Real Zaragoza,A,e131552fc65bd85a
+2011-08-28,clubs,spain,Osasuna,Atlético Madrid,A,d510ea77dea6daf2
+2011-08-28,clubs,spain,Mallorca,Espanyol,H,8c73dae68966f7e1
+2011-08-28,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+2011-08-28,clubs,spain,Levante Ud,Getafe,A,3e9acec3e96c5fc5
+2011-08-28,clubs,spain,Getafe,Levante Ud,H,c360238071a645bb
+2011-08-28,clubs,germany,Hannover 96,Mainz 05,H,a36582b1f6b9e3fd
+2011-08-28,clubs,germany,Borussia M'gladbach,FC Schalke 04,A,ece04803587fb1db
+2011-08-28,clubs,france,Toulouse,PSG,H,b65339060b103baf
+2011-08-28,clubs,france,SM Caen,Rennes,A,e3ba7ed771d170c5
+2011-08-28,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+2011-08-28,clubs,england,Fulham,Newcastle United,A,7af53c867a8e37e0
+2011-08-27,clubs,spain,Sporting Gijon,Real Sociedad,H,23692ccd7bf0969e
+2011-08-27,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+2011-08-27,clubs,germany,Hamburger SV,1 FC Koeln,H,0dad850772c36082
+2011-08-27,clubs,germany,Borussia Dortmund,Bayer Leverkusen,A,d5da04739b66c434
+2011-08-27,clubs,germany,Bayer Leverkusen,Borussia Dortmund,H,570bcf3e433ddfaa
+2011-08-27,clubs,germany,1 FC Kaiserslautern,Bayern München,H,72eeed5d54256544
+2011-08-27,clubs,france,Valenciennes FC,Girondins Bordeaux,H,0a7b1c31db8ffe0d
+2011-08-27,clubs,france,Olympique Lyon,Montpellier,H,68b0af9d16efc74c
+2011-08-27,clubs,france,Nice,Brest,H,37fff448d1b95903
+2011-08-27,clubs,france,Girondins Bordeaux,Valenciennes FC,A,a890d5fcea13fd8f
+2011-08-27,clubs,france,FC Lorient,As Nancy,H,66e77091ce76b967
+2011-08-27,clubs,france,Evian Thonon Gaillard,Dijon FCO,H,82b08fb190ad6922
+2011-08-27,clubs,france,Brest,Nice,A,637a68f0a5a87285
+2011-08-27,clubs,france,Auxerre,AC Ajaccio,H,d7af7b19f7f8def1
+2011-08-27,clubs,england,Wigan Athletic,Queens Park Rangers,H,4c5ed5bc7a063eb1
+2011-08-27,clubs,england,Swansea City,Sunderland AFC,H,ca479f36aa538ac9
+2011-08-27,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+2011-08-27,clubs,england,Blackburn Rovers,Everton,H,177b934add30b0cc
+2011-08-26,clubs,germany,Hertha BSC Berlin,Stuttgart,H,ab41d274d5082610
+2011-08-25,clubs,UEFA EL,Young Boys,Sporting Braga,H,f684f8becfff40e1
+2011-08-25,clubs,UEFA EL,Spartak Moskva,Legia Warszawa,H,302b836939dee09c
+2011-08-25,clubs,UEFA EL,Slovan Bratislava,Roma,A,5a825ff1d36b30e2
+2011-08-25,clubs,UEFA EL,Sion,Celtic,H,dbc100d0ca161cb1
+2011-08-25,clubs,UEFA EL,Shamrock Rovers,Partizan,A,7b17ec92c972ecd5
+2011-08-25,clubs,UEFA EL,Salzburg,Omonia Nicosia,H,27108673e530744a
+2011-08-25,clubs,UEFA EL,SV Ried,PSV,A,84a982ce815bd7e2
+2011-08-25,clubs,UEFA EL,Rapid Bucureşti,Śląsk Wrocław,H,e711c72c81a1a714
+2011-08-25,clubs,UEFA EL,Rangers,Maribor,H,33cfe3facc380ec0
+2011-08-25,clubs,UEFA EL,PFC Litex Lovech,Dynamo Kyiv,A,c7d0318edae1d0ae
+2011-08-25,clubs,UEFA EL,PAOK,Karpaty Lviv,A,f7b8af3fa00ec36f
+2011-08-25,clubs,UEFA EL,Omonia Nicosia,Salzburg,A,af37f7ccc36d78cf
+2011-08-25,clubs,UEFA EL,Nacional,Birmingham City,A,9fb1d1b6f81e0c52
+2011-08-25,clubs,UEFA EL,Metalist Kharkov,FC Sochaux,A,eef966d3ce9e3692
+2011-08-25,clubs,UEFA EL,Lokomotiv Moskva,Spartak Trnava,A,c7321805359be74e
+2011-08-25,clubs,UEFA EL,Karpaty Lviv,PAOK,H,3607f8918b5bb4fd
+2011-08-25,clubs,UEFA EL,Helsingborgs If,Standard Liège,H,1cc06778265239d2
+2011-08-25,clubs,UEFA EL,Hearts,Tottenham Hotspur,A,c86386cee80a8ac1
+2011-08-25,clubs,UEFA EL,Hapoel Tel Aviv,FK Ekranas,H,9217d3c4aee93e1a
+2011-08-25,clubs,UEFA EL,Hannover 96,Sevilla,A,a36582b1f6b9e3fd
+2011-08-25,clubs,UEFA EL,HJK,FC Schalke 04,A,64c5c8f59a86938d
+2011-08-25,clubs,UEFA EL,Gaz Metan Medias,Austria Wien,H,139c29d025500b8d
+2011-08-25,clubs,UEFA EL,Fulham,Dnipro Dnipropetrovsk,A,7af53c867a8e37e0
+2011-08-25,clubs,UEFA EL,FK Rabotnicki,Lazio,H,de231b222ddc99ba
+2011-08-25,clubs,UEFA EL,FK Ekranas,Hapoel Tel Aviv,A,21f0e2e112ef2baf
+2011-08-25,clubs,UEFA EL,FCSB,CSKA Sofia,A,61f61d9c3b2878c0
+2011-08-25,clubs,UEFA EL,FC Zestafoni,Club Brugge,A,edaad564414f2596
+2011-08-25,clubs,UEFA EL,FC Vaslui,Sparta Praha,A,a13f5e2bba403134
+2011-08-25,clubs,UEFA EL,FC Thun,Stoke City,A,bad56708c35f735b
+2011-08-25,clubs,UEFA EL,FC Sochaux,Metalist Kharkov,H,96a24f08840ded0b
+2011-08-25,clubs,UEFA EL,FC Differdange 03,PSG,A,cf5671dcf8a6a95b
+2011-08-25,clubs,UEFA EL,Dinamo Tbilisi,AEK Athens,H,d2f7e54219e2ab37
+2011-08-25,clubs,UEFA EL,Dinamo Bucureşti,Vorskla,H,3d047f8a1c462581
+2011-08-25,clubs,UEFA EL,Club Brugge,FC Zestafoni,H,5e38d613966d61f3
+2011-08-25,clubs,UEFA EL,Celtic,Sion,A,5ff21c31a72bcce9
+2011-08-25,clubs,UEFA EL,CSKA Sofia,FCSB,H,dac3a5dcc48cb13f
+2011-08-25,clubs,UEFA EL,Birmingham City,Nacional,H,8844a67a774f7f08
+2011-08-25,clubs,UEFA EL,Beşiktaş,Alania Vladikavkaz,A,300d2235840cd74a
+2011-08-25,clubs,UEFA EL,Austria Wien,Gaz Metan Medias,A,ec0a842888b6374b
+2011-08-25,clubs,UEFA EL,Anderlecht,Bursaspor,H,8e6ad73138ba2487
+2011-08-25,clubs,UEFA EL,Alania Vladikavkaz,Beşiktaş,H,ff64408a1c3797d9
+2011-08-25,clubs,UEFA EL,Aalesunds FK,AZ,A,923cc009c2d0a6b2
+2011-08-25,clubs,UEFA EL,AZ,Aalesunds FK,H,7662ff6cc56b76a5
+2011-08-25,clubs,UEFA EL,AEK Larnaca,Rosenborg,H,78d4433325d2bff1
+2011-08-25,clubs,UEFA EL,AEK Athens,Dinamo Tbilisi,A,d3b80b14d90643e3
+2011-08-21,clubs,germany,Hertha BSC Berlin,Hannover 96,A,ab41d274d5082610
+2011-08-21,clubs,germany,Hannover 96,Hertha BSC Berlin,H,a36582b1f6b9e3fd
+2011-08-21,clubs,france,Valenciennes FC,PSG,A,0a7b1c31db8ffe0d
+2011-08-21,clubs,france,FC Sochaux,As Nancy,A,96a24f08840ded0b
+2011-08-21,clubs,england,Fulham,Wolverhampton Wanderers,A,7af53c867a8e37e0
+2011-08-21,clubs,england,Bolton Wanderers,Manchester City,H,cb1c90722e604be3
+2011-08-20,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+2011-08-20,clubs,germany,Borussia Dortmund,1 FC Nuernberg,H,d5da04739b66c434
+2011-08-20,clubs,germany,Bayer Leverkusen,Stuttgart,A,570bcf3e433ddfaa
+2011-08-20,clubs,germany,1 FC Kaiserslautern,1 FC Koeln,A,72eeed5d54256544
+2011-08-20,clubs,france,Toulouse,Nice,A,b65339060b103baf
+2011-08-20,clubs,france,SM Caen,Lille,H,e3ba7ed771d170c5
+2011-08-20,clubs,france,Olympique Lyon,Brest,A,68b0af9d16efc74c
+2011-08-20,clubs,france,Nice,Toulouse,H,37fff448d1b95903
+2011-08-20,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+2011-08-20,clubs,france,FC Lorient,Dijon FCO,A,66e77091ce76b967
+2011-08-20,clubs,france,Evian Thonon Gaillard,AC Ajaccio,A,82b08fb190ad6922
+2011-08-20,clubs,france,Brest,Olympique Lyon,H,637a68f0a5a87285
+2011-08-20,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+2011-08-20,clubs,england,Wigan Athletic,Swansea City,A,4c5ed5bc7a063eb1
+2011-08-20,clubs,england,Swansea City,Wigan Athletic,H,ca479f36aa538ac9
+2011-08-20,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+2011-08-19,clubs,germany,Borussia M'gladbach,Wolfsburg,H,ece04803587fb1db
+2011-08-18,clubs,UEFA EL,Young Boys,Sporting Braga,A,f684f8becfff40e1
+2011-08-18,clubs,UEFA EL,Spartak Moskva,Legia Warszawa,A,302b836939dee09c
+2011-08-18,clubs,UEFA EL,Slovan Bratislava,Roma,H,5a825ff1d36b30e2
+2011-08-18,clubs,UEFA EL,Sion,Celtic,A,dbc100d0ca161cb1
+2011-08-18,clubs,UEFA EL,Shamrock Rovers,Partizan,H,7b17ec92c972ecd5
+2011-08-18,clubs,UEFA EL,Salzburg,Omonia Nicosia,A,27108673e530744a
+2011-08-18,clubs,UEFA EL,SV Ried,PSV,H,84a982ce815bd7e2
+2011-08-18,clubs,UEFA EL,Rapid Bucureşti,Śląsk Wrocław,A,e711c72c81a1a714
+2011-08-18,clubs,UEFA EL,Rangers,Maribor,A,33cfe3facc380ec0
+2011-08-18,clubs,UEFA EL,PFC Litex Lovech,Dynamo Kyiv,H,c7d0318edae1d0ae
+2011-08-18,clubs,UEFA EL,PAOK,Karpaty Lviv,H,f7b8af3fa00ec36f
+2011-08-18,clubs,UEFA EL,Omonia Nicosia,Salzburg,H,af37f7ccc36d78cf
+2011-08-18,clubs,UEFA EL,Nacional,Birmingham City,H,9fb1d1b6f81e0c52
+2011-08-18,clubs,UEFA EL,Metalist Kharkov,FC Sochaux,H,eef966d3ce9e3692
+2011-08-18,clubs,UEFA EL,Lokomotiv Moskva,Spartak Trnava,H,c7321805359be74e
+2011-08-18,clubs,UEFA EL,Karpaty Lviv,PAOK,A,3607f8918b5bb4fd
+2011-08-18,clubs,UEFA EL,Helsingborgs If,Standard Liège,A,1cc06778265239d2
+2011-08-18,clubs,UEFA EL,Hearts,Tottenham Hotspur,H,c86386cee80a8ac1
+2011-08-18,clubs,UEFA EL,Hapoel Tel Aviv,FK Ekranas,A,9217d3c4aee93e1a
+2011-08-18,clubs,UEFA EL,Hannover 96,Sevilla,H,a36582b1f6b9e3fd
+2011-08-18,clubs,UEFA EL,HJK,FC Schalke 04,H,64c5c8f59a86938d
+2011-08-18,clubs,UEFA EL,Gaz Metan Medias,Austria Wien,A,139c29d025500b8d
+2011-08-18,clubs,UEFA EL,Fulham,Dnipro Dnipropetrovsk,H,7af53c867a8e37e0
+2011-08-18,clubs,UEFA EL,FK Rabotnicki,Lazio,A,de231b222ddc99ba
+2011-08-18,clubs,UEFA EL,FK Ekranas,Hapoel Tel Aviv,H,21f0e2e112ef2baf
+2011-08-18,clubs,UEFA EL,FCSB,CSKA Sofia,H,61f61d9c3b2878c0
+2011-08-18,clubs,UEFA EL,FC Zestafoni,Club Brugge,H,edaad564414f2596
+2011-08-18,clubs,UEFA EL,FC Vaslui,Sparta Praha,H,a13f5e2bba403134
+2011-08-18,clubs,UEFA EL,FC Thun,Stoke City,H,bad56708c35f735b
+2011-08-18,clubs,UEFA EL,FC Sochaux,Metalist Kharkov,A,96a24f08840ded0b
+2011-08-18,clubs,UEFA EL,FC Differdange 03,PSG,H,cf5671dcf8a6a95b
+2011-08-18,clubs,UEFA EL,Dinamo Tbilisi,AEK Athens,A,d2f7e54219e2ab37
+2011-08-18,clubs,UEFA EL,Dinamo Bucureşti,Vorskla,A,3d047f8a1c462581
+2011-08-18,clubs,UEFA EL,Club Brugge,FC Zestafoni,A,5e38d613966d61f3
+2011-08-18,clubs,UEFA EL,Celtic,Sion,H,5ff21c31a72bcce9
+2011-08-18,clubs,UEFA EL,CSKA Sofia,FCSB,A,dac3a5dcc48cb13f
+2011-08-18,clubs,UEFA EL,Birmingham City,Nacional,A,8844a67a774f7f08
+2011-08-18,clubs,UEFA EL,Beşiktaş,Alania Vladikavkaz,H,300d2235840cd74a
+2011-08-18,clubs,UEFA EL,Austria Wien,Gaz Metan Medias,H,ec0a842888b6374b
+2011-08-18,clubs,UEFA EL,Anderlecht,Bursaspor,A,8e6ad73138ba2487
+2011-08-18,clubs,UEFA EL,Alania Vladikavkaz,Beşiktaş,A,ff64408a1c3797d9
+2011-08-18,clubs,UEFA EL,Aalesunds FK,AZ,H,923cc009c2d0a6b2
+2011-08-18,clubs,UEFA EL,AZ,Aalesunds FK,A,7662ff6cc56b76a5
+2011-08-18,clubs,UEFA EL,AEK Larnaca,Rosenborg,A,78d4433325d2bff1
+2011-08-18,clubs,UEFA EL,AEK Athens,Dinamo Tbilisi,H,d3b80b14d90643e3
+2011-08-15,clubs,england,Swansea City,Manchester City,A,ca479f36aa538ac9
+2011-08-14,clubs,germany,Bayer Leverkusen,Werder Bremen,H,570bcf3e433ddfaa
+2011-08-14,clubs,germany,1 FC Kaiserslautern,Augsburg,H,72eeed5d54256544
+2011-08-14,clubs,france,Nice,Evian Thonon Gaillard,A,37fff448d1b95903
+2011-08-14,clubs,france,Evian Thonon Gaillard,Nice,H,82b08fb190ad6922
+2011-08-14,clubs,france,Auxerre,Olympique Marseille,H,d7af7b19f7f8def1
+2011-08-13,clubs,germany,Hertha BSC Berlin,Hamburger SV,A,ab41d274d5082610
+2011-08-13,clubs,germany,Hannover 96,1 FC Nuernberg,A,a36582b1f6b9e3fd
+2011-08-13,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+2011-08-13,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+2011-08-13,clubs,germany,Borussia Dortmund,Hoffenheim,A,d5da04739b66c434
+2011-08-13,clubs,france,Valenciennes FC,Brest,H,0a7b1c31db8ffe0d
+2011-08-13,clubs,france,Toulouse,Dijon FCO,H,b65339060b103baf
+2011-08-13,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+2011-08-13,clubs,france,Olympique Lyon,AC Ajaccio,H,68b0af9d16efc74c
+2011-08-13,clubs,france,Girondins Bordeaux,FC Lorient,A,a890d5fcea13fd8f
+2011-08-13,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+2011-08-13,clubs,france,FC Lorient,Girondins Bordeaux,H,66e77091ce76b967
+2011-08-13,clubs,france,Brest,Valenciennes FC,A,637a68f0a5a87285
+2011-08-13,clubs,england,Wigan Athletic,Norwich City,H,4c5ed5bc7a063eb1
+2011-08-13,clubs,england,Fulham,Aston Villa,H,7af53c867a8e37e0
+2011-08-13,clubs,england,Bolton Wanderers,Queens Park Rangers,A,cb1c90722e604be3
+2011-08-13,clubs,england,Blackburn Rovers,Wolverhampton Wanderers,H,177b934add30b0cc
+2011-08-07,clubs,germany,Borussia M'gladbach,Bayern München,A,ece04803587fb1db
+2011-08-07,clubs,germany,Bayer Leverkusen,Mainz 05,A,570bcf3e433ddfaa
+2011-08-07,clubs,france,Girondins Bordeaux,Saint-Étienne,H,a890d5fcea13fd8f
+2011-08-06,clubs,germany,Hertha BSC Berlin,1 FC Nuernberg,H,ab41d274d5082610
+2011-08-06,clubs,germany,Hannover 96,Hoffenheim,H,a36582b1f6b9e3fd
+2011-08-06,clubs,germany,1 FC Kaiserslautern,Werder Bremen,A,72eeed5d54256544
+2011-08-06,clubs,france,Valenciennes FC,SM Caen,A,0a7b1c31db8ffe0d
+2011-08-06,clubs,france,Toulouse,AC Ajaccio,A,b65339060b103baf
+2011-08-06,clubs,france,SM Caen,Valenciennes FC,H,e3ba7ed771d170c5
+2011-08-06,clubs,france,Olympique Lyon,Nice,A,68b0af9d16efc74c
+2011-08-06,clubs,france,Nice,Olympique Lyon,H,37fff448d1b95903
+2011-08-06,clubs,france,FC Sochaux,Olympique Marseille,A,96a24f08840ded0b
+2011-08-06,clubs,france,FC Lorient,PSG,A,66e77091ce76b967
+2011-08-06,clubs,france,Evian Thonon Gaillard,Brest,A,82b08fb190ad6922
+2011-08-06,clubs,france,Brest,Evian Thonon Gaillard,H,637a68f0a5a87285
+2011-08-06,clubs,france,Auxerre,Montpellier,A,d7af7b19f7f8def1
+2011-08-05,clubs,germany,Hamburger SV,Borussia Dortmund,A,0dad850772c36082
+2011-08-05,clubs,germany,Borussia Dortmund,Hamburger SV,H,d5da04739b66c434
+2011-08-04,clubs,UEFA EL,Young Boys,Westerlo,A,f684f8becfff40e1
+2011-08-04,clubs,UEFA EL,Westerlo,Young Boys,H,c20fc36381f973e6
+2011-08-04,clubs,UEFA EL,Vålerenga,PAOK,A,8fad1c65772c2b7f
+2011-08-04,clubs,UEFA EL,Varaždin,Dinamo Bucureşti,H,a8fd1b6bd31de04f
+2011-08-04,clubs,UEFA EL,Vaduz,Hapoel Tel Aviv,H,a12a7d5000f74c8b
+2011-08-04,clubs,UEFA EL,St Patrick's Athletic,Karpaty Lviv,H,ab89c0b35d4f8bfb
+2011-08-04,clubs,UEFA EL,Sligo Rovers,Vorskla,H,54f1627b9d879f37
+2011-08-04,clubs,UEFA EL,Sarajevo,Sparta Praha,H,9074550599cf836c
+2011-08-04,clubs,UEFA EL,Salzburg,FK Senica,A,27108673e530744a
+2011-08-04,clubs,UEFA EL,SV Ried,Brøndby,A,84a982ce815bd7e2
+2011-08-04,clubs,UEFA EL,Rnk Split,Fulham,A,c396ad9a5d09b2a7
+2011-08-04,clubs,UEFA EL,Qarabağ,Club Brugge,H,5430d4ac44ff3889
+2011-08-04,clubs,UEFA EL,Paks,Hearts,A,0adf233c2124652a
+2011-08-04,clubs,UEFA EL,PAOK,Vålerenga,H,f7b8af3fa00ec36f
+2011-08-04,clubs,UEFA EL,Omonia Nicosia,ADO Den Haag,A,af37f7ccc36d78cf
+2011-08-04,clubs,UEFA EL,Olimpija,Austria Wien,A,46987507449139f8
+2011-08-04,clubs,UEFA EL,Nacional,Häcken,A,9fb1d1b6f81e0c52
+2011-08-04,clubs,UEFA EL,Mladá Boleslav,AEK Larnaca,H,59b7231e63463f4a
+2011-08-04,clubs,UEFA EL,Metalurgi Rustavi,Rennes,A,fecdb1b57cffb5f5
+2011-08-04,clubs,UEFA EL,Karpaty Lviv,St Patrick's Athletic,A,3607f8918b5bb4fd
+2011-08-04,clubs,UEFA EL,Jablonec,AZ,H,b48f61003c6b650f
+2011-08-04,clubs,UEFA EL,Helsingborgs If,Bnei Yehuda Tel Aviv,H,1cc06778265239d2
+2011-08-04,clubs,UEFA EL,Hearts,Paks,H,c86386cee80a8ac1
+2011-08-04,clubs,UEFA EL,Hapoel Tel Aviv,Vaduz,A,9217d3c4aee93e1a
+2011-08-04,clubs,UEFA EL,Hajduk Split,Stoke City,H,c777cd223b90b9de
+2011-08-04,clubs,UEFA EL,Gaziantepspor,Legia Warszawa,A,8c2efdad726cc7f7
+2011-08-04,clubs,UEFA EL,Fulham,Rnk Split,H,7af53c867a8e37e0
+2011-08-04,clubs,UEFA EL,FK Ventspils,Crvena zvezda,A,1652af0abb57a437
+2011-08-04,clubs,UEFA EL,FK Senica,Salzburg,H,be0d02a58ac29813
+2011-08-04,clubs,UEFA EL,FK Rabotnicki,Anorthosis,H,de231b222ddc99ba
+2011-08-04,clubs,UEFA EL,FC Thun,US Palermo,H,bad56708c35f735b
+2011-08-04,clubs,UEFA EL,FC Differdange 03,Ask Olympiakos,A,cf5671dcf8a6a95b
+2011-08-04,clubs,UEFA EL,Elfsborg,Aalesunds FK,H,0683ee75e6df58af
+2011-08-04,clubs,UEFA EL,Dinamo Tbilisi,KR,H,d2f7e54219e2ab37
+2011-08-04,clubs,UEFA EL,Dinamo Bucureşti,Varaždin,A,3d047f8a1c462581
+2011-08-04,clubs,UEFA EL,Club Brugge,Qarabağ,A,5e38d613966d61f3
+2011-08-04,clubs,UEFA EL,Brøndby,SV Ried,H,0791c7761ef197dc
+2011-08-04,clubs,UEFA EL,Bnei Yehuda Tel Aviv,Helsingborgs If,A,1481c43b1891a5b2
+2011-08-04,clubs,UEFA EL,Austria Wien,Olimpija,H,ec0a842888b6374b
+2011-08-04,clubs,UEFA EL,Ask Olympiakos,FC Differdange 03,H,8288d8a93aa8faf6
+2011-08-04,clubs,UEFA EL,Anorthosis,FK Rabotnicki,A,e385626a3c41c00f
+2011-08-04,clubs,UEFA EL,Aalesunds FK,Elfsborg,A,923cc009c2d0a6b2
+2011-08-04,clubs,UEFA EL,AZ,Jablonec,A,7662ff6cc56b76a5
+2011-08-04,clubs,UEFA EL,AEK Larnaca,Mladá Boleslav,A,78d4433325d2bff1
+2011-08-04,clubs,UEFA EL,ADO Den Haag,Omonia Nicosia,H,d8030c68455e0a40
+2011-07-28,clubs,UEFA EL,Young Boys,Westerlo,H,f684f8becfff40e1
+2011-07-28,clubs,UEFA EL,Westerlo,Young Boys,A,c20fc36381f973e6
+2011-07-28,clubs,UEFA EL,Vålerenga,PAOK,H,8fad1c65772c2b7f
+2011-07-28,clubs,UEFA EL,Varaždin,Dinamo Bucureşti,A,a8fd1b6bd31de04f
+2011-07-28,clubs,UEFA EL,Vaduz,Hapoel Tel Aviv,A,a12a7d5000f74c8b
+2011-07-28,clubs,UEFA EL,St Patrick's Athletic,Karpaty Lviv,A,ab89c0b35d4f8bfb
+2011-07-28,clubs,UEFA EL,Sligo Rovers,Vorskla,A,54f1627b9d879f37
+2011-07-28,clubs,UEFA EL,Sarajevo,Sparta Praha,A,9074550599cf836c
+2011-07-28,clubs,UEFA EL,Salzburg,FK Senica,H,27108673e530744a
+2011-07-28,clubs,UEFA EL,SV Ried,Brøndby,H,84a982ce815bd7e2
+2011-07-28,clubs,UEFA EL,Rnk Split,Fulham,H,c396ad9a5d09b2a7
+2011-07-28,clubs,UEFA EL,Qarabağ,Club Brugge,A,5430d4ac44ff3889
+2011-07-28,clubs,UEFA EL,Paks,Hearts,H,0adf233c2124652a
+2011-07-28,clubs,UEFA EL,PAOK,Vålerenga,A,f7b8af3fa00ec36f
+2011-07-28,clubs,UEFA EL,Omonia Nicosia,ADO Den Haag,H,af37f7ccc36d78cf
+2011-07-28,clubs,UEFA EL,Olimpija,Austria Wien,H,46987507449139f8
+2011-07-28,clubs,UEFA EL,Nacional,Häcken,H,9fb1d1b6f81e0c52
+2011-07-28,clubs,UEFA EL,Mladá Boleslav,AEK Larnaca,A,59b7231e63463f4a
+2011-07-28,clubs,UEFA EL,Metalurgi Rustavi,Rennes,H,fecdb1b57cffb5f5
+2011-07-28,clubs,UEFA EL,Lokomotiv Sofia,Śląsk Wrocław,A,6d4765a2b5c07b2c
+2011-07-28,clubs,UEFA EL,Levski Sofia,Spartak Trnava,H,9d30034c2a0948c6
+2011-07-28,clubs,UEFA EL,Karpaty Lviv,St Patrick's Athletic,H,3607f8918b5bb4fd
+2011-07-28,clubs,UEFA EL,Jablonec,AZ,A,b48f61003c6b650f
+2011-07-28,clubs,UEFA EL,Hearts,Paks,A,c86386cee80a8ac1
+2011-07-28,clubs,UEFA EL,Hapoel Tel Aviv,Vaduz,H,9217d3c4aee93e1a
+2011-07-28,clubs,UEFA EL,Hajduk Split,Stoke City,A,c777cd223b90b9de
+2011-07-28,clubs,UEFA EL,Gaziantepspor,Legia Warszawa,H,8c2efdad726cc7f7
+2011-07-28,clubs,UEFA EL,Gaz Metan Medias,Mainz 05,A,139c29d025500b8d
+2011-07-28,clubs,UEFA EL,Fulham,Rnk Split,A,7af53c867a8e37e0
+2011-07-28,clubs,UEFA EL,FK Ventspils,Crvena zvezda,H,1652af0abb57a437
+2011-07-28,clubs,UEFA EL,FK Senica,Salzburg,A,be0d02a58ac29813
+2011-07-28,clubs,UEFA EL,FK Rabotnicki,Anorthosis,A,de231b222ddc99ba
+2011-07-28,clubs,UEFA EL,FC Thun,US Palermo,A,bad56708c35f735b
+2011-07-28,clubs,UEFA EL,FC Differdange 03,Ask Olympiakos,H,cf5671dcf8a6a95b
+2011-07-28,clubs,UEFA EL,Elfsborg,Aalesunds FK,A,0683ee75e6df58af
+2011-07-28,clubs,UEFA EL,Dinamo Tbilisi,KR,A,d2f7e54219e2ab37
+2011-07-28,clubs,UEFA EL,Dinamo Bucureşti,Varaždin,H,3d047f8a1c462581
+2011-07-28,clubs,UEFA EL,Club Brugge,Qarabağ,H,5e38d613966d61f3
+2011-07-28,clubs,UEFA EL,Brøndby,SV Ried,A,0791c7761ef197dc
+2011-07-28,clubs,UEFA EL,Austria Wien,Olimpija,A,ec0a842888b6374b
+2011-07-28,clubs,UEFA EL,Ask Olympiakos,FC Differdange 03,A,8288d8a93aa8faf6
+2011-07-28,clubs,UEFA EL,Anorthosis,FK Rabotnicki,H,e385626a3c41c00f
+2011-07-28,clubs,UEFA EL,Alania Vladikavkaz,Aktobe,H,ff64408a1c3797d9
+2011-07-28,clubs,UEFA EL,Aalesunds FK,Elfsborg,H,923cc009c2d0a6b2
+2011-07-28,clubs,UEFA EL,AZ,Jablonec,H,7662ff6cc56b76a5
+2011-07-28,clubs,UEFA EL,AEK Larnaca,Mladá Boleslav,H,78d4433325d2bff1
+2011-07-28,clubs,UEFA EL,ADO Den Haag,Omonia Nicosia,A,d8030c68455e0a40
+2011-07-26,clubs,UEFA EL,Helsingborgs If,Bnei Yehuda Tel Aviv,A,1cc06778265239d2
+2011-07-26,clubs,UEFA EL,Bnei Yehuda Tel Aviv,Helsingborgs If,H,1481c43b1891a5b2
+2011-07-21,clubs,UEFA EL,Žilina,KR,H,76aa3214291be598
+2011-07-21,clubs,UEFA EL,Westerlo,Tps Turku,H,c20fc36381f973e6
+2011-07-21,clubs,UEFA EL,Vålerenga,Mika FC,A,8fad1c65772c2b7f
+2011-07-21,clubs,UEFA EL,Vojvodina,Vaduz,H,0e296585a78efbef
+2011-07-21,clubs,UEFA EL,Vllaznia Shkodër,FC Thun,A,bbb2a593abb2a88b
+2011-07-21,clubs,UEFA EL,Varaždin,FC Iskra Stali Ribnita,H,a8fd1b6bd31de04f
+2011-07-21,clubs,UEFA EL,Vaduz,Vojvodina,A,a12a7d5000f74c8b
+2011-07-21,clubs,UEFA EL,Ue Sant Julia,Bnei Yehuda Tel Aviv,A,6e0f50ead69d3c2f
+2011-07-21,clubs,UEFA EL,Tromsø,Paks,H,da70186f773dc516
+2011-07-21,clubs,UEFA EL,Tps Turku,Westerlo,A,b3988bd287c868e4
+2011-07-21,clubs,UEFA EL,Tirana,Spartak Trnava,A,6ea8413e427a4501
+2011-07-21,clubs,UEFA EL,The New Saints,Midtjylland,A,f4a5bd98c8690d69
+2011-07-21,clubs,UEFA EL,Sūduva,Elfsborg,A,7ea99e6f916d9ad9
+2011-07-21,clubs,UEFA EL,St Patrick's Athletic,FC Shakhter Karagandy,H,ab89c0b35d4f8bfb
+2011-07-21,clubs,UEFA EL,Sheriff,Željezničar,H,4008a3f8e6287676
+2011-07-21,clubs,UEFA EL,Sarajevo,Oerebro SK,H,9074550599cf836c
+2011-07-21,clubs,UEFA EL,Salzburg,FK Liepajas Metalurgs,H,27108673e530744a
+2011-07-21,clubs,UEFA EL,Rnk Split,Domžale,H,c396ad9a5d09b2a7
+2011-07-21,clubs,UEFA EL,Qarabağ,EB / Streymur,H,5430d4ac44ff3889
+2011-07-21,clubs,UEFA EL,Paks,Tromsø,A,0adf233c2124652a
+2011-07-21,clubs,UEFA EL,Olimpija,Bohemians,A,46987507449139f8
+2011-07-21,clubs,UEFA EL,Oerebro SK,Sarajevo,A,1e50fc25bce0e02b
+2011-07-21,clubs,UEFA EL,Nacional,FH,H,9fb1d1b6f81e0c52
+2011-07-21,clubs,UEFA EL,Minsk,Gaziantepspor,A,0f112aa1215970df
+2011-07-21,clubs,UEFA EL,Mika FC,Vålerenga,H,20e81bd5ed0f643a
+2011-07-21,clubs,UEFA EL,Metalurgi Rustavi,Irtysh Pavlodar,A,fecdb1b57cffb5f5
+2011-07-21,clubs,UEFA EL,Metalurg SKopje,Lokomotiv Sofia,A,d03d44499d4f1b22
+2011-07-21,clubs,UEFA EL,Lokomotiv Sofia,Metalurg SKopje,H,6d4765a2b5c07b2c
+2011-07-21,clubs,UEFA EL,KuPS,Gaz Metan Medias,A,7a73ad5d03bed958
+2011-07-21,clubs,UEFA EL,Khazar Lankaran,Maccabi Tel Aviv,H,0c0de9f5f0e965da
+2011-07-21,clubs,UEFA EL,Kecskemét,Aktobe,A,719ea27c6e52408f
+2011-07-21,clubs,UEFA EL,KS Flamurtari Vlore,Jablonec,A,51e1ceb4652e5c58
+2011-07-21,clubs,UEFA EL,Juvenes / Dogana,FK Rabotnicki,A,59852d7bf37aaef1
+2011-07-21,clubs,UEFA EL,Jablonec,KS Flamurtari Vlore,H,b48f61003c6b650f
+2011-07-21,clubs,UEFA EL,Irtysh Pavlodar,Metalurgi Rustavi,H,8012cf82d190e511
+2011-07-21,clubs,UEFA EL,Glentoran,Vorskla,A,ad051445c146d300
+2011-07-21,clubs,UEFA EL,Gaziantepspor,Minsk,H,8c2efdad726cc7f7
+2011-07-21,clubs,UEFA EL,Gaz Metan Medias,KuPS,H,139c29d025500b8d
+2011-07-21,clubs,UEFA EL,Gagra,Anorthosis,H,39b2d10ab40cf68c
+2011-07-21,clubs,UEFA EL,Fulham,Crusaders,H,7af53c867a8e37e0
+2011-07-21,clubs,UEFA EL,Floriana,AEK Larnaca,A,8fa0871052937e9d
+2011-07-21,clubs,UEFA EL,Ferencváros,Aalesunds FK,A,91eb5999f9cb9483
+2011-07-21,clubs,UEFA EL,FK Ventspils,Shakhter Soligorsk,H,1652af0abb57a437
+2011-07-21,clubs,UEFA EL,FK Tauras Taurage,ADO Den Haag,A,2d4c0cacd9948e4b
+2011-07-21,clubs,UEFA EL,FK Rudar Pljevlja,Austria Wien,A,ae50c0d60021d9f8
+2011-07-21,clubs,UEFA EL,FK Rad Beograd,Ask Olympiakos,A,b16e8c2b8bda9863
+2011-07-21,clubs,UEFA EL,FK Rabotnicki,Juvenes / Dogana,H,de231b222ddc99ba
+2011-07-21,clubs,UEFA EL,FK Liepajas Metalurgs,Salzburg,A,24372eebbca7e57d
+2011-07-21,clubs,UEFA EL,FH,Nacional,A,9119affc645da5f4
+2011-07-21,clubs,UEFA EL,FCI Levadia,FC Differdange 03,H,969d54befae4f281
+2011-07-21,clubs,UEFA EL,FC Thun,Vllaznia Shkodër,H,bad56708c35f735b
+2011-07-21,clubs,UEFA EL,FC Shakhter Karagandy,St Patrick's Athletic,A,acf8e74ee6f35640
+2011-07-21,clubs,UEFA EL,FC Iskra Stali Ribnita,Varaždin,A,e121a3a098c11ead
+2011-07-21,clubs,UEFA EL,FC Differdange 03,FCI Levadia,A,cf5671dcf8a6a95b
+2011-07-21,clubs,UEFA EL,Elfsborg,Sūduva,H,0683ee75e6df58af
+2011-07-21,clubs,UEFA EL,EB / Streymur,Qarabağ,A,49c0e0560aa80e5d
+2011-07-21,clubs,UEFA EL,Dundee United,Śląsk Wrocław,H,58c30694f2f91f0f
+2011-07-21,clubs,UEFA EL,Domžale,Rnk Split,A,5f86bc6ff1d26b47
+2011-07-21,clubs,UEFA EL,Crusaders,Fulham,A,5242280f194bb601
+2011-07-21,clubs,UEFA EL,Bohemians,Olimpija,H,3de4bf4a171884fb
+2011-07-21,clubs,UEFA EL,Bnei Yehuda Tel Aviv,Ue Sant Julia,H,1481c43b1891a5b2
+2011-07-21,clubs,UEFA EL,Austria Wien,FK Rudar Pljevlja,H,ec0a842888b6374b
+2011-07-21,clubs,UEFA EL,Ask Olympiakos,FK Rad Beograd,H,8288d8a93aa8faf6
+2011-07-21,clubs,UEFA EL,Anorthosis,Gagra,A,e385626a3c41c00f
+2011-07-21,clubs,UEFA EL,Aalesunds FK,Ferencváros,H,923cc009c2d0a6b2
+2011-07-21,clubs,UEFA EL,AEK Larnaca,Floriana,H,78d4433325d2bff1
+2011-07-21,clubs,UEFA EL,ADO Den Haag,FK Tauras Taurage,H,d8030c68455e0a40
+2011-07-14,clubs,UEFA EL,Žilina,KR,A,76aa3214291be598
+2011-07-14,clubs,UEFA EL,Westerlo,Tps Turku,A,c20fc36381f973e6
+2011-07-14,clubs,UEFA EL,Vålerenga,Mika FC,H,8fad1c65772c2b7f
+2011-07-14,clubs,UEFA EL,Vojvodina,Vaduz,A,0e296585a78efbef
+2011-07-14,clubs,UEFA EL,Vllaznia Shkodër,FC Thun,H,bbb2a593abb2a88b
+2011-07-14,clubs,UEFA EL,Varaždin,FC Iskra Stali Ribnita,A,a8fd1b6bd31de04f
+2011-07-14,clubs,UEFA EL,Vaduz,Vojvodina,H,a12a7d5000f74c8b
+2011-07-14,clubs,UEFA EL,Ue Sant Julia,Bnei Yehuda Tel Aviv,H,6e0f50ead69d3c2f
+2011-07-14,clubs,UEFA EL,Tromsø,Paks,A,da70186f773dc516
+2011-07-14,clubs,UEFA EL,Tps Turku,Westerlo,H,b3988bd287c868e4
+2011-07-14,clubs,UEFA EL,Tirana,Spartak Trnava,H,6ea8413e427a4501
+2011-07-14,clubs,UEFA EL,The New Saints,Midtjylland,H,f4a5bd98c8690d69
+2011-07-14,clubs,UEFA EL,Sūduva,Elfsborg,H,7ea99e6f916d9ad9
+2011-07-14,clubs,UEFA EL,St Patrick's Athletic,FC Shakhter Karagandy,A,ab89c0b35d4f8bfb
+2011-07-14,clubs,UEFA EL,Sheriff,Željezničar,A,4008a3f8e6287676
+2011-07-14,clubs,UEFA EL,Sarajevo,Oerebro SK,A,9074550599cf836c
+2011-07-14,clubs,UEFA EL,Salzburg,FK Liepajas Metalurgs,A,27108673e530744a
+2011-07-14,clubs,UEFA EL,Rnk Split,Domžale,A,c396ad9a5d09b2a7
+2011-07-14,clubs,UEFA EL,Qarabağ,EB / Streymur,A,5430d4ac44ff3889
+2011-07-14,clubs,UEFA EL,Paks,Tromsø,H,0adf233c2124652a
+2011-07-14,clubs,UEFA EL,Olimpija,Bohemians,H,46987507449139f8
+2011-07-14,clubs,UEFA EL,Oerebro SK,Sarajevo,H,1e50fc25bce0e02b
+2011-07-14,clubs,UEFA EL,Nacional,FH,A,9fb1d1b6f81e0c52
+2011-07-14,clubs,UEFA EL,Minsk,Gaziantepspor,H,0f112aa1215970df
+2011-07-14,clubs,UEFA EL,Mika FC,Vålerenga,A,20e81bd5ed0f643a
+2011-07-14,clubs,UEFA EL,Metalurgi Rustavi,Irtysh Pavlodar,H,fecdb1b57cffb5f5
+2011-07-14,clubs,UEFA EL,Metalurg SKopje,Lokomotiv Sofia,H,d03d44499d4f1b22
+2011-07-14,clubs,UEFA EL,Lokomotiv Sofia,Metalurg SKopje,A,6d4765a2b5c07b2c
+2011-07-14,clubs,UEFA EL,KuPS,Gaz Metan Medias,H,7a73ad5d03bed958
+2011-07-14,clubs,UEFA EL,Khazar Lankaran,Maccabi Tel Aviv,A,0c0de9f5f0e965da
+2011-07-14,clubs,UEFA EL,Kecskemét,Aktobe,H,719ea27c6e52408f
+2011-07-14,clubs,UEFA EL,KS Flamurtari Vlore,Jablonec,H,51e1ceb4652e5c58
+2011-07-14,clubs,UEFA EL,Juvenes / Dogana,FK Rabotnicki,H,59852d7bf37aaef1
+2011-07-14,clubs,UEFA EL,Jablonec,KS Flamurtari Vlore,A,b48f61003c6b650f
+2011-07-14,clubs,UEFA EL,Irtysh Pavlodar,Metalurgi Rustavi,A,8012cf82d190e511
+2011-07-14,clubs,UEFA EL,Glentoran,Vorskla,H,ad051445c146d300
+2011-07-14,clubs,UEFA EL,Gaziantepspor,Minsk,A,8c2efdad726cc7f7
+2011-07-14,clubs,UEFA EL,Gaz Metan Medias,KuPS,A,139c29d025500b8d
+2011-07-14,clubs,UEFA EL,Gagra,Anorthosis,A,39b2d10ab40cf68c
+2011-07-14,clubs,UEFA EL,Fulham,Crusaders,A,7af53c867a8e37e0
+2011-07-14,clubs,UEFA EL,Floriana,AEK Larnaca,H,8fa0871052937e9d
+2011-07-14,clubs,UEFA EL,Ferencváros,Aalesunds FK,H,91eb5999f9cb9483
+2011-07-14,clubs,UEFA EL,FK Ventspils,Shakhter Soligorsk,A,1652af0abb57a437
+2011-07-14,clubs,UEFA EL,FK Tauras Taurage,ADO Den Haag,H,2d4c0cacd9948e4b
+2011-07-14,clubs,UEFA EL,FK Rudar Pljevlja,Austria Wien,H,ae50c0d60021d9f8
+2011-07-14,clubs,UEFA EL,FK Rad Beograd,Ask Olympiakos,H,b16e8c2b8bda9863
+2011-07-14,clubs,UEFA EL,FK Rabotnicki,Juvenes / Dogana,A,de231b222ddc99ba
+2011-07-14,clubs,UEFA EL,FK Liepajas Metalurgs,Salzburg,H,24372eebbca7e57d
+2011-07-14,clubs,UEFA EL,FH,Nacional,H,9119affc645da5f4
+2011-07-14,clubs,UEFA EL,FCI Levadia,FC Differdange 03,A,969d54befae4f281
+2011-07-14,clubs,UEFA EL,FC Thun,Vllaznia Shkodër,A,bad56708c35f735b
+2011-07-14,clubs,UEFA EL,FC Shakhter Karagandy,St Patrick's Athletic,H,acf8e74ee6f35640
+2011-07-14,clubs,UEFA EL,FC Iskra Stali Ribnita,Varaždin,H,e121a3a098c11ead
+2011-07-14,clubs,UEFA EL,FC Differdange 03,FCI Levadia,H,cf5671dcf8a6a95b
+2011-07-14,clubs,UEFA EL,Elfsborg,Sūduva,A,0683ee75e6df58af
+2011-07-14,clubs,UEFA EL,EB / Streymur,Qarabağ,H,49c0e0560aa80e5d
+2011-07-14,clubs,UEFA EL,Dundee United,Śląsk Wrocław,A,58c30694f2f91f0f
+2011-07-14,clubs,UEFA EL,Domžale,Rnk Split,H,5f86bc6ff1d26b47
+2011-07-14,clubs,UEFA EL,Crusaders,Fulham,H,5242280f194bb601
+2011-07-14,clubs,UEFA EL,Bohemians,Olimpija,A,3de4bf4a171884fb
+2011-07-14,clubs,UEFA EL,Bnei Yehuda Tel Aviv,Ue Sant Julia,A,1481c43b1891a5b2
+2011-07-14,clubs,UEFA EL,Austria Wien,FK Rudar Pljevlja,A,ec0a842888b6374b
+2011-07-14,clubs,UEFA EL,Ask Olympiakos,FK Rad Beograd,A,8288d8a93aa8faf6
+2011-07-14,clubs,UEFA EL,Anorthosis,Gagra,H,e385626a3c41c00f
+2011-07-14,clubs,UEFA EL,Aalesunds FK,Ferencváros,A,923cc009c2d0a6b2
+2011-07-14,clubs,UEFA EL,AEK Larnaca,Floriana,A,78d4433325d2bff1
+2011-07-14,clubs,UEFA EL,ADO Den Haag,FK Tauras Taurage,A,d8030c68455e0a40
+2011-07-07,clubs,UEFA EL,Široki Brijeg,Olimpija,A,41d8f9bcb49dae44
+2011-07-07,clubs,UEFA EL,ÍBV,St Patrick's Athletic,A,e7c80f3b1310ac15
+2011-07-07,clubs,UEFA EL,Vllaznia Shkodër,Birkirkara FC,H,bbb2a593abb2a88b
+2011-07-07,clubs,UEFA EL,Varaždin,FC Lusitans,A,a8fd1b6bd31de04f
+2011-07-07,clubs,UEFA EL,Urartu,Metalurgi Rustavi,A,1d4ec9a33bc3da1c
+2011-07-07,clubs,UEFA EL,Un Kaeerjeng,Häcken,A,72ecbab645b37a73
+2011-07-07,clubs,UEFA EL,Ulisses FC,Ferencváros,H,963014a84e78f3b7
+2011-07-07,clubs,UEFA EL,UE Santa Coloma,Paks,A,ea7d6267898e6f9b
+2011-07-07,clubs,UEFA EL,Tromsø,FC Daugava Daugavpils,H,da70186f773dc516
+2011-07-07,clubs,UEFA EL,Tre Penne,FK Rad Beograd,H,36436069fa5d6542
+2011-07-07,clubs,UEFA EL,Trans,FK Rabotnicki,A,c3523df05d1812e3
+2011-07-07,clubs,UEFA EL,The New Saints,Cliftonville,A,f4a5bd98c8690d69
+2011-07-07,clubs,UEFA EL,St Patrick's Athletic,ÍBV,H,ab89c0b35d4f8bfb
+2011-07-07,clubs,UEFA EL,Qarabağ,Banga,H,5430d4ac44ff3889
+2011-07-07,clubs,UEFA EL,Paks,UE Santa Coloma,H,0adf233c2124652a
+2011-07-07,clubs,UEFA EL,Olimpija,Široki Brijeg,H,46987507449139f8
+2011-07-07,clubs,UEFA EL,Nõmme Kalju,FC Honka,H,d9a5fdb1bdb8ab67
+2011-07-07,clubs,UEFA EL,Neath FC,Aalesunds FK,H,a78c5701d75eca2e
+2011-07-07,clubs,UEFA EL,NSÍ,Fulham,H,4ed2c32f53f2e09c
+2011-07-07,clubs,UEFA EL,Minsk,AZAL PFK Baku,H,0f112aa1215970df
+2011-07-07,clubs,UEFA EL,Milsami,Dinamo Tbilisi,H,099d69f5d3939108
+2011-07-07,clubs,UEFA EL,Metalurgi Rustavi,Urartu,H,fecdb1b57cffb5f5
+2011-07-07,clubs,UEFA EL,Koper,FC Shakhter Karagandy,A,27f88e3709e4d838
+2011-07-07,clubs,UEFA EL,KS Flamurtari Vlore,Budućnost,H,51e1ceb4652e5c58
+2011-07-07,clubs,UEFA EL,Jagiellonia Białystok,Irtysh Pavlodar,A,48b39186200c4456
+2011-07-07,clubs,UEFA EL,Itrottarfelag Fuglafjardhar,KR,A,d248dbee2eddd4b6
+2011-07-07,clubs,UEFA EL,Irtysh Pavlodar,Jagiellonia Białystok,H,8012cf82d190e511
+2011-07-07,clubs,UEFA EL,Fulham,NSÍ,A,7af53c867a8e37e0
+2011-07-07,clubs,UEFA EL,Ferencváros,Ulisses FC,A,91eb5999f9cb9483
+2011-07-07,clubs,UEFA EL,FK Zeta,Spartak Trnava,H,ea034b663eb81c97
+2011-07-07,clubs,UEFA EL,FK Rad Beograd,Tre Penne,A,b16e8c2b8bda9863
+2011-07-07,clubs,UEFA EL,FK Rabotnicki,Trans,H,de231b222ddc99ba
+2011-07-07,clubs,UEFA EL,FC Shakhter Karagandy,Koper,H,acf8e74ee6f35640
+2011-07-07,clubs,UEFA EL,FC Lusitans,Varaždin,H,5cd17447d266fa5e
+2011-07-07,clubs,UEFA EL,FC Daugava Daugavpils,Tromsø,A,b2614548149bbb96
+2011-07-07,clubs,UEFA EL,Elfsborg,CS Fola Esch,A,0683ee75e6df58af
+2011-07-07,clubs,UEFA EL,Dinamo Tbilisi,Milsami,A,d2f7e54219e2ab37
+2011-07-07,clubs,UEFA EL,Cliftonville,The New Saints,H,7574f0d6022e2c07
+2011-07-07,clubs,UEFA EL,CS Fola Esch,Elfsborg,H,7dd3bd252cecee05
+2011-07-07,clubs,UEFA EL,Budućnost,KS Flamurtari Vlore,A,f138cb035d8d7d5e
+2011-07-07,clubs,UEFA EL,Birkirkara FC,Vllaznia Shkodër,A,13476a5edae6d820
+2011-07-07,clubs,UEFA EL,Banga,Qarabağ,A,99034325f86df46c
+2011-07-07,clubs,UEFA EL,Aalesunds FK,Neath FC,A,923cc009c2d0a6b2
+2011-07-07,clubs,UEFA EL,AZAL PFK Baku,Minsk,A,059dc35242458c8c
+2011-06-30,clubs,UEFA EL,Široki Brijeg,Olimpija,H,41d8f9bcb49dae44
+2011-06-30,clubs,UEFA EL,ÍBV,St Patrick's Athletic,H,e7c80f3b1310ac15
+2011-06-30,clubs,UEFA EL,Vllaznia Shkodër,Birkirkara FC,A,bbb2a593abb2a88b
+2011-06-30,clubs,UEFA EL,Varaždin,FC Lusitans,H,a8fd1b6bd31de04f
+2011-06-30,clubs,UEFA EL,Urartu,Metalurgi Rustavi,H,1d4ec9a33bc3da1c
+2011-06-30,clubs,UEFA EL,Un Kaeerjeng,Häcken,H,72ecbab645b37a73
+2011-06-30,clubs,UEFA EL,Ulisses FC,Ferencváros,A,963014a84e78f3b7
+2011-06-30,clubs,UEFA EL,UE Santa Coloma,Paks,H,ea7d6267898e6f9b
+2011-06-30,clubs,UEFA EL,Tromsø,FC Daugava Daugavpils,A,da70186f773dc516
+2011-06-30,clubs,UEFA EL,Tre Penne,FK Rad Beograd,A,36436069fa5d6542
+2011-06-30,clubs,UEFA EL,Trans,FK Rabotnicki,H,c3523df05d1812e3
+2011-06-30,clubs,UEFA EL,The New Saints,Cliftonville,H,f4a5bd98c8690d69
+2011-06-30,clubs,UEFA EL,St Patrick's Athletic,ÍBV,A,ab89c0b35d4f8bfb
+2011-06-30,clubs,UEFA EL,Qarabağ,Banga,A,5430d4ac44ff3889
+2011-06-30,clubs,UEFA EL,Paks,UE Santa Coloma,A,0adf233c2124652a
+2011-06-30,clubs,UEFA EL,Olimpija,Široki Brijeg,A,46987507449139f8
+2011-06-30,clubs,UEFA EL,Nõmme Kalju,FC Honka,A,d9a5fdb1bdb8ab67
+2011-06-30,clubs,UEFA EL,Neath FC,Aalesunds FK,A,a78c5701d75eca2e
+2011-06-30,clubs,UEFA EL,NSÍ,Fulham,A,4ed2c32f53f2e09c
+2011-06-30,clubs,UEFA EL,Minsk,AZAL PFK Baku,A,0f112aa1215970df
+2011-06-30,clubs,UEFA EL,Milsami,Dinamo Tbilisi,A,099d69f5d3939108
+2011-06-30,clubs,UEFA EL,Metalurgi Rustavi,Urartu,A,fecdb1b57cffb5f5
+2011-06-30,clubs,UEFA EL,Koper,FC Shakhter Karagandy,H,27f88e3709e4d838
+2011-06-30,clubs,UEFA EL,KS Flamurtari Vlore,Budućnost,A,51e1ceb4652e5c58
+2011-06-30,clubs,UEFA EL,Jagiellonia Białystok,Irtysh Pavlodar,H,48b39186200c4456
+2011-06-30,clubs,UEFA EL,Itrottarfelag Fuglafjardhar,KR,H,d248dbee2eddd4b6
+2011-06-30,clubs,UEFA EL,Irtysh Pavlodar,Jagiellonia Białystok,A,8012cf82d190e511
+2011-06-30,clubs,UEFA EL,Glentoran,FK Renova,A,ad051445c146d300
+2011-06-30,clubs,UEFA EL,Fulham,NSÍ,H,7af53c867a8e37e0
+2011-06-30,clubs,UEFA EL,Ferencváros,Ulisses FC,H,91eb5999f9cb9483
+2011-06-30,clubs,UEFA EL,FK Zeta,Spartak Trnava,A,ea034b663eb81c97
+2011-06-30,clubs,UEFA EL,FK Renova,Glentoran,H,1ede64eca1e4b164
+2011-06-30,clubs,UEFA EL,FK Rad Beograd,Tre Penne,H,b16e8c2b8bda9863
+2011-06-30,clubs,UEFA EL,FK Rabotnicki,Trans,A,de231b222ddc99ba
+2011-06-30,clubs,UEFA EL,FC Shakhter Karagandy,Koper,A,acf8e74ee6f35640
+2011-06-30,clubs,UEFA EL,FC Lusitans,Varaždin,A,5cd17447d266fa5e
+2011-06-30,clubs,UEFA EL,FC Daugava Daugavpils,Tromsø,H,b2614548149bbb96
+2011-06-30,clubs,UEFA EL,Elfsborg,CS Fola Esch,H,0683ee75e6df58af
+2011-06-30,clubs,UEFA EL,Dinamo Tbilisi,Milsami,H,d2f7e54219e2ab37
+2011-06-30,clubs,UEFA EL,Cliftonville,The New Saints,A,7574f0d6022e2c07
+2011-06-30,clubs,UEFA EL,CS Fola Esch,Elfsborg,A,7dd3bd252cecee05
+2011-06-30,clubs,UEFA EL,Budućnost,KS Flamurtari Vlore,H,f138cb035d8d7d5e
+2011-06-30,clubs,UEFA EL,Birkirkara FC,Vllaznia Shkodër,H,13476a5edae6d820
+2011-06-30,clubs,UEFA EL,Banga,Qarabağ,H,99034325f86df46c
+2011-06-30,clubs,UEFA EL,Aalesunds FK,Neath FC,H,923cc009c2d0a6b2
+2011-06-30,clubs,UEFA EL,AZAL PFK Baku,Minsk,H,059dc35242458c8c
+2011-05-29,clubs,france,Valenciennes FC,Nice,H,0a7b1c31db8ffe0d
+2011-05-29,clubs,france,Toulouse,Brest,A,b65339060b103baf
+2011-05-29,clubs,france,SM Caen,Olympique Marseille,H,e3ba7ed771d170c5
+2011-05-29,clubs,france,Nice,Valenciennes FC,A,37fff448d1b95903
+2011-05-29,clubs,france,Monaco,Olympique Lyon,H,24bcdf7b1e67a5a9
+2011-05-29,clubs,france,Lens,As Nancy,A,b6cd71cad93bcccc
+2011-05-29,clubs,france,Girondins Bordeaux,Montpellier,H,a890d5fcea13fd8f
+2011-05-29,clubs,france,FC Sochaux,Ac Arles Avignon,A,96a24f08840ded0b
+2011-05-29,clubs,france,FC Lorient,Auxerre,H,66e77091ce76b967
+2011-05-29,clubs,france,Brest,Toulouse,H,637a68f0a5a87285
+2011-05-29,clubs,france,Auxerre,FC Lorient,A,d7af7b19f7f8def1
+2011-05-29,clubs,france,Ac Arles Avignon,FC Sochaux,H,51e3313b725a384f
+2011-05-22,clubs,turkey,Kasımpaşa,Eskisehirspor,A,5e6fbfcf926baabb
+2011-05-22,clubs,turkey,Karabuekspor,Trabzonspor,H,e8b3c5f69b44df9b
+2011-05-22,clubs,turkey,Eskisehirspor,Kasımpaşa,H,5be531bc6f520119
+2011-05-22,clubs,italy,Udinese,Milan,H,4e278bbd0184dafa
+2011-05-22,clubs,italy,US Palermo,Chievo Verona,H,5cb8cfe5b39d2262
+2011-05-22,clubs,italy,Sampdoria,Roma,A,ec3f12672909af1d
+2011-05-22,clubs,italy,Roma,Sampdoria,H,edc01a8c54fac3a1
+2011-05-22,clubs,italy,Parma,Cagliari,A,2b8e14b5da096260
+2011-05-22,clubs,italy,Lecce,Lazio,H,a89b8409c1616393
+2011-05-22,clubs,italy,Genoa,Ac Cesena,H,71bb1761b09d38c9
+2011-05-22,clubs,italy,Brescia Calcio,Acf Fiorentina,H,98b8dd97b3243184
+2011-05-22,clubs,italy,Bologna,As Bari,H,6f8799f9a814f326
+2011-05-22,clubs,italy,As Bari,Bologna,A,f13d9b6fa3b70646
+2011-05-22,clubs,italy,Ac Cesena,Genoa,A,b3226beb90ae2c02
+2011-05-22,clubs,england,Wigan Athletic,Stoke City,A,4c5ed5bc7a063eb1
+2011-05-22,clubs,england,West Ham United,Sunderland AFC,H,c77255001a044529
+2011-05-22,clubs,england,Bolton Wanderers,Manchester City,H,cb1c90722e604be3
+2011-05-22,clubs,england,Blackpool FC,Manchester United,A,a2a5062c84358346
+2011-05-22,clubs,england,Blackburn Rovers,Wolverhampton Wanderers,A,177b934add30b0cc
+2011-05-22,clubs,england,Birmingham City,Tottenham Hotspur,A,8844a67a774f7f08
+2011-05-21,clubs,turkey,Mke Ankaraguecue,Antalyaspor,H,507b1759dca82a20
+2011-05-21,clubs,turkey,Genclerbirligi,Bursaspor,A,015743e659748b35
+2011-05-21,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+2011-05-21,clubs,turkey,Bucaspor,Kayserispor,H,5e2bb8e04fbbd2ec
+2011-05-21,clubs,turkey,Beşiktaş,Gaziantepspor,A,300d2235840cd74a
+2011-05-21,clubs,spain,Villarreal,Osasuna,A,8aa52fc18a48caea
+2011-05-21,clubs,spain,Ud Almeria,Real Madrid,A,296e2c94712aa312
+2011-05-21,clubs,spain,Sporting Gijon,Hercules CF,A,23692ccd7bf0969e
+2011-05-21,clubs,spain,Sevilla,Espanyol,A,ef97e4a2ea8c284e
+2011-05-21,clubs,spain,Real Madrid,Ud Almeria,H,e131552fc65bd85a
+2011-05-21,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+2011-05-21,clubs,spain,Osasuna,Villarreal,H,d510ea77dea6daf2
+2011-05-21,clubs,spain,Mallorca,Atlético Madrid,H,8c73dae68966f7e1
+2011-05-21,clubs,spain,Malaga CF,FC Barcelona,H,910a80f25c09dd58
+2011-05-21,clubs,spain,Levante Ud,Real Zaragoza,H,3e9acec3e96c5fc5
+2011-05-21,clubs,spain,Hercules CF,Sporting Gijon,H,e0a9b7cf30cddd3e
+2011-05-21,clubs,spain,FC Barcelona,Malaga CF,A,cda1ea80c0f786c0
+2011-05-21,clubs,spain,Deportivo La Coruna,Valencia,H,998b67da988e154f
+2011-05-21,clubs,spain,Athletic Club,Racing Santander,A,3bb43948b1939e13
+2011-05-21,clubs,france,Valenciennes FC,Olympique Marseille,A,0a7b1c31db8ffe0d
+2011-05-21,clubs,france,Toulouse,Girondins Bordeaux,H,b65339060b103baf
+2011-05-21,clubs,france,SM Caen,Olympique Lyon,A,e3ba7ed771d170c5
+2011-05-21,clubs,france,Nice,FC Lorient,H,37fff448d1b95903
+2011-05-21,clubs,france,Monaco,Montpellier,A,24bcdf7b1e67a5a9
+2011-05-21,clubs,france,Girondins Bordeaux,Toulouse,A,a890d5fcea13fd8f
+2011-05-21,clubs,france,FC Sochaux,Saint-Étienne,H,96a24f08840ded0b
+2011-05-21,clubs,france,FC Lorient,Nice,A,66e77091ce76b967
+2011-05-21,clubs,france,Brest,Auxerre,A,637a68f0a5a87285
+2011-05-21,clubs,france,Auxerre,Brest,H,d7af7b19f7f8def1
+2011-05-21,clubs,france,Ac Arles Avignon,Lens,A,51e3313b725a384f
+2011-05-20,clubs,turkey,İstanbul Başakşehir,Manisaspor,H,6012a058899eac80
+2011-05-20,clubs,turkey,Manisaspor,İstanbul Başakşehir,A,b4f9f0e50fe7de98
+2011-05-20,clubs,turkey,Konyaspor,Galatasaray,A,60810f5b599aa592
+2011-05-18,clubs,france,Girondins Bordeaux,PSG,H,a890d5fcea13fd8f
+2011-05-18,clubs,france,FC Sochaux,Lille,A,96a24f08840ded0b
+2011-05-18,clubs,UEFA EL,Sporting Braga,Porto,A,22f7a813ad20fc8a
+2011-05-16,clubs,turkey,Eskisehirspor,Beşiktaş,A,5be531bc6f520119
+2011-05-16,clubs,turkey,Beşiktaş,Eskisehirspor,H,300d2235840cd74a
+2011-05-16,clubs,france,Brest,Olympique Lyon,H,637a68f0a5a87285
+2011-05-15,clubs,turkey,İstanbul Başakşehir,Trabzonspor,A,6012a058899eac80
+2011-05-15,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,A,507b1759dca82a20
+2011-05-15,clubs,turkey,Kasımpaşa,Bursaspor,H,5e6fbfcf926baabb
+2011-05-15,clubs,turkey,Gaziantepspor,Kayserispor,A,8c2efdad726cc7f7
+2011-05-15,clubs,spain,Villarreal,Real Madrid,H,8aa52fc18a48caea
+2011-05-15,clubs,spain,Ud Almeria,Mallorca,H,296e2c94712aa312
+2011-05-15,clubs,spain,Sporting Gijon,Racing Santander,H,23692ccd7bf0969e
+2011-05-15,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+2011-05-15,clubs,spain,Real Madrid,Villarreal,A,e131552fc65bd85a
+2011-05-15,clubs,spain,Racing Santander,Sporting Gijon,A,9f3dd6df9820a704
+2011-05-15,clubs,spain,Osasuna,Getafe,A,d510ea77dea6daf2
+2011-05-15,clubs,spain,Mallorca,Ud Almeria,A,8c73dae68966f7e1
+2011-05-15,clubs,spain,Malaga CF,Athletic Club,A,910a80f25c09dd58
+2011-05-15,clubs,spain,Levante Ud,Valencia,A,3e9acec3e96c5fc5
+2011-05-15,clubs,spain,Hercules CF,Atlético Madrid,A,e0a9b7cf30cddd3e
+2011-05-15,clubs,spain,FC Barcelona,Deportivo La Coruna,H,cda1ea80c0f786c0
+2011-05-15,clubs,spain,Deportivo La Coruna,FC Barcelona,A,998b67da988e154f
+2011-05-15,clubs,spain,Athletic Club,Malaga CF,H,3bb43948b1939e13
+2011-05-15,clubs,italy,Udinese,Chievo Verona,A,4e278bbd0184dafa
+2011-05-15,clubs,italy,US Palermo,Sampdoria,A,5cb8cfe5b39d2262
+2011-05-15,clubs,italy,Sampdoria,US Palermo,H,ec3f12672909af1d
+2011-05-15,clubs,italy,Roma,Calcio Catania,A,edc01a8c54fac3a1
+2011-05-15,clubs,italy,Parma,Juventus FC,H,2b8e14b5da096260
+2011-05-15,clubs,italy,Lecce,As Bari,A,a89b8409c1616393
+2011-05-15,clubs,italy,Brescia Calcio,Ac Cesena,A,98b8dd97b3243184
+2011-05-15,clubs,italy,Bologna,Acf Fiorentina,A,6f8799f9a814f326
+2011-05-15,clubs,italy,As Bari,Lecce,H,f13d9b6fa3b70646
+2011-05-15,clubs,italy,Ac Cesena,Brescia Calcio,H,b3226beb90ae2c02
+2011-05-15,clubs,france,Valenciennes FC,Auxerre,H,0a7b1c31db8ffe0d
+2011-05-15,clubs,france,Toulouse,Ac Arles Avignon,A,b65339060b103baf
+2011-05-15,clubs,france,SM Caen,Montpellier,H,e3ba7ed771d170c5
+2011-05-15,clubs,france,Nice,As Nancy,A,37fff448d1b95903
+2011-05-15,clubs,france,Monaco,Lens,H,24bcdf7b1e67a5a9
+2011-05-15,clubs,france,FC Lorient,Olympique Marseille,H,66e77091ce76b967
+2011-05-15,clubs,france,Auxerre,Valenciennes FC,A,d7af7b19f7f8def1
+2011-05-15,clubs,france,Ac Arles Avignon,Toulouse,H,51e3313b725a384f
+2011-05-15,clubs,england,Wigan Athletic,West Ham United,H,4c5ed5bc7a063eb1
+2011-05-15,clubs,england,West Ham United,Wigan Athletic,A,c77255001a044529
+2011-05-15,clubs,england,Birmingham City,Fulham,H,8844a67a774f7f08
+2011-05-14,clubs,turkey,Manisaspor,Bucaspor,H,b4f9f0e50fe7de98
+2011-05-14,clubs,turkey,Konyaspor,Sivasspor,H,60810f5b599aa592
+2011-05-14,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+2011-05-14,clubs,turkey,Bucaspor,Manisaspor,A,5e2bb8e04fbbd2ec
+2011-05-14,clubs,italy,Genoa,Lazio,A,71bb1761b09d38c9
+2011-05-14,clubs,germany,Hoffenheim,Wolfsburg,H,7a63717c3b0b5cb2
+2011-05-14,clubs,germany,Hannover 96,1 FC Nuernberg,H,a36582b1f6b9e3fd
+2011-05-14,clubs,germany,Hamburger SV,Borussia M'gladbach,H,0dad850772c36082
+2011-05-14,clubs,germany,Borussia M'gladbach,Hamburger SV,A,ece04803587fb1db
+2011-05-14,clubs,germany,Borussia Dortmund,Eintracht Frankfurt,H,d5da04739b66c434
+2011-05-14,clubs,germany,1 FC Kaiserslautern,Werder Bremen,H,72eeed5d54256544
+2011-05-14,clubs,england,Bolton Wanderers,Blackpool FC,A,cb1c90722e604be3
+2011-05-14,clubs,england,Blackpool FC,Bolton Wanderers,H,a2a5062c84358346
+2011-05-14,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+2011-05-13,clubs,turkey,Karabuekspor,Antalyaspor,A,e8b3c5f69b44df9b
+2011-05-11,clubs,spain,Villarreal,Ud Almeria,A,8aa52fc18a48caea
+2011-05-11,clubs,spain,Ud Almeria,Villarreal,H,296e2c94712aa312
+2011-05-11,clubs,spain,Sevilla,Osasuna,A,ef97e4a2ea8c284e
+2011-05-11,clubs,spain,Osasuna,Sevilla,H,d510ea77dea6daf2
+2011-05-11,clubs,spain,Mallorca,Hercules CF,A,8c73dae68966f7e1
+2011-05-11,clubs,spain,Levante Ud,FC Barcelona,H,3e9acec3e96c5fc5
+2011-05-11,clubs,spain,Hercules CF,Mallorca,H,e0a9b7cf30cddd3e
+2011-05-11,clubs,spain,FC Barcelona,Levante Ud,A,cda1ea80c0f786c0
+2011-05-11,clubs,france,Valenciennes FC,Toulouse,A,0a7b1c31db8ffe0d
+2011-05-11,clubs,france,Toulouse,Valenciennes FC,H,b65339060b103baf
+2011-05-11,clubs,france,SM Caen,Rennes,A,e3ba7ed771d170c5
+2011-05-11,clubs,france,Nice,Ac Arles Avignon,H,37fff448d1b95903
+2011-05-11,clubs,france,Monaco,FC Sochaux,A,24bcdf7b1e67a5a9
+2011-05-11,clubs,france,Girondins Bordeaux,Lens,A,a890d5fcea13fd8f
+2011-05-11,clubs,france,FC Sochaux,Monaco,H,96a24f08840ded0b
+2011-05-11,clubs,france,FC Lorient,Montpellier,A,66e77091ce76b967
+2011-05-11,clubs,france,Brest,Olympique Marseille,A,637a68f0a5a87285
+2011-05-11,clubs,france,Auxerre,Olympique Lyon,H,d7af7b19f7f8def1
+2011-05-11,clubs,france,Ac Arles Avignon,Nice,A,51e3313b725a384f
+2011-05-10,clubs,spain,Sporting Gijon,Malaga CF,A,23692ccd7bf0969e
+2011-05-10,clubs,spain,Real Madrid,Getafe,H,e131552fc65bd85a
+2011-05-10,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+2011-05-10,clubs,spain,Malaga CF,Sporting Gijon,H,910a80f25c09dd58
+2011-05-10,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+2011-05-10,clubs,spain,Athletic Club,Deportivo La Coruna,A,3bb43948b1939e13
+2011-05-09,clubs,turkey,Kasımpaşa,Galatasaray,A,5e6fbfcf926baabb
+2011-05-08,clubs,turkey,Mke Ankaraguecue,Sivasspor,A,507b1759dca82a20
+2011-05-08,clubs,turkey,Konyaspor,Genclerbirligi,A,60810f5b599aa592
+2011-05-08,clubs,turkey,Karabuekspor,Fenerbahçe,H,e8b3c5f69b44df9b
+2011-05-08,clubs,turkey,Genclerbirligi,Konyaspor,H,015743e659748b35
+2011-05-08,clubs,turkey,Bucaspor,Trabzonspor,H,5e2bb8e04fbbd2ec
+2011-05-08,clubs,spain,Villarreal,Mallorca,A,8aa52fc18a48caea
+2011-05-08,clubs,spain,Osasuna,Real Zaragoza,A,d510ea77dea6daf2
+2011-05-08,clubs,spain,Mallorca,Villarreal,H,8c73dae68966f7e1
+2011-05-08,clubs,spain,FC Barcelona,Espanyol,H,cda1ea80c0f786c0
+2011-05-08,clubs,italy,Udinese,Lazio,H,4e278bbd0184dafa
+2011-05-08,clubs,italy,Sampdoria,Genoa,A,ec3f12672909af1d
+2011-05-08,clubs,italy,Parma,Bologna,A,2b8e14b5da096260
+2011-05-08,clubs,italy,Lecce,Napoli,H,a89b8409c1616393
+2011-05-08,clubs,italy,Genoa,Sampdoria,H,71bb1761b09d38c9
+2011-05-08,clubs,italy,Brescia Calcio,Calcio Catania,H,98b8dd97b3243184
+2011-05-08,clubs,italy,Bologna,Parma,H,6f8799f9a814f326
+2011-05-08,clubs,italy,Ac Cesena,Cagliari,A,b3226beb90ae2c02
+2011-05-08,clubs,france,Valenciennes FC,Rennes,H,0a7b1c31db8ffe0d
+2011-05-07,clubs,turkey,İstanbul Başakşehir,Antalyaspor,H,6012a058899eac80
+2011-05-07,clubs,turkey,Manisaspor,Gaziantepspor,A,b4f9f0e50fe7de98
+2011-05-07,clubs,turkey,Gaziantepspor,Manisaspor,H,8c2efdad726cc7f7
+2011-05-07,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+2011-05-07,clubs,spain,Ud Almeria,Getafe,A,296e2c94712aa312
+2011-05-07,clubs,spain,Sporting Gijon,Deportivo La Coruna,H,23692ccd7bf0969e
+2011-05-07,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+2011-05-07,clubs,spain,Real Madrid,Sevilla,A,e131552fc65bd85a
+2011-05-07,clubs,spain,Racing Santander,Hercules CF,A,9f3dd6df9820a704
+2011-05-07,clubs,spain,Malaga CF,Atlético Madrid,A,910a80f25c09dd58
+2011-05-07,clubs,spain,Levante Ud,Athletic Club,A,3e9acec3e96c5fc5
+2011-05-07,clubs,spain,Hercules CF,Racing Santander,H,e0a9b7cf30cddd3e
+2011-05-07,clubs,spain,Deportivo La Coruna,Sporting Gijon,A,998b67da988e154f
+2011-05-07,clubs,spain,Athletic Club,Levante Ud,H,3bb43948b1939e13
+2011-05-07,clubs,italy,US Palermo,As Bari,H,5cb8cfe5b39d2262
+2011-05-07,clubs,italy,Roma,Milan,H,edc01a8c54fac3a1
+2011-05-07,clubs,italy,As Bari,US Palermo,A,f13d9b6fa3b70646
+2011-05-07,clubs,germany,Hoffenheim,1 FC Nuernberg,A,7a63717c3b0b5cb2
+2011-05-07,clubs,germany,Hannover 96,Stuttgart,A,a36582b1f6b9e3fd
+2011-05-07,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+2011-05-07,clubs,germany,Borussia M'gladbach,Freiburg,H,ece04803587fb1db
+2011-05-07,clubs,germany,Borussia Dortmund,Werder Bremen,A,d5da04739b66c434
+2011-05-07,clubs,germany,1 FC Kaiserslautern,Wolfsburg,A,72eeed5d54256544
+2011-05-07,clubs,france,Toulouse,FC Lorient,A,b65339060b103baf
+2011-05-07,clubs,france,SM Caen,Lens,H,e3ba7ed771d170c5
+2011-05-07,clubs,france,Nice,Brest,A,37fff448d1b95903
+2011-05-07,clubs,france,Monaco,PSG,H,24bcdf7b1e67a5a9
+2011-05-07,clubs,france,Girondins Bordeaux,FC Sochaux,H,a890d5fcea13fd8f
+2011-05-07,clubs,france,FC Sochaux,Girondins Bordeaux,A,96a24f08840ded0b
+2011-05-07,clubs,france,FC Lorient,Toulouse,H,66e77091ce76b967
+2011-05-07,clubs,france,Brest,Nice,H,637a68f0a5a87285
+2011-05-07,clubs,france,Auxerre,Montpellier,H,d7af7b19f7f8def1
+2011-05-07,clubs,france,Ac Arles Avignon,Saint-Étienne,H,51e3313b725a384f
+2011-05-07,clubs,england,Wigan Athletic,Aston Villa,A,4c5ed5bc7a063eb1
+2011-05-07,clubs,england,West Ham United,Blackburn Rovers,H,c77255001a044529
+2011-05-07,clubs,england,Bolton Wanderers,Sunderland AFC,H,cb1c90722e604be3
+2011-05-07,clubs,england,Blackpool FC,Tottenham Hotspur,A,a2a5062c84358346
+2011-05-07,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+2011-05-07,clubs,england,Birmingham City,Newcastle United,A,8844a67a774f7f08
+2011-05-06,clubs,turkey,Eskisehirspor,Kayserispor,H,5be531bc6f520119
+2011-05-05,clubs,UEFA EL,Villarreal,Porto,H,8aa52fc18a48caea
+2011-05-05,clubs,UEFA EL,Sporting Braga,Benfica,H,22f7a813ad20fc8a
+2011-05-02,clubs,turkey,Mke Ankaraguecue,Karabuekspor,H,507b1759dca82a20
+2011-05-02,clubs,turkey,Karabuekspor,Mke Ankaraguecue,A,e8b3c5f69b44df9b
+2011-05-02,clubs,spain,Athletic Club,Espanyol,A,3bb43948b1939e13
+2011-05-01,clubs,turkey,İstanbul Başakşehir,Fenerbahçe,A,6012a058899eac80
+2011-05-01,clubs,turkey,Manisaspor,Eskisehirspor,H,b4f9f0e50fe7de98
+2011-05-01,clubs,turkey,Gaziantepspor,Trabzonspor,A,8c2efdad726cc7f7
+2011-05-01,clubs,turkey,Eskisehirspor,Manisaspor,A,5be531bc6f520119
+2011-05-01,clubs,spain,Villarreal,Getafe,H,8aa52fc18a48caea
+2011-05-01,clubs,spain,Ud Almeria,Sevilla,H,296e2c94712aa312
+2011-05-01,clubs,spain,Sporting Gijon,Levante Ud,A,23692ccd7bf0969e
+2011-05-01,clubs,spain,Sevilla,Ud Almeria,A,ef97e4a2ea8c284e
+2011-05-01,clubs,spain,Racing Santander,Mallorca,H,9f3dd6df9820a704
+2011-05-01,clubs,spain,Osasuna,Valencia,H,d510ea77dea6daf2
+2011-05-01,clubs,spain,Mallorca,Racing Santander,A,8c73dae68966f7e1
+2011-05-01,clubs,spain,Malaga CF,Hercules CF,H,910a80f25c09dd58
+2011-05-01,clubs,spain,Levante Ud,Sporting Gijon,H,3e9acec3e96c5fc5
+2011-05-01,clubs,spain,Hercules CF,Malaga CF,A,e0a9b7cf30cddd3e
+2011-05-01,clubs,italy,Udinese,Acf Fiorentina,A,4e278bbd0184dafa
+2011-05-01,clubs,italy,US Palermo,Parma,A,5cb8cfe5b39d2262
+2011-05-01,clubs,italy,Sampdoria,Brescia Calcio,H,ec3f12672909af1d
+2011-05-01,clubs,italy,Roma,As Bari,A,edc01a8c54fac3a1
+2011-05-01,clubs,italy,Parma,US Palermo,H,2b8e14b5da096260
+2011-05-01,clubs,italy,Lecce,Chievo Verona,A,a89b8409c1616393
+2011-05-01,clubs,italy,Brescia Calcio,Sampdoria,A,98b8dd97b3243184
+2011-05-01,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+2011-05-01,clubs,italy,As Bari,Roma,H,f13d9b6fa3b70646
+2011-05-01,clubs,france,Toulouse,Olympique Lyon,H,b65339060b103baf
+2011-05-01,clubs,france,SM Caen,Nice,A,e3ba7ed771d170c5
+2011-05-01,clubs,france,Nice,SM Caen,H,37fff448d1b95903
+2011-05-01,clubs,france,Monaco,Saint-Étienne,A,24bcdf7b1e67a5a9
+2011-05-01,clubs,france,Brest,Montpellier,A,637a68f0a5a87285
+2011-05-01,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+2011-05-01,clubs,england,West Ham United,Manchester City,A,c77255001a044529
+2011-05-01,clubs,england,Birmingham City,Wolverhampton Wanderers,H,8844a67a774f7f08
+2011-04-30,clubs,turkey,Konyaspor,Kasımpaşa,A,60810f5b599aa592
+2011-04-30,clubs,turkey,Kasımpaşa,Konyaspor,H,5e6fbfcf926baabb
+2011-04-30,clubs,turkey,Bucaspor,Antalyaspor,A,5e2bb8e04fbbd2ec
+2011-04-30,clubs,turkey,Beşiktaş,Galatasaray,H,300d2235840cd74a
+2011-04-30,clubs,spain,Real Madrid,Real Zaragoza,H,e131552fc65bd85a
+2011-04-30,clubs,spain,FC Barcelona,Real Sociedad,A,cda1ea80c0f786c0
+2011-04-30,clubs,spain,Deportivo La Coruna,Atlético Madrid,H,998b67da988e154f
+2011-04-30,clubs,italy,Genoa,Napoli,A,71bb1761b09d38c9
+2011-04-30,clubs,italy,Ac Cesena,Inter,H,b3226beb90ae2c02
+2011-04-30,clubs,germany,Hoffenheim,Stuttgart,H,7a63717c3b0b5cb2
+2011-04-30,clubs,germany,Hannover 96,Borussia M'gladbach,H,a36582b1f6b9e3fd
+2011-04-30,clubs,germany,Hamburger SV,Freiburg,H,0dad850772c36082
+2011-04-30,clubs,germany,Borussia M'gladbach,Hannover 96,A,ece04803587fb1db
+2011-04-30,clubs,germany,Borussia Dortmund,1 FC Nuernberg,H,d5da04739b66c434
+2011-04-30,clubs,france,Valenciennes FC,PSG,A,0a7b1c31db8ffe0d
+2011-04-30,clubs,france,Girondins Bordeaux,Rennes,A,a890d5fcea13fd8f
+2011-04-30,clubs,france,FC Sochaux,As Nancy,H,96a24f08840ded0b
+2011-04-30,clubs,france,FC Lorient,Lens,A,66e77091ce76b967
+2011-04-30,clubs,france,Ac Arles Avignon,Lille,A,51e3313b725a384f
+2011-04-30,clubs,england,Wigan Athletic,Everton,H,4c5ed5bc7a063eb1
+2011-04-30,clubs,england,Bolton Wanderers,Blackburn Rovers,A,cb1c90722e604be3
+2011-04-30,clubs,england,Blackpool FC,Stoke City,H,a2a5062c84358346
+2011-04-30,clubs,england,Blackburn Rovers,Bolton Wanderers,H,177b934add30b0cc
+2011-04-29,clubs,turkey,Genclerbirligi,Sivasspor,A,015743e659748b35
+2011-04-29,clubs,germany,1 FC Kaiserslautern,St. Pauli,H,72eeed5d54256544
+2011-04-28,clubs,UEFA EL,Villarreal,Porto,A,8aa52fc18a48caea
+2011-04-28,clubs,UEFA EL,Sporting Braga,Benfica,A,22f7a813ad20fc8a
+2011-04-27,clubs,france,Nice,Olympique Marseille,A,37fff448d1b95903
+2011-04-27,clubs,england,Bolton Wanderers,Fulham,A,cb1c90722e604be3
+2011-04-25,clubs,turkey,Konyaspor,Beşiktaş,H,60810f5b599aa592
+2011-04-25,clubs,turkey,Beşiktaş,Konyaspor,A,300d2235840cd74a
+2011-04-25,clubs,spain,Ud Almeria,Real Zaragoza,A,296e2c94712aa312
+2011-04-25,clubs,england,Blackburn Rovers,Manchester City,H,177b934add30b0cc
+2011-04-24,clubs,turkey,İstanbul Başakşehir,Mke Ankaraguecue,H,6012a058899eac80
+2011-04-24,clubs,turkey,Mke Ankaraguecue,İstanbul Başakşehir,A,507b1759dca82a20
+2011-04-24,clubs,turkey,Kasımpaşa,Genclerbirligi,A,5e6fbfcf926baabb
+2011-04-24,clubs,turkey,Genclerbirligi,Kasımpaşa,H,015743e659748b35
+2011-04-24,clubs,turkey,Gaziantepspor,Antalyaspor,H,8c2efdad726cc7f7
+2011-04-24,clubs,turkey,Bucaspor,Fenerbahçe,H,5e2bb8e04fbbd2ec
+2011-04-24,clubs,spain,Villarreal,Sevilla,A,8aa52fc18a48caea
+2011-04-24,clubs,spain,Sporting Gijon,Espanyol,H,23692ccd7bf0969e
+2011-04-24,clubs,spain,Sevilla,Villarreal,H,ef97e4a2ea8c284e
+2011-04-24,clubs,spain,Racing Santander,Malaga CF,H,9f3dd6df9820a704
+2011-04-24,clubs,spain,Mallorca,Getafe,H,8c73dae68966f7e1
+2011-04-24,clubs,spain,Malaga CF,Racing Santander,A,910a80f25c09dd58
+2011-04-24,clubs,spain,Levante Ud,Atlético Madrid,A,3e9acec3e96c5fc5
+2011-04-24,clubs,spain,Hercules CF,Deportivo La Coruna,H,e0a9b7cf30cddd3e
+2011-04-24,clubs,spain,Deportivo La Coruna,Hercules CF,A,998b67da988e154f
+2011-04-24,clubs,france,Valenciennes FC,FC Sochaux,H,0a7b1c31db8ffe0d
+2011-04-24,clubs,france,Toulouse,SM Caen,A,b65339060b103baf
+2011-04-24,clubs,france,SM Caen,Toulouse,H,e3ba7ed771d170c5
+2011-04-24,clubs,france,Monaco,Rennes,H,24bcdf7b1e67a5a9
+2011-04-24,clubs,france,Girondins Bordeaux,Saint-Étienne,H,a890d5fcea13fd8f
+2011-04-24,clubs,france,FC Sochaux,Valenciennes FC,A,96a24f08840ded0b
+2011-04-24,clubs,france,FC Lorient,Lille,H,66e77091ce76b967
+2011-04-24,clubs,france,Brest,PSG,H,637a68f0a5a87285
+2011-04-24,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+2011-04-24,clubs,france,Ac Arles Avignon,As Nancy,A,51e3313b725a384f
+2011-04-24,clubs,england,Bolton Wanderers,Arsenal FC,H,cb1c90722e604be3
+2011-04-23,clubs,turkey,Manisaspor,Bursaspor,A,b4f9f0e50fe7de98
+2011-04-23,clubs,turkey,Karabuekspor,Sivasspor,H,e8b3c5f69b44df9b
+2011-04-23,clubs,spain,Real Madrid,Valencia,A,e131552fc65bd85a
+2011-04-23,clubs,spain,Osasuna,FC Barcelona,A,d510ea77dea6daf2
+2011-04-23,clubs,spain,FC Barcelona,Osasuna,H,cda1ea80c0f786c0
+2011-04-23,clubs,spain,Athletic Club,Real Sociedad,H,3bb43948b1939e13
+2011-04-23,clubs,italy,Udinese,Parma,H,4e278bbd0184dafa
+2011-04-23,clubs,italy,US Palermo,Napoli,H,5cb8cfe5b39d2262
+2011-04-23,clubs,italy,Sampdoria,As Bari,A,ec3f12672909af1d
+2011-04-23,clubs,italy,Roma,Chievo Verona,H,edc01a8c54fac3a1
+2011-04-23,clubs,italy,Parma,Udinese,A,2b8e14b5da096260
+2011-04-23,clubs,italy,Lecce,Genoa,A,a89b8409c1616393
+2011-04-23,clubs,italy,Genoa,Lecce,H,71bb1761b09d38c9
+2011-04-23,clubs,italy,Brescia Calcio,Milan,H,98b8dd97b3243184
+2011-04-23,clubs,italy,Bologna,Ac Cesena,H,6f8799f9a814f326
+2011-04-23,clubs,italy,As Bari,Sampdoria,H,f13d9b6fa3b70646
+2011-04-23,clubs,italy,Ac Cesena,Bologna,A,b3226beb90ae2c02
+2011-04-23,clubs,germany,Hoffenheim,Bayer Leverkusen,A,7a63717c3b0b5cb2
+2011-04-23,clubs,germany,Hamburger SV,Stuttgart,A,0dad850772c36082
+2011-04-23,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+2011-04-23,clubs,germany,Borussia Dortmund,Borussia M'gladbach,A,d5da04739b66c434
+2011-04-23,clubs,germany,1 FC Kaiserslautern,FC Schalke 04,A,72eeed5d54256544
+2011-04-23,clubs,england,Wigan Athletic,Sunderland AFC,A,4c5ed5bc7a063eb1
+2011-04-23,clubs,england,West Ham United,Chelsea,A,c77255001a044529
+2011-04-23,clubs,england,Blackpool FC,Newcastle United,H,a2a5062c84358346
+2011-04-23,clubs,england,Birmingham City,Liverpool,A,8844a67a774f7f08
+2011-04-22,clubs,turkey,Eskisehirspor,Trabzonspor,H,5be531bc6f520119
+2011-04-21,clubs,germany,Hannover 96,Freiburg,A,a36582b1f6b9e3fd
+2011-04-20,clubs,england,Birmingham City,Chelsea,A,8844a67a774f7f08
+2011-04-18,clubs,turkey,Manisaspor,Galatasaray,H,b4f9f0e50fe7de98
+2011-04-18,clubs,spain,Villarreal,Real Zaragoza,H,8aa52fc18a48caea
+2011-04-17,clubs,turkey,Konyaspor,Kayserispor,A,60810f5b599aa592
+2011-04-17,clubs,turkey,Kasımpaşa,Sivasspor,A,5e6fbfcf926baabb
+2011-04-17,clubs,turkey,Eskisehirspor,Antalyaspor,A,5be531bc6f520119
+2011-04-17,clubs,spain,Sporting Gijon,Real Sociedad,A,23692ccd7bf0969e
+2011-04-17,clubs,spain,Racing Santander,Deportivo La Coruna,A,9f3dd6df9820a704
+2011-04-17,clubs,spain,Osasuna,Athletic Club,H,d510ea77dea6daf2
+2011-04-17,clubs,spain,Levante Ud,Hercules CF,H,3e9acec3e96c5fc5
+2011-04-17,clubs,spain,Hercules CF,Levante Ud,A,e0a9b7cf30cddd3e
+2011-04-17,clubs,spain,Deportivo La Coruna,Racing Santander,H,998b67da988e154f
+2011-04-17,clubs,spain,Athletic Club,Osasuna,A,3bb43948b1939e13
+2011-04-17,clubs,italy,Udinese,Napoli,A,4e278bbd0184dafa
+2011-04-17,clubs,italy,Lecce,Cagliari,H,a89b8409c1616393
+2011-04-17,clubs,italy,Genoa,Brescia Calcio,H,71bb1761b09d38c9
+2011-04-17,clubs,italy,Brescia Calcio,Genoa,A,98b8dd97b3243184
+2011-04-17,clubs,italy,Bologna,Chievo Verona,A,6f8799f9a814f326
+2011-04-17,clubs,italy,As Bari,Ac Cesena,A,f13d9b6fa3b70646
+2011-04-17,clubs,italy,Ac Cesena,As Bari,H,b3226beb90ae2c02
+2011-04-17,clubs,germany,Borussia Dortmund,Freiburg,H,d5da04739b66c434
+2011-04-17,clubs,france,Valenciennes FC,Ac Arles Avignon,A,0a7b1c31db8ffe0d
+2011-04-17,clubs,france,Ac Arles Avignon,Valenciennes FC,H,51e3313b725a384f
+2011-04-16,clubs,turkey,İstanbul Başakşehir,Karabuekspor,A,6012a058899eac80
+2011-04-16,clubs,turkey,Mke Ankaraguecue,Bucaspor,H,507b1759dca82a20
+2011-04-16,clubs,turkey,Karabuekspor,İstanbul Başakşehir,H,e8b3c5f69b44df9b
+2011-04-16,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+2011-04-16,clubs,turkey,Bucaspor,Mke Ankaraguecue,A,5e2bb8e04fbbd2ec
+2011-04-16,clubs,spain,Ud Almeria,Valencia,H,296e2c94712aa312
+2011-04-16,clubs,spain,Sevilla,Getafe,A,ef97e4a2ea8c284e
+2011-04-16,clubs,spain,Real Madrid,FC Barcelona,H,e131552fc65bd85a
+2011-04-16,clubs,spain,Mallorca,Malaga CF,A,8c73dae68966f7e1
+2011-04-16,clubs,spain,Malaga CF,Mallorca,H,910a80f25c09dd58
+2011-04-16,clubs,spain,FC Barcelona,Real Madrid,A,cda1ea80c0f786c0
+2011-04-16,clubs,italy,US Palermo,Roma,A,5cb8cfe5b39d2262
+2011-04-16,clubs,italy,Sampdoria,Milan,A,ec3f12672909af1d
+2011-04-16,clubs,italy,Roma,US Palermo,H,edc01a8c54fac3a1
+2011-04-16,clubs,italy,Parma,Inter,H,2b8e14b5da096260
+2011-04-16,clubs,germany,Hoffenheim,Eintracht Frankfurt,H,7a63717c3b0b5cb2
+2011-04-16,clubs,germany,Hannover 96,Hamburger SV,A,a36582b1f6b9e3fd
+2011-04-16,clubs,germany,Hamburger SV,Hannover 96,H,0dad850772c36082
+2011-04-16,clubs,germany,1 FC Kaiserslautern,1 FC Nuernberg,H,72eeed5d54256544
+2011-04-16,clubs,france,Toulouse,Auxerre,H,b65339060b103baf
+2011-04-16,clubs,france,SM Caen,FC Sochaux,A,e3ba7ed771d170c5
+2011-04-16,clubs,france,Nice,Monaco,H,37fff448d1b95903
+2011-04-16,clubs,france,Monaco,Nice,A,24bcdf7b1e67a5a9
+2011-04-16,clubs,france,Girondins Bordeaux,Lille,A,a890d5fcea13fd8f
+2011-04-16,clubs,france,FC Sochaux,SM Caen,H,96a24f08840ded0b
+2011-04-16,clubs,france,FC Lorient,Rennes,A,66e77091ce76b967
+2011-04-16,clubs,france,Brest,Lens,A,637a68f0a5a87285
+2011-04-16,clubs,france,Auxerre,Toulouse,A,d7af7b19f7f8def1
+2011-04-16,clubs,england,Wigan Athletic,Blackpool FC,A,4c5ed5bc7a063eb1
+2011-04-16,clubs,england,West Ham United,Aston Villa,H,c77255001a044529
+2011-04-16,clubs,england,Blackpool FC,Wigan Athletic,H,a2a5062c84358346
+2011-04-16,clubs,england,Blackburn Rovers,Everton,A,177b934add30b0cc
+2011-04-16,clubs,england,Birmingham City,Sunderland AFC,H,8844a67a774f7f08
+2011-04-15,clubs,turkey,Genclerbirligi,Beşiktaş,A,015743e659748b35
+2011-04-15,clubs,turkey,Beşiktaş,Genclerbirligi,H,300d2235840cd74a
+2011-04-15,clubs,germany,Borussia M'gladbach,Mainz 05,A,ece04803587fb1db
+2011-04-14,clubs,UEFA EL,Villarreal,FC Twente,A,8aa52fc18a48caea
+2011-04-14,clubs,UEFA EL,Sporting Braga,Dynamo Kyiv,H,22f7a813ad20fc8a
+2011-04-14,clubs,UEFA EL,Spartak Moskva,Porto,H,302b836939dee09c
+2011-04-11,clubs,turkey,Kasımpaşa,Beşiktaş,H,5e6fbfcf926baabb
+2011-04-11,clubs,turkey,Beşiktaş,Kasımpaşa,A,300d2235840cd74a
+2011-04-10,clubs,turkey,İstanbul Başakşehir,Sivasspor,H,6012a058899eac80
+2011-04-10,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,A,507b1759dca82a20
+2011-04-10,clubs,turkey,Genclerbirligi,Kayserispor,H,015743e659748b35
+2011-04-10,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,H,8c2efdad726cc7f7
+2011-04-10,clubs,spain,Villarreal,Valencia,A,8aa52fc18a48caea
+2011-04-10,clubs,spain,Sporting Gijon,Osasuna,H,23692ccd7bf0969e
+2011-04-10,clubs,spain,Racing Santander,Levante Ud,H,9f3dd6df9820a704
+2011-04-10,clubs,spain,Osasuna,Sporting Gijon,A,d510ea77dea6daf2
+2011-04-10,clubs,spain,Malaga CF,Deportivo La Coruna,H,910a80f25c09dd58
+2011-04-10,clubs,spain,Levante Ud,Racing Santander,A,3e9acec3e96c5fc5
+2011-04-10,clubs,spain,Hercules CF,Espanyol,H,e0a9b7cf30cddd3e
+2011-04-10,clubs,spain,Deportivo La Coruna,Malaga CF,A,998b67da988e154f
+2011-04-10,clubs,italy,US Palermo,Ac Cesena,H,5cb8cfe5b39d2262
+2011-04-10,clubs,italy,Sampdoria,Lecce,H,ec3f12672909af1d
+2011-04-10,clubs,italy,Parma,Lazio,A,2b8e14b5da096260
+2011-04-10,clubs,italy,Lecce,Sampdoria,A,a89b8409c1616393
+2011-04-10,clubs,italy,Genoa,Juventus FC,A,71bb1761b09d38c9
+2011-04-10,clubs,italy,Brescia Calcio,Cagliari,A,98b8dd97b3243184
+2011-04-10,clubs,italy,Bologna,Napoli,H,6f8799f9a814f326
+2011-04-10,clubs,italy,As Bari,Calcio Catania,H,f13d9b6fa3b70646
+2011-04-10,clubs,italy,Ac Cesena,US Palermo,A,b3226beb90ae2c02
+2011-04-10,clubs,germany,Borussia M'gladbach,1 FC Koeln,H,ece04803587fb1db
+2011-04-10,clubs,france,Toulouse,Olympique Marseille,A,b65339060b103baf
+2011-04-10,clubs,france,Nice,Montpellier,A,37fff448d1b95903
+2011-04-10,clubs,england,Blackpool FC,Arsenal FC,H,a2a5062c84358346
+2011-04-09,clubs,turkey,Manisaspor,Konyaspor,A,b4f9f0e50fe7de98
+2011-04-09,clubs,turkey,Konyaspor,Manisaspor,H,60810f5b599aa592
+2011-04-09,clubs,turkey,Karabuekspor,Bucaspor,A,e8b3c5f69b44df9b
+2011-04-09,clubs,turkey,Eskisehirspor,Fenerbahçe,H,5be531bc6f520119
+2011-04-09,clubs,turkey,Bucaspor,Karabuekspor,H,5e2bb8e04fbbd2ec
+2011-04-09,clubs,spain,Ud Almeria,FC Barcelona,A,296e2c94712aa312
+2011-04-09,clubs,spain,Sevilla,Mallorca,A,ef97e4a2ea8c284e
+2011-04-09,clubs,spain,Real Madrid,Athletic Club,A,e131552fc65bd85a
+2011-04-09,clubs,spain,Mallorca,Sevilla,H,8c73dae68966f7e1
+2011-04-09,clubs,spain,FC Barcelona,Ud Almeria,H,cda1ea80c0f786c0
+2011-04-09,clubs,spain,Athletic Club,Real Madrid,H,3bb43948b1939e13
+2011-04-09,clubs,italy,Udinese,Roma,H,4e278bbd0184dafa
+2011-04-09,clubs,italy,Roma,Udinese,A,edc01a8c54fac3a1
+2011-04-09,clubs,germany,Hoffenheim,Freiburg,A,7a63717c3b0b5cb2
+2011-04-09,clubs,germany,Hannover 96,Mainz 05,H,a36582b1f6b9e3fd
+2011-04-09,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+2011-04-09,clubs,germany,Borussia Dortmund,Hamburger SV,A,d5da04739b66c434
+2011-04-09,clubs,germany,1 FC Kaiserslautern,Stuttgart,A,72eeed5d54256544
+2011-04-09,clubs,france,Valenciennes FC,As Nancy,H,0a7b1c31db8ffe0d
+2011-04-09,clubs,france,SM Caen,PSG,H,e3ba7ed771d170c5
+2011-04-09,clubs,france,Monaco,Lille,H,24bcdf7b1e67a5a9
+2011-04-09,clubs,france,Girondins Bordeaux,Ac Arles Avignon,H,a890d5fcea13fd8f
+2011-04-09,clubs,france,FC Sochaux,FC Lorient,A,96a24f08840ded0b
+2011-04-09,clubs,france,FC Lorient,FC Sochaux,H,66e77091ce76b967
+2011-04-09,clubs,france,Brest,Rennes,H,637a68f0a5a87285
+2011-04-09,clubs,france,Auxerre,Saint-Étienne,H,d7af7b19f7f8def1
+2011-04-09,clubs,france,Ac Arles Avignon,Girondins Bordeaux,A,51e3313b725a384f
+2011-04-09,clubs,england,Wigan Athletic,Chelsea,A,4c5ed5bc7a063eb1
+2011-04-09,clubs,england,West Ham United,Bolton Wanderers,A,c77255001a044529
+2011-04-09,clubs,england,Bolton Wanderers,West Ham United,H,cb1c90722e604be3
+2011-04-09,clubs,england,Blackburn Rovers,Birmingham City,H,177b934add30b0cc
+2011-04-09,clubs,england,Birmingham City,Blackburn Rovers,A,8844a67a774f7f08
+2011-04-07,clubs,UEFA EL,Villarreal,FC Twente,H,8aa52fc18a48caea
+2011-04-07,clubs,UEFA EL,Sporting Braga,Dynamo Kyiv,A,22f7a813ad20fc8a
+2011-04-07,clubs,UEFA EL,Spartak Moskva,Porto,A,302b836939dee09c
+2011-04-04,clubs,spain,Ud Almeria,Athletic Club,H,296e2c94712aa312
+2011-04-04,clubs,spain,Athletic Club,Ud Almeria,A,3bb43948b1939e13
+2011-04-03,clubs,turkey,İstanbul Başakşehir,Bucaspor,H,6012a058899eac80
+2011-04-03,clubs,turkey,Manisaspor,Genclerbirligi,H,b4f9f0e50fe7de98
+2011-04-03,clubs,turkey,Kasımpaşa,Kayserispor,A,5e6fbfcf926baabb
+2011-04-03,clubs,turkey,Genclerbirligi,Manisaspor,A,015743e659748b35
+2011-04-03,clubs,turkey,Bucaspor,İstanbul Başakşehir,A,5e2bb8e04fbbd2ec
+2011-04-03,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+2011-04-03,clubs,spain,Racing Santander,Espanyol,A,9f3dd6df9820a704
+2011-04-03,clubs,spain,Osasuna,Atlético Madrid,H,d510ea77dea6daf2
+2011-04-03,clubs,spain,Mallorca,Deportivo La Coruna,A,8c73dae68966f7e1
+2011-04-03,clubs,spain,Malaga CF,Levante Ud,A,910a80f25c09dd58
+2011-04-03,clubs,spain,Levante Ud,Malaga CF,H,3e9acec3e96c5fc5
+2011-04-03,clubs,spain,Hercules CF,Real Sociedad,A,e0a9b7cf30cddd3e
+2011-04-03,clubs,spain,Deportivo La Coruna,Mallorca,H,998b67da988e154f
+2011-04-03,clubs,italy,Udinese,Lecce,A,4e278bbd0184dafa
+2011-04-03,clubs,italy,US Palermo,Calcio Catania,A,5cb8cfe5b39d2262
+2011-04-03,clubs,italy,Sampdoria,Chievo Verona,A,ec3f12672909af1d
+2011-04-03,clubs,italy,Roma,Juventus FC,H,edc01a8c54fac3a1
+2011-04-03,clubs,italy,Parma,As Bari,H,2b8e14b5da096260
+2011-04-03,clubs,italy,Lecce,Udinese,H,a89b8409c1616393
+2011-04-03,clubs,italy,Genoa,Cagliari,H,71bb1761b09d38c9
+2011-04-03,clubs,italy,As Bari,Parma,A,f13d9b6fa3b70646
+2011-04-03,clubs,italy,Ac Cesena,Acf Fiorentina,H,b3226beb90ae2c02
+2011-04-03,clubs,france,Valenciennes FC,Saint-Étienne,A,0a7b1c31db8ffe0d
+2011-04-03,clubs,france,Nice,Olympique Lyon,H,37fff448d1b95903
+2011-04-03,clubs,england,Blackpool FC,Fulham,A,a2a5062c84358346
+2011-04-02,clubs,turkey,Mke Ankaraguecue,Eskisehirspor,H,507b1759dca82a20
+2011-04-02,clubs,turkey,Konyaspor,Trabzonspor,A,60810f5b599aa592
+2011-04-02,clubs,turkey,Karabuekspor,Gaziantepspor,H,e8b3c5f69b44df9b
+2011-04-02,clubs,turkey,Gaziantepspor,Karabuekspor,A,8c2efdad726cc7f7
+2011-04-02,clubs,turkey,Eskisehirspor,Mke Ankaraguecue,A,5be531bc6f520119
+2011-04-02,clubs,turkey,Beşiktaş,Sivasspor,A,300d2235840cd74a
+2011-04-02,clubs,spain,Villarreal,FC Barcelona,H,8aa52fc18a48caea
+2011-04-02,clubs,spain,Sporting Gijon,Real Madrid,A,23692ccd7bf0969e
+2011-04-02,clubs,spain,Real Madrid,Sporting Gijon,H,e131552fc65bd85a
+2011-04-02,clubs,spain,FC Barcelona,Villarreal,A,cda1ea80c0f786c0
+2011-04-02,clubs,italy,Brescia Calcio,Bologna,H,98b8dd97b3243184
+2011-04-02,clubs,italy,Bologna,Brescia Calcio,A,6f8799f9a814f326
+2011-04-02,clubs,germany,Hoffenheim,Hamburger SV,H,7a63717c3b0b5cb2
+2011-04-02,clubs,germany,Hannover 96,Borussia Dortmund,A,a36582b1f6b9e3fd
+2011-04-02,clubs,germany,Hamburger SV,Hoffenheim,A,0dad850772c36082
+2011-04-02,clubs,germany,Borussia M'gladbach,Bayern München,A,ece04803587fb1db
+2011-04-02,clubs,germany,Borussia Dortmund,Hannover 96,H,d5da04739b66c434
+2011-04-02,clubs,germany,1 FC Kaiserslautern,Bayer Leverkusen,H,72eeed5d54256544
+2011-04-02,clubs,france,Toulouse,Montpellier,H,b65339060b103baf
+2011-04-02,clubs,france,SM Caen,Lille,A,e3ba7ed771d170c5
+2011-04-02,clubs,france,Monaco,Ac Arles Avignon,A,24bcdf7b1e67a5a9
+2011-04-02,clubs,france,Girondins Bordeaux,As Nancy,A,a890d5fcea13fd8f
+2011-04-02,clubs,france,FC Sochaux,Brest,H,96a24f08840ded0b
+2011-04-02,clubs,france,FC Lorient,PSG,A,66e77091ce76b967
+2011-04-02,clubs,france,Brest,FC Sochaux,A,637a68f0a5a87285
+2011-04-02,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+2011-04-02,clubs,france,Ac Arles Avignon,Monaco,H,51e3313b725a384f
+2011-04-02,clubs,england,Wigan Athletic,Tottenham Hotspur,H,4c5ed5bc7a063eb1
+2011-04-02,clubs,england,West Ham United,Manchester United,H,c77255001a044529
+2011-04-02,clubs,england,Bolton Wanderers,Birmingham City,A,cb1c90722e604be3
+2011-04-02,clubs,england,Blackburn Rovers,Arsenal FC,A,177b934add30b0cc
+2011-04-02,clubs,england,Birmingham City,Bolton Wanderers,H,8844a67a774f7f08
+2011-03-21,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+2011-03-20,clubs,turkey,Karabuekspor,Eskisehirspor,A,e8b3c5f69b44df9b
+2011-03-20,clubs,turkey,Genclerbirligi,Trabzonspor,H,015743e659748b35
+2011-03-20,clubs,turkey,Eskisehirspor,Karabuekspor,H,5be531bc6f520119
+2011-03-20,clubs,turkey,Bucaspor,Sivasspor,H,5e2bb8e04fbbd2ec
+2011-03-20,clubs,spain,Villarreal,Athletic Club,A,8aa52fc18a48caea
+2011-03-20,clubs,spain,Ud Almeria,Sporting Gijon,A,296e2c94712aa312
+2011-03-20,clubs,spain,Sporting Gijon,Ud Almeria,H,23692ccd7bf0969e
+2011-03-20,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+2011-03-20,clubs,spain,Racing Santander,Real Sociedad,H,9f3dd6df9820a704
+2011-03-20,clubs,spain,Osasuna,Hercules CF,A,d510ea77dea6daf2
+2011-03-20,clubs,spain,Malaga CF,Espanyol,H,910a80f25c09dd58
+2011-03-20,clubs,spain,Levante Ud,Deportivo La Coruna,A,3e9acec3e96c5fc5
+2011-03-20,clubs,spain,Hercules CF,Osasuna,H,e0a9b7cf30cddd3e
+2011-03-20,clubs,spain,Deportivo La Coruna,Levante Ud,H,998b67da988e154f
+2011-03-20,clubs,spain,Athletic Club,Villarreal,H,3bb43948b1939e13
+2011-03-20,clubs,italy,Udinese,Calcio Catania,H,4e278bbd0184dafa
+2011-03-20,clubs,italy,Sampdoria,Parma,H,ec3f12672909af1d
+2011-03-20,clubs,italy,Roma,Acf Fiorentina,A,edc01a8c54fac3a1
+2011-03-20,clubs,italy,Parma,Sampdoria,A,2b8e14b5da096260
+2011-03-20,clubs,italy,Lecce,Inter,A,a89b8409c1616393
+2011-03-20,clubs,italy,Genoa,Bologna,A,71bb1761b09d38c9
+2011-03-20,clubs,italy,Brescia Calcio,Juventus FC,A,98b8dd97b3243184
+2011-03-20,clubs,italy,Bologna,Genoa,H,6f8799f9a814f326
+2011-03-20,clubs,italy,As Bari,Chievo Verona,H,f13d9b6fa3b70646
+2011-03-20,clubs,france,SM Caen,Ac Arles Avignon,H,e3ba7ed771d170c5
+2011-03-20,clubs,france,Monaco,As Nancy,H,24bcdf7b1e67a5a9
+2011-03-20,clubs,france,Ac Arles Avignon,SM Caen,A,51e3313b725a384f
+2011-03-19,clubs,turkey,İstanbul Başakşehir,Gaziantepspor,A,6012a058899eac80
+2011-03-19,clubs,turkey,Manisaspor,Kasımpaşa,A,b4f9f0e50fe7de98
+2011-03-19,clubs,turkey,Konyaspor,Antalyaspor,H,60810f5b599aa592
+2011-03-19,clubs,turkey,Kasımpaşa,Manisaspor,H,5e6fbfcf926baabb
+2011-03-19,clubs,turkey,Gaziantepspor,İstanbul Başakşehir,H,8c2efdad726cc7f7
+2011-03-19,clubs,turkey,Beşiktaş,Kayserispor,H,300d2235840cd74a
+2011-03-19,clubs,spain,Real Madrid,Atlético Madrid,A,e131552fc65bd85a
+2011-03-19,clubs,spain,Mallorca,Real Zaragoza,H,8c73dae68966f7e1
+2011-03-19,clubs,spain,FC Barcelona,Getafe,H,cda1ea80c0f786c0
+2011-03-19,clubs,italy,US Palermo,Milan,H,5cb8cfe5b39d2262
+2011-03-19,clubs,italy,Ac Cesena,Lazio,A,b3226beb90ae2c02
+2011-03-19,clubs,germany,Hoffenheim,Hannover 96,A,7a63717c3b0b5cb2
+2011-03-19,clubs,germany,Hannover 96,Hoffenheim,H,a36582b1f6b9e3fd
+2011-03-19,clubs,germany,Hamburger SV,1 FC Koeln,H,0dad850772c36082
+2011-03-19,clubs,germany,Borussia Dortmund,Mainz 05,H,d5da04739b66c434
+2011-03-19,clubs,france,Valenciennes FC,Girondins Bordeaux,H,0a7b1c31db8ffe0d
+2011-03-19,clubs,france,Toulouse,Nice,H,b65339060b103baf
+2011-03-19,clubs,france,Nice,Toulouse,A,37fff448d1b95903
+2011-03-19,clubs,france,Girondins Bordeaux,Valenciennes FC,A,a890d5fcea13fd8f
+2011-03-19,clubs,france,FC Sochaux,Auxerre,A,96a24f08840ded0b
+2011-03-19,clubs,france,FC Lorient,Saint-Étienne,H,66e77091ce76b967
+2011-03-19,clubs,france,Brest,Lille,H,637a68f0a5a87285
+2011-03-19,clubs,france,Auxerre,FC Sochaux,H,d7af7b19f7f8def1
+2011-03-19,clubs,england,Wigan Athletic,Birmingham City,H,4c5ed5bc7a063eb1
+2011-03-19,clubs,england,West Ham United,Tottenham Hotspur,A,c77255001a044529
+2011-03-19,clubs,england,Bolton Wanderers,Manchester United,A,cb1c90722e604be3
+2011-03-19,clubs,england,Blackpool FC,Blackburn Rovers,A,a2a5062c84358346
+2011-03-19,clubs,england,Blackburn Rovers,Blackpool FC,H,177b934add30b0cc
+2011-03-19,clubs,england,Birmingham City,Wigan Athletic,A,8844a67a774f7f08
+2011-03-18,clubs,turkey,Galatasaray,Fenerbahçe,H,989431a324ff69a4
+2011-03-18,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,H,ece04803587fb1db
+2011-03-18,clubs,germany,1 FC Kaiserslautern,Borussia M'gladbach,A,72eeed5d54256544
+2011-03-17,clubs,UEFA EL,Villarreal,Bayer Leverkusen,H,8aa52fc18a48caea
+2011-03-17,clubs,UEFA EL,Sporting Braga,Liverpool,A,22f7a813ad20fc8a
+2011-03-17,clubs,UEFA EL,Spartak Moskva,Ajax,H,302b836939dee09c
+2011-03-17,clubs,UEFA EL,Rangers,PSV,H,33cfe3facc380ec0
+2011-03-14,clubs,spain,Athletic Club,Getafe,A,3bb43948b1939e13
+2011-03-13,clubs,turkey,Mke Ankaraguecue,Galatasaray,H,507b1759dca82a20
+2011-03-13,clubs,turkey,Konyaspor,Fenerbahçe,A,60810f5b599aa592
+2011-03-13,clubs,turkey,Genclerbirligi,Antalyaspor,A,015743e659748b35
+2011-03-13,clubs,turkey,Gaziantepspor,Bucaspor,A,8c2efdad726cc7f7
+2011-03-13,clubs,turkey,Bucaspor,Gaziantepspor,H,5e2bb8e04fbbd2ec
+2011-03-13,clubs,spain,Villarreal,Sporting Gijon,H,8aa52fc18a48caea
+2011-03-13,clubs,spain,Sporting Gijon,Villarreal,A,23692ccd7bf0969e
+2011-03-13,clubs,spain,Sevilla,FC Barcelona,H,ef97e4a2ea8c284e
+2011-03-13,clubs,spain,Racing Santander,Osasuna,A,9f3dd6df9820a704
+2011-03-13,clubs,spain,Osasuna,Racing Santander,H,d510ea77dea6daf2
+2011-03-13,clubs,spain,Mallorca,Levante Ud,A,8c73dae68966f7e1
+2011-03-13,clubs,spain,Malaga CF,Real Sociedad,A,910a80f25c09dd58
+2011-03-13,clubs,spain,Levante Ud,Mallorca,H,3e9acec3e96c5fc5
+2011-03-13,clubs,spain,FC Barcelona,Sevilla,A,cda1ea80c0f786c0
+2011-03-13,clubs,spain,Deportivo La Coruna,Espanyol,A,998b67da988e154f
+2011-03-13,clubs,italy,Udinese,Cagliari,A,4e278bbd0184dafa
+2011-03-13,clubs,italy,US Palermo,Genoa,A,5cb8cfe5b39d2262
+2011-03-13,clubs,italy,Sampdoria,Calcio Catania,A,ec3f12672909af1d
+2011-03-13,clubs,italy,Roma,Lazio,H,edc01a8c54fac3a1
+2011-03-13,clubs,italy,Parma,Napoli,H,2b8e14b5da096260
+2011-03-13,clubs,italy,Lecce,Bologna,H,a89b8409c1616393
+2011-03-13,clubs,italy,Genoa,US Palermo,H,71bb1761b09d38c9
+2011-03-13,clubs,italy,Bologna,Lecce,A,6f8799f9a814f326
+2011-03-13,clubs,italy,As Bari,Milan,A,f13d9b6fa3b70646
+2011-03-13,clubs,france,Valenciennes FC,Lille,A,0a7b1c31db8ffe0d
+2011-03-13,clubs,france,Monaco,Girondins Bordeaux,A,24bcdf7b1e67a5a9
+2011-03-13,clubs,france,Girondins Bordeaux,Monaco,H,a890d5fcea13fd8f
+2011-03-12,clubs,turkey,İstanbul Başakşehir,Eskisehirspor,H,6012a058899eac80
+2011-03-12,clubs,turkey,Kasımpaşa,Trabzonspor,A,5e6fbfcf926baabb
+2011-03-12,clubs,turkey,Karabuekspor,Bursaspor,H,e8b3c5f69b44df9b
+2011-03-12,clubs,turkey,Eskisehirspor,İstanbul Başakşehir,A,5be531bc6f520119
+2011-03-12,clubs,spain,Ud Almeria,Atlético Madrid,H,296e2c94712aa312
+2011-03-12,clubs,spain,Real Madrid,Hercules CF,H,e131552fc65bd85a
+2011-03-12,clubs,spain,Hercules CF,Real Madrid,A,e0a9b7cf30cddd3e
+2011-03-12,clubs,italy,Ac Cesena,Juventus FC,H,b3226beb90ae2c02
+2011-03-12,clubs,germany,Wolfsburg,1 FC Nuernberg,H,193e6f3a65c9e26d
+2011-03-12,clubs,germany,Hoffenheim,Borussia Dortmund,H,7a63717c3b0b5cb2
+2011-03-12,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+2011-03-12,clubs,germany,Borussia M'gladbach,Werder Bremen,A,ece04803587fb1db
+2011-03-12,clubs,germany,Borussia Dortmund,Hoffenheim,A,d5da04739b66c434
+2011-03-12,clubs,germany,1 FC Kaiserslautern,Freiburg,H,72eeed5d54256544
+2011-03-12,clubs,france,Toulouse,Lens,A,b65339060b103baf
+2011-03-12,clubs,france,SM Caen,As Nancy,A,e3ba7ed771d170c5
+2011-03-12,clubs,france,Nice,Auxerre,H,37fff448d1b95903
+2011-03-12,clubs,france,FC Sochaux,Olympique Lyon,H,96a24f08840ded0b
+2011-03-12,clubs,france,FC Lorient,Ac Arles Avignon,A,66e77091ce76b967
+2011-03-12,clubs,france,Brest,Saint-Étienne,A,637a68f0a5a87285
+2011-03-12,clubs,france,Auxerre,Nice,A,d7af7b19f7f8def1
+2011-03-12,clubs,france,Ac Arles Avignon,FC Lorient,H,51e3313b725a384f
+2011-03-11,clubs,turkey,Manisaspor,Beşiktaş,H,b4f9f0e50fe7de98
+2011-03-11,clubs,turkey,Beşiktaş,Manisaspor,A,300d2235840cd74a
+2011-03-11,clubs,italy,Brescia Calcio,Inter,H,98b8dd97b3243184
+2011-03-11,clubs,germany,Hannover 96,1 FC Koeln,A,a36582b1f6b9e3fd
+2011-03-10,clubs,UEFA EL,Villarreal,Bayer Leverkusen,A,8aa52fc18a48caea
+2011-03-10,clubs,UEFA EL,Sporting Braga,Liverpool,H,22f7a813ad20fc8a
+2011-03-10,clubs,UEFA EL,Spartak Moskva,Ajax,A,302b836939dee09c
+2011-03-10,clubs,UEFA EL,Rangers,PSV,A,33cfe3facc380ec0
+2011-03-09,clubs,england,Birmingham City,Everton,A,8844a67a774f7f08
+2011-03-07,clubs,turkey,Genclerbirligi,Fenerbahçe,H,015743e659748b35
+2011-03-07,clubs,spain,Deportivo La Coruna,Real Sociedad,H,998b67da988e154f
+2011-03-07,clubs,england,Blackpool FC,Chelsea,H,a2a5062c84358346
+2011-03-06,clubs,turkey,İstanbul Başakşehir,Bursaspor,A,6012a058899eac80
+2011-03-06,clubs,turkey,Kasımpaşa,Antalyaspor,H,5e6fbfcf926baabb
+2011-03-06,clubs,turkey,Eskisehirspor,Bucaspor,H,5be531bc6f520119
+2011-03-06,clubs,turkey,Bucaspor,Eskisehirspor,A,5e2bb8e04fbbd2ec
+2011-03-06,clubs,turkey,Beşiktaş,Trabzonspor,H,300d2235840cd74a
+2011-03-06,clubs,spain,Ud Almeria,Hercules CF,A,296e2c94712aa312
+2011-03-06,clubs,spain,Sporting Gijon,Getafe,H,23692ccd7bf0969e
+2011-03-06,clubs,spain,Sevilla,Athletic Club,A,ef97e4a2ea8c284e
+2011-03-06,clubs,spain,Real Madrid,Racing Santander,A,e131552fc65bd85a
+2011-03-06,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+2011-03-06,clubs,spain,Osasuna,Malaga CF,A,d510ea77dea6daf2
+2011-03-06,clubs,spain,Malaga CF,Osasuna,H,910a80f25c09dd58
+2011-03-06,clubs,spain,Levante Ud,Espanyol,H,3e9acec3e96c5fc5
+2011-03-06,clubs,spain,Hercules CF,Ud Almeria,H,e0a9b7cf30cddd3e
+2011-03-06,clubs,spain,Athletic Club,Sevilla,H,3bb43948b1939e13
+2011-03-06,clubs,italy,Udinese,As Bari,H,4e278bbd0184dafa
+2011-03-06,clubs,italy,US Palermo,Lazio,A,5cb8cfe5b39d2262
+2011-03-06,clubs,italy,Sampdoria,Ac Cesena,H,ec3f12672909af1d
+2011-03-06,clubs,italy,Parma,Chievo Verona,A,2b8e14b5da096260
+2011-03-06,clubs,italy,Genoa,Inter,A,71bb1761b09d38c9
+2011-03-06,clubs,italy,Brescia Calcio,Napoli,A,98b8dd97b3243184
+2011-03-06,clubs,italy,Bologna,Cagliari,H,6f8799f9a814f326
+2011-03-06,clubs,italy,As Bari,Udinese,A,f13d9b6fa3b70646
+2011-03-06,clubs,italy,Ac Cesena,Sampdoria,A,b3226beb90ae2c02
+2011-03-06,clubs,germany,Hamburger SV,Mainz 05,H,0dad850772c36082
+2011-03-06,clubs,france,Girondins Bordeaux,Brest,A,a890d5fcea13fd8f
+2011-03-06,clubs,france,Brest,Girondins Bordeaux,H,637a68f0a5a87285
+2011-03-06,clubs,france,Ac Arles Avignon,Olympique Lyon,A,51e3313b725a384f
+2011-03-05,clubs,turkey,Mke Ankaraguecue,Konyaspor,A,507b1759dca82a20
+2011-03-05,clubs,turkey,Konyaspor,Mke Ankaraguecue,H,60810f5b599aa592
+2011-03-05,clubs,turkey,Karabuekspor,Galatasaray,A,e8b3c5f69b44df9b
+2011-03-05,clubs,turkey,Gaziantepspor,Sivasspor,H,8c2efdad726cc7f7
+2011-03-05,clubs,spain,Villarreal,Atlético Madrid,A,8aa52fc18a48caea
+2011-03-05,clubs,spain,Mallorca,Valencia,H,8c73dae68966f7e1
+2011-03-05,clubs,spain,FC Barcelona,Real Zaragoza,H,cda1ea80c0f786c0
+2011-03-05,clubs,germany,Wolfsburg,Bayer Leverkusen,A,193e6f3a65c9e26d
+2011-03-05,clubs,germany,Hoffenheim,Borussia M'gladbach,A,7a63717c3b0b5cb2
+2011-03-05,clubs,germany,Hannover 96,Bayern München,H,a36582b1f6b9e3fd
+2011-03-05,clubs,germany,Borussia M'gladbach,Hoffenheim,H,ece04803587fb1db
+2011-03-05,clubs,germany,1 FC Kaiserslautern,Eintracht Frankfurt,A,72eeed5d54256544
+2011-03-05,clubs,france,Valenciennes FC,Monaco,H,0a7b1c31db8ffe0d
+2011-03-05,clubs,france,Toulouse,FC Sochaux,H,b65339060b103baf
+2011-03-05,clubs,france,SM Caen,Saint-Étienne,H,e3ba7ed771d170c5
+2011-03-05,clubs,france,Nice,Lens,H,37fff448d1b95903
+2011-03-05,clubs,france,Monaco,Valenciennes FC,A,24bcdf7b1e67a5a9
+2011-03-05,clubs,france,FC Sochaux,Toulouse,A,96a24f08840ded0b
+2011-03-05,clubs,france,FC Lorient,As Nancy,H,66e77091ce76b967
+2011-03-05,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+2011-03-05,clubs,england,Wigan Athletic,Manchester City,A,4c5ed5bc7a063eb1
+2011-03-05,clubs,england,West Ham United,Stoke City,H,c77255001a044529
+2011-03-05,clubs,england,Bolton Wanderers,Aston Villa,H,cb1c90722e604be3
+2011-03-05,clubs,england,Blackburn Rovers,Fulham,A,177b934add30b0cc
+2011-03-05,clubs,england,Birmingham City,West Bromwich Albion,H,8844a67a774f7f08
+2011-03-04,clubs,turkey,Manisaspor,Kayserispor,A,b4f9f0e50fe7de98
+2011-03-04,clubs,italy,Roma,Lecce,A,edc01a8c54fac3a1
+2011-03-04,clubs,italy,Lecce,Roma,H,a89b8409c1616393
+2011-03-04,clubs,germany,Borussia Dortmund,1 FC Koeln,H,d5da04739b66c434
+2011-03-03,clubs,spain,Ud Almeria,Racing Santander,H,296e2c94712aa312
+2011-03-03,clubs,spain,Real Madrid,Malaga CF,H,e131552fc65bd85a
+2011-03-03,clubs,spain,Racing Santander,Ud Almeria,A,9f3dd6df9820a704
+2011-03-03,clubs,spain,Malaga CF,Real Madrid,A,910a80f25c09dd58
+2011-03-02,clubs,spain,Villarreal,Hercules CF,H,8aa52fc18a48caea
+2011-03-02,clubs,spain,Osasuna,Deportivo La Coruna,H,d510ea77dea6daf2
+2011-03-02,clubs,spain,Levante Ud,Real Sociedad,A,3e9acec3e96c5fc5
+2011-03-02,clubs,spain,Hercules CF,Villarreal,A,e0a9b7cf30cddd3e
+2011-03-02,clubs,spain,FC Barcelona,Valencia,A,cda1ea80c0f786c0
+2011-03-02,clubs,spain,Deportivo La Coruna,Osasuna,A,998b67da988e154f
+2011-03-02,clubs,spain,Athletic Club,Real Zaragoza,A,3bb43948b1939e13
+2011-03-01,clubs,spain,Sporting Gijon,Sevilla,A,23692ccd7bf0969e
+2011-03-01,clubs,spain,Sevilla,Sporting Gijon,H,ef97e4a2ea8c284e
+2011-03-01,clubs,spain,Mallorca,Espanyol,A,8c73dae68966f7e1
+2011-02-28,clubs,turkey,Beşiktaş,Antalyaspor,A,300d2235840cd74a
+2011-02-28,clubs,spain,Ud Almeria,Malaga CF,A,296e2c94712aa312
+2011-02-28,clubs,spain,Malaga CF,Ud Almeria,H,910a80f25c09dd58
+2011-02-27,clubs,turkey,Manisaspor,Sivasspor,A,b4f9f0e50fe7de98
+2011-02-27,clubs,turkey,Konyaspor,Karabuekspor,A,60810f5b599aa592
+2011-02-27,clubs,turkey,Karabuekspor,Konyaspor,H,e8b3c5f69b44df9b
+2011-02-27,clubs,spain,Villarreal,Racing Santander,A,8aa52fc18a48caea
+2011-02-27,clubs,spain,Racing Santander,Villarreal,H,9f3dd6df9820a704
+2011-02-27,clubs,spain,Osasuna,Levante Ud,A,d510ea77dea6daf2
+2011-02-27,clubs,spain,Levante Ud,Osasuna,H,3e9acec3e96c5fc5
+2011-02-27,clubs,spain,Hercules CF,Getafe,H,e0a9b7cf30cddd3e
+2011-02-27,clubs,spain,Athletic Club,Valencia,H,3bb43948b1939e13
+2011-02-27,clubs,italy,Udinese,US Palermo,A,4e278bbd0184dafa
+2011-02-27,clubs,italy,US Palermo,Udinese,H,5cb8cfe5b39d2262
+2011-02-27,clubs,italy,Sampdoria,Inter,H,ec3f12672909af1d
+2011-02-27,clubs,italy,Roma,Parma,H,edc01a8c54fac3a1
+2011-02-27,clubs,italy,Parma,Roma,A,2b8e14b5da096260
+2011-02-27,clubs,italy,Lecce,Brescia Calcio,A,a89b8409c1616393
+2011-02-27,clubs,italy,Genoa,Calcio Catania,A,71bb1761b09d38c9
+2011-02-27,clubs,italy,Brescia Calcio,Lecce,H,98b8dd97b3243184
+2011-02-27,clubs,italy,As Bari,Acf Fiorentina,H,f13d9b6fa3b70646
+2011-02-27,clubs,italy,Ac Cesena,Chievo Verona,H,b3226beb90ae2c02
+2011-02-27,clubs,france,Toulouse,PSG,A,b65339060b103baf
+2011-02-27,clubs,england,West Ham United,Liverpool,H,c77255001a044529
+2011-02-26,clubs,turkey,İstanbul Başakşehir,Galatasaray,H,6012a058899eac80
+2011-02-26,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,H,507b1759dca82a20
+2011-02-26,clubs,turkey,Kasımpaşa,Fenerbahçe,A,5e6fbfcf926baabb
+2011-02-26,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,A,015743e659748b35
+2011-02-26,clubs,turkey,Gaziantepspor,Eskisehirspor,H,8c2efdad726cc7f7
+2011-02-26,clubs,turkey,Eskisehirspor,Gaziantepspor,A,5be531bc6f520119
+2011-02-26,clubs,spain,Sporting Gijon,Real Zaragoza,H,23692ccd7bf0969e
+2011-02-26,clubs,spain,Sevilla,Atlético Madrid,A,ef97e4a2ea8c284e
+2011-02-26,clubs,spain,Real Madrid,Deportivo La Coruna,A,e131552fc65bd85a
+2011-02-26,clubs,spain,Mallorca,FC Barcelona,H,8c73dae68966f7e1
+2011-02-26,clubs,spain,FC Barcelona,Mallorca,A,cda1ea80c0f786c0
+2011-02-26,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+2011-02-26,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+2011-02-26,clubs,germany,Hoffenheim,Mainz 05,H,7a63717c3b0b5cb2
+2011-02-26,clubs,germany,Hannover 96,St. Pauli,A,a36582b1f6b9e3fd
+2011-02-26,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+2011-02-26,clubs,germany,Borussia Dortmund,Bayern München,A,d5da04739b66c434
+2011-02-26,clubs,germany,1 FC Kaiserslautern,Hamburger SV,H,72eeed5d54256544
+2011-02-26,clubs,france,Valenciennes FC,FC Lorient,H,0a7b1c31db8ffe0d
+2011-02-26,clubs,france,SM Caen,Monaco,A,e3ba7ed771d170c5
+2011-02-26,clubs,france,Nice,Saint-Étienne,A,37fff448d1b95903
+2011-02-26,clubs,france,Monaco,SM Caen,H,24bcdf7b1e67a5a9
+2011-02-26,clubs,france,Girondins Bordeaux,Auxerre,H,a890d5fcea13fd8f
+2011-02-26,clubs,france,FC Sochaux,Montpellier,H,96a24f08840ded0b
+2011-02-26,clubs,france,FC Lorient,Valenciennes FC,A,66e77091ce76b967
+2011-02-26,clubs,france,Brest,Ac Arles Avignon,A,637a68f0a5a87285
+2011-02-26,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+2011-02-26,clubs,france,Ac Arles Avignon,Brest,H,51e3313b725a384f
+2011-02-26,clubs,england,Wigan Athletic,Manchester United,H,4c5ed5bc7a063eb1
+2011-02-26,clubs,england,Bolton Wanderers,Newcastle United,A,cb1c90722e604be3
+2011-02-26,clubs,england,Blackpool FC,Wolverhampton Wanderers,A,a2a5062c84358346
+2011-02-26,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+2011-02-25,clubs,turkey,Bucaspor,Bursaspor,H,5e2bb8e04fbbd2ec
+2011-02-25,clubs,germany,Wolfsburg,Borussia M'gladbach,H,193e6f3a65c9e26d
+2011-02-25,clubs,germany,Borussia M'gladbach,Wolfsburg,A,ece04803587fb1db
+2011-02-24,clubs,UEFA EL,Young Boys,Zenit,A,f684f8becfff40e1
+2011-02-24,clubs,UEFA EL,Villarreal,Napoli,H,8aa52fc18a48caea
+2011-02-24,clubs,UEFA EL,Sporting Braga,Lech Poznań,H,22f7a813ad20fc8a
+2011-02-24,clubs,UEFA EL,Spartak Moskva,Basel,H,302b836939dee09c
+2011-02-24,clubs,UEFA EL,Rubin Kazan,FC Twente,A,c9279c92a93799b9
+2011-02-24,clubs,UEFA EL,Rangers,Sporting CP,A,33cfe3facc380ec0
+2011-02-24,clubs,UEFA EL,Metalist Kharkov,Bayer Leverkusen,A,eef966d3ce9e3692
+2011-02-24,clubs,UEFA EL,Lech Poznań,Sporting Braga,A,e2e206058c8e7382
+2011-02-24,clubs,UEFA EL,Beşiktaş,Dynamo Kyiv,A,300d2235840cd74a
+2011-02-24,clubs,UEFA EL,Basel,Spartak Moskva,A,714997fe6a44e9ef
+2011-02-24,clubs,UEFA EL,Aris,Manchester City,A,4c6589d723287c72
+2011-02-24,clubs,UEFA EL,Anderlecht,Ajax,A,8e6ad73138ba2487
+2011-02-23,clubs,italy,Roma,Bologna,A,edc01a8c54fac3a1
+2011-02-23,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+2011-02-23,clubs,UEFA EL,Sevilla,Porto,A,ef97e4a2ea8c284e
+2011-02-22,clubs,england,Blackpool FC,Tottenham Hotspur,H,a2a5062c84358346
+2011-02-22,clubs,UEFA EL,PAOK,CSKA Moskva,A,f7b8af3fa00ec36f
+2011-02-21,clubs,turkey,Manisaspor,Trabzonspor,H,b4f9f0e50fe7de98
+2011-02-21,clubs,spain,Mallorca,Real Sociedad,A,8c73dae68966f7e1
+2011-02-20,clubs,turkey,İstanbul Başakşehir,Konyaspor,A,6012a058899eac80
+2011-02-20,clubs,turkey,Konyaspor,İstanbul Başakşehir,H,60810f5b599aa592
+2011-02-20,clubs,turkey,Beşiktaş,Fenerbahçe,H,300d2235840cd74a
+2011-02-20,clubs,spain,Villarreal,Malaga CF,H,8aa52fc18a48caea
+2011-02-20,clubs,spain,Ud Almeria,Deportivo La Coruna,H,296e2c94712aa312
+2011-02-20,clubs,spain,Sevilla,Hercules CF,H,ef97e4a2ea8c284e
+2011-02-20,clubs,spain,Racing Santander,Getafe,A,9f3dd6df9820a704
+2011-02-20,clubs,spain,Osasuna,Espanyol,H,d510ea77dea6daf2
+2011-02-20,clubs,spain,Malaga CF,Villarreal,A,910a80f25c09dd58
+2011-02-20,clubs,spain,Hercules CF,Sevilla,A,e0a9b7cf30cddd3e
+2011-02-20,clubs,spain,FC Barcelona,Athletic Club,H,cda1ea80c0f786c0
+2011-02-20,clubs,spain,Deportivo La Coruna,Ud Almeria,A,998b67da988e154f
+2011-02-20,clubs,spain,Athletic Club,FC Barcelona,A,3bb43948b1939e13
+2011-02-20,clubs,italy,Udinese,Brescia Calcio,H,4e278bbd0184dafa
+2011-02-20,clubs,italy,Sampdoria,Acf Fiorentina,A,ec3f12672909af1d
+2011-02-20,clubs,italy,Parma,Ac Cesena,H,2b8e14b5da096260
+2011-02-20,clubs,italy,Lecce,Juventus FC,H,a89b8409c1616393
+2011-02-20,clubs,italy,Genoa,Roma,H,71bb1761b09d38c9
+2011-02-20,clubs,italy,Brescia Calcio,Udinese,A,98b8dd97b3243184
+2011-02-20,clubs,italy,As Bari,Lazio,A,f13d9b6fa3b70646
+2011-02-20,clubs,italy,Ac Cesena,Parma,A,b3226beb90ae2c02
+2011-02-20,clubs,germany,Borussia M'gladbach,FC Schalke 04,H,ece04803587fb1db
+2011-02-20,clubs,france,Toulouse,Rennes,H,b65339060b103baf
+2011-02-20,clubs,france,Nice,PSG,H,37fff448d1b95903
+2011-02-19,clubs,turkey,Mke Ankaraguecue,Kasımpaşa,A,507b1759dca82a20
+2011-02-19,clubs,turkey,Kasımpaşa,Mke Ankaraguecue,H,5e6fbfcf926baabb
+2011-02-19,clubs,turkey,Karabuekspor,Genclerbirligi,A,e8b3c5f69b44df9b
+2011-02-19,clubs,turkey,Genclerbirligi,Karabuekspor,H,015743e659748b35
+2011-02-19,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+2011-02-19,clubs,turkey,Bucaspor,Galatasaray,A,5e2bb8e04fbbd2ec
+2011-02-19,clubs,spain,Sporting Gijon,Valencia,A,23692ccd7bf0969e
+2011-02-19,clubs,spain,Real Madrid,Levante Ud,H,e131552fc65bd85a
+2011-02-19,clubs,spain,Levante Ud,Real Madrid,A,3e9acec3e96c5fc5
+2011-02-19,clubs,italy,US Palermo,Bologna,A,5cb8cfe5b39d2262
+2011-02-19,clubs,italy,Bologna,US Palermo,H,6f8799f9a814f326
+2011-02-19,clubs,germany,Wolfsburg,Freiburg,A,193e6f3a65c9e26d
+2011-02-19,clubs,germany,Hoffenheim,1 FC Koeln,H,7a63717c3b0b5cb2
+2011-02-19,clubs,germany,Hannover 96,1 FC Kaiserslautern,H,a36582b1f6b9e3fd
+2011-02-19,clubs,germany,Hamburger SV,Werder Bremen,H,0dad850772c36082
+2011-02-19,clubs,germany,Borussia Dortmund,St. Pauli,H,d5da04739b66c434
+2011-02-19,clubs,germany,1 FC Kaiserslautern,Hannover 96,A,72eeed5d54256544
+2011-02-19,clubs,france,Valenciennes FC,SM Caen,A,0a7b1c31db8ffe0d
+2011-02-19,clubs,france,SM Caen,Valenciennes FC,H,e3ba7ed771d170c5
+2011-02-19,clubs,france,Monaco,Brest,A,24bcdf7b1e67a5a9
+2011-02-19,clubs,france,Girondins Bordeaux,FC Lorient,A,a890d5fcea13fd8f
+2011-02-19,clubs,france,FC Sochaux,Lens,A,96a24f08840ded0b
+2011-02-19,clubs,france,FC Lorient,Girondins Bordeaux,H,66e77091ce76b967
+2011-02-19,clubs,france,Brest,Monaco,H,637a68f0a5a87285
+2011-02-19,clubs,france,Auxerre,Ac Arles Avignon,H,d7af7b19f7f8def1
+2011-02-19,clubs,france,Ac Arles Avignon,Auxerre,A,51e3313b725a384f
+2011-02-18,clubs,turkey,Eskisehirspor,Sivasspor,H,5be531bc6f520119
+2011-02-17,clubs,UEFA EL,Young Boys,Zenit,H,f684f8becfff40e1
+2011-02-17,clubs,UEFA EL,Villarreal,Napoli,A,8aa52fc18a48caea
+2011-02-17,clubs,UEFA EL,Sporting Braga,Lech Poznań,A,22f7a813ad20fc8a
+2011-02-17,clubs,UEFA EL,Spartak Moskva,Basel,A,302b836939dee09c
+2011-02-17,clubs,UEFA EL,Sevilla,Porto,H,ef97e4a2ea8c284e
+2011-02-17,clubs,UEFA EL,Rubin Kazan,FC Twente,H,c9279c92a93799b9
+2011-02-17,clubs,UEFA EL,Rangers,Sporting CP,H,33cfe3facc380ec0
+2011-02-17,clubs,UEFA EL,PAOK,CSKA Moskva,H,f7b8af3fa00ec36f
+2011-02-17,clubs,UEFA EL,Metalist Kharkov,Bayer Leverkusen,H,eef966d3ce9e3692
+2011-02-17,clubs,UEFA EL,Lech Poznań,Sporting Braga,H,e2e206058c8e7382
+2011-02-17,clubs,UEFA EL,Beşiktaş,Dynamo Kyiv,H,300d2235840cd74a
+2011-02-17,clubs,UEFA EL,Basel,Spartak Moskva,H,714997fe6a44e9ef
+2011-02-17,clubs,UEFA EL,Anderlecht,Ajax,H,8e6ad73138ba2487
+2011-02-16,clubs,italy,Sampdoria,Genoa,H,ec3f12672909af1d
+2011-02-16,clubs,italy,Genoa,Sampdoria,A,71bb1761b09d38c9
+2011-02-16,clubs,germany,Hamburger SV,St. Pauli,H,0dad850772c36082
+2011-02-15,clubs,england,Birmingham City,Newcastle United,H,8844a67a774f7f08
+2011-02-15,clubs,UEFA EL,Aris,Manchester City,H,4c6589d723287c72
+2011-02-14,clubs,spain,Mallorca,Athletic Club,H,8c73dae68966f7e1
+2011-02-14,clubs,spain,Athletic Club,Mallorca,A,3bb43948b1939e13
+2011-02-13,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+2011-02-13,clubs,turkey,Manisaspor,Antalyaspor,A,b4f9f0e50fe7de98
+2011-02-13,clubs,turkey,Kasımpaşa,Karabuekspor,A,5e6fbfcf926baabb
+2011-02-13,clubs,turkey,Karabuekspor,Kasımpaşa,H,e8b3c5f69b44df9b
+2011-02-13,clubs,turkey,Eskisehirspor,Bursaspor,H,5be531bc6f520119
+2011-02-13,clubs,turkey,Beşiktaş,Mke Ankaraguecue,A,300d2235840cd74a
+2011-02-13,clubs,spain,Villarreal,Deportivo La Coruna,A,8aa52fc18a48caea
+2011-02-13,clubs,spain,Ud Almeria,Levante Ud,A,296e2c94712aa312
+2011-02-13,clubs,spain,Real Madrid,Espanyol,A,e131552fc65bd85a
+2011-02-13,clubs,spain,Osasuna,Real Sociedad,A,d510ea77dea6daf2
+2011-02-13,clubs,spain,Malaga CF,Getafe,H,910a80f25c09dd58
+2011-02-13,clubs,spain,Levante Ud,Ud Almeria,H,3e9acec3e96c5fc5
+2011-02-13,clubs,spain,Hercules CF,Real Zaragoza,H,e0a9b7cf30cddd3e
+2011-02-13,clubs,spain,Deportivo La Coruna,Villarreal,H,998b67da988e154f
+2011-02-13,clubs,italy,Udinese,Ac Cesena,A,4e278bbd0184dafa
+2011-02-13,clubs,italy,US Palermo,Acf Fiorentina,H,5cb8cfe5b39d2262
+2011-02-13,clubs,italy,Sampdoria,Bologna,H,ec3f12672909af1d
+2011-02-13,clubs,italy,Lecce,Calcio Catania,A,a89b8409c1616393
+2011-02-13,clubs,italy,Genoa,As Bari,A,71bb1761b09d38c9
+2011-02-13,clubs,italy,Brescia Calcio,Lazio,H,98b8dd97b3243184
+2011-02-13,clubs,italy,Bologna,Sampdoria,A,6f8799f9a814f326
+2011-02-13,clubs,italy,As Bari,Genoa,H,f13d9b6fa3b70646
+2011-02-13,clubs,italy,Ac Cesena,Udinese,H,b3226beb90ae2c02
+2011-02-13,clubs,germany,Hannover 96,Werder Bremen,A,a36582b1f6b9e3fd
+2011-02-13,clubs,france,Valenciennes FC,Brest,H,0a7b1c31db8ffe0d
+2011-02-13,clubs,france,Toulouse,Lille,A,b65339060b103baf
+2011-02-13,clubs,france,Nice,Rennes,A,37fff448d1b95903
+2011-02-13,clubs,france,Brest,Valenciennes FC,A,637a68f0a5a87285
+2011-02-13,clubs,england,Bolton Wanderers,Everton,H,cb1c90722e604be3
+2011-02-12,clubs,turkey,İstanbul Başakşehir,Genclerbirligi,H,6012a058899eac80
+2011-02-12,clubs,turkey,Konyaspor,Bucaspor,A,60810f5b599aa592
+2011-02-12,clubs,turkey,Genclerbirligi,İstanbul Başakşehir,A,015743e659748b35
+2011-02-12,clubs,turkey,Gaziantepspor,Galatasaray,H,8c2efdad726cc7f7
+2011-02-12,clubs,turkey,Bucaspor,Konyaspor,H,5e2bb8e04fbbd2ec
+2011-02-12,clubs,spain,Sporting Gijon,FC Barcelona,H,23692ccd7bf0969e
+2011-02-12,clubs,spain,Sevilla,Racing Santander,A,ef97e4a2ea8c284e
+2011-02-12,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+2011-02-12,clubs,spain,FC Barcelona,Sporting Gijon,A,cda1ea80c0f786c0
+2011-02-12,clubs,italy,Parma,Milan,A,2b8e14b5da096260
+2011-02-12,clubs,germany,Wolfsburg,Hamburger SV,H,193e6f3a65c9e26d
+2011-02-12,clubs,germany,Hoffenheim,Bayern München,A,7a63717c3b0b5cb2
+2011-02-12,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+2011-02-12,clubs,germany,Borussia M'gladbach,St. Pauli,A,ece04803587fb1db
+2011-02-12,clubs,germany,Borussia Dortmund,1 FC Kaiserslautern,A,d5da04739b66c434
+2011-02-12,clubs,germany,1 FC Kaiserslautern,Borussia Dortmund,H,72eeed5d54256544
+2011-02-12,clubs,france,SM Caen,Girondins Bordeaux,A,e3ba7ed771d170c5
+2011-02-12,clubs,france,Monaco,FC Lorient,H,24bcdf7b1e67a5a9
+2011-02-12,clubs,france,Girondins Bordeaux,SM Caen,H,a890d5fcea13fd8f
+2011-02-12,clubs,france,FC Sochaux,Olympique Marseille,H,96a24f08840ded0b
+2011-02-12,clubs,france,FC Lorient,Monaco,A,66e77091ce76b967
+2011-02-12,clubs,france,Auxerre,As Nancy,A,d7af7b19f7f8def1
+2011-02-12,clubs,france,Ac Arles Avignon,Montpellier,H,51e3313b725a384f
+2011-02-12,clubs,england,Wigan Athletic,Liverpool,A,4c5ed5bc7a063eb1
+2011-02-12,clubs,england,West Ham United,West Bromwich Albion,A,c77255001a044529
+2011-02-12,clubs,england,West Bromwich Albion,West Ham United,H,bb5f2dde4d524fbe
+2011-02-12,clubs,england,Blackpool FC,Aston Villa,H,a2a5062c84358346
+2011-02-12,clubs,england,Blackburn Rovers,Newcastle United,H,177b934add30b0cc
+2011-02-12,clubs,england,Birmingham City,Stoke City,H,8844a67a774f7f08
+2011-02-06,clubs,turkey,Konyaspor,Gaziantepspor,H,60810f5b599aa592
+2011-02-06,clubs,turkey,Genclerbirligi,Bucaspor,H,015743e659748b35
+2011-02-06,clubs,turkey,Gaziantepspor,Konyaspor,A,8c2efdad726cc7f7
+2011-02-06,clubs,turkey,Eskisehirspor,Galatasaray,A,5be531bc6f520119
+2011-02-06,clubs,turkey,Bucaspor,Genclerbirligi,A,5e2bb8e04fbbd2ec
+2011-02-06,clubs,spain,Sevilla,Malaga CF,H,ef97e4a2ea8c284e
+2011-02-06,clubs,spain,Real Madrid,Real Sociedad,H,e131552fc65bd85a
+2011-02-06,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+2011-02-06,clubs,spain,Hercules CF,Valencia,A,e0a9b7cf30cddd3e
+2011-02-06,clubs,italy,US Palermo,Lecce,A,5cb8cfe5b39d2262
+2011-02-06,clubs,italy,Parma,Acf Fiorentina,H,2b8e14b5da096260
+2011-02-06,clubs,italy,Lecce,US Palermo,H,a89b8409c1616393
+2011-02-06,clubs,italy,Genoa,Milan,H,71bb1761b09d38c9
+2011-02-06,clubs,italy,Brescia Calcio,As Bari,H,98b8dd97b3243184
+2011-02-06,clubs,italy,Bologna,Calcio Catania,H,6f8799f9a814f326
+2011-02-06,clubs,italy,Ac Cesena,Napoli,A,b3226beb90ae2c02
+2011-02-06,clubs,france,Toulouse,Monaco,H,b65339060b103baf
+2011-02-06,clubs,france,Monaco,Toulouse,A,24bcdf7b1e67a5a9
+2011-02-06,clubs,france,Girondins Bordeaux,Olympique Lyon,A,a890d5fcea13fd8f
+2011-02-06,clubs,france,Auxerre,Lille,H,d7af7b19f7f8def1
+2011-02-06,clubs,england,West Ham United,Birmingham City,H,c77255001a044529
+2011-02-06,clubs,england,Birmingham City,West Ham United,A,8844a67a774f7f08
+2011-02-05,clubs,turkey,İstanbul Başakşehir,Kasımpaşa,A,6012a058899eac80
+2011-02-05,clubs,turkey,Mke Ankaraguecue,Kayserispor,A,507b1759dca82a20
+2011-02-05,clubs,turkey,Manisaspor,Fenerbahçe,H,b4f9f0e50fe7de98
+2011-02-05,clubs,turkey,Kasımpaşa,İstanbul Başakşehir,H,5e6fbfcf926baabb
+2011-02-05,clubs,turkey,Karabuekspor,Beşiktaş,A,e8b3c5f69b44df9b
+2011-02-05,clubs,turkey,Beşiktaş,Karabuekspor,H,300d2235840cd74a
+2011-02-05,clubs,spain,Villarreal,Levante Ud,H,8aa52fc18a48caea
+2011-02-05,clubs,spain,Ud Almeria,Espanyol,H,296e2c94712aa312
+2011-02-05,clubs,spain,Sporting Gijon,Athletic Club,A,23692ccd7bf0969e
+2011-02-05,clubs,spain,Racing Santander,Real Zaragoza,A,9f3dd6df9820a704
+2011-02-05,clubs,spain,Osasuna,Mallorca,H,d510ea77dea6daf2
+2011-02-05,clubs,spain,Mallorca,Osasuna,A,8c73dae68966f7e1
+2011-02-05,clubs,spain,Levante Ud,Villarreal,A,3e9acec3e96c5fc5
+2011-02-05,clubs,spain,FC Barcelona,Atlético Madrid,H,cda1ea80c0f786c0
+2011-02-05,clubs,spain,Deportivo La Coruna,Getafe,A,998b67da988e154f
+2011-02-05,clubs,spain,Athletic Club,Sporting Gijon,H,3bb43948b1939e13
+2011-02-05,clubs,italy,Udinese,Sampdoria,H,4e278bbd0184dafa
+2011-02-05,clubs,italy,Sampdoria,Udinese,A,ec3f12672909af1d
+2011-02-05,clubs,germany,Hoffenheim,1 FC Kaiserslautern,H,7a63717c3b0b5cb2
+2011-02-05,clubs,germany,Hannover 96,Wolfsburg,H,a36582b1f6b9e3fd
+2011-02-05,clubs,germany,Borussia M'gladbach,Stuttgart,H,ece04803587fb1db
+2011-02-05,clubs,germany,1 FC Kaiserslautern,Hoffenheim,A,72eeed5d54256544
+2011-02-05,clubs,france,Valenciennes FC,Lens,A,0a7b1c31db8ffe0d
+2011-02-05,clubs,france,SM Caen,FC Lorient,H,e3ba7ed771d170c5
+2011-02-05,clubs,france,Nice,FC Sochaux,H,37fff448d1b95903
+2011-02-05,clubs,france,FC Sochaux,Nice,A,96a24f08840ded0b
+2011-02-05,clubs,france,FC Lorient,SM Caen,A,66e77091ce76b967
+2011-02-05,clubs,france,Brest,As Nancy,H,637a68f0a5a87285
+2011-02-05,clubs,france,Ac Arles Avignon,Olympique Marseille,A,51e3313b725a384f
+2011-02-05,clubs,england,Wigan Athletic,Blackburn Rovers,H,4c5ed5bc7a063eb1
+2011-02-05,clubs,england,West Bromwich Albion,Manchester City,A,bb5f2dde4d524fbe
+2011-02-05,clubs,england,Bolton Wanderers,Tottenham Hotspur,A,cb1c90722e604be3
+2011-02-05,clubs,england,Blackpool FC,Everton,A,a2a5062c84358346
+2011-02-05,clubs,england,Blackburn Rovers,Wigan Athletic,A,177b934add30b0cc
+2011-02-04,clubs,germany,Borussia Dortmund,FC Schalke 04,H,d5da04739b66c434
+2011-02-02,clubs,italy,Udinese,Bologna,H,4e278bbd0184dafa
+2011-02-02,clubs,italy,US Palermo,Juventus FC,H,5cb8cfe5b39d2262
+2011-02-02,clubs,italy,Sampdoria,Cagliari,H,ec3f12672909af1d
+2011-02-02,clubs,italy,Parma,Lecce,H,2b8e14b5da096260
+2011-02-02,clubs,italy,Lecce,Parma,A,a89b8409c1616393
+2011-02-02,clubs,italy,Genoa,Acf Fiorentina,A,71bb1761b09d38c9
+2011-02-02,clubs,italy,Brescia Calcio,Roma,A,98b8dd97b3243184
+2011-02-02,clubs,italy,Bologna,Udinese,A,6f8799f9a814f326
+2011-02-02,clubs,italy,Ac Cesena,Calcio Catania,H,b3226beb90ae2c02
+2011-02-02,clubs,england,West Ham United,Blackpool FC,A,c77255001a044529
+2011-02-02,clubs,england,Bolton Wanderers,Wolverhampton Wanderers,H,cb1c90722e604be3
+2011-02-02,clubs,england,Blackpool FC,West Ham United,H,a2a5062c84358346
+2011-02-02,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+2011-02-02,clubs,england,Birmingham City,Manchester City,H,8844a67a774f7f08
+2011-02-01,clubs,england,Wigan Athletic,West Bromwich Albion,A,4c5ed5bc7a063eb1
+2011-02-01,clubs,england,West Bromwich Albion,Wigan Athletic,H,bb5f2dde4d524fbe
+2011-01-31,clubs,turkey,Konyaspor,Eskisehirspor,A,60810f5b599aa592
+2011-01-31,clubs,turkey,Eskisehirspor,Konyaspor,H,5be531bc6f520119
+2011-01-31,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+2011-01-30,clubs,turkey,İstanbul Başakşehir,Beşiktaş,H,6012a058899eac80
+2011-01-30,clubs,turkey,Mke Ankaraguecue,Manisaspor,H,507b1759dca82a20
+2011-01-30,clubs,turkey,Manisaspor,Mke Ankaraguecue,A,b4f9f0e50fe7de98
+2011-01-30,clubs,turkey,Genclerbirligi,Gaziantepspor,A,015743e659748b35
+2011-01-30,clubs,turkey,Gaziantepspor,Genclerbirligi,H,8c2efdad726cc7f7
+2011-01-30,clubs,turkey,Beşiktaş,İstanbul Başakşehir,A,300d2235840cd74a
+2011-01-30,clubs,spain,Villarreal,Espanyol,A,8aa52fc18a48caea
+2011-01-30,clubs,spain,Real Madrid,Osasuna,A,e131552fc65bd85a
+2011-01-30,clubs,spain,Osasuna,Real Madrid,H,d510ea77dea6daf2
+2011-01-30,clubs,spain,Athletic Club,Atlético Madrid,A,3bb43948b1939e13
+2011-01-30,clubs,italy,Udinese,Juventus FC,A,4e278bbd0184dafa
+2011-01-30,clubs,italy,US Palermo,Inter,A,5cb8cfe5b39d2262
+2011-01-30,clubs,italy,Sampdoria,Napoli,A,ec3f12672909af1d
+2011-01-30,clubs,italy,Parma,Genoa,A,2b8e14b5da096260
+2011-01-30,clubs,italy,Lecce,Ac Cesena,H,a89b8409c1616393
+2011-01-30,clubs,italy,Genoa,Parma,H,71bb1761b09d38c9
+2011-01-30,clubs,italy,Brescia Calcio,Chievo Verona,H,98b8dd97b3243184
+2011-01-30,clubs,italy,Ac Cesena,Lecce,A,b3226beb90ae2c02
+2011-01-30,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,A,ece04803587fb1db
+2011-01-30,clubs,france,Nice,Girondins Bordeaux,A,37fff448d1b95903
+2011-01-30,clubs,france,Monaco,Olympique Marseille,H,24bcdf7b1e67a5a9
+2011-01-30,clubs,france,Girondins Bordeaux,Nice,H,a890d5fcea13fd8f
+2011-01-29,clubs,turkey,Kasımpaşa,Bucaspor,A,5e6fbfcf926baabb
+2011-01-29,clubs,turkey,Karabuekspor,Kayserispor,H,e8b3c5f69b44df9b
+2011-01-29,clubs,turkey,Bucaspor,Kasımpaşa,H,5e2bb8e04fbbd2ec
+2011-01-29,clubs,spain,Ud Almeria,Real Sociedad,A,296e2c94712aa312
+2011-01-29,clubs,spain,Sporting Gijon,Mallorca,A,23692ccd7bf0969e
+2011-01-29,clubs,spain,Sevilla,Deportivo La Coruna,A,ef97e4a2ea8c284e
+2011-01-29,clubs,spain,Mallorca,Sporting Gijon,H,8c73dae68966f7e1
+2011-01-29,clubs,spain,Malaga CF,Real Zaragoza,H,910a80f25c09dd58
+2011-01-29,clubs,spain,Levante Ud,Getafe,H,3e9acec3e96c5fc5
+2011-01-29,clubs,spain,Hercules CF,FC Barcelona,H,e0a9b7cf30cddd3e
+2011-01-29,clubs,spain,FC Barcelona,Hercules CF,A,cda1ea80c0f786c0
+2011-01-29,clubs,spain,Deportivo La Coruna,Sevilla,H,998b67da988e154f
+2011-01-29,clubs,germany,Hoffenheim,FC Schalke 04,A,7a63717c3b0b5cb2
+2011-01-29,clubs,germany,Hamburger SV,1 FC Nuernberg,A,0dad850772c36082
+2011-01-29,clubs,germany,Borussia Dortmund,Wolfsburg,A,d5da04739b66c434
+2011-01-29,clubs,germany,1 FC Kaiserslautern,Mainz 05,H,72eeed5d54256544
+2011-01-29,clubs,france,Valenciennes FC,Olympique Lyon,H,0a7b1c31db8ffe0d
+2011-01-29,clubs,france,Toulouse,Saint-Étienne,A,b65339060b103baf
+2011-01-29,clubs,france,SM Caen,Auxerre,H,e3ba7ed771d170c5
+2011-01-29,clubs,france,FC Sochaux,Rennes,H,96a24f08840ded0b
+2011-01-29,clubs,france,FC Lorient,Brest,H,66e77091ce76b967
+2011-01-29,clubs,france,Brest,FC Lorient,A,637a68f0a5a87285
+2011-01-29,clubs,france,Auxerre,SM Caen,A,d7af7b19f7f8def1
+2011-01-29,clubs,france,Ac Arles Avignon,PSG,H,51e3313b725a384f
+2011-01-28,clubs,germany,Hannover 96,Bayer Leverkusen,A,a36582b1f6b9e3fd
+2011-01-25,clubs,england,Wigan Athletic,Aston Villa,H,4c5ed5bc7a063eb1
+2011-01-25,clubs,england,Blackpool FC,Manchester United,H,a2a5062c84358346
+2011-01-24,clubs,turkey,İstanbul Başakşehir,Kayserispor,A,6012a058899eac80
+2011-01-24,clubs,spain,Hercules CF,Athletic Club,A,e0a9b7cf30cddd3e
+2011-01-24,clubs,spain,Athletic Club,Hercules CF,H,3bb43948b1939e13
+2011-01-24,clubs,england,Bolton Wanderers,Chelsea,H,cb1c90722e604be3
+2011-01-23,clubs,turkey,Konyaspor,Bursaspor,H,60810f5b599aa592
+2011-01-23,clubs,turkey,Kasımpaşa,Gaziantepspor,H,5e6fbfcf926baabb
+2011-01-23,clubs,turkey,Gaziantepspor,Kasımpaşa,A,8c2efdad726cc7f7
+2011-01-23,clubs,spain,Villarreal,Real Sociedad,H,8aa52fc18a48caea
+2011-01-23,clubs,spain,Ud Almeria,Osasuna,H,296e2c94712aa312
+2011-01-23,clubs,spain,Sporting Gijon,Atlético Madrid,H,23692ccd7bf0969e
+2011-01-23,clubs,spain,Real Madrid,Mallorca,H,e131552fc65bd85a
+2011-01-23,clubs,spain,Osasuna,Ud Almeria,A,d510ea77dea6daf2
+2011-01-23,clubs,spain,Mallorca,Real Madrid,A,8c73dae68966f7e1
+2011-01-23,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+2011-01-23,clubs,italy,Udinese,Inter,H,4e278bbd0184dafa
+2011-01-23,clubs,italy,Sampdoria,Juventus FC,H,ec3f12672909af1d
+2011-01-23,clubs,italy,Lecce,Acf Fiorentina,A,a89b8409c1616393
+2011-01-23,clubs,italy,Genoa,Chievo Verona,A,71bb1761b09d38c9
+2011-01-23,clubs,italy,Bologna,Lazio,H,6f8799f9a814f326
+2011-01-23,clubs,italy,Ac Cesena,Milan,A,b3226beb90ae2c02
+2011-01-23,clubs,germany,Hoffenheim,St. Pauli,H,7a63717c3b0b5cb2
+2011-01-23,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,H,ece04803587fb1db
+2011-01-23,clubs,england,West Bromwich Albion,Blackburn Rovers,A,bb5f2dde4d524fbe
+2011-01-23,clubs,england,Blackburn Rovers,West Bromwich Albion,H,177b934add30b0cc
+2011-01-22,clubs,turkey,Mke Ankaraguecue,Trabzonspor,A,507b1759dca82a20
+2011-01-22,clubs,turkey,Manisaspor,Karabuekspor,H,b4f9f0e50fe7de98
+2011-01-22,clubs,turkey,Karabuekspor,Manisaspor,A,e8b3c5f69b44df9b
+2011-01-22,clubs,turkey,Genclerbirligi,Eskisehirspor,H,015743e659748b35
+2011-01-22,clubs,turkey,Eskisehirspor,Genclerbirligi,A,5be531bc6f520119
+2011-01-22,clubs,spain,Sevilla,Levante Ud,H,ef97e4a2ea8c284e
+2011-01-22,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+2011-01-22,clubs,spain,Malaga CF,Valencia,A,910a80f25c09dd58
+2011-01-22,clubs,spain,Levante Ud,Sevilla,A,3e9acec3e96c5fc5
+2011-01-22,clubs,spain,FC Barcelona,Racing Santander,H,cda1ea80c0f786c0
+2011-01-22,clubs,italy,US Palermo,Brescia Calcio,H,5cb8cfe5b39d2262
+2011-01-22,clubs,italy,Parma,Calcio Catania,H,2b8e14b5da096260
+2011-01-22,clubs,italy,Brescia Calcio,US Palermo,A,98b8dd97b3243184
+2011-01-22,clubs,germany,Hannover 96,FC Schalke 04,H,a36582b1f6b9e3fd
+2011-01-22,clubs,germany,Borussia Dortmund,Stuttgart,H,d5da04739b66c434
+2011-01-22,clubs,germany,1 FC Kaiserslautern,Bayern München,A,72eeed5d54256544
+2011-01-22,clubs,france,SM Caen,Lens,A,e3ba7ed771d170c5
+2011-01-22,clubs,england,Wigan Athletic,Arsenal FC,A,4c5ed5bc7a063eb1
+2011-01-22,clubs,england,West Ham United,Everton,A,c77255001a044529
+2011-01-22,clubs,england,Blackpool FC,Sunderland AFC,H,a2a5062c84358346
+2011-01-22,clubs,england,Birmingham City,Manchester United,A,8844a67a774f7f08
+2011-01-21,clubs,turkey,Bucaspor,Beşiktaş,A,5e2bb8e04fbbd2ec
+2011-01-21,clubs,turkey,Beşiktaş,Bucaspor,H,300d2235840cd74a
+2011-01-21,clubs,germany,Hamburger SV,Eintracht Frankfurt,H,0dad850772c36082
+2011-01-19,clubs,italy,Ac Cesena,Inter,A,b3226beb90ae2c02
+2011-01-17,clubs,spain,Mallorca,Atlético Madrid,A,8c73dae68966f7e1
+2011-01-16,clubs,spain,Ud Almeria,Real Madrid,H,296e2c94712aa312
+2011-01-16,clubs,spain,Real Madrid,Ud Almeria,A,e131552fc65bd85a
+2011-01-16,clubs,spain,Malaga CF,FC Barcelona,A,910a80f25c09dd58
+2011-01-16,clubs,spain,FC Barcelona,Malaga CF,H,cda1ea80c0f786c0
+2011-01-16,clubs,spain,Deportivo La Coruna,Valencia,A,998b67da988e154f
+2011-01-16,clubs,italy,Udinese,Genoa,A,4e278bbd0184dafa
+2011-01-16,clubs,italy,US Palermo,Cagliari,A,5cb8cfe5b39d2262
+2011-01-16,clubs,italy,Sampdoria,Lazio,A,ec3f12672909af1d
+2011-01-16,clubs,italy,Parma,Brescia Calcio,A,2b8e14b5da096260
+2011-01-16,clubs,italy,Lecce,Milan,H,a89b8409c1616393
+2011-01-16,clubs,italy,Genoa,Udinese,H,71bb1761b09d38c9
+2011-01-16,clubs,italy,Brescia Calcio,Parma,H,98b8dd97b3243184
+2011-01-16,clubs,italy,Ac Cesena,Roma,H,b3226beb90ae2c02
+2011-01-16,clubs,germany,Hannover 96,Eintracht Frankfurt,A,a36582b1f6b9e3fd
+2011-01-16,clubs,germany,1 FC Kaiserslautern,1 FC Koeln,H,72eeed5d54256544
+2011-01-16,clubs,france,Girondins Bordeaux,Olympique Marseille,A,a890d5fcea13fd8f
+2011-01-16,clubs,england,Birmingham City,Aston Villa,H,8844a67a774f7f08
+2011-01-15,clubs,spain,Villarreal,Osasuna,H,8aa52fc18a48caea
+2011-01-15,clubs,spain,Sporting Gijon,Hercules CF,H,23692ccd7bf0969e
+2011-01-15,clubs,spain,Sevilla,Espanyol,H,ef97e4a2ea8c284e
+2011-01-15,clubs,spain,Racing Santander,Athletic Club,A,9f3dd6df9820a704
+2011-01-15,clubs,spain,Osasuna,Villarreal,A,d510ea77dea6daf2
+2011-01-15,clubs,spain,Levante Ud,Real Zaragoza,A,3e9acec3e96c5fc5
+2011-01-15,clubs,spain,Hercules CF,Sporting Gijon,A,e0a9b7cf30cddd3e
+2011-01-15,clubs,spain,Athletic Club,Racing Santander,H,3bb43948b1939e13
+2011-01-15,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+2011-01-15,clubs,germany,Hoffenheim,Werder Bremen,A,7a63717c3b0b5cb2
+2011-01-15,clubs,germany,Hamburger SV,FC Schalke 04,A,0dad850772c36082
+2011-01-15,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,A,ece04803587fb1db
+2011-01-15,clubs,france,Valenciennes FC,Montpellier,A,0a7b1c31db8ffe0d
+2011-01-15,clubs,france,Toulouse,As Nancy,H,b65339060b103baf
+2011-01-15,clubs,france,SM Caen,Brest,A,e3ba7ed771d170c5
+2011-01-15,clubs,france,Nice,Lille,H,37fff448d1b95903
+2011-01-15,clubs,france,Monaco,Auxerre,A,24bcdf7b1e67a5a9
+2011-01-15,clubs,france,FC Sochaux,PSG,A,96a24f08840ded0b
+2011-01-15,clubs,france,FC Lorient,Olympique Lyon,A,66e77091ce76b967
+2011-01-15,clubs,france,Brest,SM Caen,H,637a68f0a5a87285
+2011-01-15,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+2011-01-15,clubs,france,Ac Arles Avignon,Rennes,A,51e3313b725a384f
+2011-01-15,clubs,england,Wigan Athletic,Fulham,H,4c5ed5bc7a063eb1
+2011-01-15,clubs,england,West Ham United,Arsenal FC,H,c77255001a044529
+2011-01-15,clubs,england,West Bromwich Albion,Blackpool FC,H,bb5f2dde4d524fbe
+2011-01-15,clubs,england,Bolton Wanderers,Stoke City,A,cb1c90722e604be3
+2011-01-15,clubs,england,Blackpool FC,West Bromwich Albion,A,a2a5062c84358346
+2011-01-15,clubs,england,Blackburn Rovers,Chelsea,A,177b934add30b0cc
+2011-01-14,clubs,germany,Borussia Dortmund,Bayer Leverkusen,A,d5da04739b66c434
+2011-01-12,clubs,england,Blackpool FC,Liverpool,H,a2a5062c84358346
+2011-01-10,clubs,spain,Hercules CF,Atlético Madrid,H,e0a9b7cf30cddd3e
+2011-01-09,clubs,spain,Villarreal,Real Madrid,A,8aa52fc18a48caea
+2011-01-09,clubs,spain,Ud Almeria,Mallorca,A,296e2c94712aa312
+2011-01-09,clubs,spain,Sporting Gijon,Racing Santander,A,23692ccd7bf0969e
+2011-01-09,clubs,spain,Real Madrid,Villarreal,H,e131552fc65bd85a
+2011-01-09,clubs,spain,Racing Santander,Sporting Gijon,H,9f3dd6df9820a704
+2011-01-09,clubs,spain,Osasuna,Getafe,H,d510ea77dea6daf2
+2011-01-09,clubs,spain,Mallorca,Ud Almeria,H,8c73dae68966f7e1
+2011-01-09,clubs,spain,Levante Ud,Valencia,H,3e9acec3e96c5fc5
+2011-01-09,clubs,italy,Udinese,Milan,A,4e278bbd0184dafa
+2011-01-09,clubs,italy,US Palermo,Chievo Verona,A,5cb8cfe5b39d2262
+2011-01-09,clubs,italy,Sampdoria,Roma,H,ec3f12672909af1d
+2011-01-09,clubs,italy,Parma,Cagliari,H,2b8e14b5da096260
+2011-01-09,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+2011-01-09,clubs,italy,Genoa,Ac Cesena,A,71bb1761b09d38c9
+2011-01-09,clubs,italy,Brescia Calcio,Acf Fiorentina,A,98b8dd97b3243184
+2011-01-09,clubs,italy,Bologna,As Bari,A,6f8799f9a814f326
+2011-01-09,clubs,italy,Ac Cesena,Genoa,H,b3226beb90ae2c02
+2011-01-08,clubs,spain,Sevilla,Real Sociedad,A,ef97e4a2ea8c284e
+2011-01-08,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+2011-01-08,clubs,spain,FC Barcelona,Deportivo La Coruna,A,cda1ea80c0f786c0
+2011-01-08,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+2011-01-08,clubs,spain,Athletic Club,Malaga CF,A,3bb43948b1939e13
+2011-01-06,clubs,italy,Udinese,Chievo Verona,H,4e278bbd0184dafa
+2011-01-06,clubs,italy,US Palermo,Sampdoria,H,5cb8cfe5b39d2262
+2011-01-06,clubs,italy,Sampdoria,US Palermo,A,ec3f12672909af1d
+2011-01-06,clubs,italy,Parma,Juventus FC,A,2b8e14b5da096260
+2011-01-06,clubs,italy,Lecce,As Bari,H,a89b8409c1616393
+2011-01-06,clubs,italy,Genoa,Lazio,H,71bb1761b09d38c9
+2011-01-06,clubs,italy,Brescia Calcio,Ac Cesena,H,98b8dd97b3243184
+2011-01-06,clubs,italy,Bologna,Acf Fiorentina,H,6f8799f9a814f326
+2011-01-06,clubs,italy,Ac Cesena,Brescia Calcio,A,b3226beb90ae2c02
+2011-01-05,clubs,england,Wigan Athletic,Bolton Wanderers,A,4c5ed5bc7a063eb1
+2011-01-05,clubs,england,West Ham United,Newcastle United,A,c77255001a044529
+2011-01-05,clubs,england,Bolton Wanderers,Wigan Athletic,H,cb1c90722e604be3
+2011-01-05,clubs,england,Blackburn Rovers,Liverpool,H,177b934add30b0cc
+2011-01-04,clubs,england,West Bromwich Albion,Fulham,A,bb5f2dde4d524fbe
+2011-01-04,clubs,england,Blackpool FC,Birmingham City,H,a2a5062c84358346
+2011-01-04,clubs,england,Birmingham City,Blackpool FC,A,8844a67a774f7f08
+2011-01-03,clubs,spain,Villarreal,Ud Almeria,H,8aa52fc18a48caea
+2011-01-03,clubs,spain,Ud Almeria,Villarreal,A,296e2c94712aa312
+2011-01-03,clubs,spain,Real Madrid,Getafe,A,e131552fc65bd85a
+2011-01-03,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+2011-01-03,clubs,spain,Mallorca,Hercules CF,H,8c73dae68966f7e1
+2011-01-03,clubs,spain,Hercules CF,Mallorca,A,e0a9b7cf30cddd3e
+2011-01-02,clubs,spain,Sporting Gijon,Malaga CF,H,23692ccd7bf0969e
+2011-01-02,clubs,spain,Sevilla,Osasuna,H,ef97e4a2ea8c284e
+2011-01-02,clubs,spain,Osasuna,Sevilla,A,d510ea77dea6daf2
+2011-01-02,clubs,spain,Malaga CF,Sporting Gijon,A,910a80f25c09dd58
+2011-01-02,clubs,spain,Levante Ud,FC Barcelona,A,3e9acec3e96c5fc5
+2011-01-02,clubs,spain,FC Barcelona,Levante Ud,H,cda1ea80c0f786c0
+2011-01-02,clubs,spain,Deportivo La Coruna,Athletic Club,A,998b67da988e154f
+2011-01-02,clubs,spain,Athletic Club,Deportivo La Coruna,H,3bb43948b1939e13
+2011-01-02,clubs,england,Wigan Athletic,Newcastle United,H,4c5ed5bc7a063eb1
+2011-01-01,clubs,england,West Ham United,Wolverhampton Wanderers,H,c77255001a044529
+2011-01-01,clubs,england,West Bromwich Albion,Manchester United,H,bb5f2dde4d524fbe
+2011-01-01,clubs,england,Bolton Wanderers,Liverpool,A,cb1c90722e604be3
+2011-01-01,clubs,england,Blackpool FC,Manchester City,A,a2a5062c84358346
+2011-01-01,clubs,england,Blackburn Rovers,Sunderland AFC,A,177b934add30b0cc
+2011-01-01,clubs,england,Birmingham City,Arsenal FC,H,8844a67a774f7f08

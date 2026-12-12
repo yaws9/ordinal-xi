@@ -1,0 +1,2854 @@
+﻿date,mode,competition,team,opponent,venue,team_id
+1999-12-29,clubs,england,Sheffield Wednesday,Chelsea,A,5052776f2d98140c
+1999-12-28,clubs,england,Sunderland AFC,Manchester United,H,1c0494cfc987fbe2
+1999-12-28,clubs,england,Derby County,West Ham United,A,7d9bae45012f92c8
+1999-12-28,clubs,england,Bradford City,Everton,H,5458bc90daaf5f72
+1999-12-28,clubs,england,Afc Wimbledon,Liverpool,A,d863e9b57450bd14
+1999-12-26,clubs,turkey,Trabzonspor,Istanbulspor,H,1c1547d5b6f6009d
+1999-12-26,clubs,turkey,Samsunspor,Gaziantepspor,A,ae9156800b369f56
+1999-12-26,clubs,turkey,Istanbulspor,Trabzonspor,A,f2e2226035fd4f9b
+1999-12-26,clubs,turkey,Göztepe,Genclerbirligi,H,eb1ebbbc20b41e20
+1999-12-26,clubs,turkey,Genclerbirligi,Göztepe,A,015743e659748b35
+1999-12-26,clubs,turkey,Gaziantepspor,Samsunspor,H,8c2efdad726cc7f7
+1999-12-26,clubs,turkey,Belediye Vanspor,Galatasaray,A,5cbbb74f58e60278
+1999-12-26,clubs,england,Sunderland AFC,Everton,A,1c0494cfc987fbe2
+1999-12-26,clubs,england,Sheffield Wednesday,Middlesbrough FC,H,5052776f2d98140c
+1999-12-26,clubs,england,Middlesbrough FC,Sheffield Wednesday,A,85d3df3134506c2c
+1999-12-26,clubs,england,Derby County,Aston Villa,H,7d9bae45012f92c8
+1999-12-26,clubs,england,Bradford City,Manchester United,A,5458bc90daaf5f72
+1999-12-26,clubs,england,Afc Wimbledon,West Ham United,H,d863e9b57450bd14
+1999-12-25,clubs,turkey,Mke Ankaraguecue,Altay Izmir,H,507b1759dca82a20
+1999-12-25,clubs,turkey,Kocaelispor,Adanaspor,A,23e6e8e445631142
+1999-12-25,clubs,turkey,Erzurumspor,Fenerbahçe,A,f52f5365265c7ec0
+1999-12-25,clubs,turkey,Antalyaspor,Denizlispor,H,0f331d8ff8f7030c
+1999-12-25,clubs,turkey,Altay Izmir,Mke Ankaraguecue,A,3512008f1ede8764
+1999-12-25,clubs,turkey,Adanaspor,Kocaelispor,H,68aa0c41e6ebb1bf
+1999-12-24,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+1999-12-24,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+1999-12-22,clubs,spain,Sevilla,Mallorca,A,ef97e4a2ea8c284e
+1999-12-22,clubs,spain,Real Zaragoza,Deportivo La Coruna,H,3aaf22a01a31d948
+1999-12-22,clubs,spain,Real Valladolid,Real Betis,A,483cca08a44a67f8
+1999-12-22,clubs,spain,Real Oviedo,Atlético Madrid,A,32ddc885bee8f483
+1999-12-22,clubs,spain,Real Betis,Real Valladolid,H,e806e84eefcce3ca
+1999-12-22,clubs,spain,Rayo Vallecano,FC Barcelona,H,8642602af03ae69f
+1999-12-22,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+1999-12-22,clubs,spain,Mallorca,Sevilla,H,8c73dae68966f7e1
+1999-12-22,clubs,spain,Malaga CF,Celta de Vigo,A,910a80f25c09dd58
+1999-12-22,clubs,spain,FC Barcelona,Rayo Vallecano,A,cda1ea80c0f786c0
+1999-12-22,clubs,spain,Espanyol,CD Numancia,H,a5f4b83ebe727ff6
+1999-12-22,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+1999-12-22,clubs,spain,Celta de Vigo,Malaga CF,H,12b31b4dfb4f7b0d
+1999-12-22,clubs,spain,CD Numancia,Espanyol,A,36977a32ae507aea
+1999-12-21,clubs,spain,Deportivo Alavés,Real Madrid,H,f4d7f7b76713f15e
+1999-12-19,clubs,turkey,Trabzonspor,Altay Izmir,A,1c1547d5b6f6009d
+1999-12-19,clubs,turkey,Istanbulspor,Gaziantepspor,H,f2e2226035fd4f9b
+1999-12-19,clubs,turkey,Göztepe,Erzurumspor,A,eb1ebbbc20b41e20
+1999-12-19,clubs,turkey,Genclerbirligi,Bursaspor,H,015743e659748b35
+1999-12-19,clubs,turkey,Gaziantepspor,Istanbulspor,A,8c2efdad726cc7f7
+1999-12-19,clubs,turkey,Erzurumspor,Göztepe,H,f52f5365265c7ec0
+1999-12-19,clubs,turkey,Bursaspor,Genclerbirligi,A,7b7562c06b8a1f4a
+1999-12-19,clubs,turkey,Beşiktaş,Antalyaspor,H,300d2235840cd74a
+1999-12-19,clubs,turkey,Belediye Vanspor,Adanaspor,H,5cbbb74f58e60278
+1999-12-19,clubs,turkey,Antalyaspor,Beşiktaş,A,0f331d8ff8f7030c
+1999-12-19,clubs,turkey,Altay Izmir,Trabzonspor,H,3512008f1ede8764
+1999-12-19,clubs,turkey,Adanaspor,Belediye Vanspor,A,68aa0c41e6ebb1bf
+1999-12-19,clubs,spain,Sevilla,Real Oviedo,A,ef97e4a2ea8c284e
+1999-12-19,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1999-12-19,clubs,spain,Real Oviedo,Sevilla,H,32ddc885bee8f483
+1999-12-19,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+1999-12-19,clubs,spain,Rayo Vallecano,Valencia,A,8642602af03ae69f
+1999-12-19,clubs,spain,Racing Santander,CD Numancia,A,9f3dd6df9820a704
+1999-12-19,clubs,spain,Mallorca,Real Betis,A,8c73dae68966f7e1
+1999-12-19,clubs,spain,Malaga CF,Real Sociedad,H,910a80f25c09dd58
+1999-12-19,clubs,spain,FC Barcelona,Atlético Madrid,H,cda1ea80c0f786c0
+1999-12-19,clubs,spain,CD Numancia,Racing Santander,H,36977a32ae507aea
+1999-12-19,clubs,italy,Reggina Calcio,Milan,A,48c3eac51ea31e73
+1999-12-19,clubs,italy,Piacenza Calcio,Lazio,A,e5205ba2a0882c73
+1999-12-19,clubs,italy,Parma,Roma,H,2b8e14b5da096260
+1999-12-19,clubs,italy,Lecce,Cagliari,A,a89b8409c1616393
+1999-12-19,clubs,italy,Cagliari,Lecce,H,2f332565ffb7a651
+1999-12-19,clubs,italy,Bologna,Ac Perugia Calcio,A,6f8799f9a814f326
+1999-12-19,clubs,italy,Ac Perugia Calcio,Bologna,H,5a259d9a9a4b5e38
+1999-12-19,clubs,germany,Hansa Rostock,FC Schalke 04,H,edef767088fcf0a1
+1999-12-18,clubs,turkey,Mke Ankaraguecue,Kocaelispor,H,507b1759dca82a20
+1999-12-18,clubs,turkey,Kocaelispor,Mke Ankaraguecue,A,23e6e8e445631142
+1999-12-18,clubs,spain,Real Valladolid,Deportivo Alavés,H,483cca08a44a67f8
+1999-12-18,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+1999-12-18,clubs,spain,Deportivo La Coruna,Celta de Vigo,H,998b67da988e154f
+1999-12-18,clubs,spain,Deportivo Alavés,Real Valladolid,A,f4d7f7b76713f15e
+1999-12-18,clubs,spain,Celta de Vigo,Deportivo La Coruna,A,12b31b4dfb4f7b0d
+1999-12-18,clubs,italy,As Bari,Inter,H,f13d9b6fa3b70646
+1999-12-18,clubs,germany,Wolfsburg,Freiburg,A,193e6f3a65c9e26d
+1999-12-18,clubs,germany,TSV 1860 Muenchen,1 FC Kaiserslautern,H,2e26dc66c06de224
+1999-12-18,clubs,germany,SSV Ulm 1846,Eintracht Frankfurt,H,392e0d513ae8d7e2
+1999-12-18,clubs,germany,Hamburger SV,MSV Duisburg,H,0dad850772c36082
+1999-12-18,clubs,france,Saint-Étienne,As Nancy,A,3f47b14ab780ae8f
+1999-12-18,clubs,france,Olympique Marseille,Lens,H,45f969945a0ae252
+1999-12-18,clubs,france,Montpellier,Monaco,A,443d7ac653a37171
+1999-12-18,clubs,france,Lens,Olympique Marseille,A,b6cd71cad93bcccc
+1999-12-18,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1999-12-18,clubs,england,Sunderland AFC,Southampton,H,1c0494cfc987fbe2
+1999-12-18,clubs,england,Sheffield Wednesday,Aston Villa,A,5052776f2d98140c
+1999-12-18,clubs,england,Middlesbrough FC,Tottenham Hotspur,H,85d3df3134506c2c
+1999-12-18,clubs,england,Derby County,Leicester City,A,7d9bae45012f92c8
+1999-12-18,clubs,england,Bradford City,Newcastle United,H,5458bc90daaf5f72
+1999-12-18,clubs,england,Afc Wimbledon,Arsenal FC,A,d863e9b57450bd14
+1999-12-17,clubs,turkey,Samsunspor,Fenerbahçe,H,ae9156800b369f56
+1999-12-17,clubs,germany,Werder Bremen,Bayern München,H,82a910ea542872b8
+1999-12-17,clubs,germany,Stuttgart,Arminia Bielefeld,A,b51c28406af491db
+1999-12-17,clubs,germany,Arminia Bielefeld,Stuttgart,H,0c8b655f25d1fccc
+1999-12-17,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+1999-12-15,clubs,germany,Wolfsburg,SSV Ulm 1846,H,193e6f3a65c9e26d
+1999-12-15,clubs,germany,SSV Ulm 1846,Wolfsburg,A,392e0d513ae8d7e2
+1999-12-15,clubs,germany,Hamburger SV,Spvgg Unterhaching,A,0dad850772c36082
+1999-12-14,clubs,germany,Werder Bremen,MSV Duisburg,A,82a910ea542872b8
+1999-12-14,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,A,2e26dc66c06de224
+1999-12-14,clubs,germany,Stuttgart,Hansa Rostock,H,b51c28406af491db
+1999-12-14,clubs,germany,Hansa Rostock,Stuttgart,A,edef767088fcf0a1
+1999-12-14,clubs,germany,Arminia Bielefeld,Bayern München,A,0c8b655f25d1fccc
+1999-12-14,clubs,france,Lens,Nantes,H,b6cd71cad93bcccc
+1999-12-12,clubs,turkey,Trabzonspor,Kocaelispor,H,1c1547d5b6f6009d
+1999-12-12,clubs,turkey,Mke Ankaraguecue,Belediye Vanspor,H,507b1759dca82a20
+1999-12-12,clubs,turkey,Kocaelispor,Trabzonspor,A,23e6e8e445631142
+1999-12-12,clubs,turkey,Genclerbirligi,Antalyaspor,A,015743e659748b35
+1999-12-12,clubs,turkey,Gaziantepspor,Altay Izmir,H,8c2efdad726cc7f7
+1999-12-12,clubs,turkey,Erzurumspor,Bursaspor,A,f52f5365265c7ec0
+1999-12-12,clubs,turkey,Bursaspor,Erzurumspor,H,7b7562c06b8a1f4a
+1999-12-12,clubs,turkey,Beşiktaş,Galatasaray,A,300d2235840cd74a
+1999-12-12,clubs,turkey,Belediye Vanspor,Mke Ankaraguecue,A,5cbbb74f58e60278
+1999-12-12,clubs,turkey,Antalyaspor,Genclerbirligi,H,0f331d8ff8f7030c
+1999-12-12,clubs,turkey,Altay Izmir,Gaziantepspor,A,3512008f1ede8764
+1999-12-12,clubs,spain,Real Zaragoza,CD Numancia,H,3aaf22a01a31d948
+1999-12-12,clubs,spain,Real Valladolid,Espanyol,A,483cca08a44a67f8
+1999-12-12,clubs,spain,Real Oviedo,Mallorca,A,32ddc885bee8f483
+1999-12-12,clubs,spain,Real Betis,Deportivo Alavés,A,e806e84eefcce3ca
+1999-12-12,clubs,spain,Rayo Vallecano,Malaga CF,H,8642602af03ae69f
+1999-12-12,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+1999-12-12,clubs,spain,Mallorca,Real Oviedo,H,8c73dae68966f7e1
+1999-12-12,clubs,spain,Malaga CF,Rayo Vallecano,A,910a80f25c09dd58
+1999-12-12,clubs,spain,Espanyol,Real Valladolid,H,a5f4b83ebe727ff6
+1999-12-12,clubs,spain,Deportivo La Coruna,Real Sociedad,A,998b67da988e154f
+1999-12-12,clubs,spain,Deportivo Alavés,Real Betis,H,f4d7f7b76713f15e
+1999-12-12,clubs,spain,Celta de Vigo,Athletic Club,H,12b31b4dfb4f7b0d
+1999-12-12,clubs,spain,CD Numancia,Real Zaragoza,A,36977a32ae507aea
+1999-12-12,clubs,italy,Reggina Calcio,Cagliari,H,48c3eac51ea31e73
+1999-12-12,clubs,italy,Piacenza Calcio,Ac Perugia Calcio,H,e5205ba2a0882c73
+1999-12-12,clubs,italy,Parma,Venezia,A,2b8e14b5da096260
+1999-12-12,clubs,italy,Cagliari,Reggina Calcio,A,2f332565ffb7a651
+1999-12-12,clubs,italy,Bologna,Roma,H,6f8799f9a814f326
+1999-12-12,clubs,italy,Ac Perugia Calcio,Piacenza Calcio,A,5a259d9a9a4b5e38
+1999-12-12,clubs,germany,Wolfsburg,Eintracht Frankfurt,H,193e6f3a65c9e26d
+1999-12-12,clubs,germany,SSV Ulm 1846,1 FC Kaiserslautern,H,392e0d513ae8d7e2
+1999-12-12,clubs,germany,Hamburger SV,Bayer Leverkusen,A,0dad850772c36082
+1999-12-12,clubs,france,Saint-Étienne,Olympique Marseille,H,3f47b14ab780ae8f
+1999-12-12,clubs,france,Olympique Marseille,Saint-Étienne,A,45f969945a0ae252
+1999-12-12,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+1999-12-11,clubs,turkey,Samsunspor,Istanbulspor,A,ae9156800b369f56
+1999-12-11,clubs,turkey,Istanbulspor,Samsunspor,H,f2e2226035fd4f9b
+1999-12-11,clubs,turkey,Göztepe,Fenerbahçe,H,eb1ebbbc20b41e20
+1999-12-11,clubs,spain,Sevilla,FC Barcelona,H,ef97e4a2ea8c284e
+1999-12-11,clubs,spain,FC Barcelona,Sevilla,A,cda1ea80c0f786c0
+1999-12-11,clubs,italy,Lecce,As Bari,H,a89b8409c1616393
+1999-12-11,clubs,italy,As Bari,Lecce,A,f13d9b6fa3b70646
+1999-12-11,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,H,2e26dc66c06de224
+1999-12-11,clubs,germany,Stuttgart,Borussia Dortmund,A,b51c28406af491db
+1999-12-11,clubs,germany,Hansa Rostock,Bayern München,H,edef767088fcf0a1
+1999-12-11,clubs,france,Strasbourg,Montpellier,A,989ee598a807eef9
+1999-12-11,clubs,france,Montpellier,Strasbourg,H,443d7ac653a37171
+1999-12-11,clubs,france,Le Havre,As Nancy,H,dcaf867bea8510e3
+1999-12-11,clubs,france,Estac Troyes,Girondins Bordeaux,H,8cfca02a985fede3
+1999-12-11,clubs,france,CS Sedan,Auxerre,H,b8993cad60f5b619
+1999-12-11,clubs,france,Auxerre,CS Sedan,A,d7af7b19f7f8def1
+1999-12-10,clubs,turkey,Adanaspor,Denizlispor,H,68aa0c41e6ebb1bf
+1999-12-10,clubs,germany,Werder Bremen,Spvgg Unterhaching,H,82a910ea542872b8
+1999-12-10,clubs,germany,Arminia Bielefeld,MSV Duisburg,H,0c8b655f25d1fccc
+1999-12-09,clubs,UEFA EL,Wolfsburg,Atlético Madrid,A,193e6f3a65c9e26d
+1999-12-09,clubs,UEFA EL,Sturm Graz,Parma,H,611f269792360fe8
+1999-12-09,clubs,UEFA EL,Spartak Moskva,Leeds United,A,302b836939dee09c
+1999-12-09,clubs,UEFA EL,Parma,Sturm Graz,A,2b8e14b5da096260
+1999-12-09,clubs,UEFA EL,Panathinaikos,Deportivo La Coruna,H,f590bb2f39f34480
+1999-12-09,clubs,UEFA EL,Mallorca,Ajax,H,8c73dae68966f7e1
+1999-12-09,clubs,UEFA EL,Lens,1 FC Kaiserslautern,A,b6cd71cad93bcccc
+1999-12-09,clubs,UEFA EL,FCSB,Slavia Praha,H,61f61d9c3b2878c0
+1999-12-09,clubs,UEFA EL,Deportivo La Coruna,Panathinaikos,A,998b67da988e154f
+1999-12-09,clubs,UEFA EL,Celta de Vigo,Benfica,A,12b31b4dfb4f7b0d
+1999-12-09,clubs,UEFA EL,Bologna,Galatasaray,A,6f8799f9a814f326
+1999-12-09,clubs,UEFA EL,Ajax,Mallorca,A,1fc31e3d06584eb6
+1999-12-09,clubs,UEFA EL,AEK Athens,Monaco,A,d3b80b14d90643e3
+1999-12-08,clubs,spain,Racing Santander,Deportivo Alavés,A,9f3dd6df9820a704
+1999-12-08,clubs,spain,Deportivo Alavés,Racing Santander,H,f4d7f7b76713f15e
+1999-12-08,clubs,UEFA CL,FC Barcelona,Sparta Praha,H,cda1ea80c0f786c0
+1999-12-07,clubs,UEFA EL,Werder Bremen,Olympique Lyon,H,82a910ea542872b8
+1999-12-07,clubs,UEFA EL,Rangers,Borussia Dortmund,A,33cfe3facc380ec0
+1999-12-07,clubs,UEFA CL,Rosenborg,Real Madrid,A,839e04def0cc0ebb
+1999-12-07,clubs,UEFA CL,Olympique Marseille,Feyenoord,A,45f969945a0ae252
+1999-12-07,clubs,UEFA CL,Dynamo Kyiv,Bayern München,A,6998da47fb409b76
+1999-12-05,clubs,turkey,Trabzonspor,Belediye Vanspor,A,1c1547d5b6f6009d
+1999-12-05,clubs,turkey,Samsunspor,Göztepe,H,ae9156800b369f56
+1999-12-05,clubs,turkey,Mke Ankaraguecue,Denizlispor,A,507b1759dca82a20
+1999-12-05,clubs,turkey,Kocaelispor,Gaziantepspor,A,23e6e8e445631142
+1999-12-05,clubs,turkey,Istanbulspor,Altay Izmir,A,f2e2226035fd4f9b
+1999-12-05,clubs,turkey,Göztepe,Samsunspor,A,eb1ebbbc20b41e20
+1999-12-05,clubs,turkey,Gaziantepspor,Kocaelispor,H,8c2efdad726cc7f7
+1999-12-05,clubs,turkey,Erzurumspor,Antalyaspor,H,f52f5365265c7ec0
+1999-12-05,clubs,turkey,Bursaspor,Fenerbahçe,A,7b7562c06b8a1f4a
+1999-12-05,clubs,turkey,Belediye Vanspor,Trabzonspor,H,5cbbb74f58e60278
+1999-12-05,clubs,turkey,Antalyaspor,Erzurumspor,A,0f331d8ff8f7030c
+1999-12-05,clubs,turkey,Altay Izmir,Istanbulspor,H,3512008f1ede8764
+1999-12-05,clubs,spain,Real Valladolid,Racing Santander,H,483cca08a44a67f8
+1999-12-05,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+1999-12-05,clubs,spain,Rayo Vallecano,Deportivo La Coruna,A,8642602af03ae69f
+1999-12-05,clubs,spain,Racing Santander,Real Valladolid,A,9f3dd6df9820a704
+1999-12-05,clubs,spain,Mallorca,Deportivo Alavés,A,8c73dae68966f7e1
+1999-12-05,clubs,spain,Malaga CF,Atlético Madrid,H,910a80f25c09dd58
+1999-12-05,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+1999-12-05,clubs,spain,Deportivo La Coruna,Rayo Vallecano,H,998b67da988e154f
+1999-12-05,clubs,spain,Deportivo Alavés,Mallorca,H,f4d7f7b76713f15e
+1999-12-05,clubs,spain,Celta de Vigo,CD Numancia,A,12b31b4dfb4f7b0d
+1999-12-05,clubs,spain,CD Numancia,Celta de Vigo,H,36977a32ae507aea
+1999-12-05,clubs,italy,Reggina Calcio,Venezia,A,48c3eac51ea31e73
+1999-12-05,clubs,italy,Piacenza Calcio,As Bari,A,e5205ba2a0882c73
+1999-12-05,clubs,italy,Parma,Torino,H,2b8e14b5da096260
+1999-12-05,clubs,italy,Lecce,Roma,A,a89b8409c1616393
+1999-12-05,clubs,italy,Cagliari,Hellas Verona,A,2f332565ffb7a651
+1999-12-05,clubs,italy,As Bari,Piacenza Calcio,H,f13d9b6fa3b70646
+1999-12-05,clubs,germany,Wolfsburg,1 FC Kaiserslautern,A,193e6f3a65c9e26d
+1999-12-05,clubs,germany,Arminia Bielefeld,Spvgg Unterhaching,A,0c8b655f25d1fccc
+1999-12-05,clubs,england,Sheffield Wednesday,Liverpool,A,5052776f2d98140c
+1999-12-05,clubs,england,Derby County,Leeds United,H,7d9bae45012f92c8
+1999-12-04,clubs,turkey,Beşiktaş,Adanaspor,H,300d2235840cd74a
+1999-12-04,clubs,turkey,Adanaspor,Beşiktaş,A,68aa0c41e6ebb1bf
+1999-12-04,clubs,spain,Sevilla,Valencia,A,ef97e4a2ea8c284e
+1999-12-04,clubs,spain,Real Zaragoza,Real Madrid,A,3aaf22a01a31d948
+1999-12-04,clubs,spain,Real Oviedo,FC Barcelona,A,32ddc885bee8f483
+1999-12-04,clubs,spain,FC Barcelona,Real Oviedo,H,cda1ea80c0f786c0
+1999-12-04,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+1999-12-04,clubs,italy,Ac Perugia Calcio,Lazio,H,5a259d9a9a4b5e38
+1999-12-04,clubs,germany,Werder Bremen,Bayer Leverkusen,A,82a910ea542872b8
+1999-12-04,clubs,germany,TSV 1860 Muenchen,Stuttgart,A,2e26dc66c06de224
+1999-12-04,clubs,germany,Stuttgart,TSV 1860 Muenchen,H,b51c28406af491db
+1999-12-04,clubs,germany,SSV Ulm 1846,Hertha BSC Berlin,A,392e0d513ae8d7e2
+1999-12-04,clubs,france,Lens,Monaco,A,b6cd71cad93bcccc
+1999-12-04,clubs,france,FC Metz,Auxerre,A,31dceea6663d8e3c
+1999-12-04,clubs,france,Auxerre,FC Metz,H,d7af7b19f7f8def1
+1999-12-04,clubs,england,Sunderland AFC,Chelsea,H,1c0494cfc987fbe2
+1999-12-04,clubs,england,Middlesbrough FC,Bradford City,A,85d3df3134506c2c
+1999-12-04,clubs,england,Bradford City,Middlesbrough FC,H,5458bc90daaf5f72
+1999-12-04,clubs,england,Afc Wimbledon,Watford FC,H,d863e9b57450bd14
+1999-12-03,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+1999-12-03,clubs,germany,Hansa Rostock,MSV Duisburg,A,edef767088fcf0a1
+1999-12-03,clubs,germany,Hamburger SV,Eintracht Frankfurt,H,0dad850772c36082
+1999-12-03,clubs,france,Strasbourg,SC Bastia,H,989ee598a807eef9
+1999-12-03,clubs,france,Saint-Étienne,Nantes,A,3f47b14ab780ae8f
+1999-12-03,clubs,france,Olympique Marseille,Le Havre,H,45f969945a0ae252
+1999-12-03,clubs,france,Montpellier,Girondins Bordeaux,A,443d7ac653a37171
+1999-12-03,clubs,france,Le Havre,Olympique Marseille,A,dcaf867bea8510e3
+1999-12-03,clubs,france,Estac Troyes,Olympique Lyon,A,8cfca02a985fede3
+1999-12-03,clubs,france,CS Sedan,As Nancy,A,b8993cad60f5b619
+1999-12-02,clubs,UEFA EL,Spartak Moskva,Leeds United,H,302b836939dee09c
+1999-12-01,clubs,france,Auxerre,Monaco,A,d7af7b19f7f8def1
+1999-11-28,clubs,turkey,Trabzonspor,Denizlispor,H,1c1547d5b6f6009d
+1999-11-28,clubs,turkey,Samsunspor,Altay Izmir,A,ae9156800b369f56
+1999-11-28,clubs,turkey,Kocaelispor,Istanbulspor,A,23e6e8e445631142
+1999-11-28,clubs,turkey,Istanbulspor,Kocaelispor,H,f2e2226035fd4f9b
+1999-11-28,clubs,turkey,Göztepe,Bursaspor,A,eb1ebbbc20b41e20
+1999-11-28,clubs,turkey,Gaziantepspor,Belediye Vanspor,H,8c2efdad726cc7f7
+1999-11-28,clubs,turkey,Erzurumspor,Galatasaray,A,f52f5365265c7ec0
+1999-11-28,clubs,turkey,Bursaspor,Göztepe,H,7b7562c06b8a1f4a
+1999-11-28,clubs,turkey,Belediye Vanspor,Gaziantepspor,A,5cbbb74f58e60278
+1999-11-28,clubs,turkey,Altay Izmir,Samsunspor,H,3512008f1ede8764
+1999-11-28,clubs,spain,Real Zaragoza,Real Valladolid,H,3aaf22a01a31d948
+1999-11-28,clubs,spain,Real Valladolid,Real Zaragoza,A,483cca08a44a67f8
+1999-11-28,clubs,spain,Real Oviedo,Valencia,H,32ddc885bee8f483
+1999-11-28,clubs,spain,Real Betis,Racing Santander,A,e806e84eefcce3ca
+1999-11-28,clubs,spain,Rayo Vallecano,Athletic Club,H,8642602af03ae69f
+1999-11-28,clubs,spain,Racing Santander,Real Betis,H,9f3dd6df9820a704
+1999-11-28,clubs,spain,Mallorca,FC Barcelona,H,8c73dae68966f7e1
+1999-11-28,clubs,spain,FC Barcelona,Mallorca,A,cda1ea80c0f786c0
+1999-11-28,clubs,spain,Espanyol,Deportivo Alavés,H,a5f4b83ebe727ff6
+1999-11-28,clubs,spain,Deportivo La Coruna,Atlético Madrid,A,998b67da988e154f
+1999-11-28,clubs,spain,Deportivo Alavés,Espanyol,A,f4d7f7b76713f15e
+1999-11-28,clubs,spain,Celta de Vigo,Real Madrid,H,12b31b4dfb4f7b0d
+1999-11-28,clubs,spain,CD Numancia,Real Sociedad,A,36977a32ae507aea
+1999-11-28,clubs,italy,Venezia,Lecce,A,d2819465319d1016
+1999-11-28,clubs,italy,Reggina Calcio,Inter,H,48c3eac51ea31e73
+1999-11-28,clubs,italy,Parma,Milan,A,2b8e14b5da096260
+1999-11-28,clubs,italy,Lecce,Venezia,H,a89b8409c1616393
+1999-11-28,clubs,italy,Cagliari,As Bari,H,2f332565ffb7a651
+1999-11-28,clubs,italy,As Bari,Cagliari,A,f13d9b6fa3b70646
+1999-11-28,clubs,italy,Ac Perugia Calcio,Torino,A,5a259d9a9a4b5e38
+1999-11-28,clubs,germany,Werder Bremen,Hamburger SV,H,82a910ea542872b8
+1999-11-28,clubs,germany,Hamburger SV,Werder Bremen,A,0dad850772c36082
+1999-11-28,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+1999-11-28,clubs,france,CS Sedan,Nantes,H,b8993cad60f5b619
+1999-11-28,clubs,england,Derby County,Arsenal FC,A,7d9bae45012f92c8
+1999-11-28,clubs,england,Bradford City,Chelsea,A,5458bc90daaf5f72
+1999-11-27,clubs,turkey,Genclerbirligi,Adanaspor,A,015743e659748b35
+1999-11-27,clubs,turkey,Antalyaspor,Fenerbahçe,H,0f331d8ff8f7030c
+1999-11-27,clubs,turkey,Adanaspor,Genclerbirligi,H,68aa0c41e6ebb1bf
+1999-11-27,clubs,spain,Sevilla,Malaga CF,H,ef97e4a2ea8c284e
+1999-11-27,clubs,spain,Malaga CF,Sevilla,A,910a80f25c09dd58
+1999-11-27,clubs,italy,Piacenza Calcio,Hellas Verona,H,e5205ba2a0882c73
+1999-11-27,clubs,italy,Bologna,Acf Fiorentina,H,6f8799f9a814f326
+1999-11-27,clubs,germany,Wolfsburg,Hertha BSC Berlin,H,193e6f3a65c9e26d
+1999-11-27,clubs,germany,TSV 1860 Muenchen,Bayern München,H,2e26dc66c06de224
+1999-11-27,clubs,germany,Hansa Rostock,Spvgg Unterhaching,H,edef767088fcf0a1
+1999-11-27,clubs,germany,Arminia Bielefeld,Bayer Leverkusen,H,0c8b655f25d1fccc
+1999-11-27,clubs,france,Strasbourg,Saint-Étienne,A,989ee598a807eef9
+1999-11-27,clubs,france,Saint-Étienne,Strasbourg,H,3f47b14ab780ae8f
+1999-11-27,clubs,france,Olympique Marseille,As Nancy,A,45f969945a0ae252
+1999-11-27,clubs,france,Montpellier,PSG,H,443d7ac653a37171
+1999-11-27,clubs,france,Le Havre,Monaco,H,dcaf867bea8510e3
+1999-11-27,clubs,france,FC Metz,Estac Troyes,A,31dceea6663d8e3c
+1999-11-27,clubs,france,Estac Troyes,FC Metz,H,8cfca02a985fede3
+1999-11-27,clubs,france,Auxerre,Rennes,A,d7af7b19f7f8def1
+1999-11-27,clubs,england,Sunderland AFC,Watford FC,A,1c0494cfc987fbe2
+1999-11-27,clubs,england,Middlesbrough FC,Afc Wimbledon,H,85d3df3134506c2c
+1999-11-27,clubs,england,Afc Wimbledon,Middlesbrough FC,A,d863e9b57450bd14
+1999-11-26,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+1999-11-26,clubs,turkey,Beşiktaş,Mke Ankaraguecue,A,300d2235840cd74a
+1999-11-26,clubs,germany,Stuttgart,Freiburg,A,b51c28406af491db
+1999-11-26,clubs,germany,SSV Ulm 1846,FC Schalke 04,H,392e0d513ae8d7e2
+1999-11-25,clubs,UEFA EL,Werder Bremen,Olympique Lyon,A,82a910ea542872b8
+1999-11-25,clubs,UEFA EL,Sturm Graz,Parma,A,611f269792360fe8
+1999-11-25,clubs,UEFA EL,Rangers,Borussia Dortmund,H,33cfe3facc380ec0
+1999-11-25,clubs,UEFA EL,Parma,Sturm Graz,H,2b8e14b5da096260
+1999-11-25,clubs,UEFA EL,Panathinaikos,Deportivo La Coruna,A,f590bb2f39f34480
+1999-11-25,clubs,UEFA EL,Mallorca,Ajax,A,8c73dae68966f7e1
+1999-11-25,clubs,UEFA EL,Lens,1 FC Kaiserslautern,H,b6cd71cad93bcccc
+1999-11-25,clubs,UEFA EL,FCSB,Slavia Praha,A,61f61d9c3b2878c0
+1999-11-25,clubs,UEFA EL,Deportivo La Coruna,Panathinaikos,H,998b67da988e154f
+1999-11-25,clubs,UEFA EL,Celta de Vigo,Benfica,H,12b31b4dfb4f7b0d
+1999-11-25,clubs,UEFA EL,Ajax,Mallorca,H,1fc31e3d06584eb6
+1999-11-24,clubs,UEFA CL,Rosenborg,Bayern München,H,839e04def0cc0ebb
+1999-11-24,clubs,UEFA CL,Olympique Marseille,Lazio,H,45f969945a0ae252
+1999-11-24,clubs,UEFA CL,Dynamo Kyiv,Real Madrid,H,6998da47fb409b76
+1999-11-23,clubs,UEFA EL,Wolfsburg,Atlético Madrid,H,193e6f3a65c9e26d
+1999-11-23,clubs,UEFA EL,Bologna,Galatasaray,H,6f8799f9a814f326
+1999-11-23,clubs,UEFA EL,AEK Athens,Monaco,H,d3b80b14d90643e3
+1999-11-23,clubs,UEFA CL,FC Barcelona,Hertha BSC Berlin,A,cda1ea80c0f786c0
+1999-11-22,clubs,spain,Sevilla,Deportivo La Coruna,A,ef97e4a2ea8c284e
+1999-11-22,clubs,spain,Deportivo La Coruna,Sevilla,H,998b67da988e154f
+1999-11-21,clubs,turkey,Trabzonspor,Beşiktaş,A,1c1547d5b6f6009d
+1999-11-21,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+1999-11-21,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+1999-11-21,clubs,turkey,Kocaelispor,Altay Izmir,A,23e6e8e445631142
+1999-11-21,clubs,turkey,Istanbulspor,Belediye Vanspor,A,f2e2226035fd4f9b
+1999-11-21,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,H,015743e659748b35
+1999-11-21,clubs,turkey,Erzurumspor,Adanaspor,H,f52f5365265c7ec0
+1999-11-21,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+1999-11-21,clubs,turkey,Beşiktaş,Trabzonspor,H,300d2235840cd74a
+1999-11-21,clubs,turkey,Belediye Vanspor,Istanbulspor,H,5cbbb74f58e60278
+1999-11-21,clubs,turkey,Altay Izmir,Kocaelispor,H,3512008f1ede8764
+1999-11-21,clubs,turkey,Adanaspor,Erzurumspor,A,68aa0c41e6ebb1bf
+1999-11-21,clubs,spain,Real Zaragoza,Real Betis,A,3aaf22a01a31d948
+1999-11-21,clubs,spain,Real Valladolid,Celta de Vigo,H,483cca08a44a67f8
+1999-11-21,clubs,spain,Real Oviedo,Malaga CF,A,32ddc885bee8f483
+1999-11-21,clubs,spain,Real Betis,Real Zaragoza,H,e806e84eefcce3ca
+1999-11-21,clubs,spain,Rayo Vallecano,CD Numancia,A,8642602af03ae69f
+1999-11-21,clubs,spain,Mallorca,Espanyol,A,8c73dae68966f7e1
+1999-11-21,clubs,spain,Malaga CF,Real Oviedo,H,910a80f25c09dd58
+1999-11-21,clubs,spain,Espanyol,Mallorca,H,a5f4b83ebe727ff6
+1999-11-21,clubs,spain,Celta de Vigo,Real Valladolid,A,12b31b4dfb4f7b0d
+1999-11-21,clubs,spain,CD Numancia,Rayo Vallecano,H,36977a32ae507aea
+1999-11-21,clubs,italy,Venezia,Piacenza Calcio,H,d2819465319d1016
+1999-11-21,clubs,italy,Reggina Calcio,As Bari,A,48c3eac51ea31e73
+1999-11-21,clubs,italy,Piacenza Calcio,Venezia,A,e5205ba2a0882c73
+1999-11-21,clubs,italy,Parma,Cagliari,H,2b8e14b5da096260
+1999-11-21,clubs,italy,Lecce,Inter,A,a89b8409c1616393
+1999-11-21,clubs,italy,Cagliari,Parma,A,2f332565ffb7a651
+1999-11-21,clubs,italy,As Bari,Reggina Calcio,H,f13d9b6fa3b70646
+1999-11-21,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,A,2e26dc66c06de224
+1999-11-21,clubs,germany,Hamburger SV,Arminia Bielefeld,H,0dad850772c36082
+1999-11-21,clubs,germany,Arminia Bielefeld,Hamburger SV,A,0c8b655f25d1fccc
+1999-11-21,clubs,england,Sheffield Wednesday,West Ham United,A,5052776f2d98140c
+1999-11-20,clubs,turkey,Göztepe,Antalyaspor,H,eb1ebbbc20b41e20
+1999-11-20,clubs,turkey,Antalyaspor,Göztepe,A,0f331d8ff8f7030c
+1999-11-20,clubs,spain,FC Barcelona,Valencia,A,cda1ea80c0f786c0
+1999-11-20,clubs,italy,Bologna,Udinese,A,6f8799f9a814f326
+1999-11-20,clubs,italy,Ac Perugia Calcio,Acf Fiorentina,A,5a259d9a9a4b5e38
+1999-11-20,clubs,germany,Wolfsburg,FC Schalke 04,A,193e6f3a65c9e26d
+1999-11-20,clubs,germany,Stuttgart,SSV Ulm 1846,H,b51c28406af491db
+1999-11-20,clubs,germany,SSV Ulm 1846,Stuttgart,A,392e0d513ae8d7e2
+1999-11-20,clubs,germany,Hansa Rostock,Bayer Leverkusen,A,edef767088fcf0a1
+1999-11-20,clubs,france,Olympique Marseille,Auxerre,H,45f969945a0ae252
+1999-11-20,clubs,france,Lens,Olympique Lyon,A,b6cd71cad93bcccc
+1999-11-20,clubs,france,CS Sedan,Monaco,A,b8993cad60f5b619
+1999-11-20,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+1999-11-20,clubs,england,Sunderland AFC,Liverpool,H,1c0494cfc987fbe2
+1999-11-20,clubs,england,Middlesbrough FC,Arsenal FC,A,85d3df3134506c2c
+1999-11-20,clubs,england,Derby County,Manchester United,H,7d9bae45012f92c8
+1999-11-20,clubs,england,Bradford City,Leeds United,A,5458bc90daaf5f72
+1999-11-20,clubs,england,Afc Wimbledon,Leicester City,A,d863e9b57450bd14
+1999-11-19,clubs,turkey,Gaziantepspor,Denizlispor,A,8c2efdad726cc7f7
+1999-11-19,clubs,germany,Werder Bremen,Eintracht Frankfurt,H,82a910ea542872b8
+1999-11-19,clubs,france,Strasbourg,Le Havre,H,989ee598a807eef9
+1999-11-19,clubs,france,Saint-Étienne,Girondins Bordeaux,A,3f47b14ab780ae8f
+1999-11-19,clubs,france,Montpellier,FC Metz,A,443d7ac653a37171
+1999-11-19,clubs,france,Le Havre,Strasbourg,A,dcaf867bea8510e3
+1999-11-19,clubs,france,FC Metz,Montpellier,H,31dceea6663d8e3c
+1999-11-19,clubs,france,Estac Troyes,Rennes,A,8cfca02a985fede3
+1999-11-10,clubs,france,Saint-Étienne,Olympique Lyon,H,3f47b14ab780ae8f
+1999-11-10,clubs,france,Olympique Marseille,Nantes,H,45f969945a0ae252
+1999-11-10,clubs,france,Montpellier,Rennes,H,443d7ac653a37171
+1999-11-10,clubs,france,Lens,PSG,H,b6cd71cad93bcccc
+1999-11-10,clubs,france,Le Havre,Girondins Bordeaux,H,dcaf867bea8510e3
+1999-11-10,clubs,france,FC Metz,SC Bastia,A,31dceea6663d8e3c
+1999-11-10,clubs,france,Estac Troyes,Auxerre,A,8cfca02a985fede3
+1999-11-10,clubs,france,Auxerre,Estac Troyes,H,d7af7b19f7f8def1
+1999-11-09,clubs,france,Strasbourg,CS Sedan,A,989ee598a807eef9
+1999-11-09,clubs,france,CS Sedan,Strasbourg,H,b8993cad60f5b619
+1999-11-07,clubs,spain,Sevilla,Athletic Club,H,ef97e4a2ea8c284e
+1999-11-07,clubs,spain,Real Zaragoza,Deportivo Alavés,H,3aaf22a01a31d948
+1999-11-07,clubs,spain,Real Valladolid,Real Sociedad,A,483cca08a44a67f8
+1999-11-07,clubs,spain,Real Oviedo,Deportivo La Coruna,H,32ddc885bee8f483
+1999-11-07,clubs,spain,Real Betis,Celta de Vigo,A,e806e84eefcce3ca
+1999-11-07,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+1999-11-07,clubs,spain,Mallorca,Valencia,H,8c73dae68966f7e1
+1999-11-07,clubs,spain,Malaga CF,FC Barcelona,A,910a80f25c09dd58
+1999-11-07,clubs,spain,FC Barcelona,Malaga CF,H,cda1ea80c0f786c0
+1999-11-07,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+1999-11-07,clubs,spain,Deportivo La Coruna,Real Oviedo,A,998b67da988e154f
+1999-11-07,clubs,spain,Deportivo Alavés,Real Zaragoza,A,f4d7f7b76713f15e
+1999-11-07,clubs,spain,Celta de Vigo,Real Betis,H,12b31b4dfb4f7b0d
+1999-11-07,clubs,spain,CD Numancia,Atlético Madrid,A,36977a32ae507aea
+1999-11-07,clubs,italy,Venezia,Milan,A,d2819465319d1016
+1999-11-07,clubs,italy,Reggina Calcio,Roma,H,48c3eac51ea31e73
+1999-11-07,clubs,italy,Piacenza Calcio,Parma,H,e5205ba2a0882c73
+1999-11-07,clubs,italy,Parma,Piacenza Calcio,A,2b8e14b5da096260
+1999-11-07,clubs,italy,Lecce,Udinese,H,a89b8409c1616393
+1999-11-07,clubs,italy,Bologna,Inter,H,6f8799f9a814f326
+1999-11-07,clubs,germany,Werder Bremen,Arminia Bielefeld,A,82a910ea542872b8
+1999-11-07,clubs,germany,Arminia Bielefeld,Werder Bremen,H,0c8b655f25d1fccc
+1999-11-07,clubs,france,Olympique Marseille,Monaco,A,45f969945a0ae252
+1999-11-07,clubs,france,Montpellier,Estac Troyes,A,443d7ac653a37171
+1999-11-07,clubs,france,Lens,FC Metz,A,b6cd71cad93bcccc
+1999-11-07,clubs,france,Le Havre,Olympique Lyon,A,dcaf867bea8510e3
+1999-11-07,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1999-11-07,clubs,france,Estac Troyes,Montpellier,H,8cfca02a985fede3
+1999-11-07,clubs,france,Auxerre,Nantes,A,d7af7b19f7f8def1
+1999-11-07,clubs,england,Afc Wimbledon,Leeds United,H,d863e9b57450bd14
+1999-11-06,clubs,spain,Rayo Vallecano,Real Madrid,H,8642602af03ae69f
+1999-11-06,clubs,italy,Cagliari,Acf Fiorentina,H,2f332565ffb7a651
+1999-11-06,clubs,italy,As Bari,Ac Perugia Calcio,A,f13d9b6fa3b70646
+1999-11-06,clubs,italy,Ac Perugia Calcio,As Bari,H,5a259d9a9a4b5e38
+1999-11-06,clubs,germany,Wolfsburg,Stuttgart,H,193e6f3a65c9e26d
+1999-11-06,clubs,germany,TSV 1860 Muenchen,Spvgg Unterhaching,H,2e26dc66c06de224
+1999-11-06,clubs,germany,Stuttgart,Wolfsburg,A,b51c28406af491db
+1999-11-06,clubs,germany,SSV Ulm 1846,Bayern München,H,392e0d513ae8d7e2
+1999-11-06,clubs,france,Strasbourg,As Nancy,H,989ee598a807eef9
+1999-11-06,clubs,france,Saint-Étienne,PSG,A,3f47b14ab780ae8f
+1999-11-06,clubs,france,CS Sedan,Girondins Bordeaux,A,b8993cad60f5b619
+1999-11-06,clubs,england,Sunderland AFC,Middlesbrough FC,A,1c0494cfc987fbe2
+1999-11-06,clubs,england,Sheffield Wednesday,Watford FC,H,5052776f2d98140c
+1999-11-06,clubs,england,Middlesbrough FC,Sunderland AFC,H,85d3df3134506c2c
+1999-11-06,clubs,england,Derby County,Liverpool,A,7d9bae45012f92c8
+1999-11-06,clubs,england,Bradford City,Coventry City,H,5458bc90daaf5f72
+1999-11-05,clubs,germany,Hansa Rostock,Hamburger SV,H,edef767088fcf0a1
+1999-11-05,clubs,germany,Hamburger SV,Hansa Rostock,A,0dad850772c36082
+1999-11-04,clubs,UEFA EL,Zürich,Newcastle United,A,46473448f259731e
+1999-11-04,clubs,UEFA EL,Werder Bremen,Viking,A,82a910ea542872b8
+1999-11-04,clubs,UEFA EL,Vitesse,Lens,H,cafe9140b78a4712
+1999-11-04,clubs,UEFA EL,Viking,Werder Bremen,H,806b8577467856de
+1999-11-04,clubs,UEFA EL,Teplice,Mallorca,A,1eb8f618d53c89b8
+1999-11-04,clubs,UEFA EL,Parma,Helsingborgs If,A,2b8e14b5da096260
+1999-11-04,clubs,UEFA EL,Panathinaikos,Grazer AK,H,f590bb2f39f34480
+1999-11-04,clubs,UEFA EL,PAOK,Benfica,A,f7b8af3fa00ec36f
+1999-11-04,clubs,UEFA EL,Montpellier,Deportivo La Coruna,H,443d7ac653a37171
+1999-11-04,clubs,UEFA EL,Mallorca,Teplice,H,8c73dae68966f7e1
+1999-11-04,clubs,UEFA EL,Levski Sofia,Juventus FC,A,9d30034c2a0948c6
+1999-11-04,clubs,UEFA EL,Lens,Vitesse,A,b6cd71cad93bcccc
+1999-11-04,clubs,UEFA EL,Inter Bratislava,Nantes,A,f10772c255f9eb63
+1999-11-04,clubs,UEFA EL,IFK Göteborg,Roma,A,dba59b9581effe9e
+1999-11-04,clubs,UEFA EL,Helsingborgs If,Parma,H,1cc06778265239d2
+1999-11-04,clubs,UEFA EL,Hapoel Haifa,Ajax,A,5e0bac194198ffc8
+1999-11-04,clubs,UEFA EL,Grazer AK,Panathinaikos,A,0b4bc600dea33039
+1999-11-04,clubs,UEFA EL,Grasshoppers,Slavia Praha,H,52de0be8c9d9ae6d
+1999-11-04,clubs,UEFA EL,FCSB,West Ham United,A,61f61d9c3b2878c0
+1999-11-04,clubs,UEFA EL,Deportivo La Coruna,Montpellier,A,998b67da988e154f
+1999-11-04,clubs,UEFA EL,Celtic,Olympique Lyon,H,5ff21c31a72bcce9
+1999-11-04,clubs,UEFA EL,Celta de Vigo,Aris,H,12b31b4dfb4f7b0d
+1999-11-04,clubs,UEFA EL,Aris,Celta de Vigo,A,4c6589d723287c72
+1999-11-04,clubs,UEFA EL,Amica Wronki,Atlético Madrid,H,16b46f0f8f6ab5b7
+1999-11-04,clubs,UEFA EL,Ajax,Hapoel Haifa,H,1fc31e3d06584eb6
+1999-11-03,clubs,UEFA CL,Spartak Moskva,Sparta Praha,A,302b836939dee09c
+1999-11-03,clubs,UEFA CL,Rangers,Bayern München,A,33cfe3facc380ec0
+1999-11-03,clubs,UEFA CL,Olympiakos Piraeus,Porto,H,91f4d40bc200edee
+1999-11-03,clubs,UEFA CL,Molde,Real Madrid,H,f741f37b8d106e08
+1999-11-02,clubs,UEFA EL,Wolfsburg,Roda JC Kerkrade,H,193e6f3a65c9e26d
+1999-11-02,clubs,UEFA EL,Widzew Łódź,Monaco,A,03ef6d42141b49cd
+1999-11-02,clubs,UEFA EL,Roda JC Kerkrade,Wolfsburg,A,0fb6cb97d117045f
+1999-11-02,clubs,UEFA EL,MTK,AEK Athens,A,e6358c6ac34735b2
+1999-11-02,clubs,UEFA EL,Bologna,Anderlecht,H,6f8799f9a814f326
+1999-11-02,clubs,UEFA EL,Anderlecht,Bologna,A,8e6ad73138ba2487
+1999-11-02,clubs,UEFA EL,AEK Athens,MTK,H,d3b80b14d90643e3
+1999-11-02,clubs,UEFA CL,Sturm Graz,Manchester United,A,611f269792360fe8
+1999-11-02,clubs,UEFA CL,Rosenborg,Feyenoord,A,839e04def0cc0ebb
+1999-11-02,clubs,UEFA CL,Olympique Marseille,Dinamo Zagreb,H,45f969945a0ae252
+1999-11-02,clubs,UEFA CL,Maribor,Bayer Leverkusen,A,08803b56fb2ed427
+1999-11-02,clubs,UEFA CL,FC Barcelona,Acf Fiorentina,A,cda1ea80c0f786c0
+1999-11-02,clubs,UEFA CL,Dynamo Kyiv,Lazio,H,6998da47fb409b76
+1999-11-02,clubs,UEFA CL,Dinamo Zagreb,Olympique Marseille,A,4a4fac4b80fd2147
+1999-11-02,clubs,UEFA CL,Boavista FC,Borussia Dortmund,H,ae581823724356b5
+1999-11-01,clubs,england,Bradford City,Liverpool,A,5458bc90daaf5f72
+1999-10-31,clubs,turkey,Trabzonspor,Genclerbirligi,H,1c1547d5b6f6009d
+1999-10-31,clubs,turkey,Samsunspor,Kocaelispor,H,ae9156800b369f56
+1999-10-31,clubs,turkey,Kocaelispor,Samsunspor,A,23e6e8e445631142
+1999-10-31,clubs,turkey,Istanbulspor,Denizlispor,H,f2e2226035fd4f9b
+1999-10-31,clubs,turkey,Genclerbirligi,Trabzonspor,A,015743e659748b35
+1999-10-31,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1999-10-31,clubs,turkey,Bursaspor,Antalyaspor,A,7b7562c06b8a1f4a
+1999-10-31,clubs,turkey,Beşiktaş,Gaziantepspor,A,300d2235840cd74a
+1999-10-31,clubs,turkey,Belediye Vanspor,Altay Izmir,A,5cbbb74f58e60278
+1999-10-31,clubs,turkey,Antalyaspor,Bursaspor,H,0f331d8ff8f7030c
+1999-10-31,clubs,turkey,Altay Izmir,Belediye Vanspor,H,3512008f1ede8764
+1999-10-31,clubs,spain,Sevilla,CD Numancia,A,ef97e4a2ea8c284e
+1999-10-31,clubs,spain,Real Zaragoza,Espanyol,A,3aaf22a01a31d948
+1999-10-31,clubs,spain,Real Valladolid,Rayo Vallecano,H,483cca08a44a67f8
+1999-10-31,clubs,spain,Real Oviedo,Athletic Club,A,32ddc885bee8f483
+1999-10-31,clubs,spain,Real Betis,Real Sociedad,H,e806e84eefcce3ca
+1999-10-31,clubs,spain,Rayo Vallecano,Real Valladolid,A,8642602af03ae69f
+1999-10-31,clubs,spain,Racing Santander,Mallorca,H,9f3dd6df9820a704
+1999-10-31,clubs,spain,Mallorca,Racing Santander,A,8c73dae68966f7e1
+1999-10-31,clubs,spain,Espanyol,Real Zaragoza,H,a5f4b83ebe727ff6
+1999-10-31,clubs,spain,Deportivo Alavés,Celta de Vigo,H,f4d7f7b76713f15e
+1999-10-31,clubs,spain,Celta de Vigo,Deportivo Alavés,A,12b31b4dfb4f7b0d
+1999-10-31,clubs,spain,CD Numancia,Sevilla,H,36977a32ae507aea
+1999-10-31,clubs,italy,Reggina Calcio,Udinese,A,48c3eac51ea31e73
+1999-10-31,clubs,italy,Piacenza Calcio,Juventus FC,A,e5205ba2a0882c73
+1999-10-31,clubs,italy,Parma,As Bari,H,2b8e14b5da096260
+1999-10-31,clubs,italy,Lecce,Ac Perugia Calcio,H,a89b8409c1616393
+1999-10-31,clubs,italy,Cagliari,Roma,A,2f332565ffb7a651
+1999-10-31,clubs,italy,As Bari,Parma,A,f13d9b6fa3b70646
+1999-10-31,clubs,italy,Ac Perugia Calcio,Lecce,A,5a259d9a9a4b5e38
+1999-10-31,clubs,germany,Stuttgart,1 FC Kaiserslautern,H,b51c28406af491db
+1999-10-31,clubs,france,Lens,Rennes,H,b6cd71cad93bcccc
+1999-10-31,clubs,england,Sunderland AFC,Tottenham Hotspur,H,1c0494cfc987fbe2
+1999-10-30,clubs,turkey,Mke Ankaraguecue,Erzurumspor,H,507b1759dca82a20
+1999-10-30,clubs,turkey,Erzurumspor,Mke Ankaraguecue,A,f52f5365265c7ec0
+1999-10-30,clubs,turkey,Adanaspor,Fenerbahçe,H,68aa0c41e6ebb1bf
+1999-10-30,clubs,spain,Malaga CF,Valencia,H,910a80f25c09dd58
+1999-10-30,clubs,spain,FC Barcelona,Deportivo La Coruna,A,cda1ea80c0f786c0
+1999-10-30,clubs,spain,Deportivo La Coruna,FC Barcelona,H,998b67da988e154f
+1999-10-30,clubs,italy,Bologna,Venezia,A,6f8799f9a814f326
+1999-10-30,clubs,germany,Wolfsburg,Bayern München,A,193e6f3a65c9e26d
+1999-10-30,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,A,2e26dc66c06de224
+1999-10-30,clubs,germany,SSV Ulm 1846,MSV Duisburg,A,392e0d513ae8d7e2
+1999-10-30,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+1999-10-30,clubs,france,Strasbourg,Olympique Marseille,A,989ee598a807eef9
+1999-10-30,clubs,france,Saint-Étienne,FC Metz,H,3f47b14ab780ae8f
+1999-10-30,clubs,france,Olympique Marseille,Strasbourg,H,45f969945a0ae252
+1999-10-30,clubs,france,Montpellier,Auxerre,A,443d7ac653a37171
+1999-10-30,clubs,france,Le Havre,PSG,H,dcaf867bea8510e3
+1999-10-30,clubs,france,FC Metz,Saint-Étienne,A,31dceea6663d8e3c
+1999-10-30,clubs,france,Estac Troyes,SC Bastia,A,8cfca02a985fede3
+1999-10-30,clubs,france,Auxerre,Montpellier,H,d7af7b19f7f8def1
+1999-10-30,clubs,england,Sheffield Wednesday,Leicester City,A,5052776f2d98140c
+1999-10-30,clubs,england,Middlesbrough FC,Everton,H,85d3df3134506c2c
+1999-10-30,clubs,england,Derby County,Chelsea,H,7d9bae45012f92c8
+1999-10-30,clubs,england,Afc Wimbledon,Southampton,H,d863e9b57450bd14
+1999-10-29,clubs,turkey,Göztepe,Galatasaray,A,eb1ebbbc20b41e20
+1999-10-29,clubs,germany,Werder Bremen,Hansa Rostock,H,82a910ea542872b8
+1999-10-29,clubs,germany,Hansa Rostock,Werder Bremen,A,edef767088fcf0a1
+1999-10-29,clubs,germany,Arminia Bielefeld,Eintracht Frankfurt,H,0c8b655f25d1fccc
+1999-10-29,clubs,france,CS Sedan,Olympique Lyon,H,b8993cad60f5b619
+1999-10-28,clubs,UEFA EL,Vitesse,Lens,A,cafe9140b78a4712
+1999-10-28,clubs,UEFA EL,Lens,Vitesse,H,b6cd71cad93bcccc
+1999-10-27,clubs,UEFA CL,Sturm Graz,Olympique Marseille,H,611f269792360fe8
+1999-10-27,clubs,UEFA CL,Rosenborg,Boavista FC,H,839e04def0cc0ebb
+1999-10-27,clubs,UEFA CL,Olympique Marseille,Sturm Graz,A,45f969945a0ae252
+1999-10-27,clubs,UEFA CL,Maribor,Dynamo Kyiv,H,08803b56fb2ed427
+1999-10-27,clubs,UEFA CL,FC Barcelona,AIK,H,cda1ea80c0f786c0
+1999-10-27,clubs,UEFA CL,Dynamo Kyiv,Maribor,A,6998da47fb409b76
+1999-10-27,clubs,UEFA CL,Dinamo Zagreb,Manchester United,H,4a4fac4b80fd2147
+1999-10-27,clubs,UEFA CL,Boavista FC,Rosenborg,A,ae581823724356b5
+1999-10-26,clubs,UEFA CL,Spartak Moskva,Willem II,H,302b836939dee09c
+1999-10-26,clubs,UEFA CL,Rangers,Valencia,H,33cfe3facc380ec0
+1999-10-26,clubs,UEFA CL,Olympiakos Piraeus,Real Madrid,A,91f4d40bc200edee
+1999-10-26,clubs,UEFA CL,Molde,Porto,A,f741f37b8d106e08
+1999-10-25,clubs,england,Derby County,Newcastle United,A,7d9bae45012f92c8
+1999-10-24,clubs,turkey,Trabzonspor,Erzurumspor,A,1c1547d5b6f6009d
+1999-10-24,clubs,turkey,Samsunspor,Antalyaspor,H,ae9156800b369f56
+1999-10-24,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,A,507b1759dca82a20
+1999-10-24,clubs,turkey,Kocaelispor,Belediye Vanspor,A,23e6e8e445631142
+1999-10-24,clubs,turkey,Göztepe,Adanaspor,H,eb1ebbbc20b41e20
+1999-10-24,clubs,turkey,Genclerbirligi,Gaziantepspor,H,015743e659748b35
+1999-10-24,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+1999-10-24,clubs,turkey,Erzurumspor,Trabzonspor,H,f52f5365265c7ec0
+1999-10-24,clubs,turkey,Belediye Vanspor,Kocaelispor,H,5cbbb74f58e60278
+1999-10-24,clubs,turkey,Antalyaspor,Samsunspor,A,0f331d8ff8f7030c
+1999-10-24,clubs,turkey,Altay Izmir,Denizlispor,A,3512008f1ede8764
+1999-10-24,clubs,turkey,Adanaspor,Göztepe,A,68aa0c41e6ebb1bf
+1999-10-24,clubs,spain,Real Zaragoza,Racing Santander,H,3aaf22a01a31d948
+1999-10-24,clubs,spain,Real Valladolid,Atlético Madrid,A,483cca08a44a67f8
+1999-10-24,clubs,spain,Real Oviedo,CD Numancia,H,32ddc885bee8f483
+1999-10-24,clubs,spain,Real Betis,Rayo Vallecano,A,e806e84eefcce3ca
+1999-10-24,clubs,spain,Rayo Vallecano,Real Betis,H,8642602af03ae69f
+1999-10-24,clubs,spain,Racing Santander,Real Zaragoza,A,9f3dd6df9820a704
+1999-10-24,clubs,spain,Mallorca,Malaga CF,H,8c73dae68966f7e1
+1999-10-24,clubs,spain,Malaga CF,Mallorca,A,910a80f25c09dd58
+1999-10-24,clubs,spain,Espanyol,Celta de Vigo,A,a5f4b83ebe727ff6
+1999-10-24,clubs,spain,Deportivo Alavés,Real Sociedad,A,f4d7f7b76713f15e
+1999-10-24,clubs,spain,Celta de Vigo,Espanyol,H,12b31b4dfb4f7b0d
+1999-10-24,clubs,spain,CD Numancia,Real Oviedo,A,36977a32ae507aea
+1999-10-24,clubs,italy,Reggina Calcio,Parma,H,48c3eac51ea31e73
+1999-10-24,clubs,italy,Piacenza Calcio,Acf Fiorentina,H,e5205ba2a0882c73
+1999-10-24,clubs,italy,Parma,Reggina Calcio,A,2b8e14b5da096260
+1999-10-24,clubs,italy,Lecce,Lazio,A,a89b8409c1616393
+1999-10-24,clubs,italy,Cagliari,Udinese,H,2f332565ffb7a651
+1999-10-24,clubs,italy,Bologna,Hellas Verona,H,6f8799f9a814f326
+1999-10-24,clubs,italy,As Bari,Juventus FC,H,f13d9b6fa3b70646
+1999-10-24,clubs,germany,Wolfsburg,MSV Duisburg,H,193e6f3a65c9e26d
+1999-10-24,clubs,germany,Werder Bremen,Borussia Dortmund,A,82a910ea542872b8
+1999-10-24,clubs,france,Strasbourg,Nantes,H,989ee598a807eef9
+1999-10-24,clubs,france,Montpellier,SC Bastia,H,443d7ac653a37171
+1999-10-24,clubs,france,Lens,Estac Troyes,A,b6cd71cad93bcccc
+1999-10-24,clubs,france,Le Havre,FC Metz,A,dcaf867bea8510e3
+1999-10-24,clubs,france,FC Metz,Le Havre,H,31dceea6663d8e3c
+1999-10-24,clubs,france,Estac Troyes,Lens,H,8cfca02a985fede3
+1999-10-24,clubs,france,CS Sedan,PSG,A,b8993cad60f5b619
+1999-10-24,clubs,england,Sunderland AFC,West Ham United,A,1c0494cfc987fbe2
+1999-10-24,clubs,england,Middlesbrough FC,Watford FC,A,85d3df3134506c2c
+1999-10-23,clubs,turkey,Istanbulspor,Beşiktaş,A,f2e2226035fd4f9b
+1999-10-23,clubs,turkey,Beşiktaş,Istanbulspor,H,300d2235840cd74a
+1999-10-23,clubs,spain,Sevilla,Real Madrid,H,ef97e4a2ea8c284e
+1999-10-23,clubs,spain,FC Barcelona,Athletic Club,H,cda1ea80c0f786c0
+1999-10-23,clubs,spain,Deportivo La Coruna,Valencia,A,998b67da988e154f
+1999-10-23,clubs,italy,Ac Perugia Calcio,Venezia,H,5a259d9a9a4b5e38
+1999-10-23,clubs,germany,TSV 1860 Muenchen,Hamburger SV,H,2e26dc66c06de224
+1999-10-23,clubs,germany,Stuttgart,Hertha BSC Berlin,A,b51c28406af491db
+1999-10-23,clubs,germany,SSV Ulm 1846,Spvgg Unterhaching,H,392e0d513ae8d7e2
+1999-10-23,clubs,germany,Hamburger SV,TSV 1860 Muenchen,A,0dad850772c36082
+1999-10-23,clubs,france,Saint-Étienne,Rennes,A,3f47b14ab780ae8f
+1999-10-23,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+1999-10-23,clubs,england,Sheffield Wednesday,Coventry City,H,5052776f2d98140c
+1999-10-23,clubs,england,Bradford City,Leicester City,H,5458bc90daaf5f72
+1999-10-23,clubs,england,Afc Wimbledon,Aston Villa,A,d863e9b57450bd14
+1999-10-22,clubs,turkey,Bursaspor,Galatasaray,H,7b7562c06b8a1f4a
+1999-10-22,clubs,germany,Hansa Rostock,Arminia Bielefeld,H,edef767088fcf0a1
+1999-10-22,clubs,germany,Arminia Bielefeld,Hansa Rostock,A,0c8b655f25d1fccc
+1999-10-21,clubs,UEFA EL,Zürich,Newcastle United,H,46473448f259731e
+1999-10-21,clubs,UEFA EL,Wolfsburg,Roda JC Kerkrade,A,193e6f3a65c9e26d
+1999-10-21,clubs,UEFA EL,Widzew Łódź,Monaco,H,03ef6d42141b49cd
+1999-10-21,clubs,UEFA EL,Werder Bremen,Viking,H,82a910ea542872b8
+1999-10-21,clubs,UEFA EL,Viking,Werder Bremen,A,806b8577467856de
+1999-10-21,clubs,UEFA EL,Teplice,Mallorca,H,1eb8f618d53c89b8
+1999-10-21,clubs,UEFA EL,Roda JC Kerkrade,Wolfsburg,H,0fb6cb97d117045f
+1999-10-21,clubs,UEFA EL,Parma,Helsingborgs If,H,2b8e14b5da096260
+1999-10-21,clubs,UEFA EL,Panathinaikos,Grazer AK,A,f590bb2f39f34480
+1999-10-21,clubs,UEFA EL,PAOK,Benfica,H,f7b8af3fa00ec36f
+1999-10-21,clubs,UEFA EL,Mallorca,Teplice,A,8c73dae68966f7e1
+1999-10-21,clubs,UEFA EL,MTK,AEK Athens,H,e6358c6ac34735b2
+1999-10-21,clubs,UEFA EL,Levski Sofia,Juventus FC,H,9d30034c2a0948c6
+1999-10-21,clubs,UEFA EL,Inter Bratislava,Nantes,H,f10772c255f9eb63
+1999-10-21,clubs,UEFA EL,IFK Göteborg,Roma,H,dba59b9581effe9e
+1999-10-21,clubs,UEFA EL,Helsingborgs If,Parma,A,1cc06778265239d2
+1999-10-21,clubs,UEFA EL,Hapoel Haifa,Ajax,H,5e0bac194198ffc8
+1999-10-21,clubs,UEFA EL,Grazer AK,Panathinaikos,H,0b4bc600dea33039
+1999-10-21,clubs,UEFA EL,Grasshoppers,Slavia Praha,A,52de0be8c9d9ae6d
+1999-10-21,clubs,UEFA EL,FCSB,West Ham United,H,61f61d9c3b2878c0
+1999-10-21,clubs,UEFA EL,Celtic,Olympique Lyon,A,5ff21c31a72bcce9
+1999-10-21,clubs,UEFA EL,Bologna,Anderlecht,A,6f8799f9a814f326
+1999-10-21,clubs,UEFA EL,Anderlecht,Bologna,H,8e6ad73138ba2487
+1999-10-21,clubs,UEFA EL,Amica Wronki,Atlético Madrid,A,16b46f0f8f6ab5b7
+1999-10-21,clubs,UEFA EL,Ajax,Hapoel Haifa,A,1fc31e3d06584eb6
+1999-10-21,clubs,UEFA EL,AEK Athens,MTK,A,d3b80b14d90643e3
+1999-10-20,clubs,UEFA CL,Spartak Moskva,Girondins Bordeaux,H,302b836939dee09c
+1999-10-20,clubs,UEFA CL,Rangers,PSV,H,33cfe3facc380ec0
+1999-10-20,clubs,UEFA CL,Olympiakos Piraeus,Molde,A,91f4d40bc200edee
+1999-10-20,clubs,UEFA CL,Molde,Olympiakos Piraeus,H,f741f37b8d106e08
+1999-10-19,clubs,UEFA EL,Montpellier,Deportivo La Coruna,A,443d7ac653a37171
+1999-10-19,clubs,UEFA EL,Deportivo La Coruna,Montpellier,H,998b67da988e154f
+1999-10-19,clubs,UEFA EL,Celta de Vigo,Aris,A,12b31b4dfb4f7b0d
+1999-10-19,clubs,UEFA EL,Aris,Celta de Vigo,H,4c6589d723287c72
+1999-10-19,clubs,UEFA CL,Sturm Graz,Dinamo Zagreb,H,611f269792360fe8
+1999-10-19,clubs,UEFA CL,Rosenborg,Borussia Dortmund,A,839e04def0cc0ebb
+1999-10-19,clubs,UEFA CL,Olympique Marseille,Manchester United,H,45f969945a0ae252
+1999-10-19,clubs,UEFA CL,Maribor,Lazio,H,08803b56fb2ed427
+1999-10-19,clubs,UEFA CL,FC Barcelona,Arsenal FC,A,cda1ea80c0f786c0
+1999-10-19,clubs,UEFA CL,Dynamo Kyiv,Bayer Leverkusen,H,6998da47fb409b76
+1999-10-19,clubs,UEFA CL,Dinamo Zagreb,Sturm Graz,A,4a4fac4b80fd2147
+1999-10-19,clubs,UEFA CL,Boavista FC,Feyenoord,A,ae581823724356b5
+1999-10-18,clubs,england,Sunderland AFC,Aston Villa,H,1c0494cfc987fbe2
+1999-10-17,clubs,turkey,Samsunspor,Belediye Vanspor,A,ae9156800b369f56
+1999-10-17,clubs,turkey,Kocaelispor,Denizlispor,A,23e6e8e445631142
+1999-10-17,clubs,turkey,Istanbulspor,Genclerbirligi,H,f2e2226035fd4f9b
+1999-10-17,clubs,turkey,Genclerbirligi,Istanbulspor,A,015743e659748b35
+1999-10-17,clubs,turkey,Gaziantepspor,Erzurumspor,H,8c2efdad726cc7f7
+1999-10-17,clubs,turkey,Erzurumspor,Gaziantepspor,A,f52f5365265c7ec0
+1999-10-17,clubs,turkey,Bursaspor,Adanaspor,A,7b7562c06b8a1f4a
+1999-10-17,clubs,turkey,Beşiktaş,Altay Izmir,A,300d2235840cd74a
+1999-10-17,clubs,turkey,Belediye Vanspor,Samsunspor,H,5cbbb74f58e60278
+1999-10-17,clubs,turkey,Altay Izmir,Beşiktaş,H,3512008f1ede8764
+1999-10-17,clubs,turkey,Adanaspor,Bursaspor,H,68aa0c41e6ebb1bf
+1999-10-17,clubs,spain,Sevilla,Real Valladolid,A,ef97e4a2ea8c284e
+1999-10-17,clubs,spain,Real Zaragoza,Mallorca,H,3aaf22a01a31d948
+1999-10-17,clubs,spain,Real Valladolid,Sevilla,H,483cca08a44a67f8
+1999-10-17,clubs,spain,Real Betis,Atlético Madrid,H,e806e84eefcce3ca
+1999-10-17,clubs,spain,Rayo Vallecano,Deportivo Alavés,A,8642602af03ae69f
+1999-10-17,clubs,spain,Mallorca,Real Zaragoza,A,8c73dae68966f7e1
+1999-10-17,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1999-10-17,clubs,spain,Deportivo Alavés,Rayo Vallecano,H,f4d7f7b76713f15e
+1999-10-17,clubs,italy,Reggina Calcio,Lecce,A,48c3eac51ea31e73
+1999-10-17,clubs,italy,Piacenza Calcio,Bologna,H,e5205ba2a0882c73
+1999-10-17,clubs,italy,Lecce,Reggina Calcio,H,a89b8409c1616393
+1999-10-17,clubs,italy,Cagliari,Milan,A,2f332565ffb7a651
+1999-10-17,clubs,italy,Bologna,Piacenza Calcio,A,6f8799f9a814f326
+1999-10-17,clubs,italy,As Bari,Torino,A,f13d9b6fa3b70646
+1999-10-17,clubs,italy,Ac Perugia Calcio,Hellas Verona,A,5a259d9a9a4b5e38
+1999-10-17,clubs,germany,Wolfsburg,Spvgg Unterhaching,A,193e6f3a65c9e26d
+1999-10-17,clubs,germany,Stuttgart,FC Schalke 04,H,b51c28406af491db
+1999-10-17,clubs,france,FC Metz,CS Sedan,A,31dceea6663d8e3c
+1999-10-17,clubs,france,CS Sedan,FC Metz,H,b8993cad60f5b619
+1999-10-17,clubs,england,Middlesbrough FC,West Ham United,H,85d3df3134506c2c
+1999-10-16,clubs,turkey,Trabzonspor,Fenerbahçe,H,1c1547d5b6f6009d
+1999-10-16,clubs,turkey,Mke Ankaraguecue,Göztepe,H,507b1759dca82a20
+1999-10-16,clubs,turkey,Göztepe,Mke Ankaraguecue,A,eb1ebbbc20b41e20
+1999-10-16,clubs,spain,Real Oviedo,Real Madrid,A,32ddc885bee8f483
+1999-10-16,clubs,spain,Racing Santander,Celta de Vigo,H,9f3dd6df9820a704
+1999-10-16,clubs,spain,Malaga CF,Deportivo La Coruna,A,910a80f25c09dd58
+1999-10-16,clubs,spain,FC Barcelona,CD Numancia,A,cda1ea80c0f786c0
+1999-10-16,clubs,spain,Deportivo La Coruna,Malaga CF,H,998b67da988e154f
+1999-10-16,clubs,spain,Celta de Vigo,Racing Santander,A,12b31b4dfb4f7b0d
+1999-10-16,clubs,spain,CD Numancia,FC Barcelona,H,36977a32ae507aea
+1999-10-16,clubs,italy,Parma,Acf Fiorentina,A,2b8e14b5da096260
+1999-10-16,clubs,germany,Werder Bremen,TSV 1860 Muenchen,H,82a910ea542872b8
+1999-10-16,clubs,germany,TSV 1860 Muenchen,Werder Bremen,A,2e26dc66c06de224
+1999-10-16,clubs,germany,Hansa Rostock,Eintracht Frankfurt,H,edef767088fcf0a1
+1999-10-16,clubs,germany,Hamburger SV,Freiburg,H,0dad850772c36082
+1999-10-16,clubs,france,Strasbourg,Monaco,A,989ee598a807eef9
+1999-10-16,clubs,france,Saint-Étienne,Estac Troyes,H,3f47b14ab780ae8f
+1999-10-16,clubs,france,Montpellier,Lens,A,443d7ac653a37171
+1999-10-16,clubs,france,Lens,Montpellier,H,b6cd71cad93bcccc
+1999-10-16,clubs,france,Le Havre,Rennes,H,dcaf867bea8510e3
+1999-10-16,clubs,france,Estac Troyes,Saint-Étienne,A,8cfca02a985fede3
+1999-10-16,clubs,france,Auxerre,SC Bastia,H,d7af7b19f7f8def1
+1999-10-16,clubs,england,Sheffield Wednesday,Leeds United,A,5052776f2d98140c
+1999-10-16,clubs,england,Derby County,Tottenham Hotspur,H,7d9bae45012f92c8
+1999-10-16,clubs,england,Bradford City,Afc Wimbledon,A,5458bc90daaf5f72
+1999-10-16,clubs,england,Afc Wimbledon,Bradford City,H,d863e9b57450bd14
+1999-10-15,clubs,turkey,Antalyaspor,Galatasaray,A,0f331d8ff8f7030c
+1999-10-15,clubs,germany,SSV Ulm 1846,Bayer Leverkusen,A,392e0d513ae8d7e2
+1999-10-15,clubs,germany,Arminia Bielefeld,Borussia Dortmund,H,0c8b655f25d1fccc
+1999-10-15,clubs,france,Olympique Marseille,Olympique Lyon,H,45f969945a0ae252
+1999-10-13,clubs,spain,Real Zaragoza,Celta de Vigo,A,3aaf22a01a31d948
+1999-10-13,clubs,spain,Real Valladolid,Real Oviedo,A,483cca08a44a67f8
+1999-10-13,clubs,spain,Real Oviedo,Real Valladolid,H,32ddc885bee8f483
+1999-10-13,clubs,spain,Rayo Vallecano,Espanyol,H,8642602af03ae69f
+1999-10-13,clubs,spain,Racing Santander,Real Sociedad,A,9f3dd6df9820a704
+1999-10-13,clubs,spain,FC Barcelona,Real Madrid,H,cda1ea80c0f786c0
+1999-10-13,clubs,spain,Espanyol,Rayo Vallecano,A,a5f4b83ebe727ff6
+1999-10-13,clubs,spain,Celta de Vigo,Real Zaragoza,H,12b31b4dfb4f7b0d
+1999-10-13,clubs,spain,CD Numancia,Valencia,A,36977a32ae507aea
+1999-10-13,clubs,france,Strasbourg,Auxerre,H,989ee598a807eef9
+1999-10-13,clubs,france,Saint-Étienne,Montpellier,A,3f47b14ab780ae8f
+1999-10-13,clubs,france,Montpellier,Saint-Étienne,H,443d7ac653a37171
+1999-10-13,clubs,france,Lens,SC Bastia,A,b6cd71cad93bcccc
+1999-10-13,clubs,france,Le Havre,Estac Troyes,A,dcaf867bea8510e3
+1999-10-13,clubs,france,FC Metz,As Nancy,H,31dceea6663d8e3c
+1999-10-13,clubs,france,Estac Troyes,Le Havre,H,8cfca02a985fede3
+1999-10-13,clubs,france,CS Sedan,Rennes,A,b8993cad60f5b619
+1999-10-13,clubs,france,Auxerre,Strasbourg,A,d7af7b19f7f8def1
+1999-10-12,clubs,spain,Sevilla,Real Betis,H,ef97e4a2ea8c284e
+1999-10-12,clubs,spain,Real Betis,Sevilla,A,e806e84eefcce3ca
+1999-10-12,clubs,spain,Mallorca,Deportivo La Coruna,H,8c73dae68966f7e1
+1999-10-12,clubs,spain,Malaga CF,Athletic Club,H,910a80f25c09dd58
+1999-10-12,clubs,spain,Deportivo La Coruna,Mallorca,A,998b67da988e154f
+1999-10-12,clubs,france,Olympique Marseille,PSG,A,45f969945a0ae252
+1999-10-11,clubs,spain,Deportivo Alavés,Atlético Madrid,A,f4d7f7b76713f15e
+1999-10-04,clubs,england,Derby County,Southampton,A,7d9bae45012f92c8
+1999-10-03,clubs,spain,Sevilla,Deportivo Alavés,A,ef97e4a2ea8c284e
+1999-10-03,clubs,spain,Real Zaragoza,Real Sociedad,H,3aaf22a01a31d948
+1999-10-03,clubs,spain,Real Oviedo,Real Betis,A,32ddc885bee8f483
+1999-10-03,clubs,spain,Real Betis,Real Oviedo,H,e806e84eefcce3ca
+1999-10-03,clubs,spain,Rayo Vallecano,Racing Santander,A,8642602af03ae69f
+1999-10-03,clubs,spain,Racing Santander,Rayo Vallecano,H,9f3dd6df9820a704
+1999-10-03,clubs,spain,Mallorca,Celta de Vigo,A,8c73dae68966f7e1
+1999-10-03,clubs,spain,Espanyol,Atlético Madrid,H,a5f4b83ebe727ff6
+1999-10-03,clubs,spain,Deportivo La Coruna,Athletic Club,A,998b67da988e154f
+1999-10-03,clubs,spain,Deportivo Alavés,Sevilla,H,f4d7f7b76713f15e
+1999-10-03,clubs,spain,Celta de Vigo,Mallorca,H,12b31b4dfb4f7b0d
+1999-10-03,clubs,italy,Reggina Calcio,Ac Perugia Calcio,A,48c3eac51ea31e73
+1999-10-03,clubs,italy,Parma,Hellas Verona,H,2b8e14b5da096260
+1999-10-03,clubs,italy,Lecce,Bologna,A,a89b8409c1616393
+1999-10-03,clubs,italy,Bologna,Lecce,H,6f8799f9a814f326
+1999-10-03,clubs,italy,As Bari,Udinese,H,f13d9b6fa3b70646
+1999-10-03,clubs,italy,Ac Perugia Calcio,Reggina Calcio,H,5a259d9a9a4b5e38
+1999-10-03,clubs,germany,Werder Bremen,Freiburg,A,82a910ea542872b8
+1999-10-03,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+1999-10-03,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+1999-10-03,clubs,england,Middlesbrough FC,Newcastle United,A,85d3df3134506c2c
+1999-10-02,clubs,spain,Real Valladolid,FC Barcelona,H,483cca08a44a67f8
+1999-10-02,clubs,spain,Malaga CF,CD Numancia,A,910a80f25c09dd58
+1999-10-02,clubs,spain,FC Barcelona,Real Valladolid,A,cda1ea80c0f786c0
+1999-10-02,clubs,spain,CD Numancia,Malaga CF,H,36977a32ae507aea
+1999-10-02,clubs,italy,Piacenza Calcio,Inter,A,e5205ba2a0882c73
+1999-10-02,clubs,italy,Cagliari,Torino,H,2f332565ffb7a651
+1999-10-02,clubs,germany,Wolfsburg,Bayer Leverkusen,H,193e6f3a65c9e26d
+1999-10-02,clubs,germany,SSV Ulm 1846,Hamburger SV,H,392e0d513ae8d7e2
+1999-10-02,clubs,germany,Hansa Rostock,Borussia Dortmund,A,edef767088fcf0a1
+1999-10-02,clubs,germany,Hamburger SV,SSV Ulm 1846,A,0dad850772c36082
+1999-10-02,clubs,france,Strasbourg,Girondins Bordeaux,H,989ee598a807eef9
+1999-10-02,clubs,france,Saint-Étienne,SC Bastia,H,3f47b14ab780ae8f
+1999-10-02,clubs,france,Olympique Marseille,FC Metz,H,45f969945a0ae252
+1999-10-02,clubs,france,Montpellier,Le Havre,A,443d7ac653a37171
+1999-10-02,clubs,france,Le Havre,Montpellier,H,dcaf867bea8510e3
+1999-10-02,clubs,france,FC Metz,Olympique Marseille,A,31dceea6663d8e3c
+1999-10-02,clubs,france,Estac Troyes,CS Sedan,A,8cfca02a985fede3
+1999-10-02,clubs,france,CS Sedan,Estac Troyes,H,b8993cad60f5b619
+1999-10-02,clubs,england,Sunderland AFC,Bradford City,A,1c0494cfc987fbe2
+1999-10-02,clubs,england,Sheffield Wednesday,Afc Wimbledon,H,5052776f2d98140c
+1999-10-02,clubs,england,Bradford City,Sunderland AFC,H,5458bc90daaf5f72
+1999-10-02,clubs,england,Afc Wimbledon,Sheffield Wednesday,A,d863e9b57450bd14
+1999-10-01,clubs,germany,TSV 1860 Muenchen,Arminia Bielefeld,H,2e26dc66c06de224
+1999-10-01,clubs,germany,Stuttgart,Eintracht Frankfurt,A,b51c28406af491db
+1999-10-01,clubs,germany,Arminia Bielefeld,TSV 1860 Muenchen,A,0c8b655f25d1fccc
+1999-09-30,clubs,UEFA EL,Zürich,Lierse SK,A,46473448f259731e
+1999-09-30,clubs,UEFA EL,Zimbru,Tottenham Hotspur,H,362e777c72069396
+1999-09-30,clubs,UEFA EL,Zenit,Bologna,A,5d5d2bfa8962df8a
+1999-09-30,clubs,UEFA EL,Widzew Łódź,Skonto FC,H,03ef6d42141b49cd
+1999-09-30,clubs,UEFA EL,Werder Bremen,Bodø / Glimt,H,82a910ea542872b8
+1999-09-30,clubs,UEFA EL,Vojvodina,Slavia Praha,A,0e296585a78efbef
+1999-09-30,clubs,UEFA EL,Vitoria Setubal,Roma,H,b5362d04e01eb03a
+1999-09-30,clubs,UEFA EL,Vitesse,SC Beira Mar,H,cafe9140b78a4712
+1999-09-30,clubs,UEFA EL,Viking,Sporting CP,A,806b8577467856de
+1999-09-30,clubs,UEFA EL,Torpedo Kutaisi,AEK Athens,A,0ad4ac452166c708
+1999-09-30,clubs,UEFA EL,Teplice,Ferencváros,A,1eb8f618d53c89b8
+1999-09-30,clubs,UEFA EL,Stabaek If,Deportivo La Coruna,A,b9a826ec322abf81
+1999-09-30,clubs,UEFA EL,St. Johnstone,Monaco,H,887003275c4a5358
+1999-09-30,clubs,UEFA EL,Sporting CP,Viking,H,8dee6fc1aa3a07ce
+1999-09-30,clubs,UEFA EL,Spartak Trnava,Grazer AK,H,8441a7a8b92b68d6
+1999-09-30,clubs,UEFA EL,Skonto FC,Widzew Łódź,A,8ff260d22852860e
+1999-09-30,clubs,UEFA EL,Sigma Olomouc,Mallorca,A,64648ab43d848de3
+1999-09-30,clubs,UEFA EL,Shakhtar Donetsk,Roda JC Kerkrade,H,339d7e950a19cf99
+1999-09-30,clubs,UEFA EL,Servette,Aris,H,2cc67438532141b2
+1999-09-30,clubs,UEFA EL,SC Beira Mar,Vitesse,A,93454227642c4083
+1999-09-30,clubs,UEFA EL,Roda JC Kerkrade,Shakhtar Donetsk,A,0fb6cb97d117045f
+1999-09-30,clubs,UEFA EL,Rapid,Inter Bratislava,H,9e6d3bf81ac871b7
+1999-09-30,clubs,UEFA EL,Partizan,Leeds United,A,f4f9bdfae92795bd
+1999-09-30,clubs,UEFA EL,Parma,FK Krivbas,A,2b8e14b5da096260
+1999-09-30,clubs,UEFA EL,Panathinaikos,Nd Gorica,H,f590bb2f39f34480
+1999-09-30,clubs,UEFA EL,PAOK,Lokomotiv Tbilisi,H,f7b8af3fa00ec36f
+1999-09-30,clubs,UEFA EL,Osijek,West Ham United,H,2edae2a4907a7e71
+1999-09-30,clubs,UEFA EL,Omonia Nicosia,Juventus FC,A,af37f7ccc36d78cf
+1999-09-30,clubs,UEFA EL,Olimpija,Anderlecht,H,46987507449139f8
+1999-09-30,clubs,UEFA EL,Nd Gorica,Panathinaikos,A,f90ce452ee2ba843
+1999-09-30,clubs,UEFA EL,Mke Ankaraguecue,Atlético Madrid,H,507b1759dca82a20
+1999-09-30,clubs,UEFA EL,Mallorca,Sigma Olomouc,H,8c73dae68966f7e1
+1999-09-30,clubs,UEFA EL,Maccabi Tel Aviv,Lens,A,8d812254e1e740c7
+1999-09-30,clubs,UEFA EL,MTK,Fenerbahçe,A,e6358c6ac34735b2
+1999-09-30,clubs,UEFA EL,Lyngby,Lokomotiv Moskva,A,afd642a86a11ecce
+1999-09-30,clubs,UEFA EL,Lokomotiv Tbilisi,PAOK,A,6b7ef2a55c7433d7
+1999-09-30,clubs,UEFA EL,Lierse SK,Zürich,H,760cc0f2fc0b1f04
+1999-09-30,clubs,UEFA EL,Levski Sofia,Hajduk Split,H,9d30034c2a0948c6
+1999-09-30,clubs,UEFA EL,Lens,Maccabi Tel Aviv,H,b6cd71cad93bcccc
+1999-09-30,clubs,UEFA EL,Lech Poznań,IFK Göteborg,A,e2e206058c8e7382
+1999-09-30,clubs,UEFA EL,Lausanne-Sport,Celta de Vigo,A,dd7462b00afea2b6
+1999-09-30,clubs,UEFA EL,Kilmarnock,1 FC Kaiserslautern,H,16715e1d86d23c13
+1999-09-30,clubs,UEFA EL,Karpaty Lviv,Helsingborgs If,H,3607f8918b5bb4fd
+1999-09-30,clubs,UEFA EL,Ionikos Nikea,Nantes,A,6d5f5caf424c1571
+1999-09-30,clubs,UEFA EL,Inter Bratislava,Rapid,A,f10772c255f9eb63
+1999-09-30,clubs,UEFA EL,IFK Göteborg,Lech Poznań,H,dba59b9581effe9e
+1999-09-30,clubs,UEFA EL,Helsingborgs If,Karpaty Lviv,A,1cc06778265239d2
+1999-09-30,clubs,UEFA EL,Hapoel Tel Aviv,Celtic,H,9217d3c4aee93e1a
+1999-09-30,clubs,UEFA EL,Hapoel Haifa,Club Brugge,A,5e0bac194198ffc8
+1999-09-30,clubs,UEFA EL,Hajduk Split,Levski Sofia,A,c777cd223b90b9de
+1999-09-30,clubs,UEFA EL,HJK,Olympique Lyon,A,64c5c8f59a86938d
+1999-09-30,clubs,UEFA EL,Grazer AK,Spartak Trnava,A,0b4bc600dea33039
+1999-09-30,clubs,UEFA EL,Grasshoppers,Akademisk Bk,H,52de0be8c9d9ae6d
+1999-09-30,clubs,UEFA EL,Ferencváros,Teplice,H,91eb5999f9cb9483
+1999-09-30,clubs,UEFA EL,FK Krivbas,Parma,H,62399535685df742
+1999-09-30,clubs,UEFA EL,Dukla Banska Bystrica,Ajax,H,3b625e9770a2cfbb
+1999-09-30,clubs,UEFA EL,Dinamo Bucureşti,Benfica,H,3d047f8a1c462581
+1999-09-30,clubs,UEFA EL,Deportivo La Coruna,Stabaek If,H,998b67da988e154f
+1999-09-30,clubs,UEFA EL,Club Brugge,Hapoel Haifa,H,5e38d613966d61f3
+1999-09-30,clubs,UEFA EL,Celtic,Hapoel Tel Aviv,A,5ff21c31a72bcce9
+1999-09-30,clubs,UEFA EL,Celta de Vigo,Lausanne-Sport,H,12b31b4dfb4f7b0d
+1999-09-30,clubs,UEFA EL,CSKA Sofia,Newcastle United,A,dac3a5dcc48cb13f
+1999-09-30,clubs,UEFA EL,Brøndby,Amica Wronki,H,0791c7761ef197dc
+1999-09-30,clubs,UEFA EL,Bologna,Zenit,H,6f8799f9a814f326
+1999-09-30,clubs,UEFA EL,Bodø / Glimt,Werder Bremen,A,d994a62450ef104e
+1999-09-30,clubs,UEFA EL,Aris,Servette,A,4c6589d723287c72
+1999-09-30,clubs,UEFA EL,Anorthosis,Legia Warszawa,A,e385626a3c41c00f
+1999-09-30,clubs,UEFA EL,Anderlecht,Olimpija,A,8e6ad73138ba2487
+1999-09-30,clubs,UEFA EL,Amica Wronki,Brøndby,A,16b46f0f8f6ab5b7
+1999-09-30,clubs,UEFA EL,Akademisk Bk,Grasshoppers,A,015c0c80b15c694f
+1999-09-30,clubs,UEFA EL,Ajax,Dukla Banska Bystrica,A,1fc31e3d06584eb6
+1999-09-30,clubs,UEFA EL,AaB,Udinese,H,acf0211fb3126026
+1999-09-30,clubs,UEFA EL,AEK Athens,Torpedo Kutaisi,H,d3b80b14d90643e3
+1999-09-29,clubs,UEFA CL,Sturm Graz,Dinamo Zagreb,A,611f269792360fe8
+1999-09-29,clubs,UEFA CL,Rosenborg,Borussia Dortmund,H,839e04def0cc0ebb
+1999-09-29,clubs,UEFA CL,Olympique Marseille,Manchester United,A,45f969945a0ae252
+1999-09-29,clubs,UEFA CL,Maribor,Lazio,A,08803b56fb2ed427
+1999-09-29,clubs,UEFA CL,FC Barcelona,Arsenal FC,H,cda1ea80c0f786c0
+1999-09-29,clubs,UEFA CL,Dynamo Kyiv,Bayer Leverkusen,A,6998da47fb409b76
+1999-09-29,clubs,UEFA CL,Dinamo Zagreb,Sturm Graz,H,4a4fac4b80fd2147
+1999-09-29,clubs,UEFA CL,Boavista FC,Feyenoord,H,ae581823724356b5
+1999-09-28,clubs,UEFA EL,Wolfsburg,Debrecen,A,193e6f3a65c9e26d
+1999-09-28,clubs,UEFA EL,Montpellier,Crvena zvezda,H,443d7ac653a37171
+1999-09-28,clubs,UEFA EL,LASK,FCSB,H,2e118cda4102f945
+1999-09-28,clubs,UEFA EL,FCSB,LASK,A,61f61d9c3b2878c0
+1999-09-28,clubs,UEFA EL,Debrecen,Wolfsburg,H,314f072d15201c7e
+1999-09-28,clubs,UEFA EL,Crvena zvezda,Montpellier,A,60f41d4a1552df51
+1999-09-28,clubs,UEFA CL,Spartak Moskva,Girondins Bordeaux,A,302b836939dee09c
+1999-09-28,clubs,UEFA CL,Rangers,PSV,A,33cfe3facc380ec0
+1999-09-28,clubs,UEFA CL,Olympiakos Piraeus,Molde,H,91f4d40bc200edee
+1999-09-28,clubs,UEFA CL,Molde,Olympiakos Piraeus,A,f741f37b8d106e08
+1999-09-26,clubs,turkey,Trabzonspor,Göztepe,A,1c1547d5b6f6009d
+1999-09-26,clubs,turkey,Mke Ankaraguecue,Bursaspor,A,507b1759dca82a20
+1999-09-26,clubs,turkey,Istanbulspor,Erzurumspor,A,f2e2226035fd4f9b
+1999-09-26,clubs,turkey,Göztepe,Trabzonspor,H,eb1ebbbc20b41e20
+1999-09-26,clubs,turkey,Genclerbirligi,Altay Izmir,H,015743e659748b35
+1999-09-26,clubs,turkey,Gaziantepspor,Fenerbahçe,A,8c2efdad726cc7f7
+1999-09-26,clubs,turkey,Erzurumspor,Istanbulspor,H,f52f5365265c7ec0
+1999-09-26,clubs,turkey,Bursaspor,Mke Ankaraguecue,H,7b7562c06b8a1f4a
+1999-09-26,clubs,turkey,Belediye Vanspor,Denizlispor,A,5cbbb74f58e60278
+1999-09-26,clubs,turkey,Antalyaspor,Adanaspor,H,0f331d8ff8f7030c
+1999-09-26,clubs,turkey,Altay Izmir,Genclerbirligi,A,3512008f1ede8764
+1999-09-26,clubs,turkey,Adanaspor,Antalyaspor,A,68aa0c41e6ebb1bf
+1999-09-26,clubs,spain,Sevilla,Espanyol,H,ef97e4a2ea8c284e
+1999-09-26,clubs,spain,Real Zaragoza,Rayo Vallecano,A,3aaf22a01a31d948
+1999-09-26,clubs,spain,Real Oviedo,Deportivo Alavés,H,32ddc885bee8f483
+1999-09-26,clubs,spain,Rayo Vallecano,Real Zaragoza,H,8642602af03ae69f
+1999-09-26,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+1999-09-26,clubs,spain,Mallorca,Athletic Club,H,8c73dae68966f7e1
+1999-09-26,clubs,spain,Espanyol,Sevilla,A,a5f4b83ebe727ff6
+1999-09-26,clubs,spain,Deportivo La Coruna,CD Numancia,H,998b67da988e154f
+1999-09-26,clubs,spain,Deportivo Alavés,Real Oviedo,A,f4d7f7b76713f15e
+1999-09-26,clubs,spain,CD Numancia,Deportivo La Coruna,A,36977a32ae507aea
+1999-09-26,clubs,italy,Reggina Calcio,Piacenza Calcio,H,48c3eac51ea31e73
+1999-09-26,clubs,italy,Piacenza Calcio,Reggina Calcio,A,e5205ba2a0882c73
+1999-09-26,clubs,italy,Parma,Lazio,H,2b8e14b5da096260
+1999-09-26,clubs,italy,Cagliari,Venezia,H,2f332565ffb7a651
+1999-09-26,clubs,italy,As Bari,Hellas Verona,A,f13d9b6fa3b70646
+1999-09-26,clubs,italy,Ac Perugia Calcio,Roma,A,5a259d9a9a4b5e38
+1999-09-26,clubs,germany,Arminia Bielefeld,Freiburg,H,0c8b655f25d1fccc
+1999-09-26,clubs,france,Saint-Étienne,Lens,A,3f47b14ab780ae8f
+1999-09-26,clubs,france,Olympique Marseille,Rennes,A,45f969945a0ae252
+1999-09-26,clubs,france,Lens,Saint-Étienne,H,b6cd71cad93bcccc
+1999-09-26,clubs,england,Afc Wimbledon,Tottenham Hotspur,H,d863e9b57450bd14
+1999-09-25,clubs,turkey,Kocaelispor,Beşiktaş,A,23e6e8e445631142
+1999-09-25,clubs,turkey,Beşiktaş,Kocaelispor,H,300d2235840cd74a
+1999-09-25,clubs,spain,Real Valladolid,Valencia,A,483cca08a44a67f8
+1999-09-25,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+1999-09-25,clubs,spain,Malaga CF,Real Madrid,H,910a80f25c09dd58
+1999-09-25,clubs,spain,FC Barcelona,Real Betis,H,cda1ea80c0f786c0
+1999-09-25,clubs,spain,Celta de Vigo,Real Sociedad,A,12b31b4dfb4f7b0d
+1999-09-25,clubs,italy,Lecce,Juventus FC,H,a89b8409c1616393
+1999-09-25,clubs,italy,Bologna,Milan,A,6f8799f9a814f326
+1999-09-25,clubs,germany,Werder Bremen,SSV Ulm 1846,H,82a910ea542872b8
+1999-09-25,clubs,germany,TSV 1860 Muenchen,Hansa Rostock,A,2e26dc66c06de224
+1999-09-25,clubs,germany,SSV Ulm 1846,Werder Bremen,A,392e0d513ae8d7e2
+1999-09-25,clubs,germany,Hansa Rostock,TSV 1860 Muenchen,H,edef767088fcf0a1
+1999-09-25,clubs,france,Strasbourg,Olympique Lyon,A,989ee598a807eef9
+1999-09-25,clubs,france,Montpellier,CS Sedan,H,443d7ac653a37171
+1999-09-25,clubs,france,Le Havre,SC Bastia,A,dcaf867bea8510e3
+1999-09-25,clubs,france,FC Metz,Nantes,H,31dceea6663d8e3c
+1999-09-25,clubs,france,Estac Troyes,As Nancy,H,8cfca02a985fede3
+1999-09-25,clubs,france,CS Sedan,Montpellier,A,b8993cad60f5b619
+1999-09-25,clubs,france,Auxerre,Girondins Bordeaux,A,d7af7b19f7f8def1
+1999-09-25,clubs,england,Sunderland AFC,Sheffield Wednesday,H,1c0494cfc987fbe2
+1999-09-25,clubs,england,Sheffield Wednesday,Sunderland AFC,A,5052776f2d98140c
+1999-09-25,clubs,england,Middlesbrough FC,Chelsea,H,85d3df3134506c2c
+1999-09-25,clubs,england,Derby County,Bradford City,H,7d9bae45012f92c8
+1999-09-25,clubs,england,Bradford City,Derby County,A,5458bc90daaf5f72
+1999-09-24,clubs,turkey,Samsunspor,Galatasaray,H,ae9156800b369f56
+1999-09-24,clubs,germany,Wolfsburg,Hamburger SV,A,193e6f3a65c9e26d
+1999-09-24,clubs,germany,Stuttgart,Bayern München,A,b51c28406af491db
+1999-09-24,clubs,germany,Hamburger SV,Wolfsburg,H,0dad850772c36082
+1999-09-22,clubs,UEFA CL,Sturm Graz,Manchester United,H,611f269792360fe8
+1999-09-22,clubs,UEFA CL,Rosenborg,Feyenoord,H,839e04def0cc0ebb
+1999-09-22,clubs,UEFA CL,Olympique Marseille,Dinamo Zagreb,A,45f969945a0ae252
+1999-09-22,clubs,UEFA CL,Maribor,Bayer Leverkusen,H,08803b56fb2ed427
+1999-09-22,clubs,UEFA CL,FC Barcelona,Acf Fiorentina,H,cda1ea80c0f786c0
+1999-09-22,clubs,UEFA CL,Dynamo Kyiv,Lazio,A,6998da47fb409b76
+1999-09-22,clubs,UEFA CL,Dinamo Zagreb,Olympique Marseille,H,4a4fac4b80fd2147
+1999-09-22,clubs,UEFA CL,Boavista FC,Borussia Dortmund,A,ae581823724356b5
+1999-09-21,clubs,UEFA CL,Spartak Moskva,Sparta Praha,H,302b836939dee09c
+1999-09-21,clubs,UEFA CL,Rangers,Bayern München,H,33cfe3facc380ec0
+1999-09-21,clubs,UEFA CL,Olympiakos Piraeus,Porto,A,91f4d40bc200edee
+1999-09-21,clubs,UEFA CL,Molde,Real Madrid,A,f741f37b8d106e08
+1999-09-19,clubs,turkey,Samsunspor,Denizlispor,A,ae9156800b369f56
+1999-09-19,clubs,turkey,Mke Ankaraguecue,Antalyaspor,H,507b1759dca82a20
+1999-09-19,clubs,turkey,Istanbulspor,Fenerbahçe,H,f2e2226035fd4f9b
+1999-09-19,clubs,turkey,Göztepe,Gaziantepspor,A,eb1ebbbc20b41e20
+1999-09-19,clubs,turkey,Gaziantepspor,Göztepe,H,8c2efdad726cc7f7
+1999-09-19,clubs,turkey,Erzurumspor,Altay Izmir,A,f52f5365265c7ec0
+1999-09-19,clubs,turkey,Beşiktaş,Belediye Vanspor,A,300d2235840cd74a
+1999-09-19,clubs,turkey,Belediye Vanspor,Beşiktaş,H,5cbbb74f58e60278
+1999-09-19,clubs,turkey,Antalyaspor,Mke Ankaraguecue,A,0f331d8ff8f7030c
+1999-09-19,clubs,turkey,Altay Izmir,Erzurumspor,H,3512008f1ede8764
+1999-09-19,clubs,spain,Sevilla,Racing Santander,A,ef97e4a2ea8c284e
+1999-09-19,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+1999-09-19,clubs,spain,Rayo Vallecano,Celta de Vigo,A,8642602af03ae69f
+1999-09-19,clubs,spain,Racing Santander,Sevilla,H,9f3dd6df9820a704
+1999-09-19,clubs,spain,Mallorca,Real Sociedad,A,8c73dae68966f7e1
+1999-09-19,clubs,spain,Celta de Vigo,Rayo Vallecano,H,12b31b4dfb4f7b0d
+1999-09-19,clubs,spain,CD Numancia,Athletic Club,H,36977a32ae507aea
+1999-09-19,clubs,italy,Reggina Calcio,Bologna,A,48c3eac51ea31e73
+1999-09-19,clubs,italy,Piacenza Calcio,Lecce,H,e5205ba2a0882c73
+1999-09-19,clubs,italy,Parma,Inter,A,2b8e14b5da096260
+1999-09-19,clubs,italy,Lecce,Piacenza Calcio,A,a89b8409c1616393
+1999-09-19,clubs,italy,Bologna,Reggina Calcio,H,6f8799f9a814f326
+1999-09-19,clubs,germany,Wolfsburg,Werder Bremen,H,193e6f3a65c9e26d
+1999-09-19,clubs,germany,Werder Bremen,Wolfsburg,A,82a910ea542872b8
+1999-09-19,clubs,germany,Hamburger SV,1 FC Kaiserslautern,A,0dad850772c36082
+1999-09-19,clubs,france,Strasbourg,PSG,H,989ee598a807eef9
+1999-09-19,clubs,france,Olympique Marseille,Estac Troyes,H,45f969945a0ae252
+1999-09-19,clubs,france,Montpellier,As Nancy,A,443d7ac653a37171
+1999-09-19,clubs,france,Lens,Le Havre,A,b6cd71cad93bcccc
+1999-09-19,clubs,france,Le Havre,Lens,H,dcaf867bea8510e3
+1999-09-19,clubs,france,FC Metz,Monaco,A,31dceea6663d8e3c
+1999-09-19,clubs,france,Estac Troyes,Olympique Marseille,A,8cfca02a985fede3
+1999-09-19,clubs,france,CS Sedan,SC Bastia,H,b8993cad60f5b619
+1999-09-19,clubs,england,Sheffield Wednesday,Newcastle United,A,5052776f2d98140c
+1999-09-19,clubs,england,Middlesbrough FC,Leeds United,A,85d3df3134506c2c
+1999-09-18,clubs,turkey,Trabzonspor,Bursaspor,H,1c1547d5b6f6009d
+1999-09-18,clubs,turkey,Kocaelispor,Genclerbirligi,A,23e6e8e445631142
+1999-09-18,clubs,turkey,Genclerbirligi,Kocaelispor,H,015743e659748b35
+1999-09-18,clubs,turkey,Bursaspor,Trabzonspor,A,7b7562c06b8a1f4a
+1999-09-18,clubs,spain,Real Valladolid,Malaga CF,H,483cca08a44a67f8
+1999-09-18,clubs,spain,Real Oviedo,Espanyol,A,32ddc885bee8f483
+1999-09-18,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+1999-09-18,clubs,spain,Malaga CF,Real Valladolid,A,910a80f25c09dd58
+1999-09-18,clubs,spain,FC Barcelona,Deportivo Alavés,A,cda1ea80c0f786c0
+1999-09-18,clubs,spain,Espanyol,Real Oviedo,H,a5f4b83ebe727ff6
+1999-09-18,clubs,spain,Deportivo La Coruna,Real Madrid,A,998b67da988e154f
+1999-09-18,clubs,spain,Deportivo Alavés,FC Barcelona,H,f4d7f7b76713f15e
+1999-09-18,clubs,italy,Cagliari,Ac Perugia Calcio,A,2f332565ffb7a651
+1999-09-18,clubs,italy,As Bari,Milan,H,f13d9b6fa3b70646
+1999-09-18,clubs,italy,Ac Perugia Calcio,Cagliari,H,5a259d9a9a4b5e38
+1999-09-18,clubs,germany,Stuttgart,MSV Duisburg,H,b51c28406af491db
+1999-09-18,clubs,germany,SSV Ulm 1846,Arminia Bielefeld,H,392e0d513ae8d7e2
+1999-09-18,clubs,germany,Arminia Bielefeld,SSV Ulm 1846,A,0c8b655f25d1fccc
+1999-09-18,clubs,france,Saint-Étienne,Auxerre,A,3f47b14ab780ae8f
+1999-09-18,clubs,france,Auxerre,Saint-Étienne,H,d7af7b19f7f8def1
+1999-09-18,clubs,england,Sunderland AFC,Derby County,A,1c0494cfc987fbe2
+1999-09-18,clubs,england,Derby County,Sunderland AFC,H,7d9bae45012f92c8
+1999-09-18,clubs,england,Bradford City,Aston Villa,A,5458bc90daaf5f72
+1999-09-18,clubs,england,Afc Wimbledon,Manchester United,A,d863e9b57450bd14
+1999-09-17,clubs,turkey,Adanaspor,Galatasaray,H,68aa0c41e6ebb1bf
+1999-09-17,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,H,2e26dc66c06de224
+1999-09-17,clubs,germany,Hansa Rostock,Freiburg,A,edef767088fcf0a1
+1999-09-16,clubs,UEFA EL,Zürich,Lierse SK,H,46473448f259731e
+1999-09-16,clubs,UEFA EL,Zimbru,Tottenham Hotspur,A,362e777c72069396
+1999-09-16,clubs,UEFA EL,Zenit,Bologna,H,5d5d2bfa8962df8a
+1999-09-16,clubs,UEFA EL,Widzew Łódź,Skonto FC,A,03ef6d42141b49cd
+1999-09-16,clubs,UEFA EL,Werder Bremen,Bodø / Glimt,A,82a910ea542872b8
+1999-09-16,clubs,UEFA EL,Vojvodina,Slavia Praha,H,0e296585a78efbef
+1999-09-16,clubs,UEFA EL,Vitoria Setubal,Roma,A,b5362d04e01eb03a
+1999-09-16,clubs,UEFA EL,Vitesse,SC Beira Mar,A,cafe9140b78a4712
+1999-09-16,clubs,UEFA EL,Viking,Sporting CP,H,806b8577467856de
+1999-09-16,clubs,UEFA EL,Torpedo Kutaisi,AEK Athens,H,0ad4ac452166c708
+1999-09-16,clubs,UEFA EL,Teplice,Ferencváros,H,1eb8f618d53c89b8
+1999-09-16,clubs,UEFA EL,St. Johnstone,Monaco,A,887003275c4a5358
+1999-09-16,clubs,UEFA EL,Sporting CP,Viking,A,8dee6fc1aa3a07ce
+1999-09-16,clubs,UEFA EL,Spartak Trnava,Grazer AK,A,8441a7a8b92b68d6
+1999-09-16,clubs,UEFA EL,Skonto FC,Widzew Łódź,H,8ff260d22852860e
+1999-09-16,clubs,UEFA EL,Sigma Olomouc,Mallorca,H,64648ab43d848de3
+1999-09-16,clubs,UEFA EL,Shakhtar Donetsk,Roda JC Kerkrade,A,339d7e950a19cf99
+1999-09-16,clubs,UEFA EL,Servette,Aris,A,2cc67438532141b2
+1999-09-16,clubs,UEFA EL,SC Beira Mar,Vitesse,H,93454227642c4083
+1999-09-16,clubs,UEFA EL,Roda JC Kerkrade,Shakhtar Donetsk,H,0fb6cb97d117045f
+1999-09-16,clubs,UEFA EL,Rapid,Inter Bratislava,A,9e6d3bf81ac871b7
+1999-09-16,clubs,UEFA EL,Parma,FK Krivbas,H,2b8e14b5da096260
+1999-09-16,clubs,UEFA EL,Panathinaikos,Nd Gorica,A,f590bb2f39f34480
+1999-09-16,clubs,UEFA EL,PAOK,Lokomotiv Tbilisi,A,f7b8af3fa00ec36f
+1999-09-16,clubs,UEFA EL,Osijek,West Ham United,A,2edae2a4907a7e71
+1999-09-16,clubs,UEFA EL,Omonia Nicosia,Juventus FC,H,af37f7ccc36d78cf
+1999-09-16,clubs,UEFA EL,Olimpija,Anderlecht,A,46987507449139f8
+1999-09-16,clubs,UEFA EL,Nd Gorica,Panathinaikos,H,f90ce452ee2ba843
+1999-09-16,clubs,UEFA EL,Mke Ankaraguecue,Atlético Madrid,A,507b1759dca82a20
+1999-09-16,clubs,UEFA EL,Mallorca,Sigma Olomouc,A,8c73dae68966f7e1
+1999-09-16,clubs,UEFA EL,Maccabi Tel Aviv,Lens,H,8d812254e1e740c7
+1999-09-16,clubs,UEFA EL,MTK,Fenerbahçe,H,e6358c6ac34735b2
+1999-09-16,clubs,UEFA EL,Lyngby,Lokomotiv Moskva,H,afd642a86a11ecce
+1999-09-16,clubs,UEFA EL,Lokomotiv Tbilisi,PAOK,H,6b7ef2a55c7433d7
+1999-09-16,clubs,UEFA EL,Lierse SK,Zürich,A,760cc0f2fc0b1f04
+1999-09-16,clubs,UEFA EL,Levski Sofia,Hajduk Split,A,9d30034c2a0948c6
+1999-09-16,clubs,UEFA EL,Lens,Maccabi Tel Aviv,A,b6cd71cad93bcccc
+1999-09-16,clubs,UEFA EL,Lech Poznań,IFK Göteborg,H,e2e206058c8e7382
+1999-09-16,clubs,UEFA EL,Lausanne-Sport,Celta de Vigo,H,dd7462b00afea2b6
+1999-09-16,clubs,UEFA EL,Kilmarnock,1 FC Kaiserslautern,A,16715e1d86d23c13
+1999-09-16,clubs,UEFA EL,Karpaty Lviv,Helsingborgs If,A,3607f8918b5bb4fd
+1999-09-16,clubs,UEFA EL,Ionikos Nikea,Nantes,H,6d5f5caf424c1571
+1999-09-16,clubs,UEFA EL,Inter Bratislava,Rapid,H,f10772c255f9eb63
+1999-09-16,clubs,UEFA EL,IFK Göteborg,Lech Poznań,A,dba59b9581effe9e
+1999-09-16,clubs,UEFA EL,Helsingborgs If,Karpaty Lviv,H,1cc06778265239d2
+1999-09-16,clubs,UEFA EL,Hapoel Tel Aviv,Celtic,A,9217d3c4aee93e1a
+1999-09-16,clubs,UEFA EL,Hapoel Haifa,Club Brugge,H,5e0bac194198ffc8
+1999-09-16,clubs,UEFA EL,Hajduk Split,Levski Sofia,H,c777cd223b90b9de
+1999-09-16,clubs,UEFA EL,Grazer AK,Spartak Trnava,H,0b4bc600dea33039
+1999-09-16,clubs,UEFA EL,Grasshoppers,Akademisk Bk,A,52de0be8c9d9ae6d
+1999-09-16,clubs,UEFA EL,Ferencváros,Teplice,A,91eb5999f9cb9483
+1999-09-16,clubs,UEFA EL,FK Krivbas,Parma,A,62399535685df742
+1999-09-16,clubs,UEFA EL,Dukla Banska Bystrica,Ajax,A,3b625e9770a2cfbb
+1999-09-16,clubs,UEFA EL,Dinamo Bucureşti,Benfica,A,3d047f8a1c462581
+1999-09-16,clubs,UEFA EL,Club Brugge,Hapoel Haifa,A,5e38d613966d61f3
+1999-09-16,clubs,UEFA EL,Celtic,Hapoel Tel Aviv,H,5ff21c31a72bcce9
+1999-09-16,clubs,UEFA EL,Celta de Vigo,Lausanne-Sport,A,12b31b4dfb4f7b0d
+1999-09-16,clubs,UEFA EL,CSKA Sofia,Newcastle United,H,dac3a5dcc48cb13f
+1999-09-16,clubs,UEFA EL,Brøndby,Amica Wronki,A,0791c7761ef197dc
+1999-09-16,clubs,UEFA EL,Bologna,Zenit,A,6f8799f9a814f326
+1999-09-16,clubs,UEFA EL,Bodø / Glimt,Werder Bremen,H,d994a62450ef104e
+1999-09-16,clubs,UEFA EL,Aris,Servette,H,4c6589d723287c72
+1999-09-16,clubs,UEFA EL,Anorthosis,Legia Warszawa,H,e385626a3c41c00f
+1999-09-16,clubs,UEFA EL,Anderlecht,Olimpija,H,8e6ad73138ba2487
+1999-09-16,clubs,UEFA EL,Amica Wronki,Brøndby,H,16b46f0f8f6ab5b7
+1999-09-16,clubs,UEFA EL,Akademisk Bk,Grasshoppers,H,015c0c80b15c694f
+1999-09-16,clubs,UEFA EL,Ajax,Dukla Banska Bystrica,H,1fc31e3d06584eb6
+1999-09-16,clubs,UEFA EL,AEK Athens,Torpedo Kutaisi,A,d3b80b14d90643e3
+1999-09-15,clubs,UEFA EL,HJK,Olympique Lyon,H,64c5c8f59a86938d
+1999-09-15,clubs,UEFA CL,Spartak Moskva,Willem II,A,302b836939dee09c
+1999-09-15,clubs,UEFA CL,Rangers,Valencia,A,33cfe3facc380ec0
+1999-09-15,clubs,UEFA CL,Olympiakos Piraeus,Real Madrid,H,91f4d40bc200edee
+1999-09-15,clubs,UEFA CL,Molde,Porto,H,f741f37b8d106e08
+1999-09-14,clubs,UEFA EL,Wolfsburg,Debrecen,H,193e6f3a65c9e26d
+1999-09-14,clubs,UEFA EL,Stabaek If,Deportivo La Coruna,H,b9a826ec322abf81
+1999-09-14,clubs,UEFA EL,Partizan,Leeds United,H,f4f9bdfae92795bd
+1999-09-14,clubs,UEFA EL,Montpellier,Crvena zvezda,A,443d7ac653a37171
+1999-09-14,clubs,UEFA EL,LASK,FCSB,A,2e118cda4102f945
+1999-09-14,clubs,UEFA EL,FCSB,LASK,H,61f61d9c3b2878c0
+1999-09-14,clubs,UEFA EL,Deportivo La Coruna,Stabaek If,A,998b67da988e154f
+1999-09-14,clubs,UEFA EL,Debrecen,Wolfsburg,A,314f072d15201c7e
+1999-09-14,clubs,UEFA EL,Crvena zvezda,Montpellier,H,60f41d4a1552df51
+1999-09-14,clubs,UEFA EL,AaB,Udinese,A,acf0211fb3126026
+1999-09-14,clubs,UEFA CL,Sturm Graz,Olympique Marseille,A,611f269792360fe8
+1999-09-14,clubs,UEFA CL,Rosenborg,Boavista FC,A,839e04def0cc0ebb
+1999-09-14,clubs,UEFA CL,Olympique Marseille,Sturm Graz,H,45f969945a0ae252
+1999-09-14,clubs,UEFA CL,Maribor,Dynamo Kyiv,A,08803b56fb2ed427
+1999-09-14,clubs,UEFA CL,FC Barcelona,AIK,A,cda1ea80c0f786c0
+1999-09-14,clubs,UEFA CL,Dynamo Kyiv,Maribor,H,6998da47fb409b76
+1999-09-14,clubs,UEFA CL,Dinamo Zagreb,Manchester United,A,4a4fac4b80fd2147
+1999-09-14,clubs,UEFA CL,Boavista FC,Rosenborg,H,ae581823724356b5
+1999-09-12,clubs,turkey,Samsunspor,Adanaspor,H,ae9156800b369f56
+1999-09-12,clubs,turkey,Kocaelispor,Erzurumspor,A,23e6e8e445631142
+1999-09-12,clubs,turkey,Istanbulspor,Göztepe,A,f2e2226035fd4f9b
+1999-09-12,clubs,turkey,Göztepe,Istanbulspor,H,eb1ebbbc20b41e20
+1999-09-12,clubs,turkey,Genclerbirligi,Belediye Vanspor,H,015743e659748b35
+1999-09-12,clubs,turkey,Gaziantepspor,Bursaspor,A,8c2efdad726cc7f7
+1999-09-12,clubs,turkey,Erzurumspor,Kocaelispor,H,f52f5365265c7ec0
+1999-09-12,clubs,turkey,Bursaspor,Gaziantepspor,H,7b7562c06b8a1f4a
+1999-09-12,clubs,turkey,Beşiktaş,Denizlispor,H,300d2235840cd74a
+1999-09-12,clubs,turkey,Belediye Vanspor,Genclerbirligi,A,5cbbb74f58e60278
+1999-09-12,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1999-09-12,clubs,turkey,Adanaspor,Samsunspor,A,68aa0c41e6ebb1bf
+1999-09-12,clubs,spain,Sevilla,Real Zaragoza,H,ef97e4a2ea8c284e
+1999-09-12,clubs,spain,Real Zaragoza,Sevilla,A,3aaf22a01a31d948
+1999-09-12,clubs,spain,Real Oviedo,Racing Santander,H,32ddc885bee8f483
+1999-09-12,clubs,spain,Real Betis,Malaga CF,A,e806e84eefcce3ca
+1999-09-12,clubs,spain,Rayo Vallecano,Real Sociedad,H,8642602af03ae69f
+1999-09-12,clubs,spain,Racing Santander,Real Oviedo,A,9f3dd6df9820a704
+1999-09-12,clubs,spain,Mallorca,CD Numancia,H,8c73dae68966f7e1
+1999-09-12,clubs,spain,Malaga CF,Real Betis,H,910a80f25c09dd58
+1999-09-12,clubs,spain,Celta de Vigo,Atlético Madrid,A,12b31b4dfb4f7b0d
+1999-09-12,clubs,spain,CD Numancia,Mallorca,A,36977a32ae507aea
+1999-09-12,clubs,italy,Parma,Bologna,H,2b8e14b5da096260
+1999-09-12,clubs,italy,Lecce,Hellas Verona,A,a89b8409c1616393
+1999-09-12,clubs,italy,Cagliari,Juventus FC,H,2f332565ffb7a651
+1999-09-12,clubs,italy,Bologna,Parma,A,6f8799f9a814f326
+1999-09-12,clubs,italy,Ac Perugia Calcio,Milan,A,5a259d9a9a4b5e38
+1999-09-12,clubs,germany,Werder Bremen,1 FC Kaiserslautern,H,82a910ea542872b8
+1999-09-12,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,H,2e26dc66c06de224
+1999-09-12,clubs,england,Bradford City,Tottenham Hotspur,H,5458bc90daaf5f72
+1999-09-11,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1999-09-11,clubs,spain,Real Valladolid,Deportivo La Coruna,A,483cca08a44a67f8
+1999-09-11,clubs,spain,FC Barcelona,Espanyol,H,cda1ea80c0f786c0
+1999-09-11,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1999-09-11,clubs,spain,Deportivo La Coruna,Real Valladolid,H,998b67da988e154f
+1999-09-11,clubs,spain,Deportivo Alavés,Valencia,A,f4d7f7b76713f15e
+1999-09-11,clubs,italy,Reggina Calcio,Acf Fiorentina,H,48c3eac51ea31e73
+1999-09-11,clubs,italy,Piacenza Calcio,Udinese,A,e5205ba2a0882c73
+1999-09-11,clubs,italy,As Bari,Lazio,H,f13d9b6fa3b70646
+1999-09-11,clubs,germany,Stuttgart,Spvgg Unterhaching,A,b51c28406af491db
+1999-09-11,clubs,germany,Hamburger SV,Hertha BSC Berlin,H,0dad850772c36082
+1999-09-11,clubs,france,Strasbourg,FC Metz,A,989ee598a807eef9
+1999-09-11,clubs,france,Saint-Étienne,Le Havre,H,3f47b14ab780ae8f
+1999-09-11,clubs,france,Olympique Marseille,Montpellier,A,45f969945a0ae252
+1999-09-11,clubs,france,Montpellier,Olympique Marseille,H,443d7ac653a37171
+1999-09-11,clubs,france,Lens,CS Sedan,H,b6cd71cad93bcccc
+1999-09-11,clubs,france,Le Havre,Saint-Étienne,A,dcaf867bea8510e3
+1999-09-11,clubs,france,FC Metz,Strasbourg,H,31dceea6663d8e3c
+1999-09-11,clubs,france,Estac Troyes,Nantes,H,8cfca02a985fede3
+1999-09-11,clubs,france,CS Sedan,Lens,A,b8993cad60f5b619
+1999-09-11,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+1999-09-11,clubs,england,Sunderland AFC,Leicester City,H,1c0494cfc987fbe2
+1999-09-11,clubs,england,Sheffield Wednesday,Everton,H,5052776f2d98140c
+1999-09-11,clubs,england,Middlesbrough FC,Southampton,H,85d3df3134506c2c
+1999-09-11,clubs,england,Derby County,Afc Wimbledon,A,7d9bae45012f92c8
+1999-09-11,clubs,england,Afc Wimbledon,Derby County,H,d863e9b57450bd14
+1999-09-10,clubs,turkey,Trabzonspor,Antalyaspor,A,1c1547d5b6f6009d
+1999-09-10,clubs,turkey,Antalyaspor,Trabzonspor,H,0f331d8ff8f7030c
+1999-09-10,clubs,germany,Wolfsburg,Arminia Bielefeld,A,193e6f3a65c9e26d
+1999-09-10,clubs,germany,SSV Ulm 1846,Hansa Rostock,A,392e0d513ae8d7e2
+1999-09-10,clubs,germany,Hansa Rostock,SSV Ulm 1846,H,edef767088fcf0a1
+1999-09-10,clubs,germany,Arminia Bielefeld,Wolfsburg,H,0c8b655f25d1fccc
+1999-08-30,clubs,italy,Cagliari,Lazio,A,2f332565ffb7a651
+1999-08-29,clubs,spain,Sevilla,Celta de Vigo,A,ef97e4a2ea8c284e
+1999-08-29,clubs,spain,Real Zaragoza,Real Oviedo,H,3aaf22a01a31d948
+1999-08-29,clubs,spain,Real Valladolid,Athletic Club,H,483cca08a44a67f8
+1999-08-29,clubs,spain,Real Oviedo,Real Zaragoza,A,32ddc885bee8f483
+1999-08-29,clubs,spain,Real Betis,Deportivo La Coruna,H,e806e84eefcce3ca
+1999-08-29,clubs,spain,Rayo Vallecano,Mallorca,H,8642602af03ae69f
+1999-08-29,clubs,spain,Racing Santander,FC Barcelona,H,9f3dd6df9820a704
+1999-08-29,clubs,spain,Mallorca,Rayo Vallecano,A,8c73dae68966f7e1
+1999-08-29,clubs,spain,Malaga CF,Deportivo Alavés,A,910a80f25c09dd58
+1999-08-29,clubs,spain,FC Barcelona,Racing Santander,A,cda1ea80c0f786c0
+1999-08-29,clubs,spain,Espanyol,Valencia,H,a5f4b83ebe727ff6
+1999-08-29,clubs,spain,Deportivo La Coruna,Real Betis,A,998b67da988e154f
+1999-08-29,clubs,spain,Deportivo Alavés,Malaga CF,H,f4d7f7b76713f15e
+1999-08-29,clubs,spain,Celta de Vigo,Sevilla,H,12b31b4dfb4f7b0d
+1999-08-29,clubs,spain,CD Numancia,Real Madrid,A,36977a32ae507aea
+1999-08-29,clubs,italy,Reggina Calcio,Juventus FC,A,48c3eac51ea31e73
+1999-08-29,clubs,italy,Piacenza Calcio,Roma,H,e5205ba2a0882c73
+1999-08-29,clubs,italy,Parma,Ac Perugia Calcio,A,2b8e14b5da096260
+1999-08-29,clubs,italy,Lecce,Milan,H,a89b8409c1616393
+1999-08-29,clubs,italy,As Bari,Acf Fiorentina,A,f13d9b6fa3b70646
+1999-08-29,clubs,italy,Ac Perugia Calcio,Parma,H,5a259d9a9a4b5e38
+1999-08-29,clubs,germany,SSV Ulm 1846,Borussia Dortmund,H,392e0d513ae8d7e2
+1999-08-29,clubs,france,Estac Troyes,Monaco,A,8cfca02a985fede3
+1999-08-29,clubs,england,Sunderland AFC,Coventry City,H,1c0494cfc987fbe2
+1999-08-28,clubs,italy,Bologna,Torino,H,6f8799f9a814f326
+1999-08-28,clubs,germany,Wolfsburg,Hansa Rostock,H,193e6f3a65c9e26d
+1999-08-28,clubs,germany,Werder Bremen,Hertha BSC Berlin,A,82a910ea542872b8
+1999-08-28,clubs,germany,TSV 1860 Muenchen,Freiburg,A,2e26dc66c06de224
+1999-08-28,clubs,germany,Stuttgart,Bayer Leverkusen,H,b51c28406af491db
+1999-08-28,clubs,germany,Hansa Rostock,Wolfsburg,A,edef767088fcf0a1
+1999-08-28,clubs,france,Strasbourg,Rennes,H,989ee598a807eef9
+1999-08-28,clubs,france,Saint-Étienne,CS Sedan,A,3f47b14ab780ae8f
+1999-08-28,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+1999-08-28,clubs,france,Montpellier,Nantes,A,443d7ac653a37171
+1999-08-28,clubs,france,Lens,As Nancy,A,b6cd71cad93bcccc
+1999-08-28,clubs,france,Le Havre,Auxerre,A,dcaf867bea8510e3
+1999-08-28,clubs,france,FC Metz,Girondins Bordeaux,A,31dceea6663d8e3c
+1999-08-28,clubs,france,CS Sedan,Saint-Étienne,H,b8993cad60f5b619
+1999-08-28,clubs,france,Auxerre,Le Havre,H,d7af7b19f7f8def1
+1999-08-28,clubs,england,Sheffield Wednesday,Southampton,A,5052776f2d98140c
+1999-08-28,clubs,england,Middlesbrough FC,Aston Villa,A,85d3df3134506c2c
+1999-08-28,clubs,england,Derby County,Everton,H,7d9bae45012f92c8
+1999-08-28,clubs,england,Bradford City,West Ham United,H,5458bc90daaf5f72
+1999-08-28,clubs,england,Afc Wimbledon,Chelsea,H,d863e9b57450bd14
+1999-08-27,clubs,germany,Hamburger SV,FC Schalke 04,A,0dad850772c36082
+1999-08-27,clubs,germany,Arminia Bielefeld,1 FC Kaiserslautern,A,0c8b655f25d1fccc
+1999-08-26,clubs,UEFA EL,Újpest,Vojvodina,H,55570db96e713c6e
+1999-08-26,clubs,UEFA EL,Zürich,Sliema Wanderers,H,46473448f259731e
+1999-08-26,clubs,UEFA EL,Vojvodina,Újpest,A,0e296585a78efbef
+1999-08-26,clubs,UEFA EL,Vllaznia Shkodër,Spartak Trnava,A,bbb2a593abb2a88b
+1999-08-26,clubs,UEFA EL,Viking,Ce Principat,A,806b8577467856de
+1999-08-26,clubs,UEFA EL,Vardar Skopje,Legia Warszawa,A,8a3a7ae1a704023b
+1999-08-26,clubs,UEFA EL,Vaduz,Bodø / Glimt,H,a12a7d5000f74c8b
+1999-08-26,clubs,UEFA EL,VPS,St. Johnstone,A,cf36eadd29fe5b18
+1999-08-26,clubs,UEFA EL,Tulevik Viljandi,Club Brugge,A,4043a69aff95953c
+1999-08-26,clubs,UEFA EL,Torpedo Kutaisi,Lantana Tallinn,H,0ad4ac452166c708
+1999-08-26,clubs,UEFA EL,St. Johnstone,VPS,H,887003275c4a5358
+1999-08-26,clubs,UEFA EL,Spartak Trnava,Vllaznia Shkodër,H,8441a7a8b92b68d6
+1999-08-26,clubs,UEFA EL,Sliema Wanderers,Zürich,A,5688d3a781ae9a47
+1999-08-26,clubs,UEFA EL,Sileks,Shakhtar Donetsk,H,e4c23a52574b008e
+1999-08-26,clubs,UEFA EL,Sigma Olomouc,Sheriff,H,64648ab43d848de3
+1999-08-26,clubs,UEFA EL,Shirak,HJK,H,2ce816555e9598cb
+1999-08-26,clubs,UEFA EL,Sheriff,Sigma Olomouc,A,4008a3f8e6287676
+1999-08-26,clubs,UEFA EL,Shamkir FK,FK Krivbas,H,5c617c9b84de82ab
+1999-08-26,clubs,UEFA EL,Shakhtar Donetsk,Sileks,A,339d7e950a19cf99
+1999-08-26,clubs,UEFA EL,Portadown,CSKA Sofia,A,ca526a3f25483643
+1999-08-26,clubs,UEFA EL,Omonia Nicosia,Belshina Bobruisk,H,af37f7ccc36d78cf
+1999-08-26,clubs,UEFA EL,Olimpija,Kareda Kaunas,A,46987507449139f8
+1999-08-26,clubs,UEFA EL,Neftçi,Crvena zvezda,A,ff72cc39b56608d0
+1999-08-26,clubs,UEFA EL,Nd Gorica,Cardiff MU,A,f90ce452ee2ba843
+1999-08-26,clubs,UEFA EL,Mke Ankaraguecue,B36,A,507b1759dca82a20
+1999-08-26,clubs,UEFA EL,Maccabi Tel Aviv,Fbk Kaunas,A,8d812254e1e740c7
+1999-08-26,clubs,UEFA EL,Lyngby,Birkirkara FC,A,afd642a86a11ecce
+1999-08-26,clubs,UEFA EL,Lokomotiv Tbilisi,Linfield,A,6b7ef2a55c7433d7
+1999-08-26,clubs,UEFA EL,Linfield,Lokomotiv Tbilisi,H,032403a8bd2d987d
+1999-08-26,clubs,UEFA EL,Levski Sofia,APOEL,H,9d30034c2a0948c6
+1999-08-26,clubs,UEFA EL,Lech Poznań,FK Liepajas Metalurgs,H,e2e206058c8e7382
+1999-08-26,clubs,UEFA EL,Lantana Tallinn,Torpedo Kutaisi,A,255c97f3b39a1b5d
+1999-08-26,clubs,UEFA EL,KÍ,Grazer AK,A,48ce3f4edcd7f163
+1999-08-26,clubs,UEFA EL,Kilmarnock,KR,H,16715e1d86d23c13
+1999-08-26,clubs,UEFA EL,Kareda Kaunas,Olimpija,H,03e3a0d2b9a62064
+1999-08-26,clubs,UEFA EL,KR,Kilmarnock,A,cf6d3865e40134f6
+1999-08-26,clubs,UEFA EL,Inter Bratislava,Bylis,A,f10772c255f9eb63
+1999-08-26,clubs,UEFA EL,If Leiftur,Anderlecht,H,697e45ab5bcc4e2e
+1999-08-26,clubs,UEFA EL,IFK Göteborg,Cork City,A,dba59b9581effe9e
+1999-08-26,clubs,UEFA EL,Helsingborgs If,FK Riga,H,1cc06778265239d2
+1999-08-26,clubs,UEFA EL,Hapoel Tel Aviv,FK Yerevan,H,9217d3c4aee93e1a
+1999-08-26,clubs,UEFA EL,Hajduk Split,F91 Dudelange,A,c777cd223b90b9de
+1999-08-26,clubs,UEFA EL,HJK,Shirak,A,64c5c8f59a86938d
+1999-08-26,clubs,UEFA EL,Grazer AK,KÍ,H,0b4bc600dea33039
+1999-08-26,clubs,UEFA EL,Grasshoppers,Bray Wanderers,A,52de0be8c9d9ae6d
+1999-08-26,clubs,UEFA EL,Ferencváros,FC Tiraspol,A,91eb5999f9cb9483
+1999-08-26,clubs,UEFA EL,Fbk Kaunas,Maccabi Tel Aviv,H,663131d09b023a06
+1999-08-26,clubs,UEFA EL,FK Yerevan,Hapoel Tel Aviv,A,4653669915b96f65
+1999-08-26,clubs,UEFA EL,FK Riga,Helsingborgs If,A,38777cd3f526e258
+1999-08-26,clubs,UEFA EL,FK Liepajas Metalurgs,Lech Poznań,A,24372eebbca7e57d
+1999-08-26,clubs,UEFA EL,FK Krivbas,Shamkir FK,A,62399535685df742
+1999-08-26,clubs,UEFA EL,FCSB,FCI Levadia,A,61f61d9c3b2878c0
+1999-08-26,clubs,UEFA EL,FCI Levadia,FCSB,H,969d54befae4f281
+1999-08-26,clubs,UEFA EL,FC Tiraspol,Ferencváros,H,a84aef9686f5b977
+1999-08-26,clubs,UEFA EL,FC Mondercange,Dinamo Bucureşti,A,9a9c3da0828ab399
+1999-08-26,clubs,UEFA EL,F91 Dudelange,Hajduk Split,H,c96405d380bd8499
+1999-08-26,clubs,UEFA EL,Dinamo Bucureşti,FC Mondercange,H,3d047f8a1c462581
+1999-08-26,clubs,UEFA EL,Cwmbran Town,Celtic,A,1bd21933a85c8bb4
+1999-08-26,clubs,UEFA EL,Crvena zvezda,Neftçi,H,60f41d4a1552df51
+1999-08-26,clubs,UEFA EL,Cork City,IFK Göteborg,H,a83a21bbdcc276d5
+1999-08-26,clubs,UEFA EL,Club Brugge,Tulevik Viljandi,H,5e38d613966d61f3
+1999-08-26,clubs,UEFA EL,Celtic,Cwmbran Town,H,5ff21c31a72bcce9
+1999-08-26,clubs,UEFA EL,Ce Principat,Viking,H,67bed2051467a48d
+1999-08-26,clubs,UEFA EL,Cardiff MU,Nd Gorica,H,f092c6b2d078a522
+1999-08-26,clubs,UEFA EL,CSKA Sofia,Portadown,H,dac3a5dcc48cb13f
+1999-08-26,clubs,UEFA EL,Bylis,Inter Bratislava,H,d499af61165643e1
+1999-08-26,clubs,UEFA EL,Bray Wanderers,Grasshoppers,H,e4fbf9958f4449f1
+1999-08-26,clubs,UEFA EL,Bodø / Glimt,Vaduz,A,d994a62450ef104e
+1999-08-26,clubs,UEFA EL,Birkirkara FC,Lyngby,H,13476a5edae6d820
+1999-08-26,clubs,UEFA EL,Belshina Bobruisk,Omonia Nicosia,A,a0c65cea383744bc
+1999-08-26,clubs,UEFA EL,B36,Mke Ankaraguecue,H,bd8fb3265acb9629
+1999-08-26,clubs,UEFA EL,Anderlecht,If Leiftur,A,8e6ad73138ba2487
+1999-08-25,clubs,england,Sunderland AFC,Newcastle United,A,1c0494cfc987fbe2
+1999-08-25,clubs,england,Sheffield Wednesday,Derby County,H,5052776f2d98140c
+1999-08-25,clubs,england,Derby County,Sheffield Wednesday,A,7d9bae45012f92c8
+1999-08-25,clubs,england,Bradford City,Arsenal FC,A,5458bc90daaf5f72
+1999-08-25,clubs,england,Afc Wimbledon,Everton,A,d863e9b57450bd14
+1999-08-25,clubs,UEFA CL,Zimbru,PSV,A,362e777c72069396
+1999-08-25,clubs,UEFA CL,Widzew Łódź,Acf Fiorentina,H,03ef6d42141b49cd
+1999-08-25,clubs,UEFA CL,Teplice,Borussia Dortmund,A,1eb8f618d53c89b8
+1999-08-25,clubs,UEFA CL,Sturm Graz,Servette,A,611f269792360fe8
+1999-08-25,clubs,UEFA CL,Spartak Moskva,Partizan,A,302b836939dee09c
+1999-08-25,clubs,UEFA CL,Skonto FC,Chelsea,H,8ff260d22852860e
+1999-08-25,clubs,UEFA CL,Servette,Sturm Graz,H,2cc67438532141b2
+1999-08-25,clubs,UEFA CL,Rapid,Galatasaray,A,9e6d3bf81ac871b7
+1999-08-25,clubs,UEFA CL,Rangers,Parma,A,33cfe3facc380ec0
+1999-08-25,clubs,UEFA CL,Partizan,Spartak Moskva,H,f4f9bdfae92795bd
+1999-08-25,clubs,UEFA CL,Parma,Rangers,H,2b8e14b5da096260
+1999-08-25,clubs,UEFA CL,Molde,Mallorca,A,f741f37b8d106e08
+1999-08-25,clubs,UEFA CL,Maribor,Olympique Lyon,H,08803b56fb2ed427
+1999-08-25,clubs,UEFA CL,Mallorca,Molde,H,8c73dae68966f7e1
+1999-08-25,clubs,UEFA CL,MTK,Dinamo Zagreb,H,e6358c6ac34735b2
+1999-08-25,clubs,UEFA CL,Hapoel Haifa,Valencia,A,5e0bac194198ffc8
+1999-08-25,clubs,UEFA CL,Dynamo Kyiv,AaB,H,6998da47fb409b76
+1999-08-25,clubs,UEFA CL,Dinamo Zagreb,MTK,A,4a4fac4b80fd2147
+1999-08-25,clubs,UEFA CL,Brøndby,Boavista FC,A,0791c7761ef197dc
+1999-08-25,clubs,UEFA CL,Boavista FC,Brøndby,H,ae581823724356b5
+1999-08-25,clubs,UEFA CL,Anorthosis,Hertha BSC Berlin,H,e385626a3c41c00f
+1999-08-25,clubs,UEFA CL,AaB,Dynamo Kyiv,A,acf0211fb3126026
+1999-08-25,clubs,UEFA CL,AEK Athens,AIK,A,d3b80b14d90643e3
+1999-08-24,clubs,england,Middlesbrough FC,Leicester City,H,85d3df3134506c2c
+1999-08-22,clubs,spain,Sevilla,Real Sociedad,H,ef97e4a2ea8c284e
+1999-08-22,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1999-08-22,clubs,spain,Real Valladolid,CD Numancia,A,483cca08a44a67f8
+1999-08-22,clubs,spain,Real Oviedo,Celta de Vigo,H,32ddc885bee8f483
+1999-08-22,clubs,spain,Rayo Vallecano,Atlético Madrid,A,8642602af03ae69f
+1999-08-22,clubs,spain,Malaga CF,Espanyol,H,910a80f25c09dd58
+1999-08-22,clubs,spain,FC Barcelona,Real Zaragoza,H,cda1ea80c0f786c0
+1999-08-22,clubs,spain,Espanyol,Malaga CF,A,a5f4b83ebe727ff6
+1999-08-22,clubs,spain,Deportivo La Coruna,Deportivo Alavés,H,998b67da988e154f
+1999-08-22,clubs,spain,Deportivo Alavés,Deportivo La Coruna,A,f4d7f7b76713f15e
+1999-08-22,clubs,spain,Celta de Vigo,Real Oviedo,A,12b31b4dfb4f7b0d
+1999-08-22,clubs,spain,CD Numancia,Real Valladolid,H,36977a32ae507aea
+1999-08-22,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,H,edef767088fcf0a1
+1999-08-22,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+1999-08-22,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+1999-08-21,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1999-08-21,clubs,spain,Racing Santander,Valencia,A,9f3dd6df9820a704
+1999-08-21,clubs,spain,Mallorca,Real Madrid,H,8c73dae68966f7e1
+1999-08-21,clubs,germany,Wolfsburg,Borussia Dortmund,A,193e6f3a65c9e26d
+1999-08-21,clubs,germany,Werder Bremen,FC Schalke 04,H,82a910ea542872b8
+1999-08-21,clubs,germany,TSV 1860 Muenchen,SSV Ulm 1846,H,2e26dc66c06de224
+1999-08-21,clubs,germany,Stuttgart,Hamburger SV,A,b51c28406af491db
+1999-08-21,clubs,germany,SSV Ulm 1846,TSV 1860 Muenchen,A,392e0d513ae8d7e2
+1999-08-21,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+1999-08-21,clubs,england,Sunderland AFC,Leeds United,A,1c0494cfc987fbe2
+1999-08-21,clubs,england,Sheffield Wednesday,Tottenham Hotspur,H,5052776f2d98140c
+1999-08-21,clubs,england,Middlesbrough FC,Liverpool,H,85d3df3134506c2c
+1999-08-21,clubs,england,Derby County,Coventry City,A,7d9bae45012f92c8
+1999-08-21,clubs,england,Bradford City,Watford FC,A,5458bc90daaf5f72
+1999-08-21,clubs,england,Afc Wimbledon,Newcastle United,A,d863e9b57450bd14
+1999-08-20,clubs,germany,Arminia Bielefeld,Hertha BSC Berlin,H,0c8b655f25d1fccc
+1999-08-20,clubs,france,Strasbourg,Estac Troyes,A,989ee598a807eef9
+1999-08-20,clubs,france,Saint-Étienne,As Nancy,H,3f47b14ab780ae8f
+1999-08-20,clubs,france,Montpellier,Monaco,H,443d7ac653a37171
+1999-08-20,clubs,france,Le Havre,CS Sedan,H,dcaf867bea8510e3
+1999-08-20,clubs,france,FC Metz,Olympique Lyon,H,31dceea6663d8e3c
+1999-08-20,clubs,france,Estac Troyes,Strasbourg,H,8cfca02a985fede3
+1999-08-20,clubs,france,CS Sedan,Le Havre,A,b8993cad60f5b619
+1999-08-20,clubs,france,Auxerre,PSG,A,d7af7b19f7f8def1
+1999-08-15,clubs,turkey,Trabzonspor,Galatasaray,H,1c1547d5b6f6009d
+1999-08-15,clubs,turkey,Samsunspor,Beşiktaş,A,ae9156800b369f56
+1999-08-15,clubs,turkey,Mke Ankaraguecue,Adanaspor,H,507b1759dca82a20
+1999-08-15,clubs,turkey,Genclerbirligi,Denizlispor,A,015743e659748b35
+1999-08-15,clubs,turkey,Gaziantepspor,Antalyaspor,H,8c2efdad726cc7f7
+1999-08-15,clubs,turkey,Erzurumspor,Belediye Vanspor,A,f52f5365265c7ec0
+1999-08-15,clubs,turkey,Beşiktaş,Samsunspor,H,300d2235840cd74a
+1999-08-15,clubs,turkey,Belediye Vanspor,Erzurumspor,H,5cbbb74f58e60278
+1999-08-15,clubs,turkey,Antalyaspor,Gaziantepspor,A,0f331d8ff8f7030c
+1999-08-15,clubs,turkey,Adanaspor,Mke Ankaraguecue,A,68aa0c41e6ebb1bf
+1999-08-15,clubs,germany,SSV Ulm 1846,Freiburg,H,392e0d513ae8d7e2
+1999-08-15,clubs,germany,Hansa Rostock,Hertha BSC Berlin,A,edef767088fcf0a1
+1999-08-15,clubs,france,Saint-Étienne,Olympique Marseille,A,3f47b14ab780ae8f
+1999-08-15,clubs,france,Olympique Marseille,Saint-Étienne,H,45f969945a0ae252
+1999-08-14,clubs,turkey,Kocaelispor,Fenerbahçe,A,23e6e8e445631142
+1999-08-14,clubs,turkey,Istanbulspor,Bursaspor,H,f2e2226035fd4f9b
+1999-08-14,clubs,turkey,Bursaspor,Istanbulspor,A,7b7562c06b8a1f4a
+1999-08-14,clubs,germany,Werder Bremen,Stuttgart,A,82a910ea542872b8
+1999-08-14,clubs,germany,Stuttgart,Werder Bremen,H,b51c28406af491db
+1999-08-14,clubs,germany,Hamburger SV,Bayern München,A,0dad850772c36082
+1999-08-14,clubs,germany,Arminia Bielefeld,FC Schalke 04,A,0c8b655f25d1fccc
+1999-08-14,clubs,france,Strasbourg,Montpellier,H,989ee598a807eef9
+1999-08-14,clubs,france,Montpellier,Strasbourg,A,443d7ac653a37171
+1999-08-14,clubs,france,Lens,Nantes,A,b6cd71cad93bcccc
+1999-08-14,clubs,france,Le Havre,As Nancy,A,dcaf867bea8510e3
+1999-08-14,clubs,france,FC Metz,PSG,A,31dceea6663d8e3c
+1999-08-14,clubs,france,Estac Troyes,Girondins Bordeaux,A,8cfca02a985fede3
+1999-08-14,clubs,france,CS Sedan,Auxerre,A,b8993cad60f5b619
+1999-08-14,clubs,france,Auxerre,CS Sedan,H,d7af7b19f7f8def1
+1999-08-14,clubs,england,Sunderland AFC,Arsenal FC,H,1c0494cfc987fbe2
+1999-08-14,clubs,england,Sheffield Wednesday,Bradford City,A,5052776f2d98140c
+1999-08-14,clubs,england,Middlesbrough FC,Derby County,A,85d3df3134506c2c
+1999-08-14,clubs,england,Derby County,Middlesbrough FC,H,7d9bae45012f92c8
+1999-08-14,clubs,england,Bradford City,Sheffield Wednesday,H,5458bc90daaf5f72
+1999-08-14,clubs,england,Afc Wimbledon,Coventry City,H,d863e9b57450bd14
+1999-08-13,clubs,turkey,Göztepe,Altay Izmir,A,eb1ebbbc20b41e20
+1999-08-13,clubs,turkey,Altay Izmir,Göztepe,H,3512008f1ede8764
+1999-08-13,clubs,germany,Wolfsburg,TSV 1860 Muenchen,H,193e6f3a65c9e26d
+1999-08-13,clubs,germany,TSV 1860 Muenchen,Wolfsburg,A,2e26dc66c06de224
+1999-08-12,clubs,UEFA EL,Újpest,Vojvodina,A,55570db96e713c6e
+1999-08-12,clubs,UEFA EL,Zürich,Sliema Wanderers,A,46473448f259731e
+1999-08-12,clubs,UEFA EL,Vojvodina,Újpest,H,0e296585a78efbef
+1999-08-12,clubs,UEFA EL,Vllaznia Shkodër,Spartak Trnava,H,bbb2a593abb2a88b
+1999-08-12,clubs,UEFA EL,Viking,Ce Principat,H,806b8577467856de
+1999-08-12,clubs,UEFA EL,Vardar Skopje,Legia Warszawa,H,8a3a7ae1a704023b
+1999-08-12,clubs,UEFA EL,Vaduz,Bodø / Glimt,A,a12a7d5000f74c8b
+1999-08-12,clubs,UEFA EL,VPS,St. Johnstone,H,cf36eadd29fe5b18
+1999-08-12,clubs,UEFA EL,Tulevik Viljandi,Club Brugge,H,4043a69aff95953c
+1999-08-12,clubs,UEFA EL,Torpedo Kutaisi,Lantana Tallinn,A,0ad4ac452166c708
+1999-08-12,clubs,UEFA EL,St. Johnstone,VPS,A,887003275c4a5358
+1999-08-12,clubs,UEFA EL,Spartak Trnava,Vllaznia Shkodër,A,8441a7a8b92b68d6
+1999-08-12,clubs,UEFA EL,Sliema Wanderers,Zürich,H,5688d3a781ae9a47
+1999-08-12,clubs,UEFA EL,Sigma Olomouc,Sheriff,A,64648ab43d848de3
+1999-08-12,clubs,UEFA EL,Sheriff,Sigma Olomouc,H,4008a3f8e6287676
+1999-08-12,clubs,UEFA EL,Shamkir FK,FK Krivbas,A,5c617c9b84de82ab
+1999-08-12,clubs,UEFA EL,Portadown,CSKA Sofia,H,ca526a3f25483643
+1999-08-12,clubs,UEFA EL,Omonia Nicosia,Belshina Bobruisk,A,af37f7ccc36d78cf
+1999-08-12,clubs,UEFA EL,Olimpija,Kareda Kaunas,H,46987507449139f8
+1999-08-12,clubs,UEFA EL,Neftçi,Crvena zvezda,H,ff72cc39b56608d0
+1999-08-12,clubs,UEFA EL,Nd Gorica,Cardiff MU,H,f90ce452ee2ba843
+1999-08-12,clubs,UEFA EL,Mke Ankaraguecue,B36,H,507b1759dca82a20
+1999-08-12,clubs,UEFA EL,Maccabi Tel Aviv,Fbk Kaunas,H,8d812254e1e740c7
+1999-08-12,clubs,UEFA EL,Lyngby,Birkirkara FC,H,afd642a86a11ecce
+1999-08-12,clubs,UEFA EL,Lokomotiv Tbilisi,Linfield,H,6b7ef2a55c7433d7
+1999-08-12,clubs,UEFA EL,Linfield,Lokomotiv Tbilisi,A,032403a8bd2d987d
+1999-08-12,clubs,UEFA EL,Levski Sofia,APOEL,A,9d30034c2a0948c6
+1999-08-12,clubs,UEFA EL,Lech Poznań,FK Liepajas Metalurgs,A,e2e206058c8e7382
+1999-08-12,clubs,UEFA EL,Lantana Tallinn,Torpedo Kutaisi,H,255c97f3b39a1b5d
+1999-08-12,clubs,UEFA EL,KÍ,Grazer AK,H,48ce3f4edcd7f163
+1999-08-12,clubs,UEFA EL,Kilmarnock,KR,A,16715e1d86d23c13
+1999-08-12,clubs,UEFA EL,Kareda Kaunas,Olimpija,A,03e3a0d2b9a62064
+1999-08-12,clubs,UEFA EL,KR,Kilmarnock,H,cf6d3865e40134f6
+1999-08-12,clubs,UEFA EL,Inter Bratislava,Bylis,H,f10772c255f9eb63
+1999-08-12,clubs,UEFA EL,If Leiftur,Anderlecht,A,697e45ab5bcc4e2e
+1999-08-12,clubs,UEFA EL,IFK Göteborg,Cork City,H,dba59b9581effe9e
+1999-08-12,clubs,UEFA EL,Helsingborgs If,FK Riga,A,1cc06778265239d2
+1999-08-12,clubs,UEFA EL,Hapoel Tel Aviv,FK Yerevan,A,9217d3c4aee93e1a
+1999-08-12,clubs,UEFA EL,Hajduk Split,F91 Dudelange,H,c777cd223b90b9de
+1999-08-12,clubs,UEFA EL,Grazer AK,KÍ,A,0b4bc600dea33039
+1999-08-12,clubs,UEFA EL,Grasshoppers,Bray Wanderers,H,52de0be8c9d9ae6d
+1999-08-12,clubs,UEFA EL,Ferencváros,FC Tiraspol,H,91eb5999f9cb9483
+1999-08-12,clubs,UEFA EL,Fbk Kaunas,Maccabi Tel Aviv,A,663131d09b023a06
+1999-08-12,clubs,UEFA EL,FK Yerevan,Hapoel Tel Aviv,H,4653669915b96f65
+1999-08-12,clubs,UEFA EL,FK Riga,Helsingborgs If,H,38777cd3f526e258
+1999-08-12,clubs,UEFA EL,FK Liepajas Metalurgs,Lech Poznań,H,24372eebbca7e57d
+1999-08-12,clubs,UEFA EL,FK Krivbas,Shamkir FK,H,62399535685df742
+1999-08-12,clubs,UEFA EL,FCSB,FCI Levadia,H,61f61d9c3b2878c0
+1999-08-12,clubs,UEFA EL,FCI Levadia,FCSB,A,969d54befae4f281
+1999-08-12,clubs,UEFA EL,FC Tiraspol,Ferencváros,A,a84aef9686f5b977
+1999-08-12,clubs,UEFA EL,FC Mondercange,Dinamo Bucureşti,H,9a9c3da0828ab399
+1999-08-12,clubs,UEFA EL,F91 Dudelange,Hajduk Split,A,c96405d380bd8499
+1999-08-12,clubs,UEFA EL,Dinamo Bucureşti,FC Mondercange,A,3d047f8a1c462581
+1999-08-12,clubs,UEFA EL,Cwmbran Town,Celtic,H,1bd21933a85c8bb4
+1999-08-12,clubs,UEFA EL,Crvena zvezda,Neftçi,A,60f41d4a1552df51
+1999-08-12,clubs,UEFA EL,Cork City,IFK Göteborg,A,a83a21bbdcc276d5
+1999-08-12,clubs,UEFA EL,Club Brugge,Tulevik Viljandi,A,5e38d613966d61f3
+1999-08-12,clubs,UEFA EL,Celtic,Cwmbran Town,A,5ff21c31a72bcce9
+1999-08-12,clubs,UEFA EL,Ce Principat,Viking,A,67bed2051467a48d
+1999-08-12,clubs,UEFA EL,Cardiff MU,Nd Gorica,A,f092c6b2d078a522
+1999-08-12,clubs,UEFA EL,CSKA Sofia,Portadown,A,dac3a5dcc48cb13f
+1999-08-12,clubs,UEFA EL,Bylis,Inter Bratislava,A,d499af61165643e1
+1999-08-12,clubs,UEFA EL,Bray Wanderers,Grasshoppers,A,e4fbf9958f4449f1
+1999-08-12,clubs,UEFA EL,Bodø / Glimt,Vaduz,H,d994a62450ef104e
+1999-08-12,clubs,UEFA EL,Birkirkara FC,Lyngby,A,13476a5edae6d820
+1999-08-12,clubs,UEFA EL,Belshina Bobruisk,Omonia Nicosia,H,a0c65cea383744bc
+1999-08-12,clubs,UEFA EL,B36,Mke Ankaraguecue,A,bd8fb3265acb9629
+1999-08-12,clubs,UEFA EL,Anderlecht,If Leiftur,H,8e6ad73138ba2487
+1999-08-11,clubs,england,Sheffield Wednesday,Manchester United,A,5052776f2d98140c
+1999-08-11,clubs,UEFA EL,Shirak,HJK,A,2ce816555e9598cb
+1999-08-11,clubs,UEFA EL,HJK,Shirak,H,64c5c8f59a86938d
+1999-08-11,clubs,UEFA CL,Zimbru,PSV,H,362e777c72069396
+1999-08-11,clubs,UEFA CL,Widzew Łódź,Acf Fiorentina,A,03ef6d42141b49cd
+1999-08-11,clubs,UEFA CL,Teplice,Borussia Dortmund,H,1eb8f618d53c89b8
+1999-08-11,clubs,UEFA CL,Sturm Graz,Servette,H,611f269792360fe8
+1999-08-11,clubs,UEFA CL,Spartak Moskva,Partizan,H,302b836939dee09c
+1999-08-11,clubs,UEFA CL,Skonto FC,Chelsea,A,8ff260d22852860e
+1999-08-11,clubs,UEFA CL,Servette,Sturm Graz,A,2cc67438532141b2
+1999-08-11,clubs,UEFA CL,Rapid,Galatasaray,H,9e6d3bf81ac871b7
+1999-08-11,clubs,UEFA CL,Rangers,Parma,H,33cfe3facc380ec0
+1999-08-11,clubs,UEFA CL,Partizan,Spartak Moskva,A,f4f9bdfae92795bd
+1999-08-11,clubs,UEFA CL,Parma,Rangers,A,2b8e14b5da096260
+1999-08-11,clubs,UEFA CL,Molde,Mallorca,H,f741f37b8d106e08
+1999-08-11,clubs,UEFA CL,Mallorca,Molde,A,8c73dae68966f7e1
+1999-08-11,clubs,UEFA CL,MTK,Dinamo Zagreb,A,e6358c6ac34735b2
+1999-08-11,clubs,UEFA CL,Hapoel Haifa,Valencia,H,5e0bac194198ffc8
+1999-08-11,clubs,UEFA CL,Dynamo Kyiv,AaB,A,6998da47fb409b76
+1999-08-11,clubs,UEFA CL,Dinamo Zagreb,MTK,H,4a4fac4b80fd2147
+1999-08-11,clubs,UEFA CL,Brøndby,Boavista FC,H,0791c7761ef197dc
+1999-08-11,clubs,UEFA CL,Boavista FC,Brøndby,A,ae581823724356b5
+1999-08-11,clubs,UEFA CL,Anorthosis,Hertha BSC Berlin,A,e385626a3c41c00f
+1999-08-11,clubs,UEFA CL,AaB,Dynamo Kyiv,H,acf0211fb3126026
+1999-08-11,clubs,UEFA CL,AEK Athens,AIK,H,d3b80b14d90643e3
+1999-08-10,clubs,england,Sunderland AFC,Watford FC,H,1c0494cfc987fbe2
+1999-08-10,clubs,england,Middlesbrough FC,Afc Wimbledon,A,85d3df3134506c2c
+1999-08-10,clubs,england,Derby County,Arsenal FC,H,7d9bae45012f92c8
+1999-08-10,clubs,england,Afc Wimbledon,Middlesbrough FC,H,d863e9b57450bd14
+1999-08-10,clubs,UEFA EL,Sileks,Shakhtar Donetsk,A,e4c23a52574b008e
+1999-08-10,clubs,UEFA EL,Shakhtar Donetsk,Sileks,H,339d7e950a19cf99
+1999-08-10,clubs,UEFA CL,Maribor,Olympique Lyon,A,08803b56fb2ed427
+1999-08-08,clubs,turkey,Trabzonspor,Adanaspor,A,1c1547d5b6f6009d
+1999-08-08,clubs,turkey,Kocaelispor,Göztepe,A,23e6e8e445631142
+1999-08-08,clubs,turkey,Istanbulspor,Antalyaspor,A,f2e2226035fd4f9b
+1999-08-08,clubs,turkey,Göztepe,Kocaelispor,H,eb1ebbbc20b41e20
+1999-08-08,clubs,turkey,Erzurumspor,Denizlispor,H,f52f5365265c7ec0
+1999-08-08,clubs,turkey,Bursaspor,Altay Izmir,H,7b7562c06b8a1f4a
+1999-08-08,clubs,turkey,Belediye Vanspor,Fenerbahçe,A,5cbbb74f58e60278
+1999-08-08,clubs,turkey,Antalyaspor,Istanbulspor,H,0f331d8ff8f7030c
+1999-08-08,clubs,turkey,Altay Izmir,Bursaspor,A,3512008f1ede8764
+1999-08-08,clubs,turkey,Adanaspor,Trabzonspor,H,68aa0c41e6ebb1bf
+1999-08-07,clubs,turkey,Samsunspor,Mke Ankaraguecue,H,ae9156800b369f56
+1999-08-07,clubs,turkey,Mke Ankaraguecue,Samsunspor,A,507b1759dca82a20
+1999-08-07,clubs,turkey,Genclerbirligi,Beşiktaş,H,015743e659748b35
+1999-08-07,clubs,turkey,Beşiktaş,Genclerbirligi,A,300d2235840cd74a
+1999-08-07,clubs,france,Montpellier,Girondins Bordeaux,H,443d7ac653a37171
+1999-08-07,clubs,france,FC Metz,Auxerre,H,31dceea6663d8e3c
+1999-08-07,clubs,france,Auxerre,FC Metz,A,d7af7b19f7f8def1
+1999-08-07,clubs,england,Sunderland AFC,Chelsea,A,1c0494cfc987fbe2
+1999-08-07,clubs,england,Sheffield Wednesday,Liverpool,H,5052776f2d98140c
+1999-08-07,clubs,england,Middlesbrough FC,Bradford City,H,85d3df3134506c2c
+1999-08-07,clubs,england,Derby County,Leeds United,A,7d9bae45012f92c8
+1999-08-07,clubs,england,Bradford City,Middlesbrough FC,A,5458bc90daaf5f72
+1999-08-07,clubs,england,Afc Wimbledon,Watford FC,A,d863e9b57450bd14
+1999-08-06,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+1999-08-06,clubs,france,Strasbourg,SC Bastia,A,989ee598a807eef9
+1999-08-06,clubs,france,Saint-Étienne,Nantes,H,3f47b14ab780ae8f
+1999-08-06,clubs,france,Lens,Monaco,H,b6cd71cad93bcccc
+1999-08-06,clubs,france,CS Sedan,As Nancy,H,b8993cad60f5b619
+1999-08-05,clubs,france,Olympique Marseille,Le Havre,A,45f969945a0ae252
+1999-08-05,clubs,france,Le Havre,Olympique Marseille,H,dcaf867bea8510e3
+1999-08-05,clubs,france,Estac Troyes,Olympique Lyon,H,8cfca02a985fede3
+1999-08-04,clubs,UEFA CL,Žalgiris,Dynamo Kyiv,H,4597eeb0c75e00ac
+1999-08-04,clubs,UEFA CL,ÍBV,MTK,A,e7c80f3b1310ac15
+1999-08-04,clubs,UEFA CL,Zimbru,Dinamo Tbilisi,H,362e777c72069396
+1999-08-04,clubs,UEFA CL,Valletta FC,Rapid,H,38cb42b90696062d
+1999-08-04,clubs,UEFA CL,Slovan Bratislava,Anorthosis,H,5a825ff1d36b30e2
+1999-08-04,clubs,UEFA CL,Skonto FC,Rapid Bucureşti,H,8ff260d22852860e
+1999-08-04,clubs,UEFA CL,Rijeka,Partizan,H,738f56ffbe1c027f
+1999-08-04,clubs,UEFA CL,Rapid Bucureşti,Skonto FC,A,e711c72c81a1a714
+1999-08-04,clubs,UEFA CL,Rapid,Valletta FC,A,9e6d3bf81ac871b7
+1999-08-04,clubs,UEFA CL,Rangers,Haka,H,33cfe3facc380ec0
+1999-08-04,clubs,UEFA CL,Partizan,Rijeka,A,f4f9bdfae92795bd
+1999-08-04,clubs,UEFA CL,Molde,CSKA Moskva,H,f741f37b8d106e08
+1999-08-04,clubs,UEFA CL,Maribor,Genk,A,08803b56fb2ed427
+1999-08-04,clubs,UEFA CL,MTK,ÍBV,H,e6358c6ac34735b2
+1999-08-04,clubs,UEFA CL,Hapoel Haifa,Beşiktaş,H,5e0bac194198ffc8
+1999-08-04,clubs,UEFA CL,Haka,Rangers,A,46ff115901120c86
+1999-08-04,clubs,UEFA CL,Genk,Maribor,H,ad7b32eab20a6be7
+1999-08-04,clubs,UEFA CL,FK Sloga Jugomagnat,Brøndby,A,cda341d97b84b47e
+1999-08-04,clubs,UEFA CL,Dynamo Kyiv,Žalgiris,A,6998da47fb409b76
+1999-08-04,clubs,UEFA CL,Dnepr Mogilev,AIK,A,3c8381348018eb06
+1999-08-04,clubs,UEFA CL,Dinamo Tbilisi,Zimbru,A,d2f7e54219e2ab37
+1999-08-04,clubs,UEFA CL,CSKA Moskva,Molde,A,e67085300493e4e9
+1999-08-04,clubs,UEFA CL,Brøndby,FK Sloga Jugomagnat,H,0791c7761ef197dc
+1999-08-04,clubs,UEFA CL,Beşiktaş,Hapoel Haifa,A,300d2235840cd74a
+1999-08-04,clubs,UEFA CL,Anorthosis,Slovan Bratislava,A,e385626a3c41c00f
+1999-07-31,clubs,france,Strasbourg,Lens,H,989ee598a807eef9
+1999-07-31,clubs,france,Olympique Marseille,CS Sedan,H,45f969945a0ae252
+1999-07-31,clubs,france,Montpellier,Olympique Lyon,A,443d7ac653a37171
+1999-07-31,clubs,france,Lens,Strasbourg,A,b6cd71cad93bcccc
+1999-07-31,clubs,france,Le Havre,Nantes,A,dcaf867bea8510e3
+1999-07-31,clubs,france,FC Metz,Rennes,H,31dceea6663d8e3c
+1999-07-31,clubs,france,Estac Troyes,PSG,A,8cfca02a985fede3
+1999-07-31,clubs,france,CS Sedan,Olympique Marseille,A,b8993cad60f5b619
+1999-07-31,clubs,france,Auxerre,As Nancy,H,d7af7b19f7f8def1
+1999-07-30,clubs,france,Saint-Étienne,Monaco,A,3f47b14ab780ae8f
+1999-07-28,clubs,UEFA CL,Žalgiris,Dynamo Kyiv,A,4597eeb0c75e00ac
+1999-07-28,clubs,UEFA CL,ÍBV,MTK,H,e7c80f3b1310ac15
+1999-07-28,clubs,UEFA CL,Zimbru,Dinamo Tbilisi,A,362e777c72069396
+1999-07-28,clubs,UEFA CL,Widzew Łódź,PFC Litex Lovech,A,03ef6d42141b49cd
+1999-07-28,clubs,UEFA CL,Valletta FC,Rapid,A,38cb42b90696062d
+1999-07-28,clubs,UEFA CL,Slovan Bratislava,Anorthosis,A,5a825ff1d36b30e2
+1999-07-28,clubs,UEFA CL,Skonto FC,Rapid Bucureşti,A,8ff260d22852860e
+1999-07-28,clubs,UEFA CL,Rijeka,Partizan,A,738f56ffbe1c027f
+1999-07-28,clubs,UEFA CL,Rapid Bucureşti,Skonto FC,H,e711c72c81a1a714
+1999-07-28,clubs,UEFA CL,Rapid,Valletta FC,H,9e6d3bf81ac871b7
+1999-07-28,clubs,UEFA CL,Rangers,Haka,A,33cfe3facc380ec0
+1999-07-28,clubs,UEFA CL,Partizan,Rijeka,H,f4f9bdfae92795bd
+1999-07-28,clubs,UEFA CL,PFC Litex Lovech,Widzew Łódź,H,c7d0318edae1d0ae
+1999-07-28,clubs,UEFA CL,Molde,CSKA Moskva,A,f741f37b8d106e08
+1999-07-28,clubs,UEFA CL,Maribor,Genk,H,08803b56fb2ed427
+1999-07-28,clubs,UEFA CL,MTK,ÍBV,A,e6358c6ac34735b2
+1999-07-28,clubs,UEFA CL,Hapoel Haifa,Beşiktaş,A,5e0bac194198ffc8
+1999-07-28,clubs,UEFA CL,Haka,Rangers,H,46ff115901120c86
+1999-07-28,clubs,UEFA CL,Genk,Maribor,A,ad7b32eab20a6be7
+1999-07-28,clubs,UEFA CL,FK Sloga Jugomagnat,Brøndby,H,cda341d97b84b47e
+1999-07-28,clubs,UEFA CL,Dynamo Kyiv,Žalgiris,H,6998da47fb409b76
+1999-07-28,clubs,UEFA CL,Dnepr Mogilev,AIK,H,3c8381348018eb06
+1999-07-28,clubs,UEFA CL,Dinamo Tbilisi,Zimbru,H,d2f7e54219e2ab37
+1999-07-28,clubs,UEFA CL,CSKA Moskva,Molde,H,e67085300493e4e9
+1999-07-28,clubs,UEFA CL,Brøndby,FK Sloga Jugomagnat,A,0791c7761ef197dc
+1999-07-28,clubs,UEFA CL,Beşiktaş,Hapoel Haifa,H,300d2235840cd74a
+1999-07-28,clubs,UEFA CL,Anorthosis,Slovan Bratislava,H,e385626a3c41c00f
+1999-07-21,clubs,UEFA CL,Žalgiris,Araks Ararat,A,4597eeb0c75e00ac
+1999-07-21,clubs,UEFA CL,ÍBV,Tirana,A,e7c80f3b1310ac15
+1999-07-21,clubs,UEFA CL,Zimbru,St Patrick's Athletic,H,362e777c72069396
+1999-07-21,clubs,UEFA CL,Valletta FC,Barry Town United,H,38cb42b90696062d
+1999-07-21,clubs,UEFA CL,Tirana,ÍBV,H,6ea8413e427a4501
+1999-07-21,clubs,UEFA CL,St Patrick's Athletic,Zimbru,A,ab89c0b35d4f8bfb
+1999-07-21,clubs,UEFA CL,Skonto FC,Jeunesse Esch,H,8ff260d22852860e
+1999-07-21,clubs,UEFA CL,Partizan,Flora,A,f4f9bdfae92795bd
+1999-07-21,clubs,UEFA CL,PFC Litex Lovech,Glentoran,A,c7d0318edae1d0ae
+1999-07-21,clubs,UEFA CL,Kapaz,FK Sloga Jugomagnat,H,e347c39ccf66e9aa
+1999-07-21,clubs,UEFA CL,Jeunesse Esch,Skonto FC,A,c2cd6932d68318ea
+1999-07-21,clubs,UEFA CL,Haka,HB,H,46ff115901120c86
+1999-07-21,clubs,UEFA CL,HB,Haka,A,c3ff27d7bb5edd6a
+1999-07-21,clubs,UEFA CL,Glentoran,PFC Litex Lovech,H,ad051445c146d300
+1999-07-21,clubs,UEFA CL,Flora,Partizan,H,cab8d84f5f3df7e0
+1999-07-21,clubs,UEFA CL,FK Sloga Jugomagnat,Kapaz,A,cda341d97b84b47e
+1999-07-21,clubs,UEFA CL,Barry Town United,Valletta FC,A,6e8959996231c8a4
+1999-07-21,clubs,UEFA CL,Araks Ararat,Žalgiris,H,b5162e726a6eee1f
+1999-07-14,clubs,UEFA CL,Žalgiris,Araks Ararat,H,4597eeb0c75e00ac
+1999-07-14,clubs,UEFA CL,Zimbru,St Patrick's Athletic,A,362e777c72069396
+1999-07-14,clubs,UEFA CL,Valletta FC,Barry Town United,A,38cb42b90696062d
+1999-07-14,clubs,UEFA CL,St Patrick's Athletic,Zimbru,H,ab89c0b35d4f8bfb
+1999-07-14,clubs,UEFA CL,Skonto FC,Jeunesse Esch,A,8ff260d22852860e
+1999-07-14,clubs,UEFA CL,Partizan,Flora,H,f4f9bdfae92795bd
+1999-07-14,clubs,UEFA CL,PFC Litex Lovech,Glentoran,H,c7d0318edae1d0ae
+1999-07-14,clubs,UEFA CL,Kapaz,FK Sloga Jugomagnat,A,e347c39ccf66e9aa
+1999-07-14,clubs,UEFA CL,Jeunesse Esch,Skonto FC,H,c2cd6932d68318ea
+1999-07-14,clubs,UEFA CL,Haka,HB,A,46ff115901120c86
+1999-07-14,clubs,UEFA CL,HB,Haka,H,c3ff27d7bb5edd6a
+1999-07-14,clubs,UEFA CL,Glentoran,PFC Litex Lovech,A,ad051445c146d300
+1999-07-14,clubs,UEFA CL,Flora,Partizan,A,cab8d84f5f3df7e0
+1999-07-14,clubs,UEFA CL,FK Sloga Jugomagnat,Kapaz,H,cda341d97b84b47e
+1999-07-14,clubs,UEFA CL,Barry Town United,Valletta FC,H,6e8959996231c8a4
+1999-07-14,clubs,UEFA CL,Araks Ararat,Žalgiris,A,b5162e726a6eee1f
+1999-07-13,clubs,UEFA CL,ÍBV,Tirana,H,e7c80f3b1310ac15
+1999-07-13,clubs,UEFA CL,Tirana,ÍBV,A,6ea8413e427a4501
+1999-06-20,clubs,spain,Villarreal,CF Extremadura,A,8aa52fc18a48caea
+1999-06-20,clubs,spain,Real Zaragoza,FC Barcelona,H,3aaf22a01a31d948
+1999-06-20,clubs,spain,Real Oviedo,Espanyol,A,32ddc885bee8f483
+1999-06-20,clubs,spain,Real Betis,Athletic Club,H,e806e84eefcce3ca
+1999-06-20,clubs,spain,Mallorca,Valencia,A,8c73dae68966f7e1
+1999-06-20,clubs,spain,FC Barcelona,Real Zaragoza,A,cda1ea80c0f786c0
+1999-06-20,clubs,spain,Espanyol,Real Oviedo,H,a5f4b83ebe727ff6
+1999-06-20,clubs,spain,Deportivo La Coruna,Real Madrid,A,998b67da988e154f
+1999-06-20,clubs,spain,Deportivo Alavés,Real Sociedad,H,f4d7f7b76713f15e
+1999-06-20,clubs,spain,Celta de Vigo,Atlético Madrid,H,12b31b4dfb4f7b0d
+1999-06-20,clubs,spain,CF Extremadura,Villarreal,H,ff562826876bdade
+1999-06-20,clubs,spain,Atlético Madrid,Celta de Vigo,A,1ef82b6cf3def52f
+1999-06-19,clubs,spain,Ud Salamanca,CD Tenerife,H,7bc0317432bf1811
+1999-06-19,clubs,spain,Real Valladolid,Racing Santander,A,483cca08a44a67f8
+1999-06-19,clubs,spain,Racing Santander,Real Valladolid,H,9f3dd6df9820a704
+1999-06-19,clubs,spain,CD Tenerife,Ud Salamanca,A,423cf5cf7c13e08f
+1999-06-13,clubs,spain,Villarreal,Racing Santander,H,8aa52fc18a48caea
+1999-06-13,clubs,spain,Ud Salamanca,Real Oviedo,A,7bc0317432bf1811
+1999-06-13,clubs,spain,Real Oviedo,Ud Salamanca,H,32ddc885bee8f483
+1999-06-13,clubs,spain,Real Betis,FC Barcelona,A,e806e84eefcce3ca
+1999-06-13,clubs,spain,Racing Santander,Villarreal,A,9f3dd6df9820a704
+1999-06-13,clubs,spain,Mallorca,Celta de Vigo,H,8c73dae68966f7e1
+1999-06-13,clubs,spain,FC Barcelona,Real Betis,H,cda1ea80c0f786c0
+1999-06-13,clubs,spain,Espanyol,Real Sociedad,A,a5f4b83ebe727ff6
+1999-06-13,clubs,spain,Deportivo Alavés,Athletic Club,A,f4d7f7b76713f15e
+1999-06-13,clubs,spain,Celta de Vigo,Mallorca,A,12b31b4dfb4f7b0d
+1999-06-13,clubs,spain,CD Tenerife,Valencia,H,423cf5cf7c13e08f
+1999-06-12,clubs,spain,Real Zaragoza,Real Valladolid,A,3aaf22a01a31d948
+1999-06-12,clubs,spain,Real Valladolid,Real Zaragoza,H,483cca08a44a67f8
+1999-06-12,clubs,spain,Deportivo La Coruna,CF Extremadura,H,998b67da988e154f
+1999-06-12,clubs,spain,CF Extremadura,Deportivo La Coruna,A,ff562826876bdade
+1999-06-12,clubs,spain,Atlético Madrid,Real Madrid,H,1ef82b6cf3def52f
+1999-05-30,clubs,turkey,Trabzonspor,Antalyaspor,H,1c1547d5b6f6009d
+1999-05-30,clubs,turkey,Gaziantepspor,Galatasaray,A,8c2efdad726cc7f7
+1999-05-30,clubs,turkey,Antalyaspor,Trabzonspor,A,0f331d8ff8f7030c
+1999-05-30,clubs,spain,Villarreal,Real Zaragoza,A,8aa52fc18a48caea
+1999-05-30,clubs,spain,Ud Salamanca,Real Sociedad,H,7bc0317432bf1811
+1999-05-30,clubs,spain,Real Zaragoza,Villarreal,H,3aaf22a01a31d948
+1999-05-30,clubs,spain,Real Valladolid,Real Betis,A,483cca08a44a67f8
+1999-05-30,clubs,spain,Real Betis,Real Valladolid,H,e806e84eefcce3ca
+1999-05-30,clubs,spain,Racing Santander,Deportivo La Coruna,H,9f3dd6df9820a704
+1999-05-30,clubs,spain,Mallorca,Real Madrid,A,8c73dae68966f7e1
+1999-05-30,clubs,spain,Espanyol,Deportivo Alavés,H,a5f4b83ebe727ff6
+1999-05-30,clubs,spain,Deportivo La Coruna,Racing Santander,A,998b67da988e154f
+1999-05-30,clubs,spain,Deportivo Alavés,Espanyol,A,f4d7f7b76713f15e
+1999-05-30,clubs,spain,Celta de Vigo,CD Tenerife,H,12b31b4dfb4f7b0d
+1999-05-30,clubs,spain,CF Extremadura,Atlético Madrid,H,ff562826876bdade
+1999-05-30,clubs,spain,CD Tenerife,Celta de Vigo,A,423cf5cf7c13e08f
+1999-05-30,clubs,spain,Atlético Madrid,CF Extremadura,A,1ef82b6cf3def52f
+1999-05-29,clubs,turkey,Samsunspor,Bursaspor,H,ae9156800b369f56
+1999-05-29,clubs,turkey,Sakaryaspor,Mke Ankaraguecue,H,875d3876f40ebba3
+1999-05-29,clubs,turkey,Mke Ankaraguecue,Sakaryaspor,A,507b1759dca82a20
+1999-05-29,clubs,turkey,Kocaelispor,Adanaspor,A,23e6e8e445631142
+1999-05-29,clubs,turkey,Karabuekspor,Altay Izmir,H,e8b3c5f69b44df9b
+1999-05-29,clubs,turkey,Istanbulspor,Genclerbirligi,A,f2e2226035fd4f9b
+1999-05-29,clubs,turkey,Genclerbirligi,Istanbulspor,H,015743e659748b35
+1999-05-29,clubs,turkey,Erzurumspor,Fenerbahçe,A,f52f5365265c7ec0
+1999-05-29,clubs,turkey,Bursaspor,Samsunspor,A,7b7562c06b8a1f4a
+1999-05-29,clubs,turkey,Altay Izmir,Karabuekspor,A,3512008f1ede8764
+1999-05-29,clubs,turkey,Adanaspor,Kocaelispor,H,68aa0c41e6ebb1bf
+1999-05-29,clubs,spain,Real Oviedo,Valencia,A,32ddc885bee8f483
+1999-05-29,clubs,spain,FC Barcelona,Athletic Club,A,cda1ea80c0f786c0
+1999-05-29,clubs,germany,Wolfsburg,MSV Duisburg,A,193e6f3a65c9e26d
+1999-05-29,clubs,germany,Werder Bremen,Stuttgart,A,82a910ea542872b8
+1999-05-29,clubs,germany,TSV 1860 Muenchen,FC Schalke 04,H,2e26dc66c06de224
+1999-05-29,clubs,germany,Stuttgart,Werder Bremen,H,b51c28406af491db
+1999-05-29,clubs,germany,Hansa Rostock,Bochum,A,edef767088fcf0a1
+1999-05-29,clubs,germany,Hamburger SV,Hertha BSC Berlin,A,0dad850772c36082
+1999-05-29,clubs,germany,Borussia M'gladbach,Borussia Dortmund,H,ece04803587fb1db
+1999-05-29,clubs,germany,Bochum,Hansa Rostock,H,f586ffaae049a797
+1999-05-29,clubs,france,Strasbourg,Olympique Lyon,A,989ee598a807eef9
+1999-05-29,clubs,france,SC Bastia,Montpellier,A,884c6001a226ce83
+1999-05-29,clubs,france,Olympique Marseille,Nantes,A,45f969945a0ae252
+1999-05-29,clubs,france,Montpellier,SC Bastia,H,443d7ac653a37171
+1999-05-29,clubs,france,Lens,Toulouse,H,b6cd71cad93bcccc
+1999-05-29,clubs,france,Le Havre,FC Metz,A,dcaf867bea8510e3
+1999-05-29,clubs,france,FC Sochaux,As Nancy,H,96a24f08840ded0b
+1999-05-29,clubs,france,FC Metz,Le Havre,H,31dceea6663d8e3c
+1999-05-29,clubs,france,Auxerre,Rennes,H,d7af7b19f7f8def1
+1999-05-28,clubs,turkey,Canakkale Dardanelspor,Beşiktaş,H,8add18dadc69ba46
+1999-05-28,clubs,turkey,Beşiktaş,Canakkale Dardanelspor,A,300d2235840cd74a
+1999-05-23,clubs,turkey,Trabzonspor,Mke Ankaraguecue,A,1c1547d5b6f6009d
+1999-05-23,clubs,turkey,Samsunspor,Altay Izmir,A,ae9156800b369f56
+1999-05-23,clubs,turkey,Sakaryaspor,Beşiktaş,A,875d3876f40ebba3
+1999-05-23,clubs,turkey,Mke Ankaraguecue,Trabzonspor,H,507b1759dca82a20
+1999-05-23,clubs,turkey,Istanbulspor,Fenerbahçe,H,f2e2226035fd4f9b
+1999-05-23,clubs,turkey,Erzurumspor,Canakkale Dardanelspor,H,f52f5365265c7ec0
+1999-05-23,clubs,turkey,Canakkale Dardanelspor,Erzurumspor,A,8add18dadc69ba46
+1999-05-23,clubs,turkey,Bursaspor,Adanaspor,H,7b7562c06b8a1f4a
+1999-05-23,clubs,turkey,Beşiktaş,Sakaryaspor,H,300d2235840cd74a
+1999-05-23,clubs,turkey,Antalyaspor,Galatasaray,H,0f331d8ff8f7030c
+1999-05-23,clubs,turkey,Altay Izmir,Samsunspor,H,3512008f1ede8764
+1999-05-23,clubs,turkey,Adanaspor,Bursaspor,A,68aa0c41e6ebb1bf
+1999-05-23,clubs,spain,Villarreal,Real Betis,H,8aa52fc18a48caea
+1999-05-23,clubs,spain,Ud Salamanca,Espanyol,A,7bc0317432bf1811
+1999-05-23,clubs,spain,Real Zaragoza,Deportivo La Coruna,A,3aaf22a01a31d948
+1999-05-23,clubs,spain,Real Valladolid,Athletic Club,H,483cca08a44a67f8
+1999-05-23,clubs,spain,Real Oviedo,Celta de Vigo,H,32ddc885bee8f483
+1999-05-23,clubs,spain,Real Betis,Villarreal,A,e806e84eefcce3ca
+1999-05-23,clubs,spain,Racing Santander,Atlético Madrid,A,9f3dd6df9820a704
+1999-05-23,clubs,spain,Mallorca,CF Extremadura,H,8c73dae68966f7e1
+1999-05-23,clubs,spain,Espanyol,Ud Salamanca,H,a5f4b83ebe727ff6
+1999-05-23,clubs,spain,Deportivo La Coruna,Real Zaragoza,H,998b67da988e154f
+1999-05-23,clubs,spain,Celta de Vigo,Real Oviedo,A,12b31b4dfb4f7b0d
+1999-05-23,clubs,spain,CF Extremadura,Mallorca,A,ff562826876bdade
+1999-05-23,clubs,spain,CD Tenerife,Real Madrid,H,423cf5cf7c13e08f
+1999-05-23,clubs,spain,Atlético Madrid,Racing Santander,H,1ef82b6cf3def52f
+1999-05-23,clubs,italy,Vicenza Calcio,Roma,H,15f7285db335a757
+1999-05-23,clubs,italy,Venezia,Juventus FC,A,d2819465319d1016
+1999-05-23,clubs,italy,Salernitana Calcio 1919,Piacenza Calcio,A,b1fe2fff461db5b8
+1999-05-23,clubs,italy,Piacenza Calcio,Salernitana Calcio 1919,H,e5205ba2a0882c73
+1999-05-23,clubs,italy,Parma,Lazio,A,2b8e14b5da096260
+1999-05-23,clubs,italy,Empoli,Udinese,H,a41dcbdf856bdb5a
+1999-05-23,clubs,italy,Bologna,Inter,A,6f8799f9a814f326
+1999-05-23,clubs,italy,As Bari,Sampdoria,A,f13d9b6fa3b70646
+1999-05-22,clubs,turkey,Karabuekspor,Gaziantepspor,A,e8b3c5f69b44df9b
+1999-05-22,clubs,turkey,Gaziantepspor,Karabuekspor,H,8c2efdad726cc7f7
+1999-05-22,clubs,spain,FC Barcelona,Deportivo Alavés,A,cda1ea80c0f786c0
+1999-05-22,clubs,spain,Deportivo Alavés,FC Barcelona,H,f4d7f7b76713f15e
+1999-05-22,clubs,germany,Wolfsburg,Bayer Leverkusen,H,193e6f3a65c9e26d
+1999-05-22,clubs,germany,Werder Bremen,Borussia M'gladbach,H,82a910ea542872b8
+1999-05-22,clubs,germany,TSV 1860 Muenchen,Borussia Dortmund,A,2e26dc66c06de224
+1999-05-22,clubs,germany,Stuttgart,Hamburger SV,A,b51c28406af491db
+1999-05-22,clubs,germany,Hansa Rostock,1 FC Nuernberg,H,edef767088fcf0a1
+1999-05-22,clubs,germany,Hamburger SV,Stuttgart,H,0dad850772c36082
+1999-05-22,clubs,germany,Borussia M'gladbach,Werder Bremen,A,ece04803587fb1db
+1999-05-22,clubs,germany,Bochum,Bayern München,A,f586ffaae049a797
+1999-05-22,clubs,france,Strasbourg,Lens,H,989ee598a807eef9
+1999-05-22,clubs,france,SC Bastia,Nantes,H,884c6001a226ce83
+1999-05-22,clubs,france,Olympique Marseille,Auxerre,H,45f969945a0ae252
+1999-05-22,clubs,france,Montpellier,Le Havre,A,443d7ac653a37171
+1999-05-22,clubs,france,Lens,Strasbourg,A,b6cd71cad93bcccc
+1999-05-22,clubs,france,Le Havre,Montpellier,H,dcaf867bea8510e3
+1999-05-22,clubs,france,FC Sochaux,FC Lorient,A,96a24f08840ded0b
+1999-05-22,clubs,france,FC Metz,Rennes,A,31dceea6663d8e3c
+1999-05-22,clubs,france,Auxerre,Olympique Marseille,A,d7af7b19f7f8def1
+1999-05-21,clubs,turkey,Kocaelispor,Genclerbirligi,H,23e6e8e445631142
+1999-05-21,clubs,turkey,Genclerbirligi,Kocaelispor,A,015743e659748b35
+1999-05-16,clubs,turkey,Trabzonspor,Beşiktaş,H,1c1547d5b6f6009d
+1999-05-16,clubs,turkey,Samsunspor,Gaziantepspor,H,ae9156800b369f56
+1999-05-16,clubs,turkey,Sakaryaspor,Canakkale Dardanelspor,A,875d3876f40ebba3
+1999-05-16,clubs,turkey,Karabuekspor,Antalyaspor,H,e8b3c5f69b44df9b
+1999-05-16,clubs,turkey,Istanbulspor,Erzurumspor,H,f2e2226035fd4f9b
+1999-05-16,clubs,turkey,Genclerbirligi,Bursaspor,H,015743e659748b35
+1999-05-16,clubs,turkey,Gaziantepspor,Samsunspor,A,8c2efdad726cc7f7
+1999-05-16,clubs,turkey,Erzurumspor,Istanbulspor,A,f52f5365265c7ec0
+1999-05-16,clubs,turkey,Canakkale Dardanelspor,Sakaryaspor,H,8add18dadc69ba46
+1999-05-16,clubs,turkey,Bursaspor,Genclerbirligi,A,7b7562c06b8a1f4a
+1999-05-16,clubs,turkey,Beşiktaş,Trabzonspor,A,300d2235840cd74a
+1999-05-16,clubs,turkey,Antalyaspor,Karabuekspor,A,0f331d8ff8f7030c
+1999-05-16,clubs,turkey,Altay Izmir,Adanaspor,A,3512008f1ede8764
+1999-05-16,clubs,turkey,Adanaspor,Altay Izmir,H,68aa0c41e6ebb1bf
+1999-05-16,clubs,spain,Villarreal,Athletic Club,A,8aa52fc18a48caea
+1999-05-16,clubs,spain,Ud Salamanca,Deportivo Alavés,H,7bc0317432bf1811
+1999-05-16,clubs,spain,Real Zaragoza,Atlético Madrid,H,3aaf22a01a31d948
+1999-05-16,clubs,spain,Real Oviedo,Real Madrid,A,32ddc885bee8f483
+1999-05-16,clubs,spain,Real Betis,Deportivo La Coruna,H,e806e84eefcce3ca
+1999-05-16,clubs,spain,Espanyol,Valencia,A,a5f4b83ebe727ff6
+1999-05-16,clubs,spain,Deportivo La Coruna,Real Betis,A,998b67da988e154f
+1999-05-16,clubs,spain,Deportivo Alavés,Ud Salamanca,A,f4d7f7b76713f15e
+1999-05-16,clubs,spain,Celta de Vigo,Real Sociedad,H,12b31b4dfb4f7b0d
+1999-05-16,clubs,spain,CF Extremadura,CD Tenerife,H,ff562826876bdade
+1999-05-16,clubs,spain,CD Tenerife,CF Extremadura,A,423cf5cf7c13e08f
+1999-05-16,clubs,spain,Atlético Madrid,Real Zaragoza,A,1ef82b6cf3def52f
+1999-05-16,clubs,italy,Vicenza Calcio,Salernitana Calcio 1919,A,15f7285db335a757
+1999-05-16,clubs,italy,Venezia,Inter,H,d2819465319d1016
+1999-05-16,clubs,italy,Salernitana Calcio 1919,Vicenza Calcio,H,b1fe2fff461db5b8
+1999-05-16,clubs,italy,Piacenza Calcio,Parma,A,e5205ba2a0882c73
+1999-05-16,clubs,italy,Parma,Piacenza Calcio,H,2b8e14b5da096260
+1999-05-16,clubs,italy,Bologna,Sampdoria,H,6f8799f9a814f326
+1999-05-16,clubs,italy,As Bari,Juventus FC,H,f13d9b6fa3b70646
+1999-05-16,clubs,england,Sheffield Wednesday,Charlton Athletic,A,5052776f2d98140c
+1999-05-16,clubs,england,Nottingham Forest,Leicester City,H,3f840e06f92c5629
+1999-05-16,clubs,england,Middlesbrough FC,West Ham United,A,85d3df3134506c2c
+1999-05-16,clubs,england,Derby County,Chelsea,A,7d9bae45012f92c8
+1999-05-16,clubs,england,Charlton Athletic,Sheffield Wednesday,H,f6e2879beeb66a51
+1999-05-16,clubs,england,Blackburn Rovers,Newcastle United,A,177b934add30b0cc
+1999-05-16,clubs,england,Afc Wimbledon,Liverpool,A,d863e9b57450bd14
+1999-05-15,clubs,turkey,Kocaelispor,Fenerbahçe,A,23e6e8e445631142
+1999-05-15,clubs,spain,Real Valladolid,FC Barcelona,A,483cca08a44a67f8
+1999-05-15,clubs,spain,FC Barcelona,Real Valladolid,H,cda1ea80c0f786c0
+1999-05-15,clubs,italy,Empoli,Milan,A,a41dcbdf856bdb5a
+1999-05-15,clubs,germany,Wolfsburg,Bochum,A,193e6f3a65c9e26d
+1999-05-15,clubs,germany,Werder Bremen,TSV 1860 Muenchen,A,82a910ea542872b8
+1999-05-15,clubs,germany,TSV 1860 Muenchen,Werder Bremen,H,2e26dc66c06de224
+1999-05-15,clubs,germany,Stuttgart,Freiburg,H,b51c28406af491db
+1999-05-15,clubs,germany,Bochum,Wolfsburg,H,f586ffaae049a797
+1999-05-14,clubs,turkey,Mke Ankaraguecue,Galatasaray,A,507b1759dca82a20
+1999-05-14,clubs,spain,Racing Santander,Mallorca,H,9f3dd6df9820a704
+1999-05-14,clubs,spain,Mallorca,Racing Santander,A,8c73dae68966f7e1
+1999-05-14,clubs,germany,Hansa Rostock,Hertha BSC Berlin,A,edef767088fcf0a1
+1999-05-14,clubs,germany,Hamburger SV,Borussia M'gladbach,A,0dad850772c36082
+1999-05-14,clubs,germany,Borussia M'gladbach,Hamburger SV,H,ece04803587fb1db
+1999-05-14,clubs,france,Le Havre,FC Sochaux,A,dcaf867bea8510e3
+1999-05-14,clubs,france,FC Sochaux,Le Havre,H,96a24f08840ded0b
+1999-05-12,clubs,england,Blackburn Rovers,Manchester United,H,177b934add30b0cc
+1999-05-12,clubs,UEFA EL,Parma,Olympique Marseille,H,2b8e14b5da096260
+1999-05-12,clubs,UEFA EL,Olympique Marseille,Parma,A,45f969945a0ae252
+1999-05-11,clubs,germany,Werder Bremen,FC Schalke 04,H,82a910ea542872b8
+1999-05-09,clubs,turkey,Trabzonspor,Sakaryaspor,A,1c1547d5b6f6009d
+1999-05-09,clubs,turkey,Sakaryaspor,Trabzonspor,H,875d3876f40ebba3
+1999-05-09,clubs,turkey,Mke Ankaraguecue,Karabuekspor,H,507b1759dca82a20
+1999-05-09,clubs,turkey,Kocaelispor,Erzurumspor,H,23e6e8e445631142
+1999-05-09,clubs,turkey,Karabuekspor,Mke Ankaraguecue,A,e8b3c5f69b44df9b
+1999-05-09,clubs,turkey,Istanbulspor,Canakkale Dardanelspor,A,f2e2226035fd4f9b
+1999-05-09,clubs,turkey,Genclerbirligi,Altay Izmir,A,015743e659748b35
+1999-05-09,clubs,turkey,Gaziantepspor,Adanaspor,H,8c2efdad726cc7f7
+1999-05-09,clubs,turkey,Erzurumspor,Kocaelispor,A,f52f5365265c7ec0
+1999-05-09,clubs,turkey,Canakkale Dardanelspor,Istanbulspor,H,8add18dadc69ba46
+1999-05-09,clubs,turkey,Beşiktaş,Galatasaray,H,300d2235840cd74a
+1999-05-09,clubs,turkey,Altay Izmir,Genclerbirligi,H,3512008f1ede8764
+1999-05-09,clubs,turkey,Adanaspor,Gaziantepspor,A,68aa0c41e6ebb1bf
+1999-05-09,clubs,spain,Villarreal,FC Barcelona,H,8aa52fc18a48caea
+1999-05-09,clubs,spain,Ud Salamanca,Valencia,H,7bc0317432bf1811
+1999-05-09,clubs,spain,Real Zaragoza,Mallorca,A,3aaf22a01a31d948
+1999-05-09,clubs,spain,Real Valladolid,Deportivo Alavés,A,483cca08a44a67f8
+1999-05-09,clubs,spain,Real Oviedo,CF Extremadura,H,32ddc885bee8f483
+1999-05-09,clubs,spain,Real Betis,Atlético Madrid,A,e806e84eefcce3ca
+1999-05-09,clubs,spain,Racing Santander,CD Tenerife,A,9f3dd6df9820a704
+1999-05-09,clubs,spain,Mallorca,Real Zaragoza,H,8c73dae68966f7e1
+1999-05-09,clubs,spain,FC Barcelona,Villarreal,A,cda1ea80c0f786c0
+1999-05-09,clubs,spain,Espanyol,Celta de Vigo,H,a5f4b83ebe727ff6
+1999-05-09,clubs,spain,Deportivo La Coruna,Athletic Club,H,998b67da988e154f
+1999-05-09,clubs,spain,Deportivo Alavés,Real Valladolid,H,f4d7f7b76713f15e
+1999-05-09,clubs,spain,Celta de Vigo,Espanyol,A,12b31b4dfb4f7b0d
+1999-05-09,clubs,spain,CF Extremadura,Real Oviedo,A,ff562826876bdade
+1999-05-09,clubs,spain,CD Tenerife,Racing Santander,H,423cf5cf7c13e08f
+1999-05-09,clubs,spain,Atlético Madrid,Real Betis,H,1ef82b6cf3def52f
+1999-05-09,clubs,italy,Vicenza Calcio,Udinese,H,15f7285db335a757
+1999-05-09,clubs,italy,Venezia,Empoli,A,d2819465319d1016
+1999-05-09,clubs,italy,Salernitana Calcio 1919,Cagliari,A,b1fe2fff461db5b8
+1999-05-09,clubs,italy,Piacenza Calcio,Roma,H,e5205ba2a0882c73
+1999-05-09,clubs,italy,Empoli,Venezia,H,a41dcbdf856bdb5a
+1999-05-09,clubs,italy,Bologna,Lazio,A,6f8799f9a814f326
+1999-05-09,clubs,italy,As Bari,Ac Perugia Calcio,A,f13d9b6fa3b70646
+1999-05-09,clubs,england,Middlesbrough FC,Manchester United,H,85d3df3134506c2c
+1999-05-08,clubs,turkey,Bursaspor,Fenerbahçe,H,7b7562c06b8a1f4a
+1999-05-08,clubs,italy,Parma,Inter,A,2b8e14b5da096260
+1999-05-08,clubs,germany,Wolfsburg,1 FC Nuernberg,H,193e6f3a65c9e26d
+1999-05-08,clubs,germany,TSV 1860 Muenchen,Hamburger SV,A,2e26dc66c06de224
+1999-05-08,clubs,germany,Hamburger SV,TSV 1860 Muenchen,H,0dad850772c36082
+1999-05-08,clubs,germany,Borussia M'gladbach,Freiburg,A,ece04803587fb1db
+1999-05-08,clubs,germany,Bochum,Bayer Leverkusen,A,f586ffaae049a797
+1999-05-08,clubs,england,Sheffield Wednesday,Liverpool,H,5052776f2d98140c
+1999-05-08,clubs,england,Nottingham Forest,Blackburn Rovers,A,3f840e06f92c5629
+1999-05-08,clubs,england,Derby County,Coventry City,H,7d9bae45012f92c8
+1999-05-08,clubs,england,Charlton Athletic,Aston Villa,A,f6e2879beeb66a51
+1999-05-08,clubs,england,Blackburn Rovers,Nottingham Forest,H,177b934add30b0cc
+1999-05-08,clubs,england,Afc Wimbledon,Southampton,H,d863e9b57450bd14
+1999-05-07,clubs,turkey,Samsunspor,Antalyaspor,A,ae9156800b369f56
+1999-05-07,clubs,turkey,Antalyaspor,Samsunspor,H,0f331d8ff8f7030c
+1999-05-07,clubs,germany,Stuttgart,Hansa Rostock,A,b51c28406af491db
+1999-05-07,clubs,germany,Hansa Rostock,Stuttgart,H,edef767088fcf0a1
+1999-05-05,clubs,germany,Wolfsburg,Hertha BSC Berlin,A,193e6f3a65c9e26d
+1999-05-05,clubs,germany,TSV 1860 Muenchen,Freiburg,H,2e26dc66c06de224
+1999-05-05,clubs,germany,Bochum,MSV Duisburg,H,f586ffaae049a797
+1999-05-05,clubs,france,Strasbourg,Monaco,A,989ee598a807eef9
+1999-05-05,clubs,france,SC Bastia,Olympique Lyon,A,884c6001a226ce83
+1999-05-05,clubs,france,Le Havre,Auxerre,A,dcaf867bea8510e3
+1999-05-05,clubs,france,FC Sochaux,Toulouse,H,96a24f08840ded0b
+1999-05-05,clubs,france,Auxerre,Le Havre,H,d7af7b19f7f8def1
+1999-05-05,clubs,england,Derby County,Leicester City,A,7d9bae45012f92c8
+1999-05-04,clubs,germany,Stuttgart,Bayern München,H,b51c28406af491db
+1999-05-04,clubs,germany,Hansa Rostock,Borussia M'gladbach,A,edef767088fcf0a1
+1999-05-04,clubs,germany,Hamburger SV,Eintracht Frankfurt,A,0dad850772c36082
+1999-05-04,clubs,germany,Borussia M'gladbach,Hansa Rostock,H,ece04803587fb1db
+1999-05-04,clubs,france,Olympique Marseille,PSG,A,45f969945a0ae252
+1999-05-04,clubs,france,Montpellier,FC Metz,H,443d7ac653a37171
+1999-05-04,clubs,france,Lens,Girondins Bordeaux,H,b6cd71cad93bcccc
+1999-05-04,clubs,france,FC Metz,Montpellier,A,31dceea6663d8e3c
+1999-05-02,clubs,turkey,Trabzonspor,Canakkale Dardanelspor,H,1c1547d5b6f6009d
+1999-05-02,clubs,turkey,Samsunspor,Mke Ankaraguecue,H,ae9156800b369f56
+1999-05-02,clubs,turkey,Mke Ankaraguecue,Samsunspor,A,507b1759dca82a20
+1999-05-02,clubs,turkey,Kocaelispor,Istanbulspor,A,23e6e8e445631142
+1999-05-02,clubs,turkey,Istanbulspor,Kocaelispor,H,f2e2226035fd4f9b
+1999-05-02,clubs,turkey,Genclerbirligi,Gaziantepspor,H,015743e659748b35
+1999-05-02,clubs,turkey,Gaziantepspor,Genclerbirligi,A,8c2efdad726cc7f7
+1999-05-02,clubs,turkey,Erzurumspor,Bursaspor,H,f52f5365265c7ec0
+1999-05-02,clubs,turkey,Canakkale Dardanelspor,Trabzonspor,A,8add18dadc69ba46
+1999-05-02,clubs,turkey,Bursaspor,Erzurumspor,A,7b7562c06b8a1f4a
+1999-05-02,clubs,turkey,Antalyaspor,Adanaspor,A,0f331d8ff8f7030c
+1999-05-02,clubs,turkey,Altay Izmir,Fenerbahçe,A,3512008f1ede8764
+1999-05-02,clubs,turkey,Adanaspor,Antalyaspor,H,68aa0c41e6ebb1bf
+1999-05-02,clubs,spain,Villarreal,Real Valladolid,A,8aa52fc18a48caea
+1999-05-02,clubs,spain,Ud Salamanca,Celta de Vigo,A,7bc0317432bf1811
+1999-05-02,clubs,spain,Real Zaragoza,CD Tenerife,H,3aaf22a01a31d948
+1999-05-02,clubs,spain,Real Valladolid,Villarreal,H,483cca08a44a67f8
+1999-05-02,clubs,spain,Real Oviedo,Racing Santander,A,32ddc885bee8f483
+1999-05-02,clubs,spain,Real Betis,Mallorca,H,e806e84eefcce3ca
+1999-05-02,clubs,spain,Racing Santander,Real Oviedo,H,9f3dd6df9820a704
+1999-05-02,clubs,spain,Mallorca,Real Betis,A,8c73dae68966f7e1
+1999-05-02,clubs,spain,FC Barcelona,Deportivo La Coruna,H,cda1ea80c0f786c0
+1999-05-02,clubs,spain,Deportivo La Coruna,FC Barcelona,A,998b67da988e154f
+1999-05-02,clubs,spain,Celta de Vigo,Ud Salamanca,H,12b31b4dfb4f7b0d
+1999-05-02,clubs,spain,CF Extremadura,Real Sociedad,H,ff562826876bdade
+1999-05-02,clubs,spain,CD Tenerife,Real Zaragoza,A,423cf5cf7c13e08f
+1999-05-02,clubs,spain,Atlético Madrid,Athletic Club,A,1ef82b6cf3def52f
+1999-05-02,clubs,italy,Vicenza Calcio,Venezia,A,15f7285db335a757
+1999-05-02,clubs,italy,Venezia,Vicenza Calcio,H,d2819465319d1016
+1999-05-02,clubs,italy,Salernitana Calcio 1919,Juventus FC,H,b1fe2fff461db5b8
+1999-05-02,clubs,italy,Piacenza Calcio,As Bari,A,e5205ba2a0882c73
+1999-05-02,clubs,italy,Parma,Empoli,H,2b8e14b5da096260
+1999-05-02,clubs,italy,Empoli,Parma,A,a41dcbdf856bdb5a
+1999-05-02,clubs,italy,Bologna,Cagliari,H,6f8799f9a814f326
+1999-05-02,clubs,italy,As Bari,Piacenza Calcio,H,f13d9b6fa3b70646
+1999-05-02,clubs,england,Derby County,Arsenal FC,A,7d9bae45012f92c8
+1999-05-01,clubs,turkey,Karabuekspor,Beşiktaş,H,e8b3c5f69b44df9b
+1999-05-01,clubs,turkey,Beşiktaş,Karabuekspor,A,300d2235840cd74a
+1999-05-01,clubs,spain,Espanyol,Real Madrid,A,a5f4b83ebe727ff6
+1999-05-01,clubs,spain,Deportivo Alavés,Valencia,A,f4d7f7b76713f15e
+1999-05-01,clubs,germany,Wolfsburg,Stuttgart,H,193e6f3a65c9e26d
+1999-05-01,clubs,germany,TSV 1860 Muenchen,Hansa Rostock,A,2e26dc66c06de224
+1999-05-01,clubs,germany,Stuttgart,Wolfsburg,A,b51c28406af491db
+1999-05-01,clubs,germany,Hansa Rostock,TSV 1860 Muenchen,H,edef767088fcf0a1
+1999-05-01,clubs,germany,Hamburger SV,1 FC Kaiserslautern,H,0dad850772c36082
+1999-05-01,clubs,germany,Borussia M'gladbach,Bayern München,A,ece04803587fb1db
+1999-05-01,clubs,france,Strasbourg,FC Sochaux,H,989ee598a807eef9
+1999-05-01,clubs,france,SC Bastia,Lens,H,884c6001a226ce83
+1999-05-01,clubs,france,Montpellier,Nantes,H,443d7ac653a37171
+1999-05-01,clubs,france,Lens,SC Bastia,A,b6cd71cad93bcccc
+1999-05-01,clubs,france,Le Havre,As Nancy,H,dcaf867bea8510e3
+1999-05-01,clubs,france,FC Sochaux,Strasbourg,A,96a24f08840ded0b
+1999-05-01,clubs,france,FC Metz,Auxerre,H,31dceea6663d8e3c
+1999-05-01,clubs,france,Auxerre,FC Metz,A,d7af7b19f7f8def1
+1999-05-01,clubs,england,Sheffield Wednesday,Nottingham Forest,A,5052776f2d98140c
+1999-05-01,clubs,england,Nottingham Forest,Sheffield Wednesday,H,3f840e06f92c5629
+1999-05-01,clubs,england,Middlesbrough FC,Newcastle United,A,85d3df3134506c2c
+1999-05-01,clubs,england,Charlton Athletic,Blackburn Rovers,H,f6e2879beeb66a51
+1999-05-01,clubs,england,Blackburn Rovers,Charlton Athletic,A,177b934add30b0cc
+1999-05-01,clubs,england,Afc Wimbledon,Coventry City,A,d863e9b57450bd14
+1999-04-30,clubs,turkey,Sakaryaspor,Galatasaray,A,875d3876f40ebba3
+1999-04-30,clubs,germany,Bochum,1 FC Nuernberg,H,f586ffaae049a797
+1999-04-30,clubs,france,Olympique Marseille,Olympique Lyon,H,45f969945a0ae252
+1999-04-25,clubs,turkey,Trabzonspor,Galatasaray,H,1c1547d5b6f6009d
+1999-04-25,clubs,turkey,Sakaryaspor,Karabuekspor,H,875d3876f40ebba3
+1999-04-25,clubs,turkey,Mke Ankaraguecue,Adanaspor,H,507b1759dca82a20
+1999-04-25,clubs,turkey,Kocaelispor,Canakkale Dardanelspor,A,23e6e8e445631142
+1999-04-25,clubs,turkey,Karabuekspor,Sakaryaspor,A,e8b3c5f69b44df9b
+1999-04-25,clubs,turkey,Istanbulspor,Bursaspor,A,f2e2226035fd4f9b
+1999-04-25,clubs,turkey,Genclerbirligi,Antalyaspor,A,015743e659748b35
+1999-04-25,clubs,turkey,Erzurumspor,Altay Izmir,A,f52f5365265c7ec0
+1999-04-25,clubs,turkey,Canakkale Dardanelspor,Kocaelispor,H,8add18dadc69ba46
+1999-04-25,clubs,turkey,Bursaspor,Istanbulspor,H,7b7562c06b8a1f4a
+1999-04-25,clubs,turkey,Antalyaspor,Genclerbirligi,H,0f331d8ff8f7030c
+1999-04-25,clubs,turkey,Altay Izmir,Erzurumspor,H,3512008f1ede8764
+1999-04-25,clubs,turkey,Adanaspor,Mke Ankaraguecue,A,68aa0c41e6ebb1bf
+1999-04-25,clubs,spain,Villarreal,Deportivo Alavés,A,8aa52fc18a48caea
+1999-04-25,clubs,spain,Ud Salamanca,Real Madrid,H,7bc0317432bf1811
+1999-04-25,clubs,spain,Real Zaragoza,Real Oviedo,A,3aaf22a01a31d948
+1999-04-25,clubs,spain,Real Valladolid,Deportivo La Coruna,A,483cca08a44a67f8
+1999-04-25,clubs,spain,Real Oviedo,Real Zaragoza,H,32ddc885bee8f483
+1999-04-25,clubs,spain,Real Betis,CD Tenerife,A,e806e84eefcce3ca
+1999-04-25,clubs,spain,Racing Santander,Real Sociedad,A,9f3dd6df9820a704
+1999-04-25,clubs,spain,Mallorca,Athletic Club,H,8c73dae68966f7e1
+1999-04-25,clubs,spain,FC Barcelona,Atlético Madrid,A,cda1ea80c0f786c0
+1999-04-25,clubs,spain,Espanyol,CF Extremadura,H,a5f4b83ebe727ff6
+1999-04-25,clubs,spain,Deportivo La Coruna,Real Valladolid,H,998b67da988e154f
+1999-04-25,clubs,spain,Deportivo Alavés,Villarreal,H,f4d7f7b76713f15e
+1999-04-25,clubs,spain,CF Extremadura,Espanyol,A,ff562826876bdade
+1999-04-25,clubs,spain,CD Tenerife,Real Betis,H,423cf5cf7c13e08f
+1999-04-25,clubs,spain,Atlético Madrid,FC Barcelona,H,1ef82b6cf3def52f
+1999-04-25,clubs,italy,Vicenza Calcio,Milan,H,15f7285db335a757
+1999-04-25,clubs,italy,Venezia,Piacenza Calcio,A,d2819465319d1016
+1999-04-25,clubs,italy,Salernitana Calcio 1919,Bologna,H,b1fe2fff461db5b8
+1999-04-25,clubs,italy,Piacenza Calcio,Venezia,H,e5205ba2a0882c73
+1999-04-25,clubs,italy,Parma,Roma,A,2b8e14b5da096260
+1999-04-25,clubs,italy,Inter,Udinese,H,acd92853e730ad67
+1999-04-25,clubs,italy,Empoli,As Bari,H,a41dcbdf856bdb5a
+1999-04-25,clubs,italy,Bologna,Salernitana Calcio 1919,A,6f8799f9a814f326
+1999-04-25,clubs,italy,As Bari,Empoli,A,f13d9b6fa3b70646
+1999-04-25,clubs,germany,TSV 1860 Muenchen,Bayern München,H,2e26dc66c06de224
+1999-04-25,clubs,france,Le Havre,PSG,A,dcaf867bea8510e3
+1999-04-25,clubs,england,Sheffield Wednesday,Chelsea,H,5052776f2d98140c
+1999-04-24,clubs,turkey,Gaziantepspor,Fenerbahçe,H,8c2efdad726cc7f7
+1999-04-24,clubs,spain,Celta de Vigo,Valencia,A,12b31b4dfb4f7b0d
+1999-04-24,clubs,germany,Wolfsburg,Borussia M'gladbach,A,193e6f3a65c9e26d
+1999-04-24,clubs,germany,Hansa Rostock,Eintracht Frankfurt,A,edef767088fcf0a1
+1999-04-24,clubs,germany,Hamburger SV,FC Schalke 04,A,0dad850772c36082
+1999-04-24,clubs,germany,Borussia M'gladbach,Wolfsburg,H,ece04803587fb1db
+1999-04-24,clubs,germany,Bochum,Hertha BSC Berlin,A,f586ffaae049a797
+1999-04-24,clubs,france,Strasbourg,FC Lorient,A,989ee598a807eef9
+1999-04-24,clubs,france,SC Bastia,Monaco,A,884c6001a226ce83
+1999-04-24,clubs,france,Olympique Marseille,Lens,A,45f969945a0ae252
+1999-04-24,clubs,france,Montpellier,Auxerre,A,443d7ac653a37171
+1999-04-24,clubs,france,Lens,Olympique Marseille,H,b6cd71cad93bcccc
+1999-04-24,clubs,france,FC Sochaux,Girondins Bordeaux,H,96a24f08840ded0b
+1999-04-24,clubs,france,FC Metz,Nantes,A,31dceea6663d8e3c
+1999-04-24,clubs,france,Auxerre,Montpellier,H,d7af7b19f7f8def1
+1999-04-24,clubs,england,Nottingham Forest,Aston Villa,A,3f840e06f92c5629
+1999-04-24,clubs,england,Middlesbrough FC,Arsenal FC,H,85d3df3134506c2c
+1999-04-24,clubs,england,Derby County,Southampton,H,7d9bae45012f92c8
+1999-04-24,clubs,england,Charlton Athletic,Everton,A,f6e2879beeb66a51
+1999-04-24,clubs,england,Blackburn Rovers,Liverpool,H,177b934add30b0cc
+1999-04-24,clubs,england,Afc Wimbledon,Newcastle United,H,d863e9b57450bd14
+1999-04-23,clubs,turkey,Samsunspor,Beşiktaş,A,ae9156800b369f56
+1999-04-23,clubs,turkey,Beşiktaş,Samsunspor,H,300d2235840cd74a
+1999-04-23,clubs,germany,Stuttgart,Bayer Leverkusen,H,b51c28406af491db
+1999-04-21,clubs,england,Sheffield Wednesday,Newcastle United,H,5052776f2d98140c
+1999-04-21,clubs,UEFA CL,Dynamo Kyiv,Bayern München,A,6998da47fb409b76
+1999-04-20,clubs,england,Charlton Athletic,Tottenham Hotspur,H,f6e2879beeb66a51
+1999-04-20,clubs,UEFA EL,Parma,Atlético Madrid,H,2b8e14b5da096260
+1999-04-20,clubs,UEFA EL,Olympique Marseille,Bologna,A,45f969945a0ae252
+1999-04-20,clubs,UEFA EL,Bologna,Olympique Marseille,H,6f8799f9a814f326
+1999-04-20,clubs,UEFA EL,Atlético Madrid,Parma,A,1ef82b6cf3def52f
+1999-04-19,clubs,england,Afc Wimbledon,Arsenal FC,A,d863e9b57450bd14
+1999-04-18,clubs,spain,Villarreal,Deportivo La Coruna,H,8aa52fc18a48caea
+1999-04-18,clubs,spain,Ud Salamanca,CF Extremadura,A,7bc0317432bf1811
+1999-04-18,clubs,spain,Real Zaragoza,Real Sociedad,H,3aaf22a01a31d948
+1999-04-18,clubs,spain,Real Oviedo,Real Betis,A,32ddc885bee8f483
+1999-04-18,clubs,spain,Real Betis,Real Oviedo,H,e806e84eefcce3ca
+1999-04-18,clubs,spain,Racing Santander,Espanyol,H,9f3dd6df9820a704
+1999-04-18,clubs,spain,Espanyol,Racing Santander,A,a5f4b83ebe727ff6
+1999-04-18,clubs,spain,Deportivo La Coruna,Villarreal,A,998b67da988e154f
+1999-04-18,clubs,spain,Deportivo Alavés,Celta de Vigo,A,f4d7f7b76713f15e
+1999-04-18,clubs,spain,Celta de Vigo,Deportivo Alavés,H,12b31b4dfb4f7b0d
+1999-04-18,clubs,spain,CF Extremadura,Ud Salamanca,H,ff562826876bdade
+1999-04-18,clubs,spain,CD Tenerife,Athletic Club,A,423cf5cf7c13e08f
+1999-04-18,clubs,italy,Vicenza Calcio,Inter,A,15f7285db335a757
+1999-04-18,clubs,italy,Venezia,Cagliari,H,d2819465319d1016
+1999-04-18,clubs,italy,Salernitana Calcio 1919,As Bari,A,b1fe2fff461db5b8
+1999-04-18,clubs,italy,Piacenza Calcio,Empoli,A,e5205ba2a0882c73
+1999-04-18,clubs,italy,Inter,Vicenza Calcio,H,acd92853e730ad67
+1999-04-18,clubs,italy,Empoli,Piacenza Calcio,H,a41dcbdf856bdb5a
+1999-04-18,clubs,italy,As Bari,Salernitana Calcio 1919,H,f13d9b6fa3b70646
+1999-04-18,clubs,germany,Hamburger SV,Borussia Dortmund,H,0dad850772c36082
+1999-04-17,clubs,turkey,Samsunspor,Sakaryaspor,H,ae9156800b369f56
+1999-04-17,clubs,turkey,Sakaryaspor,Samsunspor,A,875d3876f40ebba3
+1999-04-17,clubs,turkey,Mke Ankaraguecue,Genclerbirligi,A,507b1759dca82a20
+1999-04-17,clubs,turkey,Kocaelispor,Bursaspor,H,23e6e8e445631142
+1999-04-17,clubs,turkey,Istanbulspor,Altay Izmir,H,f2e2226035fd4f9b
+1999-04-17,clubs,turkey,Genclerbirligi,Mke Ankaraguecue,H,015743e659748b35
+1999-04-17,clubs,turkey,Gaziantepspor,Erzurumspor,A,8c2efdad726cc7f7
+1999-04-17,clubs,turkey,Erzurumspor,Gaziantepspor,H,f52f5365265c7ec0
+1999-04-17,clubs,turkey,Canakkale Dardanelspor,Galatasaray,A,8add18dadc69ba46
+1999-04-17,clubs,turkey,Bursaspor,Kocaelispor,A,7b7562c06b8a1f4a
+1999-04-17,clubs,turkey,Beşiktaş,Adanaspor,A,300d2235840cd74a
+1999-04-17,clubs,turkey,Altay Izmir,Istanbulspor,A,3512008f1ede8764
+1999-04-17,clubs,turkey,Adanaspor,Beşiktaş,H,68aa0c41e6ebb1bf
+1999-04-17,clubs,spain,Real Valladolid,Atlético Madrid,H,483cca08a44a67f8
+1999-04-17,clubs,spain,Mallorca,FC Barcelona,A,8c73dae68966f7e1
+1999-04-17,clubs,spain,FC Barcelona,Mallorca,H,cda1ea80c0f786c0
+1999-04-17,clubs,spain,Atlético Madrid,Real Valladolid,A,1ef82b6cf3def52f
+1999-04-17,clubs,italy,Parma,Sampdoria,H,2b8e14b5da096260
+1999-04-17,clubs,italy,Bologna,Acf Fiorentina,H,6f8799f9a814f326
+1999-04-17,clubs,germany,Wolfsburg,TSV 1860 Muenchen,H,193e6f3a65c9e26d
+1999-04-17,clubs,germany,TSV 1860 Muenchen,Wolfsburg,A,2e26dc66c06de224
+1999-04-17,clubs,germany,Stuttgart,Bochum,A,b51c28406af491db
+1999-04-17,clubs,germany,Borussia M'gladbach,Bayer Leverkusen,A,ece04803587fb1db
+1999-04-17,clubs,germany,Bochum,Stuttgart,H,f586ffaae049a797
+1999-04-17,clubs,england,Sheffield Wednesday,Manchester United,A,5052776f2d98140c
+1999-04-17,clubs,england,Nottingham Forest,Tottenham Hotspur,H,3f840e06f92c5629
+1999-04-17,clubs,england,Middlesbrough FC,Coventry City,A,85d3df3134506c2c
+1999-04-17,clubs,england,Derby County,West Ham United,A,7d9bae45012f92c8
+1999-04-17,clubs,england,Charlton Athletic,Leeds United,H,f6e2879beeb66a51
+1999-04-17,clubs,england,Blackburn Rovers,Southampton,A,177b934add30b0cc
+1999-04-16,clubs,turkey,Antalyaspor,Fenerbahçe,A,0f331d8ff8f7030c
+1999-04-16,clubs,germany,Hansa Rostock,1 FC Kaiserslautern,H,edef767088fcf0a1
+1999-04-15,clubs,turkey,Trabzonspor,Karabuekspor,A,1c1547d5b6f6009d
+1999-04-15,clubs,turkey,Karabuekspor,Trabzonspor,H,e8b3c5f69b44df9b
+1999-04-15,clubs,france,Olympique Marseille,As Nancy,H,45f969945a0ae252
+1999-04-14,clubs,germany,TSV 1860 Muenchen,Bayer Leverkusen,H,2e26dc66c06de224
+1999-04-14,clubs,germany,Borussia M'gladbach,Bochum,H,ece04803587fb1db
+1999-04-14,clubs,germany,Bochum,Borussia M'gladbach,A,f586ffaae049a797
+1999-04-14,clubs,france,Strasbourg,Toulouse,H,989ee598a807eef9
+1999-04-14,clubs,france,Montpellier,Olympique Lyon,H,443d7ac653a37171
+1999-04-14,clubs,france,Le Havre,Nantes,H,dcaf867bea8510e3
+1999-04-14,clubs,france,FC Metz,PSG,H,31dceea6663d8e3c
+1999-04-14,clubs,france,Auxerre,Monaco,H,d7af7b19f7f8def1
+1999-04-14,clubs,england,Middlesbrough FC,Chelsea,H,85d3df3134506c2c
+1999-04-13,clubs,germany,Wolfsburg,Eintracht Frankfurt,A,193e6f3a65c9e26d
+1999-04-13,clubs,germany,Stuttgart,1 FC Nuernberg,H,b51c28406af491db
+1999-04-13,clubs,germany,Hansa Rostock,FC Schalke 04,A,edef767088fcf0a1
+1999-04-13,clubs,germany,Hamburger SV,Werder Bremen,A,0dad850772c36082
+1999-04-13,clubs,france,SC Bastia,FC Sochaux,H,884c6001a226ce83
+1999-04-13,clubs,france,Lens,Rennes,A,b6cd71cad93bcccc
+1999-04-13,clubs,france,FC Sochaux,SC Bastia,A,96a24f08840ded0b
+1999-04-11,clubs,turkey,Trabzonspor,Samsunspor,H,1c1547d5b6f6009d
+1999-04-11,clubs,turkey,Samsunspor,Trabzonspor,A,ae9156800b369f56
+1999-04-11,clubs,turkey,Sakaryaspor,Adanaspor,H,875d3876f40ebba3
+1999-04-11,clubs,turkey,Mke Ankaraguecue,Fenerbahçe,H,507b1759dca82a20
+1999-04-11,clubs,turkey,Kocaelispor,Altay Izmir,A,23e6e8e445631142
+1999-04-11,clubs,turkey,Istanbulspor,Gaziantepspor,A,f2e2226035fd4f9b
+1999-04-11,clubs,turkey,Gaziantepspor,Istanbulspor,H,8c2efdad726cc7f7
+1999-04-11,clubs,turkey,Erzurumspor,Antalyaspor,A,f52f5365265c7ec0
+1999-04-11,clubs,turkey,Canakkale Dardanelspor,Bursaspor,H,8add18dadc69ba46
+1999-04-11,clubs,turkey,Bursaspor,Canakkale Dardanelspor,A,7b7562c06b8a1f4a
+1999-04-11,clubs,turkey,Antalyaspor,Erzurumspor,H,0f331d8ff8f7030c
+1999-04-11,clubs,turkey,Altay Izmir,Kocaelispor,H,3512008f1ede8764
+1999-04-11,clubs,turkey,Adanaspor,Sakaryaspor,A,68aa0c41e6ebb1bf
+1999-04-11,clubs,spain,Villarreal,Atlético Madrid,A,8aa52fc18a48caea
+1999-04-11,clubs,spain,Ud Salamanca,Racing Santander,H,7bc0317432bf1811
+1999-04-11,clubs,spain,Real Zaragoza,Espanyol,A,3aaf22a01a31d948
+1999-04-11,clubs,spain,Real Valladolid,Mallorca,A,483cca08a44a67f8
+1999-04-11,clubs,spain,Real Oviedo,Athletic Club,H,32ddc885bee8f483
+1999-04-11,clubs,spain,Real Betis,Real Sociedad,A,e806e84eefcce3ca
+1999-04-11,clubs,spain,Racing Santander,Ud Salamanca,A,9f3dd6df9820a704
+1999-04-11,clubs,spain,Mallorca,Real Valladolid,H,8c73dae68966f7e1
+1999-04-11,clubs,spain,Espanyol,Real Zaragoza,H,a5f4b83ebe727ff6
+1999-04-11,clubs,spain,Deportivo La Coruna,Deportivo Alavés,A,998b67da988e154f
+1999-04-11,clubs,spain,Deportivo Alavés,Deportivo La Coruna,H,f4d7f7b76713f15e
+1999-04-11,clubs,spain,Celta de Vigo,Real Madrid,H,12b31b4dfb4f7b0d
+1999-04-11,clubs,spain,CF Extremadura,Valencia,A,ff562826876bdade
+1999-04-11,clubs,spain,Atlético Madrid,Villarreal,H,1ef82b6cf3def52f
+1999-04-11,clubs,italy,Vicenza Calcio,Empoli,H,15f7285db335a757
+1999-04-11,clubs,italy,Venezia,Sampdoria,A,d2819465319d1016
+1999-04-11,clubs,italy,Salernitana Calcio 1919,Inter,H,b1fe2fff461db5b8
+1999-04-11,clubs,italy,Piacenza Calcio,Ac Perugia Calcio,H,e5205ba2a0882c73
+1999-04-11,clubs,italy,Parma,Milan,A,2b8e14b5da096260
+1999-04-11,clubs,italy,Inter,Salernitana Calcio 1919,A,acd92853e730ad67
+1999-04-11,clubs,italy,Empoli,Vicenza Calcio,A,a41dcbdf856bdb5a
+1999-04-11,clubs,italy,Bologna,Juventus FC,A,6f8799f9a814f326
+1999-04-11,clubs,italy,As Bari,Acf Fiorentina,A,f13d9b6fa3b70646
+1999-04-11,clubs,germany,TSV 1860 Muenchen,Bochum,A,2e26dc66c06de224
+1999-04-11,clubs,germany,Bochum,TSV 1860 Muenchen,H,f586ffaae049a797
+1999-04-11,clubs,england,Afc Wimbledon,Chelsea,H,d863e9b57450bd14
+1999-04-10,clubs,turkey,Karabuekspor,Galatasaray,A,e8b3c5f69b44df9b
+1999-04-10,clubs,spain,FC Barcelona,CD Tenerife,A,cda1ea80c0f786c0
+1999-04-10,clubs,spain,CD Tenerife,FC Barcelona,H,423cf5cf7c13e08f
+1999-04-10,clubs,germany,Wolfsburg,1 FC Kaiserslautern,H,193e6f3a65c9e26d
+1999-04-10,clubs,germany,Stuttgart,Hertha BSC Berlin,A,b51c28406af491db
+1999-04-10,clubs,germany,Hansa Rostock,Borussia Dortmund,H,edef767088fcf0a1
+1999-04-10,clubs,germany,Borussia M'gladbach,1 FC Nuernberg,A,ece04803587fb1db
+1999-04-10,clubs,england,Nottingham Forest,Derby County,A,3f840e06f92c5629
+1999-04-10,clubs,england,Middlesbrough FC,Charlton Athletic,H,85d3df3134506c2c
+1999-04-10,clubs,england,Derby County,Nottingham Forest,H,7d9bae45012f92c8
+1999-04-10,clubs,england,Charlton Athletic,Middlesbrough FC,A,f6e2879beeb66a51
+1999-04-09,clubs,turkey,Genclerbirligi,Beşiktaş,A,015743e659748b35
+1999-04-09,clubs,turkey,Beşiktaş,Genclerbirligi,H,300d2235840cd74a
+1999-04-09,clubs,germany,Hamburger SV,MSV Duisburg,A,0dad850772c36082
+1999-04-09,clubs,france,FC Metz,As Nancy,A,31dceea6663d8e3c
+1999-04-08,clubs,france,FC Sochaux,Olympique Lyon,A,96a24f08840ded0b
+1999-04-07,clubs,UEFA CL,Dynamo Kyiv,Bayern München,H,6998da47fb409b76
+1999-04-06,clubs,england,Blackburn Rovers,Arsenal FC,A,177b934add30b0cc
+1999-04-06,clubs,UEFA EL,Parma,Atlético Madrid,A,2b8e14b5da096260
+1999-04-06,clubs,UEFA EL,Olympique Marseille,Bologna,H,45f969945a0ae252
+1999-04-06,clubs,UEFA EL,Bologna,Olympique Marseille,A,6f8799f9a814f326
+1999-04-06,clubs,UEFA EL,Atlético Madrid,Parma,H,1ef82b6cf3def52f
+1999-04-05,clubs,england,Sheffield Wednesday,Everton,A,5052776f2d98140c
+1999-04-05,clubs,england,Nottingham Forest,Liverpool,H,3f840e06f92c5629
+1999-04-05,clubs,england,Middlesbrough FC,Afc Wimbledon,H,85d3df3134506c2c
+1999-04-05,clubs,england,Charlton Athletic,West Ham United,A,f6e2879beeb66a51
+1999-04-05,clubs,england,Afc Wimbledon,Middlesbrough FC,A,d863e9b57450bd14
+1999-04-04,clubs,turkey,Sakaryaspor,Genclerbirligi,A,875d3876f40ebba3
+1999-04-04,clubs,turkey,Mke Ankaraguecue,Erzurumspor,A,507b1759dca82a20
+1999-04-04,clubs,turkey,Kocaelispor,Gaziantepspor,H,23e6e8e445631142
+1999-04-04,clubs,turkey,Karabuekspor,Canakkale Dardanelspor,H,e8b3c5f69b44df9b
+1999-04-04,clubs,turkey,Genclerbirligi,Sakaryaspor,H,015743e659748b35
+1999-04-04,clubs,turkey,Gaziantepspor,Kocaelispor,A,8c2efdad726cc7f7
+1999-04-04,clubs,turkey,Erzurumspor,Mke Ankaraguecue,H,f52f5365265c7ec0
+1999-04-04,clubs,turkey,Canakkale Dardanelspor,Karabuekspor,A,8add18dadc69ba46
+1999-04-04,clubs,turkey,Bursaspor,Altay Izmir,H,7b7562c06b8a1f4a
+1999-04-04,clubs,turkey,Beşiktaş,Fenerbahçe,A,300d2235840cd74a
+1999-04-04,clubs,turkey,Altay Izmir,Bursaspor,A,3512008f1ede8764
+1999-04-04,clubs,spain,Villarreal,Mallorca,H,8aa52fc18a48caea
+1999-04-04,clubs,spain,Ud Salamanca,Real Zaragoza,A,7bc0317432bf1811
+1999-04-04,clubs,spain,Real Zaragoza,Ud Salamanca,H,3aaf22a01a31d948
+1999-04-04,clubs,spain,Real Valladolid,CD Tenerife,H,483cca08a44a67f8
+1999-04-04,clubs,spain,Real Oviedo,FC Barcelona,A,32ddc885bee8f483
+1999-04-04,clubs,spain,Real Betis,Espanyol,H,e806e84eefcce3ca
+1999-04-04,clubs,spain,Mallorca,Villarreal,A,8c73dae68966f7e1
+1999-04-04,clubs,spain,FC Barcelona,Real Oviedo,H,cda1ea80c0f786c0
+1999-04-04,clubs,spain,Espanyol,Real Betis,A,a5f4b83ebe727ff6
+1999-04-04,clubs,spain,Deportivo Alavés,Real Madrid,A,f4d7f7b76713f15e
+1999-04-04,clubs,spain,Celta de Vigo,CF Extremadura,A,12b31b4dfb4f7b0d
+1999-04-04,clubs,spain,CF Extremadura,Celta de Vigo,H,ff562826876bdade
+1999-04-04,clubs,spain,CD Tenerife,Real Valladolid,A,423cf5cf7c13e08f
+1999-04-04,clubs,germany,Borussia M'gladbach,Hertha BSC Berlin,H,ece04803587fb1db
+1999-04-04,clubs,germany,Bochum,Eintracht Frankfurt,A,f586ffaae049a797
+1999-04-03,clubs,turkey,Samsunspor,Galatasaray,H,ae9156800b369f56
+1999-04-03,clubs,turkey,Istanbulspor,Antalyaspor,H,f2e2226035fd4f9b
+1999-04-03,clubs,turkey,Antalyaspor,Istanbulspor,A,0f331d8ff8f7030c
+1999-04-03,clubs,spain,Racing Santander,Valencia,H,9f3dd6df9820a704
+1999-04-03,clubs,spain,Deportivo La Coruna,Atlético Madrid,H,998b67da988e154f
+1999-04-03,clubs,spain,Atlético Madrid,Deportivo La Coruna,A,1ef82b6cf3def52f
+1999-04-03,clubs,italy,Vicenza Calcio,Sampdoria,H,15f7285db335a757
+1999-04-03,clubs,italy,Venezia,Salernitana Calcio 1919,H,d2819465319d1016
+1999-04-03,clubs,italy,Salernitana Calcio 1919,Venezia,A,b1fe2fff461db5b8
+1999-04-03,clubs,italy,Piacenza Calcio,Udinese,H,e5205ba2a0882c73
+1999-04-03,clubs,italy,Parma,Cagliari,H,2b8e14b5da096260
+1999-04-03,clubs,italy,Inter,Acf Fiorentina,H,acd92853e730ad67
+1999-04-03,clubs,italy,Empoli,Juventus FC,H,a41dcbdf856bdb5a
+1999-04-03,clubs,italy,Bologna,Ac Perugia Calcio,A,6f8799f9a814f326
+1999-04-03,clubs,italy,As Bari,Roma,H,f13d9b6fa3b70646
+1999-04-03,clubs,germany,Wolfsburg,FC Schalke 04,A,193e6f3a65c9e26d
+1999-04-03,clubs,germany,TSV 1860 Muenchen,1 FC Nuernberg,H,2e26dc66c06de224
+1999-04-03,clubs,germany,Stuttgart,MSV Duisburg,H,b51c28406af491db
+1999-04-03,clubs,germany,Hansa Rostock,Werder Bremen,A,edef767088fcf0a1
+1999-04-03,clubs,germany,Hamburger SV,Freiburg,H,0dad850772c36082
+1999-04-03,clubs,france,Strasbourg,As Nancy,A,989ee598a807eef9
+1999-04-03,clubs,france,SC Bastia,FC Lorient,A,884c6001a226ce83
+1999-04-03,clubs,france,Montpellier,PSG,A,443d7ac653a37171
+1999-04-03,clubs,france,Lens,Le Havre,H,b6cd71cad93bcccc
+1999-04-03,clubs,france,Le Havre,Lens,A,dcaf867bea8510e3
+1999-04-03,clubs,france,FC Metz,Olympique Lyon,A,31dceea6663d8e3c
+1999-04-03,clubs,france,Auxerre,Nantes,A,d7af7b19f7f8def1
+1999-04-03,clubs,england,Sheffield Wednesday,Coventry City,H,5052776f2d98140c
+1999-04-03,clubs,england,Nottingham Forest,Leeds United,A,3f840e06f92c5629
+1999-04-03,clubs,england,Middlesbrough FC,Blackburn Rovers,A,85d3df3134506c2c
+1999-04-03,clubs,england,Derby County,Newcastle United,H,7d9bae45012f92c8
+1999-04-03,clubs,england,Charlton Athletic,Chelsea,H,f6e2879beeb66a51
+1999-04-03,clubs,england,Blackburn Rovers,Middlesbrough FC,H,177b934add30b0cc
+1999-04-03,clubs,england,Afc Wimbledon,Manchester United,H,d863e9b57450bd14
+1999-04-02,clubs,turkey,Trabzonspor,Adanaspor,A,1c1547d5b6f6009d
+1999-04-02,clubs,turkey,Adanaspor,Trabzonspor,H,68aa0c41e6ebb1bf
+1999-04-02,clubs,france,Olympique Marseille,Monaco,A,45f969945a0ae252
+1999-04-02,clubs,france,FC Sochaux,Rennes,H,96a24f08840ded0b
+1999-03-21,clubs,turkey,Kocaelispor,Antalyaspor,A,23e6e8e445631142
+1999-03-21,clubs,turkey,Erzurumspor,Beşiktaş,A,f52f5365265c7ec0
+1999-03-21,clubs,turkey,Canakkale Dardanelspor,Altay Izmir,H,8add18dadc69ba46
+1999-03-21,clubs,turkey,Beşiktaş,Erzurumspor,H,300d2235840cd74a
+1999-03-21,clubs,turkey,Antalyaspor,Kocaelispor,H,0f331d8ff8f7030c
+1999-03-21,clubs,turkey,Altay Izmir,Canakkale Dardanelspor,A,3512008f1ede8764
+1999-03-21,clubs,spain,Villarreal,CD Tenerife,A,8aa52fc18a48caea
+1999-03-21,clubs,spain,Ud Salamanca,Real Betis,H,7bc0317432bf1811
+1999-03-21,clubs,spain,Real Zaragoza,Valencia,A,3aaf22a01a31d948
+1999-03-21,clubs,spain,Real Valladolid,Real Oviedo,A,483cca08a44a67f8
+1999-03-21,clubs,spain,Real Oviedo,Real Valladolid,H,32ddc885bee8f483
+1999-03-21,clubs,spain,Real Betis,Ud Salamanca,A,e806e84eefcce3ca
+1999-03-21,clubs,spain,Racing Santander,Celta de Vigo,A,9f3dd6df9820a704
+1999-03-21,clubs,spain,Mallorca,Deportivo La Coruna,H,8c73dae68966f7e1
+1999-03-21,clubs,spain,FC Barcelona,Real Sociedad,A,cda1ea80c0f786c0
+1999-03-21,clubs,spain,Deportivo La Coruna,Mallorca,A,998b67da988e154f
+1999-03-21,clubs,spain,Deportivo Alavés,Atlético Madrid,H,f4d7f7b76713f15e
+1999-03-21,clubs,spain,Celta de Vigo,Racing Santander,H,12b31b4dfb4f7b0d
+1999-03-21,clubs,spain,CF Extremadura,Real Madrid,A,ff562826876bdade
+1999-03-21,clubs,spain,CD Tenerife,Villarreal,H,423cf5cf7c13e08f
+1999-03-21,clubs,spain,Atlético Madrid,Deportivo Alavés,A,1ef82b6cf3def52f
+1999-03-21,clubs,italy,Vicenza Calcio,Bologna,A,15f7285db335a757
+1999-03-21,clubs,italy,Venezia,Lazio,A,d2819465319d1016
+1999-03-21,clubs,italy,Salernitana Calcio 1919,Ac Perugia Calcio,A,b1fe2fff461db5b8
+1999-03-21,clubs,italy,Piacenza Calcio,Acf Fiorentina,A,e5205ba2a0882c73
+1999-03-21,clubs,italy,Parma,Udinese,A,2b8e14b5da096260
+1999-03-21,clubs,italy,Inter,Sampdoria,A,acd92853e730ad67
+1999-03-21,clubs,italy,Empoli,Cagliari,A,a41dcbdf856bdb5a
+1999-03-21,clubs,italy,Bologna,Vicenza Calcio,H,6f8799f9a814f326
+1999-03-21,clubs,italy,As Bari,Milan,A,f13d9b6fa3b70646
+1999-03-21,clubs,germany,Hansa Rostock,Hamburger SV,H,edef767088fcf0a1
+1999-03-21,clubs,germany,Hamburger SV,Hansa Rostock,A,0dad850772c36082
+1999-03-20,clubs,turkey,Trabzonspor,Genclerbirligi,H,1c1547d5b6f6009d
+1999-03-20,clubs,turkey,Samsunspor,Karabuekspor,A,ae9156800b369f56
+1999-03-20,clubs,turkey,Sakaryaspor,Fenerbahçe,H,875d3876f40ebba3
+1999-03-20,clubs,turkey,Mke Ankaraguecue,Istanbulspor,H,507b1759dca82a20
+1999-03-20,clubs,turkey,Karabuekspor,Samsunspor,H,e8b3c5f69b44df9b
+1999-03-20,clubs,turkey,Istanbulspor,Mke Ankaraguecue,A,f2e2226035fd4f9b
+1999-03-20,clubs,turkey,Genclerbirligi,Trabzonspor,A,015743e659748b35
+1999-03-20,clubs,turkey,Gaziantepspor,Bursaspor,H,8c2efdad726cc7f7
+1999-03-20,clubs,turkey,Bursaspor,Gaziantepspor,A,7b7562c06b8a1f4a
+1999-03-20,clubs,spain,Espanyol,Athletic Club,H,a5f4b83ebe727ff6
+1999-03-20,clubs,germany,TSV 1860 Muenchen,Hertha BSC Berlin,A,2e26dc66c06de224
+1999-03-20,clubs,germany,Stuttgart,Borussia M'gladbach,H,b51c28406af491db
+1999-03-20,clubs,germany,Borussia M'gladbach,Stuttgart,A,ece04803587fb1db
+1999-03-20,clubs,germany,Bochum,1 FC Kaiserslautern,H,f586ffaae049a797
+1999-03-20,clubs,france,Strasbourg,Girondins Bordeaux,A,989ee598a807eef9
+1999-03-20,clubs,france,Olympique Marseille,FC Lorient,H,45f969945a0ae252
+1999-03-20,clubs,france,Montpellier,FC Sochaux,H,443d7ac653a37171
+1999-03-20,clubs,france,Lens,FC Metz,A,b6cd71cad93bcccc
+1999-03-20,clubs,france,Le Havre,Olympique Lyon,H,dcaf867bea8510e3
+1999-03-20,clubs,france,FC Sochaux,Montpellier,A,96a24f08840ded0b
+1999-03-20,clubs,france,FC Metz,Lens,H,31dceea6663d8e3c
+1999-03-20,clubs,france,Auxerre,PSG,H,d7af7b19f7f8def1
+1999-03-20,clubs,england,Sheffield Wednesday,Southampton,A,5052776f2d98140c
+1999-03-20,clubs,england,Nottingham Forest,Middlesbrough FC,H,3f840e06f92c5629
+1999-03-20,clubs,england,Middlesbrough FC,Nottingham Forest,A,85d3df3134506c2c
+1999-03-20,clubs,england,Derby County,Leeds United,A,7d9bae45012f92c8
+1999-03-20,clubs,england,Blackburn Rovers,Afc Wimbledon,H,177b934add30b0cc
+1999-03-20,clubs,england,Afc Wimbledon,Blackburn Rovers,A,d863e9b57450bd14
+1999-03-19,clubs,turkey,Adanaspor,Galatasaray,A,68aa0c41e6ebb1bf
+1999-03-19,clubs,germany,Wolfsburg,Borussia Dortmund,H,193e6f3a65c9e26d
+1999-03-19,clubs,france,SC Bastia,As Nancy,H,884c6001a226ce83
+1999-03-17,clubs,UEFA CL,Olympiakos Piraeus,Juventus FC,H,91f4d40bc200edee
+1999-03-17,clubs,UEFA CL,Inter,Manchester United,H,acd92853e730ad67
+1999-03-17,clubs,UEFA CL,Dynamo Kyiv,Real Madrid,H,6998da47fb409b76
+1999-03-16,clubs,germany,Hamburger SV,Bochum,A,0dad850772c36082
+1999-03-16,clubs,germany,Bochum,Hamburger SV,H,f586ffaae049a797
+1999-03-16,clubs,UEFA EL,Parma,Girondins Bordeaux,H,2b8e14b5da096260
+1999-03-16,clubs,UEFA EL,Olympique Marseille,Celta de Vigo,A,45f969945a0ae252
+1999-03-16,clubs,UEFA EL,Celta de Vigo,Olympique Marseille,H,12b31b4dfb4f7b0d
+1999-03-16,clubs,UEFA EL,Bologna,Olympique Lyon,A,6f8799f9a814f326
+1999-03-16,clubs,UEFA EL,Atlético Madrid,Roma,A,1ef82b6cf3def52f
+1999-03-14,clubs,turkey,Samsunspor,Canakkale Dardanelspor,H,ae9156800b369f56
+1999-03-14,clubs,turkey,Sakaryaspor,Erzurumspor,A,875d3876f40ebba3
+1999-03-14,clubs,turkey,Mke Ankaraguecue,Kocaelispor,A,507b1759dca82a20
+1999-03-14,clubs,turkey,Kocaelispor,Mke Ankaraguecue,H,23e6e8e445631142
+1999-03-14,clubs,turkey,Karabuekspor,Adanaspor,A,e8b3c5f69b44df9b
+1999-03-14,clubs,turkey,Istanbulspor,Beşiktaş,H,f2e2226035fd4f9b
+1999-03-14,clubs,turkey,Genclerbirligi,Galatasaray,H,015743e659748b35
+1999-03-14,clubs,turkey,Gaziantepspor,Altay Izmir,A,8c2efdad726cc7f7
+1999-03-14,clubs,turkey,Erzurumspor,Sakaryaspor,H,f52f5365265c7ec0
+1999-03-14,clubs,turkey,Canakkale Dardanelspor,Samsunspor,A,8add18dadc69ba46
+1999-03-14,clubs,turkey,Beşiktaş,Istanbulspor,A,300d2235840cd74a
+1999-03-14,clubs,turkey,Altay Izmir,Gaziantepspor,H,3512008f1ede8764
+1999-03-14,clubs,turkey,Adanaspor,Karabuekspor,H,68aa0c41e6ebb1bf
+1999-03-14,clubs,spain,Villarreal,Real Oviedo,H,8aa52fc18a48caea
+1999-03-14,clubs,spain,Ud Salamanca,Athletic Club,A,7bc0317432bf1811
+1999-03-14,clubs,spain,Real Valladolid,Real Sociedad,H,483cca08a44a67f8
+1999-03-14,clubs,spain,Real Oviedo,Villarreal,A,32ddc885bee8f483
+1999-03-14,clubs,spain,FC Barcelona,Espanyol,H,cda1ea80c0f786c0
+1999-03-14,clubs,spain,Espanyol,FC Barcelona,A,a5f4b83ebe727ff6
+1999-03-14,clubs,spain,Deportivo La Coruna,CD Tenerife,H,998b67da988e154f
+1999-03-14,clubs,spain,Deportivo Alavés,CF Extremadura,A,f4d7f7b76713f15e
+1999-03-14,clubs,spain,CF Extremadura,Deportivo Alavés,H,ff562826876bdade
+1999-03-14,clubs,spain,CD Tenerife,Deportivo La Coruna,A,423cf5cf7c13e08f
+1999-03-14,clubs,italy,Vicenza Calcio,Ac Perugia Calcio,H,15f7285db335a757
+1999-03-14,clubs,italy,Venezia,Acf Fiorentina,H,d2819465319d1016
+1999-03-14,clubs,italy,Salernitana Calcio 1919,Sampdoria,H,b1fe2fff461db5b8
+1999-03-14,clubs,italy,Piacenza Calcio,Cagliari,H,e5205ba2a0882c73
+1999-03-14,clubs,italy,Empoli,Lazio,H,a41dcbdf856bdb5a
+1999-03-14,clubs,france,Strasbourg,Auxerre,H,989ee598a807eef9
+1999-03-14,clubs,france,FC Sochaux,Monaco,H,96a24f08840ded0b
+1999-03-14,clubs,france,Auxerre,Strasbourg,A,d7af7b19f7f8def1
+1999-03-14,clubs,england,Middlesbrough FC,Southampton,H,85d3df3134506c2c
+1999-03-13,clubs,turkey,Trabzonspor,Fenerbahçe,A,1c1547d5b6f6009d
+1999-03-13,clubs,spain,Real Zaragoza,Celta de Vigo,H,3aaf22a01a31d948
+1999-03-13,clubs,spain,Real Betis,Valencia,H,e806e84eefcce3ca
+1999-03-13,clubs,spain,Racing Santander,Real Madrid,H,9f3dd6df9820a704
+1999-03-13,clubs,spain,Mallorca,Atlético Madrid,A,8c73dae68966f7e1
+1999-03-13,clubs,spain,Celta de Vigo,Real Zaragoza,A,12b31b4dfb4f7b0d
+1999-03-13,clubs,spain,Atlético Madrid,Mallorca,H,1ef82b6cf3def52f
+1999-03-13,clubs,italy,Parma,As Bari,H,2b8e14b5da096260
+1999-03-13,clubs,italy,Inter,Milan,H,acd92853e730ad67
+1999-03-13,clubs,italy,Bologna,Roma,A,6f8799f9a814f326
+1999-03-13,clubs,italy,As Bari,Parma,A,f13d9b6fa3b70646
+1999-03-13,clubs,germany,Wolfsburg,Werder Bremen,A,193e6f3a65c9e26d
+1999-03-13,clubs,germany,TSV 1860 Muenchen,Stuttgart,H,2e26dc66c06de224
+1999-03-13,clubs,germany,Stuttgart,TSV 1860 Muenchen,A,b51c28406af491db
+1999-03-13,clubs,germany,Hamburger SV,Bayern München,H,0dad850772c36082
+1999-03-13,clubs,germany,Borussia M'gladbach,MSV Duisburg,H,ece04803587fb1db
+1999-03-13,clubs,germany,Bochum,FC Schalke 04,A,f586ffaae049a797
+1999-03-13,clubs,england,Sheffield Wednesday,Leeds United,H,5052776f2d98140c
+1999-03-13,clubs,england,Nottingham Forest,Afc Wimbledon,A,3f840e06f92c5629
+1999-03-13,clubs,england,Derby County,Liverpool,H,7d9bae45012f92c8
+1999-03-13,clubs,england,Charlton Athletic,Leicester City,A,f6e2879beeb66a51
+1999-03-13,clubs,england,Blackburn Rovers,Coventry City,A,177b934add30b0cc
+1999-03-13,clubs,england,Afc Wimbledon,Nottingham Forest,H,d863e9b57450bd14
+1999-03-12,clubs,turkey,Bursaspor,Antalyaspor,H,7b7562c06b8a1f4a
+1999-03-12,clubs,turkey,Antalyaspor,Bursaspor,A,0f331d8ff8f7030c
+1999-03-12,clubs,germany,Hansa Rostock,Freiburg,A,edef767088fcf0a1
+1999-03-10,clubs,france,Strasbourg,SC Bastia,H,989ee598a807eef9
+1999-03-10,clubs,france,SC Bastia,Strasbourg,A,884c6001a226ce83
+1999-03-10,clubs,france,Montpellier,Lens,A,443d7ac653a37171
+1999-03-10,clubs,france,Lens,Montpellier,H,b6cd71cad93bcccc
+1999-03-10,clubs,france,Le Havre,Toulouse,A,dcaf867bea8510e3
+1999-03-10,clubs,france,FC Metz,Monaco,A,31dceea6663d8e3c
+1999-03-10,clubs,france,Auxerre,Olympique Lyon,A,d7af7b19f7f8def1
+1999-03-10,clubs,england,Nottingham Forest,Newcastle United,H,3f840e06f92c5629
+1999-03-10,clubs,england,Derby County,Aston Villa,H,7d9bae45012f92c8
+1999-03-10,clubs,england,Blackburn Rovers,Everton,H,177b934add30b0cc
+1999-03-09,clubs,france,Olympique Marseille,FC Sochaux,A,45f969945a0ae252
+1999-03-09,clubs,france,FC Sochaux,Olympique Marseille,H,96a24f08840ded0b
+1999-03-09,clubs,england,Sheffield Wednesday,Arsenal FC,A,5052776f2d98140c
+1999-03-07,clubs,turkey,Samsunspor,Adanaspor,H,ae9156800b369f56
+1999-03-07,clubs,turkey,Karabuekspor,Genclerbirligi,H,e8b3c5f69b44df9b
+1999-03-07,clubs,turkey,Genclerbirligi,Karabuekspor,A,015743e659748b35
+1999-03-07,clubs,turkey,Antalyaspor,Altay Izmir,H,0f331d8ff8f7030c
+1999-03-07,clubs,turkey,Altay Izmir,Antalyaspor,A,3512008f1ede8764
+1999-03-07,clubs,turkey,Adanaspor,Samsunspor,A,68aa0c41e6ebb1bf
+1999-03-07,clubs,spain,Villarreal,Real Sociedad,A,8aa52fc18a48caea
+1999-03-07,clubs,spain,Ud Salamanca,FC Barcelona,H,7bc0317432bf1811
+1999-03-07,clubs,spain,Real Zaragoza,Real Madrid,A,3aaf22a01a31d948
+1999-03-07,clubs,spain,Real Valladolid,Espanyol,A,483cca08a44a67f8
+1999-03-07,clubs,spain,Real Betis,Celta de Vigo,A,e806e84eefcce3ca
+1999-03-07,clubs,spain,Racing Santander,CF Extremadura,A,9f3dd6df9820a704
+1999-03-07,clubs,spain,Mallorca,Deportivo Alavés,A,8c73dae68966f7e1
+1999-03-07,clubs,spain,FC Barcelona,Ud Salamanca,A,cda1ea80c0f786c0
+1999-03-07,clubs,spain,Espanyol,Real Valladolid,H,a5f4b83ebe727ff6
+1999-03-07,clubs,spain,Deportivo Alavés,Mallorca,H,f4d7f7b76713f15e
+1999-03-07,clubs,spain,Celta de Vigo,Real Betis,H,12b31b4dfb4f7b0d
+1999-03-07,clubs,spain,CF Extremadura,Racing Santander,H,ff562826876bdade
+1999-03-07,clubs,spain,CD Tenerife,Atlético Madrid,H,423cf5cf7c13e08f
+1999-03-07,clubs,spain,Atlético Madrid,CD Tenerife,A,1ef82b6cf3def52f
+1999-03-07,clubs,italy,Vicenza Calcio,Cagliari,A,15f7285db335a757
+1999-03-07,clubs,italy,Venezia,Bologna,A,d2819465319d1016
+1999-03-07,clubs,italy,Salernitana Calcio 1919,Lazio,A,b1fe2fff461db5b8
+1999-03-07,clubs,italy,Piacenza Calcio,Milan,A,e5205ba2a0882c73
+1999-03-07,clubs,italy,Parma,Acf Fiorentina,A,2b8e14b5da096260
+1999-03-07,clubs,italy,Inter,As Bari,A,acd92853e730ad67
+1999-03-07,clubs,italy,Empoli,Ac Perugia Calcio,A,a41dcbdf856bdb5a
+1999-03-07,clubs,italy,Bologna,Venezia,H,6f8799f9a814f326
+1999-03-07,clubs,italy,As Bari,Inter,H,f13d9b6fa3b70646
+1999-03-06,clubs,turkey,Sakaryaspor,Istanbulspor,H,875d3876f40ebba3
+1999-03-06,clubs,turkey,Mke Ankaraguecue,Bursaspor,H,507b1759dca82a20
+1999-03-06,clubs,turkey,Kocaelispor,Beşiktaş,A,23e6e8e445631142
+1999-03-06,clubs,turkey,Istanbulspor,Sakaryaspor,A,f2e2226035fd4f9b
+1999-03-06,clubs,turkey,Gaziantepspor,Canakkale Dardanelspor,A,8c2efdad726cc7f7
+1999-03-06,clubs,turkey,Canakkale Dardanelspor,Gaziantepspor,H,8add18dadc69ba46
+1999-03-06,clubs,turkey,Bursaspor,Mke Ankaraguecue,A,7b7562c06b8a1f4a
+1999-03-06,clubs,turkey,Beşiktaş,Kocaelispor,H,300d2235840cd74a
+1999-03-06,clubs,spain,Real Oviedo,Deportivo La Coruna,H,32ddc885bee8f483
+1999-03-06,clubs,spain,Deportivo La Coruna,Real Oviedo,A,998b67da988e154f
+1999-03-06,clubs,germany,Wolfsburg,Hamburger SV,H,193e6f3a65c9e26d
+1999-03-06,clubs,germany,TSV 1860 Muenchen,Borussia M'gladbach,A,2e26dc66c06de224
+1999-03-06,clubs,germany,Stuttgart,Eintracht Frankfurt,H,b51c28406af491db
+1999-03-06,clubs,germany,Hamburger SV,Wolfsburg,A,0dad850772c36082
+1999-03-06,clubs,germany,Borussia M'gladbach,TSV 1860 Muenchen,H,ece04803587fb1db
+1999-03-06,clubs,germany,Bochum,Borussia Dortmund,H,f586ffaae049a797
+1999-03-06,clubs,england,Charlton Athletic,Coventry City,A,f6e2879beeb66a51
+1999-03-06,clubs,england,Afc Wimbledon,Leicester City,H,d863e9b57450bd14
+1999-03-05,clubs,turkey,Trabzonspor,Erzurumspor,H,1c1547d5b6f6009d
+1999-03-05,clubs,turkey,Erzurumspor,Trabzonspor,A,f52f5365265c7ec0
+1999-03-05,clubs,germany,Hansa Rostock,MSV Duisburg,A,edef767088fcf0a1
+1999-03-03,clubs,england,Sheffield Wednesday,Afc Wimbledon,H,5052776f2d98140c
+1999-03-03,clubs,england,Afc Wimbledon,Sheffield Wednesday,A,d863e9b57450bd14
+1999-03-03,clubs,UEFA CL,Olympiakos Piraeus,Juventus FC,A,91f4d40bc200edee
+1999-03-03,clubs,UEFA CL,Inter,Manchester United,A,acd92853e730ad67
+1999-03-03,clubs,UEFA CL,Dynamo Kyiv,Real Madrid,A,6998da47fb409b76
+1999-03-02,clubs,UEFA EL,Parma,Girondins Bordeaux,A,2b8e14b5da096260
+1999-03-02,clubs,UEFA EL,Olympique Marseille,Celta de Vigo,H,45f969945a0ae252
+1999-03-02,clubs,UEFA EL,Celta de Vigo,Olympique Marseille,A,12b31b4dfb4f7b0d
+1999-03-02,clubs,UEFA EL,Bologna,Olympique Lyon,H,6f8799f9a814f326
+1999-03-02,clubs,UEFA EL,Atlético Madrid,Roma,H,1ef82b6cf3def52f
+1999-02-28,clubs,turkey,Samsunspor,Genclerbirligi,A,ae9156800b369f56
+1999-02-28,clubs,turkey,Mke Ankaraguecue,Altay Izmir,A,507b1759dca82a20
+1999-02-28,clubs,turkey,Karabuekspor,Fenerbahçe,H,e8b3c5f69b44df9b
+1999-02-28,clubs,turkey,Genclerbirligi,Samsunspor,H,015743e659748b35
+1999-02-28,clubs,turkey,Gaziantepspor,Antalyaspor,H,8c2efdad726cc7f7
+1999-02-28,clubs,turkey,Erzurumspor,Galatasaray,H,f52f5365265c7ec0
+1999-02-28,clubs,turkey,Canakkale Dardanelspor,Adanaspor,A,8add18dadc69ba46
+1999-02-28,clubs,turkey,Antalyaspor,Gaziantepspor,A,0f331d8ff8f7030c
+1999-02-28,clubs,turkey,Altay Izmir,Mke Ankaraguecue,H,3512008f1ede8764
+1999-02-28,clubs,turkey,Adanaspor,Canakkale Dardanelspor,H,68aa0c41e6ebb1bf
+1999-02-28,clubs,spain,Villarreal,Espanyol,H,8aa52fc18a48caea
+1999-02-28,clubs,spain,Ud Salamanca,Real Valladolid,A,7bc0317432bf1811
+1999-02-28,clubs,spain,Real Zaragoza,CF Extremadura,H,3aaf22a01a31d948
+1999-02-28,clubs,spain,Real Valladolid,Ud Salamanca,H,483cca08a44a67f8
+1999-02-28,clubs,spain,Racing Santander,Deportivo Alavés,H,9f3dd6df9820a704
+1999-02-28,clubs,spain,Mallorca,CD Tenerife,H,8c73dae68966f7e1
+1999-02-28,clubs,spain,Espanyol,Villarreal,A,a5f4b83ebe727ff6
+1999-02-28,clubs,spain,Deportivo La Coruna,Real Sociedad,H,998b67da988e154f
+1999-02-28,clubs,spain,Deportivo Alavés,Racing Santander,A,f4d7f7b76713f15e
+1999-02-28,clubs,spain,CF Extremadura,Real Zaragoza,A,ff562826876bdade
+1999-02-28,clubs,spain,CD Tenerife,Mallorca,A,423cf5cf7c13e08f
+1999-02-28,clubs,italy,Vicenza Calcio,Lazio,H,15f7285db335a757
+1999-02-28,clubs,italy,Venezia,Udinese,H,d2819465319d1016
+1999-02-28,clubs,italy,Salernitana Calcio 1919,Acf Fiorentina,H,b1fe2fff461db5b8
+1999-02-28,clubs,italy,Empoli,Sampdoria,H,a41dcbdf856bdb5a
+1999-02-28,clubs,italy,As Bari,Cagliari,H,f13d9b6fa3b70646
+1999-02-27,clubs,turkey,Trabzonspor,Istanbulspor,A,1c1547d5b6f6009d
+1999-02-27,clubs,turkey,Istanbulspor,Trabzonspor,H,f2e2226035fd4f9b
+1999-02-27,clubs,turkey,Bursaspor,Beşiktaş,H,7b7562c06b8a1f4a
+1999-02-27,clubs,turkey,Beşiktaş,Bursaspor,A,300d2235840cd74a
+1999-02-27,clubs,spain,Real Oviedo,Atlético Madrid,A,32ddc885bee8f483
+1999-02-27,clubs,spain,Real Betis,Real Madrid,H,e806e84eefcce3ca
+1999-02-27,clubs,spain,FC Barcelona,Valencia,H,cda1ea80c0f786c0
+1999-02-27,clubs,spain,Celta de Vigo,Athletic Club,A,12b31b4dfb4f7b0d
+1999-02-27,clubs,spain,Atlético Madrid,Real Oviedo,H,1ef82b6cf3def52f
+1999-02-27,clubs,italy,Piacenza Calcio,Bologna,H,e5205ba2a0882c73
+1999-02-27,clubs,italy,Parma,Ac Perugia Calcio,H,2b8e14b5da096260
+1999-02-27,clubs,italy,Bologna,Piacenza Calcio,A,6f8799f9a814f326
+1999-02-27,clubs,italy,Ac Perugia Calcio,Parma,A,5a259d9a9a4b5e38
+1999-02-27,clubs,germany,Wolfsburg,Freiburg,A,193e6f3a65c9e26d
+1999-02-27,clubs,germany,TSV 1860 Muenchen,MSV Duisburg,H,2e26dc66c06de224
+1999-02-27,clubs,germany,Hansa Rostock,Bayern München,H,edef767088fcf0a1
+1999-02-27,clubs,germany,Hamburger SV,Bayer Leverkusen,H,0dad850772c36082
+1999-02-27,clubs,germany,Borussia M'gladbach,Eintracht Frankfurt,A,ece04803587fb1db
+1999-02-27,clubs,england,Sheffield Wednesday,Middlesbrough FC,H,5052776f2d98140c
+1999-02-27,clubs,england,Nottingham Forest,Charlton Athletic,A,3f840e06f92c5629
+1999-02-27,clubs,england,Middlesbrough FC,Sheffield Wednesday,A,85d3df3134506c2c
+1999-02-27,clubs,england,Derby County,Tottenham Hotspur,A,7d9bae45012f92c8
+1999-02-27,clubs,england,Charlton Athletic,Nottingham Forest,H,f6e2879beeb66a51
+1999-02-27,clubs,england,Blackburn Rovers,West Ham United,A,177b934add30b0cc
+1999-02-27,clubs,england,Afc Wimbledon,Everton,A,d863e9b57450bd14
+1999-02-26,clubs,turkey,Sakaryaspor,Kocaelispor,A,875d3876f40ebba3
+1999-02-26,clubs,turkey,Kocaelispor,Sakaryaspor,H,23e6e8e445631142
+1999-02-26,clubs,germany,Stuttgart,1 FC Kaiserslautern,A,b51c28406af491db
+1999-02-26,clubs,germany,Bochum,Werder Bremen,A,f586ffaae049a797
+1999-02-26,clubs,france,SC Bastia,Toulouse,H,884c6001a226ce83
+1999-02-26,clubs,france,Lens,Auxerre,A,b6cd71cad93bcccc
+1999-02-26,clubs,france,Le Havre,FC Lorient,H,dcaf867bea8510e3
+1999-02-26,clubs,france,FC Sochaux,FC Metz,A,96a24f08840ded0b
+1999-02-26,clubs,france,FC Metz,FC Sochaux,H,31dceea6663d8e3c
+1999-02-26,clubs,france,Auxerre,Lens,H,d7af7b19f7f8def1
+1999-02-25,clubs,france,Strasbourg,Olympique Marseille,A,989ee598a807eef9
+1999-02-25,clubs,france,Olympique Marseille,Strasbourg,H,45f969945a0ae252
+1999-02-25,clubs,france,Montpellier,Monaco,H,443d7ac653a37171
+1999-02-21,clubs,turkey,Trabzonspor,Kocaelispor,H,1c1547d5b6f6009d
+1999-02-21,clubs,turkey,Sakaryaspor,Bursaspor,H,875d3876f40ebba3
+1999-02-21,clubs,turkey,Mke Ankaraguecue,Gaziantepspor,H,507b1759dca82a20
+1999-02-21,clubs,turkey,Kocaelispor,Trabzonspor,A,23e6e8e445631142
+1999-02-21,clubs,turkey,Karabuekspor,Erzurumspor,H,e8b3c5f69b44df9b
+1999-02-21,clubs,turkey,Istanbulspor,Galatasaray,A,f2e2226035fd4f9b
+1999-02-21,clubs,turkey,Genclerbirligi,Adanaspor,A,015743e659748b35
+1999-02-21,clubs,turkey,Gaziantepspor,Mke Ankaraguecue,A,8c2efdad726cc7f7
+1999-02-21,clubs,turkey,Erzurumspor,Karabuekspor,A,f52f5365265c7ec0
+1999-02-21,clubs,turkey,Canakkale Dardanelspor,Antalyaspor,H,8add18dadc69ba46
+1999-02-21,clubs,turkey,Bursaspor,Sakaryaspor,A,7b7562c06b8a1f4a
+1999-02-21,clubs,turkey,Antalyaspor,Canakkale Dardanelspor,A,0f331d8ff8f7030c
+1999-02-21,clubs,turkey,Adanaspor,Genclerbirligi,H,68aa0c41e6ebb1bf
+1999-02-21,clubs,spain,Villarreal,Ud Salamanca,A,8aa52fc18a48caea
+1999-02-21,clubs,spain,Ud Salamanca,Villarreal,H,7bc0317432bf1811
+1999-02-21,clubs,spain,Real Valladolid,Valencia,A,483cca08a44a67f8
+1999-02-21,clubs,spain,Real Oviedo,Mallorca,H,32ddc885bee8f483
+1999-02-21,clubs,spain,Mallorca,Real Oviedo,A,8c73dae68966f7e1
+1999-02-21,clubs,spain,FC Barcelona,Celta de Vigo,A,cda1ea80c0f786c0
+1999-02-21,clubs,spain,Espanyol,Deportivo La Coruna,H,a5f4b83ebe727ff6
+1999-02-21,clubs,spain,Deportivo La Coruna,Espanyol,A,998b67da988e154f
+1999-02-21,clubs,spain,Deportivo Alavés,CD Tenerife,H,f4d7f7b76713f15e
+1999-02-21,clubs,spain,Celta de Vigo,FC Barcelona,H,12b31b4dfb4f7b0d
+1999-02-21,clubs,spain,CD Tenerife,Deportivo Alavés,A,423cf5cf7c13e08f
+1999-02-21,clubs,spain,Atlético Madrid,Real Sociedad,A,1ef82b6cf3def52f
+1999-02-21,clubs,italy,Vicenza Calcio,Juventus FC,A,15f7285db335a757
+1999-02-21,clubs,italy,Venezia,Ac Perugia Calcio,H,d2819465319d1016
+1999-02-21,clubs,italy,Salernitana Calcio 1919,Parma,H,b1fe2fff461db5b8
+1999-02-21,clubs,italy,Piacenza Calcio,Sampdoria,A,e5205ba2a0882c73
+1999-02-21,clubs,italy,Parma,Salernitana Calcio 1919,A,2b8e14b5da096260
+1999-02-21,clubs,italy,Empoli,Bologna,A,a41dcbdf856bdb5a
+1999-02-21,clubs,italy,Bologna,Empoli,H,6f8799f9a814f326
+1999-02-21,clubs,italy,As Bari,Udinese,A,f13d9b6fa3b70646
+1999-02-21,clubs,italy,Ac Perugia Calcio,Venezia,A,5a259d9a9a4b5e38
+1999-02-21,clubs,germany,Borussia M'gladbach,1 FC Kaiserslautern,H,ece04803587fb1db
+1999-02-21,clubs,england,Afc Wimbledon,Aston Villa,H,d863e9b57450bd14
+1999-02-20,clubs,turkey,Beşiktaş,Altay Izmir,H,300d2235840cd74a
+1999-02-20,clubs,turkey,Altay Izmir,Beşiktaş,A,3512008f1ede8764
+1999-02-20,clubs,spain,Real Zaragoza,Racing Santander,A,3aaf22a01a31d948
+1999-02-20,clubs,spain,Real Betis,CF Extremadura,A,e806e84eefcce3ca
+1999-02-20,clubs,spain,Racing Santander,Real Zaragoza,H,9f3dd6df9820a704
+1999-02-20,clubs,spain,CF Extremadura,Real Betis,H,ff562826876bdade
+1999-02-20,clubs,germany,TSV 1860 Muenchen,Eintracht Frankfurt,H,2e26dc66c06de224
+1999-02-20,clubs,germany,Stuttgart,FC Schalke 04,H,b51c28406af491db
+1999-02-20,clubs,england,Sheffield Wednesday,Blackburn Rovers,A,5052776f2d98140c
+1999-02-20,clubs,england,Nottingham Forest,Chelsea,H,3f840e06f92c5629
+1999-02-20,clubs,england,Middlesbrough FC,Tottenham Hotspur,H,85d3df3134506c2c
+1999-02-20,clubs,england,Derby County,Charlton Athletic,H,7d9bae45012f92c8
+1999-02-20,clubs,england,Charlton Athletic,Derby County,A,f6e2879beeb66a51
+1999-02-20,clubs,england,Blackburn Rovers,Sheffield Wednesday,H,177b934add30b0cc
+1999-02-19,clubs,turkey,Samsunspor,Fenerbahçe,H,ae9156800b369f56
+1999-02-19,clubs,germany,Wolfsburg,Hansa Rostock,H,193e6f3a65c9e26d
+1999-02-19,clubs,germany,Hansa Rostock,Wolfsburg,A,edef767088fcf0a1
+1999-02-17,clubs,england,Middlesbrough FC,Everton,A,85d3df3134506c2c
+1999-02-17,clubs,england,Blackburn Rovers,Chelsea,A,177b934add30b0cc
+1999-02-14,clubs,turkey,Trabzonspor,Bursaspor,A,1c1547d5b6f6009d
+1999-02-14,clubs,turkey,Genclerbirligi,Canakkale Dardanelspor,H,015743e659748b35
+1999-02-14,clubs,turkey,Canakkale Dardanelspor,Genclerbirligi,A,8add18dadc69ba46
+1999-02-14,clubs,turkey,Bursaspor,Trabzonspor,H,7b7562c06b8a1f4a
+1999-02-14,clubs,turkey,Adanaspor,Fenerbahçe,A,68aa0c41e6ebb1bf
+1999-02-14,clubs,spain,Villarreal,Valencia,H,8aa52fc18a48caea
+1999-02-14,clubs,spain,Real Zaragoza,Deportivo Alavés,H,3aaf22a01a31d948
+1999-02-14,clubs,spain,Real Valladolid,Celta de Vigo,H,483cca08a44a67f8
+1999-02-14,clubs,spain,Real Oviedo,CD Tenerife,A,32ddc885bee8f483
+1999-02-14,clubs,spain,Real Betis,Racing Santander,H,e806e84eefcce3ca
+1999-02-14,clubs,spain,Racing Santander,Real Betis,A,9f3dd6df9820a704
+1999-02-14,clubs,spain,FC Barcelona,Real Madrid,H,cda1ea80c0f786c0
+1999-02-14,clubs,spain,Deportivo Alavés,Real Zaragoza,A,f4d7f7b76713f15e
+1999-02-14,clubs,spain,Celta de Vigo,Real Valladolid,A,12b31b4dfb4f7b0d
+1999-02-14,clubs,spain,CF Extremadura,Athletic Club,A,ff562826876bdade
+1999-02-14,clubs,spain,CD Tenerife,Real Oviedo,H,423cf5cf7c13e08f
+1999-02-14,clubs,italy,Vicenza Calcio,As Bari,A,15f7285db335a757
+1999-02-14,clubs,italy,Venezia,Milan,A,d2819465319d1016
+1999-02-14,clubs,italy,Salernitana Calcio 1919,Empoli,A,b1fe2fff461db5b8
+1999-02-14,clubs,italy,Piacenza Calcio,Juventus FC,H,e5205ba2a0882c73
+1999-02-14,clubs,italy,Parma,Bologna,H,2b8e14b5da096260
+1999-02-14,clubs,italy,Empoli,Salernitana Calcio 1919,H,a41dcbdf856bdb5a
+1999-02-14,clubs,italy,Bologna,Parma,A,6f8799f9a814f326
+1999-02-14,clubs,italy,As Bari,Vicenza Calcio,H,f13d9b6fa3b70646
+1999-02-14,clubs,italy,Ac Perugia Calcio,Inter,H,5a259d9a9a4b5e38
+1999-02-14,clubs,france,Olympique Marseille,Toulouse,A,45f969945a0ae252
+1999-02-13,clubs,turkey,Samsunspor,Erzurumspor,A,ae9156800b369f56
+1999-02-13,clubs,turkey,Sakaryaspor,Altay Izmir,A,875d3876f40ebba3
+1999-02-13,clubs,turkey,Mke Ankaraguecue,Antalyaspor,A,507b1759dca82a20
+1999-02-13,clubs,turkey,Karabuekspor,Istanbulspor,H,e8b3c5f69b44df9b
+1999-02-13,clubs,turkey,Istanbulspor,Karabuekspor,A,f2e2226035fd4f9b
+1999-02-13,clubs,turkey,Gaziantepspor,Beşiktaş,H,8c2efdad726cc7f7
+1999-02-13,clubs,turkey,Erzurumspor,Samsunspor,H,f52f5365265c7ec0
+1999-02-13,clubs,turkey,Beşiktaş,Gaziantepspor,A,300d2235840cd74a
+1999-02-13,clubs,turkey,Antalyaspor,Mke Ankaraguecue,H,0f331d8ff8f7030c
+1999-02-13,clubs,turkey,Altay Izmir,Sakaryaspor,H,3512008f1ede8764
+1999-02-13,clubs,spain,Ud Salamanca,Deportivo La Coruna,A,7bc0317432bf1811
+1999-02-13,clubs,spain,Mallorca,Real Sociedad,H,8c73dae68966f7e1
+1999-02-13,clubs,spain,Espanyol,Atlético Madrid,A,a5f4b83ebe727ff6
+1999-02-13,clubs,spain,Deportivo La Coruna,Ud Salamanca,H,998b67da988e154f
+1999-02-13,clubs,france,SC Bastia,Girondins Bordeaux,A,884c6001a226ce83
+1999-02-13,clubs,france,Montpellier,FC Lorient,A,443d7ac653a37171
+1999-02-13,clubs,france,Lens,PSG,H,b6cd71cad93bcccc
+1999-02-13,clubs,england,Nottingham Forest,West Ham United,A,3f840e06f92c5629
+1999-02-13,clubs,england,Charlton Athletic,Liverpool,H,f6e2879beeb66a51
+1999-02-12,clubs,turkey,Kocaelispor,Galatasaray,H,23e6e8e445631142
+1999-02-08,clubs,england,Charlton Athletic,Afc Wimbledon,H,f6e2879beeb66a51
+1999-02-08,clubs,england,Afc Wimbledon,Charlton Athletic,A,d863e9b57450bd14
+1999-02-07,clubs,turkey,Trabzonspor,Altay Izmir,H,1c1547d5b6f6009d
+1999-02-07,clubs,turkey,Samsunspor,Istanbulspor,H,ae9156800b369f56
+1999-02-07,clubs,turkey,Sakaryaspor,Gaziantepspor,H,875d3876f40ebba3
+1999-02-07,clubs,turkey,Mke Ankaraguecue,Canakkale Dardanelspor,A,507b1759dca82a20
+1999-02-07,clubs,turkey,Kocaelispor,Karabuekspor,A,23e6e8e445631142
+1999-02-07,clubs,turkey,Karabuekspor,Kocaelispor,H,e8b3c5f69b44df9b
+1999-02-07,clubs,turkey,Istanbulspor,Samsunspor,A,f2e2226035fd4f9b
+1999-02-07,clubs,turkey,Gaziantepspor,Sakaryaspor,A,8c2efdad726cc7f7
+1999-02-07,clubs,turkey,Erzurumspor,Adanaspor,A,f52f5365265c7ec0
+1999-02-07,clubs,turkey,Canakkale Dardanelspor,Mke Ankaraguecue,H,8add18dadc69ba46
+1999-02-07,clubs,turkey,Bursaspor,Galatasaray,A,7b7562c06b8a1f4a
+1999-02-07,clubs,turkey,Altay Izmir,Trabzonspor,A,3512008f1ede8764
+1999-02-07,clubs,turkey,Adanaspor,Erzurumspor,H,68aa0c41e6ebb1bf
+1999-02-07,clubs,spain,Villarreal,Celta de Vigo,A,8aa52fc18a48caea
+1999-02-07,clubs,spain,Ud Salamanca,Atlético Madrid,H,7bc0317432bf1811
+1999-02-07,clubs,spain,Real Zaragoza,Real Betis,H,3aaf22a01a31d948
+1999-02-07,clubs,spain,Real Valladolid,Real Madrid,A,483cca08a44a67f8
+1999-02-07,clubs,spain,Real Oviedo,Deportivo Alavés,A,32ddc885bee8f483
+1999-02-07,clubs,spain,Real Betis,Real Zaragoza,A,e806e84eefcce3ca
+1999-02-07,clubs,spain,Racing Santander,Athletic Club,H,9f3dd6df9820a704
+1999-02-07,clubs,spain,Mallorca,Espanyol,A,8c73dae68966f7e1
+1999-02-07,clubs,spain,FC Barcelona,CF Extremadura,A,cda1ea80c0f786c0
+1999-02-07,clubs,spain,Espanyol,Mallorca,H,a5f4b83ebe727ff6
+1999-02-07,clubs,spain,Deportivo Alavés,Real Oviedo,H,f4d7f7b76713f15e
+1999-02-07,clubs,spain,Celta de Vigo,Villarreal,H,12b31b4dfb4f7b0d
+1999-02-07,clubs,spain,CF Extremadura,FC Barcelona,H,ff562826876bdade
+1999-02-07,clubs,spain,CD Tenerife,Real Sociedad,A,423cf5cf7c13e08f
+1999-02-07,clubs,italy,Vicenza Calcio,Piacenza Calcio,H,15f7285db335a757
+1999-02-07,clubs,italy,Venezia,Roma,H,d2819465319d1016
+1999-02-07,clubs,italy,Salernitana Calcio 1919,Udinese,H,b1fe2fff461db5b8
+1999-02-07,clubs,italy,Piacenza Calcio,Vicenza Calcio,A,e5205ba2a0882c73
+1999-02-07,clubs,italy,Parma,Juventus FC,A,2b8e14b5da096260
+1999-02-07,clubs,italy,Juventus FC,Parma,H,db9819040c115be3
+1999-02-07,clubs,italy,Empoli,Inter,A,a41dcbdf856bdb5a
+1999-02-07,clubs,italy,Bologna,As Bari,H,6f8799f9a814f326
+1999-02-07,clubs,italy,As Bari,Bologna,A,f13d9b6fa3b70646
+1999-02-07,clubs,france,Strasbourg,Montpellier,A,989ee598a807eef9
+1999-02-07,clubs,france,Montpellier,Strasbourg,H,443d7ac653a37171
+1999-02-07,clubs,france,Auxerre,Toulouse,H,d7af7b19f7f8def1
+1999-02-07,clubs,england,Derby County,Everton,H,7d9bae45012f92c8
+1999-02-06,clubs,turkey,Genclerbirligi,Fenerbahçe,H,015743e659748b35
+1999-02-06,clubs,spain,Deportivo La Coruna,Valencia,A,998b67da988e154f
+1999-02-06,clubs,france,SC Bastia,Olympique Marseille,A,884c6001a226ce83
+1999-02-06,clubs,france,Olympique Marseille,SC Bastia,H,45f969945a0ae252
+1999-02-06,clubs,france,Lens,Nantes,A,b6cd71cad93bcccc
+1999-02-06,clubs,france,Le Havre,Monaco,H,dcaf867bea8510e3
+1999-02-06,clubs,france,FC Sochaux,PSG,A,96a24f08840ded0b
+1999-02-06,clubs,france,FC Metz,FC Lorient,H,31dceea6663d8e3c
+1999-02-06,clubs,england,Sheffield Wednesday,Leicester City,A,5052776f2d98140c
+1999-02-06,clubs,england,Nottingham Forest,Manchester United,H,3f840e06f92c5629
+1999-02-06,clubs,england,Middlesbrough FC,Liverpool,A,85d3df3134506c2c
+1999-02-06,clubs,england,Blackburn Rovers,Aston Villa,A,177b934add30b0cc
+1999-02-05,clubs,turkey,Beşiktaş,Antalyaspor,H,300d2235840cd74a
+1999-02-05,clubs,turkey,Antalyaspor,Beşiktaş,A,0f331d8ff8f7030c
+1999-02-02,clubs,england,Derby County,Manchester United,A,7d9bae45012f92c8
+1999-01-31,clubs,turkey,Trabzonspor,Gaziantepspor,A,1c1547d5b6f6009d
+1999-01-31,clubs,turkey,Sakaryaspor,Antalyaspor,A,875d3876f40ebba3
+1999-01-31,clubs,turkey,Karabuekspor,Bursaspor,H,e8b3c5f69b44df9b
+1999-01-31,clubs,turkey,Istanbulspor,Adanaspor,H,f2e2226035fd4f9b
+1999-01-31,clubs,turkey,Genclerbirligi,Erzurumspor,A,015743e659748b35
+1999-01-31,clubs,turkey,Gaziantepspor,Trabzonspor,H,8c2efdad726cc7f7
+1999-01-31,clubs,turkey,Erzurumspor,Genclerbirligi,H,f52f5365265c7ec0
+1999-01-31,clubs,turkey,Bursaspor,Karabuekspor,A,7b7562c06b8a1f4a
+1999-01-31,clubs,turkey,Antalyaspor,Sakaryaspor,H,0f331d8ff8f7030c
+1999-01-31,clubs,turkey,Altay Izmir,Galatasaray,H,3512008f1ede8764
+1999-01-31,clubs,turkey,Adanaspor,Istanbulspor,A,68aa0c41e6ebb1bf
+1999-01-31,clubs,spain,Real Valladolid,CF Extremadura,H,483cca08a44a67f8
+1999-01-31,clubs,spain,Racing Santander,FC Barcelona,A,9f3dd6df9820a704
+1999-01-31,clubs,spain,FC Barcelona,Racing Santander,H,cda1ea80c0f786c0
+1999-01-31,clubs,spain,Espanyol,CD Tenerife,A,a5f4b83ebe727ff6
+1999-01-31,clubs,spain,Deportivo La Coruna,Celta de Vigo,H,998b67da988e154f
+1999-01-31,clubs,spain,Celta de Vigo,Deportivo La Coruna,A,12b31b4dfb4f7b0d
+1999-01-31,clubs,spain,CF Extremadura,Real Valladolid,A,ff562826876bdade
+1999-01-31,clubs,spain,CD Tenerife,Espanyol,H,423cf5cf7c13e08f
+1999-01-31,clubs,italy,Vicenza Calcio,Acf Fiorentina,A,15f7285db335a757
+1999-01-31,clubs,italy,Venezia,Parma,A,d2819465319d1016
+1999-01-31,clubs,italy,Sampdoria,Ac Perugia Calcio,A,ec3f12672909af1d
+1999-01-31,clubs,italy,Salernitana Calcio 1919,Milan,A,b1fe2fff461db5b8
+1999-01-31,clubs,italy,Piacenza Calcio,Inter,H,e5205ba2a0882c73
+1999-01-31,clubs,italy,Parma,Venezia,H,2b8e14b5da096260
+1999-01-31,clubs,italy,Empoli,Roma,A,a41dcbdf856bdb5a
+1999-01-31,clubs,italy,Bologna,Udinese,A,6f8799f9a814f326
+1999-01-31,clubs,italy,As Bari,Lazio,H,f13d9b6fa3b70646
+1999-01-31,clubs,england,Charlton Athletic,Manchester United,H,f6e2879beeb66a51
+1999-01-30,clubs,turkey,Samsunspor,Kocaelispor,A,ae9156800b369f56
+1999-01-30,clubs,turkey,Kocaelispor,Samsunspor,H,23e6e8e445631142
+1999-01-30,clubs,turkey,Canakkale Dardanelspor,Fenerbahçe,A,8add18dadc69ba46
+1999-01-30,clubs,spain,Villarreal,Real Madrid,H,8aa52fc18a48caea
+1999-01-30,clubs,spain,Ud Salamanca,Mallorca,A,7bc0317432bf1811
+1999-01-30,clubs,spain,Real Zaragoza,Athletic Club,A,3aaf22a01a31d948
+1999-01-30,clubs,spain,Real Oviedo,Real Sociedad,H,32ddc885bee8f483
+1999-01-30,clubs,spain,Real Betis,Deportivo Alavés,H,e806e84eefcce3ca
+1999-01-30,clubs,spain,Mallorca,Ud Salamanca,H,8c73dae68966f7e1
+1999-01-30,clubs,spain,Deportivo Alavés,Real Betis,A,f4d7f7b76713f15e
+1999-01-30,clubs,france,Toulouse,FC Metz,H,b65339060b103baf
+1999-01-30,clubs,france,Strasbourg,Le Havre,H,989ee598a807eef9
+1999-01-30,clubs,france,Montpellier,As Nancy,A,443d7ac653a37171
+1999-01-30,clubs,france,Lens,Olympique Lyon,H,b6cd71cad93bcccc
+1999-01-30,clubs,france,Le Havre,Strasbourg,A,dcaf867bea8510e3
+1999-01-30,clubs,france,FC Sochaux,Auxerre,H,96a24f08840ded0b
+1999-01-30,clubs,france,FC Metz,Toulouse,A,31dceea6663d8e3c
+1999-01-30,clubs,france,Auxerre,FC Sochaux,A,d7af7b19f7f8def1
+1999-01-30,clubs,england,Sheffield Wednesday,Derby County,H,5052776f2d98140c
+1999-01-30,clubs,england,Nottingham Forest,Everton,A,3f840e06f92c5629
+1999-01-30,clubs,england,Middlesbrough FC,Leicester City,H,85d3df3134506c2c
+1999-01-30,clubs,england,Derby County,Sheffield Wednesday,A,7d9bae45012f92c8
+1999-01-30,clubs,england,Blackburn Rovers,Tottenham Hotspur,H,177b934add30b0cc
+1999-01-30,clubs,england,Afc Wimbledon,West Ham United,H,d863e9b57450bd14
+1999-01-29,clubs,turkey,Mke Ankaraguecue,Beşiktaş,H,507b1759dca82a20
+1999-01-29,clubs,turkey,Beşiktaş,Mke Ankaraguecue,A,300d2235840cd74a
+1999-01-29,clubs,france,SC Bastia,Rennes,H,884c6001a226ce83
+1999-01-29,clubs,france,Olympique Marseille,Girondins Bordeaux,A,45f969945a0ae252
+1999-01-24,clubs,spain,Villarreal,CF Extremadura,H,8aa52fc18a48caea
+1999-01-24,clubs,spain,Ud Salamanca,CD Tenerife,A,7bc0317432bf1811
+1999-01-24,clubs,spain,Real Zaragoza,FC Barcelona,A,3aaf22a01a31d948
+1999-01-24,clubs,spain,Real Valladolid,Racing Santander,H,483cca08a44a67f8
+1999-01-24,clubs,spain,Real Oviedo,Espanyol,H,32ddc885bee8f483
+1999-01-24,clubs,spain,Racing Santander,Real Valladolid,A,9f3dd6df9820a704
+1999-01-24,clubs,spain,Mallorca,Valencia,H,8c73dae68966f7e1
+1999-01-24,clubs,spain,FC Barcelona,Real Zaragoza,H,cda1ea80c0f786c0
+1999-01-24,clubs,spain,Espanyol,Real Oviedo,A,a5f4b83ebe727ff6
+1999-01-24,clubs,spain,Deportivo La Coruna,Real Madrid,H,998b67da988e154f
+1999-01-24,clubs,spain,Deportivo Alavés,Real Sociedad,A,f4d7f7b76713f15e
+1999-01-24,clubs,spain,Celta de Vigo,Atlético Madrid,A,12b31b4dfb4f7b0d
+1999-01-24,clubs,spain,CF Extremadura,Villarreal,A,ff562826876bdade
+1999-01-24,clubs,spain,CD Tenerife,Ud Salamanca,H,423cf5cf7c13e08f
+1999-01-24,clubs,italy,Vicenza Calcio,Parma,H,15f7285db335a757
+1999-01-24,clubs,italy,Venezia,As Bari,H,d2819465319d1016
+1999-01-24,clubs,italy,Sampdoria,Udinese,H,ec3f12672909af1d
+1999-01-24,clubs,italy,Salernitana Calcio 1919,Roma,H,b1fe2fff461db5b8
+1999-01-24,clubs,italy,Piacenza Calcio,Lazio,A,e5205ba2a0882c73
+1999-01-24,clubs,italy,Parma,Vicenza Calcio,A,2b8e14b5da096260
+1999-01-24,clubs,italy,Inter,Cagliari,H,acd92853e730ad67
+1999-01-24,clubs,italy,Empoli,Acf Fiorentina,H,a41dcbdf856bdb5a
+1999-01-24,clubs,italy,Bologna,Milan,H,6f8799f9a814f326
+1999-01-24,clubs,italy,As Bari,Venezia,A,f13d9b6fa3b70646
+1999-01-23,clubs,turkey,Mke Ankaraguecue,Galatasaray,H,507b1759dca82a20
+1999-01-23,clubs,spain,Real Betis,Athletic Club,A,e806e84eefcce3ca
+1999-01-20,clubs,italy,Venezia,Empoli,H,d2819465319d1016
+1999-01-20,clubs,italy,Empoli,Venezia,A,a41dcbdf856bdb5a
+1999-01-17,clubs,spain,Villarreal,Racing Santander,A,8aa52fc18a48caea
+1999-01-17,clubs,spain,Ud Salamanca,Real Oviedo,H,7bc0317432bf1811
+1999-01-17,clubs,spain,Real Zaragoza,Real Valladolid,H,3aaf22a01a31d948
+1999-01-17,clubs,spain,Real Valladolid,Real Zaragoza,A,483cca08a44a67f8
+1999-01-17,clubs,spain,Real Oviedo,Ud Salamanca,A,32ddc885bee8f483
+1999-01-17,clubs,spain,Real Betis,FC Barcelona,H,e806e84eefcce3ca
+1999-01-17,clubs,spain,Racing Santander,Villarreal,H,9f3dd6df9820a704
+1999-01-17,clubs,spain,FC Barcelona,Real Betis,A,cda1ea80c0f786c0
+1999-01-17,clubs,spain,Espanyol,Real Sociedad,H,a5f4b83ebe727ff6
+1999-01-17,clubs,spain,Deportivo La Coruna,CF Extremadura,A,998b67da988e154f
+1999-01-17,clubs,spain,Deportivo Alavés,Athletic Club,H,f4d7f7b76713f15e
+1999-01-17,clubs,spain,CF Extremadura,Deportivo La Coruna,H,ff562826876bdade
+1999-01-17,clubs,spain,CD Tenerife,Valencia,A,423cf5cf7c13e08f
+1999-01-17,clubs,italy,Vicenza Calcio,Roma,A,15f7285db335a757
+1999-01-17,clubs,italy,Venezia,Juventus FC,H,d2819465319d1016
+1999-01-17,clubs,italy,Sampdoria,As Bari,A,ec3f12672909af1d
+1999-01-17,clubs,italy,Salernitana Calcio 1919,Piacenza Calcio,H,b1fe2fff461db5b8
+1999-01-17,clubs,italy,Piacenza Calcio,Salernitana Calcio 1919,A,e5205ba2a0882c73
+1999-01-17,clubs,italy,Parma,Lazio,H,2b8e14b5da096260
+1999-01-17,clubs,italy,Inter,Bologna,A,acd92853e730ad67
+1999-01-17,clubs,italy,Empoli,Udinese,A,a41dcbdf856bdb5a
+1999-01-17,clubs,italy,Bologna,Inter,H,6f8799f9a814f326
+1999-01-17,clubs,italy,As Bari,Sampdoria,H,f13d9b6fa3b70646
+1999-01-17,clubs,france,Strasbourg,FC Metz,A,989ee598a807eef9
+1999-01-17,clubs,france,FC Metz,Strasbourg,H,31dceea6663d8e3c
+1999-01-17,clubs,england,Charlton Athletic,Newcastle United,H,f6e2879beeb66a51
+1999-01-16,clubs,spain,Mallorca,Celta de Vigo,A,8c73dae68966f7e1
+1999-01-16,clubs,spain,Celta de Vigo,Mallorca,H,12b31b4dfb4f7b0d
+1999-01-16,clubs,france,Toulouse,Nantes,A,b65339060b103baf
+1999-01-16,clubs,france,SC Bastia,Le Havre,A,884c6001a226ce83
+1999-01-16,clubs,france,Olympique Marseille,Rennes,A,45f969945a0ae252
+1999-01-16,clubs,france,Montpellier,Girondins Bordeaux,H,443d7ac653a37171
+1999-01-16,clubs,france,Lens,Monaco,H,b6cd71cad93bcccc
+1999-01-16,clubs,france,Le Havre,SC Bastia,H,dcaf867bea8510e3
+1999-01-16,clubs,france,Auxerre,FC Lorient,H,d7af7b19f7f8def1
+1999-01-16,clubs,england,Sheffield Wednesday,West Ham United,A,5052776f2d98140c
+1999-01-16,clubs,england,Nottingham Forest,Arsenal FC,H,3f840e06f92c5629
+1999-01-16,clubs,england,Middlesbrough FC,Leeds United,A,85d3df3134506c2c
+1999-01-16,clubs,england,Derby County,Blackburn Rovers,H,7d9bae45012f92c8
+1999-01-16,clubs,england,Blackburn Rovers,Derby County,A,177b934add30b0cc
+1999-01-16,clubs,england,Afc Wimbledon,Tottenham Hotspur,A,d863e9b57450bd14
+1999-01-10,clubs,spain,Villarreal,Real Zaragoza,H,8aa52fc18a48caea
+1999-01-10,clubs,spain,Ud Salamanca,Real Sociedad,A,7bc0317432bf1811
+1999-01-10,clubs,spain,Real Zaragoza,Villarreal,A,3aaf22a01a31d948
+1999-01-10,clubs,spain,Real Valladolid,Real Betis,H,483cca08a44a67f8
+1999-01-10,clubs,spain,Real Oviedo,Valencia,H,32ddc885bee8f483
+1999-01-10,clubs,spain,Real Betis,Real Valladolid,A,e806e84eefcce3ca
+1999-01-10,clubs,spain,Racing Santander,Deportivo La Coruna,A,9f3dd6df9820a704
+1999-01-10,clubs,spain,Mallorca,Real Madrid,H,8c73dae68966f7e1
+1999-01-10,clubs,spain,Espanyol,Deportivo Alavés,A,a5f4b83ebe727ff6
+1999-01-10,clubs,spain,Deportivo La Coruna,Racing Santander,H,998b67da988e154f
+1999-01-10,clubs,spain,Deportivo Alavés,Espanyol,H,f4d7f7b76713f15e
+1999-01-10,clubs,spain,Celta de Vigo,CD Tenerife,A,12b31b4dfb4f7b0d
+1999-01-10,clubs,spain,CF Extremadura,Atlético Madrid,A,ff562826876bdade
+1999-01-10,clubs,spain,CD Tenerife,Celta de Vigo,H,423cf5cf7c13e08f
+1999-01-10,clubs,italy,Vicenza Calcio,Salernitana Calcio 1919,H,15f7285db335a757
+1999-01-10,clubs,italy,Venezia,Inter,A,d2819465319d1016
+1999-01-10,clubs,italy,Sampdoria,Bologna,H,ec3f12672909af1d
+1999-01-10,clubs,italy,Salernitana Calcio 1919,Vicenza Calcio,A,b1fe2fff461db5b8
+1999-01-10,clubs,italy,Piacenza Calcio,Parma,H,e5205ba2a0882c73
+1999-01-10,clubs,italy,Parma,Piacenza Calcio,A,2b8e14b5da096260
+1999-01-10,clubs,italy,Inter,Venezia,H,acd92853e730ad67
+1999-01-10,clubs,italy,Empoli,Milan,H,a41dcbdf856bdb5a
+1999-01-10,clubs,italy,Bologna,Sampdoria,A,6f8799f9a814f326
+1999-01-10,clubs,italy,As Bari,Juventus FC,A,f13d9b6fa3b70646
+1999-01-09,clubs,spain,FC Barcelona,Athletic Club,H,cda1ea80c0f786c0
+1999-01-09,clubs,england,Sheffield Wednesday,Tottenham Hotspur,H,5052776f2d98140c
+1999-01-09,clubs,england,Nottingham Forest,Coventry City,A,3f840e06f92c5629
+1999-01-09,clubs,england,Middlesbrough FC,Aston Villa,H,85d3df3134506c2c
+1999-01-09,clubs,england,Derby County,Afc Wimbledon,A,7d9bae45012f92c8
+1999-01-09,clubs,england,Charlton Athletic,Southampton,A,f6e2879beeb66a51
+1999-01-09,clubs,england,Blackburn Rovers,Leeds United,H,177b934add30b0cc
+1999-01-09,clubs,england,Afc Wimbledon,Derby County,H,d863e9b57450bd14
+1999-01-06,clubs,spain,Ud Salamanca,Real Madrid,A,7bc0317432bf1811
+1999-01-06,clubs,italy,Vicenza Calcio,Udinese,A,15f7285db335a757
+1999-01-06,clubs,italy,Sampdoria,Acf Fiorentina,A,ec3f12672909af1d
+1999-01-06,clubs,italy,Salernitana Calcio 1919,Cagliari,H,b1fe2fff461db5b8
+1999-01-06,clubs,italy,Piacenza Calcio,Roma,A,e5205ba2a0882c73
+1999-01-06,clubs,italy,Parma,Inter,H,2b8e14b5da096260
+1999-01-06,clubs,italy,Inter,Parma,A,acd92853e730ad67
+1999-01-06,clubs,italy,Bologna,Lazio,H,6f8799f9a814f326
+1999-01-06,clubs,italy,As Bari,Ac Perugia Calcio,H,f13d9b6fa3b70646
+1999-01-03,clubs,spain,Villarreal,Real Betis,A,8aa52fc18a48caea
+1999-01-03,clubs,spain,Ud Salamanca,Espanyol,H,7bc0317432bf1811
+1999-01-03,clubs,spain,Real Zaragoza,Deportivo La Coruna,H,3aaf22a01a31d948
+1999-01-03,clubs,spain,Real Valladolid,Athletic Club,A,483cca08a44a67f8
+1999-01-03,clubs,spain,Real Oviedo,Celta de Vigo,A,32ddc885bee8f483
+1999-01-03,clubs,spain,Real Betis,Villarreal,H,e806e84eefcce3ca
+1999-01-03,clubs,spain,Racing Santander,Atlético Madrid,H,9f3dd6df9820a704
+1999-01-03,clubs,spain,Mallorca,CF Extremadura,A,8c73dae68966f7e1
+1999-01-03,clubs,spain,FC Barcelona,Deportivo Alavés,H,cda1ea80c0f786c0
+1999-01-03,clubs,spain,Espanyol,Ud Salamanca,A,a5f4b83ebe727ff6
+1999-01-03,clubs,spain,Deportivo La Coruna,Real Zaragoza,A,998b67da988e154f
+1999-01-03,clubs,spain,Deportivo Alavés,FC Barcelona,A,f4d7f7b76713f15e
+1999-01-03,clubs,spain,Celta de Vigo,Real Oviedo,H,12b31b4dfb4f7b0d
+1999-01-03,clubs,spain,CF Extremadura,Mallorca,H,ff562826876bdade
+1999-01-03,clubs,spain,CD Tenerife,Real Madrid,A,423cf5cf7c13e08f
