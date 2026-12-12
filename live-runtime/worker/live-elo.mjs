@@ -6,7 +6,10 @@ import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
 export function replay(fixtures,base,mode){
- const rows=structuredClone(base.rows),lookup=name=>rows.filter(r=>norm(r[0])===norm(aliases[name]||name));
+ const rows=structuredClone(base.rows),index=new Map();
+ // Normalise each archive name once; identical matching to filtering rows by norm().
+ for(const r of rows){const k=norm(r[0]);if(!index.has(k))index.set(k,[]);index.get(k).push(r);}
+ const lookup=name=>index.get(norm(aliases[name]||name))||[];
  const skipped=[],applied=[];
  // Replay from immutable archive on each pass: corrections replace, never add twice.
  const unique=new Map(fixtures.map(m=>[m.id,m]));

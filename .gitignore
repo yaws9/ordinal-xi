@@ -9,3 +9,7 @@ __pycache__/
 /live-runtime/.sites-runtime/
 /dist/client/
 /dist/server/
+node_modules/
+.wrangler/
+.dev.vars
+.venv/

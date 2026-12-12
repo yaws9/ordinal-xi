@@ -6,12 +6,15 @@ const domestic={39:'england',140:'spain',135:'italy',78:'germany',61:'france',20
 const competition={...domestic,2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
 const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Paris Saint-Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Istanbul Basaksehir':'İstanbul Başakşehir','Başakşehir':'İstanbul Başakşehir','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
+// Rating tables are immutable module data: build a normalised-name index once per table.
+const indexes=new WeakMap();
+function nameIndex(data){let i=indexes.get(data);if(!i){i=new Map();for(const r of data.rows){const k=norm(r[0]);if(!i.has(k))i.set(k,[]);i.get(k).push(r);}indexes.set(data,i);}return i;}
 export function canonicalFixture(f,mode){
  if(!f.home||!f.away||!f.league||!(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(f.league.id))return null;
  const data=mode==='clubs'?clubs:nations,country=mode==='clubs'?domestic[f.league.id]:null;
  const team=t=>{
   if(t.archiveId)return t;
-  const rows=data.rows.filter(r=>(!country||r[1]===country)&&norm(r[0])===norm(aliases[t.name]||t.name));
+  const rows=(nameIndex(data).get(norm(aliases[t.name]||t.name))||[]).filter(r=>!country||r[1]===country);
   return rows.length===1?{...t,name:rows[0][0],archiveId:rows[0][6]}:t;
  };
  return {...f,home:team(f.home),away:team(f.away),competitionKey:f.competitionKey||competition[f.league.id]||f.league.name};

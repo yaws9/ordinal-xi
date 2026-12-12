@@ -1,10 +1,11 @@
 import {teamFeed} from './team-feed.mjs';
 import {nextRefresh} from './cadence.mjs';
 import {updateElo} from './live-elo.mjs';
-import {prediction} from './predictions.mjs';
+import {prediction,predictable} from './predictions.mjs';
 // Shared server feed. All provider credentials stay in the Worker environment.
 export const INTERVAL = 20 * 60 * 1000;
 const META = 'football/control.json';
+const PREDICTIONS = 'football/predictions-index.json';
 export const isoDay = n => new Date(n).toISOString().slice(0,10);
 const json = (data,status=200) => Response.json(data,{status,headers:{'Cache-Control':'no-store'}});
 async function read(bucket,key){const o=await bucket.get(key);return o ? {data:await o.json(),etag:o.etag} : {data:null,etag:null};}
@@ -48,6 +49,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,requestedDate=nul
   }
  }
  let completed=0,attempted=0;let leaseEtag=claim.etag;
+ const frozen={items:(await read(b,PREDICTIONS)).data||{},changed:false};
  try{
   for(const date of [...new Set(dates)]){
    if(lease.requests>=88&&attempted)break;
@@ -65,13 +67,14 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,requestedDate=nul
    for(const source of data.response){
     const m=compact(source), saved=oldFixtures.get(m.id);
     // Fixture-level records preserve pre-kickoff predictions if its date changes.
-    const key='football/predictions/'+m.id+'.json';
-    const stored=await read(b,key);
-    const prior=stored.data||saved?.prediction;
+    // Prior estimates are frozen before kickoff. One shared index (read once per
+    // refresh) replaces per-fixture objects to stay inside the Workers Free
+    // subrequest budget; it still survives a fixture moving to another date.
+    const prior=saved?.prediction||(predictable(m)?frozen.items[m.id]:null);
     m.prediction=prior?.homeProviderId===m.home.id&&prior?.awayProviderId===m.away.id?prior:null;
     if(!m.prediction){
      const estimate=prediction(m,now);
-     if(estimate){m.prediction={...estimate,homeProviderId:m.home.id,awayProviderId:m.away.id};await b.put(key,JSON.stringify(m.prediction));}
+     if(estimate){m.prediction={...estimate,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=m.prediction;frozen.changed=true;}
     }
     fixtures.push(m);
    }
@@ -92,11 +95,20 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,requestedDate=nul
   const current=await read(b,'football/days/'+day+'.json');
   lease.nextAttempt=lease.error==='provider_quota_exhausted'?Date.parse(day)+86400000:lease.error?now+INTERVAL:nextRefresh(current.data?.fixtures||[],now,lease.requests);
  }catch{lease.error=lease.error||'provider_unavailable';}
+ if(frozen.changed){
+  // Keep the index small: estimates for fixtures more than 45 days old are no longer needed.
+  for(const [id,p] of Object.entries(frozen.items))if(now-Date.parse(p.capturedAt)>45*86400000)delete frozen.items[id];
+  try{await b.put(PREDICTIONS,JSON.stringify(frozen.items));}catch{lease.warnings.push({code:'prediction_index_write_failed'});}
+ }
  try{await updateElo(b);}catch{lease.eloError='elo_update_failed';}
  await b.put(META,JSON.stringify(lease),{onlyIf:{etagMatches:leaseEtag}});
  return {updated:completed,nextAttempt:lease.nextAttempt,error:lease.error,warnings:lease.warnings};
 }
-export async function liveRoute(request,env){
+// Constant-time comparison for the operator refresh token.
+function sameSecret(a,b){if(typeof a!=='string'||typeof b!=='string'||!b)return false;let d=a.length^b.length;for(let i=0;i<Math.max(a.length,b.length);i++)d|=(a.charCodeAt(i)||0)^(b.charCodeAt(i)||0);return d===0;}
+// publicMode (standalone Cloudflare): visitors only read; the cron trigger or an
+// operator holding REFRESH_TOKEN is the sole caller that may spend provider quota.
+export async function liveRoute(request,env,{publicMode=false}={}){
  const url=new URL(request.url);
  const teamPath=url.pathname.match(/^\/api\/fixtures\/team\/(clubs|nations)\/([a-f0-9]{16})$/);
  if(teamPath){if(request.method!=='GET')return json({error:'method_not_allowed'},405);return json(await teamFeed(env,teamPath[1],teamPath[2]));}
@@ -108,7 +120,14 @@ export async function liveRoute(request,env){
  const requestedDate=url.searchParams.get('date');
  if(requestedDate&&(!/^\d{4}-\d{2}-\d{2}$/.test(requestedDate)||!Number.isFinite(Date.parse(requestedDate))||isoDay(Date.parse(requestedDate))!==requestedDate))return json({error:'invalid_date'},400);
  if(request.method==='POST'&&!url.pathname.endsWith('/refresh'))return json({error:'method_not_allowed'},405);
- const result=await refresh(env,Date.now(),fetch,requestedDate);
+ let result={};
+ if(!publicMode)result=await refresh(env,Date.now(),fetch,requestedDate);
+ else if(request.method==='POST'){
+  const token=(request.headers.get('Authorization')||'').replace(/^Bearer\s+/i,'');
+  if(!sameSecret(token,env.REFRESH_TOKEN))return json({error:'unauthorized'},401);
+  result=await refresh(env,Date.now(),fetch,requestedDate);
+  return json(result,result.error==='feed_not_configured'?503:200);
+ }
  if(!env.BUCKET)return json(result,503);
  if(url.searchParams.get('window')==='week'){
   const days=await Promise.all(Array.from({length:8},(_,i)=>isoDay(Date.now()+i*86400000)).map(async date=>{

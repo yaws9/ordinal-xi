@@ -1,0 +1,15 @@
+{
+  "name": "ordinal-xi",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "test": "node --test live-runtime/worker/*.test.mjs && python3 -m unittest discover -s media/tests",
+    "prepare-data": "python3 build_cloudflare.py",
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "python3 build_cloudflare.py && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.92.0"
+  }
+}
