@@ -3,6 +3,7 @@
   python -m media.pipeline next              # ranked backlog (optimizer)
   python -m media.pipeline brief SLUG        # compact facts for the scriptwriter agent
   python -m media.pipeline check SLUG        # validate a script against the facts
+  python -m media.pipeline video SLUG [tr en] # Remotion videos, timed to narration when present
   python -m media.pipeline render SLUG       # TR + EN videos + post copy -> runtime/out/SLUG/
 """
 from __future__ import annotations
@@ -47,8 +48,37 @@ def props(slug, lang) -> dict:
     return {'slug': slug, 'lang': lang, 'title': f(script['title'][lang]), 'subject': story['facts']['player'][lang],
             'coachBoard': board, 'peakCoach': {k: facts.get(k) for k in ('peak_coach', 'peak_coach_club', 'peak_coach_years', 'best_coach', 'best_coach_delta')},
             'labels': LABELS[lang], 'spells': spells,
-            'scenes': [{'id': sc['id'], 'type': sc['type'], 'spell': sc.get('spell'), 'seconds': sc['seconds'],
-                        'big': f(sc.get('big', {}).get(lang, '')), 'small': f(sc.get('small', {}).get(lang, '')), 'text': f(sc['text'][lang])} for sc in script['scenes']]}
+            'scenes': [voiced(slug, lang, {'id': sc['id'], 'type': sc['type'], 'spell': sc.get('spell'), 'seconds': sc['seconds'],
+                        'big': f(sc.get('big', {}).get(lang, '')), 'small': f(sc.get('small', {}).get(lang, '')), 'text': f(sc['text'][lang])}) for sc in script['scenes']]}
+
+MIN_SCENE = {'text': 2.6, 'spell': 3.4, 'career': 3.0, 'coach': 3.4}
+def voiced(slug, lang, scene):
+    """With narration (media/voice/out/SLUG-LANG/manifest.json) a scene lasts as long as its voice."""
+    m = HERE / f'voice/out/{slug}-{lang}/manifest.json'
+    if m.exists():
+        v = json.loads(m.read_text()).get('scenes', {}).get(scene['id'])
+        if v:
+            scene['voice'] = {'src': f"voice/{slug}-{lang}-{scene['id']}.wav", 'seconds': v['seconds'], 'file': v['wav']}
+            scene['seconds'] = round(max(MIN_SCENE[scene['type']], v['seconds'] + 0.72), 2)
+    return scene
+
+def cmd_video(slug, langs=('tr', 'en')):
+    """Props + narration into the Remotion studio, then render each language."""
+    import subprocess
+    studio = HERE / 'remotion'; out = OUT / slug; out.mkdir(parents=True, exist_ok=True)
+    if not (studio / 'node_modules').exists():
+        subprocess.run(['npm', 'ci'], cwd=studio, check=True)
+    for lang in langs:
+        data = props(slug, lang)
+        for sc in data['scenes']:          # narration, loudness-matched for social
+            if sc.get('voice'):
+                dst = studio / 'public' / sc['voice']['src']; dst.parent.mkdir(parents=True, exist_ok=True)
+                subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(HERE.parent / sc['voice']['file']),
+                                '-af', 'loudnorm=I=-15:TP=-1.5:LRA=9', '-ar', '48000', str(dst)], check=True)
+        pp = studio / f'public/props/{slug}-{lang}.json'
+        pp.write_text(json.dumps(data, ensure_ascii=False))
+        subprocess.run(['npx', 'remotion', 'render', 'Story', str(out / f'{lang}.mp4'), f'--props={pp}'], cwd=studio, check=True)
+    print(out)
 
 def cmd_next():
     items = [i for i in json.loads((HERE / 'stories/backlog.json').read_text())['items'] if i['status'] in ('ready', 'pilot', 'needs_spells')]
@@ -79,6 +109,7 @@ if __name__ == '__main__':
     elif cmd == 'check':
         story, _ = story_for(args[0]); check(json.loads((HERE / f'stories/scripts/{args[0]}.json').read_text()), story['facts']); print('ok')
     elif cmd == 'render': cmd_render(args[0])
+    elif cmd == 'video': cmd_video(args[0], tuple(args[1:]) or ('tr', 'en'))
     elif cmd == 'props':
         out = OUT / args[0]; out.mkdir(parents=True, exist_ok=True)
         for lang in ('tr', 'en'): (out / f'props-{lang}.json').write_text(json.dumps(props(args[0], lang), ensure_ascii=False))
