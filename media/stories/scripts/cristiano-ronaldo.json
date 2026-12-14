@@ -20,8 +20,8 @@
     "en": "Six clubs, measured in Elo"
    },
    "text": {
-    "tr": "Ronaldo bir kulübe geldiğinde o kulübün gücü ne oldu? Altı kulübe Elo ile bakalım.",
-    "en": "When Ronaldo joined a club, what happened to its strength? Six clubs, measured in Elo."
+    "tr": "Ronaldo geldi, kulüp ne oldu? Altı kulüp, Elo ile.",
+    "en": "Ronaldo arrived. What happened to the club? Six clubs, in Elo."
    }
   },
   {
@@ -30,8 +30,8 @@
    "spell": 1,
    "seconds": 4.4,
    "text": {
-    "tr": "Sporting. Ronaldo ayrıldığında kulübün Elo puanı {s1.elo_end} oldu.",
-    "en": "Sporting. When he left, the club's Elo stood at {s1.elo_end}."
+    "tr": "Sporting. Ayrılırken kulüp {s1.elo_end} puandaydı.",
+    "en": "Sporting. He left it at {s1.elo_end} Elo."
    }
   },
   {
@@ -40,8 +40,8 @@
    "spell": 2,
    "seconds": 4.8,
    "text": {
-    "tr": "Manchester United. Geldiğinde kulüp zaten dünya bir numarasıydı ve ayrılırken hâlâ zirvedeydi.",
-    "en": "Manchester United. He arrived at the world's number one club, and left it still on top."
+    "tr": "Manchester United. Dünya birincisine geldi, zirvede bıraktı.",
+    "en": "Manchester United. He joined the world's best and left it on top."
    }
   },
   {
@@ -50,8 +50,8 @@
    "spell": 3,
    "seconds": 5.2,
    "text": {
-    "tr": "Real Madrid. En büyük sıçrama burada: {s3.elo_delta_signed} puan. Dünya sırası {s3.rank_start}. sıradan {s3.rank_end}. sıraya.",
-    "en": "Real Madrid. The biggest jump: {s3.elo_delta_signed} points. From {s3.rank_start_en} in the world to {s3.rank_end_en}."
+    "tr": "Real Madrid. En büyük sıçrama: {s3.elo_delta_signed} puan. Dünya {s3.rank_start}. sıradan {s3.rank_end}. sıraya.",
+    "en": "Real Madrid. The biggest jump: {s3.elo_delta_signed} points, from {s3.rank_start_en} in the world to {s3.rank_end_en}."
    }
   },
   {
@@ -60,8 +60,8 @@
    "spell": 4,
    "seconds": 4.8,
    "text": {
-    "tr": "Juventus. Zirve {s4.peak_year} yılında geldi; Ronaldo ayrıldığında kulüp {s4.elo_delta_signed} puan geriye düşmüştü.",
-    "en": "Juventus. The peak came in {s4.peak_year}; by the time he left, the club was {s4.elo_delta_signed} points down."
+    "tr": "Juventus. Zirve {s4.peak_year} yılında; ayrılırken {s4.elo_delta_signed} puan.",
+    "en": "Juventus. The peak came in {s4.peak_year}; {s4.elo_delta_signed} points by the time he left."
    }
   },
   {
@@ -70,8 +70,8 @@
    "spell": 5,
    "seconds": 4.4,
    "text": {
-    "tr": "Manchester United'a dönüş. Bu kez kulüp yerinde saydı: {s5.elo_delta_signed} puan.",
-    "en": "Back to Manchester United. This time the club stood still: {s5.elo_delta_signed} points."
+    "tr": "Manchester United'a dönüş. Kulüp yerinde saydı: {s5.elo_delta_signed} puan.",
+    "en": "Back at Manchester United, the club stood still: {s5.elo_delta_signed} points."
    }
   },
   {
@@ -80,8 +80,8 @@
    "spell": 6,
    "seconds": 4.8,
    "text": {
-    "tr": "Al Nassr. Ronaldo geldiğinde dünya {s6.rank_start}. sırasındaydı; bugün {s6.rank_end}. sırada.",
-    "en": "Al Nassr. Ranked {s6.rank_start_en} in the world when he arrived; {s6.rank_end_en} today."
+    "tr": "Al Nassr. Dünya {s6.rank_start}. sıradan {s6.rank_end}. sıraya.",
+    "en": "Al Nassr. From {s6.rank_start_en} in the world to {s6.rank_end_en}."
    }
   },
   {
@@ -98,8 +98,8 @@
    "type": "coach",
    "seconds": 5.4,
    "text": {
-    "tr": "Zirve hangi hocayla geldi? {peak_coach}, {peak_coach_club}. En büyük yükseliş ise {best_coach} döneminde: {best_coach_delta} puan.",
-    "en": "Who was the coach at the peak? {peak_coach} at {peak_coach_club}. The biggest rise came under {best_coach}: {best_coach_delta} points."
+    "tr": "Zirvedeki hoca: {peak_coach}. En büyük yükseliş {best_coach} ile, {best_coach_delta} puan.",
+    "en": "The coach at the peak: {peak_coach}. The biggest rise came under {best_coach}: {best_coach_delta} points."
    }
   },
   {
@@ -115,8 +115,8 @@
     "en": "Follow · Ordinal XI"
    },
    "text": {
-    "tr": "Sırada Messi var. Onun kulüpleri ne oldu? Takip et.",
-    "en": "Messi is next. What happened to his clubs? Follow so you don't miss it."
+    "tr": "Sırada Messi var. Takip et.",
+    "en": "Messi is next. Follow."
    }
   }
  ]
