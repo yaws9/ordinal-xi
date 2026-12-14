@@ -84,9 +84,31 @@ def audition(slug: str, lang: str, limit: int = 30) -> Path:
     (out / 'voices.txt').write_text('\n'.join(f'{i + 1}. {n}' for i, n in enumerate(names)))
     return out
 
+def compare(text: str, lang: str, voices_: list[str], rate: float = 1.0, name: str = 'compare') -> Path:
+    """One text read by several voices (a 'Voice:rate' entry sets its own rate), joined into one WAV."""
+    out = ROOT / f'media/voice/out/{name}-{lang}'
+    parts = []
+    for i, v in enumerate(voices_):
+        v, r = (v.split(':')[0], float(v.split(':')[1])) if ':' in v else (v, rate)
+        intro = out / f'{i:02d}-intro.wav'
+        synth(f'{i + 1}. {v}' if lang == 'en' else f'{i + 1}. ses, {v}.', lang, v, intro, 1.0)
+        body = out / f'{i:02d}-{v}-{r}.wav'
+        synth(text, lang, v, body, r)
+        parts += [intro, body]
+        print(f'{i + 1}. {v} (hız {r})')
+    joined = ROOT / f'media/voice/out/{name}-{lang}.wav'
+    with wave.open(str(joined), 'wb') as w:
+        for j, p in enumerate(parts):
+            with wave.open(str(p)) as r:
+                if j == 0: w.setparams(r.getparams())
+                w.writeframes(r.readframes(r.getnframes()))
+                w.writeframes(b'\0' * r.getsampwidth() * r.getframerate() * (1 if j % 2 else 0) // 2)
+    return joined
+
 if __name__ == '__main__':
     cmd, *a = sys.argv[1:]
     if cmd == 'voices':
         for v in voices(a[0]): print(v['name'], v.get('ssmlGender'))
     elif cmd == 'audition': print(audition(a[0], a[1]))
+    elif cmd == 'compare': print(compare(a[0], a[1], a[2].split(','), float(a[3]) if len(a) > 3 else 1.0, a[4] if len(a) > 4 else 'compare'))
     elif cmd == 'story': print(story(a[0], a[1], a[2], float(a[3]) if len(a) > 3 else 1.05))
