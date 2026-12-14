@@ -7,7 +7,7 @@ Key: env GOOGLE_TTS_API_KEY, or the file ~/.config/ordinal-xi/google-tts.key (ne
   python -m media.voice.google_tts story cristiano-ronaldo tr Charon   # every scene, one voice
 """
 from __future__ import annotations
-import base64, json, os, sys, urllib.request, wave
+import base64, json, os, sys, urllib.error, urllib.request, wave
 from pathlib import Path
 from media.voice.speech import for_voice
 
@@ -25,11 +25,17 @@ def key() -> str:
     return k
 
 def call(path: str, body: dict | None = None) -> dict:
-    req = urllib.request.Request(API + path + ('&' if '?' in path else '?') + 'key=' + key(),
-                                 data=json.dumps(body).encode() if body else None,
-                                 headers={'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read())
+    req = urllib.request.Request(API + path, data=json.dumps(body).encode() if body else None,
+                                 headers={'Content-Type': 'application/json', 'X-Goog-Api-Key': key()})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        try:
+            msg = json.loads(e.read())['error']['message']
+        except Exception:
+            msg = e.reason
+        sys.exit(f'Google TTS error {e.code}: {msg}')
 
 def voices(lang: str, family: str = 'Chirp3-HD') -> list[dict]:
     return sorted((v for v in call(f'voices?languageCode={LOCALE[lang]}')['voices'] if family in v['name']), key=lambda v: v['name'])
