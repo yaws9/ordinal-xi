@@ -16,7 +16,7 @@ export function resolveRows(rows,index,name,country){
  return all;
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
-export const ELO_INPUTS='names-3:manual-'+MANUAL_RESULTS.length;
+export const ELO_INPUTS='names-4:manual-'+MANUAL_RESULTS.length;
 export function replay(fixtures,base,mode){
  const rows=structuredClone(base.rows),index=new Map();
  // Normalise each archive name once; identical matching to filtering rows by norm().
@@ -33,7 +33,7 @@ export function replay(fixtures,base,mode){
  const skipped=[],applied=[];
  // Replay from immutable archive on each pass: corrections replace, never add twice.
  const unique=new Map(fixtures.map(m=>[m.id,m]));
- const games=[...unique.values()].filter(m=>(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(m.league.id)&&m.date.slice(0,10)>base.date).sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);
+ const games=[...unique.values()].filter(m=>(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(m.league.id)&&(m.date.slice(0,10)>base.date||m.archiveGap)).sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);
  for(const m of games){
   if(!['FT','AET'].includes(m.status))continue; // PEN excluded, matching archive convention
   const h=lookup(m.home.name,m.league.id),a=lookup(m.away.name,m.league.id);
@@ -79,7 +79,7 @@ export async function updateElo(bucket,db=null){
   for(const m of snap?.fixtures||[])last[m.id]=m;
  }
  for(const m of MANUAL_RESULTS)last[m.id]=m;
- const floor=baselineDate();for(const [id,m] of Object.entries(last))if(String(m.date).slice(0,10)<=floor)delete last[id];
+ const floor=baselineDate();for(const [id,m] of Object.entries(last))if(String(m.date).slice(0,10)<=floor&&!m.archiveGap)delete last[id];
  await bucket.put('football/elo-ledger.json',JSON.stringify(last));
  const fixtures=Object.values(last);
  const previous=await get('football/live-elo.json');

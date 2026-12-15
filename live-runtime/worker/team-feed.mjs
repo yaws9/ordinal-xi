@@ -38,7 +38,7 @@ export async function teamFeed(env,mode,id){
  // Live Elo per match for this team: the replay's own result, matched by date and archive IDs.
  const run=elo?.[mode],byKey=new Map();
  for(const a of run?.applied||[])if(a.homeId===id||a.awayId===id)byKey.set([a.date,a.homeId,a.awayId].join('|'),a);
- for(const f of fixtures){const a=byKey.get([f.date.slice(0,10),f.home.archiveId,f.away.archiveId].join('|'));if(a){const home=a.homeId===id;f.eloDelta=home?a.homeDelta??a.gain:a.awayDelta??-a.gain;f.eloAfter=home?a.homeAfter:a.awayAfter;}}
+ for(const f of fixtures){const a=byKey.get([f.date.slice(0,10),f.home.archiveId,f.away.archiveId].join('|'));if(a){const home=a.homeId===id;f.eloDelta=home?a.homeDelta??a.gain:a.awayDelta??-a.gain;f.eloAfter=home?a.homeAfter:a.awayAfter;if(typeof a.expectedHome==='number')f.expected=home?a.expectedHome:1-a.expectedHome;}}
  const row=run?.rows?.find(r=>r[6]===id);
  const live=row&&run?{elo:row[2],through:run.through,baselineDate:run.baselineDate,provisional:true}:null;
  return {fixtures,live,updatedAt:control?.lastSuccess?new Date(control.lastSuccess).toISOString():null,verifiedAt:verified.verifiedAt,error:control?.error||null,stale:!control?.lastSuccess||Date.now()-control.lastSuccess>2*3600000};
