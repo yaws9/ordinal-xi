@@ -12,6 +12,7 @@ const API='https://v3.football.api-sports.io/';
 // D1 free plan: 100k rows written/day (indexes count). A new worldwide day costs ~12-15k,
 // so spare history work stops at 60k to leave room for today's live updates.
 export const WRITE_BUDGET=60000;
+const HOUR=3600000;
 const json=(data,status=200,cache='no-store')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
 async function read(bucket,key){const o=await bucket.get(key);return o?{data:await o.json(),etag:o.etag}:{data:null,etag:null};}
 export function compact(m){return {id:m.fixture.id,date:m.fixture.date,status:m.fixture.status.short,elapsed:m.fixture.status.elapsed,league:{id:m.league.id,name:m.league.name,country:m.league.country,season:m.league.season,logo:m.league.logo??null},home:{id:m.teams.home.id,name:m.teams.home.name,logo:m.teams.home.logo??null},away:{id:m.teams.away.id,name:m.teams.away.name,logo:m.teams.away.logo??null},goals:m.goals,score:m.score,round:m.league.round??null};}
@@ -21,9 +22,9 @@ const kept=m=>relevant(m)||predictable(m);
 export function providerError(response,data){
  const errors=JSON.stringify(data?.errors||{}).toLowerCase();
  // Order matters: a plan/date restriction must never be read as a spent daily quota.
+ if(/per minute|ratelimit|rate.?limit|too many requests/.test(errors)||response.status===429)return 'provider_rate_limited';
  if(response.status===401||response.status===403||/token|api.?key|authentication/.test(errors))return 'provider_auth_failed';
  if(/subscription|plan|access|season|this date|try from/.test(errors))return 'provider_plan_restricted';
- if(/per minute|ratelimit|rate.?limit|too many requests/.test(errors)||response.status===429)return 'provider_rate_limited';
  if(/"requests"|for the day|daily|request limit|requests limit|quota/.test(errors))return 'provider_quota_exhausted';
  return 'provider_unavailable';
 }
@@ -53,12 +54,13 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  const b=env.BUCKET,db=env.DB||null;
  if(!b||!env.API_FOOTBALL_KEY)return {error:'feed_not_configured'};
  const old=await read(b,META),state={...(old.data||{})},day=isoDay(now);
- if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(state.error==='provider_quota_exhausted')state.error=null;}
- delete state.quotaDay;
+ if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(['provider_quota_exhausted','provider_rate_limited','provider_plan_restricted'].includes(state.error))state.error=null;}
+ delete state.quotaDay;if(state.error==='provider_quota_exhausted'&&state.dailyLimitDay!==day)state.error=null;
  if(state.dailyLimitDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
  const today=(await read(b,'football/days/'+day+'.json')).data;
  // Dates the Elo replay needs (after the archive baseline, before yesterday) that were never fetched.
- const gaps=[];for(let t=Date.parse(clubBaseline())+DAY;t<=now-2*DAY&&gaps.length<40;t+=DAY){const d=isoDay(t);if(!state.gapDone?.[d])gaps.push(d);}
+ if(state.gapDone)for(const [d,v] of Object.entries(state.gapDone))if(v==='denied'&&!state.gapTries?.[d])delete state.gapDone[d];
+ const gaps=[];for(let t=Date.parse(clubBaseline())+DAY;t<=now-2*DAY&&gaps.length<40;t+=DAY){const d=isoDay(t);if(!state.gapDone?.[d]&&!(state.gapRetry?.[d]>now))gaps.push(d);}
  const p=plan(state,now,today?.fixtures||[],gaps);
  let job=p.job;
  if(!job&&manual&&LIMIT-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
@@ -146,7 +148,11 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   result.error=code;state.warnings=[{date:job.date||null,job:job.type,code}];
   state.lastProviderError={at:now,job:job.type,date:job.date||null,code,detail:error.detail||null,path:error.path||null};
   if(code==='provider_quota_exhausted'){state.dailyLimitDay=day;state.error=code;}
-  else if(code==='provider_plan_restricted'&&job.reason==='gap')state.gapDone={...state.gapDone,[job.date]:'denied'};
+  else if(job.reason==='gap'&&(code==='provider_plan_restricted'||code==='provider_rate_limited')){
+   // A gap day that fails waits 6 hours, so it never blocks yesterday or live jobs; after 4 tries it is given up.
+   const tries=(state.gapTries?.[job.date]||0)+1;state.gapTries={...state.gapTries,[job.date]:tries};
+   if(tries>=4)state.gapDone={...state.gapDone,[job.date]:'denied'};else state.gapRetry={...state.gapRetry,[job.date]:now+6*HOUR};
+  }
   else if(code==='provider_plan_restricted'&&job.reason==='history')state.backfill={...state.backfill,blocked:{date:job.date,code,at:now}};
   else if(code==='provider_plan_restricted'&&job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+DAY};
   else if(code==='provider_plan_restricted'&&job.type==='coach')state.coachBlockedUntil=now+7*DAY;

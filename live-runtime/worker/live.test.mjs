@@ -135,6 +135,7 @@ test('a plan or rate-limit error never shuts the feed for the day', async()=>{
  assert.equal(r({plan:'Free plans do not have access to this date, try from 2026-12-14 to 2026-12-16.'}),'provider_plan_restricted');
  assert.equal(r({rateLimit:'Too many requests. Your rate limit is 10 requests per minute.'}),'provider_rate_limited');
  assert.equal(r({},429),'provider_rate_limited');
+ assert.equal(r({rateLimit:'Too many requests. You have exceeded the limit of requests per minute of your subscription.'}),'provider_rate_limited');
  assert.equal(r({requests:'You have reached the request limit for the day'}),'provider_quota_exhausted');
  assert.equal(r({token:'Error/Missing application key.'}),'provider_auth_failed');
 });
