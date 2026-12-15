@@ -16,7 +16,7 @@ export function resolveRows(rows,index,name,country){
  return all;
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
-export const ELO_INPUTS='names-2:manual-'+MANUAL_RESULTS.length;
+export const ELO_INPUTS='names-3:manual-'+MANUAL_RESULTS.length;
 export function replay(fixtures,base,mode){
  const rows=structuredClone(base.rows),index=new Map();
  // Normalise each archive name once; identical matching to filtering rows by norm().
