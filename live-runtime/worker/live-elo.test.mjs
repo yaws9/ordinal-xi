@@ -6,3 +6,10 @@ test('weekend recovered from outside sources replays in full', async()=>{
  const r=replay(MANUAL_RESULTS,clubs,'clubs');
  assert.equal(r.skipped.length,0);assert.equal(r.applied.length,MANUAL_RESULTS.length);
 });
+
+test('provider spellings that were silently skipped now reach the archive club', async()=>{
+ const {replay}=await import('./live-elo.mjs');const clubs=(await import('./ratings.mjs')).default;
+ const g=(id,l,h,a)=>({id,date:'2026-12-14T12:00:00Z',status:'FT',league:{id:l},home:{name:h},away:{name:a},goals:{home:1,away:0}});
+ const r=replay([g(1,203,'Çorum FK','Amed'),g(2,135,'Udinese','Frosinone'),g(3,39,'Hull City','Tottenham'),g(4,140,'Espanyol','Celta Vigo'),g(5,78,'1. FC Köln','Borussia Mönchengladbach'),g(6,61,'Lyon','Marseille')],clubs,'clubs');
+ assert.equal(r.skipped.length,0);
+});

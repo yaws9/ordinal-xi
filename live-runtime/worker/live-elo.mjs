@@ -4,7 +4,7 @@ import {reconcile} from './reconcile.mjs';
 import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
 import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
-const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
+const aliases={'Lyon':'Olympique Lyon','Marseille':'Olympique Marseille','Stade Brestois 29':'Brest','SC Freiburg':'Freiburg','VfB Stuttgart':'Stuttgart','1899 Hoffenheim':'Hoffenheim','FSV Mainz 05':'Mainz 05','Borussia Mönchengladbach':"Borussia M'gladbach",'1. FC Köln':'1 FC Koeln','AS Roma':'Roma','Alaves':'Deportivo Alavés','Erzurumspor FK':'BB Erzurumspor','Celta Vigo':'Celta de Vigo','AC Milan':'Milan','Inter Milan':'Inter','Rizespor':'Rizespor','Çaykur Rizespor':'Rizespor','Basaksehir':'İstanbul Başakşehir','Istanbul Basaksehir':'İstanbul Başakşehir','Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
 const DOMESTIC={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'},UEFA_CUPS=new Set([2,3,848]);
 const OUTSIDE_UEFA=new Set(['brazil','argentina','uruguay','ecuador','colombia','chile','peru','paraguay','bolivia','venezuela','mexico','united-states','canada','saudi-arabia','egypt','korea-republic','australia','new-zealand']);
@@ -16,8 +16,12 @@ export function replay(fixtures,base,mode){
  // league's country, and for UEFA competitions drop non-European candidates.
  const lookup=(name,league)=>{
   // The archive's own name first; the alias only when the provider spells it differently.
-  const all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];if(all.length<2)return all;
   const country=DOMESTIC[league];
+  let all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];
+  // Provider short forms ("Tottenham", "Amed", "Frosinone"): one archive club of the league's
+  // country whose name begins with the provider's, or the other way round. Ambiguity stays skipped.
+  if(!all.length&&country){const k=norm(name);if(k.length>=4){const hits=rows.filter(r=>r[1]===country&&(norm(r[0]).startsWith(k)||k.startsWith(norm(r[0]))&&norm(r[0]).length>=4));if(hits.length===1)all=hits;}}
+  if(all.length<2)return all;
   return all.filter(r=>country?r[1]===country:UEFA_CUPS.has(league)?!OUTSIDE_UEFA.has(r[1]):true);
  };
  const skipped=[],applied=[];

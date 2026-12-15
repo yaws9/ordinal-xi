@@ -94,5 +94,5 @@ The free API-Football plan only serves yesterday, today and tomorrow, and answer
 else with a "plan" or "requests per minute" error. The worker misread those as a spent daily
 quota and stopped for the day, every day. Fixed in `live.mjs` (error classes, back-off for
 out-of-window jobs, provider error text in `/api/db/status`). The missed weekend of
-12–13 Dec (47 target-league finals) was recovered from published results, each checked
+7–13 Dec (105 finals: domestic, UCL, UEL, UECL) was recovered from published results, each checked
 against two sources, in `live-runtime/worker/manual-results.mjs`.
