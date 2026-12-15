@@ -50,7 +50,7 @@ export function replay(fixtures,base,mode){
   const cross=international&&home[1]!==away[1],shared=cross?gain*.1:0;
   home[2]+=gain-shared;away[2]-=gain-shared;
   if(cross)for(const r of rows){if(r[1]===home[1])r[2]+=shared;if(r[1]===away[1])r[2]-=shared;}
-  applied.push({id:m.id,date:m.date.slice(0,10),fingerprint:[m.date.slice(0,10),home[6],away[6],goals.home,goals.away].join('|'),homeId:home[6],awayId:away[6],gain,expectedHome:e});
+  applied.push({id:m.id,date:m.date.slice(0,10),fingerprint:[m.date.slice(0,10),home[6],away[6],goals.home,goals.away].join('|'),homeId:home[6],awayId:away[6],gain,expectedHome:e,homeDelta:gain-shared,awayDelta:-(gain-shared),homeAfter:home[2],awayAfter:away[2]});
  }
  rows.sort((a,b)=>b[2]-a[2]);return {mode,through:applied.length?applied.at(-1).date:base.date,baselineDate:base.date,model:'ordinal-live-sequential-v1',provisional:true,rows,applied,skipped};
 }

@@ -8,7 +8,10 @@ const text=(id,value)=>$(id).textContent=value;
 function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}}
 function write(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
 const starKey='elo-atlas:'+mode+':stars',stars=new Set(read(starKey,[]));
-let recentFixtures=[],mergeProfileMatches=null,feedState=null;
+let recentFixtures=[],mergeProfileMatches=null,feedState=null,liveAppended=false,liveWeek=null;
+// Archive rows plus recent finals; recent ones carry the live (provisional) Elo change when known.
+const shownRows=()=>mergeProfileMatches&&matches?mergeProfileMatches(matches,recentFixtures,id,$('year').value):matches||[];
+const latestYear=()=>$('year').value===String(meta[mode].at(-1));
 let opponentIds,coachCatalog=null,matchCoaches=new Map(),rates,range=5,limit=25,team,historyData,allMatches,meta,matches,points,asOf,graphInfo,rankText,rankScope,revision=0;
 if([1,5,10,50].includes(Number(q.get('range'))))range=Number(q.get('range'));
 const t=(en,tu)=>atlasTranslate(en,tu);
@@ -44,17 +47,19 @@ async function selectYear(){
   text('back',confederations[group]+' · '+t('Club rankings','Kulüp sıralaması'));
  }
  asOf=snap.date;const end=Math.floor((Date.parse(asOf)-epoch)/weekMs);
- matches=allMatches.filter(m=>m[0]<=asOf);points=historyData.filter(([w])=>w<=end);
+ matches=allMatches.filter(m=>m[0]<=asOf);points=historyData.filter(([w])=>w<=end||latestYear());
  const url=new URL(location.href);url.searchParams.set('year',$('year').value);history.replaceState(null,'',url);
  limit=25;renderGraph();renderSummary();renderStaff();renderMatches();
 }
 function renderSummary(){
  const metrics=$('metrics');metrics.replaceChildren();
  if(points.length){
- const last=points.at(-1),highest=points.reduce((a,b)=>b[1]>a[1]?b:a),lowest=points.reduce((a,b)=>b[1]<a[1]?b:a);
- for(const [label,p] of [[t('Last recorded Elo','Son kayıtlı Elo'),last],[t('Highest Elo','En yüksek Elo'),highest],[t('Lowest Elo','En düşük Elo'),lowest]])metrics.append(fact(label,(p[1]/10).toFixed(1),t('Week of ','Hafta ')+weekDate(p[0]),'metric'));
+ const last=points.filter(p=>p[0]!==liveWeek).at(-1)||points.at(-1),highest=points.reduce((a,b)=>b[1]>a[1]?b:a),lowest=points.reduce((a,b)=>b[1]<a[1]?b:a);
+ const live=latestYear()&&feedState?.live;
+ if(live)metrics.append(fact(t('Current Elo (live, provisional)','Güncel Elo (canlı, geçici)'),live.elo.toFixed(1),t('Through ','Son maç: ')+live.through,'metric'));
+ for(const [label,p] of [[t(live?'Last weekly close':'Last recorded Elo',live?'Son haftalık kapanış':'Son kayıtlı Elo'),last],[t('Highest Elo','En yüksek Elo'),highest],[t('Lowest Elo','En düşük Elo'),lowest]])metrics.append(fact(label,(p[1]/10).toFixed(1),t('Week of ','Hafta ')+weekDate(p[0]),'metric'));
  for(const window of formWindows){
-  const recent=matches.slice(-window);
+  const recent=shownRows().filter(m=>m[6]!=null).slice(-window);
   const result=recent.length?recent.reduce((total,match)=>total+match[6],0):null;
   metrics.append(fact(formLabel(window),metricNumber(result,1),formCount(recent.length,window),'metric'));
  }
@@ -81,7 +86,8 @@ function renderSummary(){
 const matchOrder={col:0,dir:-1};
 function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');const searchTerm=norm($('search').value),kind=$('kind').value,res=$('result').value;
  const displayed=mergeProfileMatches?mergeProfileMatches(matches,recentFixtures,id,$('year').value):matches;
- const pending=displayed.filter(m=>m[11]?.pendingElo).length;
+ const pending=displayed.filter(m=>m[11]?.pendingElo).length,liveCount=displayed.filter(m=>m[11]?.liveElo).length;
+ if(liveCount&&!pending){text('freshness',t('Latest results included with live, provisional Elo: ','Güncel sonuçlar canlı (geçici) Elo ile eklendi: ')+liveCount+t('. Weekly archive through ','. Haftalık arşiv: ')+asOf+'.');}else
  text('freshness',pending?t('Latest results included: ','Güncel sonuç eklendi: ')+pending+t('. Elo, form and chart remain calculated through ','. Elo, form ve grafik hesaplaması şu tarihe kadar: ')+asOf+'.':t('Archive calculated through ','Arşiv hesaplama tarihi: ')+asOf+'.');
  if(feedState?.error||feedState?.stale)$('freshness').textContent+=' '+t('Automatic feed delayed; saved and verified results remain visible.','Otomatik akış gecikiyor; kayıtlı ve doğrulanmış sonuçlar gösteriliyor.');
  const list=displayed.filter(m=>(!searchTerm||norm(m[1]+' '+m[2]+' '+competitionName(m[2])).includes(searchTerm))&&(!kind||(kind==='cross'?m[9]:m[3]===kind))&&(res===''||outcome(m)===Number(res))).slice().reverse();
@@ -94,7 +100,7 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
  $('more').hidden=limit>=list.length;
 }
 function renderGraph(){
- const el=$('plot'),cutoff=Math.floor((Date.parse(asOf)-epoch)/weekMs);
+ const el=$('plot'),cutoff=Math.max(Math.floor((Date.parse(asOf)-epoch)/weekMs),points.at(-1)?.[0]||0);
  const bounds=historyWindow([points],cutoff,range),{start,end}=bounds||{start:cutoff,end:cutoff};
  const series=weeklySeries(historyData,start,end,true);graphInfo=null;$('tip').hidden=true;
  text('periodText',bounds?weekDate(start)+' — '+weekDate(end):'—');text('elo',points.length?(points.at(-1)[1]/10).toFixed(1)+' Elo':'—');
@@ -153,6 +159,8 @@ async function refreshTeamFeed(){
   const response=await fetch('/api/fixtures/team/'+mode+'/'+id);
   if(!response.ok)throw Error('Feed unavailable');
   feedState=await response.json();recentFixtures=feedState.fixtures||recentFixtures;
-  if(matches)renderMatches();
+  const live=feedState.live;
+  if(live&&!liveAppended&&historyData?.length){const w=Math.floor((Date.parse(live.through)-epoch)/weekMs);if(w>historyData.at(-1)[0]){historyData.push([w,Math.round(live.elo*10)]);liveAppended=true;liveWeek=w;}}
+  if(matches){if(live&&latestYear()){points=historyData.filter(([w])=>w<=Math.floor((Date.parse(asOf)-epoch)/weekMs)||latestYear());renderGraph();renderSummary();}renderMatches();}
  }catch{feedState={error:'unavailable'};if(matches)renderMatches()}
 }

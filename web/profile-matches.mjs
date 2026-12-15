@@ -6,7 +6,8 @@ export function fixtureRow(f,teamId){
  const goals=f.status==='AET'?f.score?.extratime||f.goals:f.goals;
  if(!Number.isInteger(goals?.home)||!Number.isInteger(goals?.away))return null;
  const opponent=home?f.away:f.home;
- return [f.date.slice(0,10),opponent.name,f.competitionKey||f.league.name,home?'H':'A',home?goals.home:goals.away,home?goals.away:goals.home,null,null,null,0,opponent.archiveId||null,{fixtureId:f.id,source:f.source,sourceLabel:f.sourceLabel||'API-Football',pendingElo:true,status:f.status}];
+ const delta=typeof f.eloDelta==='number'?f.eloDelta:null;
+ return [f.date.slice(0,10),opponent.name,f.competitionKey||f.league.name,home?'H':'A',home?goals.home:goals.away,home?goals.away:goals.home,delta,null,null,0,opponent.archiveId||null,{fixtureId:f.id,source:f.source,sourceLabel:f.sourceLabel||'API-Football',pendingElo:delta==null,liveElo:delta!=null,eloAfter:f.eloAfter??null,status:f.status}];
 }
 export function mergeProfileMatches(archive,fixtures,teamId,year){
  const rows=new Map(archive.map(m=>[key(m),m]));
