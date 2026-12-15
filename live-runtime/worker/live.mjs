@@ -146,6 +146,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  }catch(error){
   const code=KNOWN.includes(error.message)?error.message:error.name==='TimeoutError'?'provider_timeout':'provider_unavailable';
   result.error=code;state.warnings=[{date:job.date||null,job:job.type,code}];
+  const denied=code==='provider_plan_restricted'||code==='provider_rate_limited';
   state.lastProviderError={at:now,job:job.type,date:job.date||null,code,detail:error.detail||null,path:error.path||null};
   if(code==='provider_quota_exhausted'){state.dailyLimitDay=day;state.error=code;}
   else if(job.reason==='gap'&&(code==='provider_plan_restricted'||code==='provider_rate_limited')){
@@ -153,9 +154,11 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    const tries=(state.gapTries?.[job.date]||0)+1;state.gapTries={...state.gapTries,[job.date]:tries};
    if(tries>=4)state.gapDone={...state.gapDone,[job.date]:'denied'};else state.gapRetry={...state.gapRetry,[job.date]:now+6*HOUR};
   }
-  else if(code==='provider_plan_restricted'&&job.reason==='history')state.backfill={...state.backfill,blocked:{date:job.date,code,at:now}};
-  else if(code==='provider_plan_restricted'&&job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+DAY};
-  else if(code==='provider_plan_restricted'&&job.type==='coach')state.coachBlockedUntil=now+7*DAY;
+  // On this plan an out-of-window request is answered with either a plan or a per-minute error:
+  // both mean "not on this plan" for history, future and coach jobs, so they back off instead of retrying every wake.
+  else if(denied&&job.reason==='history')state.backfill={...state.backfill,blocked:{date:job.date,code,at:now}};
+  else if(denied&&job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+DAY};
+  else if(denied&&job.type==='coach')state.coachBlockedUntil=now+7*DAY;
   else if(job.type==='live'||job.date===day)state.error=code;
  }
  if(!result.error&&(job.type==='live'||job.date===day))state.error=null;
