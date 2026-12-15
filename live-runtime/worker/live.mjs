@@ -20,16 +20,18 @@ export function compact(m){return {id:m.fixture.id,date:m.fixture.date,status:m.
 const kept=m=>relevant(m)||predictable(m);
 export function providerError(response,data){
  const errors=JSON.stringify(data?.errors||{}).toLowerCase();
- if(response.status===429||/rate.?limit|quota|request limit|requests limit/.test(errors))return 'provider_quota_exhausted';
- if(response.status===401||response.status===403||/token|api.key|authentication/.test(errors))return 'provider_auth_failed';
- if(/subscription|plan|access|season/.test(errors))return 'provider_plan_restricted';
+ // Order matters: a plan/date restriction must never be read as a spent daily quota.
+ if(response.status===401||response.status===403||/token|api.?key|authentication/.test(errors))return 'provider_auth_failed';
+ if(/subscription|plan|access|season|this date|try from/.test(errors))return 'provider_plan_restricted';
+ if(/per minute|ratelimit|rate.?limit|too many requests/.test(errors)||response.status===429)return 'provider_rate_limited';
+ if(/"requests"|for the day|daily|request limit|requests limit|quota/.test(errors))return 'provider_quota_exhausted';
  return 'provider_unavailable';
 }
-const KNOWN=['provider_quota_exhausted','provider_auth_failed','provider_plan_restricted','provider_unavailable','lease_lost','database_unavailable'];
+const KNOWN=['provider_quota_exhausted','provider_rate_limited','provider_auth_failed','provider_plan_restricted','provider_unavailable','lease_lost','database_unavailable'];
 async function call(fetcher,env,path){
  const response=await fetcher(API+path,{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});
  const data=await response.json();
- if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response))throw new Error(providerError(response,data));
+ if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response)){const e=new Error(providerError(response,data));e.detail=JSON.stringify(data?.errors||{}).slice(0,300);e.path=path.split('?')[0]+'?'+(path.split('?')[1]||'').replace(/key=[^&]*/,'');throw e;}
  return data.response;
 }
 // Attach frozen pre-kickoff estimates (shared index survives date changes).
@@ -52,7 +54,8 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  if(!b||!env.API_FOOTBALL_KEY)return {error:'feed_not_configured'};
  const old=await read(b,META),state={...(old.data||{})},day=isoDay(now);
  if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(state.error==='provider_quota_exhausted')state.error=null;}
- if(state.quotaDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
+ delete state.quotaDay;
+ if(state.dailyLimitDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
  const today=(await read(b,'football/days/'+day+'.json')).data;
  // Dates the Elo replay needs (after the archive baseline, before yesterday) that were never fetched.
  const gaps=[];for(let t=Date.parse(clubBaseline())+DAY;t<=now-2*DAY&&gaps.length<40;t+=DAY){const d=isoDay(t);if(!state.gapDone?.[d])gaps.push(d);}
@@ -141,7 +144,9 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  }catch(error){
   const code=KNOWN.includes(error.message)?error.message:error.name==='TimeoutError'?'provider_timeout':'provider_unavailable';
   result.error=code;state.warnings=[{date:job.date||null,job:job.type,code}];
-  if(code==='provider_quota_exhausted'){state.quotaDay=day;state.error=code;}
+  state.lastProviderError={at:now,job:job.type,date:job.date||null,code,detail:error.detail||null,path:error.path||null};
+  if(code==='provider_quota_exhausted'){state.dailyLimitDay=day;state.error=code;}
+  else if(code==='provider_plan_restricted'&&job.reason==='gap')state.gapDone={...state.gapDone,[job.date]:'denied'};
   else if(code==='provider_plan_restricted'&&job.reason==='history')state.backfill={...state.backfill,blocked:{date:job.date,code,at:now}};
   else if(code==='provider_plan_restricted'&&job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+DAY};
   else if(code==='provider_plan_restricted'&&job.type==='coach')state.coachBlockedUntil=now+7*DAY;
@@ -157,7 +162,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   try{await updateElo(b,db);state.eloError=null;}catch{state.eloError='elo_update_failed';}
  }
  const after=(await read(b,'football/days/'+day+'.json')).data;
- state.nextAttempt=state.quotaDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[],gaps.filter(d=>!state.gapDone?.[d])).nextAttempt;
+ state.nextAttempt=state.dailyLimitDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[],gaps.filter(d=>!state.gapDone?.[d])).nextAttempt;
  await b.put(META,JSON.stringify(state),{onlyIf:{etagMatches:claim.etag}});
  return {...result,nextAttempt:state.nextAttempt,requests:state.requests,warnings:state.warnings};
 }

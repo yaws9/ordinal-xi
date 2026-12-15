@@ -15,7 +15,7 @@ const t=copy[atlasLocale]||copy.en;
 el('headline').textContent=t[0];el('privacy').textContent=t[1];el('explain').textContent=t[12];el('refresh').textContent=t[13];el('search').placeholder=t[14];el('search').setAttribute('aria-label',t[14]);el('date').setAttribute('aria-label',t[11]+' (UTC)');el('date').title='UTC';el('league').setAttribute('aria-label',t[6]);el('status').setAttribute('aria-label',t[2]);
 el('status').replaceChildren(...['all','live','finished','upcoming'].map((v,i)=>new Option(t[i+2],v)));
 const day=()=>new Date().toISOString().slice(0,10); // Date buckets use UTC; kickoff times use your local timezone.
-const errorLabels={provider_quota_exhausted:'API günlük istek limiti doldu.',provider_auth_failed:'API erişim anahtarı kabul edilmedi.',provider_plan_restricted:'API planı bu veriye erişim vermiyor.',provider_timeout:'Veri sağlayıcısı zamanında yanıt vermedi.',provider_unavailable:'Veri sağlayıcısına erişilemiyor.'};
+const errorLabels={provider_quota_exhausted:'API günlük istek limiti doldu.',provider_rate_limited:'API kısa süreli yoğun; birkaç dakika içinde yeniden denenecek.',provider_auth_failed:'API erişim anahtarı kabul edilmedi.',provider_plan_restricted:'API planı bu veriye erişim vermiyor.',provider_timeout:'Veri sağlayıcısı zamanında yanıt vermedi.',provider_unavailable:'Veri sağlayıcısına erişilemiyor.'};
 el('date').value=day();el('date').max=new Date(Date.now()+7*86400000).toISOString().slice(0,10);
 let matches=[],lastData=null,inflight=false;
 const live=new Set(['1H','HT','2H','ET','BT','P','LIVE']),finished=new Set(['FT','AET','PEN']),priority=[2,3,848,39,140,135,78,61,203,13];
