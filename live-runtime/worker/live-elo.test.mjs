@@ -13,3 +13,9 @@ test('provider spellings that were silently skipped now reach the archive club',
  const r=replay([g(1,203,'Çorum FK','Amed'),g(2,135,'Udinese','Frosinone'),g(3,39,'Hull City','Tottenham'),g(4,140,'Espanyol','Celta Vigo'),g(5,78,'1. FC Köln','Borussia Mönchengladbach'),g(6,61,'Lyon','Marseille')],clubs,'clubs');
  assert.equal(r.skipped.length,0);
 });
+
+test('recovered results appear on the team pages', async()=>{
+ const {selectTeamFixtures}=await import('./team-feed.mjs');const {MANUAL_RESULTS}=await import('./manual-results.mjs');
+ const fb=selectTeamFixtures(MANUAL_RESULTS,'clubs','cdec96e18b6e5aa9');
+ assert.ok(fb.some(f=>f.date.startsWith('2026-12-13')&&f.away.name==='Trabzonspor'));
+});

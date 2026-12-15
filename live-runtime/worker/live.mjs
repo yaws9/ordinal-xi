@@ -1,6 +1,6 @@
 import {relevant,CLUB_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
-import {updateElo,clubBaseline} from './live-elo.mjs';
+import {updateElo,clubBaseline,ELO_INPUTS} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
 import {plan,used,inPlay,LIMIT,DAY,MIN} from './planner.mjs';
 import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
@@ -74,6 +74,12 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    job=team?{type:'coach',team}:history;
    if(job)state.spareTurn=job.type;
   }
+ }
+ if(!job&&state.eloInputs!==ELO_INPUTS){
+  // Elo inputs changed in code (recovered results, name rules): recompute once, no provider call.
+  try{await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
+  await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
+  return {cached:true,elo:'recomputed',nextAttempt:p.nextAttempt};
  }
  if(!job){
   // Free work while idle: copy already-saved R2 days into the database once.
@@ -168,7 +174,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  }
  if(touchedWindow){
   try{await rebuildWeek(b,now);}catch{state.warnings.push({code:'week_build_failed'});}
-  try{await updateElo(b,db);state.eloError=null;}catch{state.eloError='elo_update_failed';}
+  try{await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
  }
  const after=(await read(b,'football/days/'+day+'.json')).data;
  state.nextAttempt=state.dailyLimitDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[],gaps.filter(d=>!state.gapDone?.[d])).nextAttempt;

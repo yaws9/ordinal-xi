@@ -4,10 +4,19 @@ import {reconcile} from './reconcile.mjs';
 import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
 import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
-const aliases={'Lyon':'Olympique Lyon','Marseille':'Olympique Marseille','Stade Brestois 29':'Brest','SC Freiburg':'Freiburg','VfB Stuttgart':'Stuttgart','1899 Hoffenheim':'Hoffenheim','FSV Mainz 05':'Mainz 05','Borussia Mönchengladbach':"Borussia M'gladbach",'1. FC Köln':'1 FC Koeln','AS Roma':'Roma','Alaves':'Deportivo Alavés','Erzurumspor FK':'BB Erzurumspor','Celta Vigo':'Celta de Vigo','AC Milan':'Milan','Inter Milan':'Inter','Rizespor':'Rizespor','Çaykur Rizespor':'Rizespor','Basaksehir':'İstanbul Başakşehir','Istanbul Basaksehir':'İstanbul Başakşehir','Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
+export const aliases={'Lyon':'Olympique Lyon','Marseille':'Olympique Marseille','Stade Brestois 29':'Brest','SC Freiburg':'Freiburg','VfB Stuttgart':'Stuttgart','1899 Hoffenheim':'Hoffenheim','FSV Mainz 05':'Mainz 05','Borussia Mönchengladbach':"Borussia M'gladbach",'1. FC Köln':'1 FC Koeln','AS Roma':'Roma','Alaves':'Deportivo Alavés','Erzurumspor FK':'BB Erzurumspor','Celta Vigo':'Celta de Vigo','AC Milan':'Milan','Inter Milan':'Inter','Rizespor':'Rizespor','Çaykur Rizespor':'Rizespor','Basaksehir':'İstanbul Başakşehir','Istanbul Basaksehir':'İstanbul Başakşehir','Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
 const DOMESTIC={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'},UEFA_CUPS=new Set([2,3,848]);
 const OUTSIDE_UEFA=new Set(['brazil','argentina','uruguay','ecuador','colombia','chile','peru','paraguay','bolivia','venezuela','mexico','united-states','canada','saudi-arabia','egypt','korea-republic','australia','new-zealand']);
+// Archive rows for a provider team name: exact archive name, then the alias, then (within one
+// country) a unique archive club whose name begins with the provider's short form or vice versa.
+export function resolveRows(rows,index,name,country){
+ let all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];
+ if(!all.length&&country){const k=norm(name);if(k.length>=4){const hits=rows.filter(r=>r[1]===country&&(norm(r[0]).startsWith(k)||k.startsWith(norm(r[0]))&&norm(r[0]).length>=4));if(hits.length===1)all=hits;}}
+ return all;
+}
+// Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
+export const ELO_INPUTS='names-2:manual-'+MANUAL_RESULTS.length;
 export function replay(fixtures,base,mode){
  const rows=structuredClone(base.rows),index=new Map();
  // Normalise each archive name once; identical matching to filtering rows by norm().
@@ -17,10 +26,7 @@ export function replay(fixtures,base,mode){
  const lookup=(name,league)=>{
   // The archive's own name first; the alias only when the provider spells it differently.
   const country=DOMESTIC[league];
-  let all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];
-  // Provider short forms ("Tottenham", "Amed", "Frosinone"): one archive club of the league's
-  // country whose name begins with the provider's, or the other way round. Ambiguity stays skipped.
-  if(!all.length&&country){const k=norm(name);if(k.length>=4){const hits=rows.filter(r=>r[1]===country&&(norm(r[0]).startsWith(k)||k.startsWith(norm(r[0]))&&norm(r[0]).length>=4));if(hits.length===1)all=hits;}}
+  let all=resolveRows(rows,index,name,country);
   if(all.length<2)return all;
   return all.filter(r=>country?r[1]===country:UEFA_CUPS.has(league)?!OUTSIDE_UEFA.has(r[1]):true);
  };
