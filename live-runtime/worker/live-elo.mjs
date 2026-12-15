@@ -1,4 +1,5 @@
 import permanent from './permanent.mjs';
+import {MANUAL_RESULTS} from './manual-results.mjs';
 import {reconcile} from './reconcile.mjs';
 import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
@@ -14,7 +15,8 @@ export function replay(fixtures,base,mode){
  // Same club name in two countries (Liverpool, Nacional, Al Ittihad...): use the
  // league's country, and for UEFA competitions drop non-European candidates.
  const lookup=(name,league)=>{
-  const all=index.get(norm(aliases[name]||name))||[];if(all.length<2)return all;
+  // The archive's own name first; the alias only when the provider spells it differently.
+  const all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];if(all.length<2)return all;
   const country=DOMESTIC[league];
   return all.filter(r=>country?r[1]===country:UEFA_CUPS.has(league)?!OUTSIDE_UEFA.has(r[1]):true);
  };
@@ -66,6 +68,7 @@ export async function updateElo(bucket,db=null){
   const snap=await get('football/days/'+date+'.json');
   for(const m of snap?.fixtures||[])last[m.id]=m;
  }
+ for(const m of MANUAL_RESULTS)last[m.id]=m;
  const floor=baselineDate();for(const [id,m] of Object.entries(last))if(String(m.date).slice(0,10)<=floor)delete last[id];
  await bucket.put('football/elo-ledger.json',JSON.stringify(last));
  const fixtures=Object.values(last);

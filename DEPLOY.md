@@ -87,3 +87,12 @@ Bundan sonra `main` dalına yapılan her push önce test edilir, sonra otomatik 
 - **Geçmiş sınırı:** API planı eski sezonlara izin vermezse tarama o tarihte durur ve `history.blocked` olarak raporlanır; kota boşa harcanmaz.
 - **Canlı Elo sitede:** Worker, arşiv tarihinden (kulüpler: `permanent.clubs.date`) sonraki bütün bitmiş hedef lig maçlarını D1'den alıp Elo'yu yeniden oynatır (`/api/elo/live`). `web/global.js`, en son yılın `clubs-YYYY.json` / `nations-YYYY.json` dosyasını yüklenirken bu geçici puanlarla günceller ve yeniden sıralar; sıralama, lig, kupa ve takım sayfaları bunu otomatik kullanır. Eski yıllar ve haftalık grafikler arşivden gelir. Arşiv tarihi ile dün arasındaki eksik günler kotada öncelikli çekilir. Aynı isimli kulüpler (Liverpool, Nacional, Al Ittihad) lig ülkesine göre eşleştirilir. Millî maçlar tarafsız saha bilgisi olmadığı için hâlâ atlanır.
 
+
+## Feed outage 7–13 Dec 2026 (fixed)
+
+The free API-Football plan only serves yesterday, today and tomorrow, and answers anything
+else with a "plan" or "requests per minute" error. The worker misread those as a spent daily
+quota and stopped for the day, every day. Fixed in `live.mjs` (error classes, back-off for
+out-of-window jobs, provider error text in `/api/db/status`). The missed weekend of
+12–13 Dec (47 target-league finals) was recovered from published results, each checked
+against two sources, in `live-runtime/worker/manual-results.mjs`.

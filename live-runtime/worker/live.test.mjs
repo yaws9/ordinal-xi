@@ -125,7 +125,8 @@ test('Elo replays every finished match since the archive baseline, including fil
  const start=T(d(6)+'T00:00:00Z');await runDay(env,api,start,start+DAY);
  assert.ok([d(2),d(3)].every(x=>api.calls.some(u=>u.endsWith('date='+x))),'gap days fetched');
  const elo=env.BUCKET.read('football/live-elo.json').clubs;
- assert.deepEqual(elo.applied.map(a=>a.id).sort(),[501,502,503]);assert.equal(elo.through,d(6));
+ const {MANUAL_RESULTS}=await import('./manual-results.mjs'),manual=new Set(MANUAL_RESULTS.map(m=>m.id));
+ assert.deepEqual(elo.applied.map(a=>a.id).filter(id=>!manual.has(id)).sort(),[501,502,503]);assert.ok(elo.through>=d(6));
  const before=eng[0][2],after=elo.rows.find(r=>r[6]===eng[0][6])[2];assert.notEqual(after,before);
 });
 
