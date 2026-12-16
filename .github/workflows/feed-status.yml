@@ -1,8 +1,11 @@
 name: feed-status
 # Prints the live feed's provider status (plan, budget, history backfill, errors). Manual.
-on: workflow_dispatch
+on:
+  workflow_dispatch:
 jobs:
   status:
     runs-on: ubuntu-latest
     steps:
-      - run: curl -fsS -H 'cache-control: no-cache' https://ordinal-xi.yaws99.workers.dev/api/db/status | python3 -m json.tool
+      - name: Feed status
+        run: |
+          curl -fsS -H "cache-control: no-cache" https://ordinal-xi.yaws99.workers.dev/api/db/status | python3 -m json.tool
