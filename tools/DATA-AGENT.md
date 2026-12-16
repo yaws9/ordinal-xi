@@ -22,6 +22,19 @@ https://raw.githubusercontent.com/martj42/international_results/master/results.c
 is no tool yet to append national results: if finals are missing, say so in the report with the
 count and date range instead of editing files by hand.
 
+## Coach identity and spells
+The audit check "One head coach at a time" lists teams where two coach keys alternate. Each run,
+resolve up to 5 of them, largest first:
+- Same person under two spellings (transliteration: Oleksiy/Aleksei, Kostyuk/Kostiuk): add
+  `"<wrong-key>": "<right-key>"` to `full` in coach-merges.json, or a `team` entry
+  `[key, "<team name>", other-key]` when the key is a short name shared by several people (Míchel).
+  Keep the more complete spelling; set the display name in `names` if needed.
+- Different people: find the real head-coach dates in two sources (club site, UEFA, league,
+  Wikipedia season page + a news report) and add `[teamId, "YYYY-MM-DD", "YYYY-MM-DD", key,
+  "<sources>"]` to `spans`. Caretakers and touchline bans are real: one or two matches are fine.
+Then `python3 tools/merge_coaches.py` (idempotent, rebuilds rankings) and verify the team's
+coach list reads like the club's history.
+
 ## Order
 Today backwards; strongest league first: the 9 core competitions, then England 2–4, Portugal,
 Netherlands, Belgium, Scotland, Brazil, Argentina, Saudi Arabia, Mexico, Egypt, USA, the rest of

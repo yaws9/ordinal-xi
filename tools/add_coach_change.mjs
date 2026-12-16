@@ -19,7 +19,7 @@ const indexPath = new URL('../web/coach-data/index.json', import.meta.url);
 const changesPath = new URL('../web/coach-data/changes.json', import.meta.url);
 const registry = JSON.parse(fs.readFileSync(indexPath));
 const changes = JSON.parse(fs.readFileSync(changesPath));
-const slugify = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slugify = s => s.replace(/[Đđ]/g, 'dj').replace(/[Ðð]/g, 'd').replace(/[Þþ]/g, 'th').replace(/[Øø]/g, 'o').replace(/[Łł]/g, 'l').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const wanted = nn(coach);
 let key = Object.entries(registry.names).find(([, n]) => nn(n) === wanted)?.[0]
   || Object.entries(changes.names || {}).find(([, n]) => nn(n) === wanted)?.[0];

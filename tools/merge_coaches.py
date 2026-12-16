@@ -67,6 +67,35 @@ for src, team_name, dst in cfg['team']:
     cup_renames.append((src, dst, team_name))
     if not person(src)['teams']:
         (pdir / f'{src}.json').unlink(missing_ok=True); names.pop(src, None); aliases[src] = dst
+# spans: [team_id, from, to, coach, source] - a dated head-coach spell from sources wins over
+# whatever the archive assigned at that team in that window (wrong year-only career fills).
+for team_id, start, end, dst, _src in cfg.get('spans', []):
+    t = D / 'teams' / f'{team_id}.json'
+    mp = root / 'web' / 'matches' / 'clubs' / f'{team_id}.json'
+    if not t.exists() or not mp.exists():
+        continue
+    tab, games = rd(t), rd(mp)
+    changed = {}
+    for i, m in enumerate(games):
+        if start <= m[0][:10] <= end and tab.get(str(i)) != dst:
+            changed[str(i)] = tab.get(str(i)); tab[str(i)] = dst; moved += 1
+    if not changed:
+        continue
+    wr(t, tab)
+    for i, src in changed.items():
+        if src:
+            a = person(src)
+            if team_id in a['teams']:
+                a['teams'][team_id][2] = [x for x in a['teams'][team_id][2] if x != int(i)]
+                if not a['teams'][team_id][2]: a['teams'].pop(team_id)
+                wr(pdir / f'{src}.json', a)
+    b = person(dst)
+    cur = b['teams'].setdefault(team_id, ['clubs', next((x[1] for x in rd(root / 'web' / 'history' / 'clubs' / 'teams.json') if x[0] == team_id), team_id), []])
+    cur[2] = sorted(set(cur[2]) | {int(i) for i in changed})
+    wr(pdir / f'{dst}.json', b)
+    if dst not in names: names[dst] = dst
+for key, name in cfg.get('names', {}).items():
+    if key in names: names[key] = name
 for cup in glob.glob(str(D / 'cups' / '*.json')):
     data, changed = rd(cup), False
     for key, coach in data.items():

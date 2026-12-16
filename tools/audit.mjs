@@ -114,6 +114,18 @@ for (const [team, list] of Object.entries(changes.teams || {})) for (const [from
 }
 check('One key per coach', coach);
 
+// 6b. One head coach at a time: two keys alternating at one team (A, B, A, B…) is either one person
+// under two spellings or a wrong fill. Fix with coach-merges.json (full/team, or a sourced span).
+const flipsAt = [];
+for (const team of index.teams) {
+  let all; try { all = read(`web/matches/clubs/${team}.json`); } catch { continue; }
+  const seq = Object.entries(read(`web/coach-data/teams/${team}.json`)).filter(([i]) => all[+i]).map(([i, s]) => [all[+i][0], s]).sort((x, y) => x[0].localeCompare(y[0]));
+  const flips = {};
+  for (let i = 1; i < seq.length - 1; i++) if (seq[i - 1][1] === seq[i + 1][1] && seq[i][1] !== seq[i - 1][1]) { const k = [seq[i][1], seq[i - 1][1]].sort().join(' | '); flips[k] = (flips[k] || 0) + 1; }
+  for (const [k, n] of Object.entries(flips)) if (n >= 5) flipsAt.push(`${names[team] || team}: ${k.split(' | ').map(x => index.names[x] || x).join(' / ')} alternate ${n}×`);
+}
+check('One head coach at a time', flipsAt.sort((x, y) => +y.match(/(\d+)×/)[1] - +x.match(/(\d+)×/)[1]), 'Same person under two spellings → coach-merges.json full/team; different people → a sourced span in coach-merges.json spans; then python3 tools/merge_coaches.py.');
+
 // 7. Current coach known: each target-league club's latest result has a coach (archive, a recorded change, or carried forward ≤ 60 days).
 const nocoach = [];
 for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c) && ids.has(id)) {

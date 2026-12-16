@@ -1,29 +1,193 @@
 {
  "_doc": "Reviewed coach duplicates (tools/coach_duplicates.py). full: one person under two spellings, every match moves. team: a short name shared by several people; only the matches at that team move. Not merged after review: Dušan Uhrin / Dušan Uhrin Jr. (father and son), Paulo Bento / Paulo Sérgio (two coaches), Diego Flores / Rodolfo Diego Flores (unconfirmed).",
  "full": {
-  "adolfo-baines": "adolfo-baines-pilart", "adrie-koster-a-i": "adrie-koster", "agust-thor-gylfason": "agust-gylfason",
-  "aleksandr-moskalenko": "alexandr-moskalenko", "alexey-petrushin": "aleksey-petrushin", "andrey-karpovich": "andrei-karpovich",
-  "andrey-talalaev": "andrei-talalaev", "guillermo-hoyos": "angel-guillermo-hoyos", "guillermo-hoyos-angel": "angel-guillermo-hoyos",
-  "barak-itzhaki": "barak-yitzhaki", "bartozs-grzelak": "bartosz-grzelak", "bjarte-aarsheim": "bjarte-lunde-aarsheim",
-  "carlos-alos": "carlos-alos-ferrer", "david-campana": "david-campana-piquer", "dirk-kuijt": "dirk-kuyt",
-  "dmitriy-alenichev": "dmitri-alenichev", "dmitriy-cheryshev": "dmitri-cheryshev", "dmitriy-gunko": "dmitri-gunko",
-  "dmitry-gunko": "dmitri-gunko", "dmitriy-khokhlov": "dmitri-khokhlov", "dmitriy-kirichenko": "dmitri-kirichenko",
-  "dmitriy-molosh": "dmitry-molosh", "felipe-loureiro": "felipe-jorge-loureiro", "frederic-vanderbiest": "frederik-vanderbiest",
-  "grigoriy-babayan": "grigori-babayan", "hans-odegaard": "hans-erik-odegaard", "hernan-gomez": "hernan-dario-gomez",
-  "kwesi-appiah": "james-kwesi-appiah", "javier-munoz": "javier-munoz-arevalo", "jesus-casas": "jesus-casas-garcia",
-  "jose-bordalas-jimenez": "jose-bordalas", "juan-bezares": "juan-jose-bezares", "kirill-alshevskiy": "kirill-alshevsky",
-  "luis-aragones-suarez": "luis-aragones", "luis-de-oliveira-goncalves": "luis-oliveira-goncalves", "makram-dabboub": "makram-daboub",
-  "miguel-angel-gamondi": "miguel-gamondi", "olafur-helgi-kristjansson": "olafur-kristjansson", "raul-obiols-rodriguez": "raul-obiols",
-  "raul-procopio": "raul-procopio-baizan", "roni-levy": "ronny-levy", "sergei-borovski": "sergei-borovsky",
-  "sergey-borovskiy": "sergei-borovsky", "sergey-tomarov": "sergei-tomarov", "valery-gazzaev": "valeri-gazzaev",
-  "vesa-pekka-vasara": "vesa-vasara", "vitaliy-zhukovskiy": "vitaly-zhukovsky", "vladimir-vasiljev": "vladimir-vassiljev",
-  "yuriy-puntus": "yuri-puntus"
+  "adolfo-baines": "adolfo-baines-pilart",
+  "adrie-koster-a-i": "adrie-koster",
+  "agust-thor-gylfason": "agust-gylfason",
+  "aleksandr-moskalenko": "alexandr-moskalenko",
+  "alexey-petrushin": "aleksey-petrushin",
+  "andrey-karpovich": "andrei-karpovich",
+  "andrey-talalaev": "andrei-talalaev",
+  "guillermo-hoyos": "angel-guillermo-hoyos",
+  "guillermo-hoyos-angel": "angel-guillermo-hoyos",
+  "barak-itzhaki": "barak-yitzhaki",
+  "bartozs-grzelak": "bartosz-grzelak",
+  "bjarte-aarsheim": "bjarte-lunde-aarsheim",
+  "carlos-alos": "carlos-alos-ferrer",
+  "david-campana": "david-campana-piquer",
+  "dirk-kuijt": "dirk-kuyt",
+  "dmitriy-alenichev": "dmitri-alenichev",
+  "dmitriy-cheryshev": "dmitri-cheryshev",
+  "dmitriy-gunko": "dmitri-gunko",
+  "dmitry-gunko": "dmitri-gunko",
+  "dmitriy-khokhlov": "dmitri-khokhlov",
+  "dmitriy-kirichenko": "dmitri-kirichenko",
+  "dmitriy-molosh": "dmitry-molosh",
+  "felipe-loureiro": "felipe-jorge-loureiro",
+  "frederic-vanderbiest": "frederik-vanderbiest",
+  "grigoriy-babayan": "grigori-babayan",
+  "hans-odegaard": "hans-erik-odegaard",
+  "hernan-gomez": "hernan-dario-gomez",
+  "kwesi-appiah": "james-kwesi-appiah",
+  "javier-munoz": "javier-munoz-arevalo",
+  "jesus-casas": "jesus-casas-garcia",
+  "jose-bordalas-jimenez": "jose-bordalas",
+  "juan-bezares": "juan-jose-bezares",
+  "kirill-alshevskiy": "kirill-alshevsky",
+  "luis-aragones-suarez": "luis-aragones",
+  "luis-de-oliveira-goncalves": "luis-oliveira-goncalves",
+  "makram-dabboub": "makram-daboub",
+  "miguel-angel-gamondi": "miguel-gamondi",
+  "olafur-helgi-kristjansson": "olafur-kristjansson",
+  "raul-obiols-rodriguez": "raul-obiols",
+  "raul-procopio": "raul-procopio-baizan",
+  "roni-levy": "ronny-levy",
+  "sergei-borovski": "sergei-borovsky",
+  "sergey-borovskiy": "sergei-borovsky",
+  "sergey-tomarov": "sergei-tomarov",
+  "valery-gazzaev": "valeri-gazzaev",
+  "vesa-pekka-vasara": "vesa-vasara",
+  "vitaliy-zhukovskiy": "vitaly-zhukovsky",
+  "vladimir-vasiljev": "vladimir-vassiljev",
+  "yuriy-puntus": "yuri-puntus",
+  "oskar-hrafn-thorvaldsson": "oskar-hrafn-orvaldsson",
+  "aleksandr-ermakovich": "alyaksandr-yermakovich",
+  "aleksandr-khatskevich": "alyaksandr-khatskevich",
+  "sergiy-rebrov": "serhii-rebrov",
+  "aleksey-baga": "alyaksey-baha",
+  "alex-frei": "alexander-frei",
+  "toni-conceicao": "antonio-conceicao-da-silva-oliveira",
+  "nico-estevez": "nicolas-estevez-martinez",
+  "mike-mcelwee": "mick-mcelwee",
+  "paco-johansen": "pal-arne-johansen",
+  "radomir-alovic": "radomir-djalovic",
+  "roman-pilipchuk": "roman-pylypchuk",
+  "jeton-bekjiri": "jeton-beqiri",
+  "sergey-tashuev": "sergei-tashuyev",
+  "leontin-grozavu": "leo-grozavu",
+  "slavoljub-orevic": "slavoljub-djordjevic",
+  "fuzuli-mammadov": "fizuli-mammedov",
+  "jochef-sabo": "jozsef-szabo",
+  "aleksei-mikhailichenko": "oleksiy-mykhaylychenko",
+  "igor-kostiuk": "igor-kostyuk"
  },
  "team": [
-  ["carles-martinez", "Toulouse", "carles-martinez-novell"], ["carles-martinez", "Bayer Leverkusen", "carles-martinez-novell"],
-  ["diego-martinez", "Olympiakos Piraeus", "diego-martinez-penas"], ["enrique-martin", "Osasuna", "enrique-martin-monreal"],
-  ["jose-lopez", "Racing Santander", "jose-alberto-lopez"], ["luis-garcia", "Getafe", "luis-garcia-plaza"],
-  ["oscar-garcia", "OH Leuven", "oscar-garcia-junyent"], ["oscar-garcia", "Pogoń Szczecin", "oscar-garcia-junyent"], ["oscar-garcia", "Salzburg", "oscar-garcia-junyent"],
-  ["oscar-sanchez", "Valencia", "oscar-sanchez-fuentes"], ["pablo-garcia", "PAOK", "pablo-gabriel-garcia"]
- ]
+  [
+   "carles-martinez",
+   "Toulouse",
+   "carles-martinez-novell"
+  ],
+  [
+   "carles-martinez",
+   "Bayer Leverkusen",
+   "carles-martinez-novell"
+  ],
+  [
+   "diego-martinez",
+   "Olympiakos Piraeus",
+   "diego-martinez-penas"
+  ],
+  [
+   "enrique-martin",
+   "Osasuna",
+   "enrique-martin-monreal"
+  ],
+  [
+   "jose-lopez",
+   "Racing Santander",
+   "jose-alberto-lopez"
+  ],
+  [
+   "luis-garcia",
+   "Getafe",
+   "luis-garcia-plaza"
+  ],
+  [
+   "oscar-garcia",
+   "OH Leuven",
+   "oscar-garcia-junyent"
+  ],
+  [
+   "oscar-garcia",
+   "Pogoń Szczecin",
+   "oscar-garcia-junyent"
+  ],
+  [
+   "oscar-garcia",
+   "Salzburg",
+   "oscar-garcia-junyent"
+  ],
+  [
+   "oscar-sanchez",
+   "Valencia",
+   "oscar-sanchez-fuentes"
+  ],
+  [
+   "pablo-garcia",
+   "PAOK",
+   "pablo-gabriel-garcia"
+  ],
+  [
+   "michel",
+   "Rayo Vallecano",
+   "michel-sanchez"
+  ],
+  [
+   "michel",
+   "SD Huesca",
+   "michel-sanchez"
+  ],
+  [
+   "michel",
+   "Girona",
+   "michel-sanchez"
+  ],
+  [
+   "michel",
+   "Ajax",
+   "michel-sanchez"
+  ],
+  [
+   "michel",
+   "Al-Qadsiah",
+   "michel-sanchez"
+  ],
+  [
+   "gia-geguchadze",
+   "Dinamo Batumi",
+   "giorgi-geguchadze"
+  ]
+ ],
+ "spans": [
+  [
+   "6998da47fb409b76",
+   "2012-01-01",
+   "2012-09-24",
+   "yuri-semin",
+   "Dynamo Kyiv head coaches: Semin sacked 24 Sep 2012, Blokhin appointed 25 Sep 2012 (UEFA, Kyiv Post); Blokhin out 17 Apr 2014, Rebrov caretaker then permanent (Sky Sports, AP); Rebrov left 31 May 2017, Khatskevich from 2 Jun 2017 (espreso.tv, Kyiv Post)"
+  ],
+  [
+   "6998da47fb409b76",
+   "2012-09-25",
+   "2014-04-16",
+   "oleg-blokhin",
+   "Dynamo Kyiv head coaches: Semin sacked 24 Sep 2012, Blokhin appointed 25 Sep 2012 (UEFA, Kyiv Post); Blokhin out 17 Apr 2014, Rebrov caretaker then permanent (Sky Sports, AP); Rebrov left 31 May 2017, Khatskevich from 2 Jun 2017 (espreso.tv, Kyiv Post)"
+  ],
+  [
+   "6998da47fb409b76",
+   "2014-04-17",
+   "2017-05-31",
+   "serhii-rebrov",
+   "Dynamo Kyiv head coaches: Semin sacked 24 Sep 2012, Blokhin appointed 25 Sep 2012 (UEFA, Kyiv Post); Blokhin out 17 Apr 2014, Rebrov caretaker then permanent (Sky Sports, AP); Rebrov left 31 May 2017, Khatskevich from 2 Jun 2017 (espreso.tv, Kyiv Post)"
+  ]
+ ],
+ "names": {
+  "antonio-conceicao-da-silva-oliveira": "Toni Conceição",
+  "nicolas-estevez-martinez": "Nico Estévez",
+  "radomir-djalovic": "Radomir Đalović",
+  "slavoljub-djordjevic": "Slavoljub Đorđević",
+  "michel": "Míchel González",
+  "michel-sanchez": "Míchel Sánchez",
+  "serhii-rebrov": "Serhiy Rebrov"
+ }
 }
