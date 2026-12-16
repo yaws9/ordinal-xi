@@ -52,11 +52,14 @@ Leagues where the archive rates only 4 clubs: only matches between two rated clu
    `node --input-type=module -e "import {replay} from './live-runtime/worker/live-elo.mjs';import c from './live-runtime/worker/ratings.mjs';import {MANUAL_RESULTS as M} from './live-runtime/worker/manual-results.mjs';const r=replay(M,c,'clubs');console.log(M.length,r.applied.length,r.skipped.length)"`
    (the first two numbers equal, skipped 0).
 4. Commit one commit per run: `Auto-fill: <leagues> <date range> (+N results, +K coaches)`.
-   git leaves lock files in this sandbox: after committing, `rm -f .git/*.lock .git/refs/heads/*.lock`.
-   Never push, never force, never rewrite history. If a check fails, do not commit: revert only the files
-   you changed in this run (`git checkout -- <those files>`) and report.
+   In the cloud run (a fresh clone, nothing else edits it) push it to main:
+   `git fetch --depth=50 origin main && git rebase origin/main`, run the tests again, then
+   `git -c push.negotiate=true push origin HEAD:main`. GitHub Actions deploys and the audit
+   workflow checks the live site. On a run on the user's Mac (`~/mnt/...` paths) do not push:
+   commit, then `rm -f .git/*.lock .git/refs/heads/*.lock`. Never force, never rewrite pushed
+   history. If a check fails, do not commit: revert only the files you changed and report.
 
 ## Report (Turkish, short)
 What was added (league, dates, count), the proof for each source, what is still missing and why
 (no source, sources disagree, unrated clubs). Write the same summary to `auto-fill-log.md`
-(newest run on top, keep the last 30 runs).
+(newest run on top, keep the last 30 runs) and include it in the commit.
