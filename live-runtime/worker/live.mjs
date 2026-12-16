@@ -63,6 +63,10 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   state.planAt=now;
   try{const r=await fetcher(API+'status',{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});const s=(await r.json())?.response;
    const name=s?.subscription?.plan,limit=Number(s?.requests?.limit_day);
+   if(s?.requests)state.accountRequests={current:Number(s.requests.current)||0,at:now,ours:used(state,now)};
+   if(name&&!/free/i.test(name)){ // paid: long free-plan back-offs no longer apply
+    for(const k of ['gapRetry','futureDenied'])if(state[k])for(const [d,t] of Object.entries(state[k]))if(t>now+30*MIN)delete state[k][d];
+    delete state.gapTries;}
    if(name){const upgraded=!/free/i.test(name)&&(!state.plan||/free/i.test(state.plan));state.plan=name;state.dailyLimit=limit||null;
     if(upgraded){delete state.coachBlockedUntil;delete state.futureDenied;delete state.gapRetry;delete state.gapTries;if(state.backfill)delete state.backfill.blocked;
      if(state.gapDone)for(const d of Object.keys(state.gapDone))if(state.gapDone[d]==='denied')delete state.gapDone[d];}}
@@ -163,9 +167,17 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  }catch(error){
   const code=KNOWN.includes(error.message)?error.message:error.name==='TimeoutError'?'provider_timeout':'provider_unavailable';
   result.error=code;state.warnings=[{date:job.date||null,job:job.type,code}];
-  const denied=code==='provider_plan_restricted'||code==='provider_rate_limited';
+  // On a paid plan the per-minute message is a real, short-lived rate limit (shared key): retry in
+  // 10 minutes and read the account's usage. On the free plan it also answers out-of-window dates.
+  const paid=!!state.plan&&!/free/i.test(state.plan);
+  const denied=code==='provider_plan_restricted'||(!paid&&code==='provider_rate_limited');
+  if(paid&&code==='provider_rate_limited'){state.rateLimitedAt=[...(state.rateLimitedAt||[]).slice(-19),now];state.planAt=0;}
   state.lastProviderError={at:now,job:job.type,date:job.date||null,code,detail:error.detail||null,path:error.path||null};
   if(code==='provider_quota_exhausted'){state.dailyLimitDay=day;state.error=code;}
+  else if(paid&&code==='provider_rate_limited'&&['gap','future','history'].includes(job.reason)){
+   if(job.reason==='gap')state.gapRetry={...state.gapRetry,[job.date]:now+10*MIN};
+   else if(job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+10*MIN};
+  }
   else if(job.reason==='gap'&&(code==='provider_plan_restricted'||code==='provider_rate_limited')){
    // A gap day that fails waits 6 hours, so it never blocks yesterday or live jobs; after 4 tries it is given up.
    const tries=(state.gapTries?.[job.date]||0)+1;state.gapTries={...state.gapTries,[job.date]:tries};
