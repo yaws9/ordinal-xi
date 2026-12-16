@@ -12,7 +12,7 @@ export async function dbRoute(request,env){
  if(kind==='status'){
   const c=(await (await env.BUCKET.get('football/control.json'))?.json())||{};
   return json({counts:c.counts||null,requestsToday:c.requests||0,dbWritesToday:c.dbWrites||0,nextAttempt:c.nextAttempt||null,lastSuccess:c.lastSuccess||null,
-   history:c.backfill||null,coachesChecked:c.coachesChecked||0,error:c.error||null,providerError:c.lastProviderError||null,databaseError:c.dbError||null,plan:c.plan||null,dailyLimit:c.dailyLimit||null,planCheckedAt:c.planAt||null},200,'public, max-age=60');
+   history:c.backfill||null,coachesChecked:c.coachesChecked||0,error:c.error||null,providerError:c.lastProviderError||null,databaseError:c.dbError||null,plan:c.plan||null,gapDone:c.gapDone||null,gapTries:c.gapTries||null,gapRetry:c.gapRetry||null,future:c.future||null,futureDenied:c.futureDenied||null,coachBlockedUntil:c.coachBlockedUntil||null,dailyLimit:c.dailyLimit||null,planCheckedAt:c.planAt||null},200,'public, max-age=60');
  }
  if(kind==='leagues'){
   const o=await env.BUCKET.get('football/db/leagues.json');
