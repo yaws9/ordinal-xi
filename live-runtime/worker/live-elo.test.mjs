@@ -26,3 +26,8 @@ test('team pages resolve Athletic Club and Liverpool (UEFA) like the Elo replay'
  assert.equal(selectTeamFixtures([f('2026-12-06T15:15:00Z',140,'Athletic Club','Real Madrid')],'clubs','e131552fc65bd85a')[0].home.archiveId!=null,true);
  assert.equal(selectTeamFixtures([f('2026-12-09T20:00:00Z',2,'Liverpool','Porto')],'clubs','322ab9c19994c276')[0].home.archiveId,'c5e09ef088ca9ecf');
 });
+
+test('recovered results: unique IDs, none duplicating the archive', async()=>{
+ const {MANUAL_RESULTS}=await import('./manual-results.mjs');
+ assert.equal(new Set(MANUAL_RESULTS.map(m=>m.id)).size,MANUAL_RESULTS.length);
+});

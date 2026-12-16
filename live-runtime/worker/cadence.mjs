@@ -9,8 +9,9 @@ export const ELO_DOMESTIC={39:'england',40:'england',41:'england',42:'england',1
  253:'united-states',188:'australia',210:'croatia',271:'hungary',283:'romania',333:'ukraine',286:'serbia',239:'colombia',242:'ecuador',
  383:'israel',318:'cyprus',172:'bulgaria',332:'slovakia',373:'slovenia',265:'chile',281:'peru',268:'uruguay',250:'paraguay',344:'bolivia',299:'venezuela'};
 export const ELO_CLUB_LEAGUES=new Set([...CLUB_LEAGUES,...Object.keys(ELO_DOMESTIC).map(Number)]);
-// Leagues whose every club is in the archive: an unmatched name there needs an alias.
-export const CORE_ELO_LEAGUES=new Set([39,40,41,42,140,135,78,61,203,2,3,848,94,88,144,179,262,71,128,307,233,345,119,106,207,197,218,103,113,292,253,188]);
+// Leagues whose every current club is rated in the archive snapshot: an unmatched name there is an
+// error. Elsewhere promoted clubs are not rated yet, so their matches are skipped by design.
+export const CORE_ELO_LEAGUES=new Set([39,140,135,78,61,203,2,3,848]);
 // Senior national competitions only; provider IDs, not country-name heuristics.
 export const NATIONAL_LEAGUES=new Set([1,4,5,6,7,9,29,30,31,32,33,34]);
 export const relevant=m=>CLUB_LEAGUES.has(m.league.id)||NATIONAL_LEAGUES.has(m.league.id);
