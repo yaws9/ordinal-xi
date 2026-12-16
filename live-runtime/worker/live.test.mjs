@@ -147,7 +147,13 @@ test('a paid plan, read from the status endpoint, reopens backed-off jobs and ra
  const fetcher=(u,t)=>{if(u.endsWith('/status')){statusCalls++;return Response.json({errors:[],response:{subscription:{plan:'Pro',active:true},requests:{current:3,limit_day:7500}}})}return api.fetcher(u,t)};
  const t=T('2026-12-16T09:00:00Z');await refresh(env,t,u=>fetcher(u,t));await refresh(env,t+5*M,u=>fetcher(u,t+5*M));
  const c=env.BUCKET.read('football/control.json');
- assert.equal(statusCalls,1,'status read once a day');assert.equal(c.plan,'Pro');assert.equal(c.dailyLimit,7500);
+ assert.equal(statusCalls,1,'status read at most every 6 hours');assert.equal(c.plan,'Pro');assert.equal(c.dailyLimit,7500);
  assert.equal(c.coachBlockedUntil,undefined);assert.equal(c.backfill.blocked,undefined);assert.notEqual(c.gapDone['2026-12-07'],'denied');
  const {limitOf}=await import('./planner.mjs');assert.equal(limitOf(c),270);assert.equal(limitOf({}),LIMIT);
+});
+test('a recovered result and the provider fixture for the same match count once',async()=>{
+ const {replay}=await import('./live-elo.mjs');const clubs=(await import('./ratings.mjs')).default;
+ const base={id:-1,date:'2026-12-13T15:00:00Z',status:'FT',league:{id:39,name:''},home:{id:null,name:'Arsenal'},away:{id:null,name:'Chelsea'},goals:{home:2,away:1},score:{extratime:{home:null,away:null}}};
+ const r=replay([base,{...base,id:987654,date:'2026-12-13T16:30:00Z',home:{id:42,name:'Arsenal'},away:{id:49,name:'Chelsea'}}],clubs,'clubs');
+ assert.equal(r.applied.length,1);assert.equal(r.skipped.filter(s=>s.reason==='duplicate').length,1);
 });

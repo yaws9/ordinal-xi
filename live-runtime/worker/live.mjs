@@ -57,10 +57,10 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(['provider_quota_exhausted','provider_rate_limited','provider_plan_restricted'].includes(state.error))state.error=null;}
  delete state.quotaDay;if(state.error==='provider_quota_exhausted'&&state.dailyLimitDay!==day)state.error=null;
  if(state.dailyLimitDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
- // Once a day: read the subscription (the status endpoint is not counted in the daily quota).
+ // Every 6 hours: read the subscription (the status endpoint is not counted in the daily quota).
  // A paid plan lifts the free plan's date window, so every job that backed off is opened again.
- if(env.PLAN_CHECK&&state.planDay!==day){
-  state.planDay=day;
+ if(env.PLAN_CHECK&&!(now-(state.planAt||0)<6*HOUR)){
+  state.planAt=now;
   try{const r=await fetcher(API+'status',{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});const s=(await r.json())?.response;
    const name=s?.subscription?.plan,limit=Number(s?.requests?.limit_day);
    if(name){const upgraded=!/free/i.test(name)&&(!state.plan||/free/i.test(state.plan));state.plan=name;state.dailyLimit=limit||null;

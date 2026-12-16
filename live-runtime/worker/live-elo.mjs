@@ -1,5 +1,6 @@
 import permanent from './permanent.mjs';
 import {MANUAL_RESULTS} from './manual-results.mjs';
+import {COVERAGE_END} from './coverage-ends.mjs';
 import {reconcile} from './reconcile.mjs';
 import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
@@ -33,7 +34,7 @@ export function replay(fixtures,base,mode){
  // Same club name in two countries (Liverpool, Nacional, Al Ittihad...): use the
  // league's country, and for UEFA competitions drop non-European candidates.
  const lookup=(name,league)=>lookupClub(rows,index,name,league);
- const skipped=[],applied=[];
+ const skipped=[],applied=[],seen=new Map();
  // Replay from immutable archive on each pass: corrections replace, never add twice.
  const unique=new Map(fixtures.map(m=>[m.id,m]));
  const games=[...unique.values()].filter(m=>(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(m.league.id)&&(m.date.slice(0,10)>base.date||m.archiveGap)).sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);
@@ -41,6 +42,9 @@ export function replay(fixtures,base,mode){
   if(!['FT','AET'].includes(m.status))continue; // PEN excluded, matching archive convention
   const h=lookup(m.home.name,m.league.id),a=lookup(m.away.name,m.league.id);
   if(h.length!==1||a.length!==1||h[0][6]===a[0][6]){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,leagueId:m.league.id,date:m.date,reason:'unmapped_or_ambiguous_team',core:CORE_ELO_LEAGUES.has(m.league.id)});continue;}
+  // One match, two records (a recovered result and the provider's own fixture): count it once.
+  const pair=h[0][6]+'|'+a[0][6],day=Date.parse(m.date.slice(0,10));
+  if((seen.get(pair)||[]).some(d=>Math.abs(d-day)<=86400000)){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,leagueId:m.league.id,date:m.date,reason:'duplicate',core:false});continue;}
   const goals=m.status==='AET'?m.score?.extratime:m.goals;
   if(!Number.isInteger(goals?.home)||!Number.isInteger(goals?.away))continue;
   // National neutral venue is not supplied by the compact feed: do not assume home advantage.
@@ -53,6 +57,7 @@ export function replay(fixtures,base,mode){
   const cross=international&&home[1]!==away[1],shared=cross?gain*.1:0;
   home[2]+=gain-shared;away[2]-=gain-shared;
   if(cross)for(const r of rows){if(r[1]===home[1])r[2]+=shared;if(r[1]===away[1])r[2]-=shared;}
+  seen.set(pair,[...(seen.get(pair)||[]),day]);
   applied.push({id:m.id,date:m.date.slice(0,10),fingerprint:[m.date.slice(0,10),home[6],away[6],goals.home,goals.away].join('|'),homeId:home[6],awayId:away[6],gain,expectedHome:e,homeDelta:gain-shared,awayDelta:-(gain-shared),homeAfter:home[2],awayAfter:away[2]});
  }
  rows.sort((a,b)=>b[2]-a[2]);return {mode,through:applied.length?applied.at(-1).date:base.date,baselineDate:base.date,model:'ordinal-live-sequential-v1',provisional:true,rows,applied,skipped};
@@ -60,6 +65,9 @@ export function replay(fixtures,base,mode){
 // Every finished target-competition match after the archive baseline, from the world
 // database. The R2 ledger alone only ever saw the last seven days.
 export const baselineDate=()=>[permanent.clubs.date,permanent.nations.date].sort()[0];
+// Archive gaps older than this are left to the archive rebuild (keeps each replay small).
+export const GAP_FLOOR='2026-01-01';
+export const gapFloor=()=>[baselineDate(),...Object.values(COVERAGE_END).filter(d=>d>=GAP_FLOOR)].sort()[0];
 export const clubBaseline=()=>permanent.clubs.date;
 export async function databaseFinals(db,after){
  const ids=[...CLUB_LEAGUES,...NATIONAL_LEAGUES].join(',');
@@ -74,7 +82,12 @@ export async function updateElo(bucket,db=null){
  const last=await get('football/elo-ledger.json')||{};
  const control=await get('football/control.json');
  const day=control?.day;if(!day)return;
- if(db){try{for(const m of await databaseFinals(db,baselineDate()))last[m.id]=last[m.id]?{...last[m.id],...m,neutral:last[m.id].neutral}:m;}catch{/* R2 days still apply */}}
+ // Provider finals from the database. A club final on or before the archive date counts when it is
+ // after the archive's last match in that competition (COVERAGE_END): the archive does not have it.
+ if(db){try{for(const m of await databaseFinals(db,gapFloor())){
+  const d=m.date.slice(0,10);
+  if(d<=permanent.clubs.date&&CLUB_LEAGUES.has(m.league.id)){if(!(COVERAGE_END[m.league.id]&&d>COVERAGE_END[m.league.id]&&d>=GAP_FLOOR))continue;m.archiveGap=true;}
+  last[m.id]=last[m.id]?{...last[m.id],...m,neutral:last[m.id].neutral}:m;}}catch{/* R2 days still apply */}}
  // All known post-baseline finals retained; fresh snapshots replace by provider fixture ID.
  for(let offset=0;offset<=7;offset++){
   const date=new Date(Date.parse(day)-offset*86400000).toISOString().slice(0,10);
