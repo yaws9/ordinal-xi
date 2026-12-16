@@ -281,7 +281,11 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
 (()=>{
  const native=window.fetch.bind(window);let live=null;
  const liveElo=()=>live||(live=native('/api/elo/live').then(r=>r.ok?r.json():null).catch(()=>null));
+ // Archive data files carry the deployed version, so a browser never mixes an old cached coach or
+ // match file with a new one (which split merged coaches into two).
+ let version=null;const dataVersion=()=>version||(version=native('/data-version.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>j.v||'').catch(()=>''));
  window.fetch=async function(input,init){
+  if(typeof input==='string'&&/(?:^|\/)(coach-data|matches|history)\//.test(input)&&!/[?&]v=/.test(input)){const v=await dataVersion();if(v)input+=(input.includes('?')?'&':'?')+'v='+v;}
   const url=typeof input==='string'?input:input?.url||'';
   const m=url.match(/(?:^|\/)(clubs|nations)-(\d{4})\.json(?:$|\?)/);
   const response=await native(input,init);
