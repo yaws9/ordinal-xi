@@ -1,0 +1,44 @@
+# Data audit: after every deploy and every morning. Problems open (or update) one GitHub issue,
+# which emails the repo owner; a clean run closes it. Read-only against the live site.
+name: data-audit
+on:
+  workflow_run:
+    workflows: [test-and-deploy]
+    types: [completed]
+  schedule:
+    - cron: '17 5 * * *'   # 08:17 Istanbul
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: { group: audit, cancel-in-progress: true }
+jobs:
+  audit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.x' }
+      - name: Wait for the new version to serve
+        if: github.event_name == 'workflow_run'
+        run: sleep 360   # the cron recomputes live Elo within one 5-minute wake
+      - name: Audit
+        id: audit
+        run: node tools/audit.mjs
+        continue-on-error: true
+      - name: Report
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          title="Veri denetimi: sorun bulundu"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ "${{ steps.audit.outcome }}" = "failure" ]; then
+            if [ -n "$open" ]; then gh issue comment "$open" --body-file audit-report.md
+            else gh issue create --title "$title" --body-file audit-report.md; fi
+            exit 1
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Son denetim temiz: $(date -u +%F' '%H:%M) UTC"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: audit-report, path: 'audit-report.*' }

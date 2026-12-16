@@ -15,3 +15,5 @@ node_modules/
 .venv/
 setup-cloudflare.log
 setup-github.log
+audit-report.json
+audit-report.md

@@ -1,0 +1,134 @@
+// Ordinal XI data audit: every class of error found by hand so far, checked automatically.
+// node tools/audit.mjs [baseUrl]   -> prints a Markdown report, writes audit-report.json,
+// exits 1 when any check fails (CI opens an issue). Read-only: never calls the football provider.
+import fs from 'node:fs';
+import {MANUAL_RESULTS} from '../live-runtime/worker/manual-results.mjs';
+import permanent from '../live-runtime/worker/permanent.mjs';
+import ratings from '../live-runtime/worker/ratings.mjs';
+import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
+
+const BASE = process.argv[2] || 'https://ordinal-xi.yaws99.workers.dev';
+const DAY = 86400000, now = Date.now(), iso = t => new Date(t).toISOString().slice(0, 10);
+const LEAGUES = {39: 'england', 140: 'spain', 135: 'italy', 78: 'germany', 61: 'france', 203: 'turkey'};
+const CUPS = {2: 'UEFA CL', 3: 'UEFA EL', 848: 'UEFA CONF L'};
+const FINAL = new Set(['FT', 'AET', 'PEN']);
+const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)));
+const get = async path => { const r = await fetch(BASE + path, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(path + ' ' + r.status); return r.json(); };
+const checks = [];
+const check = (name, problems, note = '') => checks.push({name, ok: !problems.length, problems: problems.slice(0, 50), total: problems.length, note});
+
+const [status, elo] = await Promise.all([get('/api/db/status'), get('/api/elo/live')]);
+const clubs = elo.clubs, baseline = permanent.clubs.date;
+
+// 1. Feed health: the provider is reached, no stuck error, recent success.
+const feed = [];
+if (status.error) feed.push('feed error: ' + status.error + (status.providerError ? ' — ' + status.providerError.detail : ''));
+if (!status.lastSuccess || now - status.lastSuccess > 8 * 3600000) feed.push('no successful provider call for ' + Math.round((now - status.lastSuccess) / 3600000) + ' h');
+if (status.databaseError) feed.push('database error: ' + status.databaseError);
+check('Feed reaches the provider', feed);
+
+// 2. Elo replay: recent, nothing skipped (a skip = a team name that matches no archive club).
+const replay = [];
+if (now - Date.parse(elo.updatedAt) > 26 * 3600000) replay.push('live Elo not recomputed since ' + elo.updatedAt);
+for (const s of clubs.skipped) replay.push(`skipped ${s.date.slice(0, 10)} ${s.home} – ${s.away} (${s.league}): ${s.reason}`);
+check('Every final reaches the Elo replay', replay);
+
+// 3. Completeness per day since the archive date: finished target matches in the day files must be
+//    in the replay; matches that kicked off more than 4 h ago must not still be unfinished.
+const applied = new Set(clubs.applied.map(a => String(a.id)));
+const pairKey = new Set(clubs.applied.map(a => a.date + '|' + a.homeId + '|' + a.awayId));
+const nindex = new Map(); const nn = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/\b(fc|afc|cf)\b/g, '').replace(/[^a-z0-9]/g, '');
+for (const r of ratings.rows) { const k = nn(r[0]); if (!nindex.has(k)) nindex.set(k, []); nindex.get(k).push(r); }
+const club = (name, league) => { const r = lookupClub(ratings.rows, nindex, name, league); return r.length === 1 ? r[0][6] : null; };
+const inElo = (d, f) => applied.has(String(f.id)) || pairKey.has(d + '|' + club(f.home.name, f.league.id) + '|' + club(f.away.name, f.league.id));
+const days = [], missing = [], unresolved = [];
+for (let t = Date.parse(baseline) + DAY; t <= now - DAY; t += DAY) days.push(iso(t));
+for (const d of days) {
+  let feedDay; try { feedDay = await get('/api/fixtures?date=' + d); } catch { continue; }
+  for (const f of feedDay.fixtures || []) {
+    if (!LEAGUES[f.league.id] && !CUPS[f.league.id]) continue;
+    if (['FT', 'AET'].includes(f.status) && !inElo(d, f)) missing.push(`${d} ${f.home.name} – ${f.away.name} (${f.league.name}) final but not in Elo`);
+    if (['NS', 'TBD', '1H', 'HT', '2H', 'ET', 'BT', 'P'].includes(f.status) && now - Date.parse(f.date) > 4 * 3600000 && !inElo(d, f))
+      unresolved.push(`${d} ${f.home.name} – ${f.away.name} (${f.league.name}) still "${f.status}" — result never arrived`);
+  }
+}
+check('Finished matches are in Elo', missing);
+check('No match left without a result', unresolved, 'A match stuck in NS/live after kickoff means its result never arrived: recover it (manual-results.mjs) or wait for the feed.');
+
+// 4. Weekend coverage per league: every weekend since the archive's last match must have finals
+//    (catches the "archive ends earlier than its date" and "feed down all weekend" gaps).
+const teams = read('web/history/clubs/teams.json'), country = Object.fromEntries(teams.map(t => [t[0], t[2]]));
+const byDay = {};
+for (const a of clubs.applied) for (const id of [a.homeId]) (byDay[a.date] ||= new Set()).add(country[id]);
+const lastArchive = {};
+for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c)) {
+  const m = read(`web/matches/clubs/${id}.json`).filter(x => x[2] === c);
+  if (m.length) lastArchive[c] = [lastArchive[c], m.at(-1)[0]].filter(Boolean).sort().at(-1);
+}
+const weekend = [];
+for (const c of Object.values(LEAGUES)) {
+  for (let t = Date.parse(lastArchive[c]) + DAY; t <= now - DAY; t += DAY) {
+    const d = new Date(t); if (d.getUTCDay() !== 0) continue; // check each Sat+Sun pair on its Sunday
+    const sat = iso(t - DAY), sun = iso(t);
+    if (!(byDay[sat]?.has(c) || byDay[sun]?.has(c))) weekend.push(`${c}: no finals on ${sat}/${sun} (archive ends ${lastArchive[c]})`);
+  }
+}
+check('Every league weekend is covered', weekend, 'Winter breaks are legitimate; anything else is a gap.');
+
+// 5. Team pages: every recent final shows its Elo change (team-page name matching = Elo matching).
+const ids = new Set(); for (const a of clubs.applied) { ids.add(a.homeId); ids.add(a.awayId); }
+const names = Object.fromEntries(clubs.rows.map(r => [r[6], r[0]]));
+const page = [];
+for (const id of ids) {
+  const t = await get('/api/fixtures/team/clubs/' + id);
+  for (const f of t.fixtures) if (f.date.slice(0, 10) > baseline && ['FT', 'AET'].includes(f.status) && f.eloDelta == null)
+    page.push(`${names[id]}: ${f.date.slice(0, 10)} ${f.home.name} – ${f.away.name} shows no Elo change`);
+}
+check('Team pages show Elo for recent results', page);
+
+// 6. Coaches: one key per person, every reference resolves, no unreviewed duplicate spelling.
+const index = read('web/coach-data/index.json'), coach = [];
+for (const [from, to] of Object.entries(index.aliases)) {
+  if (!index.names[to]) coach.push(`alias ${from} → ${to}: target is not a coach`);
+  if (index.names[from]) coach.push(`${from} is both a coach and an alias`);
+}
+for (const team of index.teams) {
+  for (const [i, slug] of Object.entries(read(`web/coach-data/teams/${team}.json`)))
+    if (!index.names[slug]) coach.push(`team ${team} match ${i}: coach key ${slug} has no entry`);
+}
+const reviewed = read('coach-merges.json');
+const keep = new Set(['diego-flores|rodolfo-diego-flores', 'dusan-uhrin|dusan-uhrin-jr', 'paulo-bento|paulo-sergio-bento-brito']);
+try {
+  const {execFileSync} = await import('node:child_process');
+  const pairs = JSON.parse(execFileSync('python3', ['tools/coach_duplicates.py', '-'], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}));
+  for (const p of pairs) if (!keep.has(p.a.slug + '|' + p.b.slug) && !reviewed.full[p.a.slug] && !reviewed.full[p.b.slug])
+    coach.push(`possible duplicate coach: ${p.a.name} (${p.a.matches}) / ${p.b.name} (${p.b.matches})`);
+} catch (e) { coach.push('duplicate scan failed: ' + e.message); }
+check('One key per coach', coach);
+
+// 7. Current coach known: each target-league club's latest result has a coach (archive or carried forward ≤ 60 days).
+const nocoach = [];
+for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c) && ids.has(id)) {
+  let assigned = {}; try { assigned = read(`web/coach-data/teams/${id}.json`); } catch {}
+  const all = read(`web/matches/clubs/${id}.json`), keys = Object.keys(assigned).map(Number);
+  const last = keys.length ? all[Math.max(...keys)]?.[0] : null;
+  const latest = [...clubs.applied].filter(a => a.homeId === id || a.awayId === id).map(a => a.date).sort().at(-1);
+  if (latest && (!last || Date.parse(latest) - Date.parse(last) > 60 * DAY)) nocoach.push(`${names[id] || id}: latest result ${latest}, last known coach ${last || 'never'}`);
+}
+check('Current coach known for every club', nocoach);
+
+// 8. Club identity: one archive ID per club (reviewed successor clubs excepted).
+const norm = s => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(fc|cf|afc|sc|ac|fk|sk|cd|ud|club|calcio|sv|ssc|as)\b/g, '').replace(/[^a-z0-9]/g, '');
+const successors = new Set(['beerschot', 'csepel', 'universitateacraiova', 'wimbledon', 'lommel', 'riga', 'guarani', 'atromitos']); // reviewed: successor clubs, or splits queued for an archive merge
+const seen = new Map(), twins = [];
+for (const [id, name, c] of teams) { const k = c + '|' + norm(name); if (seen.has(k) && ![...successors].some(s => k.includes(s))) twins.push(`${name} (${id}) and ${seen.get(k)} in ${c}`); else seen.set(k, `${name} (${id})`); }
+check('One ID per club', twins, 'New pairs only; reviewed successor clubs and the queued Guarani/Atromitos merge are excepted.');
+
+const failed = checks.filter(c => !c.ok);
+const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',
+  ...checks.map(c => `- ${c.ok ? '✅' : '❌'} **${c.name}**${c.ok ? '' : ` — ${c.total} problem(s)`}`),
+  ...failed.flatMap(c => ['', `## ${c.name}`, c.note && `_${c.note}_`, ...c.problems.map(p => '- ' + p), c.total > c.problems.length && `- … ${c.total - c.problems.length} more`].filter(Boolean))].join('\n');
+fs.writeFileSync('audit-report.json', JSON.stringify({at: new Date().toISOString(), base: BASE, checks}, null, 1));
+fs.writeFileSync('audit-report.md', md);
+console.log(md);
+process.exit(failed.length ? 1 : 0);

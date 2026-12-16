@@ -47,5 +47,9 @@ for v in byword.values():
         if A != B and len(small) >= 2 and small <= big and set(people.get(a, {}).get('teams', {})) & set(people.get(b, {}).get('teams', {})):
             pairs.setdefault((a, b), 'words+team')
 out = [{'rule': r, 'a': card(a), 'b': card(b)} for (a, b), r in sorted(pairs.items())]
-json.dump(out, open(sys.argv[1] if len(sys.argv) > 1 else '/dev/stdout', 'w'), ensure_ascii=False, indent=1)
+text = json.dumps(out, ensure_ascii=False, indent=1)
+if len(sys.argv) > 1 and sys.argv[1] != '-':
+    open(sys.argv[1], 'w').write(text)
+else:
+    sys.stdout.write(text)
 print(len(out), 'candidate pairs', file=sys.stderr)
