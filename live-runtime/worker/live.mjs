@@ -60,7 +60,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  // Every 6 hours: read the subscription (the status endpoint is not counted in the daily quota).
  // A paid plan lifts the free plan's date window, so every job that backed off is opened again.
  if(env.PLAN_CHECK&&!(now-(state.planAt||0)<6*HOUR)){
-  state.planAt=now;
+  state.planAt=now;state.planDirty=true;
   try{const r=await fetcher(API+'status',{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});const s=(await r.json())?.response;
    const name=s?.subscription?.plan,limit=Number(s?.requests?.limit_day);
    if(s?.requests)state.accountRequests={current:Number(s.requests.current)||0,at:now,ours:used(state,now)};
@@ -104,12 +104,14 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    state.seeded=true;state.nextAttempt=p.nextAttempt;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
    return {cached:true,seeded:true,nextAttempt:p.nextAttempt};
   }
-  if(state.nextAttempt!==p.nextAttempt&&Math.abs((state.nextAttempt||0)-p.nextAttempt)>MIN){
+  if(state.planDirty||(state.nextAttempt!==p.nextAttempt&&Math.abs((state.nextAttempt||0)-p.nextAttempt)>MIN)){
+   delete state.planDirty;
    state.nextAttempt=p.nextAttempt;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
   }
   return {cached:true,nextAttempt:p.nextAttempt,error:state.error||null};
  }
  // Reserve the request durably before contacting the provider (global lock).
+ delete state.planDirty;
  state.requests=used(state,now)+1;state.lastAttempt=now;state.warnings=[];
  const claim=await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
  if(!claim)return {cached:true};
