@@ -351,7 +351,21 @@ async function start(){
   content.append(node('h2',term('managed')));
   const teamTable=table([tr('Team','Takım'),term('observed'),...statsLabels()]);
   const groups=await Promise.all(Object.entries(detail.teams).map(async ([id,[mode,name,indices]])=>{
-   const all=await json('/matches/'+mode+'/'+id+'.json');return {c:{id,mode,team:name},matches:indices.map(i=>all[i])}
+   const all=await json('/matches/'+mode+'/'+id+'.json');const matches=indices.map(i=>all[i]);
+   // Results after the archive date: the same carry-forward the team page uses. If this coach has
+   // the team's latest archived match, the team's later finals (live Elo) are his, up to 60 days on.
+   if(mode==='clubs')try{
+    const assigned=await json('/coach-data/teams/'+id+'.json');
+    const lastIndex=Math.max(...Object.keys(assigned).map(Number));
+    if(assigned[lastIndex]===slug&&all[lastIndex]){
+     const since=all[lastIndex][0],{fixtureRow}=await import('/profile-matches.mjs');
+     const feed=await (await fetch('/api/fixtures/team/clubs/'+id)).json();
+     const seen=new Set(all.map(m=>m[0]+'|'+m[10]));
+     const recent=(feed.fixtures||[]).map(f=>fixtureRow(f,id)).filter(m=>m&&m[0]>since&&m[6]!=null&&!seen.has(m[0]+'|'+m[10])&&Date.parse(m[0])-Date.parse(since)<=60*86400000);
+     matches.push(...recent.sort((a,b)=>a[0].localeCompare(b[0])));
+    }
+   }catch{}
+   return {c:{id,mode,team:name},matches}
   }));
   for(const {c,matches} of groups.sort((a,b)=>(b.matches.at(-1)?.[0]||'').localeCompare(a.matches.at(-1)?.[0]||''))){
    const start=matches[0]?.[0],end=matches.at(-1)?.[0];
