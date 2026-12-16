@@ -445,4 +445,16 @@ export const MANUAL_RESULTS=[
  G(-20261203514,210,"2026-12-03T15:00:00Z","Rijeka",1,2,"Dinamo Zagreb"),
  F(-20261213538,210,"2026-12-13T15:00:00Z","Hajduk Split",0,2,"Rijeka"),
  G(-20261123501,333,"2026-11-23T15:00:00Z","LNZ Cherkasy",1,1,"Polissya"),
+ // Hungary NB I, A-League 30 Nov–13 Dec 2026 (futbol24; 7/7 overlapping identical; Hungary only rates its 4 archive clubs)
+ G(-20261127501,271,"2026-11-27T09:00:00Z","Győri ETO",2,2,"Debrecen"),
+ G(-20261121501,271,"2026-11-21T09:00:00Z","Ferencváros",1,3,"Győri ETO"),
+ G(-20261205543,188,"2026-12-05T09:00:00Z","Western Sydney Wanderers",1,0,"Perth Glory"),
+ G(-20261206537,188,"2026-12-06T09:00:00Z","Sydney",2,2,"Melbourne Victory"),
+ G(-20261206538,188,"2026-12-06T09:00:00Z","Wellington Phoenix",2,1,"Adelaide United FC"),
+ F(-20261211510,188,"2026-12-11T09:00:00Z","Perth Glory",0,1,"Melbourne City FC"),
+ F(-20261211511,188,"2026-12-11T09:00:00Z","Adelaide United FC",0,1,"Macarthur FC"),
+ F(-20261212565,188,"2026-12-12T09:00:00Z","Melbourne Victory",2,1,"Newcastle Jets FC"),
+ F(-20261212566,188,"2026-12-12T09:00:00Z","Central Coast Mariners",0,1,"Brisbane Roar FC"),
+ F(-20261212567,188,"2026-12-12T09:00:00Z","Auckland",0,1,"Sydney"),
+ F(-20261213539,188,"2026-12-13T09:00:00Z","Western Sydney Wanderers",1,6,"Wellington Phoenix"),
 ];
