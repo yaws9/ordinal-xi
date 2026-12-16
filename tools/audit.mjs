@@ -104,16 +104,25 @@ try {
   for (const p of pairs) if (!keep.has(p.a.slug + '|' + p.b.slug) && !reviewed.full[p.a.slug] && !reviewed.full[p.b.slug])
     coach.push(`possible duplicate coach: ${p.a.name} (${p.a.matches}) / ${p.b.name} (${p.b.matches})`);
 } catch (e) { coach.push('duplicate scan failed: ' + e.message); }
+let changes = {teams: {}}; try { changes = read('web/coach-data/changes.json'); } catch {}
+const teamIds = new Set(read('web/history/clubs/teams.json').map(t => t[0]));
+for (const [team, list] of Object.entries(changes.teams || {})) for (const [from, slug, source] of list) {
+  if (!teamIds.has(team)) coach.push(`coach change for unknown team ${team}`);
+  if (!index.names[slug]) coach.push(`coach change ${team} ${from}: key ${slug} has no entry`);
+  if (!(from > baseline)) coach.push(`coach change ${team} ${slug}: ${from} is not after the archive date`);
+  if (!/^https?:\/\//.test(source || '')) coach.push(`coach change ${team} ${slug} ${from}: no source`);
+}
 check('One key per coach', coach);
 
-// 7. Current coach known: each target-league club's latest result has a coach (archive or carried forward ≤ 60 days).
+// 7. Current coach known: each target-league club's latest result has a coach (archive, a recorded change, or carried forward ≤ 60 days).
 const nocoach = [];
 for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c) && ids.has(id)) {
   let assigned = {}; try { assigned = read(`web/coach-data/teams/${id}.json`); } catch {}
   const all = read(`web/matches/clubs/${id}.json`), keys = Object.keys(assigned).map(Number);
   const last = keys.length ? all[Math.max(...keys)]?.[0] : null;
   const latest = [...clubs.applied].filter(a => a.homeId === id || a.awayId === id).map(a => a.date).sort().at(-1);
-  if (latest && (!last || Date.parse(latest) - Date.parse(last) > 60 * DAY)) nocoach.push(`${names[id] || id}: latest result ${latest}, last known coach ${last || 'never'}`);
+  const recorded = (changes.teams?.[id] || []).filter(x => x[0] <= latest).length > 0;
+  if (latest && !recorded && (!last || Date.parse(latest) - Date.parse(last) > 60 * DAY)) nocoach.push(`${names[id] || id}: latest result ${latest}, last known coach ${last || 'never'}`);
 }
 check('Current coach known for every club', nocoach);
 

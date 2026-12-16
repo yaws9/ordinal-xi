@@ -13,13 +13,17 @@ let recentFixtures=[],mergeProfileMatches=null,feedState=null,liveAppended=false
 const shownRows=()=>mergeProfileMatches&&matches?mergeProfileMatches(matches,recentFixtures,id,$('year').value):matches||[];
 // Coach for a recent result that the archive has not assigned yet: the coach of the team's latest
 // archived match, carried forward for up to 60 days (a change of coach shows once the archive catches up).
+// A recorded change of coach (coach-data/changes.json) wins over the carry-forward from its date on.
 function coachOf(m){
  const slug=matchCoaches.get(m);if(slug||!m?.[11])return slug;
  let last=null;for(const [match,s] of matchCoaches)if(!last||match[0]>last[0][0])last=[match,s];
+ const day=m[0].slice(0,10),change=coachChanges.filter(c=>c[0]<=day&&(!last||c[0]>last[0][0].slice(0,10))).at(-1);
+ if(change)return change[1];
  return last&&Date.parse(m[0])-Date.parse(last[0][0])<=60*86400000&&m[0]>=last[0][0]?last[1]:undefined;
 }
+const coachName=slug=>coachCatalog?.names[slug]||coachChangeNames[slug]||null;
 const latestYear=()=>$('year').value===String(meta[mode].at(-1));
-let opponentIds,coachCatalog=null,matchCoaches=new Map(),rates,range=5,limit=25,team,historyData,allMatches,meta,matches,points,asOf,graphInfo,rankText,rankScope,revision=0;
+let opponentIds,coachCatalog=null,coachChanges=[],coachChangeNames={},matchCoaches=new Map(),rates,range=5,limit=25,team,historyData,allMatches,meta,matches,points,asOf,graphInfo,rankText,rankScope,revision=0;
 if([1,5,10,50].includes(Number(q.get('range'))))range=Number(q.get('range'));
 const t=(en,tu)=>atlasTranslate(en,tu);
 const outcome=m=>Math.sign(m[4]-m[5]);
@@ -101,7 +105,7 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
  orderByColumn(list,matchOrder,(m,i)=>{
   const fields=[m[0],m[1]||'—',competitionName(m[2]),venue(m[3]),m[4]-m[5],m[6]];
   if(!national)fields.push(m[9]?m[7]:null);
-  fields.push(m[8],coachCatalog?.names[coachOf(m)]||null);return fields[i];
+  fields.push(m[8],coachName(coachOf(m)));return fields[i];
  });
  text('count',list.length);$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell();if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')]));const slug=coachOf(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
  $('more').hidden=limit>=list.length;
@@ -139,6 +143,7 @@ let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTim
   }
   coachCatalog=registry;
  }catch{coachCatalog=null}
+ try{const changes=await get('coach-data/changes.json');coachChanges=(changes.teams[id]||[]).slice().sort((a,b)=>a[0].localeCompare(b[0]));coachChangeNames=changes.names||{}}catch{coachChanges=[]}
  opponentIds=new Set(catalog.map(r=>r[0]));
  team=catalog.find(r=>r[0]===id);if(!team)throw Error('No team');
  ({mergeProfileMatches}=await import('/profile-matches.mjs'));
@@ -149,13 +154,13 @@ let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTim
 function renderStaff(){
  text('staffTitle',term('coaches'));text('staffNote',term('formula')+' '+term('coachImpactFormula'));
  const groups=new Map();let known=0;
- for(const m of matches){const slug=matchCoaches.get(m);if(!slug)continue;known++;
+ for(const m of matches){const slug=coachOf(m);if(!slug)continue;known++;
   if(!groups.has(slug))groups.set(slug,[]);groups.get(slug).push(m)}
  text('staffCoverage',term('coverage')+' · '+(coachCatalog?known+' / '+matches.length:'—'));
  const head=document.createElement('tr');for(const label of [term('coach'),term('observed'),...statsLabels()])head.append(element('th','',label));
  $('staffHead').replaceChildren(head);$('staffBody').replaceChildren();
  for(const [slug,games] of [...groups].sort((a,b)=>b[1].at(-1)[0].localeCompare(a[1].at(-1)[0]))){
-  const row=$('staffBody').insertRow();row.insertCell().append(coachPage(coachCatalog.names[slug],slug,id));
+  const row=$('staffBody').insertRow();row.insertCell().append(coachPage(coachName(slug)||slug,slug,id));
   const stats=coachStats(games,rates);for(const v of [games[0][0]+' — '+games.at(-1)[0],...statsValues(stats)])row.insertCell().textContent=v;markStats(row,stats);
  }
  sortTableBody($('staffBody'),[1,1,...statsLabels().map(()=>-1)]);

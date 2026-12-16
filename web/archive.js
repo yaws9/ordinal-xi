@@ -345,7 +345,10 @@ async function start(){
   };
   select.onchange=()=>{const u=new URL(location.href);u.searchParams.set('year',select.value);history.replaceState(null,'',u);show().catch(()=>title(tr('Profile unavailable','Sayfa yüklenemedi')))};await show();
  }else{
-  const [detail,clubsRates,nationsRates,verified]=await Promise.all([json('/coach-data/people/'+slug+'.json'),json('/draw-clubs.json'),json('/draw-nations.json'),json('/coaches.json')]);
+  const [detail,clubsRates,nationsRates,verified,changes]=await Promise.all([json('/coach-data/people/'+slug+'.json').catch(()=>({teams:{}})),json('/draw-clubs.json'),json('/draw-nations.json'),json('/coaches.json'),json('/coach-data/changes.json').catch(()=>({teams:{},names:{}}))]);
+  // Recorded changes of coach after the archive date: [fromDate, coachKey, source] per team.
+  const spans=new Map();for(const [team,list] of Object.entries(changes.teams||{})){const sorted=list.slice().sort((a,b)=>a[0].localeCompare(b[0]));sorted.forEach((c,i)=>{if(c[1]===slug)spans.set(team,[c[0],sorted[i+1]?.[0]||'9999'])});spans.set(team+'#next',sorted)}
+  for(const [team] of spans)if(!team.includes('#')&&!detail.teams[team])detail.teams[team]=['clubs',(await json('/history/clubs/teams.json').catch(()=>[])).find(r=>r[0]===team)?.[1]||team,[]];
   const compare=archiveLink(term('compareCoaches'),coachComparisonUrl([slug]));
   directory.append(compare);
   content.append(node('h2',term('managed')));
@@ -355,13 +358,17 @@ async function start(){
    // Results after the archive date: the same carry-forward the team page uses. If this coach has
    // the team's latest archived match, the team's later finals (live Elo) are his, up to 60 days on.
    if(mode==='clubs')try{
-    const assigned=await json('/coach-data/teams/'+id+'.json');
-    const lastIndex=Math.max(...Object.keys(assigned).map(Number));
-    if(assigned[lastIndex]===slug&&all[lastIndex]){
-     const since=all[lastIndex][0],{fixtureRow}=await import('/profile-matches.mjs');
+    const assigned=await json('/coach-data/teams/'+id+'.json').catch(()=>({}));
+    const lastIndex=Object.keys(assigned).length?Math.max(...Object.keys(assigned).map(Number)):-1;
+    const span=spans.get(id),later=(spans.get(id+'#next')||[]).filter(c=>c[1]!==slug);
+    if(span||(assigned[lastIndex]===slug&&all[lastIndex])){
+     const since=all[lastIndex]?.[0]||'',{fixtureRow}=await import('/profile-matches.mjs');
      const feed=await (await fetch('/api/fixtures/team/clubs/'+id)).json();
      const seen=new Set(all.map(m=>m[0]+'|'+m[10]));
-     const recent=(feed.fixtures||[]).map(f=>fixtureRow(f,id)).filter(m=>m&&m[0]>since&&m[6]!=null&&!seen.has(m[0]+'|'+m[10])&&Date.parse(m[0])-Date.parse(since)<=60*86400000);
+     // A recorded span decides; otherwise the 60-day carry-forward, cut at the next recorded coach.
+     const cut=later.find(c=>c[0]>since.slice(0,10))?.[0]||'9999';
+     const mine=m=>span?m[0].slice(0,10)>=span[0]&&m[0].slice(0,10)<span[1]:m[0].slice(0,10)<cut&&Date.parse(m[0])-Date.parse(since)<=60*86400000;
+     const recent=(feed.fixtures||[]).map(f=>fixtureRow(f,id)).filter(m=>m&&m[0]>since&&m[6]!=null&&!seen.has(m[0]+'|'+m[10])&&mine(m));
      matches.push(...recent.sort((a,b)=>a[0].localeCompare(b[0])));
     }
    }catch{}
