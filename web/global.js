@@ -79,6 +79,15 @@ function clubConfederation(id,country,year){
  if(land==='kazakhstan'&&year<2002)return 'afc';
  return federationsByCountry.get(land);
 }
+// League groups by today's UEFA association ranking (5-year coefficient, November 2026):
+// one list for the club board and the coach rankings (coach_rankings.py reads league-groups.json).
+const leagueGroups={'top-5':['england','italy','spain','germany','france'],'top-10':['england','italy','spain','germany','france','portugal','belgium','netherlands','turkey','greece']};
+const leagueGroupLabel=code=>code==='top-5'?atlasTranslate('Top 5 leagues','Top 5 lig'):atlasTranslate('Top 10 leagues','Top 10 lig');
+// Clubs in the top flight of every league of the group (foreign members such as Monaco included).
+function leagueGroupRows(snapshot,code){
+ const ids=new Set();for(const country of leagueGroups[code])for(const r of leagueRows(snapshot,country))ids.add(r[6]);
+ return snapshot.rows.filter(r=>ids.has(r[6]));
+}
 function confederationRows(snapshot,group){
  const year=Number(snapshot.date.slice(0,4));
  const rows=new Map([...snapshot.rows,...Object.values(snapshot.cupRatings||{})].map(row=>[row[6],row]));
@@ -195,6 +204,7 @@ function opponentProfile(match,mode,ids){
 
 const archiveCupNames={'Copa Lib':'libertadores','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league','FIFA World Cup':'world-cup','UEFA Euro':'euro'};
 function competitionName(name){
+ if(leagueGroups[name])return leagueGroupLabel(name);
  if(archiveCupNames[name])return term(archiveCupNames[name]);
  const regions={belgium:'BE',england:'GB-ENG',spain:'ES',france:'FR',brazil:'BR',italy:'IT',netherlands:'NL',germany:'DE',turkey:'TR',portugal:'PT',mexico:'MX','united-states':'US','saudi-arabia':'SA'};
  if(name==='england')return ['England','İngiltere','Inglaterra','Angleterre','إنجلترا','Inglaterra','England','Inghilterra','Engeland'][Object.keys(languages).indexOf(atlasLocale)];

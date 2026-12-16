@@ -4,6 +4,9 @@ from datetime import date
 import json
 from pathlib import Path
 
+LEAGUE_GROUPS = {'top-5': ['england', 'italy', 'spain', 'germany', 'france'],
+                 'top-10': ['england', 'italy', 'spain', 'germany', 'france', 'portugal', 'belgium', 'netherlands', 'turkey', 'greece']}
+
 
 def summarize(grouped, through):
     end = date.fromisoformat(through)
@@ -61,6 +64,13 @@ def build_rankings(dist):
                 combined[coach].append(game)
                 if competition:
                     competitions[competition][coach].append(game)
+        if mode == 'clubs':
+            # League groups (web/global.js leagueGroups, today's UEFA ranking): domestic top-flight
+            # matches only, so 'Top 5 leagues' means Premier League, LaLiga, Serie A, Bundesliga, Ligue 1.
+            for code, countries in LEAGUE_GROUPS.items():
+                for country in countries:
+                    for coach, games in competitions.get(country, {}).items():
+                        competitions[code][coach].extend(games)
         data = summarize(grouped, last)
         scopes[mode] = {key: data[key] for key in ('through', 'after')}
         data['competitions'] = {}

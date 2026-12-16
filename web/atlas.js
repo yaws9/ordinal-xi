@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const path=location.pathname.split('/').filter(Boolean), place=path[0]==='leagues'?path[1]:'', mode=path[0]==='nations'?'nations':'clubs';
 const url=new URL(location.href), params=url.searchParams, key='elo-atlas:'+mode, colors=['#e0c894','#91c3c0','#e5a78d','#b9b2d9','#d8ddd1','#d89bb1'];
 const federationBoard=mode==='clubs'&&!place;
-let federation=Object.hasOwn(confederations,params.get('confederation'))?params.get('confederation'):'uefa';
+let federation=Object.hasOwn(confederations,params.get('confederation'))||Object.hasOwn(leagueGroups,params.get('confederation'))?params.get('confederation'):'uefa';
 let scenarioRows=[];
 const escapeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function stored(key,other){try{return JSON.parse(localStorage.getItem(key))??other}catch{return other}}
@@ -130,9 +130,10 @@ function labels(){
   filters.id='federationFilters';
   filters.className='federationFilters';
   filters.setAttribute('aria-label',t('Confederation','Konfederasyon'));
-  for(const [code,label] of Object.entries(confederations)){
+  for(const [code,label] of [...Object.keys(leagueGroups).map(code=>[code,leagueGroupLabel(code)]),...Object.entries(confederations)]){
    const button=btn(label,()=>changeFederation(code));
    button.dataset.federation=code;
+   if(leagueGroups[code])button.className='leagueGroup';
    filters.append(button);
   }
   document.querySelector('.intro').after(filters,shortcuts);
@@ -143,17 +144,18 @@ function labels(){
  put('tests',t('Validation · 2020–23 MSE by league share: ','Test · 2020–23 lig payına göre hata: ')+meta.tests.filter(x=>x[0]).map(x=>100*x[1]+'% = '+x[3].toFixed(5)).join(' / '));
 }
 function updateFederationHeading(){
- const label=confederations[federation];
+ const label=leagueGroups[federation]?leagueGroupLabel(federation):confederations[federation];
  put('headline',t('Club rankings','Kulüp sıralaması')+' · '+label);
  put('rankTitle',term('eloPower')+' · '+label);
  document.title=$('headline').textContent+' | Ordinal XI';
  for(const button of $('federationFilters').children)button.setAttribute('aria-pressed',button.dataset.federation===federation);
 }
 function inFederation(id){
+ if(leagueGroups[federation])return leagueGroupRows(archive,federation).some(r=>r[6]===id);
  return clubConfederation(id,catalog.get(id)?.[2],Number(archive.date.slice(0,4)))===federation;
 }
 function selectRanking(){
- filtered=place?leagueRows(archive,place):federationBoard?confederationRows(archive,federation):archive.rows;
+ filtered=place?leagueRows(archive,place):federationBoard?(leagueGroups[federation]?leagueGroupRows(archive,federation):confederationRows(archive,federation)):archive.rows;
  limit=initialLimit();
 }
 function fillScenario(){

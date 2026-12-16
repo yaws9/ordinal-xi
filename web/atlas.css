@@ -37,3 +37,4 @@ table th.formColumn,table td.formColumn{white-space:nowrap;text-align:end!import
 .federationFilters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .federationFilters button{padding:7px 13px;border:1px solid #b7c8b7;border-radius:6px;background:#fff;font-size:14px;font-weight:650}
 .federationFilters button[aria-pressed="true"]{background:#1a4030;border-color:#1a4030;color:#fff}
+.federationFilters button.leagueGroup+button:not(.leagueGroup){margin-left:14px}

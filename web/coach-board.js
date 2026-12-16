@@ -39,7 +39,9 @@ async function showCoachBoard(registry){
    const group=document.createElement('optgroup');
    group.label=mode.options[key==='clubs'?1:2].text;
    const entries=Object.entries(scopes[key].competitions).map(([raw,file])=>[competitionName(raw),file]);
-   entries.sort((a,b)=>a[0].localeCompare(b[0],atlasLocale));
+   // League groups (Top 5 / Top 10) first, then every competition by name.
+   const groupFiles=Object.keys(leagueGroups).map(k=>scopes[key].competitions[k]).filter(Boolean);
+   entries.sort((a,b)=>(groupFiles.includes(b[1])-groupFiles.includes(a[1]))||(groupFiles.includes(a[1])?groupFiles.indexOf(a[1])-groupFiles.indexOf(b[1]):a[0].localeCompare(b[0],atlasLocale)));
    for(const [name,file] of entries)group.append(new Option(name,file));
    competition.append(group);
   }
