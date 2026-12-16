@@ -6,6 +6,7 @@
 // of the same fixture cannot overwrite it.
 const F=(id,league,date,home,hg,ag,away)=>({id,date,status:'FT',league:{id:league,name:''},home:{id:null,name:home},away:{id:null,name:away},goals:{home:hg,away:ag},score:{extratime:{home:null,away:null}},source:'manual'});
 const G=(...a)=>({...F(...a),archiveGap:true});
+const N=(...a)=>({...F(...a),neutral:true}); // neutral venue: no home advantage
 export const MANUAL_RESULTS=[
  // 2–6 December 2026: inside the archive's date but missing from it (archive matches end 29 Nov
  // outside England). archiveGap lets the replay apply them on top of the archive rows.
@@ -331,4 +332,20 @@ export const MANUAL_RESULTS=[
  // Portugal 30 Nov 2026 (two sources each: statz/oddslot, Sofascore/oddslot)
  G(-20261130501,94,"2026-11-30T20:15:00Z","Benfica",4,0,"Famalicão"),
  G(-20261130502,94,"2026-11-30T20:15:00Z","Casa Pia",1,1,"Sporting Braga"),
+ // Brasileirão 38ª rodada 2 Dec 2026 (Agência Estado via A Crítica + ESPN); Argentina Clausura QF/SF/final 28 Nov–12 Dec (El Gráfico + Perfil/Elonce/Elancasti/Flashscore/BA Herald; scores after extra time, final at neutral La Plata)
+ G(-20261203504,71,"2026-12-03T00:30:00Z","Santos FC",4,0,"Botafogo RJ"),
+ G(-20261203505,71,"2026-12-03T00:30:00Z","Vasco Da Gama",3,0,"EC Vitoria Ba"),
+ G(-20261203506,71,"2026-12-03T00:30:00Z","Atletico Paranaense",1,1,"Sao Paulo FC"),
+ G(-20261203507,71,"2026-12-03T00:30:00Z","Cruzeiro EC",3,2,"Internacional"),
+ G(-20261203508,71,"2026-12-03T00:30:00Z","Flamengo",0,0,"Chapecoense"),
+ G(-20261203509,71,"2026-12-03T00:30:00Z","Bragantino",2,1,"Fluminense RJ"),
+ G(-20261203510,71,"2026-12-03T00:30:00Z","Se Palmeiras",1,1,"Coritiba FC"),
+ G(-20261203511,71,"2026-12-03T00:30:00Z","Gremio Porto Alegre",1,0,"Mirassol Futebol Clube"),
+ G(-20261203512,71,"2026-12-03T00:30:00Z","EC Bahia",2,1,"Atletico Mineiro"),
+ G(-20261203513,71,"2026-12-03T00:30:00Z","Clube do Remo",0,3,"Corinthians SP"),
+ G(-20261128501,128,"2026-11-28T23:00:00Z","Velez Sarsfield",1,1,"Independiente"),
+ G(-20261129501,128,"2026-11-29T20:00:00Z","Rosario Central",2,2,"Barracas Central"),
+ G(-20261206509,128,"2026-12-06T19:00:00Z","River Plate",6,1,"Independiente"),
+ G(-20261206510,128,"2026-12-06T22:30:00Z","Rosario Central",2,0,"Boca Juniors"),
+ N(-20261212550,128,"2026-12-12T21:00:00Z","Rosario Central",0,0,"River Plate"),
 ];
