@@ -19,3 +19,10 @@ test('recovered results appear on the team pages', async()=>{
  const fb=selectTeamFixtures(MANUAL_RESULTS,'clubs','cdec96e18b6e5aa9');
  assert.ok(fb.some(f=>f.date.startsWith('2026-12-13')&&f.away.name==='Trabzonspor'));
 });
+
+test('team pages resolve Athletic Club and Liverpool (UEFA) like the Elo replay', async()=>{
+ const {selectTeamFixtures}=await import('./team-feed.mjs');
+ const f=(d,l,h,a)=>({id:1,date:d,status:'FT',league:{id:l},home:{name:h},away:{name:a},goals:{home:1,away:1}});
+ assert.equal(selectTeamFixtures([f('2026-12-06T15:15:00Z',140,'Athletic Club','Real Madrid')],'clubs','e131552fc65bd85a')[0].home.archiveId!=null,true);
+ assert.equal(selectTeamFixtures([f('2026-12-09T20:00:00Z',2,'Liverpool','Porto')],'clubs','322ab9c19994c276')[0].home.archiveId,'c5e09ef088ca9ecf');
+});

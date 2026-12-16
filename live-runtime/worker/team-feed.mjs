@@ -2,7 +2,7 @@ import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
 import verified from './verified-results.mjs';
 import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
-import {aliases as eloAliases,resolveRows} from './live-elo.mjs';
+import {lookupClub} from './live-elo.mjs';
 const domestic={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'};
 const competition={...domestic,2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
 const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Paris Saint-Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Istanbul Basaksehir':'İstanbul Başakşehir','Başakşehir':'İstanbul Başakşehir','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
@@ -15,8 +15,7 @@ export function canonicalFixture(f,mode){
  const data=mode==='clubs'?clubs:nations,country=mode==='clubs'?domestic[f.league.id]:null;
  const team=t=>{
   if(t.archiveId)return t;
-  let rows=(nameIndex(data).get(norm(aliases[t.name]||t.name))||[]).filter(r=>!country||r[1]===country);
-  if(!rows.length&&mode==='clubs')rows=resolveRows(data.rows,nameIndex(data),eloAliases[t.name]?eloAliases[t.name]:t.name,country).filter(r=>!country||r[1]===country);
+  const rows=mode==='clubs'?lookupClub(data.rows,nameIndex(data),t.name,f.league.id):(nameIndex(data).get(norm(aliases[t.name]||t.name))||[]);
   return rows.length===1?{...t,name:rows[0][0],archiveId:rows[0][6]}:t;
  };
  return {...f,home:team(f.home),away:team(f.away),competitionKey:f.competitionKey||competition[f.league.id]||f.league.name};

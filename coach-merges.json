@@ -1,0 +1,29 @@
+{
+ "_doc": "Reviewed coach duplicates (tools/coach_duplicates.py). full: one person under two spellings, every match moves. team: a short name shared by several people; only the matches at that team move. Not merged after review: Dušan Uhrin / Dušan Uhrin Jr. (father and son), Paulo Bento / Paulo Sérgio (two coaches), Diego Flores / Rodolfo Diego Flores (unconfirmed).",
+ "full": {
+  "adolfo-baines": "adolfo-baines-pilart", "adrie-koster-a-i": "adrie-koster", "agust-thor-gylfason": "agust-gylfason",
+  "aleksandr-moskalenko": "alexandr-moskalenko", "alexey-petrushin": "aleksey-petrushin", "andrey-karpovich": "andrei-karpovich",
+  "andrey-talalaev": "andrei-talalaev", "guillermo-hoyos": "angel-guillermo-hoyos", "guillermo-hoyos-angel": "angel-guillermo-hoyos",
+  "barak-itzhaki": "barak-yitzhaki", "bartozs-grzelak": "bartosz-grzelak", "bjarte-aarsheim": "bjarte-lunde-aarsheim",
+  "carlos-alos": "carlos-alos-ferrer", "david-campana": "david-campana-piquer", "dirk-kuijt": "dirk-kuyt",
+  "dmitriy-alenichev": "dmitri-alenichev", "dmitriy-cheryshev": "dmitri-cheryshev", "dmitriy-gunko": "dmitri-gunko",
+  "dmitry-gunko": "dmitri-gunko", "dmitriy-khokhlov": "dmitri-khokhlov", "dmitriy-kirichenko": "dmitri-kirichenko",
+  "dmitriy-molosh": "dmitry-molosh", "felipe-loureiro": "felipe-jorge-loureiro", "frederic-vanderbiest": "frederik-vanderbiest",
+  "grigoriy-babayan": "grigori-babayan", "hans-odegaard": "hans-erik-odegaard", "hernan-gomez": "hernan-dario-gomez",
+  "kwesi-appiah": "james-kwesi-appiah", "javier-munoz": "javier-munoz-arevalo", "jesus-casas": "jesus-casas-garcia",
+  "jose-bordalas-jimenez": "jose-bordalas", "juan-bezares": "juan-jose-bezares", "kirill-alshevskiy": "kirill-alshevsky",
+  "luis-aragones-suarez": "luis-aragones", "luis-de-oliveira-goncalves": "luis-oliveira-goncalves", "makram-dabboub": "makram-daboub",
+  "miguel-angel-gamondi": "miguel-gamondi", "olafur-helgi-kristjansson": "olafur-kristjansson", "raul-obiols-rodriguez": "raul-obiols",
+  "raul-procopio": "raul-procopio-baizan", "roni-levy": "ronny-levy", "sergei-borovski": "sergei-borovsky",
+  "sergey-borovskiy": "sergei-borovsky", "sergey-tomarov": "sergei-tomarov", "valery-gazzaev": "valeri-gazzaev",
+  "vesa-pekka-vasara": "vesa-vasara", "vitaliy-zhukovskiy": "vitaly-zhukovsky", "vladimir-vasiljev": "vladimir-vassiljev",
+  "yuriy-puntus": "yuri-puntus"
+ },
+ "team": [
+  ["carles-martinez", "Toulouse", "carles-martinez-novell"], ["carles-martinez", "Bayer Leverkusen", "carles-martinez-novell"],
+  ["diego-martinez", "Olympiakos Piraeus", "diego-martinez-penas"], ["enrique-martin", "Osasuna", "enrique-martin-monreal"],
+  ["jose-lopez", "Racing Santander", "jose-alberto-lopez"], ["luis-garcia", "Getafe", "luis-garcia-plaza"],
+  ["oscar-garcia", "OH Leuven", "oscar-garcia-junyent"], ["oscar-garcia", "Pogoń Szczecin", "oscar-garcia-junyent"], ["oscar-garcia", "Salzburg", "oscar-garcia-junyent"],
+  ["oscar-sanchez", "Valencia", "oscar-sanchez-fuentes"], ["pablo-garcia", "PAOK", "pablo-gabriel-garcia"]
+ ]
+}

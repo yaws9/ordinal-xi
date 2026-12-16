@@ -1,41 +1,519 @@
 {
-  "aggelos-anastasiadis": ["Angelos Anastasiadis", ["Aggelos Anastasiadis"]],
-  "aleksey-shpilevsky": ["Aleksey Shpilevsky", ["Aleksey Shpilevski"]],
-  "aleksandr-sednyov": ["Aleksandr Sednyov", ["Aleksandr Sednev"]],
-  "alex-ferguson": ["Sir Alex Ferguson", ["Alex Ferguson"]],
-  "andriy-demchenko": ["Andriy Demchenko", ["Andrey Demchenko"]],
-  "eghishe-melikyan": ["Yeghishe Melikyan", ["Eghishe Melikyan", "Yegishe Melikyan", "Iegishe Melikian"]],
-  "felix-sanchez-bas": ["Félix Sánchez Bas", ["Félix Sánchez"]],
-  "franky-vercauteren": ["Franky Vercauteren", ["Frank Vercauteren"]],
-  "gianni-de-biasi": ["Gianni De Biasi", ["Giovanni De Biasi"]],
-  "giorgos-donis": ["Giorgos Donis", ["Georgios Donis"]],
-  "heimir-gudjonsson": ["Heimir Gudjonsson", ["Heimir Gujonsson"]],
-  "hong-myung-bo": ["Hong Myung-bo", ["Myung-bo Hong"]],
-  "huh-jung-moo": ["Huh Jung-moo", ["Jung-moo Huh"]],
-  "igor-dobrovolski": ["Igor Dobrovolski", ["Igor Dobrovolskiy"]],
-  "ilias-charalampous": ["Elias Charalambous", ["Ilias Charalampous"]],
-  "john-heitinga": ["John Heitinga", ["Johnny Heitinga"]],
-  "jose-gomes": ["José Gomes", ["José Manuel Gomes"]],
-  "jose-luis-mendilibar": ["José Luis Mendilibar", ["Luis Mendilibar Jose"]],
-  "kim-ho": ["Kim Ho", ["Ho Kim"]],
-  "kim-jong-hun": ["Kim Jong-hun", ["Jong-hun Kim"]],
-  "kim-jung-nam": ["Kim Jung-nam", ["Jung-nam Kim"]],
-  "kjetil-rekdal": ["Kjetil Rekdal", ["Kjetil André Rekdal"]],
-  "leonid-slutsky": ["Leonid Slutsky", ["Leonid Slutski", "Leonid Slutskiy"]],
-  "marcelino": ["Marcelino García Toral", ["Marcelino"]],
-  "murad-musayev": ["Murad Musayev", ["Murad Musaev"]],
-  "ole-gunnar-solskjaer": ["Ole Gunnar Solskjær", ["Ole Gunnar Solskjaer", "Ole Gunnar Solskjr"]],
-  "oleg-blokhin": ["Oleh Blokhin", ["Oleg Blokhin"]],
-  "rafael-benitez": ["Rafael Benítez", ["Rafa Benítez"]],
-  "roman-hryhorchuk": ["Roman Hryhorchuk", ["Roman Grygorchuk"]],
-  "sergei-gurenko": ["Sergei Gurenko", ["Sergey Gurenko"]],
-  "shin-tae-yong": ["Shin Tae-yong", ["Tae-yong Shin"]],
-  "sofronis-avgousti": ["Sofronis Avgousti", ["Sofronios Avgousti"]],
-  "steve-cherundolo": ["Steve Cherundolo", ["Steven Cherundolo"]],
-  "valeri-karpin": ["Valeri Karpin", ["Valeriy Karpin"]],
-  "valeriy-lobanovskyi": ["Valeriy Lobanovskyi", ["Valeri Lobanovsky"]],
-  "vladimir-gazayev": ["Vladimir Gazzaev", ["Vladimir Gazzayev"]],
-  "xisco-munoz": ["Xisco Muñoz", ["Xisco"]],
-  "yuri-semin": ["Yuri Semin", ["Yuriy Semin"]],
-  "zekirija-ramadani": ["Zekirija Ramadani", ["Zekirija Ramadan"]]
+ "aggelos-anastasiadis": [
+  "Angelos Anastasiadis",
+  [
+   "Aggelos Anastasiadis"
+  ]
+ ],
+ "aleksey-shpilevsky": [
+  "Aleksey Shpilevsky",
+  [
+   "Aleksey Shpilevski"
+  ]
+ ],
+ "aleksandr-sednyov": [
+  "Aleksandr Sednyov",
+  [
+   "Aleksandr Sednev"
+  ]
+ ],
+ "alex-ferguson": [
+  "Sir Alex Ferguson",
+  [
+   "Alex Ferguson"
+  ]
+ ],
+ "andriy-demchenko": [
+  "Andriy Demchenko",
+  [
+   "Andrey Demchenko"
+  ]
+ ],
+ "eghishe-melikyan": [
+  "Yeghishe Melikyan",
+  [
+   "Eghishe Melikyan",
+   "Yegishe Melikyan",
+   "Iegishe Melikian"
+  ]
+ ],
+ "felix-sanchez-bas": [
+  "Félix Sánchez Bas",
+  [
+   "Félix Sánchez"
+  ]
+ ],
+ "franky-vercauteren": [
+  "Franky Vercauteren",
+  [
+   "Frank Vercauteren"
+  ]
+ ],
+ "gianni-de-biasi": [
+  "Gianni De Biasi",
+  [
+   "Giovanni De Biasi"
+  ]
+ ],
+ "giorgos-donis": [
+  "Giorgos Donis",
+  [
+   "Georgios Donis"
+  ]
+ ],
+ "heimir-gudjonsson": [
+  "Heimir Gudjonsson",
+  [
+   "Heimir Gujonsson"
+  ]
+ ],
+ "hong-myung-bo": [
+  "Hong Myung-bo",
+  [
+   "Myung-bo Hong"
+  ]
+ ],
+ "huh-jung-moo": [
+  "Huh Jung-moo",
+  [
+   "Jung-moo Huh"
+  ]
+ ],
+ "igor-dobrovolski": [
+  "Igor Dobrovolski",
+  [
+   "Igor Dobrovolskiy"
+  ]
+ ],
+ "ilias-charalampous": [
+  "Elias Charalambous",
+  [
+   "Ilias Charalampous"
+  ]
+ ],
+ "john-heitinga": [
+  "John Heitinga",
+  [
+   "Johnny Heitinga"
+  ]
+ ],
+ "jose-gomes": [
+  "José Gomes",
+  [
+   "José Manuel Gomes"
+  ]
+ ],
+ "jose-luis-mendilibar": [
+  "José Luis Mendilibar",
+  [
+   "Luis Mendilibar Jose"
+  ]
+ ],
+ "kim-ho": [
+  "Kim Ho",
+  [
+   "Ho Kim"
+  ]
+ ],
+ "kim-jong-hun": [
+  "Kim Jong-hun",
+  [
+   "Jong-hun Kim"
+  ]
+ ],
+ "kim-jung-nam": [
+  "Kim Jung-nam",
+  [
+   "Jung-nam Kim"
+  ]
+ ],
+ "kjetil-rekdal": [
+  "Kjetil Rekdal",
+  [
+   "Kjetil André Rekdal"
+  ]
+ ],
+ "leonid-slutsky": [
+  "Leonid Slutsky",
+  [
+   "Leonid Slutski",
+   "Leonid Slutskiy"
+  ]
+ ],
+ "marcelino": [
+  "Marcelino García Toral",
+  [
+   "Marcelino"
+  ]
+ ],
+ "murad-musayev": [
+  "Murad Musayev",
+  [
+   "Murad Musaev"
+  ]
+ ],
+ "ole-gunnar-solskjaer": [
+  "Ole Gunnar Solskjær",
+  [
+   "Ole Gunnar Solskjaer",
+   "Ole Gunnar Solskjr"
+  ]
+ ],
+ "oleg-blokhin": [
+  "Oleh Blokhin",
+  [
+   "Oleg Blokhin"
+  ]
+ ],
+ "rafael-benitez": [
+  "Rafael Benítez",
+  [
+   "Rafa Benítez"
+  ]
+ ],
+ "roman-hryhorchuk": [
+  "Roman Hryhorchuk",
+  [
+   "Roman Grygorchuk"
+  ]
+ ],
+ "sergei-gurenko": [
+  "Sergei Gurenko",
+  [
+   "Sergey Gurenko"
+  ]
+ ],
+ "shin-tae-yong": [
+  "Shin Tae-yong",
+  [
+   "Tae-yong Shin"
+  ]
+ ],
+ "sofronis-avgousti": [
+  "Sofronis Avgousti",
+  [
+   "Sofronios Avgousti"
+  ]
+ ],
+ "steve-cherundolo": [
+  "Steve Cherundolo",
+  [
+   "Steven Cherundolo"
+  ]
+ ],
+ "valeri-karpin": [
+  "Valeri Karpin",
+  [
+   "Valeriy Karpin"
+  ]
+ ],
+ "valeriy-lobanovskyi": [
+  "Valeriy Lobanovskyi",
+  [
+   "Valeri Lobanovsky"
+  ]
+ ],
+ "vladimir-gazayev": [
+  "Vladimir Gazzaev",
+  [
+   "Vladimir Gazzayev"
+  ]
+ ],
+ "xisco-munoz": [
+  "Xisco Muñoz",
+  [
+   "Xisco"
+  ]
+ ],
+ "yuri-semin": [
+  "Yuri Semin",
+  [
+   "Yuriy Semin"
+  ]
+ ],
+ "zekirija-ramadani": [
+  "Zekirija Ramadani",
+  [
+   "Zekirija Ramadan"
+  ]
+ ],
+ "adolfo-baines-pilart": [
+  "Adolfo Baines Pilart",
+  [
+   "Adolfo Baines"
+  ]
+ ],
+ "adrie-koster": [
+  "Adrie Koster",
+  [
+   "Adrie Koster (a.i.)"
+  ]
+ ],
+ "agust-gylfason": [
+  "Ágúst Gylfason",
+  [
+   "Ágúst Thór Gylfason"
+  ]
+ ],
+ "alexandr-moskalenko": [
+  "Alexandr Moskalenko",
+  [
+   "Aleksandr Moskalenko"
+  ]
+ ],
+ "aleksey-petrushin": [
+  "Aleksey Petrushin",
+  [
+   "Alexey Petrushin"
+  ]
+ ],
+ "andrei-karpovich": [
+  "Andrei Karpovich",
+  [
+   "Andrey Karpovich"
+  ]
+ ],
+ "andrei-talalaev": [
+  "Andrei Talalaev",
+  [
+   "Andrey Talalaev"
+  ]
+ ],
+ "angel-guillermo-hoyos": [
+  "Ángel Guillermo Hoyos",
+  [
+   "Guillermo Hoyos",
+   "Guillermo Hoyos Angel"
+  ]
+ ],
+ "barak-yitzhaki": [
+  "Barak Yitzhaki",
+  [
+   "Barak Itzhaki"
+  ]
+ ],
+ "bartosz-grzelak": [
+  "Bartosz Grzelak",
+  [
+   "Bartozs Grzelak"
+  ]
+ ],
+ "bjarte-lunde-aarsheim": [
+  "Bjarte Lunde Aarsheim",
+  [
+   "Bjarte Aarsheim"
+  ]
+ ],
+ "carlos-alos-ferrer": [
+  "Carlos Alós Ferrer",
+  [
+   "Carlos Alós"
+  ]
+ ],
+ "david-campana-piquer": [
+  "David Campaña Piquer",
+  [
+   "David Campaña"
+  ]
+ ],
+ "dirk-kuyt": [
+  "Dirk Kuyt",
+  [
+   "Dirk Kuijt"
+  ]
+ ],
+ "dmitri-alenichev": [
+  "Dmitri Alenichev",
+  [
+   "Dmitriy Alenichev"
+  ]
+ ],
+ "dmitri-cheryshev": [
+  "Dmitri Cheryshev",
+  [
+   "Dmitriy Cheryshev"
+  ]
+ ],
+ "dmitri-gunko": [
+  "Dmitri Gunko",
+  [
+   "Dmitriy Gunko",
+   "Dmitry Gunko"
+  ]
+ ],
+ "dmitri-khokhlov": [
+  "Dmitri Khokhlov",
+  [
+   "Dmitriy Khokhlov"
+  ]
+ ],
+ "dmitri-kirichenko": [
+  "Dmitri Kirichenko",
+  [
+   "Dmitriy Kirichenko"
+  ]
+ ],
+ "dmitry-molosh": [
+  "Dmitry Molosh",
+  [
+   "Dmitriy Molosh"
+  ]
+ ],
+ "felipe-jorge-loureiro": [
+  "Felipe Jorge Loureiro",
+  [
+   "Felipe Loureiro"
+  ]
+ ],
+ "frederik-vanderbiest": [
+  "Frederik Vanderbiest",
+  [
+   "Frédéric Vanderbiest"
+  ]
+ ],
+ "grigori-babayan": [
+  "Grigori Babayan",
+  [
+   "Grigoriy Babayan"
+  ]
+ ],
+ "hans-erik-odegaard": [
+  "Hans Erik Ødegaard",
+  [
+   "Hans Odegaard"
+  ]
+ ],
+ "hernan-dario-gomez": [
+  "Hernán Darío Gómez",
+  [
+   "Hernán Gómez"
+  ]
+ ],
+ "james-kwesi-appiah": [
+  "James Kwesi Appiah",
+  [
+   "Kwesi Appiah"
+  ]
+ ],
+ "javier-munoz-arevalo": [
+  "Javier Muñoz Arévalo",
+  [
+   "Javier Muñoz"
+  ]
+ ],
+ "jesus-casas-garcia": [
+  "Jesús Casas García",
+  [
+   "Jesús Casas"
+  ]
+ ],
+ "jose-bordalas": [
+  "José Bordalás",
+  [
+   "Jose Bordalas Jimenez"
+  ]
+ ],
+ "juan-jose-bezares": [
+  "Juan José Bezares",
+  [
+   "Juan Bezares"
+  ]
+ ],
+ "kirill-alshevsky": [
+  "Kirill Alshevsky",
+  [
+   "Kirill Alshevskiy"
+  ]
+ ],
+ "luis-aragones": [
+  "Luis Aragonés",
+  [
+   "Luis Aragonés Suárez"
+  ]
+ ],
+ "luis-oliveira-goncalves": [
+  "Luís Oliveira Gonçalves",
+  [
+   "Luís de Oliveira Gonçalves"
+  ]
+ ],
+ "makram-daboub": [
+  "Makram Daboub",
+  [
+   "Makram Dabboub"
+  ]
+ ],
+ "miguel-gamondi": [
+  "Miguel Gamondi",
+  [
+   "Miguel Ángel Gamondi"
+  ]
+ ],
+ "olafur-kristjansson": [
+  "Ólafur Kristjánsson",
+  [
+   "Ólafur Helgi Kristjánsson"
+  ]
+ ],
+ "raul-obiols": [
+  "Raul Obiols",
+  [
+   "Raul Obiols Rodríguez"
+  ]
+ ],
+ "raul-procopio-baizan": [
+  "Raúl Procopio Baizán",
+  [
+   "Raúl Procopio"
+  ]
+ ],
+ "ronny-levy": [
+  "Ronny Levy",
+  [
+   "Roni Levy"
+  ]
+ ],
+ "sergei-borovsky": [
+  "Sergei Borovsky",
+  [
+   "Sergei Borovski",
+   "Sergey Borovskiy"
+  ]
+ ],
+ "sergei-tomarov": [
+  "Sergei Tomarov",
+  [
+   "Sergey Tomarov"
+  ]
+ ],
+ "valeri-gazzaev": [
+  "Valeri Gazzaev",
+  [
+   "Valery Gazzaev"
+  ]
+ ],
+ "vesa-vasara": [
+  "Vesa Vasara",
+  [
+   "Vesa-Pekka Vasara"
+  ]
+ ],
+ "vitaly-zhukovsky": [
+  "Vitaly Zhukovsky",
+  [
+   "Vitaliy Zhukovskiy"
+  ]
+ ],
+ "vladimir-vassiljev": [
+  "Vladimir Vassiljev",
+  [
+   "Vladimir Vasiljev"
+  ]
+ ],
+ "yuri-puntus": [
+  "Yuri Puntus",
+  [
+   "Yuriy Puntus"
+  ]
+ ]
 }

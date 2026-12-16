@@ -11,6 +11,13 @@ const starKey='elo-atlas:'+mode+':stars',stars=new Set(read(starKey,[]));
 let recentFixtures=[],mergeProfileMatches=null,feedState=null,liveAppended=false,liveWeek=null;
 // Archive rows plus recent finals; recent ones carry the live (provisional) Elo change when known.
 const shownRows=()=>mergeProfileMatches&&matches?mergeProfileMatches(matches,recentFixtures,id,$('year').value):matches||[];
+// Coach for a recent result that the archive has not assigned yet: the coach of the team's latest
+// archived match, carried forward for up to 60 days (a change of coach shows once the archive catches up).
+function coachOf(m){
+ const slug=matchCoaches.get(m);if(slug||!m?.[11])return slug;
+ let last=null;for(const [match,s] of matchCoaches)if(!last||match[0]>last[0][0])last=[match,s];
+ return last&&Date.parse(m[0])-Date.parse(last[0][0])<=60*86400000&&m[0]>=last[0][0]?last[1]:undefined;
+}
 const latestYear=()=>$('year').value===String(meta[mode].at(-1));
 let opponentIds,coachCatalog=null,matchCoaches=new Map(),rates,range=5,limit=25,team,historyData,allMatches,meta,matches,points,asOf,graphInfo,rankText,rankScope,revision=0;
 if([1,5,10,50].includes(Number(q.get('range'))))range=Number(q.get('range'));
@@ -94,9 +101,9 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
  orderByColumn(list,matchOrder,(m,i)=>{
   const fields=[m[0],m[1]||'—',competitionName(m[2]),venue(m[3]),m[4]-m[5],m[6]];
   if(!national)fields.push(m[9]?m[7]:null);
-  fields.push(m[8],coachCatalog?.names[matchCoaches.get(m)]||null);return fields[i];
+  fields.push(m[8],coachCatalog?.names[coachOf(m)]||null);return fields[i];
  });
- text('count',list.length);$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell();if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')]));const slug=matchCoaches.get(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
+ text('count',list.length);$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell();if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')]));const slug=coachOf(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
  $('more').hidden=limit>=list.length;
 }
 function renderGraph(){

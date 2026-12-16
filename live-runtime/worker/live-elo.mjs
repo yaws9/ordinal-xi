@@ -17,19 +17,22 @@ export function resolveRows(rows,index,name,country){
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
 export const ELO_INPUTS='names-4:manual-'+MANUAL_RESULTS.length;
+// One club lookup for the Elo replay and the team pages: archive name, alias, unique prefix in the
+// league's country; same-name clubs (Liverpool, Nacional...) settled by league country, and for
+// UEFA competitions by dropping clubs outside UEFA.
+export function lookupClub(rows,index,name,league){
+ const country=DOMESTIC[league];
+ const all=resolveRows(rows,index,name,country);
+ if(all.length<2)return all;
+ return all.filter(r=>country?r[1]===country:UEFA_CUPS.has(league)?!OUTSIDE_UEFA.has(r[1]):true);
+}
 export function replay(fixtures,base,mode){
  const rows=structuredClone(base.rows),index=new Map();
  // Normalise each archive name once; identical matching to filtering rows by norm().
  for(const r of rows){const k=norm(r[0]);if(!index.has(k))index.set(k,[]);index.get(k).push(r);}
  // Same club name in two countries (Liverpool, Nacional, Al Ittihad...): use the
  // league's country, and for UEFA competitions drop non-European candidates.
- const lookup=(name,league)=>{
-  // The archive's own name first; the alias only when the provider spells it differently.
-  const country=DOMESTIC[league];
-  let all=resolveRows(rows,index,name,country);
-  if(all.length<2)return all;
-  return all.filter(r=>country?r[1]===country:UEFA_CUPS.has(league)?!OUTSIDE_UEFA.has(r[1]):true);
- };
+ const lookup=(name,league)=>lookupClub(rows,index,name,league);
  const skipped=[],applied=[];
  // Replay from immutable archive on each pass: corrections replace, never add twice.
  const unique=new Map(fixtures.map(m=>[m.id,m]));

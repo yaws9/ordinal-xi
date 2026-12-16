@@ -1,0 +1,81 @@
+"""Apply coach-merges.json to web/coach-data, then rebuild the rankings.
+
+full: every match of a spelling moves to the canonical coach; the old slug becomes an alias
+(old links keep working) and the spelling is recorded in coach-identities.json for rebuilds.
+team: only the matches at one team move (a short name used by several people).
+Idempotent: running it again changes nothing.
+"""
+import glob, json, os, sys
+from pathlib import Path
+root = Path(__file__).resolve().parents[1]
+D = root / 'web' / 'coach-data'
+rd = lambda p: json.loads(Path(p).read_text())
+def wr(p, d): Path(p).write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+cfg = rd(root / 'coach-merges.json')
+index = rd(D / 'index.json')
+names, aliases = index['names'], index.setdefault('aliases', {})
+pdir = D / 'people'
+def person(s):
+    p = pdir / f'{s}.json'
+    return rd(p) if p.exists() else {'teams': {}, 'career': [], 'wiki': None}
+moved = 0
+def move_team(src, dst, team_id):
+    """Move src's matches at team_id to dst in people files and the team's assignment table."""
+    global moved
+    a, b = person(src), person(dst)
+    if team_id not in a['teams']:
+        return
+    mode, tname, idx = a['teams'].pop(team_id)
+    cur = b['teams'].setdefault(team_id, [mode, tname, []])
+    cur[2] = sorted(set(cur[2]) | set(idx))
+    t = D / 'teams' / f'{team_id}.json'
+    if t.exists():
+        tab = rd(t)
+        for k, v in tab.items():
+            if v == src:
+                tab[k] = dst; moved += 1
+        wr(t, tab)
+    wr(pdir / f'{dst}.json', b); wr(pdir / f'{src}.json', a)
+    return tname
+cup_renames = []  # (src, dst, team name or None)
+for src, dst in cfg['full'].items():
+    if src not in names and not (pdir / f'{src}.json').exists():
+        continue
+    for team_id in list(person(src)['teams']):
+        move_team(src, dst, team_id)
+    a, b = person(src), person(dst)
+    if not b.get('wiki') and a.get('wiki'): b['wiki'] = a['wiki']
+    if not b.get('career') and a.get('career'): b['career'] = a['career']
+    wr(pdir / f'{dst}.json', b)
+    (pdir / f'{src}.json').unlink(missing_ok=True)
+    old_name = names.pop(src, None)
+    aliases[src] = dst
+    for k, v in list(aliases.items()):
+        if v == src: aliases[k] = dst
+    cup_renames.append((src, dst, None))
+    ids = root / 'coach-identities.json'
+    ident = rd(ids)
+    entry = ident.setdefault(dst, [names.get(dst, dst), []])
+    if old_name and old_name not in entry[1] and old_name != entry[0]:
+        entry[1].append(old_name)
+    ids.write_text(json.dumps(ident, ensure_ascii=False, indent=1))
+for src, team_name, dst in cfg['team']:
+    team_id = next((k for k, v in person(src)['teams'].items() if v[1] == team_name), None)
+    if not team_id:
+        continue
+    move_team(src, dst, team_id)
+    cup_renames.append((src, dst, team_name))
+    if not person(src)['teams']:
+        (pdir / f'{src}.json').unlink(missing_ok=True); names.pop(src, None); aliases[src] = dst
+for cup in glob.glob(str(D / 'cups' / '*.json')):
+    data, changed = rd(cup), False
+    for key, coach in data.items():
+        for src, dst, team in cup_renames:
+            if coach == src and (team is None or key.split('|')[1] == team):
+                data[key] = dst; changed = True
+    if changed: wr(cup, data)
+wr(D / 'index.json', index)
+sys.path.insert(0, str(root))
+from coach_rankings import build_rankings
+build_rankings(root / 'web')
+print('matches reassigned:', moved, '| coaches now:', len(names))
