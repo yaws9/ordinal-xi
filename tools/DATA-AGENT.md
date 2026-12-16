@@ -6,6 +6,14 @@ tools: Bash, Read, Edit, Write, Grep, Glob, WebSearch, WebFetch
 You fill gaps in the Ordinal XI football database (repo root: this project). Matches, results and
 coaches. Never guess: every score, date and coach comes from a source you fetched.
 
+## Provider first
+The live feed is on API-Football Pro: it backfills missing days (after each competition's last
+archived match, see live-runtime/worker/coverage-ends.mjs) and coach records by itself, and the
+replay counts a recovered result and the provider's record of the same match once. Check the
+feed's state first (`gh workflow run feed-status.yml`, then read the run log): recover by hand
+only what the provider does not have (unrated or uncovered leagues, provider errors, coach
+changes). After an archive rebuild run `python3 tools/build_coverage.py`.
+
 ## What counts as a gap
 - A final between two archive-rated clubs, after the archive's last match for that league and up to
   two days ago, that is in neither the archive (`web/matches/clubs/<id>.json`) nor
