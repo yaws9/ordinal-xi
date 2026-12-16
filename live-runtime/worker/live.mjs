@@ -2,7 +2,7 @@ import {relevant,CLUB_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,ELO_INPUTS} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
-import {plan,used,inPlay,LIMIT,DAY,MIN} from './planner.mjs';
+import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
 import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
 export {isoDay};
 // Provider credentials stay in the Worker environment. Visitors only read.
@@ -57,13 +57,24 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(['provider_quota_exhausted','provider_rate_limited','provider_plan_restricted'].includes(state.error))state.error=null;}
  delete state.quotaDay;if(state.error==='provider_quota_exhausted'&&state.dailyLimitDay!==day)state.error=null;
  if(state.dailyLimitDay===day)return {cached:true,error:'provider_quota_exhausted',nextAttempt:Date.parse(day)+DAY};
+ // Once a day: read the subscription (the status endpoint is not counted in the daily quota).
+ // A paid plan lifts the free plan's date window, so every job that backed off is opened again.
+ if(env.PLAN_CHECK&&state.planDay!==day){
+  state.planDay=day;
+  try{const r=await fetcher(API+'status',{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});const s=(await r.json())?.response;
+   const name=s?.subscription?.plan,limit=Number(s?.requests?.limit_day);
+   if(name){const upgraded=!/free/i.test(name)&&(!state.plan||/free/i.test(state.plan));state.plan=name;state.dailyLimit=limit||null;
+    if(upgraded){delete state.coachBlockedUntil;delete state.futureDenied;delete state.gapRetry;delete state.gapTries;if(state.backfill)delete state.backfill.blocked;
+     if(state.gapDone)for(const d of Object.keys(state.gapDone))if(state.gapDone[d]==='denied')delete state.gapDone[d];}}
+  }catch{/* keep the last known plan */}
+ }
  const today=(await read(b,'football/days/'+day+'.json')).data;
  // Dates the Elo replay needs (after the archive baseline, before yesterday) that were never fetched.
  if(state.gapDone)for(const [d,v] of Object.entries(state.gapDone))if(v==='denied'&&!state.gapTries?.[d])delete state.gapDone[d];
  const gaps=[];for(let t=Date.parse(clubBaseline())+DAY;t<=now-2*DAY&&gaps.length<40;t+=DAY){const d=isoDay(t);if(!state.gapDone?.[d]&&!(state.gapRetry?.[d]>now))gaps.push(d);}
  const p=plan(state,now,today?.fixtures||[],gaps);
  let job=p.job;
- if(!job&&manual&&LIMIT-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
+ if(!job&&manual&&limitOf(state)-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
  // Spare requests: decide the concrete target before reserving quota.
  if(job?.type==='spare'){
   if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;

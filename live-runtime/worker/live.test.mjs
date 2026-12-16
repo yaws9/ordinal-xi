@@ -140,3 +140,14 @@ test('a plan or rate-limit error never shuts the feed for the day', async()=>{
  assert.equal(r({requests:'You have reached the request limit for the day'}),'provider_quota_exhausted');
  assert.equal(r({token:'Error/Missing application key.'}),'provider_auth_failed');
 });
+test('a paid plan, read from the status endpoint, reopens backed-off jobs and raises the budget',async()=>{
+ const env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k',PLAN_CHECK:'1'};
+ env.BUCKET.items.set('football/control.json',{etag:'e0',value:JSON.stringify({day:'2026-12-15',plan:'Free',coachBlockedUntil:T('2026-12-20T00:00:00Z'),backfill:{cursor:'2026-12-05',blocked:{date:'2026-12-06',code:'provider_plan_restricted'}},gapDone:{'2026-12-07':'denied'}})});
+ const api=provider(saturday('2026-12-16',0));let statusCalls=0;
+ const fetcher=(u,t)=>{if(u.endsWith('/status')){statusCalls++;return Response.json({errors:[],response:{subscription:{plan:'Pro',active:true},requests:{current:3,limit_day:7500}}})}return api.fetcher(u,t)};
+ const t=T('2026-12-16T09:00:00Z');await refresh(env,t,u=>fetcher(u,t));await refresh(env,t+5*M,u=>fetcher(u,t+5*M));
+ const c=env.BUCKET.read('football/control.json');
+ assert.equal(statusCalls,1,'status read once a day');assert.equal(c.plan,'Pro');assert.equal(c.dailyLimit,7500);
+ assert.equal(c.coachBlockedUntil,undefined);assert.equal(c.backfill.blocked,undefined);assert.notEqual(c.gapDone['2026-12-07'],'denied');
+ const {limitOf}=await import('./planner.mjs');assert.equal(limitOf(c),270);assert.equal(limitOf({}),LIMIT);
+});

@@ -33,6 +33,9 @@
   // quiet wakes cost one R2 read; leftover quota goes to coaches and history.
   "triggers": { "crons": ["*/5 * * * *"] },
 
+  // Read the API plan once a day and size the request budget to it (live.mjs).
+  "vars": { "PLAN_CHECK": "1" },
+
   "observability": { "enabled": true }
 
   // Secrets (never in this file):  npx wrangler secret put API_FOOTBALL_KEY

@@ -10,7 +10,7 @@
 //      for the target competitions, then historical dates going backwards
 import {relevant} from './cadence.mjs';
 import {isoDay} from './db.mjs';
-export const LIMIT=88,RESERVE=3,MIN=60000,H=3600000,DAY=86400000;
+export const LIMIT=88,RESERVE=3,MAX_JOBS=270,MIN=60000,H=3600000,DAY=86400000;
 export const LIVE_MIN=5*MIN,DISCOVERY=3*H,FUTURE_DAYS=7,FUTURE_STALE=48*H,MATCH=130*MIN,STALL=4*H;
 export const INPLAY=new Set(['1H','HT','2H','ET','BT','P','INT','LIVE','SUSP']);
 const PENDING=new Set(['NS','TBD']);
@@ -28,6 +28,9 @@ export function liveLeft(fixtures,now){
  for(const [a,b] of spans){const s=Math.max(a,end),e=Math.min(b,midnight);if(e>s){total+=e-s;end=e}}
  return total;
 }
+// Daily request budget: the plan's own daily limit when the provider reported it (PLAN_CHECK),
+// less a safety margin, capped by what one job per 5-minute wake can use; the free plan otherwise.
+export function limitOf(state){const d=state?.dailyLimit;return d>100?Math.min(d-12,MAX_JOBS):LIMIT}
 export function used(state,now){return state.day===isoDay(now)?state.requests||0:0}
 export function futureDates(state,now){
  const out=[];for(let i=1;i<=FUTURE_DAYS;i++){const d=isoDay(now+i*DAY);if(!(now-(state.future?.[d]||0)<FUTURE_STALE)&&!(state.futureDenied?.[d]>now))out.push(d)}
@@ -36,7 +39,7 @@ export function futureDates(state,now){
 // -> {job:{type,date?}|null, spare, live, nextAttempt}
 export function plan(state,now,fixtures,gaps=[]){
  const day=isoDay(now),midnight=(Math.floor(now/DAY)+1)*DAY;
- const remaining=LIMIT-RESERVE-used(state,now);
+ const remaining=limitOf(state)-RESERVE-used(state,now);
  const target=fixtures.filter(relevant),live=target.some(m=>inPlay(m,now));
  const left=liveLeft(target,now),liveNeed=Math.ceil(left/LIVE_MIN);
  const discoveryNeed=Math.ceil((midnight-now)/DISCOVERY),future=futureDates(state,now);

@@ -16,6 +16,12 @@ coaches. Never guess: every score, date and coach comes from a source you fetche
   `web/coach-data/changes.json`.
 - Any ❌ in `node tools/audit.mjs` (if the live site is unreachable from here, work from the files).
 
+## National teams
+After each international window, compare the nations archive (`web/matches/nations/`) with
+https://raw.githubusercontent.com/martj42/international_results/master/results.csv (CC0). There
+is no tool yet to append national results: if finals are missing, say so in the report with the
+count and date range instead of editing files by hand.
+
 ## Order
 Today backwards; strongest league first: the 9 core competitions, then England 2–4, Portugal,
 Netherlands, Belgium, Scotland, Brazil, Argentina, Saudi Arabia, Mexico, Egypt, USA, the rest of
