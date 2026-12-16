@@ -3,10 +3,10 @@ import {MANUAL_RESULTS} from './manual-results.mjs';
 import {reconcile} from './reconcile.mjs';
 import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
-import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
+import {ELO_CLUB_LEAGUES as CLUB_LEAGUES,NATIONAL_LEAGUES,ELO_DOMESTIC,CORE_ELO_LEAGUES} from './cadence.mjs';
 export const aliases={'Lyon':'Olympique Lyon','Marseille':'Olympique Marseille','Stade Brestois 29':'Brest','SC Freiburg':'Freiburg','VfB Stuttgart':'Stuttgart','1899 Hoffenheim':'Hoffenheim','FSV Mainz 05':'Mainz 05','Borussia Mönchengladbach':"Borussia M'gladbach",'1. FC Köln':'1 FC Koeln','AS Roma':'Roma','Alaves':'Deportivo Alavés','Erzurumspor FK':'BB Erzurumspor','Celta Vigo':'Celta de Vigo','AC Milan':'Milan','Inter Milan':'Inter','Rizespor':'Rizespor','Çaykur Rizespor':'Rizespor','Basaksehir':'İstanbul Başakşehir','Istanbul Basaksehir':'İstanbul Başakşehir','Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
-const DOMESTIC={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'},UEFA_CUPS=new Set([2,3,848]);
+const DOMESTIC=ELO_DOMESTIC,UEFA_CUPS=new Set([2,3,848]);
 const OUTSIDE_UEFA=new Set(['brazil','argentina','uruguay','ecuador','colombia','chile','peru','paraguay','bolivia','venezuela','mexico','united-states','canada','saudi-arabia','egypt','korea-republic','australia','new-zealand']);
 // Archive rows for a provider team name: exact archive name, then the alias, then (within one
 // country) a unique archive club whose name begins with the provider's short form or vice versa.
@@ -16,7 +16,7 @@ export function resolveRows(rows,index,name,country){
  return all;
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
-export const ELO_INPUTS='names-4:manual-'+MANUAL_RESULTS.length;
+export const ELO_INPUTS='leagues-1:manual-'+MANUAL_RESULTS.length;
 // One club lookup for the Elo replay and the team pages: archive name, alias, unique prefix in the
 // league's country; same-name clubs (Liverpool, Nacional...) settled by league country, and for
 // UEFA competitions by dropping clubs outside UEFA.
@@ -40,7 +40,7 @@ export function replay(fixtures,base,mode){
  for(const m of games){
   if(!['FT','AET'].includes(m.status))continue; // PEN excluded, matching archive convention
   const h=lookup(m.home.name,m.league.id),a=lookup(m.away.name,m.league.id);
-  if(h.length!==1||a.length!==1||h[0][6]===a[0][6]){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,date:m.date,reason:'unmapped_or_ambiguous_team'});continue;}
+  if(h.length!==1||a.length!==1||h[0][6]===a[0][6]){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,leagueId:m.league.id,date:m.date,reason:'unmapped_or_ambiguous_team',core:CORE_ELO_LEAGUES.has(m.league.id)});continue;}
   const goals=m.status==='AET'?m.score?.extratime:m.goals;
   if(!Number.isInteger(goals?.home)||!Number.isInteger(goals?.away))continue;
   // National neutral venue is not supplied by the compact feed: do not assume home advantage.

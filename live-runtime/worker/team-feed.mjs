@@ -1,9 +1,9 @@
 import clubs from './ratings.mjs';
 import nations from './nation-ratings.mjs';
 import verified from './verified-results.mjs';
-import {CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
+import {ELO_CLUB_LEAGUES as CLUB_LEAGUES,NATIONAL_LEAGUES,ELO_DOMESTIC} from './cadence.mjs';
 import {lookupClub} from './live-elo.mjs';
-const domestic={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey'};
+const domestic=ELO_DOMESTIC;
 const competition={...domestic,2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
 const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Paris Saint-Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Istanbul Basaksehir':'İstanbul Başakşehir','Başakşehir':'İstanbul Başakşehir','USA':'United States','Türkiye':'Turkey','Korea Republic':'South Korea'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');

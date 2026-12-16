@@ -30,7 +30,7 @@ check('Feed reaches the provider', feed);
 // 2. Elo replay: recent, nothing skipped (a skip = a team name that matches no archive club).
 const replay = [];
 if (now - Date.parse(elo.updatedAt) > 26 * 3600000) replay.push('live Elo not recomputed since ' + elo.updatedAt);
-for (const s of clubs.skipped) replay.push(`skipped ${s.date.slice(0, 10)} ${s.home} – ${s.away} (${s.league}): ${s.reason}`);
+for (const s of clubs.skipped.filter(s => s.core !== false)) replay.push(`skipped ${s.date.slice(0, 10)} ${s.home} – ${s.away} (${s.league}): ${s.reason}`);
 check('Every final reaches the Elo replay', replay);
 
 // 3. Completeness per day since the archive date: finished target matches in the day files must be
