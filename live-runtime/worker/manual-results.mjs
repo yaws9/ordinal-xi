@@ -328,4 +328,7 @@ export const MANUAL_RESULTS=[
  G(-20261203501,307,"2026-12-03T18:00:00Z","Al Hilal FC",3,0,"Al Diriyah"),
  G(-20261203502,307,"2026-12-03T15:30:00Z","Al Taawoun",2,1,"Abha"),
  G(-20261203503,307,"2026-12-03T15:30:00Z","Al Shabab",1,0,"Al Ettifaq"),
+ // Portugal 30 Nov 2026 (two sources each: statz/oddslot, Sofascore/oddslot)
+ G(-20261130501,94,"2026-11-30T20:15:00Z","Benfica",4,0,"Famalicão"),
+ G(-20261130502,94,"2026-11-30T20:15:00Z","Casa Pia",1,1,"Sporting Braga"),
 ];
