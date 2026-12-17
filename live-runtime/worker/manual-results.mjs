@@ -481,4 +481,7 @@ export const MANUAL_RESULTS=[
  // Liga MX Clausura 2026 quarterfinal first legs: Tigres 3-1 (tusbuenasnoticias.com, adn40.mx, tvazteca.com), Toluca 0-1 (tusbuenasnoticias.com, abcnoticias.mx, tvazteca.com); TUDN matchday 17 overlap 3, 0 different
  G(-20260502501,262,"2026-05-02T23:00:00Z","Tigres UANL",3,1,"Guadalajara"),
  G(-20260504501,262,"2026-05-04T01:15:00Z","Toluca",0,1,"Pachuca"),
+ // Liga MX Clausura 2026 quarterfinal second legs: Guadalajara 2-0 (rpp.pe, cronica.com.mx), Pachuca 2-0 (telemundo.com, unotv.com, abcnoticias.mx); aggregates 3-3 and 3-0 match the recorded first legs
+ G(-20260510501,262,"2026-05-10T01:07:00Z","Guadalajara",2,0,"Tigres UANL"),
+ G(-20260510502,262,"2026-05-10T23:00:00Z","Pachuca",2,0,"Toluca"),
 ];
