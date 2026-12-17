@@ -478,4 +478,7 @@ export const MANUAL_RESULTS=[
  F(-20261210506,233,"2026-12-10T15:00:00Z","Asyut Petroleum",0,2,"ZED FC"),
  F(-20261210507,233,"2026-12-10T15:00:00Z","Abou Qir Fertilizers",1,0,"Smouha"),
  F(-20261210508,233,"2026-12-10T17:00:00Z","Ghazl El Mehalla",1,2,"Al Ahly"),
+ // Liga MX Clausura 2026 quarterfinal first legs: Tigres 3-1 (tusbuenasnoticias.com, adn40.mx, tvazteca.com), Toluca 0-1 (tusbuenasnoticias.com, abcnoticias.mx, tvazteca.com); TUDN matchday 17 overlap 3, 0 different
+ G(-20260502501,262,"2026-05-02T23:00:00Z","Tigres UANL",3,1,"Guadalajara"),
+ G(-20260504501,262,"2026-05-04T01:15:00Z","Toluca",0,1,"Pachuca"),
 ];

@@ -1,5 +1,31 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
- "names": {},
- "teams": {}
+ "names": {
+  "alan-sheehan": "Alan Sheehan",
+  "pepe-contreras": "Pepe Contreras",
+  "francis-bravo": "Francis Bravo"
+ },
+ "teams": {
+  "3c9525e3393a2443": [
+   [
+    "2026-12-09",
+    "alan-sheehan",
+    "https://www.the42.ie/alan-sheehan-lincoln-city-stoke-7253847-Dec2026/"
+   ]
+  ],
+  "79b741f6af457665": [
+   [
+    "2026-12-11",
+    "pepe-contreras",
+    "https://noticiasciudadanas.com/el-elche-frena-al-sevilla-en-el-estreno-de-pepe-contreras/"
+   ]
+  ],
+  "910a80f25c09dd58": [
+   [
+    "2026-12-12",
+    "francis-bravo",
+    "https://www.futbolfantasy.com/laliga/noticias/157284-francis-bravo-analiza-la-goleada-habla-de-su-continuidad-las-protestas-y-el-debut-de-scar-gon"
+   ]
+  ]
+ }
 }
