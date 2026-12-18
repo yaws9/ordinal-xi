@@ -137,6 +137,9 @@ for (const [team, list] of Object.entries(changes.teams || {})) for (const [from
   if (!(from > baseline)) coach.push(`coach change ${team} ${slug}: ${from} is not after the archive date`);
   if (!/^https?:\/\//.test(source || '')) coach.push(`coach change ${team} ${slug} ${from}: no source`);
 }
+// Scraped placeholders ('Image TBD', a Wikidata blank node, 'X 1986–1987 with Y') are not people.
+for (const [slug, name] of Object.entries(index.names))
+  if (/^https?:|\bTB[AD]\b|\bimage\b|\d{4}|\bwith\b|\bvacant\b|\bunknown\b/i.test(name)) coach.push(`coach key ${slug}: "${name}" is not a person's name`);
 check('One key per coach', coach);
 
 // 6b. One head coach at a time: two keys alternating at one team (A, B, A, B…) is either one person
