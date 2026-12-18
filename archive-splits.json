@@ -1,0 +1,137 @@
+{
+ "note": "Archive IDs that hold two clubs (or duplicated records): matches a day apart in the same league, or the club playing itself. They need an archive split (rebuild); until then the audit lists them without failing. Guadalajara = Chivas + Atlas.",
+ "ids": {
+  "b566ef8bf1e1f8ed": {
+   "name": "Guadalajara",
+   "country": "mexico",
+   "sameDayPairs": 1296,
+   "selfMatches": 180
+  },
+  "f9426e08b8575b9e": {
+   "name": "Tigres UANL",
+   "country": "mexico",
+   "sameDayPairs": 1276,
+   "selfMatches": 174
+  },
+  "fca463d60e88acae": {
+   "name": "LDU Quito",
+   "country": "ecuador",
+   "sameDayPairs": 303,
+   "selfMatches": 66
+  },
+  "5bcc7c77c736511e": {
+   "name": "Yokohama F. Marinos",
+   "country": "japan",
+   "sameDayPairs": 241,
+   "selfMatches": 36
+  },
+  "f19a13175d4f8dc6": {
+   "name": "Minerven FC",
+   "country": "venezuela",
+   "sameDayPairs": 107,
+   "selfMatches": 20
+  },
+  "373d8a2e49a6860b": {
+   "name": "Nacional Tachira",
+   "country": "venezuela",
+   "sameDayPairs": 106,
+   "selfMatches": 20
+  },
+  "4597eeb0c75e00ac": {
+   "name": "Žalgiris",
+   "country": "lithuania",
+   "sameDayPairs": 86,
+   "selfMatches": 18
+  },
+  "b6cd71cad93bcccc": {
+   "name": "Lens",
+   "country": "france",
+   "sameDayPairs": 72,
+   "selfMatches": 8
+  },
+  "7ccf95e9068d739e": {
+   "name": "Jeonnam Dragons",
+   "country": "korea-republic",
+   "sameDayPairs": 68,
+   "selfMatches": 18
+  },
+  "4b6c2d05910d1733": {
+   "name": "PSV",
+   "country": "netherlands",
+   "sameDayPairs": 52,
+   "selfMatches": 6
+  },
+  "4eccc66c54da0889": {
+   "name": "FAR Rabat",
+   "country": "morocco",
+   "sameDayPairs": 49,
+   "selfMatches": 4
+  },
+  "a1eedb65b23fd110": {
+   "name": "Borac Banja Luka",
+   "country": "bosnia-herzegovina",
+   "sameDayPairs": 41,
+   "selfMatches": 4
+  },
+  "a84d38b9bf925ff1": {
+   "name": "Kac De Kenitra",
+   "country": "morocco",
+   "sameDayPairs": 40,
+   "selfMatches": 2
+  },
+  "c40c9771d6b3f89e": {
+   "name": "Rudar Velenje",
+   "country": "slovenia",
+   "sameDayPairs": 38,
+   "selfMatches": 4
+  },
+  "59032a8b88c61472": {
+   "name": "Internacional",
+   "country": "brazil",
+   "sameDayPairs": 38,
+   "selfMatches": 4
+  },
+  "4f968a37fad49a67": {
+   "name": "Gallos Blancos",
+   "country": "mexico",
+   "sameDayPairs": 38,
+   "selfMatches": 4
+  },
+  "e8808b6119febfdf": {
+   "name": "Groningen",
+   "country": "netherlands",
+   "sameDayPairs": 32,
+   "selfMatches": 4
+  },
+  "3c8381348018eb06": {
+   "name": "Dnepr Mogilev",
+   "country": "belarus",
+   "sameDayPairs": 27,
+   "selfMatches": 4
+  },
+  "d1a2ea3ccec27d20": {
+   "name": "Suwon Bluewings",
+   "country": "korea-republic",
+   "sameDayPairs": 20,
+   "selfMatches": 32
+  },
+  "2d4c0cacd9948e4b": {
+   "name": "FK Tauras Taurage",
+   "country": "lithuania",
+   "sameDayPairs": 20,
+   "selfMatches": 4
+  },
+  "8916546b20527891": {
+   "name": "EC Vitoria Ba",
+   "country": "brazil",
+   "sameDayPairs": 17,
+   "selfMatches": 4
+  },
+  "4a4fac4b80fd2147": {
+   "name": "Dinamo Zagreb",
+   "country": "croatia",
+   "sameDayPairs": 0,
+   "selfMatches": 20
+  }
+ }
+}

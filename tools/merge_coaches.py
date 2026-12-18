@@ -94,6 +94,54 @@ for team_id, start, end, dst, _src in cfg.get('spans', []):
     cur[2] = sorted(set(cur[2]) | {int(i) for i in changed})
     wr(pdir / f'{dst}.json', b)
     if dst not in names: names[dst] = dst
+# Stand-ins: at a team where two keys alternate (>= 5 times), a run of at most 2 matches credited
+# to another coach between two matches of the same head coach (touchline ban, a UEFA-registered
+# licence holder) is credited to that head coach, as Transfermarkt does. Longer runs are left for
+# sourced spans.
+standin = cfg.get('standin_max_run', 0)
+if standin:
+    for t in sorted(glob.glob(str(D / 'teams' / '*.json'))):
+        team_id = Path(t).stem
+        mp = root / 'web' / 'matches' / 'clubs' / f'{team_id}.json'
+        if not mp.exists():
+            continue
+        tab, games = rd(t), rd(mp)
+        seq = sorted((games[int(i)][0], int(i), k) for i, k in tab.items() if int(i) < len(games))
+        flips = {}
+        for a, b, c in zip(seq, seq[1:], seq[2:]):
+            if a[2] == c[2] != b[2]:
+                pair = tuple(sorted((a[2], b[2]))); flips[pair] = flips.get(pair, 0) + 1
+        pairs = {p for p, n in flips.items() if n >= 5}
+        count = {}
+        for _, _, k in seq: count[k] = count.get(k, 0) + 1  # only the less-used key of a pair yields
+        if not pairs:
+            continue
+        changed = {}
+        i = 0
+        while i < len(seq):
+            j = i
+            while j + 1 < len(seq) and seq[j + 1][2] == seq[i][2]:
+                j += 1
+            if 0 < i and j + 1 < len(seq) and j - i + 1 <= standin:
+                head = seq[i - 1][2]
+                if seq[j + 1][2] == head and tuple(sorted((head, seq[i][2]))) in pairs and count[seq[i][2]] < count[head]:
+                    for k in range(i, j + 1):
+                        changed[str(seq[k][1])] = (seq[k][2], head)
+            i = j + 1
+        if not changed:
+            continue
+        for idx, (src, dst) in changed.items():
+            tab[idx] = dst; moved += 1
+            a = person(src)
+            if team_id in a['teams']:
+                a['teams'][team_id][2] = [x for x in a['teams'][team_id][2] if x != int(idx)]
+                if not a['teams'][team_id][2]: a['teams'].pop(team_id)
+                wr(pdir / f'{src}.json', a)
+            b = person(dst)
+            if team_id in b['teams']:
+                b['teams'][team_id][2] = sorted(set(b['teams'][team_id][2]) | {int(idx)})
+                wr(pdir / f'{dst}.json', b)
+        wr(t, tab)
 for key, name in cfg.get('names', {}).items():
     if key in names: names[key] = name
 for cup in glob.glob(str(D / 'cups' / '*.json')):

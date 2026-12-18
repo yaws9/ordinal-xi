@@ -141,8 +141,10 @@ check('One key per coach', coach);
 
 // 6b. One head coach at a time: two keys alternating at one team (A, B, A, B…) is either one person
 // under two spellings or a wrong fill. Fix with coach-merges.json (full/team, or a sourced span).
+const splits = read('archive-splits.json').ids;
 const flipsAt = [];
 for (const team of index.teams) {
+  if (splits[team]) continue; // two clubs under one ID: their coaches alternate by construction
   let all; try { all = read(`web/matches/clubs/${team}.json`); } catch { continue; }
   const seq = Object.entries(read(`web/coach-data/teams/${team}.json`)).filter(([i]) => all[+i]).map(([i, s]) => [all[+i][0], s]).sort((x, y) => x[0].localeCompare(y[0]));
   const flips = {};
@@ -169,6 +171,17 @@ const successors = new Set(['beerschot', 'csepel', 'universitateacraiova', 'wimb
 const seen = new Map(), twins = [];
 for (const [id, name, c] of teams) { const k = c + '|' + norm(name); if (seen.has(k) && ![...successors].some(s => k.includes(s))) twins.push(`${name} (${id}) and ${seen.get(k)} in ${c}`); else seen.set(k, `${name} (${id})`); }
 check('One ID per club', twins, 'New pairs only; reviewed successor clubs and the queued Guarani/Atromitos merge are excepted.');
+
+// 9. One club per archive ID: two matches a day apart in the same league, or a club playing itself,
+// means two clubs (or duplicated records) share an ID. Reviewed ones are queued for an archive split.
+const merged = [], queued = [];
+for (const [id, name, c] of teams) {
+  let all; try { all = read(`web/matches/clubs/${id}.json`); } catch { continue; }
+  let close = 0, self = 0;
+  for (let i = 0; i < all.length; i++) { if (all[i][10] === id) self++; if (i && all[i][2] === c && all[i - 1][2] === c && Date.parse(all[i][0].slice(0, 10)) - Date.parse(all[i - 1][0].slice(0, 10)) <= DAY) close++; }
+  if (self || close >= 40) (splits[id] ? queued : merged).push(`${name} (${c}, ${id}): ${close} matches a day apart, ${self} against itself`);
+}
+check('One club per archive ID', merged, `Queued for an archive split (archive-splits.json): ${queued.length} — ${queued.map(q => q.split(' (')[0]).join(', ')}.`);
 
 const failed = checks.filter(c => !c.ok);
 const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',
