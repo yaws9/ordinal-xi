@@ -1,5 +1,5 @@
 {
- "_doc": "Reviewed coach duplicates (tools/coach_duplicates.py). full: one person under two spellings, every match moves. team: a short name shared by several people; only the matches at that team move. Not merged after review: Dušan Uhrin / Dušan Uhrin Jr. (father and son), Paulo Bento / Paulo Sérgio (two coaches), Diego Flores / Rodolfo Diego Flores (unconfirmed).",
+ "_doc": "Reviewed coach duplicates (tools/coach_duplicates.py). full: one person under two spellings, every match moves. team: a short name shared by several people; only the matches at that team move. Not merged after review: Dušan Uhrin / Dušan Uhrin Jr. (father and son), Paulo Bento / Paulo Sérgio (two coaches), Diego Flores / Rodolfo Diego Flores (unconfirmed). providerLag: teams where API-Football still lists an old or misspelt coach; skipped only while the provider shows that same name.",
  "full": {
   "adolfo-baines": "adolfo-baines-pilart",
   "adrie-koster-a-i": "adrie-koster",
@@ -279,5 +279,43 @@
   "kevin-mahon": "Kevin Mahon",
   "john-sillett": "John Sillett"
  },
- "standin_max_run": 2
+ "standin_max_run": 2,
+ "providerLag": {
+  "25a0d26910338323": {
+   "provider": "Bruno Saltor",
+   "ours": "Roberto De Zerbi",
+   "source": "https://www.tottenhamhotspur.com/news/2026/march/roberto-de-zerbi-joins-as-men-s-head-coach",
+   "checked": "2026-12-19"
+  },
+  "68b0af9d16efc74c": {
+   "provider": "Jorge Maciel",
+   "ours": "Carlos Vicens",
+   "source": "https://www.ligue1.com/fr/articles/l1_article_6058-ol-carlos-vicens-nomme-entraineur",
+   "checked": "2026-12-19"
+  },
+  "989ee598a807eef9": {
+   "provider": "Hugo Oliveira",
+   "ours": "Vítor Matos",
+   "source": "https://ligue1.com/fr/articles/l1_article_6081-",
+   "checked": "2026-12-19"
+  },
+  "f72a05269b5b67ba": {
+   "provider": "Mauro Lustrinelli",
+   "ours": "Jess Thorup",
+   "source": "https://www.bundesliga.com/en/bundesliga/news/jess-thorup-appointed-union-berlin-head-coach-40211",
+   "checked": "2026-12-19"
+  },
+  "b51c28406af491db": {
+   "provider": "S. Hoeneb",
+   "ours": "Sebastian Hoeneß",
+   "source": "provider spelling of the same person (ß)",
+   "checked": "2026-12-19"
+  },
+  "db9819040c115be3": {
+   "provider": "Massimo Brambilla",
+   "ours": "Luciano Spalletti",
+   "source": "https://www.tuttomercatoweb.com/serie-a/juventus-spalletti-voci-esonero-ho-imparato-equilibrato-gioco-2285700",
+   "checked": "2026-12-19"
+  }
+ }
 }
