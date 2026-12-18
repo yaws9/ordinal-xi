@@ -1,0 +1,62 @@
+# Uptime and feed watch every 30 minutes: the public domain answers, live scores are fresh, live
+# Elo is recent. A problem opens one GitHub issue (GitHub e-mails the owner; the GitHub mobile app
+# pushes it to the phone); recovery closes it. Read-only.
+name: health
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  issues: write
+concurrency: { group: health, cancel-in-progress: true }
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check
+        id: check
+        continue-on-error: true
+        run: |
+          python3 - <<'PY' > report.md
+          import json, time, urllib.request, sys
+          def get(url):
+              last = None
+              for i in range(3):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url, headers={'cache-control': 'no-cache', 'user-agent': 'ordinal-xi-health'}), timeout=30) as r:
+                          return r.status, r.read()
+                  except Exception as e:
+                      last = e; time.sleep(10)
+              raise last
+          problems, now = [], time.time()
+          for url in ('https://ordinalxi.com/', 'https://ordinal-xi.yaws99.workers.dev/'):
+              try:
+                  s, body = get(url)
+                  if s != 200 or b'ORDINAL XI' not in body: problems.append(f'{url} answered {s} without the page')
+              except Exception as e: problems.append(f'{url} unreachable: {e}')
+          try:
+              st = json.loads(get('https://ordinal-xi.yaws99.workers.dev/api/db/status')[1])
+              age = (now * 1000 - (st.get('lastSuccess') or 0)) / 60000
+              if age > 90: problems.append(f'no successful provider request for {age:.0f} min (last error: {(st.get("providerError") or {}).get("code")})')
+              live = json.loads(get('https://ordinal-xi.yaws99.workers.dev/api/elo/live')[1])
+              gen = live.get('generatedAt') or live.get('updatedAt')
+              if gen:
+                  from datetime import datetime
+                  hours = (now - datetime.fromisoformat(gen.replace('Z', '+00:00')).timestamp()) / 3600
+                  if hours > 36: problems.append(f'live Elo last recomputed {hours:.0f} h ago')
+          except Exception as e: problems.append(f'status endpoints failed: {e}')
+          print('# Ordinal XI sağlık kontrolü\n')
+          print('\n'.join(f'- ❌ {p}' for p in problems) or '- ✅ hepsi çalışıyor')
+          sys.exit(1 if problems else 0)
+          PY
+      - name: Report
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          cat report.md
+          title="Site/feed sorunu"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ "${{ steps.check.outcome }}" = "failure" ]; then
+            if [ -z "$open" ]; then gh issue create --title "$title" --body-file report.md; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Düzeldi: $(date -u +%F' '%H:%M) UTC"
+          fi
