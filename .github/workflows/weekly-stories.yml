@@ -6,6 +6,7 @@ on:
     - cron: '7 6 * * 1'   # Monday 09:07 Istanbul
   workflow_dispatch:
 permissions:
+  contents: read
   issues: write
 jobs:
   stories:
