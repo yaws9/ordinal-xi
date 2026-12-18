@@ -17,4 +17,5 @@ python3 tools/remap_coach_rows.py "$SRC/old-matches" ${SPLITS:+--splits "$SPLITS
 python3 tools/merge_coaches.py
 python3 coach_rankings.py
 python3 tools/build_coverage.py
+python3 tools/backtest.py
 python3 build_cloudflare.py
