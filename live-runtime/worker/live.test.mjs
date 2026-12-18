@@ -153,7 +153,7 @@ test('a paid plan, read from the status endpoint, reopens backed-off jobs and ra
 });
 test('a recovered result and the provider fixture for the same match count once',async()=>{
  const {replay}=await import('./live-elo.mjs');const clubs=(await import('./ratings.mjs')).default;
- const base={id:-1,date:'2026-12-13T15:00:00Z',status:'FT',league:{id:39,name:''},home:{id:null,name:'Arsenal'},away:{id:null,name:'Chelsea'},goals:{home:2,away:1},score:{extratime:{home:null,away:null}}};
+ const base={id:-1,archiveGap:true,date:'2026-12-13T15:00:00Z',status:'FT',league:{id:39,name:''},home:{id:null,name:'Arsenal'},away:{id:null,name:'Chelsea'},goals:{home:2,away:1},score:{extratime:{home:null,away:null}}};
  const r=replay([base,{...base,id:987654,date:'2026-12-13T16:30:00Z',home:{id:42,name:'Arsenal'},away:{id:49,name:'Chelsea'}}],clubs,'clubs');
  assert.equal(r.applied.length,1);assert.equal(r.skipped.filter(s=>s.reason==='duplicate').length,1);
 });

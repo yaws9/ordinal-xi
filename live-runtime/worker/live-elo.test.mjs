@@ -37,7 +37,7 @@ test('a recovered final marked neutral gets no home advantage', async () => {
   const {replay} = await import('./live-elo.mjs');
   const clubs = (await import('./ratings.mjs')).default;
   const {MANUAL_RESULTS} = await import('./manual-results.mjs');
-  const m = MANUAL_RESULTS.find(x => x.neutral);
+  const m = {...MANUAL_RESULTS.find(x => x.neutral), archiveGap: true};   // applies whatever the archive date
   const flip = {...m, neutral: undefined};
   const a = replay([m], clubs, 'clubs').applied[0], b = replay([flip], clubs, 'clubs').applied[0];
   assert.ok(a.expectedHome < b.expectedHome);
