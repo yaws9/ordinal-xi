@@ -1,4 +1,4 @@
-import {relevant,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
+import {relevant,COACH_LEAGUES,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
@@ -100,7 +100,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    // Walk back only as far as the oldest archive gap the replay applies (gapFloor); older days add nothing.
    const cursor=state.backfill?.cursor||clubBaseline();
    const history=state.backfill?.blocked||cursor<gapFloor()?null:{type:'date',date:cursor,reason:'history'};
-   const team=state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')?null:await coachDue(db,CLUB_LEAGUES,now);
+   const team=state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')?null:await coachDue(db,COACH_LEAGUES,now);
    job=team?{type:'coach',team}:history;
    if(job)state.spareTurn=job.type;
   }

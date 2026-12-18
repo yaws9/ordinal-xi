@@ -165,6 +165,31 @@ for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c) && ids.has
 }
 check('Current coach known for every club', nocoach);
 
+// 7b. Current coach matches the provider: for every Top 10 league club, the coach the site shows now
+// (archive, recorded change, or carried forward) has the surname of the coach API-Football lists as
+// current. A mismatch is either a change we have not recorded (add it to changes.json with two
+// sources) or a provider lag (add the team to coach-merges.json "providerLag" with a source).
+const TOP10 = {39: 'england', 140: 'spain', 135: 'italy', 78: 'germany', 61: 'france', 94: 'portugal', 88: 'netherlands', 144: 'belgium', 203: 'turkey', 197: 'greece'};
+const surname = n => nn(String(n || '').split(/\s+/).at(-1));
+const lag = new Set(Object.keys(read('coach-merges.json').providerLag || {}));
+const coachMismatch = [], coachUnchecked = [];
+for (const [lid] of Object.entries(TOP10)) {
+  let list; try { list = (await get('/api/db/coaches/' + lid)).teams; } catch (e) { coachUnchecked.push(`league ${lid}: ${e.message}`); continue; }
+  for (const t of list) {
+    const id = club(t.name, +lid);
+    if (!id || lag.has(id)) continue;
+    if (!t.checked_at) { coachUnchecked.push(`${t.name}: provider coach list not fetched yet`); continue; }
+    if (!t.coach) continue;   // provider names no current coach
+    let assigned = {}; try { assigned = read(`web/coach-data/teams/${id}.json`); } catch {}
+    const keys = Object.keys(assigned).map(Number), ours0 = keys.length ? assigned[Math.max(...keys)] : null;
+    const ours = (changes.teams?.[id] || []).slice().sort((a, b) => a[0].localeCompare(b[0])).at(-1)?.[1] || ours0;
+    const name = ours ? (index.names[ours] || changes.names?.[ours] || ours) : null;
+    if (!name || surname(name) !== surname(t.coach)) coachMismatch.push(`${t.name}: site ${name || 'none'}, provider ${t.coach}${t.start ? ' (since ' + t.start + ')' : ''}`);
+  }
+}
+check('Current coach matches the provider (Top 10 leagues)', coachMismatch);
+if (coachUnchecked.length) console.log(`\n_Coach check pending for ${coachUnchecked.length} clubs (provider lists still being collected)._`);
+
 // 8. Club identity: one archive ID per club (reviewed successor clubs excepted).
 const norm = s => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/\b(fc|cf|afc|sc|ac|fk|sk|cd|ud|club|calcio|sv|ssc|as)\b/g, '').replace(/[^a-z0-9]/g, '');
 const successors = new Set(['beerschot', 'csepel', 'universitateacraiova', 'wimbledon', 'lommel', 'riga', 'guarani', 'atromitos']); // reviewed: successor clubs, or splits queued for an archive merge

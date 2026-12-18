@@ -1,6 +1,6 @@
 // Read-only world database API. Every response is browser-cacheable; nothing here
 // can spend provider quota.
-import {league,team,search,dayFixtures} from './db.mjs';
+import {league,team,search,dayFixtures,currentCoaches} from './db.mjs';
 const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
 const id=v=>/^\d{1,9}$/.test(v||'')?Number(v):null;
 export async function dbRoute(request,env){
@@ -28,6 +28,10 @@ export async function dbRoute(request,env){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
   const season=id(url.searchParams.get('season'));
   const data=await league(env.DB,lid,season);return data?json(data):json({error:'not_found'},404,'public, max-age=60');
+ }
+ if(kind==='coaches'){
+  const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
+  return json({league:lid,teams:await currentCoaches(env.DB,lid,Date.now())},200,'public, max-age=600');
  }
  if(kind==='team'){
   const tid=id(arg);if(!tid)return json({error:'invalid_id'},400);

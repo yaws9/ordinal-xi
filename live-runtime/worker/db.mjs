@@ -130,6 +130,14 @@ export async function team(db,id,now){
  const sync=await db.prepare('SELECT checked_at,coach_id FROM coach_sync WHERE team_id=?1').bind(id).first();
  return {team:info,recent,upcoming,coaches:coaches.results,coachCheckedAt:sync?.checked_at??null,currentCoachId:sync?.coach_id??null};
 }
+// Each team of a league (seen in the last 150 days) with the coach the provider lists as current.
+export async function currentCoaches(db,leagueId,now){
+ const {results}=await db.prepare(`SELECT t.id,t.name,s.checked_at,c.name AS coach,cc.start FROM teams t
+  JOIN (SELECT home_id AS id FROM fixtures WHERE league_id=?1 AND kickoff>?2 UNION SELECT away_id FROM fixtures WHERE league_id=?1 AND kickoff>?2) f ON f.id=t.id
+  LEFT JOIN coach_sync s ON s.team_id=t.id LEFT JOIN coaches c ON c.id=s.coach_id
+  LEFT JOIN coach_career cc ON cc.coach_id=s.coach_id AND cc.team_id=t.id AND cc."end" IS NULL ORDER BY t.name`).bind(leagueId,now-150*86400000).all();
+ return results;
+}
 export async function leagueDirectory(db){
  const {results}=await db.prepare('SELECT id,name,country,logo,flag,season FROM leagues ORDER BY country,name').all();
  return results;

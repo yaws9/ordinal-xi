@@ -11,6 +11,8 @@ export const ELO_DOMESTIC={39:'england',40:'england',41:'england',42:'england',1
 export const ELO_CLUB_LEAGUES=new Set([...CLUB_LEAGUES,...Object.keys(ELO_DOMESTIC).map(Number)]);
 // Leagues whose every current club is rated in the archive snapshot: an unmatched name there is an
 // error. Elsewhere promoted clubs are not rated yet, so their matches are skipped by design.
+// Coach records are collected for the Top 10 leagues (UEFA ranking) and the UEFA cups.
+export const COACH_LEAGUES=new Set([...CLUB_LEAGUES,94,88,144,197]);
 export const CORE_ELO_LEAGUES=new Set([39,140,135,78,61,203,2,3,848]);
 // Senior national competitions only; provider IDs, not country-name heuristics.
 export const NATIONAL_LEAGUES=new Set([1,4,5,6,7,9,29,30,31,32,33,34]);
