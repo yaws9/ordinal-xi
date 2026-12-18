@@ -1,6 +1,12 @@
 # Elo Atlas
 Historical club and men's national-team rankings. The static website source is in web/.
-To rebuild, install duckdb==1.3.2 and run python model.py games.parquet results.csv.
+To rebuild everything (Elo, match files, coach tables, worker data), run tools/rebuild_archive.sh
+[live-elo.json]; it downloads both public sources and needs duckdb==1.3.2. The archive-rebuild
+workflow does this monthly: finals the live Elo applied (GET /api/elo/live) are written to
+provider-results.csv first, so they become permanent and the live baseline moves forward.
+Coach tables follow rows by fingerprint (tools/remap_coach_rows.py). Verified 2026-12-18: the
+rebuild reproduces the published archive (every rating within 0.1).
+The model alone: python model.py games.parquet results.csv.
 Inputs are schochastics/football-data (data/results/games.parquet, ODC-By 1.0)
 and martj42/international_results (results.csv, CC0). Source files are supplied separately.
 Archive season completeness, neutral venues, official rounds, promoted clubs, withdrawn fixtures and national competition eligibility need further reconciliation.

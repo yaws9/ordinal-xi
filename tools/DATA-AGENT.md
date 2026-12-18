@@ -90,3 +90,10 @@ Leagues where the archive rates only 4 clubs: only matches between two rated clu
 What was added (league, dates, count), the proof for each source, what is still missing and why
 (no source, sources disagree, unrated clubs). Write the same summary to `auto-fill-log.md`
 (newest run on top, keep the last 30 runs) and include it in the commit.
+
+
+## Archive rebuild (monthly, automatic)
+`.github/workflows/archive-rebuild.yml` runs `tools/rebuild_archive.sh` on the 1st of each month
+(or by hand: `gh workflow run archive-rebuild.yml -f push=true`). Provider finals already in the
+live Elo go to `provider-results.csv`; corrections to an archived score go in
+`verified-current-results.csv` / `verified-fixture-replacements.csv` as before, then rebuild.
