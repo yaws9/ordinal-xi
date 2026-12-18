@@ -484,4 +484,6 @@ export const MANUAL_RESULTS=[
  // Liga MX Clausura 2026 quarterfinal second legs: Guadalajara 2-0 (rpp.pe, cronica.com.mx), Pachuca 2-0 (telemundo.com, unotv.com, abcnoticias.mx); aggregates 3-3 and 3-0 match the recorded first legs
  G(-20260510501,262,"2026-05-10T01:07:00Z","Guadalajara",2,0,"Tigres UANL"),
  G(-20260510502,262,"2026-05-10T23:00:00Z","Pachuca",2,0,"Toluca"),
+ // Liga MX Clausura 2026 semifinal first leg: Cruz Azul 2-2 Guadalajara, 13 May 20:00 CDMX (cronica.com.mx, espndeportes.espn.com, record.com.mx; three sources identical, no archive overlap)
+ G(-20260514501,262,"2026-05-14T02:00:00Z","Cruz Azul",2,2,"Guadalajara"),
 ];

@@ -2,6 +2,12 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-18
+- **Eklenen sonuç (1):** Meksika, Clausura 2026 yarı final ilk maçı: Cruz Azul 2-2 Guadalajara (13 Mayıs 20:00 yerel, 14 Mayıs 02:00 UTC). Arşivle ortak maç yok; skor üç bağımsız kaynakta aynı (cronica.com.mx, espndeportes, record.com.mx). Diğer yarı final (Pumas–Pachuca) eklenmedi, Pumas puanlı değil.
+- **Eklenen hoca (1):** Gençlerbirliği – Çağdaş Atan, ilk maçı 13 Aralık Kocaelispor 2-1 Gençlerbirliği (haberkenti: "Çağdaş Atan'ın ilk maçında"; sporx maç sayfası, beIN açıklaması).
+- **Canlı veri:** sağlayıcı 12 Kasım – 16 Aralık arasını tamamlamış görünüyor; dakika başı sınır hatası sürüyor (bugün 19 istek). Canlı site sandbox'tan açılamadı, denetim dosyalardan ve 16 Aralık sorun kaydından yapıldı; oradaki maddeler önceki çalışmada çözülmüştü.
+- **Eksik:** Málaga – Paco López ilk maçını 20 Aralık'ta Rayo'ya karşı oynayacak (Francis Bravo'nun son maçı 15 Aralık kupa, Europa 1-0 Málaga). Çorum FK'de Burak Yılmaz'ın yerine gelen hâlâ belli değil. Marítimo – João Pereira anahtarı önce ayrılmalı. Meksika'da sırada yarı final rövanşı (Guadalajara–Cruz Azul, 16/17 Mayıs).
+
 ## 2026-12-17 (2. çalışma)
 - **Eklenen sonuç (2):** Meksika, Clausura 2026 çeyrek final rövanşları: Guadalajara 2-0 Tigres (9 Mayıs yerel, 10 Mayıs UTC; rpp.pe, cronica.com.mx), Pachuca 2-0 Toluca (10 Mayıs; telemundo, unotv, abcnoticias). Toplam skorlar (3-3 ve 3-0) kayıtlı ilk maçlarla uyuşuyor. Arşivle ortak maç olmadığı için her skor iki bağımsız kaynakla alındı.
 - **Hoca dönemleri (5 takım, 653 maç düzeltildi):** Dnipro (Ramos, Markevych), Slavia Praha (Trpišovský, Aralık 2017'den beri), Midtjylland (Thorup), Young Boys (Rueda), Dinamo Zagreb (Čačić, Jurčić, Ivanković, Z. Mamić; 2012–2013). Kaynaklar `coach-merges.json` spans içinde; Markevych ve Thorup'un bitiş tarihleri yalnızca Wikipedia'dan.
