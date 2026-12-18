@@ -5,6 +5,7 @@
 //   request is due, so most wakes cost one R2 read and no provider call.
 import {liveRoute,refresh} from './live.mjs';
 import {dbRoute} from './api-db.mjs';
+import {withShareCard} from './share.mjs';
 
 export default {
   async fetch(request, env) {
@@ -12,7 +13,7 @@ export default {
     if (db) return db;
     const live = await liveRoute(request, env, {publicMode: true});
     if (live) return live;
-    if (env.ASSETS) return env.ASSETS.fetch(request);
+    if (env.ASSETS) return withShareCard(request, await env.ASSETS.fetch(request), env);
     return new Response('Not found', {status: 404});
   },
   async scheduled(controller, env, ctx) {
