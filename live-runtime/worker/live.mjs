@@ -1,6 +1,6 @@
-import {relevant,CLUB_LEAGUES} from './cadence.mjs';
+import {relevant,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
-import {updateElo,clubBaseline,ELO_INPUTS} from './live-elo.mjs';
+import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
 import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
 import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
@@ -93,7 +93,9 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;
   else{
    // Alternate coach records and history so neither starves the other.
-   const history=state.backfill?.blocked?null:{type:'date',date:state.backfill?.cursor||clubBaseline(),reason:'history'};
+   // Walk back only as far as the oldest archive gap the replay applies (gapFloor); older days add nothing.
+   const cursor=state.backfill?.cursor||clubBaseline();
+   const history=state.backfill?.blocked||cursor<gapFloor()?null:{type:'date',date:cursor,reason:'history'};
    const team=state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')?null:await coachDue(db,CLUB_LEAGUES,now);
    job=team?{type:'coach',team}:history;
    if(job)state.spareTurn=job.type;
@@ -138,7 +140,10 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    // The database never blocks the score feed: a D1 failure (e.g. the free plan's
    // daily write limit) is reported and the R2 feed below still updates.
    if(db)try{
-    const data=rows(source,now),r=await store(db,data);
+    // Past days (history, gaps) keep only the competitions the ratings follow: a worldwide day costs
+    // ~13k rows of D1's 100k daily writes, the followed leagues about a tenth of that.
+    const followed=job.reason==='history'||job.reason==='gap'?source.filter(m=>ELO_CLUB_LEAGUES.has(m?.league?.id)||NATIONAL_LEAGUES.has(m?.league?.id)):source;
+    const data=rows(followed,now),r=await store(db,data);
     state.dbWrites=(state.dbWrites||0)+r.written;
     const c=state.counts||{fixtures:0,teams:0,leagues:0};for(const k in r.added)c[k]=(c[k]||0)+r.added[k];state.counts=c;
     if(job.type==='date')state.dbWrites+=await recordDay(db,job.date,data.fixtures.length,job.reason,now);
