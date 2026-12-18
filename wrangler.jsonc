@@ -34,7 +34,7 @@
   "triggers": { "crons": ["*/5 * * * *"] },
 
   // Read the API plan once a day and size the request budget to it (live.mjs).
-  "vars": { "PLAN_CHECK": "1", "ARCHIVE_SOURCE": "1" },
+  "vars": { "PLAN_CHECK": "1", "ARCHIVE_SOURCE": "1", "SEASON_SIM": "1" },
 
   "observability": { "enabled": true }
 

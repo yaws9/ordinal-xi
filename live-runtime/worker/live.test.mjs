@@ -168,3 +168,15 @@ test('archive-split seasons take spare requests first, once each, then spare wor
  assert.ok(env.BUCKET.read('archive-source/262-2015.json').fixtures);
  assert.ok(api.calls.filter(u=>u.includes('coachs')).length>0,'spare work resumes');
 });
+
+test('season simulation inputs: fixtures and table once a day per followed league, R2 only',async()=>{
+ const sched=[...saturday('2026-12-05',20)];
+ const api=provider(sched),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k',SEASON_SIM:'1'};
+ env.DB.db.prepare("INSERT INTO leagues(id,name,season,updated_at) VALUES(39,'Premier League',2026,0),(203,'Süper Lig',2026,0)").run();
+ const start=T('2026-12-16T00:00:00Z');await runDay(env,api,start,start+DAY);
+ const sim=api.calls.filter(u=>/(fixtures|standings)\?league=\d+&season=2026/.test(u));
+ assert.ok(sim.length>=4);assert.equal(new Set(sim).size,sim.length,'each once');
+ for(const l of [39,203])for(const w of ['fixtures','standings'])assert.ok(sim.some(u=>u.includes(w+'?league='+l+'&season=2026')),w+' '+l);
+ assert.ok(env.BUCKET.read('sim-source/39.json').fixturesAt);assert.ok(env.BUCKET.read('sim-source/203.json').standingsAt);
+ assert.ok(api.calls.filter(u=>u.includes('coachs')).length>0,'spare work resumes');
+});

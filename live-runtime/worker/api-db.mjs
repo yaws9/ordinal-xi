@@ -12,13 +12,19 @@ export async function dbRoute(request,env){
  if(kind==='status'){
   const c=(await (await env.BUCKET.get('football/control.json'))?.json())||{};
   return json({counts:c.counts||null,requestsToday:c.requests||0,dbWritesToday:c.dbWrites||0,nextAttempt:c.nextAttempt||null,lastSuccess:c.lastSuccess||null,
-   history:c.backfill||null,coachesChecked:c.coachesChecked||0,sourceDone:c.sourceDone||null,error:c.error||null,providerError:c.lastProviderError||null,databaseError:c.dbError||null,plan:c.plan||null,gapDone:c.gapDone||null,gapTries:c.gapTries||null,gapRetry:c.gapRetry||null,future:c.future||null,futureDenied:c.futureDenied||null,coachBlockedUntil:c.coachBlockedUntil||null,accountRequests:c.accountRequests||null,rateLimitedAt:c.rateLimitedAt||null,dailyLimit:c.dailyLimit||null,planCheckedAt:c.planAt||null},200,'public, max-age=60');
+   history:c.backfill||null,coachesChecked:c.coachesChecked||0,sourceDone:c.sourceDone||null,sim:c.sim||null,error:c.error||null,providerError:c.lastProviderError||null,databaseError:c.dbError||null,plan:c.plan||null,gapDone:c.gapDone||null,gapTries:c.gapTries||null,gapRetry:c.gapRetry||null,future:c.future||null,futureDenied:c.futureDenied||null,coachBlockedUntil:c.coachBlockedUntil||null,accountRequests:c.accountRequests||null,rateLimitedAt:c.rateLimitedAt||null,dailyLimit:c.dailyLimit||null,planCheckedAt:c.planAt||null},200,'public, max-age=60');
  }
  // Archive-split source seasons (temporary; removed once the split is built).
  if(kind==='source'){
   if(!/^\d{1,4}-\d{4}$/.test(arg||''))return json({error:'invalid_id'},400);
   const o=await env.BUCKET.get('archive-source/'+arg+'.json');
   return o?json(await o.json(),200,'public, max-age=600'):json({error:'not_found'},404,'public, max-age=60');
+ }
+ // Season simulation: inputs (fixtures + table, compact) and the latest simulated outcome.
+ if(kind==='sim'||kind==='sim-source'){
+  const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
+  const o=await env.BUCKET.get((kind==='sim'?'sim/':'sim-source/')+lid+'.json');
+  return o?json(await o.json(),200,'public, max-age=900'):json({error:'not_found'},404,'public, max-age=60');
  }
  if(kind==='leagues'){
   const o=await env.BUCKET.get('football/db/leagues.json');
