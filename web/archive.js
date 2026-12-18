@@ -372,9 +372,13 @@ async function start(){
      matches.push(...recent.sort((a,b)=>a[0].localeCompare(b[0])));
     }
    }catch{}
+   // Site-wide filter: only top-flight matches in the group's leagues and those clubs' European matches.
+   const scope=statScope();
+   if(scope!=='all')return {c:{id,mode,team:name},matches:mode==='clubs'?matches.filter(m=>inLeagueScope(m,all,scope)):[]};
    return {c:{id,mode,team:name},matches}
   }));
-  for(const {c,matches} of groups.sort((a,b)=>(b.matches.at(-1)?.[0]||'').localeCompare(a.matches.at(-1)?.[0]||''))){
+  if(statScope()!=='all')content.append(node('p',atlasTranslate('Filter: ','Filtre: ')+leagueGroupLabel(statScope())+atlasTranslate(' — top-flight matches in these leagues and those clubs’ European matches.',' — bu liglerdeki birinci lig maçları ve bu kulüplerin Avrupa kupası maçları.')));
+  for(const {c,matches} of groups.filter(g=>g.matches.length).sort((a,b)=>(b.matches.at(-1)?.[0]||'').localeCompare(a.matches.at(-1)?.[0]||''))){
    const start=matches[0]?.[0],end=matches.at(-1)?.[0];
    const stats=coachStats(matches,c.mode==='clubs'?clubsRates:nationsRates);
    const entry=row(teamTable,[teamLink(c,end?.slice(0,4)||''),start?start+' — '+end:'—',...statsValues(stats)]);markStats(entry,stats);

@@ -4,6 +4,7 @@ from datetime import date
 import json
 from pathlib import Path
 
+INTERNATIONAL = {'UEFA CL', 'UEFA EL', 'UEFA CONF L', 'UEFA SC', 'Fifa Club'}
 LEAGUE_GROUPS = {'top-5': ['england', 'italy', 'spain', 'germany', 'france'],
                  'top-10': ['england', 'italy', 'spain', 'germany', 'france', 'portugal', 'belgium', 'netherlands', 'turkey', 'greece']}
 
@@ -54,6 +55,9 @@ def build_rankings(dist):
                 last = max(last, matches[-1][0])
             if team not in indexed:
                 continue
+            # League groups: domestic top-flight matches in the group's leagues, plus the European
+            # club competitions of a club that played in one of those leagues that season (±1 year).
+            group_years = {code: {m[0][:4] for m in matches if m[2] in countries} for code, countries in LEAGUE_GROUPS.items()} if mode == 'clubs' else {}
             for index, coach in read(out / 'teams' / f'{team}.json').items():
                 day, _, competition, _, scored, conceded, _, _, e, _ = matches[int(index)][:10]
                 draw = 4 * rates[day[:4]] * e * (1 - e)
@@ -64,13 +68,10 @@ def build_rankings(dist):
                 combined[coach].append(game)
                 if competition:
                     competitions[competition][coach].append(game)
-        if mode == 'clubs':
-            # League groups (web/global.js leagueGroups, today's UEFA ranking): domestic top-flight
-            # matches only, so 'Top 5 leagues' means Premier League, LaLiga, Serie A, Bundesliga, Ligue 1.
-            for code, countries in LEAGUE_GROUPS.items():
-                for country in countries:
-                    for coach, games in competitions.get(country, {}).items():
-                        competitions[code][coach].extend(games)
+                for code, years in group_years.items():
+                    y = int(day[:4])
+                    if competition in LEAGUE_GROUPS[code] or (competition in INTERNATIONAL and {str(y - 1), str(y), str(y + 1)} & years):
+                        competitions[code][coach].append(game)
         data = summarize(grouped, last)
         scopes[mode] = {key: data[key] for key in ('through', 'after')}
         data['competitions'] = {}

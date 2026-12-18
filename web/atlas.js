@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const path=location.pathname.split('/').filter(Boolean), place=path[0]==='leagues'?path[1]:'', mode=path[0]==='nations'?'nations':'clubs';
 const url=new URL(location.href), params=url.searchParams, key='elo-atlas:'+mode, colors=['#e0c894','#91c3c0','#e5a78d','#b9b2d9','#d8ddd1','#d89bb1'];
 const federationBoard=mode==='clubs'&&!place;
-let federation=Object.hasOwn(confederations,params.get('confederation'))||Object.hasOwn(leagueGroups,params.get('confederation'))?params.get('confederation'):'uefa';
+let federation=Object.hasOwn(confederations,params.get('confederation'))||Object.hasOwn(leagueGroups,params.get('confederation'))?params.get('confederation'):statScope()!=='all'?statScope():'uefa';
 let scenarioRows=[];
 const escapeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function stored(key,other){try{return JSON.parse(localStorage.getItem(key))??other}catch{return other}}

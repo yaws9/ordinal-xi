@@ -25,6 +25,29 @@ function languageControl(){
  const s=document.getElementById('lang');document.documentElement.lang=atlasLocale;document.documentElement.dir=atlasLocale==='ar'?'rtl':'ltr';
  s.replaceChildren(...Object.entries(languages).map(([code,name])=>new Option(name,code)));s.value=atlasLocale;s.setAttribute('aria-label',atlasTranslate('Language','Dil'));
  s.onchange=()=>{const u=new URL(location.href);u.searchParams.set('lang',s.value);try{localStorage.setItem('elo-atlas:lang',JSON.stringify(s.value))}catch{}location.replace(u)};
+ // Site-wide statistics filter, next to the language menu: every page that ranks clubs or coaches
+ // reads statScope(). Kept per browser; ?scope= in a link overrides it.
+ if(!document.getElementById('scope')){
+  const k=document.createElement('select');k.id='scope';k.className='scopeSwitch';k.setAttribute('aria-label',atlasTranslate('Statistics filter','İstatistik filtresi'));
+  k.append(new Option(atlasTranslate('All leagues','Tüm ligler'),'all'),...Object.keys(leagueGroups).map(c=>new Option(leagueGroupLabel(c),c)));k.value=statScope();
+  k.onchange=()=>{try{localStorage.setItem('ordinal:scope',JSON.stringify(k.value))}catch{}const u=new URL(location.href);u.searchParams.delete('confederation');if(k.value==='all')u.searchParams.delete('scope');else u.searchParams.set('scope',k.value);location.replace(u)};
+  s.before(k);
+ }
+}
+function statScope(){
+ const q=new URLSearchParams(location.search).get('scope');if(q==='all'||leagueGroups[q])return q;
+ try{const v=JSON.parse(localStorage.getItem('ordinal:scope'));if(leagueGroups[v])return v}catch{}
+ return 'all';
+}
+// A club match counts for a league group when it is a top-flight match in one of the group's
+// leagues, or a European club competition match of a club that played in one that season (±1 year).
+const scopeInternational=new Set(['UEFA CL','UEFA EL','UEFA CONF L','UEFA SC','Fifa Club']);
+function inLeagueScope(match,teamMatches,scope){
+ if(!leagueGroups[scope])return true;
+ const countries=leagueGroups[scope];if(countries.includes(match[2]))return true;
+ if(!scopeInternational.has(match[2]))return false;
+ const y=Number(match[0].slice(0,4));
+ return (teamMatches||[]).some(m=>countries.includes(m[2])&&Math.abs(Number(m[0].slice(0,4))-y)<=1);
 }
 const englishRegions=new Intl.DisplayNames('en',{type:'region'});
 const regionByName=new Map();

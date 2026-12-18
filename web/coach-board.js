@@ -75,5 +75,8 @@ async function showCoachBoard(registry){
  }
  function reset(){limit=30;minimum.value=({combined:{year:15,five:50,all:100,form:20},clubs:{year:15,five:50,all:100,form:20},nations:{year:5,five:15,all:30,form:20}})[competition.value.includes('-nations-')?'nations':mode.value][period.value];minimum.disabled=period.value==='form';render()}
  sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;render()});
- mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=()=>{limit=30;render()};more.onclick=()=>{limit+=50;render()};fillCompetitions();choose();
+ mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=()=>{limit=30;render()};more.onclick=()=>{limit+=50;render()};fillCompetitions();
+ // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.
+ const scope=statScope();if(scope!=='all'&&clubs.competitions[scope]){mode.value='clubs';fillCompetitions();competition.value=clubs.competitions[scope];}
+ choose();
 }
