@@ -51,7 +51,7 @@ def main(live_path, parquet, until=None):
     live = json.loads(Path(live_path).read_text())['clubs']
     new, missing = [], 0
     for m in live['applied']:
-        d, hid, aid, gh, ga = m['fingerprint']
+        d, hid, aid, gh, ga = m['fingerprint'].split('|')
         if d > until or m.get('league') not in comp: continue
         if hid not in idents or aid not in idents: missing += 1; continue
         (hi, hn, hc), (ai, an, ac) = idents[hid], idents[aid]
