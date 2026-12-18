@@ -3,6 +3,7 @@ import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
 import {prediction,predictable} from './predictions.mjs';
 import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
+import {nextSource,sourceKey,compactSeason} from './archive-source.mjs';
 import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
 export {isoDay};
 // Provider credentials stay in the Worker environment. Visitors only read.
@@ -90,7 +91,10 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  if(!job&&manual&&limitOf(state)-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
  // Spare requests: decide the concrete target before reserving quota.
  if(job?.type==='spare'){
-  if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;
+  // Archive-split seasons write only to R2, so they run even when D1's daily budget is spent.
+  const season=nextSource(state);
+  if(season)job={type:'season',season};
+  else if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;
   else{
    // Alternate coach records and history so neither starves the other.
    // Walk back only as far as the oldest archive gap the replay applies (gapFloor); older days add nothing.
@@ -126,11 +130,15 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  state.requests=used(state,now)+1;state.lastAttempt=now;state.warnings=[];
  const claim=await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
  if(!claim)return {cached:true};
- const result={job:job.type+(job.date?':'+job.date:'')+(job.reason?':'+job.reason:''),updated:0,error:null};
+ const result={job:job.type+(job.season?':'+job.season.join('-'):'')+(job.date?':'+job.date:'')+(job.reason?':'+job.reason:''),updated:0,error:null};
  const frozen={items:(await read(b,PREDICTIONS)).data||{},changed:false};
  let touchedWindow=false;
  try{
-  if(job.type==='coach'){
+  if(job.type==='season'){
+   const key=sourceKey(job.season),list=await call(fetcher,env,'fixtures?league='+job.season[0]+'&season='+job.season[1]);
+   await b.put('archive-source/'+key+'.json',JSON.stringify({league:job.season[0],season:job.season[1],fetchedAt:new Date(now).toISOString(),fixtures:compactSeason(list)}));
+   state.sourceDone={...state.sourceDone,[key]:list.length};result.updated=list.length;
+  }else if(job.type==='coach'){
    const list=await call(fetcher,env,'coachs?team='+job.team);
    let r;try{r=await storeCoaches(db,job.team,list,now)}catch(e){state.dbError={at:now,job:result.job,message:String(e?.message||e).slice(0,200)};state.dbBlockedDay=day;throw new Error('database_unavailable')}
    state.dbWrites=(state.dbWrites||0)+r.written;
@@ -203,6 +211,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   // both mean "not on this plan" for history, future and coach jobs, so they back off instead of retrying every wake.
   else if(denied&&job.reason==='history')state.backfill={...state.backfill,blocked:{date:job.date,code,at:now}};
   else if(denied&&job.reason==='future')state.futureDenied={...state.futureDenied,[job.date]:now+DAY};
+  else if(job.type==='season'){const key=sourceKey(job.season);if(denied)state.sourceDone={...state.sourceDone,[key]:'denied'};else state.sourceRetry={...state.sourceRetry,[key]:now+10*MIN};}
   else if(denied&&job.type==='coach')state.coachBlockedUntil=now+7*DAY;
   else if(job.type==='live'||job.date===day)state.error=code;
  }
