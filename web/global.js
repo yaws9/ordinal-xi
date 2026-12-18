@@ -35,7 +35,7 @@ function languageControl(){
  }
 }
 function statScope(){
- const q=new URLSearchParams(location.search).get('scope');if(q==='all'||leagueGroups[q])return q;
+ const q=new URLSearchParams(location.search).get('scope');if(q==='all'||leagueGroups[q]){try{localStorage.setItem('ordinal:scope',JSON.stringify(q))}catch{}return q}
  try{const v=JSON.parse(localStorage.getItem('ordinal:scope'));if(leagueGroups[v])return v}catch{}
  return 'all';
 }
