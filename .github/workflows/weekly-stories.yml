@@ -1,0 +1,20 @@
+# Every Monday morning: the past week's story candidates (upsets, movers, records, coach changes,
+# title races) as a GitHub issue — GitHub e-mails it; pick posts from it.
+name: weekly-stories
+on:
+  schedule:
+    - cron: '7 6 * * 1'   # Monday 09:07 Istanbul
+  workflow_dispatch:
+permissions:
+  issues: write
+jobs:
+  stories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.x' }
+      - run: node tools/weekly_stories.mjs > stories.md && cat stories.md >> $GITHUB_STEP_SUMMARY
+      - name: Issue
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: gh issue create --title "$(head -1 stories.md | sed 's/^# //')" --body-file stories.md
