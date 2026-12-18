@@ -486,4 +486,6 @@ export const MANUAL_RESULTS=[
  G(-20260510502,262,"2026-05-10T23:00:00Z","Pachuca",2,0,"Toluca"),
  // Liga MX Clausura 2026 semifinal first leg: Cruz Azul 2-2 Guadalajara, 13 May 20:00 CDMX (cronica.com.mx, espndeportes.espn.com, record.com.mx; three sources identical, no archive overlap)
  G(-20260514501,262,"2026-05-14T02:00:00Z","Cruz Azul",2,2,"Guadalajara"),
+ // Liga MX Clausura 2026 semifinal second leg: Guadalajara 1-2 Cruz Azul, 16 May 19:07 Guadalajara, Estadio Jalisco (cronica.com.mx, espndeportes.espn.com, tudn.com, espn.com match page; four sources identical, aggregate 4-3 matches the 2-2 first leg, no archive overlap)
+ G(-20260517501,262,"2026-05-17T01:07:00Z","Guadalajara",1,2,"Cruz Azul"),
 ];

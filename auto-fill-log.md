@@ -2,6 +2,12 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-18 (2. çalışma)
+- **Eklenen sonuç (1):** Meksika, Clausura 2026 yarı final rövanşı: Guadalajara 1-2 Cruz Azul (16 Mayıs 19:07 yerel, 17 Mayıs 01:07 UTC, Estadio Jalisco). Arşivle ortak maç yok; skor dört kaynakta aynı (cronica.com.mx, espndeportes, tudn, ESPN maç sayfası). Toplam 4-3, kayıtlı 2-2 ilk maçla uyuşuyor.
+- **Hoca:** Çorum FK – Burak Yılmaz 16 Aralık'ta ayrıldı; Fatih Tekke ile görüşüldüğü yazılıyor (milligazete), resmî açıklama yok, eklenmedi. Málaga – Paco López ilk maçı 20 Aralık (henüz oynanmadı).
+- **Canlı veri:** son başarılı sağlayıcı çağrısı 18 Aralık ~09:55 UTC; dakika başı sınır hatası sürüyor. Denetim iş akışı hâlâ takım sayfası isteğinde 503 ile rapor üretmeden çöküyor.
+- **Eksik:** Meksika'da sırada final (Cruz Azul ile Pumas–Pachuca kazananı). Marítimo – João Pereira anahtarı önce ayrılmalı.
+
 ## 2026-12-18
 - **Eklenen sonuç (1):** Meksika, Clausura 2026 yarı final ilk maçı: Cruz Azul 2-2 Guadalajara (13 Mayıs 20:00 yerel, 14 Mayıs 02:00 UTC). Arşivle ortak maç yok; skor üç bağımsız kaynakta aynı (cronica.com.mx, espndeportes, record.com.mx). Diğer yarı final (Pumas–Pachuca) eklenmedi, Pumas puanlı değil.
 - **Eklenen hoca (1):** Gençlerbirliği – Çağdaş Atan, ilk maçı 13 Aralık Kocaelispor 2-1 Gençlerbirliği (haberkenti: "Çağdaş Atan'ın ilk maçında"; sporx maç sayfası, beIN açıklaması).
