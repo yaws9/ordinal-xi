@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mergeProfileMatches} from '../../web/profile-matches.mjs';
-import {selectTeamFixtures,teamFeed} from './team-feed.mjs';
+import {selectTeamFixtures,indexTeamFixtures,teamFeed} from './team-feed.mjs';
 import verified from './verified-results.mjs';
 import {liveRoute} from './live.mjs';
 import {readFileSync} from 'node:fs';
@@ -49,4 +49,9 @@ test('observed provider Lask Linz name deduplicates against the official LASK fi
  const selected=selectTeamFixtures([f,...verified.fixtures],'clubs',id);
  assert.equal(selected.filter(m=>m.date.startsWith('2026-12-09')).length,1);
  assert.equal(selected[0].sourceLabel,'UEFA');
+});
+test('team index gives every team the same fixtures as the per-team selection',()=>{
+ const index=indexTeamFixtures(verified.fixtures,'clubs');
+ assert.ok(index.size>10);
+ for(const [team,list] of index)assert.deepEqual(list,selectTeamFixtures(verified.fixtures,'clubs',team),team);
 });

@@ -31,6 +31,7 @@ jobs:
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           title="Veri denetimi: sorun bulundu"
+          [ -f audit-report.md ] || printf '# Ordinal XI audit\n\n- ❌ **Audit crashed before writing a report** — see the workflow run log.\n' > audit-report.md
           open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
           if [ "${{ steps.audit.outcome }}" = "failure" ]; then
             if [ -n "$open" ]; then gh issue comment "$open" --body-file audit-report.md

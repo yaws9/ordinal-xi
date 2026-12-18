@@ -13,7 +13,29 @@ const LEAGUES = {39: 'england', 140: 'spain', 135: 'italy', 78: 'germany', 61: '
 const CUPS = {2: 'UEFA CL', 3: 'UEFA EL', 848: 'UEFA CONF L'};
 const FINAL = new Set(['FT', 'AET', 'PEN']);
 const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)));
-const get = async path => { const r = await fetch(BASE + path, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(path + ' ' + r.status); return r.json(); };
+// The live site can refuse a burst of requests (503/429, or a dropped connection): retry with
+// back-off instead of failing the whole audit on one busy moment.
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const get = async path => {
+  let last;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    if (attempt) await sleep(2000 * 2 ** (attempt - 1));
+    try {
+      const r = await fetch(BASE + path, {headers: {'cache-control': 'no-cache'}});
+      if (r.ok) return r.json();
+      last = Error(path + ' ' + r.status);
+      if (r.status < 500 && r.status !== 429) throw last;
+    } catch (e) { last = e; if (/ 4\d\d$/.test(e.message) && !/ 429$/.test(e.message)) throw e; }
+  }
+  throw last;
+};
+// A crash must still leave a report, or the workflow cannot update the issue.
+const crashReport = e => {
+  const md = `# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z\n\nBase: ${BASE}\n\n- ❌ **Audit could not finish** — ${e.message}\n`;
+  fs.writeFileSync('audit-report.md', md); fs.writeFileSync('audit-report.json', JSON.stringify({at: new Date().toISOString(), base: BASE, error: e.message}));
+  console.log(md); process.exit(1);
+};
+process.on('uncaughtException', crashReport); process.on('unhandledRejection', crashReport);
 const checks = [];
 const check = (name, problems, note = '') => checks.push({name, ok: !problems.length, problems: problems.slice(0, 50), total: problems.length, note});
 
@@ -78,13 +100,15 @@ check('Every league weekend is covered', weekend, 'Winter breaks are legitimate;
 // 5. Team pages: every recent final shows its Elo change (team-page name matching = Elo matching).
 const ids = new Set(); for (const a of clubs.applied) { ids.add(a.homeId); ids.add(a.awayId); }
 const names = Object.fromEntries(clubs.rows.map(r => [r[6], r[0]]));
-const page = [];
+const page = [], unreachable = [];
 for (const id of ids) {
-  const t = await get('/api/fixtures/team/clubs/' + id);
+  await sleep(100);
+  let t; try { t = await get('/api/fixtures/team/clubs/' + id); } catch (e) { unreachable.push(`${names[id] || id}: ${e.message}`); continue; }
   for (const f of t.fixtures) if (f.date.slice(0, 10) > baseline && ['FT', 'AET'].includes(f.status) && f.eloDelta == null)
     page.push(`${names[id]}: ${f.date.slice(0, 10)} ${f.home.name} – ${f.away.name} shows no Elo change`);
 }
 check('Team pages show Elo for recent results', page);
+check('Team pages load', unreachable, 'Still failing after 5 tries with back-off: the Worker refused the page (503 = resource limit or deploy in progress).');
 
 // 6. Coaches: one key per person, every reference resolves, no unreviewed duplicate spelling.
 const index = read('web/coach-data/index.json'), coach = [];
