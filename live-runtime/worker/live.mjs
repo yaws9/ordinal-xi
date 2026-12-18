@@ -92,7 +92,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  // Spare requests: decide the concrete target before reserving quota.
  if(job?.type==='spare'){
   // Archive-split seasons write only to R2, so they run even when D1's daily budget is spent.
-  const season=nextSource(state);
+  const season=env.ARCHIVE_SOURCE==="1"&&nextSource(state);
   if(season)job={type:'season',season};
   else if(!db||state.dbBlockedDay===day||(state.dbWrites||0)>WRITE_BUDGET)job=null;
   else{
@@ -137,7 +137,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   if(job.type==='season'){
    const key=sourceKey(job.season),list=await call(fetcher,env,'fixtures?league='+job.season[0]+'&season='+job.season[1]);
    await b.put('archive-source/'+key+'.json',JSON.stringify({league:job.season[0],season:job.season[1],fetchedAt:new Date(now).toISOString(),fixtures:compactSeason(list)}));
-   state.sourceDone={...state.sourceDone,[key]:list.length};result.updated=list.length;
+   state.sourceDone={...state.sourceDone,[key]:list.length||'empty'};result.updated=list.length;
   }else if(job.type==='coach'){
    const list=await call(fetcher,env,'coachs?team='+job.team);
    let r;try{r=await storeCoaches(db,job.team,list,now)}catch(e){state.dbError={at:now,job:result.job,message:String(e?.message||e).slice(0,200)};state.dbBlockedDay=day;throw new Error('database_unavailable')}

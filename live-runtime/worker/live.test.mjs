@@ -157,3 +157,14 @@ test('a recovered result and the provider fixture for the same match count once'
  const r=replay([base,{...base,id:987654,date:'2026-12-13T16:30:00Z',home:{id:42,name:'Arsenal'},away:{id:49,name:'Chelsea'}}],clubs,'clubs');
  assert.equal(r.applied.length,1);assert.equal(r.skipped.filter(s=>s.reason==='duplicate').length,1);
 });
+
+test('archive-split seasons take spare requests first, once each, then spare work resumes',async()=>{
+ const sched=[...saturday('2026-12-05',20)];
+ const api=provider(sched),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k',ARCHIVE_SOURCE:'1'};
+ const start=T('2026-12-16T00:00:00Z');await runDay(env,api,start,start+DAY);
+ const seasons=api.calls.filter(u=>/league=262&season=\d{4}/.test(u));
+ assert.equal(seasons.length,32);assert.equal(new Set(seasons).size,32);
+ const c=env.BUCKET.read('football/control.json');assert.equal(Object.keys(c.sourceDone).length,32);
+ assert.ok(env.BUCKET.read('archive-source/262-2015.json').fixtures);
+ assert.ok(api.calls.filter(u=>u.includes('coachs')).length>0,'spare work resumes');
+});
