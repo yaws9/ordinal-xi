@@ -103,6 +103,24 @@ def main(old_dir, splits=None):
         for e in out.values(): e[2].sort()
         d['teams'] = out
         f.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+    # Changes now inside the archive are carried by the team tables: drop them, keep their names.
+    cpath = WEB / 'coach-data' / 'changes.json'; cdata = json.loads(cpath.read_text())
+    meta = json.loads((WEB / 'meta.json').read_text())
+    archived = json.loads((WEB / f"clubs-{meta['clubs'][-1]}.json").read_text())['date']
+    ipath = WEB / 'coach-data' / 'index.json'; idx = json.loads(ipath.read_text())
+    pruned = 0
+    for tid in list(cdata.get('teams', {})):
+        keep = [c for c in cdata['teams'][tid] if c[0] > archived]
+        for c in cdata['teams'][tid]:
+            if c[0] <= archived:
+                pruned += 1
+                if c[1] not in idx['names']: idx['names'][c[1]] = cdata.get('names', {}).get(c[1], c[1])
+        if keep: cdata['teams'][tid] = keep
+        else: del cdata['teams'][tid]
+    used = {c[1] for l in cdata.get('teams', {}).values() for c in l}
+    cdata['names'] = {k: v for k, v in cdata.get('names', {}).items() if k in used}
+    cpath.write_text(json.dumps(cdata, ensure_ascii=False, indent=1)); ipath.write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')))
+    print(f'coach changes now archived and removed from changes.json: {pruned}')
     print(f'rows kept {kept}, rows without a match in the new archive {lost}, new rows assigned {added}')
 
 if __name__ == '__main__':
