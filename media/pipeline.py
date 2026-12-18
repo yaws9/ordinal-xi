@@ -87,6 +87,29 @@ def cmd_next():
     for i in optimize.choose(items, posterior):
         print(i['slug'], i['status'])
 
+SITE = 'https://ordinal-xi.yaws99.workers.dev'
+def cmd_verify(slug, site=SITE):
+    """Pre-publish check against the live site: the archive the facts were computed from is the
+    one deployed, and every 'now' value (an ongoing spell) is still within 15 Elo of the live
+    rating. Exit 1 on any problem; the report says what to refresh."""
+    import urllib.request
+    get = lambda path: json.loads(urllib.request.urlopen(site + path, timeout=30).read())
+    story, _ = story_for(slug)
+    script = json.loads((HERE / f'stories/scripts/{slug}.json').read_text())
+    check(script, story['facts'])
+    problems = []
+    meta = json.loads((HERE.parent / 'web/meta.json').read_text())
+    local = json.loads((HERE.parent / f"web/clubs-{meta['clubs'][-1]}.json").read_text())['date']
+    deployed = get(f"/clubs-{get('/meta.json')['clubs'][-1]}.json")['date']
+    if local != deployed: problems.append(f'archive date here {local}, deployed {deployed}: pull and re-render')
+    live = {r[6]: r[2] for r in get('/api/elo/live')['clubs']['rows']}
+    for s in story['spells']:
+        if s.get('ongoing') and s['club'] in live and abs(live[s['club']] - s['elo_end']) > 15:
+            problems.append(f"{s['club_name']}: video says {s['elo_end']:.0f} now, live Elo {live[s['club']]:.0f}")
+    for p in problems: print('✗', p)
+    print('verified' if not problems else f'{len(problems)} problem(s)')
+    return not problems
+
 def cmd_render(slug):
     story, item = story_for(slug)
     script = json.loads((HERE / f'stories/scripts/{slug}.json').read_text())
@@ -109,6 +132,7 @@ if __name__ == '__main__':
     elif cmd == 'check':
         story, _ = story_for(args[0]); check(json.loads((HERE / f'stories/scripts/{args[0]}.json').read_text()), story['facts']); print('ok')
     elif cmd == 'render': cmd_render(args[0])
+    elif cmd == 'verify': sys.exit(0 if cmd_verify(args[0], *args[1:]) else 1)
     elif cmd == 'video': cmd_video(args[0], tuple(args[1:]) or ('tr', 'en'))
     elif cmd == 'props':
         out = OUT / args[0]; out.mkdir(parents=True, exist_ok=True)

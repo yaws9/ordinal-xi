@@ -56,3 +56,8 @@ python -m media.renderer.render media/examples/plan.json --out media/runtime/pre
 Sesli render için `--audio-manifest path.json`: her sahneye `{scene_id,wav,text,captions:[{start_frame,end_frame,text}]}`. WAV dosyası TTS'den, captions aynı sesin ölçülmüş hizalamasından gelir. `text` planın narration alanıyla birebir aynı olmalı. Ses sahneye sığmazsa renderer durur; orchestrator sahneyi ve devamındaki start_frame'leri yeniden zamanlayıp planı tekrar doğrulamalı. Şu an otomatik TTS/hizalama adaptörü yoktur.
 
 Renderer ilk sürümde Türkçe/Latin alfabe ve tek master video için tasarlanmıştır. Arapça RTL/font biçimlendirmesi, platforma özel yeniden kurgu ve uzun metinlerin otomatik düzenlenmesi üretim öncesinde ayrı uygulanmalıdır. Kart taşması hata verir. Şemadaki platform güvenli alanları başlangıç profilleridir; dış platformların güncel teknik üst sınırları oldukları iddia edilmez.
+
+## Yayın öncesi kontrol (zorunlu)
+`python3 -m media.pipeline verify SLUG` — başlık, sahne yazıları, seslendirme ve paylaşım metnindeki
+her sayı veriden gelmeli; arşiv tarihi canlı siteyle aynı olmalı; "bugün" değerleri canlı Elo'dan en
+fazla 15 puan sapabilir. "verified" yazmadan hiçbir video ya da gönderi paylaşılmaz.

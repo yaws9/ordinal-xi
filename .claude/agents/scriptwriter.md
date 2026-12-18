@@ -16,3 +16,5 @@ Rules:
 - End with a teaser for the next story and "Takip et / Follow".
 - Add "copy": {tr:{caption, hashtags[5]}, en:{caption, hashtags[5]}}; captions under 150 characters with placeholders allowed.
 Write once, check, fix only what the checker reports. Reply with the scene count and total seconds.
+Before anything is posted, `python3 -m media.pipeline verify SLUG` must print "verified": it re-checks
+the script and compares the archive date and every "now" value with the live site.

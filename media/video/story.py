@@ -23,13 +23,21 @@ LABELS = {
 PLACE = re.compile(r'\{([a-z0-9_.]+)\}')
 
 def check(script: dict, facts: dict) -> None:
+    """Every number on screen or in the caption comes from facts: narration, big/small scene
+    text, the title and the post copy are all scanned (hashtags excepted)."""
+    def scan(where, text):
+        for key in PLACE.findall(text):
+            if key not in facts:
+                raise ValueError(f'{where}: unknown fact {{{key}}}')
+        if re.search(r'\d', PLACE.sub('', text)):
+            raise ValueError(f'{where}: numbers must come from facts, not the script: {text!r}')
+    for lang, text in script.get('title', {}).items(): scan(f'title/{lang}', text)
+    for lang, copy in script.get('copy', {}).items():
+        if copy.get('caption'): scan(f'copy/{lang}', copy['caption'])
     for scene in script['scenes']:
-        for lang, text in scene['text'].items():
-            for key in PLACE.findall(text):
-                if key not in facts:
-                    raise ValueError(f'{scene["id"]}/{lang}: unknown fact {{{key}}}')
-            if re.search(r'\d', PLACE.sub('', text)):
-                raise ValueError(f'{scene["id"]}/{lang}: numbers must come from facts, not the script: {text!r}')
+        for field in ('text', 'big', 'small'):
+            for lang, text in scene.get(field, {}).items():
+                scan(f'{scene["id"]}/{field}/{lang}', text)
 
 def fill(text: str, facts: dict, lang: str) -> str:
     def value(m):
