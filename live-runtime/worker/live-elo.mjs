@@ -95,7 +95,16 @@ export async function updateElo(bucket,db=null){
   for(const m of snap?.fixtures||[])last[m.id]=m;
  }
  for(const m of MANUAL_RESULTS)last[m.id]=m;
- const floor=baselineDate();for(const [id,m] of Object.entries(last))if(String(m.date).slice(0,10)<=floor&&!m.archiveGap)delete last[id];
+ // Re-derive the archive-gap flag on every pass from the CURRENT archive: after a rebuild, a final
+ // that was a gap (or a recovered result) is in the archive itself and must not be applied twice.
+ const floor=baselineDate();
+ for(const [id,m] of Object.entries(last)){
+  const d=String(m.date).slice(0,10);
+  if(CLUB_LEAGUES.has(m.league?.id)&&d<=permanent.clubs.date){
+   if(COVERAGE_END[m.league.id]&&d>COVERAGE_END[m.league.id]&&d>=GAP_FLOOR)last[id]={...m,archiveGap:true};
+   else delete last[id];
+  }else if(d<=floor&&!m.archiveGap)delete last[id];
+ }
  await bucket.put('football/elo-ledger.json',JSON.stringify(last));
  const fixtures=Object.values(last);
  const previous=await get('football/live-elo.json');
