@@ -3,7 +3,7 @@
 .name{text-decoration:none;color:inherit}.profileOpen{color:#c6fa68}
 .pickgroup{display:inline-flex;align-items:center;gap:4px}.pickgroup a{color:#c6fa68;font-size:.8rem}.name:hover{text-decoration:underline}
 #lang{border:1px solid #597668;border-radius:6px;color:white;background:#1c392c;padding:6px;max-width:9em}.flagMark{display:inline-block;vertical-align:middle;margin-inline-end:8px;width:24px;height:16px;object-fit:contain;object-position:center}h1 .flagMark{width:.7em;height:.48em}
-#scope{border:1px solid #c9a227;border-radius:6px;color:white;background:#1c392c;padding:6px;max-width:10em;margin-inline-end:8px;font-weight:650}
+#statScope{border:1px solid #c9a227;border-radius:6px;color:white;background:#1c392c;padding:6px;max-width:10em;margin-inline-end:8px;font-weight:650}
 .odds{display:inline-flex;gap:3px;white-space:nowrap;font:600 13px/1.5 monospace}.odds span{padding:2px 5px;border-radius:4px}.odd0{background:#d8efe1;color:#195d42}.odd1{background:#edf0ec;color:#435044}.odd2{background:#f6e1db;color:#813e33}#scenarioOdds,.fixtureRow{margin-top:8px}.fixtureRow{display:flex;flex-wrap:wrap;gap:12px}html[dir=rtl] th,html[dir=rtl] td{text-align:start}html[dir=rtl] .chartwrap{direction:ltr}#fixtures p{margin:.5em 0;color:#486252}
 
 th .sortHead{font:inherit;color:inherit;background:transparent;border:0;border-radius:0;text-align:inherit;padding:.3rem .1rem;white-space:nowrap;cursor:pointer}

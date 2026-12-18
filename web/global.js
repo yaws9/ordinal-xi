@@ -27,8 +27,8 @@ function languageControl(){
  s.onchange=()=>{const u=new URL(location.href);u.searchParams.set('lang',s.value);try{localStorage.setItem('elo-atlas:lang',JSON.stringify(s.value))}catch{}location.replace(u)};
  // Site-wide statistics filter, next to the language menu: every page that ranks clubs or coaches
  // reads statScope(). Kept per browser; ?scope= in a link overrides it.
- if(!document.getElementById('scope')){
-  const k=document.createElement('select');k.id='scope';k.className='scopeSwitch';k.setAttribute('aria-label',atlasTranslate('Statistics filter','İstatistik filtresi'));
+ if(!document.getElementById('statScope')){
+  const k=document.createElement('select');k.id='statScope';k.className='scopeSwitch';k.setAttribute('aria-label',atlasTranslate('Statistics filter','İstatistik filtresi'));
   k.append(new Option(atlasTranslate('All leagues','Tüm ligler'),'all'),...Object.keys(leagueGroups).map(c=>new Option(leagueGroupLabel(c),c)));k.value=statScope();
   k.onchange=()=>{try{localStorage.setItem('ordinal:scope',JSON.stringify(k.value))}catch{}const u=new URL(location.href);u.searchParams.delete('confederation');if(k.value==='all')u.searchParams.delete('scope');else u.searchParams.set('scope',k.value);location.replace(u)};
   s.before(k);
