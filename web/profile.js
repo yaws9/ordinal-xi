@@ -35,7 +35,7 @@ async function get(path){const r=await fetch(path);if(!r.ok)throw Error('Missing
 function showStar(){text('favorite',(stars.has(id)?'★ ':'☆ ')+(stars.has(id)?t('Saved','Favorilerde'):t('Save team','Favorilere ekle')));$('favorite').setAttribute('aria-pressed',stars.has(id))}
 function labels(){
  languageControl();document.title=team[1]+' | Ordinal XI';
- text('teamName',team[1]);$('teamName').prepend(teamMark(national?team[1]:clubCountry(id,team[2])));text('context',national?t('National team archive','Millî takım arşivi'):t('Club archive','Kulüp arşivi')+' / '+competitionName(clubCountry(id,team[2])));
+ text('teamName',team[1]);shareButton();$('teamName').prepend(teamMark(national?team[1]:clubCountry(id,team[2])));text('context',national?t('National team archive','Millî takım arşivi'):t('Club archive','Kulüp arşivi')+' / '+competitionName(clubCountry(id,team[2])));
  $('back').href=national?'/nations/':'/leagues/'+team[2]+'/';text('back',national?t('National rankings','Millî sıralama'):t('League rankings','Lig sıralaması'));
  text('chartTitle',t('Elo timeline','Elo zaman çizelgesi'));text('yearText',t('Archive year','Arşiv yılı'));text('recordTitle',t('Match record','Maç bilançosu'));text('splitTitle',t('Record by venue','Sahaya göre sonuçlar'));text('matchesTitle',t('Match history','Maç geçmişi'));text('more',t('Show more matches','Daha fazla maç'));text('impactTitle',t('Contribution to league Elo','Lig Elo’suna katkı'));text('impactExplain',t('Bars show the net contribution by calendar year. Only matches between clubs from different countries transfer 10% of the match change to each league.','Çubuklar takvim yılına göre net katkıyı gösterir. Farklı ülkelerden kulüplerin maçlarında değişimin %10’u her takımın kendi ligine yazılır.'));
  text('caveat',t('Statistics cover recorded matches from 1976 through the selected archive date. Ratings use weekly closes. Club shootouts and matches labelled as national friendlies are excluded; domestic cup coverage is partial. Club H/A follows fixture designation; neutral venues are not identified in the club archive.','İstatistikler 1976’dan seçili arşiv tarihine kadar kayıtlı maçları kapsar. Puanlar haftalık kapanış değerleridir. Penaltılı kulüp maçları ve hazırlık olarak etiketlenen millî maçlar dışarıdadır; ulusal kupaların kapsamı kısmidir. Kulüplerde ev/deplasman fikstürdeki sıraya göredir; tarafsız saha bilgisi arşivde yoktur.'));
@@ -175,4 +175,21 @@ async function refreshTeamFeed(){
   if(live&&!liveAppended&&historyData?.length){const w=Math.floor((Date.parse(live.through)-epoch)/weekMs);if(w>historyData.at(-1)[0]){historyData.push([w,Math.round(live.elo*10)]);liveAppended=true;liveWeek=w;}}
   if(matches){if(live&&latestYear()){points=historyData.filter(([w])=>w<=Math.floor((Date.parse(asOf)-epoch)/weekMs)||latestYear());renderGraph();renderSummary();}renderMatches();}
  }catch{feedState={error:'unavailable'};if(matches)renderMatches()}
+}
+
+// Share: the phone's share sheet with the club card (drawn at deploy), else download the card.
+function shareButton(){
+ if(national||document.getElementById('shareCard'))return;
+ const card='/cards/clubs/'+id+'.png',b=document.createElement('button');b.id='shareCard';b.type='button';b.className='shareCard';
+ b.textContent=t('Share','Paylaş');
+ b.onclick=async()=>{
+  const url=location.origin+'/team/?type=clubs&id='+id,title=$('teamName').textContent;
+  try{
+   const blob=await (await fetch(card)).blob(),file=new File([blob],title.replace(/[^\p{L}\p{N}]+/gu,'-')+'-ordinal-xi.png',{type:'image/png'});
+   if(navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title,url});return;}
+   if(navigator.share){await navigator.share({title,url});return;}
+   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  }catch(e){if(e?.name!=='AbortError')window.open(card,'_blank');}
+ };
+ $('teamName').parentElement.append(b);
 }
