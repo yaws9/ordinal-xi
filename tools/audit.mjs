@@ -170,7 +170,9 @@ check('Current coach known for every club', nocoach);
 // current. A mismatch is either a change we have not recorded (add it to changes.json with two
 // sources) or a provider lag (add the team to coach-merges.json "providerLag" with a source).
 const TOP10 = {39: 'england', 140: 'spain', 135: 'italy', 78: 'germany', 61: 'france', 94: 'portugal', 88: 'netherlands', 144: 'belgium', 203: 'turkey', 197: 'greece'};
-const surname = n => nn(String(n || '').split(/\s+/).at(-1));
+// Same person when any full name part matches (initials ignored): 'E. Terzić' / 'Edin Terzić', 'Michel' / 'Míchel Sánchez'.
+const parts = n => new Set(String(n || '').split(/[\s.-]+/).map(nn).filter(x => x.length > 2));
+const samePerson = (a, b) => { const x = parts(a); return [...parts(b)].some(p => x.has(p)); };
 const lag = new Set(Object.keys(read('coach-merges.json').providerLag || {}));
 const coachMismatch = [], coachUnchecked = [];
 for (const [lid] of Object.entries(TOP10)) {
@@ -184,7 +186,7 @@ for (const [lid] of Object.entries(TOP10)) {
     const keys = Object.keys(assigned).map(Number), ours0 = keys.length ? assigned[Math.max(...keys)] : null;
     const ours = (changes.teams?.[id] || []).slice().sort((a, b) => a[0].localeCompare(b[0])).at(-1)?.[1] || ours0;
     const name = ours ? (index.names[ours] || changes.names?.[ours] || ours) : null;
-    if (!name || surname(name) !== surname(t.coach)) coachMismatch.push(`${t.name}: site ${name || 'none'}, provider ${t.coach}${t.start ? ' (since ' + t.start + ')' : ''}`);
+    if (!name || !samePerson(name, t.coach)) coachMismatch.push(`${t.name}: site ${name || 'none'}, provider ${t.coach}${t.start ? ' (since ' + t.start + ')' : ''}`);
   }
 }
 check('Current coach matches the provider (Top 10 leagues)', coachMismatch);

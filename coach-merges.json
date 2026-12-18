@@ -69,7 +69,10 @@
   "fuzuli-mammadov": "fizuli-mammedov",
   "jochef-sabo": "jozsef-szabo",
   "aleksei-mikhailichenko": "oleksiy-mykhaylychenko",
-  "igor-kostiuk": "igor-kostyuk"
+  "igor-kostiuk": "igor-kostyuk",
+  "image-tbd": "mauro-lustrinelli",
+  "http-www-wikidata-org-well-known-genid-8252e282a9e5384fb3452ad77e92d7ea": "kevin-mahon",
+  "john-sillett-19861987-with-george-curtis": "john-sillett"
  },
  "team": [
   [
@@ -242,6 +245,27 @@
    "2013-12-31",
    "zoran-mamic",
    "Dinamo Zagreb: Čačić from December 2011, out 26 Nov 2012 (gnkdinamo.hr, UEFA.com); Jurčić 27 Nov 2012 – 21 Aug 2013, Ivanković 2 Sep 2013 – 19 Oct 2013, Zoran Mamić from 22 Oct 2013 (UEFA.com); caretaker matches 22 Aug – 1 Sep 2013 left as they are"
+  ],
+  [
+   "f72a05269b5b67ba",
+   "2026-07-01",
+   "2026-11-29",
+   "mauro-lustrinelli",
+   "https://www.bundesliga.com/en/bundesliga/news/union-berlin-dismiss-head-coach-mauro-lustrinelli-40198"
+  ],
+  [
+   "92f25bb6a95946a7",
+   "1994-07-01",
+   "1998-10-31",
+   "felix-healy",
+   "https://www.worldfootball.net/teams/derry-city/9/"
+  ],
+  [
+   "92f25bb6a95946a7",
+   "1998-11-06",
+   "2003-07-19",
+   "kevin-mahon",
+   "https://www.irishtimes.com/sport/mahon-is-new-derry-manager-1.211655"
   ]
  ],
  "names": {
@@ -251,7 +275,9 @@
   "slavoljub-djordjevic": "Slavoljub Đorđević",
   "michel": "Míchel González",
   "michel-sanchez": "Míchel Sánchez",
-  "serhii-rebrov": "Serhiy Rebrov"
+  "serhii-rebrov": "Serhiy Rebrov",
+  "kevin-mahon": "Kevin Mahon",
+  "john-sillett": "John Sillett"
  },
  "standin_max_run": 2
 }

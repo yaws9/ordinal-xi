@@ -132,10 +132,12 @@ export async function team(db,id,now){
 }
 // Each team of a league (seen in the last 150 days) with the coach the provider lists as current.
 export async function currentCoaches(db,leagueId,now){
- const {results}=await db.prepare(`SELECT t.id,t.name,s.checked_at,c.name AS coach,cc.start FROM teams t
-  JOIN (SELECT home_id AS id FROM fixtures WHERE league_id=?1 AND kickoff>?2 UNION SELECT away_id FROM fixtures WHERE league_id=?1 AND kickoff>?2) f ON f.id=t.id
-  LEFT JOIN coach_sync s ON s.team_id=t.id LEFT JOIN coaches c ON c.id=s.coach_id
-  LEFT JOIN coach_career cc ON cc.coach_id=s.coach_id AND cc.team_id=t.id AND cc."end" IS NULL ORDER BY t.name`).bind(leagueId,now-150*86400000).all();
+ // The provider leaves old spells open (no end date); the latest open spell is the current coach.
+ const {results}=await db.prepare(`SELECT t.id,t.name,s.checked_at,
+   (SELECT c.name FROM coach_career cc JOIN coaches c ON c.id=cc.coach_id WHERE cc.team_id=t.id AND cc."end" IS NULL ORDER BY cc.start DESC LIMIT 1) AS coach,
+   (SELECT cc.start FROM coach_career cc WHERE cc.team_id=t.id AND cc."end" IS NULL ORDER BY cc.start DESC LIMIT 1) AS start
+  FROM teams t JOIN (SELECT home_id AS id FROM fixtures WHERE league_id=?1 AND kickoff>?2 UNION SELECT away_id FROM fixtures WHERE league_id=?1 AND kickoff>?2) f ON f.id=t.id
+  LEFT JOIN coach_sync s ON s.team_id=t.id ORDER BY t.name`).bind(leagueId,now-150*86400000).all();
  return results;
 }
 export async function leagueDirectory(db){

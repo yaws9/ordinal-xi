@@ -143,7 +143,7 @@ if standin:
                 wr(pdir / f'{dst}.json', b)
         wr(t, tab)
 for key, name in cfg.get('names', {}).items():
-    if key in names: names[key] = name
+    if key in names or (pdir / f'{key}.json').exists(): names[key] = name
 for cup in glob.glob(str(D / 'cups' / '*.json')):
     data, changed = rd(cup), False
     for key, coach in data.items():
