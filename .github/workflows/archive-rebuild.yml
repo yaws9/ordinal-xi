@@ -1,0 +1,42 @@
+# Monthly permanent archive rebuild: finals the live Elo applied become archive rows, the live
+# baseline moves forward, coach tables follow the new row positions. Pushes the result and
+# starts test-and-deploy (a push made with GITHUB_TOKEN does not start workflows by itself).
+name: archive-rebuild
+on:
+  schedule:
+    - cron: '23 1 1 * *'   # 04:23 Istanbul on the 1st
+  workflow_dispatch:
+    inputs:
+      push: { description: 'Commit and deploy the rebuild', type: boolean, default: true }
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: archive-rebuild, cancel-in-progress: false }
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.x', cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: npm ci && python -m pip install duckdb==1.3.2 -r media/requirements.txt
+      - name: Live Elo (finals already applied)
+        run: curl -fsS https://ordinal-xi.yaws99.workers.dev/api/elo/live -o /tmp/live-elo.json
+      - name: Rebuild
+        run: tools/rebuild_archive.sh /tmp/live-elo.json
+      - run: npm test
+      - name: Summary
+        run: |
+          python3 -c "import json;m=json.load(open('web/clubs-'+json.load(open('web/meta.json'))['clubs'][-1]+'.json'));print('archive date',m['date'])" | tee -a $GITHUB_STEP_SUMMARY
+          git status --short | wc -l | xargs echo 'files changed:' | tee -a $GITHUB_STEP_SUMMARY
+      - name: Commit and deploy
+        if: github.event_name == 'schedule' || inputs.push
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "ordinal-xi archive" && git config user.email "actions@users.noreply.github.com"
+          git add -A && git diff --cached --quiet && exit 0
+          git commit -qm "Archive rebuild $(date -u +%F): live finals made permanent"
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main

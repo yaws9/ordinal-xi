@@ -9,7 +9,7 @@ def install_games(connection, historical):
         'club-results-update.csv', 'uefa-results-2026.csv', 'tier-two-results.csv',
         'belgium-results-update.csv', 'england-lower-results.csv', 'league-results-2026.csv',
         'libertadores-results-update.csv',
-        'historical-results-backfill.csv', 'verified-current-results.csv',
+        'historical-results-backfill.csv', 'verified-current-results.csv', 'provider-results.csv',
     ]
     connection.read_csv([str(root/name) for name in sources], header=True,
                         all_varchar=True, union_by_name=True, filename=True).create_view('updates_input')
