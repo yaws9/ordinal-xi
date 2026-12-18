@@ -20,7 +20,9 @@ for f in glob.glob(str(WEB / 'matches/clubs/*.json')):
         if day < FROM or e is None: continue
         k = (day,) + tuple(sorted((me, opp)))
         if k in seen: continue
-        seen.add(k); games.append((day, comp, e, 0 if gf > ga else 1 if gf == ga else 2, 1 if gf > ga else .5 if gf == ga else 0))
+        seen.add(k)
+        if m[3] == 'A': gf, ga, e = ga, gf, 1 - e       # home side's view, so base rates mean home/draw/away
+        games.append((day, comp, e, 0 if gf > ga else 1 if gf == ga else 2, 1 if gf > ga else .5 if gf == ga else 0))
 base = defaultdict(lambda: [0, 0, 0])
 for _, _, _, o, _ in games: base['n'][o] += 1
 total = len(games); prior = [x / total for x in base['n']]
