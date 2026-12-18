@@ -17,9 +17,14 @@ for (const f of fs.readdirSync('web/matches/clubs')) {
   const id = f.slice(0, -5); if (!TOP10.has(country(id))) continue;
   for (const m of JSON.parse(fs.readFileSync('web/matches/clubs/' + f, 'utf8'))) {
     const [day, , comp, side, gf, ga, delta, shared, e, , opp] = m;
-    if (day < since || day > until || e == null || side === 'A' || !(TOP10.has(comp) || /^UEFA /.test(comp))) continue;
-    const fp = [day, id, opp, gf, ga].join('|'); if (archived.has(fp)) continue;
-    archived.add(fp); week.push({date: day, fingerprint: fp, expectedHome: e, homeId: id, awayId: opp, homeDelta: delta + shared, awayDelta: -(delta + shared)});
+    if (day < since || day > until || e == null || !(TOP10.has(comp) || /^UEFA /.test(comp))) continue;
+    // Each match once: from the home side, or from the away side when the home club is outside the Top 10.
+    if (side === 'A' && TOP10.has(country(opp))) continue;
+    const away = side === 'A', d = delta + shared;
+    const fp = away ? [day, opp, id, ga, gf].join('|') : [day, id, opp, gf, ga].join('|'); if (archived.has(fp)) continue;
+    archived.add(fp);
+    week.push(away ? {date: day, fingerprint: fp, expectedHome: 1 - e, homeId: opp, awayId: id, homeDelta: -d, awayDelta: d}
+                   : {date: day, fingerprint: fp, expectedHome: e, homeId: id, awayId: opp, homeDelta: d, awayDelta: -d});
   }
 }
 const link = id => `[${name(id)}](https://ordinalxi.com/team/?type=clubs&id=${id})`;
