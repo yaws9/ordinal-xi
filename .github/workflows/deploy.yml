@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '47 4 * * *'   # 07:47 Istanbul: share cards redrawn with the latest live Elo
 concurrency: { group: deploy, cancel-in-progress: false }
 jobs:
   test-deploy:
@@ -20,7 +22,9 @@ jobs:
       - run: npm test
       - run: python build_cloudflare.py
       - name: Share cards (Open Graph images, not committed)
-        run: python tools/build_cards.py
+        run: |
+          curl -fsS https://ordinal-xi.yaws99.workers.dev/api/elo/live -o /tmp/live-elo.json || true
+          python tools/build_cards.py /tmp/live-elo.json
       - name: Stamp the data version (cache key for archive files)
         run: echo "{\"v\":\"${GITHUB_SHA::12}\"}" > web/data-version.json
       - run: git diff --exit-code -- live-runtime/worker/ratings.mjs live-runtime/worker/permanent.mjs live-runtime/worker/verified-results.mjs

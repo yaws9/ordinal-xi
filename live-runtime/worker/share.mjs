@@ -10,7 +10,8 @@ export function shareTags(url){
  const origin=url.origin;let title='Ordinal XI | Football ratings & history',desc='Elo ratings for every club and national team since 1976, live after every match.',image=origin+'/cards/home.png';
  if(url.pathname==='/team/'&&url.searchParams.get('type')!=='nations'){
   const t=rank().get(url.searchParams.get('id')||'');if(!t)return null;
-  title=t.name+' · Elo '+t.elo.toFixed(0)+' | Ordinal XI';desc='#'+t.local+' in '+country(t.country)+' · #'+t.world+' in the world. Rating history, form, coaches and results.';
+  // Numbers live on the card (redrawn daily from the live Elo); the text stays true between redraws.
+  title=t.name+' | Ordinal XI';desc=t.name+' ('+country(t.country)+'): Elo rating, world and league rank, rating history, form, coaches and results.';
   image=origin+'/cards/clubs/'+url.searchParams.get('id')+'.png';
  }else if(url.pathname!=='/'&&url.pathname!=='/index.html')return null;
  return [['og:type','website'],['og:site_name','Ordinal XI'],['og:title',title],['og:description',desc],['og:image',image],['og:image:width','1200'],['og:image:height','630'],['og:url',url.href]]

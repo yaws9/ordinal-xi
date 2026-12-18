@@ -1,6 +1,8 @@
 """Share cards (Open Graph images, 1200x630) for the home page and every rated club, drawn from
 the latest archive snapshot. Written to web/cards/ at deploy time (not committed).
-Usage: python tools/build_cards.py"""
+Usage: python tools/build_cards.py [live-elo.json]
+With the live Elo (GET /api/elo/live) the cards show today's provisional ratings; the deploy
+workflow fetches it, and runs daily so shared cards stay current."""
 import json
 from datetime import date, timedelta
 from pathlib import Path
@@ -44,12 +46,20 @@ def spark(d, points, box):
     d.text((x0, y1 + 14), f'{lo:.0f}', font=F(SANS, 22), fill=MUTED)
     d.text((x0, y0 - 34), f'{hi:.0f}', font=F(SANS, 22), fill=MUTED)
 
-def main():
+def main(live_path=None):
     meta = json.loads((WEB / 'meta.json').read_text())
     snap = json.loads((WEB / f"clubs-{meta['clubs'][-1]}.json").read_text())
     day = snap['date']
     # Same rows as the worker's ratings.mjs (league rows plus cup participants), so ranks agree.
     rows = sorted({r[6]: r for r in snap['rows'] + list(snap.get('cupRatings', {}).values())}.values(), key=lambda r: -r[2])
+    live = {}
+    if live_path:
+        try:
+            lc = json.loads(Path(live_path).read_text())['clubs']
+            live = {r[6]: r[2] for r in lc['rows']}; day = lc.get('through') or day
+            rows = sorted(([*r[:2], live.get(r[6], r[2]), *r[3:]] for r in rows), key=lambda r: -r[2])
+        except Exception as e:
+            print('live Elo unavailable, archive values used:', e)
     (OUT / 'clubs').mkdir(parents=True, exist_ok=True)
     by_country = {}
     for r in rows: by_country.setdefault(r[1], []).append(r)
@@ -64,7 +74,7 @@ def main():
         d.text((60, 430), f'#{local} in {country_name(country)}   ·   #{world} in the world', font=F(SANS, 34), fill=CREAM)
         hist = WEB / 'history' / 'clubs' / f'{cid}.json'
         if hist.exists():
-            pts = [v / 10 for w, v in json.loads(hist.read_text()) if EPOCH + timedelta(weeks=w) >= since]
+            pts = [v / 10 for w, v in json.loads(hist.read_text()) if EPOCH + timedelta(weeks=w) >= since] + ([elo] if cid in live else [])
             spark(d, pts, (640, 290, 1140, 470))
             d.text((1140, 255), 'last 5 years', font=F(SANS, 22), fill=MUTED, anchor='ra')
         im.save(OUT / 'clubs' / f'{cid}.png', optimize=False)
@@ -81,4 +91,5 @@ def main():
     print(len(rows), 'club cards,', day)
 
 if __name__ == '__main__':
-    main()
+    import sys
+    main(sys.argv[1] if len(sys.argv) > 1 else None)
