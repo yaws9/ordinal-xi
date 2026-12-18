@@ -42,3 +42,17 @@ test('a recovered final marked neutral gets no home advantage', async () => {
   const a = replay([m], clubs, 'clubs').applied[0], b = replay([flip], clubs, 'clubs').applied[0];
   assert.ok(a.expectedHome < b.expectedHome);
 });
+
+test('after an archive rebuild a former gap final is not applied twice', async () => {
+  const {updateElo} = await import('./live-elo.mjs');
+  const {COVERAGE_END} = await import('./coverage-ends.mjs');
+  const clubs = (await import('./ratings.mjs')).default;
+  const store = new Map();
+  const bucket = {async get(k){const v=store.get(k);return v?{json:async()=>JSON.parse(v)}:null}, async put(k,v){store.set(k,v)}};
+  const inside = COVERAGE_END[39];   // a Premier League day the archive already holds
+  const m = {id:777, date:inside+'T15:00:00Z', status:'FT', league:{id:39,name:''}, home:{id:null,name:'Arsenal'}, away:{id:null,name:'Chelsea'}, goals:{home:1,away:0}, score:{extratime:{home:null,away:null}}, archiveGap:true};
+  store.set('football/elo-ledger.json', JSON.stringify({777:m}));
+  store.set('football/control.json', JSON.stringify({day:clubs.date}));
+  await updateElo(bucket, null);
+  assert.equal(JSON.parse(store.get('football/elo-ledger.json'))[777], undefined);
+});
