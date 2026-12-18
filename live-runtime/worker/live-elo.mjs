@@ -17,7 +17,7 @@ export function resolveRows(rows,index,name,country){
  return all;
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
-export const ELO_INPUTS='leagues-2:aliases-'+Object.keys(aliases).length+':manual-'+MANUAL_RESULTS.length+':base-'+clubs.date;
+export const ELO_INPUTS='leagues-2:gaps-2:aliases-'+Object.keys(aliases).length+':manual-'+MANUAL_RESULTS.length+':base-'+clubs.date;
 // One club lookup for the Elo replay and the team pages: archive name, alias, unique prefix in the
 // league's country; same-name clubs (Liverpool, Nacional...) settled by league country, and for
 // UEFA competitions by dropping clubs outside UEFA.
