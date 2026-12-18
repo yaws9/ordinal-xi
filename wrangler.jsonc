@@ -33,13 +33,6 @@
   // quiet wakes cost one R2 read; leftover quota goes to coaches and history.
   "triggers": { "crons": ["*/5 * * * *"] },
 
-  // Public address. workers.dev stays on (old links) and redirects pages to it.
-  "routes": [
-    { "pattern": "ordinalxi.com", "custom_domain": true },
-    { "pattern": "www.ordinalxi.com", "custom_domain": true }
-  ],
-  "workers_dev": true,
-
   // Read the API plan once a day and size the request budget to it (live.mjs).
   "vars": { "PLAN_CHECK": "1", "ARCHIVE_SOURCE": "1" },
 
