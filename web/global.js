@@ -104,8 +104,12 @@ function clubConfederation(id,country,year){
 }
 // League groups by today's UEFA association ranking (5-year coefficient, November 2026):
 // one list for the club board and the coach rankings (coach_rankings.py reads league-groups.json).
-const leagueGroups={'top-5':['england','italy','spain','germany','france'],'top-10':['england','italy','spain','germany','france','portugal','belgium','netherlands','turkey','greece']};
-const leagueGroupLabel=code=>code==='top-5'?atlasTranslate('Top 5 leagues','Top 5 lig'):atlasTranslate('Top 10 leagues','Top 10 lig');
+// League groups (UEFA country ranking, Nov 2026). Rest of Europe: every other UEFA league.
+const TOP5=['england','italy','spain','germany','france'],SIX_TEN=['portugal','belgium','netherlands','turkey','greece'];
+const leagueGroups={'top-5':TOP5,'top-10':[...TOP5,...SIX_TEN],'top-6-10':SIX_TEN,
+ 'rest-europe':'albania andorra armenia austria azerbaijan belarus bosnia-herzegovina bulgaria croatia cyprus czech-republic denmark estonia faroe-islands finland georgia gibraltar hungary iceland ireland-republic israel kazakhstan kosovo latvia liechtenstein lithuania luxembourg malta moldova montenegro north-macedonia northern-ireland norway poland romania russia san-marino scotland serbia slovakia slovenia sweden switzerland ukraine wales'.split(' ')};
+const leagueGroupLabel=code=>({'top-5':atlasTranslate('Top 5 leagues','Top 5 lig'),'top-10':atlasTranslate('Top 10 leagues','Top 10 lig'),
+ 'top-6-10':atlasTranslate('Leagues 6–10','6–10. ligler'),'rest-europe':atlasTranslate('Rest of Europe','Avrupa\'nın geri kalanı')})[code]||code;
 // Clubs in the top flight of every league of the group (foreign members such as Monaco included).
 function leagueGroupRows(snapshot,code){
  const ids=new Set();for(const country of leagueGroups[code])for(const r of leagueRows(snapshot,country))ids.add(r[6]);

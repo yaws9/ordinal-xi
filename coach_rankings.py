@@ -5,8 +5,15 @@ import json
 from pathlib import Path
 
 INTERNATIONAL = {'UEFA CL', 'UEFA EL', 'UEFA CONF L', 'UEFA SC', 'Fifa Club'}
-LEAGUE_GROUPS = {'top-5': ['england', 'italy', 'spain', 'germany', 'france'],
-                 'top-10': ['england', 'italy', 'spain', 'germany', 'france', 'portugal', 'belgium', 'netherlands', 'turkey', 'greece']}
+TOP5 = ['england', 'italy', 'spain', 'germany', 'france']
+SIX_TEN = ['portugal', 'belgium', 'netherlands', 'turkey', 'greece']
+# Same groups as web/global.js leagueGroups (UEFA country ranking, Nov 2026).
+LEAGUE_GROUPS = {'top-5': TOP5, 'top-10': TOP5 + SIX_TEN, 'top-6-10': SIX_TEN,
+                 'rest-europe': ('albania andorra armenia austria azerbaijan belarus bosnia-herzegovina bulgaria croatia cyprus '
+                                 'czech-republic denmark estonia faroe-islands finland georgia gibraltar hungary iceland ireland-republic '
+                                 'israel kazakhstan kosovo latvia liechtenstein lithuania luxembourg malta moldova montenegro '
+                                 'north-macedonia northern-ireland norway poland romania russia san-marino scotland serbia slovakia '
+                                 'slovenia sweden switzerland ukraine wales').split()}
 
 
 def summarize(grouped, through):
