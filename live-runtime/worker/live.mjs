@@ -32,7 +32,10 @@ export function providerError(response,data){
 const KNOWN=['provider_quota_exhausted','provider_rate_limited','provider_auth_failed','provider_plan_restricted','provider_unavailable','lease_lost','database_unavailable'];
 // A per-minute rejection on a paid plan is short-lived (the provider counts it per edge, not our
 // one request per wake): wait and try again twice within the same wake before giving up.
-const RETRY_WAITS=[2500,6000];
+// The provider's per-minute counter appears to be shared per egress address (rejections never reach
+// the account's daily count), so a Worker on a busy Cloudflare edge is refused in bursts: back off
+// for up to ~40 s within the wake. Waiting costs no CPU time.
+const RETRY_WAITS=[2500,6000,12000,20000];
 async function call(fetcher,env,path,waits=RETRY_WAITS,sleep=ms=>new Promise(r=>setTimeout(r,ms))){
  let response,data;
  for(let i=0;;i++){
