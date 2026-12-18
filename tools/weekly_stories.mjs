@@ -8,7 +8,20 @@ const byId = new Map(c.rows.map(r => [r[6], r]));
 const name = id => byId.get(id)?.[0] || id, country = id => byId.get(id)?.[1] || '';
 const TOP10 = new Set(['england', 'spain', 'italy', 'germany', 'france', 'portugal', 'netherlands', 'belgium', 'turkey', 'greece']);
 const until = c.through, since = new Date(Date.parse(until) - 6 * 864e5).toISOString().slice(0, 10);
-const week = c.applied.filter(a => a.date >= since && a.date <= until);
+// Top flights and UEFA cups only (no English/Turkish lower tiers).
+const LOWER = new Set([40, 41, 42, 204]);
+const week = c.applied.filter(a => a.date >= since && a.date <= until && !LOWER.has(a.league));
+// Days of the week already in the permanent archive (after a rebuild) come from the match files.
+const archived = new Set(week.map(a => a.fingerprint));
+for (const f of fs.readdirSync('web/matches/clubs')) {
+  const id = f.slice(0, -5); if (!TOP10.has(country(id))) continue;
+  for (const m of JSON.parse(fs.readFileSync('web/matches/clubs/' + f, 'utf8'))) {
+    const [day, , comp, side, gf, ga, delta, shared, e, , opp] = m;
+    if (day < since || day > until || e == null || side === 'A' || !(TOP10.has(comp) || /^UEFA /.test(comp))) continue;
+    const fp = [day, id, opp, gf, ga].join('|'); if (archived.has(fp)) continue;
+    archived.add(fp); week.push({date: day, fingerprint: fp, expectedHome: e, homeId: id, awayId: opp, homeDelta: delta + shared, awayDelta: -(delta + shared)});
+  }
+}
 const link = id => `[${name(id)}](https://ordinalxi.com/team/?type=clubs&id=${id})`;
 const pct = x => (x * 100).toFixed(0) + '%', sgn = x => (x > 0 ? '+' : '') + x.toFixed(1);
 const out = [`# Haftanın hikâyeleri · ${since} – ${until}`, '', `Canlı Elo'dan, ${week.length} maç. Paylaşmadan önce sayıları sitede bir kez daha kontrol et (\`media.pipeline verify\`).`, ''];
@@ -39,7 +52,7 @@ for (const [id] of move) {
   const r = byId.get(id); if (!r || !TOP10.has(r[1])) continue;
   const f = `web/history/clubs/${id}.json`; if (!fs.existsSync(f)) continue;
   const best = Math.max(...JSON.parse(fs.readFileSync(f, 'utf8')).map(p => p[1] / 10));
-  if (r[2] > best) { out.push(`- ${link(id)} ${r[2].toFixed(0)} — önceki zirve ${best.toFixed(0)}`); records++; }
+  if (r[2] >= best + 1) { out.push(`- ${link(id)} ${r[2].toFixed(0)} — önceki zirve ${best.toFixed(0)}`); records++; }
 }
 if (!records) out.push('- Bu hafta yok.');
 
