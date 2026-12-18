@@ -29,9 +29,18 @@ export function providerError(response,data){
  return 'provider_unavailable';
 }
 const KNOWN=['provider_quota_exhausted','provider_rate_limited','provider_auth_failed','provider_plan_restricted','provider_unavailable','lease_lost','database_unavailable'];
-async function call(fetcher,env,path){
- const response=await fetcher(API+path,{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});
- const data=await response.json();
+// A per-minute rejection on a paid plan is short-lived (the provider counts it per edge, not our
+// one request per wake): wait and try again twice within the same wake before giving up.
+const RETRY_WAITS=[2500,6000];
+async function call(fetcher,env,path,waits=RETRY_WAITS,sleep=ms=>new Promise(r=>setTimeout(r,ms))){
+ let response,data;
+ for(let i=0;;i++){
+  response=await fetcher(API+path,{headers:{'x-apisports-key':env.API_FOOTBALL_KEY},signal:AbortSignal.timeout(20000)});
+  data=await response.json();
+  const limited=response.status===429||/per minute|rate.?limit/i.test(JSON.stringify(data?.errors||{}));
+  if(!limited||i>=waits.length)break;
+  await sleep(waits[i]);
+ }
  if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response)){const e=new Error(providerError(response,data));e.detail=JSON.stringify(data?.errors||{}).slice(0,300);e.path=path.split('?')[0]+'?'+(path.split('?')[1]||'').replace(/key=[^&]*/,'');throw e;}
  return data.response;
 }

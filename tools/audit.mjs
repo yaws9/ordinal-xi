@@ -97,14 +97,15 @@ for (const c of Object.values(LEAGUES)) {
 }
 check('Every league weekend is covered', weekend, 'Winter breaks are legitimate; anything else is a gap.');
 
-// 5. Team pages: every recent final shows its Elo change (team-page name matching = Elo matching).
+// 5. Team pages: every recent final between two rated clubs shows its Elo change (an unrated
+// opponent, e.g. a promoted club the archive has no rating for, has none by design).
 const ids = new Set(); for (const a of clubs.applied) { ids.add(a.homeId); ids.add(a.awayId); }
 const names = Object.fromEntries(clubs.rows.map(r => [r[6], r[0]]));
 const page = [], unreachable = [];
 for (const id of ids) {
   await sleep(100);
   let t; try { t = await get('/api/fixtures/team/clubs/' + id); } catch (e) { unreachable.push(`${names[id] || id}: ${e.message}`); continue; }
-  for (const f of t.fixtures) if (f.date.slice(0, 10) > baseline && ['FT', 'AET'].includes(f.status) && f.eloDelta == null)
+  for (const f of t.fixtures) if (f.date.slice(0, 10) > baseline && ['FT', 'AET'].includes(f.status) && f.eloDelta == null && f.home.archiveId && f.away.archiveId)
     page.push(`${names[id]}: ${f.date.slice(0, 10)} ${f.home.name} – ${f.away.name} shows no Elo change`);
 }
 check('Team pages show Elo for recent results', page);

@@ -46,7 +46,7 @@ coach list reads like the club's history.
 ## Order
 Today backwards; strongest league first: the 9 core competitions, then England 2–4, Portugal,
 Netherlands, Belgium, Scotland, Brazil, Argentina, Saudi Arabia, Mexico, Egypt, USA, the rest of
-`ELO_DOMESTIC`. Mexico has a backlog since April 2026: take one matchday per run, oldest first.
+`ELO_DOMESTIC`. Mexico's backlog since April 2026 is filled by the provider's history backfill (feed-status `history.cursor` walks back a month or more a day): do not recover Mexico by hand unless the cursor has passed a date and it is still missing.
 Leagues where the archive rates only 4 clubs: only matches between two rated clubs matter.
 
 ## Sources and the proof rule

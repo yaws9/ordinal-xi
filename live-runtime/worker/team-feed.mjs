@@ -62,7 +62,9 @@ export async function teamFeed(env,mode,id){
  const run=elo?.[mode];
  if(!s.applied[mode]){const m=new Map();for(const a of run?.applied||[])for(const t of new Set([a.homeId,a.awayId])){if(!m.has(t))m.set(t,new Map());m.get(t).set([a.date,a.homeId,a.awayId].join('|'),a);}s.applied[mode]=m;}
  const byKey=s.applied[mode].get(id)||new Map();
- for(const f of fixtures){const a=byKey.get([f.date.slice(0,10),f.home.archiveId,f.away.archiveId].join('|'));if(a){const home=a.homeId===id;f.eloDelta=home?a.homeDelta??a.gain:a.awayDelta??-a.gain;f.eloAfter=home?a.homeAfter:a.awayAfter;if(typeof a.expectedHome==='number')f.expected=home?a.expectedHome:1-a.expectedHome;}}
+ // The Elo record can carry the recovered result's date, a day off the provider's (kick-off near midnight UTC).
+ const near=(d,h,w)=>{for(const k of [0,-1,1]){const x=new Date(Date.parse(d)+k*86400000).toISOString().slice(0,10);const a=byKey.get([x,h,w].join('|'));if(a)return a;}return null;};
+ for(const f of fixtures){const a=near(f.date.slice(0,10),f.home.archiveId,f.away.archiveId);if(a){const home=a.homeId===id;f.eloDelta=home?a.homeDelta??a.gain:a.awayDelta??-a.gain;f.eloAfter=home?a.homeAfter:a.awayAfter;if(typeof a.expectedHome==='number')f.expected=home?a.expectedHome:1-a.expectedHome;}}
  const row=run?.rows?.find(r=>r[6]===id);
  const live=row&&run?{elo:row[2],through:run.through,baselineDate:run.baselineDate,provisional:true}:null;
  return {fixtures,live,updatedAt:control?.lastSuccess?new Date(control.lastSuccess).toISOString():null,verifiedAt:verified.verifiedAt,error:control?.error||null,stale:!control?.lastSuccess||Date.now()-control.lastSuccess>2*3600000};
