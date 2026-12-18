@@ -39,3 +39,12 @@ table th.formColumn,table td.formColumn{white-space:nowrap;text-align:end!import
 .federationFilters button{padding:7px 13px;border:1px solid #b7c8b7;border-radius:6px;background:#fff;font-size:14px;font-weight:650}
 .federationFilters button[aria-pressed="true"]{background:#1a4030;border-color:#1a4030;color:#fff}
 .federationFilters button.leagueGroup+button:not(.leagueGroup){margin-left:14px}
+/* Phones: filter rows scroll sideways instead of stacking, so the ranking starts near the top;
+   the statistics filter and language menu share one row. */
+@media(max-width:640px){
+ #federationFilters,.competitionShortcuts{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px;margin-inline:calc(-1*clamp(16px,4vw,54px));padding-inline:clamp(16px,4vw,54px)}
+ #federationFilters::-webkit-scrollbar,.competitionShortcuts::-webkit-scrollbar{display:none}
+ #federationFilters>*,.competitionShortcuts>*{flex:0 0 auto;white-space:nowrap}
+ #statScope{max-width:8.5em;padding:5px;font-size:14px}
+ #lang{max-width:7.5em;padding:5px;font-size:14px}
+}
