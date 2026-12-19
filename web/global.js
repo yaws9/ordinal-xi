@@ -244,7 +244,8 @@ function leagueTitle(k){return ({england:'Premier League','england-2':'Champions
 // closes (×10 integers). The team page builds the quantiles from the weekly file and the Ordinal
 // Index page reads the same ones from ordinal-index.json, so both show one value for one rating.
 function ordinalQuantiles(closes10){const v=[...closes10].sort((a,b)=>a-b),n=v.length,q=[];for(let k=0;k<=100;k++)q.push(v[Math.floor(k*(n-1)/100+0.5)]);return q}
-function ordinalIndexOf(q,elo){const c=elo*10;if(c>q[100])return 100;if(c<=q[0])return 0;let k=0;while(k<99&&q[k+1]<c)k++;const span=q[k+1]-q[k];return Math.round(10*(k+(span>0?(c-q[k])/span:1)))/10}
+// 100.0 only above every weekly close (a club level with its best week shows at most 99.9).
+function ordinalIndexOf(q,elo){const c=elo*10;if(c>q[100])return 100;if(c<=q[0])return 0;let k=0;while(k<99&&q[k+1]<c)k++;const span=q[k+1]-q[k];return Math.min(99.9,Math.round(10*(k+(span>0?(c-q[k])/span:1)))/10)}
 const ORDINAL_BANDS=[[99,'Historic peak','Tarihî zirve'],[95,'Exceptional','Olağanüstü'],[80,'Strong','Güçlü'],[50,'Above average','Ortalamanın üstü'],[20,'Below average','Ortalamanın altı'],[5,'Weak','Zayıf'],[0,'Historic low','Tarihî dip']];
 function ordinalBand(pc){return ORDINAL_BANDS.find(b=>pc>=b[0])}
 function competitionName(name){

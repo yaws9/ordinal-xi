@@ -225,6 +225,8 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  .dailyStrip{margin-top:6px;padding:6px 10px}
  .boardhead{padding:10px 14px!important;gap:8px}.boardhead #date{font-size:12.5px}
  .filterPanel{margin-bottom:8px}.filterPanel .readTable{margin:8px 0}
+ body:has(#rankings) #scope{display:none}body:has(#introDate) #rankings .boardhead>div:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .filterPanel>summary{padding:8px 14px}
  #rankings .rankingTable th{padding-top:6px;padding-bottom:6px}
 }
 @media(max-width:740px){
