@@ -399,7 +399,7 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
 // minus links the main menu already has.
 // ---------------------------------------------------------------------------------------------
 const SLOGAN='Football, measured through time.';
-const CONTACT='ordinalxi.football@gmail.com';
+const CONTACT='contact@ordinalxi.com';
 function siteMenu(){
  const t=atlasTranslate;
  return [

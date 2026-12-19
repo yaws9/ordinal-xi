@@ -11,7 +11,7 @@ import json, time, urllib.parse, urllib.request
 from pathlib import Path
 
 WEB = Path(__file__).resolve().parents[1] / 'web'
-UA = {'user-agent': 'OrdinalXI/1.0 (https://ordinalxi.com; ordinalxi.football@gmail.com)'}
+UA = {'user-agent': 'OrdinalXI/1.0 (https://ordinalxi.com; contact@ordinalxi.com)'}
 
 def api(url, params):
     q = urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': 2})
