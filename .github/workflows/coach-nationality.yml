@@ -1,0 +1,23 @@
+# Coach nationalities from Wikidata (tools/coach_nationality.py), monthly and on demand; commits
+# web/coach-data/nationality.json and deploys.
+name: coach-nationality
+on:
+  schedule:
+    - cron: '41 2 2 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  nationality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/coach_nationality.py | tee -a $GITHUB_STEP_SUMMARY
+      - name: Commit and deploy
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git config user.name "ordinal-xi data" && git config user.email "actions@users.noreply.github.com"
+          git add web/coach-data/nationality.json && git diff --cached --quiet && exit 0
+          git commit -qm "Coach nationalities from Wikidata" && git pull -q --rebase origin main && git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
