@@ -157,6 +157,15 @@ def main(live_path=None):
     team_url = lambda tid: '/teams/' + club_slugs[tid] + '/' if tid in club_slugs and counts.get(tid, 0) >= 100 else '/team/?type=clubs&id=' + tid
     sitemap = []
 
+    # ---- form tails: the last 100 Elo changes of each club in the latest form table, so the
+    # ranking's form columns can add live results exactly as the team page does (global.js).
+    forms = rd(WEB / f'form/clubs/{snap_year}.json')
+    tails = {}
+    for tid in forms:
+        d = [m[6] for m in matches('clubs', tid) if m[6] is not None][-100:]
+        tails[tid] = [round(x * 10000) for x in d]
+    (WEB / 'form/clubs/tail.json').write_text(json.dumps({'year': snap_year, 'scale': 10000, 'tails': tails}, separators=(',', ':')))
+
     # ---- club and national team pages -------------------------------------------------------
     template = (WEB / 'team/index.html').read_text()
     template = template.replace('<script defer', '<script>window.ORDINAL_PAGE=__PAGE__</script><script defer', 1)
@@ -291,16 +300,18 @@ def main(live_path=None):
                 cmp_pages += 1
 
     # ---- ranking rows in the static home / league / national pages --------------------------
-    def rank_rows(ids, mode='clubs', limit=50):
+    def rank_rows(ids, limit=50):
+        # Same columns as the table head (#, club, Elo, form over 10 matches, favourite).
         out = ''
         for i, tid in enumerate(ids[:limit]):
-            nm = name_of.get(tid) if mode == 'clubs' else next((n for t, n, *_ in nations_catalog if t == tid), tid)
-            href = team_url(tid) if mode == 'clubs' else '/nations/' + nation_slugs.get(tid, '') + '/'
-            val = elo.get(tid) if mode == 'clubs' else next((r[2] for r in (live['nations']['rows'] if live else [])), None)
-            out += f'<tr><td>{i + 1}</td><td><a class="name" href="{href}">{esc(show(nm))}</a></td><td>{"" if val is None else format(val, ".1f")}</td></tr>'
+            f10 = forms.get(tid, [None, None, None])[2]
+            out += (f'<tr><td>{i + 1}</td><td><a class="name" href="{team_url(tid)}">{esc(show(name_of.get(tid, tid)))}</a></td>'
+                    f'<td>{format(elo[tid], ".1f") if tid in elo else ""}</td><td>{"" if f10 is None else format(f10, "+.1f")}</td><td></td></tr>')
         return out
+    # The home board opens on UEFA clubs (atlas.js default), so the pre-built rows are UEFA too.
+    uefa = set(re.search(r"uefa:'([^']+)'", (WEB / 'global.js').read_text()).group(1).split())
 
-    pages = {'/': (WEB / 'index.html', [r[6] for r in ranked], 'Ordinal XI Football — club Elo ratings, rankings and history since 1976',
+    pages = {'/': (WEB / 'index.html', [r[6] for r in ranked if country_of.get(r[6], r[1]) in uefa], 'Ordinal XI Football — club Elo ratings, rankings and history since 1976',
                    'Elo ratings for every club since 1976, updated after every match: world and league rankings, all-time highs, coaches, season simulations and head-to-head history.')}
     for lg_dir in sorted((WEB / 'leagues').iterdir()):
         if lg_dir.is_dir() and (lg_dir / 'index.html').exists():
@@ -309,10 +320,18 @@ def main(live_path=None):
             nm = competition_name(lg)
             pages[f'/leagues/{lg}/'] = (lg_dir / 'index.html', ids, f'{nm} Elo ranking {snap_year} — club ratings and history | Ordinal XI Football',
                                         f'{nm} ({country_name(lg)}) clubs ranked by Elo, updated after every match: current ratings, form, all-time highs and results.')
+    arch = rd(WEB / 'method/backtest.json').get('archive', {})
+    intro = f"Elo ratings for {arch.get('clubs', len(catalog)):,} clubs, built from {arch.get('clubMatches', 0):,} league and cup matches since {arch.get('firstYear', 1976)}. Updated after every result."
+    through = live['clubs']['through'] if live else snap.get('date')
+    stamp = datetime.now(timezone.utc).strftime('%d %b %Y %H:%M UTC')
     for path, (file, ids, title, desc) in pages.items():
         page = file.read_text()
         page = set_head(page, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Ordinal XI', 'url': SITE + '/'}) if path == '/' else ''))
         page = fill(page, '<tbody id="rows">', rank_rows(ids))
+        heading = 'Club rankings · UEFA' if path == '/' else competition_name(path.split('/')[2])
+        page = fill(page, '<h1 id="headline">', esc(heading))
+        page = page.replace('<h1 id="headline">' + esc(heading) + '</h1>', '<h1 id="headline">' + esc(heading) + '</h1><p id="introLine" class="introLine">' + esc(intro) + '</p>', 1)
+        page = fill(page, '<small id="date">', esc(f'Elo through {through} · updated {stamp}'))
         file.write_text(page)
         sitemap.append((path, TODAY))
 

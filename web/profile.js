@@ -62,7 +62,7 @@ async function selectYear(){
  asOf=snap.date;const end=Math.floor((Date.parse(asOf)-epoch)/weekMs);
  matches=allMatches.filter(m=>m[0]<=asOf);points=historyData.filter(([w])=>w<=end||latestYear());
  const url=new URL(location.href);url.searchParams.set('year',$('year').value);history.replaceState(null,'',url);
- limit=25;renderGraph();renderSummary();renderStaff();renderMatches();
+ limit=matchMedia("(max-width:740px)").matches?10:25;renderGraph();renderSummary();renderStaff();renderMatches();
 }
 function renderSummary(){
  renderSnapshot();
@@ -78,12 +78,12 @@ function renderSummary(){
   metrics.append(fact(formLabel(window),metricNumber(result,1),formCount(recent.length,window),'metric'));
  }
  }
- const counts=items=>[1,0,-1].map(r=>items.filter(m=>outcome(m)===r).length);const totals=counts(matches);
- const record=$('record');record.replaceChildren(element('strong','',matches.length+t(' recorded matches',' kayıtlı maç')));
- const bar=element('div','recordbar','');totals.forEach((n,i)=>{const b=document.createElement('i');b.style.width=100*n/(matches.length||1)+'%';b.style.background=['#356f54','#b4bfad','#a56350'][i];bar.append(b)});record.append(bar,element('div','recordkey',totals.map((n,i)=>n+' '+[t('wins','galibiyet'),t('draws','beraberlik'),t('losses','mağlubiyet')][i]).join(' · ')));
- const scored=matches.reduce((s,m)=>s+m[4],0),conceded=matches.reduce((s,m)=>s+m[5],0);let run=0,best=0;for(const m of matches){run=outcome(m)<0?0:run+1;best=Math.max(best,run)}
+ const counts=items=>[1,0,-1].map(r=>items.filter(m=>outcome(m)===r).length),all=shownRows();const totals=counts(all);
+ const record=$('record');record.replaceChildren(element('strong','',all.length+t(' recorded matches',' kayıtlı maç')));
+ const bar=element('div','recordbar','');totals.forEach((n,i)=>{const b=document.createElement('i');b.style.width=100*n/(all.length||1)+'%';b.style.background=['#356f54','#b4bfad','#a56350'][i];bar.append(b)});record.append(bar,element('div','recordkey',totals.map((n,i)=>n+' '+[t('wins','galibiyet'),t('draws','beraberlik'),t('losses','mağlubiyet')][i]).join(' · ')));
+ const scored=all.reduce((s,m)=>s+m[4],0),conceded=all.reduce((s,m)=>s+m[5],0);let run=0,best=0;for(const m of all){run=outcome(m)<0?0:run+1;best=Math.max(best,run)}
  $('milestones').replaceChildren(fact(national?t('Archive rank','Arşiv sırası'):t('Confederation rank','Konfederasyon sırası'),rankText,rankScope),fact(t('Goals for / against','Atılan / yenilen gol'),scored+' / '+conceded,''),fact(t('Longest unbeaten run','En uzun yenilmezlik'),best+t(' matches',' maç'),t('Covered fixtures','Kapsanan maçlar')));
- $('splits').replaceChildren();for(const k of (national?['H','A','N']:['H','A'])){const items=matches.filter(m=>m[3]===k);const line=element('div','split','');line.append(element('span','',venue(k)),element('strong','',counts(items).join(' / ')));$('splits').append(line)}
+ $('splits').replaceChildren();for(const k of (national?['H','A','N']:['H','A'])){const items=all.filter(m=>m[3]===k);const line=element('div','split','');line.append(element('span','',venue(k)),element('strong','',counts(items).join(' / ')));$('splits').append(line)}
  $('splits').prepend(element('small','',t('Wins / draws / losses','Galibiyet / beraberlik / mağlubiyet')));
  if(national)return;
  const cross=matches.filter(m=>m[9]);const sum=cross.reduce((s,m)=>s+m[7],0);text('impactSum',signed(sum,2)+' Elo');
@@ -101,16 +101,17 @@ function renderSummary(){
 // the season simulation. Only for the latest year of a club.
 let peakRows=null,simCache={};
 const SIM_LEAGUE={england:39,spain:140,italy:135,germany:78,france:61,portugal:94,netherlands:88,belgium:144,turkey:203,greece:197};
+const leagueLabel=k=>({england:'Premier League','england-2':'Championship','england-3':'League One','england-4':'League Two',spain:'LaLiga',italy:'Serie A',germany:'Bundesliga',france:'Ligue 1',turkey:'Süper Lig','turkey-2':'1. Lig',portugal:'Liga Portugal',netherlands:'Eredivisie',belgium:'Pro League',greece:'Super League',scotland:'Premiership'})[k]||competitionName(k);
 async function renderSnapshot(){
  const box=$('snapshot');if(!box)return;
  if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;return}
  box.hidden=false;profileTabs();
  const {snap,rankings,position}=snapshotContext,row=snap.rows.find(r=>r[6]===id);
  const live=feedState?.live,elo=live?.elo??(row?row[2]:null);if(elo==null){box.hidden=true;return}
- const country=clubCountry(id,team[2]),domestic=snap.rows.filter(r=>r[1]===row?.[1]),dRank=domestic.findIndex(r=>r[6]===id);
+ const lg=Object.keys(snap.leagueMembers||{}).find(k=>snap.leagueMembers[k].includes(id)),eloOf=new Map(snap.rows.map(r=>[r[6],r[2]])),domestic=lg?[...snap.leagueMembers[lg]].sort((a,b)=>(eloOf.get(b)??-1e9)-(eloOf.get(a)??-1e9)):[],dRank=domestic.indexOf(id);
  const last10=shownRows().filter(m=>m[6]!=null).slice(-10).reduce((a,m)=>a+m[6],0);
  const cells=[[t('Current Elo','Güncel Elo'),elo.toFixed(1),live?t('Live · through ','Canlı · son maç: ')+live.through:snap.date]];
- if(dRank>=0)cells.push([t('Rank in ','Sıra: ')+competitionName(row[1]),'#'+(dRank+1),countText(domestic.length,term('powerTeams'))]);
+ if(dRank>=0)cells.push([t('League rank','Lig sırası'),'#'+(dRank+1),t('of ','')+countText(domestic.length,t('clubs','kulüp'))+t(' in ',' · ')+leagueLabel(lg)]);
  if(position>=0)cells.push([t('Rank in ','Sıra: ')+(confederations[snapshotContext.group]||t('confederation','konfederasyon')),'#'+(position+1),countText(rankings.length,term('powerTeams'))]);
  cells.push([t('Last 10 matches','Son 10 maç'),(last10>=0?'+':'')+last10.toFixed(1),t('Elo change','Elo değişimi')]);
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
@@ -142,7 +143,10 @@ async function clubMonogram(){
 }
 function profileTabs(){
  const nav=$('profileTabs');if(nav.childElementCount)return;nav.hidden=false;nav.setAttribute('aria-label',t('Sections','Bölümler'));
- for(const [label,target] of [[t('Overview','Genel'),'snapshot'],[t('Rating history','Elo geçmişi'),'ratingHistory'],[t('Matches','Maçlar'),'matchesSection'],[t('Coaches','Hocalar'),'coachesSection'],[t('Records','Rekorlar'),'records']]){const a=document.createElement('a');a.href='#'+target;a.textContent=label;nav.append(a)}
+ for(const [label,target] of [[t('Overview','Genel'),'snapshot'],[t('Rating history','Elo geçmişi'),'ratingHistory'],[t('Matches','Maçlar'),'matchesSection'],[t('Coaches','Hocalar'),'coachesSection'],[t('Records','Rekorlar'),'records']]){
+  // The page has <base href="/">: a bare "#x" would point at the home page, so links carry this page's own address.
+  const a=document.createElement('a');a.href=location.pathname+location.search+'#'+target;a.textContent=label;
+  a.onclick=e=>{e.preventDefault();$(target)?.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',location.pathname+location.search+'#'+target)};nav.append(a)}
 }
 const matchOrder={col:0,dir:-1};
 function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');const searchTerm=norm($('search').value),kind=$('kind').value,res=$('result').value;
@@ -217,9 +221,10 @@ let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTim
 function renderStaff(){
  text('staffTitle',term('coaches'));text('staffNote',term('formula')+' '+term('coachImpactFormula'));
  const groups=new Map();let known=0;
- for(const m of matches){const slug=coachOf(m);if(!slug)continue;known++;
+const rowsAll=shownRows();
+ for(const m of rowsAll){const slug=coachOf(m);if(!slug)continue;known++;
   if(!groups.has(slug))groups.set(slug,[]);groups.get(slug).push(m)}
- text('staffCoverage',term('coverage')+' · '+(coachCatalog?known+' / '+matches.length:'—'));
+ text('staffCoverage',term('coverage')+' · '+(coachCatalog?known+' / '+rowsAll.length:'—'));
  const head=document.createElement('tr');for(const label of [term('coach'),term('observed'),...statsLabels()])head.append(element('th','',label));
  $('staffHead').replaceChildren(head);$('staffBody').replaceChildren();
  for(const [slug,games] of [...groups].sort((a,b)=>b[1].at(-1)[0].localeCompare(a[1].at(-1)[0]))){
@@ -227,7 +232,11 @@ function renderStaff(){
   const stats=coachStats(games,rates);for(const v of [games[0][0]+' — '+games.at(-1)[0],...statsValues(stats)])row.insertCell().textContent=v;markStats(row,stats);
  }
  sortTableBody($('staffBody'),[1,1,...statsLabels().map(()=>-1)]);
+ // Phones: the five most recent coaches, the rest on request.
+ const body=$('staffBody'),phone=matchMedia('(max-width:740px)').matches;let more=$('staffMore');
+ if(phone&&body.rows.length>5&&!staffAll){[...body.rows].slice(5).forEach(r=>r.hidden=true);if(!more){more=element('button','moreButton',t('Show all coaches','Tüm hocaları göster'));more.id='staffMore';more.onclick=()=>{staffAll=true;renderStaff()};body.closest('.scrollTable').after(more)}more.hidden=false}else if(more)more.hidden=true;
 }
+let staffAll=false;
 
 async function refreshTeamFeed(){
  try{
@@ -236,7 +245,7 @@ async function refreshTeamFeed(){
   feedState=await response.json();recentFixtures=feedState.fixtures||recentFixtures;
   const live=feedState.live;
   if(live&&!liveAppended&&historyData?.length){const w=Math.floor((Date.parse(live.through)-epoch)/weekMs);if(w>historyData.at(-1)[0]){historyData.push([w,Math.round(live.elo*10)]);liveAppended=true;liveWeek=w;}}
-  if(matches){if(live&&latestYear()){points=historyData.filter(([w])=>w<=Math.floor((Date.parse(asOf)-epoch)/weekMs)||latestYear());renderGraph();renderSummary();}renderMatches();}
+  if(matches){if(live&&latestYear()){points=historyData.filter(([w])=>w<=Math.floor((Date.parse(asOf)-epoch)/weekMs)||latestYear());renderGraph();renderSummary();}renderMatches();renderStaff();}
  }catch{feedState={error:'unavailable'};if(matches)renderMatches()}
 }
 

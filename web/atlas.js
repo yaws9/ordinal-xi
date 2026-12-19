@@ -177,7 +177,7 @@ function changeFederation(code){
  selectRanking();
  selected=filtered.slice(0,3).map(r=>r[6]);
  fillScenario();
- renderBoard();renderFav();picker();scenario();graph();
+ renderBoard();renderRecent();renderFav();picker();scenario();graph();
 }
 async function loadYear(first=false){
  const token=++loadToken;
@@ -201,7 +201,10 @@ async function loadYear(first=false){
 function renderRecent(){
  let section=$('recentResults');
  if(!section){section=document.createElement('section');section.id='recentResults';section.className='board lower';$('fixtures').before(section)}
- const rows=archive.latestResults?.[place||'all']||[];
+ // The board's filter applies here too: a UEFA board lists UEFA leagues and European cups only.
+ const cupOf={'UEFA CL':'uefa','UEFA EL':'uefa','UEFA CONF L':'uefa','UEFA SC':'uefa','Copa Lib':'conmebol','Copa Sud':'conmebol'};
+ const inScope=c=>{const base=String(c).replace(/-[234]$/,'');if(leagueGroups[federation])return leagueGroups[federation].includes(base)||(cupOf[c]==='uefa');return (cupOf[c]||federationsByCountry.get(base))===federation};
+ const rows=(archive.latestResults?.[place||'all']||[]).filter(r=>place||!federationBoard||inScope(r[5]));
  section.replaceChildren();section.hidden=!rows.length;
  if(!rows.length)return;
  const heading=document.createElement('h2');heading.textContent=({en:'Latest results',tr:'Son maç sonuçları',es:'Últimos resultados',fr:'Derniers résultats',ar:'آخر النتائج',pt:'Últimos resultados',de:'Letzte Ergebnisse',it:'Ultimi risultati',nl:'Laatste uitslagen'})[atlasLocale];section.append(heading);
@@ -218,7 +221,10 @@ function starButton(id){const saved=favorites.has(id);const b=btn(saved?'★':'�
 const boardOrder={col:2,dir:-1};
 function initialLimit(){return place?36:15}
 function renderBoard(){
- const rows=filtered.map((r,i)=>[r,i+1]).filter(([r])=>fold(r[0]).includes(fold($('search').value)));
+ // Same short names as the site search (GS, Man Utd, Barça): an exact short name shows that club only.
+ const q=fold($('search').value).trim(),alias=typeof SEARCH_ALIASES!=='undefined'&&(SEARCH_ALIASES[q]||SEARCH_ALIASES[q.replace(/ /g,'')]);
+ const shown=n=>fold((window.displayName||(x=>x))(n));
+ const rows=filtered.map((r,i)=>[r,i+1]).filter(([r])=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)||shown(r[0]).includes(q));
  orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
  put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
  for(const [r,pos] of rows.slice(0,limit)){

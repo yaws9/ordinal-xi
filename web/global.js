@@ -337,6 +337,33 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
  window.fetch=async function(input,init){
   if(typeof input==='string'&&/(?:^|\/)(coach-data|matches|history)\//.test(input)&&!/[?&]v=/.test(input)){const v=await dataVersion();if(v)input+=(input.includes('?')?'&':'?')+'v='+v;}
   const url=typeof input==='string'?input:input?.url||'';
+  const fm=url.match(/(?:^|\/)form\/clubs\/(\d{4})\.json(?:$|\?)/);
+  if(fm){
+   // Form columns: the archive's last-N Elo changes plus every live result since, exactly as the team page counts them.
+   const response=await native(input,init);if(!response.ok)return response;
+   try{
+    const [forms,elo,tail]=await Promise.all([response.clone().json(),liveElo(),native('/form/clubs/tail.json').then(r=>r.ok?r.json():null).catch(()=>null)]);
+    const run=elo?.clubs;if(!run?.applied?.length||!tail||String(tail.year)!==fm[1])return response;
+    const extra=new Map();for(const a of [...run.applied].sort((x,y)=>x.date.localeCompare(y.date))){for(const [tid,d] of [[a.homeId,a.homeDelta],[a.awayId,a.awayDelta]]){if(!extra.has(tid))extra.set(tid,[]);extra.get(tid).push(d)}}
+    for(const [tid,list] of extra){const base=tail.tails[tid];if(!base||!forms[tid])continue;
+     const all=[...base.map(v=>v/tail.scale),...list];forms[tid]=[Math.min(100,all.length),...[5,10,20,50,100].map(n=>all.slice(-n).reduce((a,b)=>a+b,0))]}
+    return new Response(JSON.stringify(forms),{status:200,headers:{'content-type':'application/json'}});
+   }catch{return response}
+  }
+  const pm=url.match(/(?:^|\/)cups\/[^/]+\/power\.json(?:$|\?)/);
+  if(pm){
+   // Cup power tables: the latest season carries live Elo, like every other ranking.
+   const response=await native(input,init);if(!response.ok)return response;
+   try{
+    const [power,elo]=await Promise.all([response.clone().json(),liveElo()]);const run=elo?.clubs;
+    const year=Object.keys(power).sort().at(-1),cur=power[year];
+    if(!run?.applied?.length||!cur||cur.date!==run.baselineDate)return response;
+    const rating=new Map(run.rows.map(r=>[r[6],r[2]]));
+    for(const r of cur.rows){const v=rating.get(r[1]);if(v!=null)r[2]=Math.round(v*10)/10}
+    cur.rows.sort((a,b)=>b[2]-a[2]);cur.date=run.through;
+    return new Response(JSON.stringify(power),{status:200,headers:{'content-type':'application/json'}});
+   }catch{return response}
+  }
   const m=url.match(/(?:^|\/)(clubs|nations)-(\d{4})\.json(?:$|\?)/);
   const response=await native(input,init);
   if(!m||!response.ok)return response;
@@ -517,7 +544,8 @@ function openSearch(){
   const render=async()=>{
    const items=await loadSearchData(),q=input.value;out.replaceChildren();
    if(!searchFold(q)){out.append(chromeEl('p','searchHint',t('Type a name. Short forms work: GS, FB, BJK, Man Utd, Barça, PSG. Press / anywhere to search.','Bir isim yaz. Kısaltmalar da çalışır: GS, FB, BJK, Man Utd, Barça, PSG. Her sayfada / tuşuyla arama açılır.')));return}
-   const hits=searchRank(items,q);
+   const hits=searchRank(items,q),f=searchFold(q),alias=SEARCH_ALIASES[f]||SEARCH_ALIASES[f.replace(/ /g,'')],best=alias&&hits.find(h=>h.kind==='club'&&h.key===searchFold(alias));
+   if(best){out.append(chromeEl('h3','',t('Best match','En iyi eşleşme')));const a=resultLink(best);a.classList.add('bestHit');out.append(a);hits.splice(hits.indexOf(best),1)}
    if(!hits.length){
     const near=suggestions(items,q);out.append(chromeEl('p','searchHint',t('Nothing found for “','“')+q+t('”.','” için sonuç yok.')));
     if(near.length){out.append(chromeEl('p','searchHint',t('Did you mean:','Bunu mu demek istedin:')));for(const it of near)out.append(resultLink(it))}
@@ -525,7 +553,7 @@ function openSearch(){
    }
    for(const kind of ['club','league','coach','nation']){
     const group=hits.filter(h=>h.kind===kind).slice(0,kind==='club'?8:5);if(!group.length)continue;
-    out.append(chromeEl('h3','',labels[kind]));for(const it of group)out.append(resultLink(it));
+    out.append(chromeEl('h3','',best&&kind==='club'?t('Other clubs','Diğer kulüpler'):labels[kind]));for(const it of group)out.append(resultLink(it));
    }
   };
   const resultLink=it=>{const a=chromeEl('a','searchHit');a.href=it.href;a.setAttribute('role','option');a.append(chromeEl('strong','',it.name),chromeEl('small','',it.sub));return a};

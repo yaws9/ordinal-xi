@@ -38,7 +38,7 @@ function renderCupPower(power,year,mode,season,forms){
  }
  for(const [i,[name,id,elo]] of power.rows.entries()){
   const team=id?teamLink({team:name,mode,id},year):name;
-  const item=row(body,[elo===null?'—':i+1,team,metricNumber(elo,1,false)]);
+  const item=row(body,[elo===null?'—':i+1,team,(elo==null?"—":elo.toFixed(1))]);
   if(elo===null){
    item.cells[0].setAttribute('data-missing','');item.cells[2].setAttribute('data-missing','');
   }else{

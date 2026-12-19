@@ -127,3 +127,4 @@
 .rankKinds button{padding:8px 14px;border:1px solid #c9d3c8;border-radius:18px;background:#fff;color:#173b32;font:600 14px var(--sans,Arial,sans-serif);cursor:pointer}
 .rankKinds button[aria-pressed=true]{background:#173b32;color:#fff;border-color:#173b32}
 .live-row .prematch-note,.live-row .elo-swing{display:block;grid-column:1/-1;color:#59665f;font-size:12.5px;margin-top:2px}
+.bestHit{background:#eef2ec;border-left:3px solid #d8c6a0}
