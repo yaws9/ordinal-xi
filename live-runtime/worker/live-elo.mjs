@@ -120,5 +120,7 @@ export async function updateElo(bucket,db=null){
  const priorReport=await get('football/elo-reconciliation.json')||{};
  for(const mode of ['clubs','nations'])if(!['waiting_permanent','no_previous','nothing_to_compare'].includes(reconciliation[mode].status))priorReport[mode]=reconciliation[mode];
  await bucket.put('football/elo-reconciliation.json',JSON.stringify(priorReport));
- await bucket.put('football/live-elo.json',JSON.stringify({updatedAt:new Date().toISOString(),reconciliation:priorReport,clubs:replay(fixtures,clubs,'clubs'),nations:replay(fixtures,nations,'nations')}));
+ const out={updatedAt:new Date().toISOString(),reconciliation:priorReport,clubs:replay(fixtures,clubs,'clubs'),nations:replay(fixtures,nations,'nations')};
+ await bucket.put('football/live-elo.json',JSON.stringify(out));
+ return out;
 }

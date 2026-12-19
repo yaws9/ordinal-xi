@@ -1,19 +1,41 @@
 import ratings from './ratings.mjs';
-const countries={39:'england',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey',88:'netherlands',94:'portugal',144:'belgium',40:'england',204:'turkey'};
+import {lookupClub} from './live-elo.mjs';
+import {ELO_CLUB_LEAGUES} from './cadence.mjs';
+// International club cups: no home advantage (archive convention).
 const cups=new Set([2,3,848,13]);
-const aliases={'Lask Linz':'LASK','LASK Linz':'LASK','Fiorentina':'Acf Fiorentina','Sassuolo':'Sassuolo Calcio','Bayern Munich':'Bayern München','Paris Saint Germain':'PSG','Paris Saint-Germain':'PSG','Atletico Madrid':'Atlético Madrid','Athletic Club':'Athletic Bilbao','Real Sociedad':'Real Sociedad','Fenerbahce':'Fenerbahçe','Besiktas':'Beşiktaş','Manchester City':'Manchester City','Sporting CP':'Sporting CP'};
-const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
-// Only these competitions can ever receive a pre-match estimate; callers use this to skip storage lookups.
-export const predictable=m=>m.league.id in countries||cups.has(m.league.id);
-// Rating tables are immutable module data: build a normalised-name index once per table.
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
+// Every rated club competition can receive a pre-match estimate; callers use this to skip lookups.
+export const predictable=m=>ELO_CLUB_LEAGUES.has(m.league.id)||cups.has(m.league.id);
+// Rating tables are immutable per snapshot: build a normalised-name index once per table.
 const indexes=new WeakMap();
-function nameIndex(data){let i=indexes.get(data);if(!i){i=new Map();for(const r of data.rows){const k=normalize(r[0]);if(!i.has(k))i.set(k,[]);i.get(k).push(r);}indexes.set(data,i);}return i;}
-export function prediction(m,now,data=ratings){
- if(m.status!=='NS'||Date.parse(m.date)<=now||Date.parse(data.date+'T23:59:59Z')>=Date.parse(m.date)||now-Date.parse(data.date)>30*86400000)return null;
- const country=countries[m.league.id];if(!country&&!cups.has(m.league.id))return null;
- const index=nameIndex(data),lookup=name=>(index.get(normalize(aliases[name]||name))||[]).filter(r=>!country||r[1]===country);
- const h=lookup(m.home.name),a=lookup(m.away.name);if(h.length!==1||a.length!==1||h[0][6]===a[0][6])return null;
- const homeAdvantage=cups.has(m.league.id)?0:h[0][5];
+function nameIndex(rows){let i=indexes.get(rows);if(!i){i=new Map();for(const r of rows){const k=norm(r[0]);if(!i.has(k))i.set(k,[]);i.get(k).push(r);}indexes.set(rows,i);}return i;}
+// The rating table a prediction is made from: the live Elo snapshot (archive + every final since),
+// or the archive table when no snapshot exists yet. `date` is the last match day included and
+// `ratedAt` the moment the table was computed.
+export function ratingTable(live){
+ const c=live?.clubs;
+ if(c?.rows?.length)return {date:c.through||c.baselineDate,ratedAt:live.updatedAt||null,drawRate:ratings.drawRate,rows:c.rows,source:'live'};
+ return {date:ratings.date,ratedAt:null,drawRate:ratings.drawRate,rows:ratings.rows,source:'archive'};
+}
+// Pre-match estimate from the latest ratings. Before kickoff it is recomputed whenever the ratings
+// change; `atKickoff` freezes it as the match starts (the two clubs' ratings cannot have moved
+// since: neither has finished a match in between).
+export function prediction(m,now,data=ratingTable(null),{atKickoff=false}={}){
+ const kickoff=Date.parse(m.date),day=m.date.slice(0,10);
+ if(!atKickoff&&(m.status!=='NS'||kickoff<=now))return null;
+ if(data.date>day||kickoff-Date.parse(data.date)>30*86400000)return null;
+ if(!predictable(m))return null;
+ const index=nameIndex(data.rows);
+ const h=lookupClub(data.rows,index,m.home.name,m.league.id),a=lookupClub(data.rows,index,m.away.name,m.league.id);
+ if(h.length!==1||a.length!==1||h[0][6]===a[0][6])return null;
+ const homeAdvantage=cups.has(m.league.id)||m.neutral===true?0:h[0][5];
+ const round=x=>Math.round(x*10)/10;
  const expected=1/(1+10**(-(h[0][2]-a[0][2]+homeAdvantage)/400));
- return {expectedHome:expected,drawRate:data.drawRate,homeElo:h[0][2],awayElo:a[0][2],homeId:h[0][6],awayId:a[0][6],homeAdvantage,ratingDate:data.date,capturedAt:new Date(now).toISOString(),model:'ordinal-xi-archive-v1'};
+ return {expectedHome:expected,drawRate:data.drawRate,homeElo:round(h[0][2]),awayElo:round(a[0][2]),homeId:h[0][6],awayId:a[0][6],homeAdvantage,
+  ratingDate:data.date,ratedAt:data.ratedAt,capturedAt:new Date(now).toISOString(),frozen:atKickoff||undefined,model:data.source==='live'?'ordinal-live-v2':'ordinal-xi-archive-v1'};
+}
+// Why a rated competition's fixture has no estimate (audit): which side did not resolve.
+export function unresolved(m,data){
+ const index=nameIndex(data.rows);
+ return ['home','away'].filter(s=>lookupClub(data.rows,index,m[s].name,m.league.id).length!==1).map(s=>m[s].name);
 }

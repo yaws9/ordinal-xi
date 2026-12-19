@@ -1,7 +1,7 @@
 import {relevant,COACH_LEAGUES,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
-import {prediction,predictable} from './predictions.mjs';
+import {prediction,predictable,ratingTable} from './predictions.mjs';
 import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
 import {nextSource,sourceKey,compactSeason} from './archive-source.mjs';
 import {nextSim,simSeasons,compactFixtures,compactStandings} from './sim-source.mjs';
@@ -49,16 +49,43 @@ async function call(fetcher,env,path,waits=RETRY_WAITS,sleep=ms=>new Promise(r=>
  if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response)){const e=new Error(providerError(response,data));e.detail=JSON.stringify(data?.errors||{}).slice(0,300);e.path=path.split('?')[0]+'?'+(path.split('?')[1]||'').replace(/key=[^&]*/,'');throw e;}
  return data.response;
 }
-// Attach frozen pre-kickoff estimates (shared index survives date changes).
-function withPredictions(list,previous,frozen,now){
+// Pre-kickoff estimates: recomputed from the latest ratings until the match starts, then frozen
+// (the shared index keeps the frozen estimate when a day file is rebuilt).
+const same=(a,b)=>a&&b&&a.homeElo===b.homeElo&&a.awayElo===b.awayElo&&a.homeAdvantage===b.homeAdvantage&&a.ratingDate===b.ratingDate;
+function withPredictions(list,previous,frozen,now,table){
  const old=new Map((previous||[]).map(m=>[m.id,m]));
  return list.map(m=>{
-  const saved=old.get(m.id),prior=saved?.prediction||(predictable(m)?frozen.items[m.id]:null);
-  m.prediction=prior?.homeProviderId===m.home.id&&prior?.awayProviderId===m.away.id?prior:null;
-  if(!m.prediction){const e=prediction(m,now);if(e){m.prediction={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=m.prediction;frozen.changed=true;}}
-  return m;
+  const saved=old.get(m.id),prior0=saved?.prediction||(predictable(m)?frozen.items[m.id]:null);
+  const prior=prior0?.homeProviderId===m.home.id&&prior0?.awayProviderId===m.away.id?prior0:null;
+  const started=m.status!=='NS'||Date.parse(m.date)<=now;
+  let p=started?prior:prediction(m,now,table);
+  // The first sighting after kickoff freezes the estimate from the ratings it started with.
+  if(started&&(!prior||!prior.frozen)&&saved?.status==='NS'){const e=prediction(m,now,table,{atKickoff:true});if(e)p=e;}
+  if(!p&&!started)p=prior;
+  if(p&&!p.homeProviderId)p={...p,homeProviderId:m.home.id,awayProviderId:m.away.id};
+  if(p&&!same(p,frozen.items[m.id])||p?.frozen&&!frozen.items[m.id]?.frozen){frozen.items[m.id]=p;frozen.changed=true;}
+  m.prediction=p||null;return m;
  });
 }
+// After the ratings change, bring every not-started estimate in the 8-day window up to date.
+async function refreshPredictions(b,now,frozen,table){
+ let changed=false;
+ for(let i=0;i<8;i++){
+  const date=isoDay(now+i*DAY),key='football/days/'+date+'.json',snap=(await read(b,key)).data;
+  if(!snap?.fixtures?.length)continue;
+  let dirty=false;
+  const fixtures=snap.fixtures.map(m=>{
+   if(m.status!=='NS'||Date.parse(m.date)<=now||!predictable(m))return m;
+   const e=prediction(m,now,table);if(!e||same(e,m.prediction))return m;
+   dirty=true;const p={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=p;frozen.changed=true;return {...m,prediction:p};
+  });
+  if(!dirty)continue;
+  const out={...snap,fixtures};await b.put(key,JSON.stringify(out));changed=true;
+  if(i===0)await b.put('football/latest.json',JSON.stringify(out));
+ }
+ return changed;
+}
+const liveTable=async b=>ratingTable((await read(b,'football/live-elo.json')).data);
 async function rebuildWeek(b,now){
  const days=await Promise.all(Array.from({length:8},(_,i)=>isoDay(now+i*DAY)).map(async date=>(await read(b,'football/days/'+date+'.json')).data||{date,updatedAt:null,fixtures:[]}));
  await b.put(WEEK,JSON.stringify({builtAt:new Date(now).toISOString(),days}));
@@ -113,7 +140,8 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  }
  if(!job&&state.eloInputs!==ELO_INPUTS){
   // Elo inputs changed in code (recovered results, name rules): recompute once, no provider call.
-  try{await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
+  let live=null;try{live=await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
+  try{const fz={items:(await read(b,PREDICTIONS)).data||{},changed:false};if(live&&await refreshPredictions(b,now,fz,ratingTable(live)))await rebuildWeek(b,now);if(fz.changed)await b.put(PREDICTIONS,JSON.stringify(fz.items));}catch{}
   await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
   return {cached:true,elo:'recomputed',nextAttempt:p.nextAttempt};
  }
@@ -176,7 +204,13 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
     state.liveAt=now;
     if(today){
      const fresh=new Map(list.map(m=>[m.id,m]));let changed=false;
-     const fixtures=today.fixtures.map(m=>{const f=fresh.get(m.id);if(!f)return m;changed=true;return {...m,status:f.status,elapsed:f.elapsed,goals:f.goals,score:f.score};});
+     let table=null;
+     const fixtures=[];
+     for(const m of today.fixtures){const f=fresh.get(m.id);if(!f){fixtures.push(m);continue;}changed=true;
+      let p=m.prediction||null;
+      // Kickoff: freeze the estimate from the ratings the match started with.
+      if(m.status==='NS'&&f.status!=='NS'&&!p?.frozen&&predictable(m)){table??=await liveTable(b);const e=prediction(m,now,table,{atKickoff:true});if(e){p={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=p;frozen.changed=true;}}
+      fixtures.push({...m,status:f.status,elapsed:f.elapsed,goals:f.goals,score:f.score,prediction:p});}
      // An expected in-play target match missing from the live list has finished,
      // been postponed or not started: refresh today's schedule on the next wake.
      const flagged=new Set(state.flagged||[]);
@@ -189,7 +223,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
     const date=job.date,inWindow=Math.abs(Date.parse(date)-Date.parse(day))<=7*DAY;
     if(inWindow){
      const previous=(await read(b,'football/days/'+date+'.json')).data;
-     const snapshot={date,updatedAt:new Date(now).toISOString(),fixtures:withPredictions(list,previous?.fixtures,frozen,now)};
+     const snapshot={date,updatedAt:new Date(now).toISOString(),fixtures:withPredictions(list,previous?.fixtures,frozen,now,await liveTable(b))};
      await b.put('football/days/'+date+'.json',JSON.stringify(snapshot));touchedWindow=true;
      if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));state.todayDay=day;state.todayAt=now;state.finishPending=false;if(state.flaggedDay!==day){state.flagged=[];state.flaggedDay=day;}}
     }
@@ -230,13 +264,14 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   else if(job.type==='live'||job.date===day)state.error=code;
  }
  if(!result.error&&(job.type==='live'||job.date===day))state.error=null;
+ if(touchedWindow){
+  try{await rebuildWeek(b,now);}catch{state.warnings.push({code:'week_build_failed'});}
+  let live=null;try{live=await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
+  try{if(live&&await refreshPredictions(b,now,frozen,ratingTable(live)))await rebuildWeek(b,now);}catch{state.warnings.push({code:'prediction_refresh_failed'});}
+ }
  if(frozen.changed){
   for(const [id,p] of Object.entries(frozen.items))if(now-Date.parse(p.capturedAt)>45*DAY)delete frozen.items[id];
   try{await b.put(PREDICTIONS,JSON.stringify(frozen.items));}catch{state.warnings.push({code:'prediction_index_write_failed'});}
- }
- if(touchedWindow){
-  try{await rebuildWeek(b,now);}catch{state.warnings.push({code:'week_build_failed'});}
-  try{await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
  }
  const after=(await read(b,'football/days/'+day+'.json')).data;
  state.nextAttempt=state.dailyLimitDay===day?Date.parse(day)+DAY:plan(state,now,after?.fixtures||[],gaps.filter(d=>!state.gapDone?.[d])).nextAttempt;

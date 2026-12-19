@@ -96,7 +96,7 @@ test('visitor reads: worldwide day from D1, week from one object, no provider ca
   assert.equal(calls,0);
  }finally{globalThis.fetch=orig}
 });
-test('pre-kickoff estimates survive score updates and date changes',async()=>{
+test('pre-kickoff estimates follow the ratings, then freeze at kickoff',async()=>{
  const clubs=(await import('./ratings.mjs')).default,eng=clubs.rows.filter(r=>r[1]==='england');
  const env={BUCKET:new Bucket(),API_FOOTBALL_KEY:'k'};
  const t0=T(clubs.date+'T00:00:00Z')+2*DAY,d1=new Date(t0+DAY).toISOString().slice(0,10),d2=new Date(t0+2*DAY).toISOString().slice(0,10);
@@ -105,7 +105,9 @@ test('pre-kickoff estimates survive score updates and date changes',async()=>{
  await runDay(env,api,t0,t0+6*H);
  const idx=env.BUCKET.read('football/predictions-index.json');assert.ok(idx[77],'estimate frozen');
  sched[0].date=d2+'T18:00:00Z';await runDay(env,api,T(d2+'T00:00:00Z'),T(d2+'T19:00:00Z'));
- assert.deepEqual(env.BUCKET.read('football/days/'+d2+'.json').fixtures[0].prediction,idx[77]);
+ const p=env.BUCKET.read('football/days/'+d2+'.json').fixtures[0].prediction;
+ assert.ok(p.frozen,'frozen at kickoff');assert.equal(p.homeElo,idx[77].homeElo);assert.equal(p.awayElo,idx[77].awayElo);
+ assert.ok(env.BUCKET.read('football/predictions-index.json')[77].frozen,'index keeps the frozen estimate');
 });
 test('a failing database never stops the score feed',async()=>{
  const db=new D1();db.prepare=()=>{throw new Error('D1_ERROR: too many rows written')};db.batch=async()=>{throw new Error('D1_ERROR: too many rows written')};

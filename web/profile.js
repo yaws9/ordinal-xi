@@ -68,7 +68,7 @@ function renderSummary(){
  if(points.length){
  const last=points.filter(p=>p[0]!==liveWeek).at(-1)||points.at(-1),highest=points.reduce((a,b)=>b[1]>a[1]?b:a),lowest=points.reduce((a,b)=>b[1]<a[1]?b:a);
  const live=latestYear()&&feedState?.live;
- if(live)metrics.append(fact(t('Current Elo (live, provisional)','Güncel Elo (canlı, geçici)'),live.elo.toFixed(1),t('Through ','Son maç: ')+live.through,'metric'));
+ if(live)metrics.append(fact(t('Current Elo (live)','Güncel Elo (canlı)'),live.elo.toFixed(1),t('Through ','Son maç: ')+live.through,'metric'));
  for(const [label,p] of [[t(live?'Last weekly close':'Last recorded Elo',live?'Son haftalık kapanış':'Son kayıtlı Elo'),last],[t('Highest Elo','En yüksek Elo'),highest],[t('Lowest Elo','En düşük Elo'),lowest]])metrics.append(fact(label,(p[1]/10).toFixed(1),t('Week of ','Hafta ')+weekDate(p[0]),'metric'));
  for(const window of formWindows){
   const recent=shownRows().filter(m=>m[6]!=null).slice(-window);
@@ -99,7 +99,7 @@ const matchOrder={col:0,dir:-1};
 function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');const searchTerm=norm($('search').value),kind=$('kind').value,res=$('result').value;
  const displayed=mergeProfileMatches?mergeProfileMatches(matches,recentFixtures,id,$('year').value):matches;
  const pending=displayed.filter(m=>m[11]?.pendingElo).length,liveCount=displayed.filter(m=>m[11]?.liveElo).length;
- if(liveCount&&!pending){text('freshness',t('Latest results included with live, provisional Elo: ','Güncel sonuçlar canlı (geçici) Elo ile eklendi: ')+liveCount+t('. Weekly archive through ','. Haftalık arşiv: ')+asOf+'.');}else
+ if(liveCount&&!pending){text('freshness',t('Latest results included with live Elo: ','Güncel sonuçlar canlı Elo ile eklendi: ')+liveCount+t('. Weekly archive through ','. Haftalık arşiv: ')+asOf+'.');}else
  text('freshness',pending?t('Latest results included: ','Güncel sonuç eklendi: ')+pending+t('. Elo, form and chart remain calculated through ','. Elo, form ve grafik hesaplaması şu tarihe kadar: ')+asOf+'.':t('Archive calculated through ','Arşiv hesaplama tarihi: ')+asOf+'.');
  if(feedState?.error||feedState?.stale)$('freshness').textContent+=' '+t('Automatic feed delayed; saved and verified results remain visible.','Otomatik akış gecikiyor; kayıtlı ve doğrulanmış sonuçlar gösteriliyor.');
  const list=displayed.filter(m=>(!searchTerm||norm(m[1]+' '+m[2]+' '+competitionName(m[2])).includes(searchTerm))&&(!kind||(kind==='cross'?m[9]:m[3]===kind))&&(res===''||outcome(m)===Number(res))).slice().reverse();

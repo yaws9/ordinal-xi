@@ -221,6 +221,46 @@ for (const [id, name, c] of teams) {
 }
 check('One club per archive ID', merged, `Queued for an archive split (archive-splits.json): ${queued.length} — ${queued.map(q => q.split(' (')[0]).join(', ')}.`);
 
+// 10. Match estimates: every not-started fixture of a rated league in the 8-day window has a
+// pre-match estimate, made from the current live Elo (not an older table).
+const unpredicted = [], stalePred = [];
+{
+  const week = await get('/api/fixtures?window=week'), idx = new Map();
+  for (const r of clubs.rows) { const k = r[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/\b(fc|afc|cf)\b/g, '').replace(/[^a-z0-9]/g, ''); if (!idx.has(k)) idx.set(k, []); idx.get(k).push(r); }
+  for (const m of week.fixtures || []) {
+    if (m.status !== 'NS' || Date.parse(m.date) <= now || !(TOP10[m.league.id] || CUPS[m.league.id])) continue;
+    const label = `${m.date.slice(0, 10)} ${m.league.name}: ${m.home.name} – ${m.away.name}`;
+    if (!m.prediction) {
+      const why = ['home', 'away'].filter(s => lookupClub(clubs.rows, idx, m[s].name, m.league.id).length !== 1).map(s => m[s].name);
+      unpredicted.push(label + (why.length ? ` — no single rated club for ${why.join(', ')} (alias in live-elo.mjs, or an unrated promoted club)` : ' — names resolve: estimate not computed yet'));
+    } else if (m.prediction.ratingDate < clubs.through) stalePred.push(`${label} — Elo of ${m.prediction.ratingDate}, live Elo is through ${clubs.through}`);
+  }
+}
+check('Every upcoming match has an estimate (Top 10 leagues, UEFA cups)', unpredicted);
+check('Estimates use the current Elo', stalePred, 'Estimates are recomputed after each Elo update until kickoff.');
+
+// 11. Cup pages name the coaches the team pages name (last 120 days of UEFA cup results).
+const cupNoCoach = [];
+for (const slug of ['champions-league', 'europa-league', 'conference-league']) {
+  const staff = read(`web/coach-data/cups/${slug}.json`), since = iso(now - 120 * DAY);
+  for (const [date, h, a] of read(`web/cups/${slug}/results.json`)) if (date >= since) for (const [x, y] of [[h, a], [a, h]]) if (!staff[`${date}|${x}|${y}`]) cupNoCoach.push(`${slug} ${date}: ${x} (v ${y})`);
+}
+check('Cup pages show both coaches', cupNoCoach, 'Run tools/build_cup_coaches.py (part of the archive rebuild); a remaining gap means the team page has no coach either.');
+
+// 12. One Elo everywhere: the season simulation uses the live Elo of the same day.
+const eloDrift = [];
+{
+  const live = new Map(clubs.rows.map(r => [r[6], r[2]]));
+  for (const lid of Object.keys(TOP10)) {
+    let sim; try { sim = await get('/api/db/sim/' + lid); } catch { continue; }
+    const lag = Date.parse(elo.updatedAt) - Date.parse(sim.generatedAt);
+    if (lag > 3 * 3600000) { eloDrift.push(`league ${lid}: simulation is ${Math.round(lag / 3600000)} h older than the live Elo`); continue; }
+    if (lag > 0) continue; // a final arrived after this run: the next run (≤ 2 h) picks it up
+    for (const t of sim.teams || []) if (t.archiveId && live.has(t.archiveId) && Math.abs(live.get(t.archiveId) - t.elo) > 0.05) eloDrift.push(`league ${lid}: ${t.name} ${t.elo.toFixed(1)} in the simulation, ${live.get(t.archiveId).toFixed(1)} live`);
+  }
+}
+check('Simulation Elo matches the live Elo', eloDrift, 'The simulation runs every 2 hours; a newer final in between shows here until the next run.');
+
 const failed = checks.filter(c => !c.ok);
 const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',
   ...checks.map(c => `- ${c.ok ? '✅' : '❌'} **${c.name}**${c.ok ? '' : ` — ${c.total} problem(s)`}`),

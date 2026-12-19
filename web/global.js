@@ -335,6 +335,18 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
    const patch=r=>{const v=rating.get(r[6]);if(v==null)return;const d=v-r[2];r[2]=Math.round(v*10)/10;if(typeof r[3]==='number')r[3]=Math.round((r[3]+d)*10)/10;};
    snap.rows.forEach(patch);Object.values(snap.cupRatings||{}).forEach(patch);
    snap.rows.sort((a,b)=>b[2]-a[2]);
+   // Latest results: add every live final since the archive date, so a finished match shows at once.
+   if(snap.latestResults){
+    const name=new Map(run.rows.map(r=>[r[6],r[0]]));
+    const KEY={39:'england',40:'england-2',41:'england-3',42:'england-4',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey',94:'portugal',88:'netherlands',144:'belgium',179:'scotland',262:'mexico',71:'brazil',128:'argentina',307:'saudi-arabia',233:'egypt',345:'czech-republic',119:'denmark',106:'poland',207:'switzerland',197:'greece',218:'austria',103:'norway',113:'sweden',292:'korea-republic',253:'united-states',188:'australia',210:'croatia',271:'hungary',283:'romania',333:'ukraine',286:'serbia',239:'colombia',242:'ecuador',383:'israel',318:'cyprus',172:'bulgaria',332:'slovakia',373:'slovenia',265:'chile',281:'peru',268:'uruguay',250:'paraguay',344:'bolivia',299:'venezuela',2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
+    const lr=snap.latestResults,seen=new Set(Object.values(lr).flat().map(x=>x[0]+'|'+x[1]+'|'+x[2]));
+    for(const a of run.applied){
+     const comp=KEY[a.league],h=name.get(a.homeId),w=name.get(a.awayId),[,,,gh,ga]=a.fingerprint.split('|');
+     if(!comp||!h||!w||seen.has(a.date+'|'+h+'|'+w))continue;seen.add(a.date+'|'+h+'|'+w);
+     const row=[a.date,h,w,+gh,+ga,comp],cups=['UEFA CL','UEFA EL','UEFA CONF L'];
+     for(const k of ['all',cups.includes(comp)?null:comp])if(k){(lr[k]||=[]).push(row);lr[k].sort((x,y)=>x[0].localeCompare(y[0]));lr[k]=lr[k].slice(-8);}
+    }
+   }
    snap.archiveDate=snap.date;snap.date=run.through;snap.provisional={baseline:run.baselineDate,through:run.through,matches:run.applied.length};
    return new Response(JSON.stringify(snap),{status:200,headers:{'content-type':'application/json'}});
   }catch{return response}

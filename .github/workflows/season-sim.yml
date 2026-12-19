@@ -1,9 +1,9 @@
-# Season simulation for the Top 10 leagues, twice a day: the rest of each season played 20,000
+# Season simulation for the Top 10 leagues, every 2 hours (so its Elo matches the live table): the rest of each season played 20,000
 # times from the live Elo. Results go to R2 (served at /api/db/sim/<league>), no commit or deploy.
 name: season-sim
 on:
   schedule:
-    - cron: '23 7,19 * * *'   # 10:23 and 22:23 Istanbul
+    - cron: '23 */2 * * *'   # every 2 hours
   workflow_dispatch:
 concurrency: { group: season-sim, cancel-in-progress: true }
 jobs:

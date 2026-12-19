@@ -13,6 +13,10 @@
  const anchor=document.getElementById('simTitle')?.closest('section');
  if(anchor)anchor.before(section);else document.querySelector('main').append(section);
  let inflight=false;
+ function predictionNote(p){
+  const at=p.ratedAt?new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(p.ratedAt)):p.ratingDate;
+  return (p.frozen?tr('Pre-match estimate, fixed at kickoff','Maç öncesi tahmin, başlama anında sabitlendi'):tr('Pre-match estimate','Maç öncesi tahmin'))+' · '+tr('Elo as of ','Elo zamanı: ')+at+' · Elo '+Number(p.homeElo).toFixed(1)+' / '+Number(p.awayElo).toFixed(1);
+ }
  async function update(){
   if(inflight||document.hidden)return;inflight=true;button.disabled=true;
   try{
@@ -26,7 +30,7 @@
    for(const m of rows){
     const card=n('article','','fixture-card');const time=n('time',new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(m.date)));time.dateTime=m.date;
     card.append(time,n('strong',m.home.name+' — '+m.away.name),n('span',(m.goals.home??'–')+' : '+(m.goals.away??'–')+' · '+m.status+(m.elapsed!=null?' '+m.elapsed+'′':''),['1H','HT','2H','ET','BT','P','LIVE'].includes(m.status)?'is-live':''));
-    if(m.prediction){const p=m.prediction;card.append(oddsBar(wdl(p.expectedHome,p.drawRate),['1 · '+m.home.name,'X · '+tr('Draw','Beraberlik'),'2 · '+m.away.name]));card.append(n('small',tr('Pre-match Elo estimate · rating date: ','Maç öncesi Elo tahmini · puan tarihi: ')+p.ratingDate+' · Elo '+p.homeElo+' / '+p.awayElo));}
+    if(m.prediction){const p=m.prediction;card.append(oddsBar(wdl(p.expectedHome,p.drawRate),['1 · '+m.home.name,'X · '+tr('Draw','Beraberlik'),'2 · '+m.away.name]));card.append(n('small',predictionNote(p)));}
     else card.append(n('small',tr('Pre-match estimate unavailable: no verified pre-kickoff rating match.','Maç öncesi tahmin yok: başlangıçtan önce doğrulanmış puan eşleşmesi bulunmuyor.')));
     list.append(card);
    }

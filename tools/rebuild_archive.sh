@@ -17,6 +17,7 @@ python3 model.py "$SRC/games.parquet" "$SRC/results.csv"
 python3 competitions.py "$SRC/games.parquet" "$SRC/results.csv"
 python3 tools/remap_coach_rows.py "$SRC/old-matches" ${SPLITS:+--splits "$SPLITS"}
 python3 tools/merge_coaches.py
+python3 tools/build_cup_coaches.py
 python3 coach_rankings.py
 python3 tools/build_coverage.py
 python3 tools/build_peaks.py
