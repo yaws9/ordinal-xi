@@ -68,6 +68,7 @@ for (const league of SIM_LEAGUES) {
       .sort((a, b) => b.expectedPoints - a.expectedPoints)};
   fs.writeFileSync(`${OUT}/${league}.json`, JSON.stringify(result));
   summary[league] = {season: src.season, remaining: left.length, unrated: teams.filter(t => t.estimated).map(t => t.name),
-    leader: result.teams[0].name, titleOdds: result.teams[0].positions[0]};
+    leader: result.teams[0].name, titleOdds: result.teams[0].positions[0],
+    table: [...teams].sort((a, b) => a.rank - b.rank).slice(0, 3).map(t => `${t.name} ${t.points}p/${t.played} Elo ${Math.round(t.elo)}`)};
 }
 console.log(JSON.stringify(summary, null, 1));

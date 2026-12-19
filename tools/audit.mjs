@@ -194,6 +194,13 @@ for (const [lid] of Object.entries(TOP10)) {
   }
 }
 check('Current coach matches the provider (Top 10 leagues)', coachMismatch);
+
+// 7c. Season simulation: every club of a Top 10 league table is a rated archive club.
+const simUnrated = [];
+for (const lid of Object.keys(TOP10)) {
+  try { const sim = await get('/api/db/sim/' + lid); for (const t of sim.teams || []) if (t.estimated) simUnrated.push(`league ${lid}: ${t.name} not matched to an archive club (add an alias in live-elo.mjs)`); } catch {}
+}
+check('Season simulation: every club rated', simUnrated);
 if (coachUnchecked.length) console.log(`\n_Coach check pending for ${coachUnchecked.length} clubs (provider lists still being collected)._`);
 
 // 8. Club identity: one archive ID per club (reviewed successor clubs excepted).
