@@ -403,7 +403,9 @@ const CONTACT='contact@ordinalxi.com';
 // Official Ordinal XI accounts. Keep in step with SOCIAL in tools/build_seo.py (JSON-LD sameAs).
 const SOCIAL=[
  ['Instagram','https://www.instagram.com/ordinal.xi/','<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/>'],
- ['X','https://x.com/ordinalxi','<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>']
+ ['X','https://x.com/ordinalxi','<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>'],
+ ['TikTok','https://www.tiktok.com/@ordinal.xi','<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>'],
+ ['Threads','https://www.threads.com/@ordinal.xi','<circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.4 12v1.4a2.4 2.4 0 0 0 4.8 0V12a8.2 8.2 0 1 0-3.3 6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>']
 ];
 function socialLinks(){
  const box=chromeEl('div','footSocial');

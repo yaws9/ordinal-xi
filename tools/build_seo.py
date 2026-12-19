@@ -25,7 +25,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'web'
 SITE = 'https://ordinalxi.com'
 # Official accounts; keep in step with SOCIAL in web/global.js.
-SOCIAL = ['https://www.instagram.com/ordinal.xi/', 'https://x.com/ordinalxi']
+SOCIAL = ['https://www.instagram.com/ordinal.xi/', 'https://x.com/ordinalxi',
+          'https://www.tiktok.com/@ordinal.xi', 'https://www.threads.com/@ordinal.xi']
 LANGS = ['en', 'tr', 'es', 'fr', 'ar', 'pt', 'de', 'it', 'nl']
 TODAY = date.today().isoformat()
 rd = lambda p: json.loads(Path(p).read_text())
