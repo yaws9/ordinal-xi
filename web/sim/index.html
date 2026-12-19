@@ -58,8 +58,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const byId=new Map(d.teams.map((x,i)=>[x.providerId,i])),fixtures=d.fixtures.map(f=>[byId.get(f[0]),byId.get(f[1]),f[2],f[3]]).filter(f=>f[0]!=null&&f[1]!=null);
   const fixed=new Array(fixtures.length).fill(null);
   // The next two rounds (or the next 20 matches when rounds are not given).
-  const rounds=[...new Set(fixtures.map(f=>f[3]).filter(Boolean))].slice(0,2);
-  const shown=fixtures.map((f,k)=>[f,k]).filter(([f,k])=>rounds.length?rounds.includes(f[3]):k<20);
+  const ahead=fixtures.filter(f=>Date.parse(f[2])>Date.now()),rounds=[...new Set(ahead.map(f=>f[3]).filter(Boolean))].slice(0,2);
+  const shown=fixtures.map((f,k)=>[f,k]).filter(([f,k])=>Date.parse(f[2])>Date.now()&&(rounds.length?rounds.includes(f[3]):k<20));
   let lastRound=null;
   for(const [f,k] of shown){
    if(f[3]&&f[3]!==lastRound){lastRound=f[3];const h=document.createElement('h3');h.textContent=f[3].replace('Regular Season - ',t('Round ','Hafta '));box.append(h)}
