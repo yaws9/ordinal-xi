@@ -422,7 +422,7 @@ function buildChrome(){
  const mainPaths=new Set(siteMenu().flatMap(([,h,items])=>[h,...items.map(i=>i[1])]).map(h=>h.split('#')[0]).filter(h=>h!=='/'));
  mainPaths.add('/nations/');
  const tidy=()=>{for(const a of pageNav.querySelectorAll('a')){let p;try{p=new URL(a.getAttribute('href'),location.href).pathname}catch{continue}
-   const dup=mainPaths.has(p)||(p==='/'&&!a.getAttribute('href').includes('#'))||a.getAttribute('href')==='#directory';a.hidden=dup}
+   const href=a.getAttribute('href')||'',dup=mainPaths.has(p)||(p==='/'&&!/[#?]/.test(href.replace(/[?&]lang=[a-z]+/,'').replace(/^\/\?$/,'/')))||href==='#directory';a.hidden=dup}
   pageNav.hidden=![...pageNav.children].some(c=>!c.hidden)};
  tidy();new MutationObserver(tidy).observe(pageNav,{childList:true,subtree:true});
  buildFooter();buildTabBar();
@@ -471,7 +471,7 @@ async function loadSearchData(){
  const [clubs,nations,coaches]=await Promise.all([j('/history/clubs/teams.json'),j('/history/nations/teams.json'),j('/coach-data/index.json')]);
  const year=new Date().getFullYear();
  const items=[];
- for(const [id,name,c] of clubs||[])items.push({kind:'club',name,sub:competitionName(c),href:profileLinkGlobal('clubs',id,year),key:searchFold(name)});
+ for(const [id,name,c] of clubs||[])items.push({kind:'club',name:(window.displayName||(x=>x))(name),sub:competitionName(c),href:profileLinkGlobal('clubs',id,year),key:searchFold(name)});
  for(const [id,name] of nations||[])items.push({kind:'nation',name:atlasTranslate(name,name),sub:atlasTranslate('National team','Millî takım'),href:profileLinkGlobal('nations',id,year),key:searchFold(name)});
  for(const [slug,name] of Object.entries(coaches?.names||{}))items.push({kind:'coach',name,sub:atlasTranslate('Coach','Hoca'),href:'/coaches/?'+new URLSearchParams({id:slug,lang:atlasLocale}),key:searchFold(name)});
  for(const slug of SEARCH_LEAGUES){const country=competitionName(slug),name=(LEAGUE_NAMES[slug]?LEAGUE_NAMES[slug]+' · ':'')+country;items.push({kind:'league',name,sub:atlasTranslate('League','Lig'),href:withLang('/leagues/'+slug+'/'),key:searchFold(name+' '+slug)})}
