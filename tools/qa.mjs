@@ -24,6 +24,7 @@ for (const f of html) {
   const s = fs.readFileSync(f, 'utf8'), rel = path.relative(WEB, f);
   pages++;
   if (s.includes('<base href="/">') && /href="#[a-zA-Z]/.test(s)) fail('in-page link', `${rel}: "#..." resolves to the home page under <base href="/">`);
+  for (const m of s.matchAll(/<script>([\s\S]*?)<\/script>/g)) { try { new Function(m[1]); } catch (e) { fail('inline script', rel + ': ' + e.message); } }
   for (const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1].replace(/<\\\//g, '</')); } catch { fail('structured data', rel); } }
   const rows = s.match(/<tbody id="rows">([\s\S]*?)<\/tbody>/);
   if (rows && rows[1]) {

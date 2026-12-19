@@ -56,3 +56,7 @@ test('after an archive rebuild a former gap final is not applied twice', async (
   await updateElo(bucket, null);
   assert.equal(JSON.parse(store.get('football/elo-ledger.json'))[777], undefined);
 });
+import {marginWeight,CUP_HOME} from './live-elo.mjs';
+test('goal-margin weight and cup home edge match the archive model',()=>{
+ assert.equal(marginWeight(1,0),1);assert.equal(marginWeight(0,0),1);assert.equal(marginWeight(3,1),1.5);assert.equal(marginWeight(4,1),1.75);assert.equal(marginWeight(0,7),2.25);assert.equal(CUP_HOME,65);
+});

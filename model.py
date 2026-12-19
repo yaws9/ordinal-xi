@@ -14,6 +14,12 @@ DIST = Path(__file__).parent / "web"
 LEAGUES = set("england spain germany italy france netherlands portugal turkey brazil mexico united-states saudi-arabia belgium argentina scotland austria switzerland denmark poland greece norway sweden romania japan korea-republic colombia chile uruguay croatia czech-republic hungary ukraine morocco south-africa egypt australia china-pr ecuador".split())
 LOWER_TIERS = {'england-2', 'england-3', 'england-4', 'turkey-2'}
 CLUB_CUPS = {'UEFA CL', 'UEFA EL', 'UEFA CONF L', 'Copa Lib'}
+CUP_HOME = 65.
+# Club results move ratings more when the margin is wider (1 goal x1, 2 goals x1.5, n>=3 x(11+n)/8):
+# better predictions on 2015-2026 and on 2024-2026 alone (tools/model_experiments.py).
+def margin_weight(gh, ga):
+    g = abs(gh - ga)
+    return 1 if g <= 1 else 1.5 if g == 2 else (11 + g) / 8
 def club_rows(club_file):
     import duckdb
 
@@ -126,7 +132,9 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
             if national:
                 home=0 if comp=='TRUE' else 65
             elif level=='international':
-                home=0. # Neutral status unavailable in this archive
+                # European cup ties are played home and away: the standard 65 (tested Dec 2026,
+                # tools/model_experiments.py: cup Brier 0.592 -> 0.575). Neutral finals are not marked.
+                home=CUP_HOME
             elif adaptive and home_history[h]:
                 home+=max(-30,min(30,200*sum(home_history[h])/(20+len(home_history[h]))))
             diff=rating[h]-rating[a]+league[hc]-league[ac]+home
@@ -138,7 +146,7 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
             if export:
                 draw_counts[day.year][0] += (y==.5)
                 draw_counts[day.year][1] += 4*expected*(1-expected)
-            gain=max(-20, min(20, 32*error)) if national else 12*error
+            gain=max(-20, min(20, 32*error)) if national else 12*error*margin_weight(gh,ga)
             shared=gain*share if cross else 0.
             for team,name,country,direction in ((h,hn,hc,1),(a,an,ac,-1)):
                 own=direction*(gain-shared)

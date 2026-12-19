@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
  for(let run=0;run<runs;run++){const p=teams.map(t=>t.points),g=teams.map(t=>t.gd),el=teams.map(t=>t.elo);
   for(let k=0;k<fixtures.length;k++){const [h,a]=fixtures[k];const ex=1/(1+10**(-(el[h]-el[a]+teams[h].home)/400)),d=4*drawRate*ex*(1-ex);
    const f=fixed[k];let out;if(f!=null)out=f;else{const u=r();out=u<ex-d/2?1:u<ex+d/2?0.5:0}const m=out===0.5?0:1+(r()<0.4)+(r()<0.15);
-   if(out===1){p[h]+=3;g[h]+=m;g[a]-=m}else if(out===0){p[a]+=3;g[a]+=m;g[h]-=m}else{p[h]++;p[a]++}const dl=K*(out-ex);el[h]+=dl;el[a]-=dl}
+   if(out===1){p[h]+=3;g[h]+=m;g[a]-=m}else if(out===0){p[a]+=3;g[a]+=m;g[h]-=m}else{p[h]++;p[a]++}const dl=K*(out-ex)*(m<=1?1:m===2?1.5:(11+m)/8);el[h]+=dl;el[a]-=dl}
   const o=[...teams.keys()].map(i=>[p[i],g[i],r(),i]).sort((x,y)=>y[0]-x[0]||y[1]-x[1]||y[2]-x[2]);o.forEach(([,,,i],pl)=>counts[i][pl]++);for(let i=0;i<n;i++)pts[i]+=p[i]}
  postMessage({positions:counts.map(c=>[...c].map(v=>v/runs)),points:[...pts].map(v=>v/runs)})}`;
  let simWorker=null;

@@ -11,13 +11,16 @@ const DOMESTIC=ELO_DOMESTIC,UEFA_CUPS=new Set([2,3,848]);
 const OUTSIDE_UEFA=new Set(['brazil','argentina','uruguay','ecuador','colombia','chile','peru','paraguay','bolivia','venezuela','mexico','united-states','canada','saudi-arabia','egypt','korea-republic','australia','new-zealand']);
 // Archive rows for a provider team name: exact archive name, then the alias, then (within one
 // country) a unique archive club whose name begins with the provider's short form or vice versa.
+// Same rules as model.py: cup home edge and goal-margin weight for clubs.
+export const CUP_HOME=65;
+export const marginWeight=(h,a)=>{const g=Math.abs(h-a);return g<=1?1:g===2?1.5:(11+g)/8};
 export function resolveRows(rows,index,name,country){
  let all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];
  if(!all.length&&country){const k=norm(name);if(k.length>=4){const hits=rows.filter(r=>r[1]===country&&(norm(r[0]).startsWith(k)||k.startsWith(norm(r[0]))&&norm(r[0]).length>=4));if(hits.length===1)all=hits;}}
  return all;
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
-export const ELO_INPUTS='leagues-2:gaps-2:aliases-'+Object.keys(aliases).length+':manual-'+MANUAL_RESULTS.length+':base-'+clubs.date;
+export const ELO_INPUTS='rules-2:leagues-2:gaps-2:aliases-'+Object.keys(aliases).length+':manual-'+MANUAL_RESULTS.length+':base-'+clubs.date;
 // One club lookup for the Elo replay and the team pages: archive name, alias, unique prefix in the
 // league's country; same-name clubs (Liverpool, Nacional...) settled by league country, and for
 // UEFA competitions by dropping clubs outside UEFA.
@@ -50,10 +53,11 @@ export function replay(fixtures,base,mode){
   // National neutral venue is not supplied by the compact feed: do not assume home advantage.
   if(mode==='nations'&&typeof m.neutral!=='boolean'){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,date:m.date,reason:'neutral_venue_unknown'});continue;}
   const home=h[0],away=a[0],international=[2,3,848].includes(m.league.id);
-  const advantage=mode==='nations'?(m.neutral?0:65):(international||m.neutral===true)?0:home[5];
+  // Clubs: 65 in European cups (home and away ties), the club's own edge at home; 0 on neutral ground.
+  const advantage=mode==='nations'?(m.neutral?0:65):m.neutral===true?0:international?CUP_HOME:home[5];
   const e=1/(1+10**(-(home[2]-away[2]+advantage)/400));
   const outcome=goals.home>goals.away?1:goals.home===goals.away?.5:0;
-  const gain=mode==='nations'?Math.max(-20,Math.min(20,32*(outcome-e))):12*(outcome-e);
+  const gain=mode==='nations'?Math.max(-20,Math.min(20,32*(outcome-e))):12*(outcome-e)*marginWeight(goals.home,goals.away);
   const cross=international&&home[1]!==away[1],shared=cross?gain*.1:0;
   home[2]+=gain-shared;away[2]-=gain-shared;
   if(cross)for(const r of rows){if(r[1]===home[1])r[2]+=shared;if(r[1]===away[1])r[2]-=shared;}

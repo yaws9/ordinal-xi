@@ -84,7 +84,7 @@ for (const league of SIM_LEAGUES) {
         if (out == null) { const u = rand(); out = u < ex - d / 2 ? 1 : u < ex + d / 2 ? 0.5 : 0; }
         const margin = out === 0.5 ? 0 : 1 + (rand() < 0.4) + (rand() < 0.15);
         if (out === 1) { p[h] += 3; g[h] += margin; g[a] -= margin; } else if (out === 0) { p[a] += 3; g[a] += margin; g[h] -= margin; } else { p[h]++; p[a]++; }
-        const delta = K * (out - ex); e[h] += delta; e[a] -= delta;
+        const delta = K * (out - ex) * (margin <= 1 ? 1 : margin === 2 ? 1.5 : (11 + margin) / 8); e[h] += delta; e[a] -= delta;
       }
       const order = [...teams.keys()].map(i => [p[i], g[i], rand(), i]).sort((x, y) => y[0] - x[0] || y[1] - x[1] || y[2] - x[2]);
       order.forEach(([, , , i], place) => { counts[i][place]++; });

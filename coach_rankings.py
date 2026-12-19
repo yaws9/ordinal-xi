@@ -110,7 +110,8 @@ def build_rankings(dist):
                 day, _, competition, _, scored, conceded, _, _, e, _ = matches[int(index)][:10]
                 draw = 4 * rates[day[:4]] * e * (1 - e)
                 win, tie = scored > conceded, scored == conceded
-                impact = 12 * (win + 0.5 * tie - e)
+                g = abs(scored - conceded)
+                impact = 12 * (win + 0.5 * tie - e) * (1 if g <= 1 else 1.5 if g == 2 else (11 + g) / 8)
                 game = (day, team, int(index), win, tie, 3 * e - draw / 2, impact, strength(series, day), strength(series, day, True))
                 grouped[coach].append(game)
                 combined[coach].append(game)

@@ -35,7 +35,7 @@ def score(rows):
         brier += sum((p[i] - (i == o)) ** 2 for i in range(3)); ll -= math.log(max(p[o], 1e-9))
         naive += sum((prior[i] - (i == o)) ** 2 for i in range(3))
     return {'matches': n, 'hitRate': round(hit / n, 4), 'brier': round(brier / n, 4), 'baselineBrier': round(naive / n, 4), 'logLoss': round(ll / n, 4)}
-groups = {'all': games, 'top10': [g for g in games if g[1] in TOP10], 'top5': [g for g in games if g[1] in TOP5], 'europe': [g for g in games if g[1] in EUROPE]}
+groups = {'all': games, 'recent': [g for g in games if g[0] >= '2024-01-01'], 'top10': [g for g in games if g[1] in TOP10], 'top5': [g for g in games if g[1] in TOP5], 'europe': [g for g in games if g[1] in EUROPE]}
 buckets = defaultdict(lambda: [0, 0., 0.])
 for _, _, e, _, s in games:
     b = buckets[min(9, int(e * 10))]; b[0] += 1; b[1] += e; b[2] += s
