@@ -125,9 +125,9 @@ function confederationRows(snapshot,group){
 function wdl(e,drawRate){
  const d=4*drawRate*e*(1-e);return pct100([e-d/2,d,1-e-d/2]);
 }
-// Readable model name for a stored estimate. 'ordinal-live-v3' was the live estimate name while the
-// rating model was v2 (18-20 Dec 2026).
-function modelLabel(m){return /^ordinal-xi(-archive)?-v3/.test(m||'')?'model v3':m==='ordinal-live-v3'||/archive-v2/.test(m||'')?'model v2':m||'—'}
+// Readable model name for a stored estimate. Live estimate names before v3: 'ordinal-live-v2' (rating
+// model v1, until 18 Dec 2026) and 'ordinal-live-v3' (rating model v2, 18-20 Dec 2026).
+function modelLabel(m){return /^ordinal-xi(-archive)?-v3/.test(m||'')?'model v3':m==='ordinal-live-v3'||/archive-v2/.test(m||'')?'model v2':m==='ordinal-live-v2'||/archive-v1|^ordinal-xi-archive$/.test(m||'')?'model v1':m||'—'}
 // Three probabilities as whole percentages that add up to 100 (largest remainders).
 function pct100(p){
  const pct=p.map(n=>Math.floor(n*100)),remaining=100-pct.reduce((a,b)=>a+b,0);
