@@ -11,6 +11,8 @@ Object.assign(archiveTerms,{
 });
 async function showCoachBoard(registry){
  const [clubs,nations,combined]=await Promise.all(['clubs','nations','combined'].map(mode=>json('/coach-data/ranking-'+mode+'.json')));
+ // Nationality (Wikidata) is optional: the board works without it.
+ const nat=await json('/coach-data/nationality.json').catch(()=>({countries:{},coaches:{}}));
  const panel=node('section','');panel.className='board lower';directory.before(panel);
  const h=node('h2',term('leaders')),controls=node('div','');controls.className='coachFilters';
  const mode=node('select',''),period=node('select',''),minimum=node('input',''),search=node('input','');
@@ -21,7 +23,13 @@ async function showCoachBoard(registry){
  period.value='all';
  minimum.type='number';minimum.min=1;minimum.step=1;search.type='search';search.placeholder=term('searchCoach');
  mode.setAttribute('aria-label',term('managed'));period.setAttribute('aria-label',term('leaders'));search.setAttribute('aria-label',term('searchCoach'));
- const threshold=node('label',term('minimum'));threshold.append(minimum);controls.append(mode,competition,period,threshold,search);
+ const nationality=node('select','');nationality.setAttribute('aria-label',tr('Nationality','Uyruk'));
+ const tally={};for(const q of Object.values(nat.coaches))tally[q]=(tally[q]||0)+1;
+ const countryName=q=>(nat.countries[q]||[])[atlasLocale==='tr'?2:1]||q;
+ nationality.append(new Option(tr('All nationalities','Tüm uyruklar'),''));
+ for(const q of Object.keys(tally).sort((a,b)=>countryName(a).localeCompare(countryName(b),atlasLocale)))nationality.append(new Option(countryName(q),q));
+ nationality.hidden=!Object.keys(tally).length;
+ const threshold=node('label',term('minimum'));threshold.append(minimum);controls.append(mode,competition,period,nationality,threshold,search);
  const detail=node('p',''),wrap=node('div',''),tbl=node('table','');wrap.className='scrollTable';wrap.append(tbl);
  const head=tbl.createTHead().insertRow(),body=tbl.createTBody(),more=node('button','＋');
  more.setAttribute('aria-label',tr('Show more teams','Daha fazla göster'));
@@ -60,7 +68,8 @@ async function showCoachBoard(registry){
  function render(){
   if(!data)return;
   const needle=coachSearchKey(search.value);
-  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)).map(([slug,n,w,d,exp,impact,last])=>{
+  const from=nationality.value;
+  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)&&(!from||nat.coaches[slug]===from)).map(([slug,n,w,d,exp,impact,last])=>{
    const actual=3*w+d,extra=actual-exp;
    return {slug,values:[registry.names[slug],n,w,d,n-w-d,actual,exp,extra,impact,...coachRates({n,extra,impact}),last]};
   }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
@@ -75,8 +84,9 @@ async function showCoachBoard(registry){
  }
  function reset(){limit=30;minimum.value=({combined:{year:15,five:50,all:100,form:20},clubs:{year:15,five:50,all:100,form:20},nations:{year:5,five:15,all:30,form:20}})[competition.value.includes('-nations-')?'nations':mode.value][period.value];minimum.disabled=period.value==='form';render()}
  sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;render()});
- mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=()=>{limit=30;render()};more.onclick=()=>{limit+=50;render()};fillCompetitions();
+ mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
  // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.
  const scope=statScope();if(scope!=='all'&&clubs.competitions[scope]){mode.value='clubs';fillCompetitions();competition.value=clubs.competitions[scope];}
+ const wanted=new URLSearchParams(location.search).get('nationality');if(wanted&&tally[wanted])nationality.value=wanted;
  choose();
 }
