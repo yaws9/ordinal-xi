@@ -123,3 +123,7 @@
 @media(max-width:740px){.siteHeader .siteTools #lang{max-width:76px;width:76px}.siteHeader .siteTop{padding-inline:14px}}
 @media(max-width:440px){.siteHeader .brandText small{display:none}.siteHeader .brandName{font-size:19px}.siteHeader .siteTools #lang{max-width:64px;width:64px}}
 .seoStatic{display:block;font-weight:400;margin:.4rem 0}.seoLead{display:block;margin-bottom:.4rem}.seoSpell{display:block}
+.rankKinds{display:flex;flex-wrap:wrap;gap:6px;margin:.6rem 0 1rem}
+.rankKinds button{padding:8px 14px;border:1px solid #c9d3c8;border-radius:18px;background:#fff;color:#173b32;font:600 14px var(--sans,Arial,sans-serif);cursor:pointer}
+.rankKinds button[aria-pressed=true]{background:#173b32;color:#fff;border-color:#173b32}
+.live-row .prematch-note,.live-row .elo-swing{display:block;grid-column:1/-1;color:#59665f;font-size:12.5px;margin-top:2px}

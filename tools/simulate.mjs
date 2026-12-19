@@ -37,8 +37,9 @@ for (const league of SIM_LEAGUES) {
   const homes = teams.filter(t => t.home != null).map(t => t.home), avgHome = homes.length ? homes.reduce((a, b) => a + b) / homes.length : 60;
   for (const t of teams) { t.estimated = t.elo == null; t.elo ??= floor; t.home ??= avgHome; }
   const pos = new Map(teams.map((t, i) => [t.providerId, i]));
-  const left = src.fixtures.filter(m => !FINAL.has(m.status) && !DEAD.has(m.status) && pos.has(m.home.id) && pos.has(m.away.id))
-    .map(m => [pos.get(m.home.id), pos.get(m.away.id)]);
+  const open = src.fixtures.filter(m => !FINAL.has(m.status) && !DEAD.has(m.status) && pos.has(m.home.id) && pos.has(m.away.id))
+    .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const left = open.map(m => [pos.get(m.home.id), pos.get(m.away.id)]);
   const n = teams.length, counts = teams.map(() => new Array(n).fill(0)), pts = new Float64Array(n);
   const rand = rng(league * 1000003 + Number(src.fixturesAt?.slice(0, 10).replace(/-/g, '') || 0));
   for (let run = 0; run < RUNS; run++) {
@@ -60,7 +61,14 @@ for (const league of SIM_LEAGUES) {
     if (!t.zone) continue;
     const z = zones.find(z => z.label === t.zone); if (z) z.ranks.push(t.rank); else zones.push({label: t.zone, ranks: [t.rank]});
   }
-  const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length,
+  // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
+  let history = [];
+  try { const prev = await get('/api/db/sim/' + league); if (prev.season === src.season) history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); } catch {}
+  history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, Math.round(counts[i][0] / RUNS * 10000) / 10000]).filter(([, v]) => v > 0))});
+  history = history.slice(-120);
+  const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length, drawRate, K, history,
+    // The matches still to play, so the page can rerun the season with results a visitor picks.
+    fixtures: open.map(m => [m.home.id, m.away.id, m.date, m.round]),
     inputs: {fixturesAt: src.fixturesAt, standingsAt: src.standingsAt, eloThrough: live.clubs.through}, zones,
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10,
       positions: counts[i].map(c => Math.round(c / RUNS * 10000) / 10000),

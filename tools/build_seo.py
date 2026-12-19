@@ -322,6 +322,7 @@ def main(live_path=None):
               '/cups/': ('European and world cups — Elo history | Ordinal XI Football', 'Champions League, Europa League, Conference League, Libertadores, World Cup and Euro: results, coaches and club strength by season.'),
               '/live/': ('Live scores with Elo estimates | Ordinal XI Football', 'Today’s matches with pre-match Elo estimates and live scores.'),
               '/sim/': ('Season simulation — title and relegation odds | Ordinal XI Football', 'The rest of the season in the Top 10 European leagues played 20,000 times from today’s Elo.'),
+              '/compare/': ('Compare two clubs in any year — Elo across eras | Ordinal XI Football', 'Was the 2000 Galatasaray stronger than today’s? Compare any two clubs in any two years, raw and era-adjusted.'),
               '/peaks/': ('All-time highs — every club’s best Elo | Ordinal XI Football', 'The highest Elo each club ever reached, the week, the match before it and how far it is today.'),
               '/method/': ('Method and accuracy of the Elo model | Ordinal XI Football', 'The full Ordinal XI Elo model, its parameters and an out-of-sample accuracy test since 2015.'),
               '/coverage/': ('Data coverage | Ordinal XI Football', 'What the Ordinal XI archive covers and what is still missing, league by league.'),
@@ -376,7 +377,7 @@ def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitema
     page = page[:page.index('<main')] + f'''<main class="method compare"><section class="intro"><p>{esc(competition_name(lg))} · {esc('Elo comparison')}</p><h1>{esc(A)} vs {esc(B)}</h1><p class="introLine">{esc(lead)}.</p></section>
 <div class="snapGrid">{card(a, A, ea)}{card(b, B, eb)}</div>
 <h2>Head-to-head since 1976</h2><div class="snapGrid"><div class="snapFact"><small>{esc(A)} wins</small><strong>{w}</strong></div><div class="snapFact"><small>Draws</small><strong>{d}</strong></div><div class="snapFact"><small>{esc(B)} wins</small><strong>{l}</strong></div><div class="snapFact"><small>Goals</small><strong>{gf}–{ga}</strong></div></div>
-<p><a href="/?teams={a},{b}&amp;range=all">Compare both Elo lines on the chart →</a></p>
+<p><a href="/?teams={a},{b}&amp;range=all">Compare both Elo lines on the chart →</a> · <a href="/compare/?a={a}&amp;b={b}">Compare them in any two years →</a></p>
 <h2>Latest meetings</h2><div class="scrollTable"><table><thead><tr><th>Date</th><th>Competition</th><th>Match</th><th>Score</th></tr></thead><tbody>{rows}</tbody></table></div>
 </main><footer></footer><style>.compare h2{{margin-top:1.8rem}}.compare .snapGrid{{margin:1rem 0}}</style><script>document.addEventListener('DOMContentLoaded',()=>languageControl())</script></body></html>'''
     out = WEB / path.strip('/') / 'index.html'

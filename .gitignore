@@ -21,7 +21,7 @@ audit-report.md
 web/cards/
 # Built at deploy time by tools/build_seo.py (search-engine pages); slugs.json at the root is the record.
 /web/teams/
-/web/compare/
+/web/compare/*/
 /web/nations/*/
 /web/coaches/*/
 /web/sitemap.xml

@@ -160,6 +160,15 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
  text('count',list.length);$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell();if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')]));const slug=coachOf(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
  $('more').hidden=limit>=list.length;
 }
+// Coach eras for the chart: consecutive matches under one coach (gaps of a few matches without a
+// recorded coach do not split an era). Weeks are the chart's x axis.
+let eraCache=null;
+function coachEras(){
+ if(eraCache)return eraCache;const eras=[];
+ for(const m of allMatches||[]){const slug=matchCoaches.get(m);if(!slug)continue;const w=Math.floor((Date.parse(m[0])-epoch)/weekMs);
+  const last=eras.at(-1);if(last&&last.slug===slug)last.end=w;else eras.push({slug,start:w,end:w});}
+ return eraCache=eras.filter(e=>e.end>e.start);
+}
 function renderGraph(){
  const el=$('plot'),cutoff=Math.max(Math.floor((Date.parse(asOf)-epoch)/weekMs),points.at(-1)?.[0]||0);
  const bounds=historyWindow([points],cutoff,range),{start,end}=bounds||{start:cutoff,end:cutoff};
@@ -172,11 +181,15 @@ function renderGraph(){
  const X=w=>L+(w-start)*(width-L-R)/Math.max(1,end-start),Y=v=>196-(v-lo)*175/(hi-lo);
  let svg='';for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,y=Y(v);svg+='<text x="2" y="'+(y+3)+'">'+Math.round(v)+'</text><path d="M'+L+' '+y+'H'+(width-R)+'" stroke="#506a5d" stroke-dasharray="3 5"/>'}
  for(const w of historyTicks(start,end,4)){svg+='<text x="'+X(w)+'" y="222" text-anchor="'+(w===start?'start':w===end?'end':'middle')+'">'+historyTickLabel(weekDate(w),end-start)+'</text>'}
+ let bands='';
+ if(!national){let k=0;for(const e of coachEras()){if(e.end<start||e.start>end)continue;const x1=X(Math.max(start,e.start)),x2=X(Math.min(end,e.end+1)),wpx=x2-x1;k++;
+  bands+='<rect x="'+x1+'" y="12" width="'+Math.max(1,wpx)+'" height="184" fill="'+(k%2?'#2a5547':'#21493d')+'" opacity=".85"><title>'+(coachName(e.slug)||e.slug).replace(/</g,'')+' · '+weekDate(e.start)+' — '+weekDate(e.end)+'</title></rect>';
+  const nm=(coachName(e.slug)||'').split(' ').at(-1);if(wpx>nm.length*6.5+8)bands+='<text x="'+(x1+4)+'" y="24" fill="#d8c6a0" font-size="11" font-family="Source Sans 3, sans-serif">'+nm.replace(/</g,'')+'</text>';}}
  let prev=null,d='';for(const [w,v] of series){d+=(prev===null||w!==prev+1?'M'+X(w)+' '+Y(v/10):'H'+X(w)+'V'+Y(v/10));prev=w}
- el.innerHTML='<g fill="#c6d9cc" font-family="Source Sans 3, sans-serif" font-size="12">'+svg+'</g><path d="'+d+'" stroke="#e0c894" stroke-width="2.7" fill="none"/><circle cx="'+X(end)+'" cy="'+Y(series.at(-1)[1]/10)+'" r="3" fill="#e0c894"/><line id="marker" visibility="hidden" y1="12" y2="198" stroke="white" stroke-dasharray="3 3"/>';
+ el.innerHTML=bands+'<g fill="#c6d9cc" font-family="Source Sans 3, sans-serif" font-size="12">'+svg+'</g><path d="'+d+'" stroke="#e0c894" stroke-width="2.7" fill="none"/><circle cx="'+X(end)+'" cy="'+Y(series.at(-1)[1]/10)+'" r="3" fill="#e0c894"/><line id="marker" visibility="hidden" y1="12" y2="198" stroke="white" stroke-dasharray="3 3"/>';
  graphInfo={end,start,width,L,R,X,at:end,values:new Map(series)};
 }
-function inspect(w){const g=graphInfo;if(!g)return;w=Math.max(g.start,Math.min(g.end,w));g.at=w;const marker=$('marker');marker.setAttribute('visibility','visible');marker.setAttribute('x1',g.X(w));marker.setAttribute('x2',g.X(w));text('tip',t('Week of ','Hafta ')+weekDate(w)+' · '+(g.values.has(w)?(g.values.get(w)/10).toFixed(1)+' Elo':'—'));$('tip').hidden=false;$('tip').style.left=Math.max(0,Math.min(g.X(w),g.width-$('tip').offsetWidth))+'px'}
+function inspect(w){const g=graphInfo;if(!g)return;w=Math.max(g.start,Math.min(g.end,w));g.at=w;const marker=$('marker');marker.setAttribute('visibility','visible');marker.setAttribute('x1',g.X(w));marker.setAttribute('x2',g.X(w));const era=national?null:coachEras().find(e=>w>=e.start&&w<=e.end);text('tip',t('Week of ','Hafta ')+weekDate(w)+' · '+(g.values.has(w)?(g.values.get(w)/10).toFixed(1)+' Elo':'—')+(era?' · '+(coachName(era.slug)||''):''));$('tip').hidden=false;$('tip').style.left=Math.max(0,Math.min(g.X(w),g.width-$('tip').offsetWidth))+'px'}
 $('plot').onpointermove=e=>{const g=graphInfo;if(g)inspect(Math.round(g.start+(e.clientX-$('plot').getBoundingClientRect().left-g.L)*(g.end-g.start)/(g.width-g.L-g.R)))};
 $('plot').onkeydown=e=>{if(graphInfo&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();inspect(graphInfo.at+(e.key==='ArrowLeft'?-1:1))}};
 $('plot').onpointerleave=$('plot').onblur=()=>{$('tip').hidden=true;$('marker')?.setAttribute('visibility','hidden')};

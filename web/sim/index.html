@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/profile.css"><style>.archiveLinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}.archiveLinks a{padding:.6rem .9rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none}.archiveLinks a:hover,.archiveLinks a[aria-current]{background:#173c2d;color:white}#summary{font-weight:600;margin:1rem 0}#content:empty{display:none}[hidden]{display:none!important}</style><script defer src="/translations.js"></script><script defer src="/global.js"></script><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head><body><header><div class="top"><a class="brand" href="/"><img src="/brand/ordinal-xi.png" alt="" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a><nav id="nav"></nav><select id="lang"></select></div></header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/profile.css"><style>.archiveLinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}.archiveLinks a{padding:.6rem .9rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none}.archiveLinks a:hover,.archiveLinks a[aria-current]{background:#173c2d;color:white}#summary{font-weight:600;margin:1rem 0}#content:empty{display:none}[hidden]{display:none!important}.scenario{margin:2rem 0}.scenario h3{font:600 14px var(--sans,Arial,sans-serif);color:#59665f;margin:1rem 0 .3rem;text-transform:uppercase;letter-spacing:.06em}.pick{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid #e1e6df}.pick small{color:#59665f}.pickButtons{display:flex;gap:4px}.pickButtons button{width:36px;height:32px;border:1px solid #c9d3c8;border-radius:6px;background:#fff;cursor:pointer;font-weight:600}.pickButtons button[aria-pressed=true]{background:#173b32;color:#fff;border-color:#173b32}.scenarioBar{display:flex;gap:10px;align-items:center;margin:14px 0;flex-wrap:wrap}.scenarioBar button{padding:8px 16px;border-radius:8px;border:1px solid #173b32;background:#173b32;color:#fff;font-weight:600;cursor:pointer}.scenarioBar button+button{background:#fff;color:#173b32}.up{color:#1d6b3a}.down{color:#9b2f22}.simPositions{margin:1.2rem 0}.simPositions summary{cursor:pointer;font-weight:600}.heat td,.heat th{padding:4px 6px;text-align:center;font-size:13px;min-width:28px}.heat td:first-child,.heat th:first-child{text-align:left;white-space:nowrap}</style><script defer src="/translations.js"></script><script defer src="/global.js"></script><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head><body><header><div class="top"><a class="brand" href="/"><img src="/brand/ordinal-xi.png" alt="" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a><nav id="nav"></nav><select id="lang"></select></div></header>
 <main class="method"><section class="intro"><div><p id="kicker"></p><h1 id="heading"></h1></div></section><nav class="archiveLinks" id="leagues" aria-label="Leagues"></nav><p id="note"></p><div id="content"></div></main>
 <footer>Ordinal XI · <a href="/method/">Method &amp; accuracy</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="https://github.com/schochastics/football-data">schochastics/football-data (ODC-By)</a></footer>
 <style>.method{max-width:1100px}.sim{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.sim th,.sim td{padding:.45rem .5rem;border-bottom:1px solid #d6dfd9;text-align:right;white-space:nowrap}.sim th:nth-child(-n+2),.sim td:nth-child(-n+2){text-align:left}.sim td.p{position:relative}.sim td.p span{position:relative;z-index:1}.sim td.p i{position:absolute;inset:3px 3px 3px auto;background:#c9a45c55;border-radius:2px}.simwrap{overflow-x:auto}.archiveLinks{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.archiveLinks a{padding:.5rem .8rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none;cursor:pointer}.archiveLinks a[aria-current]{background:#173c2d;color:#fff}#note{color:#5b6b62;font-size:.92rem}@media(max-width:640px){.archiveLinks{flex-wrap:nowrap;overflow-x:auto}.archiveLinks a{flex:0 0 auto}}</style>
@@ -27,12 +27,69 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const cols=[];for(const z of d.zones){const n=zoneName(z.label);const c=cols.find(c=>c.name===n);if(c)c.labels.push(z.label);else cols.push({name:n,labels:[z.label]});}
   const title=cols.some(c=>c.name===t('Title','Şampiyonluk'));
   document.getElementById('note').textContent=t('Rest of the season played ','Sezonun kalanı ')+int(d.runs)+t(' times from today\'s Elo',' kez oynatıldı, bugünkü Elo ile')+' · '+int(d.remaining)+t(' matches left',' maç kaldı')+' · '+t('Elo through ','Elo: ')+(d.inputs?.eloThrough||'')+t('',' itibarıyla')+' · '+t('updated ','güncelleme ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt));
-  box.innerHTML='<div class="simwrap"><table class="sim"><thead><tr><th>#</th><th>'+t('Club','Kulüp')+'</th><th>Elo</th><th>'+t('Pts','Puan')+'</th><th>'+t('Exp. pts','Beklenen puan')+'</th>'+(title?'':'<th>'+t('Title','Şampiyonluk')+'</th>')+cols.map(c=>'<th>'+c.name+'</th>').join('')+'</tr></thead><tbody>'+
-   d.teams.map((x,i)=>'<tr><td>'+(i+1)+'</td><td>'+(x.archiveId?'<a href="/team/?type=clubs&id='+x.archiveId+'">'+x.name+'</a>':x.name)+(x.estimated?' <small title="'+t('Not rated yet: league floor used','Henüz puanı yok: ligin alt seviyesi kullanıldı')+'">*</small>':'')+'</td><td>'+Number(x.elo).toFixed(1)+'</td><td>'+x.points+'</td><td>'+x.expectedPoints.toLocaleString(atlasLocale)+'</td>'+
-    (title?'':cell(x.positions[0]))+cols.map(c=>cell(c.labels.reduce((s,l)=>s+(x.zoneOdds[l]||0),0))).join('')+'</tr>').join('')+'</tbody></table></div>'+
+  const elo=Object.fromEntries(d.teams.map(x=>[x.providerId,x.elo])),opp={},sched={};
+  for(const [h,a] of d.fixtures||[]){(opp[h]||=[]).push(elo[a]);(opp[a]||=[]).push(elo[h]);}
+  for(const [k,v] of Object.entries(opp))sched[k]=v.reduce((p,c)=>p+c,0)/v.length;
+  const past=(d.history||[]).filter(h=>Date.parse(h.date)<=Date.parse(d.generatedAt)-6.5*864e5).at(-1);
+  const weekly=x=>{if(!past)return '<small>—</small>';const diff=(x.positions[0]||0)-(past.title[x.providerId]||0);if(Math.abs(diff)<0.0005)return '<small>0</small>';return '<span class="'+(diff>0?'up':'down')+'">'+(diff>0?'+':'−')+(Math.abs(diff)*100).toFixed(1)+'</span>'};
+  box.innerHTML='<div class="simwrap"><table class="sim"><thead><tr><th>#</th><th>'+t('Club','Kulüp')+'</th><th>Elo</th><th>'+t('Pts','Puan')+'</th><th>'+t('Exp. pts','Beklenen puan')+'</th>'+'<th title="'+t('Average Elo of the remaining opponents','Kalan rakiplerin ortalama Elo\'su')+'">'+t('Schedule','Kalan fikstür')+'</th>'+(title?'':'<th>'+t('Title','Şampiyonluk')+'</th>')+'<th>'+t('Title, 7-day change','Şampiyonluk, 7 günlük değişim')+'</th>'+cols.map(c=>'<th>'+c.name+'</th>').join('')+'</tr></thead><tbody>'+
+   d.teams.map((x,i)=>'<tr><td>'+(i+1)+'</td><td>'+(x.archiveId?'<a href="/team/?type=clubs&id='+x.archiveId+'">'+x.name+'</a>':x.name)+(x.estimated?' <small title="'+t('Not rated yet: league floor used','Henüz puanı yok: ligin alt seviyesi kullanıldı')+'">*</small>':'')+'</td><td>'+Number(x.elo).toFixed(1)+'</td><td>'+x.points+'</td><td>'+x.expectedPoints.toLocaleString(atlasLocale)+'</td><td>'+(sched[x.providerId]?sched[x.providerId].toFixed(0):'—')+'</td>'+
+    (title?'':cell(x.positions[0]))+'<td>'+weekly(x)+'</td>'+cols.map(c=>cell(c.labels.reduce((s,l)=>s+(x.zoneOdds[l]||0),0))).join('')+'</tr>').join('')+'</tbody></table></div>'+
+   '<details class="simPositions"><summary>'+t('Chance of every finishing position','Her sırada bitirme olasılığı')+'</summary><div class="simwrap"><table class="heat"><thead><tr><th>'+t('Club','Kulüp')+'</th>'+d.teams.map((_,i)=>'<th>'+(i+1)+'</th>').join('')+'</tr></thead><tbody>'+
+   d.teams.map(x=>'<tr><td>'+x.name+'</td>'+x.positions.map(p=>'<td style="background:rgba(23,59,50,'+Math.min(1,p*1.6).toFixed(2)+');color:'+(p>.35?'#fff':'#172b3a')+'">'+(p>=.005?Math.round(p*100):'')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></details>'+
+   '<section class="scenario"><h2>'+t('Your scenario','Senin senaryon')+'</h2><p>'+t('Pick results for the next matches; the rest of the season is played again 10,000 times with them.','Sıradaki maçlar için sonuç seç; sezonun kalanı bu sonuçlarla 10.000 kez yeniden oynatılır.')+'</p><div id="picks"></div><div class="scenarioBar"><button type="button" id="runScenario">'+t('Run','Çalıştır')+'</button><button type="button" id="resetScenario">'+t('Reset','Sıfırla')+'</button><span id="scenarioState" role="status"></span></div><div id="scenarioOut"></div></section>'+
    '<p><small>'+t('Each simulated match uses the Elo win/draw/loss chances of the Method page; ratings move after every simulated result. Zones follow the official table; ties on points go to goal difference.','Her simüle maç, Yöntem sayfasındaki Elo galibiyet/beraberlik/mağlubiyet olasılıklarını kullanır; puanlar her simüle sonuçtan sonra güncellenir. Bölgeler resmî puan tablosundan gelir; puan eşitliğinde averaj kullanılır.')+'</small></p>';
+  scenario(d,cols);
  };
  const int=x=>Number(x).toLocaleString(atlasLocale);
+ // Visitor scenario: fixed results for chosen matches, the rest simulated in a background worker
+ // with the same model as the daily run (K=12 updates, draw rate, goal-difference tie-break).
+ const simCode=`onmessage=e=>{const {teams,fixtures,fixed,runs,drawRate,K,n}=e.data;let s=(Date.now()%2147483647)|0;const r=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+ const counts=teams.map(()=>new Float64Array(n)),pts=new Float64Array(n);
+ for(let run=0;run<runs;run++){const p=teams.map(t=>t.points),g=teams.map(t=>t.gd),el=teams.map(t=>t.elo);
+  for(let k=0;k<fixtures.length;k++){const [h,a]=fixtures[k];const ex=1/(1+10**(-(el[h]-el[a]+teams[h].home)/400)),d=4*drawRate*ex*(1-ex);
+   const f=fixed[k];let out;if(f!=null)out=f;else{const u=r();out=u<ex-d/2?1:u<ex+d/2?0.5:0}const m=out===0.5?0:1+(r()<0.4)+(r()<0.15);
+   if(out===1){p[h]+=3;g[h]+=m;g[a]-=m}else if(out===0){p[a]+=3;g[a]+=m;g[h]-=m}else{p[h]++;p[a]++}const dl=K*(out-ex);el[h]+=dl;el[a]-=dl}
+  const o=[...teams.keys()].map(i=>[p[i],g[i],r(),i]).sort((x,y)=>y[0]-x[0]||y[1]-x[1]||y[2]-x[2]);o.forEach(([,,,i],pl)=>counts[i][pl]++);for(let i=0;i<n;i++)pts[i]+=p[i]}
+ postMessage({positions:counts.map(c=>[...c].map(v=>v/runs)),points:[...pts].map(v=>v/runs)})}`;
+ let simWorker=null;
+ function scenario(d,cols){
+  const box=document.getElementById('picks');if(!box||!d.fixtures?.length){document.querySelector('.scenario')?.remove();return}
+  const byId=new Map(d.teams.map((x,i)=>[x.providerId,i])),fixtures=d.fixtures.map(f=>[byId.get(f[0]),byId.get(f[1]),f[2],f[3]]).filter(f=>f[0]!=null&&f[1]!=null);
+  const fixed=new Array(fixtures.length).fill(null);
+  // The next two rounds (or the next 20 matches when rounds are not given).
+  const rounds=[...new Set(fixtures.map(f=>f[3]).filter(Boolean))].slice(0,2);
+  const shown=fixtures.map((f,k)=>[f,k]).filter(([f,k])=>rounds.length?rounds.includes(f[3]):k<20);
+  let lastRound=null;
+  for(const [f,k] of shown){
+   if(f[3]&&f[3]!==lastRound){lastRound=f[3];const h=document.createElement('h3');h.textContent=f[3].replace('Regular Season - ',t('Round ','Hafta '));box.append(h)}
+   const row=document.createElement('div');row.className='pick';
+   const label=document.createElement('span');label.textContent=d.teams[f[0]].name+' – '+d.teams[f[1]].name;
+   const when=document.createElement('small');when.textContent=new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(f[2]));
+   const group=document.createElement('div');group.className='pickButtons';group.setAttribute('role','group');group.setAttribute('aria-label',label.textContent);
+   for(const [v,txt,lab] of [[1,'1',t('home win','ev sahibi kazanır')],[0.5,'X',t('draw','beraberlik')],[0,'2',t('away win','deplasman kazanır')]]){const b=document.createElement('button');b.type='button';b.textContent=txt;b.title=lab;b.setAttribute('aria-pressed','false');
+    b.onclick=()=>{const on=fixed[k]===v;fixed[k]=on?null:v;for(const x of group.children)x.setAttribute('aria-pressed',String(!on&&x===b));};group.append(b)}
+   row.append(label,when,group);box.append(row);
+  }
+  const run=()=>{
+   const chosen=fixed.filter(v=>v!=null).length,state=document.getElementById('scenarioState'),out=document.getElementById('scenarioOut');
+   if(!chosen){state.textContent=t('Pick at least one result.','En az bir sonuç seç.');return}
+   state.textContent=t('Playing the season 10,000 times…','Sezon 10.000 kez oynatılıyor…');
+   simWorker?.terminate();simWorker=new Worker(URL.createObjectURL(new Blob([simCode],{type:'text/javascript'})));
+   simWorker.onmessage=e=>{const res=e.data,ranksOf=c=>d.zones.filter(z=>c.labels.includes(z.label)).flatMap(z=>z.ranks),zoneOf=(pos,c)=>ranksOf(c).reduce((a,r)=>a+(pos[r-1]||0),0);
+    const titleName=t('Title','Şampiyonluk'),other=cols.filter(c=>c.name!==titleName);
+    const lines=d.teams.map((x,i)=>({x,nowT:res.positions[i][0],baseT:x.positions[0],zs:other.map(c=>[zoneOf(res.positions[i],c),zoneOf(x.positions,c)]),pts:res.points[i]}));
+    const ch=(a,b)=>{const dd=a-b;return Math.abs(dd)<0.0005?'':' <span class="'+(dd>0?'up':'down')+'">('+(dd>0?'+':'−')+(Math.abs(dd)*100).toFixed(1)+')</span>'};
+    out.innerHTML='<div class="simwrap"><table class="sim"><thead><tr><th>'+t('Club','Kulüp')+'</th><th>'+t('Exp. pts','Beklenen puan')+'</th><th>'+titleName+'</th>'+other.map(c=>'<th>'+c.name+'</th>').join('')+'</tr></thead><tbody>'+
+     lines.sort((a,b)=>b.pts-a.pts).map(l=>'<tr><td>'+l.x.name+'</td><td>'+l.pts.toFixed(1)+'</td><td>'+pct(l.nowT)+ch(l.nowT,l.baseT)+'</td>'+l.zs.map(z=>'<td>'+pct(z[0])+ch(z[0],z[1])+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p><small>'+t('In brackets: change in percentage points against the daily simulation.','Parantez içinde: günlük simülasyona göre yüzde puan farkı.')+'</small></p>';
+    state.textContent=t('Done: ','Bitti: ')+chosen+t(' result(s) fixed.',' sonuç sabitlendi.');
+   };
+   simWorker.postMessage({teams:d.teams.map(x=>({points:x.points,gd:x.gd,elo:x.elo,home:x.home})),fixtures:fixtures.map(f=>[f[0],f[1]]),fixed,runs:10000,drawRate:d.drawRate??0.29,K:d.K??12,n:d.teams.length});
+  };
+  document.getElementById('runScenario').onclick=run;
+  document.getElementById('resetScenario').onclick=()=>{fixed.fill(null);for(const b of box.querySelectorAll('button'))b.setAttribute('aria-pressed','false');document.getElementById('scenarioOut').replaceChildren();document.getElementById('scenarioState').textContent=''};
+ }
+
  for(const [id,name] of LEAGUES){const a=document.createElement('a');a.textContent=name;a.dataset.id=id;a.href='?league='+id;a.onclick=e=>{e.preventDefault();show(id)};nav.append(a);}
  show(league);
 });

@@ -16,6 +16,32 @@ LEAGUE_GROUPS = {'top-5': TOP5, 'top-10': TOP5 + SIX_TEN, 'top-6-10': SIX_TEN,
                                  'slovenia sweden switzerland ukraine wales').split()}
 
 
+# Era-adjusted strength: a team's Elo minus the average of that year's 20 best-rated teams, so a
+# 1985 side and a 2025 side are measured against the elite of their own time.
+def development(games):
+    """Team development: for every spell at one team in the window, the era-adjusted strength when
+    the coach left minus the strength when he arrived, summed over spells."""
+    total, spell = 0.0, None
+    for g in sorted(games, key=lambda g: g[0]):
+        if g[7] is None or g[8] is None:
+            continue
+        if spell and spell[0] == g[1]:
+            spell[2] = g[8]
+        else:
+            if spell:
+                total += spell[2] - spell[1]
+            spell = [g[1], g[7], g[8]]
+    if spell:
+        total += spell[2] - spell[1]
+    return round(total, 1)
+
+
+def sustained(games):
+    """Sustained excellence: average era-adjusted strength of the coach's teams over his matches."""
+    vals = [g[7] for g in games if g[7] is not None]
+    return round(sum(vals) / len(vals), 1) if vals else None
+
+
 def summarize(grouped, through):
     end = date.fromisoformat(through)
 
@@ -35,7 +61,8 @@ def summarize(grouped, through):
             if items:
                 periods[key].append([
                     coach, len(items), sum(g[3] for g in items), sum(g[4] for g in items),
-                    round(sum(g[5] for g in items), 6), round(sum(g[6] for g in items), 6), items[-1][0]
+                    round(sum(g[5] for g in items), 6), round(sum(g[6] for g in items), 6), items[-1][0],
+                    development(items), sustained(items)
                 ])
     return {'through': through, 'after': cuts, 'rows': periods}
 
@@ -51,8 +78,20 @@ def build_rankings(dist):
     indexed = set(read(out / 'index.json')['teams'])
     combined = defaultdict(list)
     scopes = {}
+    epoch, week = date(1975, 12, 29), 7
     for mode in ('clubs', 'nations'):
         rates = read(dist / f'draw-{mode}.json')
+        top20 = {}
+        for f in dist.glob(f'{mode}-[12][0-9][0-9][0-9].json'):
+            elos = sorted((r[2] for r in read(f)['rows']), reverse=True)[:20]
+            if elos:
+                top20[f.stem.split('-')[1]] = sum(elos) / len(elos)
+        def strength(series, day, after=False):
+            # Weekly closes: before a match, the previous week's close; after it, its own week's close.
+            w = (date.fromisoformat(day) - epoch).days // week - (0 if after else 1)
+            v = series.get(w)
+            top = top20.get(day[:4])
+            return None if v is None or top is None else v / 10 - top
         grouped = defaultdict(list)
         competitions = defaultdict(lambda: defaultdict(list))
         last = ''
@@ -65,12 +104,14 @@ def build_rankings(dist):
             # League groups: domestic top-flight matches in the group's leagues, plus the European
             # club competitions of a club that played in one of those leagues that season (±1 year).
             group_years = {code: {m[0][:4] for m in matches if m[2] in countries} for code, countries in LEAGUE_GROUPS.items()} if mode == 'clubs' else {}
+            hist_path = dist / 'history' / mode / f'{team}.json'
+            series = dict(map(tuple, read(hist_path))) if hist_path.exists() else {}
             for index, coach in read(out / 'teams' / f'{team}.json').items():
                 day, _, competition, _, scored, conceded, _, _, e, _ = matches[int(index)][:10]
                 draw = 4 * rates[day[:4]] * e * (1 - e)
                 win, tie = scored > conceded, scored == conceded
                 impact = 12 * (win + 0.5 * tie - e)
-                game = (day, team, int(index), win, tie, 3 * e - draw / 2, impact)
+                game = (day, team, int(index), win, tie, 3 * e - draw / 2, impact, strength(series, day), strength(series, day, True))
                 grouped[coach].append(game)
                 combined[coach].append(game)
                 if competition:

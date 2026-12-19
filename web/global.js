@@ -380,7 +380,7 @@ function siteMenu(){
   [t('Matches','Maçlar'),'/live/',[[t('Live & results','Canlı ve sonuçlar'),'/live/'],[t('World football','Dünya futbolu'),'/world/']]],
   [t('Competitions','Ligler ve kupalar'),'/#directory',[[t('Leagues','Ligler'),'/#directory'],[t('European & world cups','Avrupa ve dünya kupaları'),'/cups/']]],
   [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Hoca sıralaması'),'/coaches/']]],
-  [t('Analysis','Analizler'),'/sim/',[[t('Season simulation','Sezon simülasyonu'),'/sim/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
+  [t('Analysis','Analizler'),'/sim/',[[t('Season simulation','Sezon simülasyonu'),'/sim/'],[t('Compare teams across years','Takımları yıllar arası karşılaştır'),'/compare/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
   [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
  ];
 }

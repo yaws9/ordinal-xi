@@ -37,12 +37,16 @@ async function showCoachBoard(registry){
  // Compact table: one record column (W-D-L), points with expectation, and the per-match rates side by side.
  // Full names stay in the header tooltips; the coach column is frozen while the rest scrolls.
  const cols=[[term('coach'),term('coach')],[tr('Matches','Maç'),term('record')],[tr('W-D-L','G-B-M'),tr('Wins - draws - losses','Galibiyet - beraberlik - mağlubiyet')],
-  [tr('Pts (exp.)','Puan (bek.)'),term('actual')+' ('+term('expected')+')'],[tr('+Exp.','+Beklenti'),term('extra')],[tr('+Exp./m','+Bek./maç'),coachRateLabels()[0]],
-  [tr('Impact','Etki'),term('coachImpact')],[tr('Impact/m','Etki/maç'),coachRateLabels()[1]],[tr('Last','Son maç'),term('lastGame')]];
+  [tr('Pts (exp.)','Puan (bek.)'),term('actual')+' ('+term('expected')+')'],[tr('+Exp.','+Beklenti'),term('extra')],
+  [tr('Impact','Etki'),tr('Career impact: Elo points the teams gained above the model\'s expectation','Kariyer katkısı: takımların modelin beklentisinin üstünde kazandığı Elo puanı')],
+  [tr('Impact/m*','Etki/maç*'),tr('Impact per match, adjusted for sample size: impact ÷ (matches + 30), so a short spell cannot top the list by luck','Maç başına etki, örneklem büyüklüğüne göre düzeltilmiş: etki ÷ (maç + 30); kısa bir görev şansla listenin başına çıkamaz')],
+  [tr('Development','Gelişim'),tr('Team development: how much stronger his teams were when he left than when he arrived, measured against the 20 best teams of each year','Takımı geliştirme: ayrıldığında takımın, geldiği zamana göre ne kadar güçlendiği; her yılın en iyi 20 takımına göre ölçülür')],
+  [tr('Level','Seviye'),tr('Sustained excellence: the average strength of his teams during his matches, against the 20 best teams of each year (0 = top-20 average)','Zirvede kalma: maçları boyunca takımlarının ortalama gücü, her yılın en iyi 20 takımına göre (0 = ilk 20 ortalaması)')],
+  [tr('Last','Son maç'),term('lastGame')]];
  const labels=cols.map(c=>c[0]);
  cols.forEach(([short,full])=>{const th=node('th',short);th.title=full;head.append(th)});
  wrap.classList.add('coachTable');
- let limit=30;const state={col:6,dir:-1};
+ let limit=30;const state={col:5,dir:-1};
  const number=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:2});
  const searchTerms=coachSearchTerms(registry);
  let data=combined;
@@ -75,17 +79,17 @@ async function showCoachBoard(registry){
   if(!data)return;
   const needle=coachSearchKey(search.value);
   const from=nationality.value;
-  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)&&(!from||nat.coaches[slug]===from)).map(([slug,n,w,d,exp,impact,last])=>{
-   const actual=3*w+d,extra=actual-exp,[extraRate,impactRate]=coachRates({n,extra,impact});
+  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)&&(!from||nat.coaches[slug]===from)).map(([slug,n,w,d,exp,impact,last,dev,level])=>{
+   const actual=3*w+d,extra=actual-exp,adjusted=impact/(n+30);
    // Sort keys per column; the W-D-L column sorts by points per match.
-   return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,extraRate,impact,impactRate,last]};
+   return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,impact,adjusted,dev??null,level??null,last]};
   }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
   orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();
   const sign=v=>v<0?'down':'up';
   for(const r0 of rows.slice(0,limit)){
    const v=r0.values,r=body.insertRow();r.insertCell().append(coachPage(v[0],r0.slug));
    const cells=[[number.format(v[1])],[r0.w+'-'+r0.d+'-'+r0.l],[number.format(v[3])+' ('+number.format(Math.round(r0.exp))+')'],
-    [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5]),sign(v[5])],[metricNumber(v[6],0),sign(v[6])],[metricNumber(v[7]),sign(v[7])],[v[8]]];
+    [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5],0),sign(v[5])],[metricNumber(v[6],2),sign(v[6])],[v[7]==null?'—':metricNumber(v[7],0),v[7]==null?'':sign(v[7])],[v[8]==null?'—':metricNumber(v[8],0),v[8]==null?'':sign(v[8])],[v[9]]];
    for(const [text,cls] of cells){const c=r.insertCell();c.textContent=text;if(cls)c.className=cls}
   }
   detail.textContent=term('until')+' · '+data.through+'　|　'+term('coaches')+' · '+rows.length;more.hidden=limit>=rows.length;
@@ -93,7 +97,14 @@ async function showCoachBoard(registry){
   if(!rows.length){const empty=body.insertRow().insertCell();empty.colSpan=labels.length;empty.textContent=term('coaches')+' · 0'}
  }
  function reset(){limit=30;minimum.value=({combined:{year:15,five:50,all:100,form:20},clubs:{year:15,five:50,all:100,form:20},nations:{year:5,five:15,all:30,form:20}})[competition.value.includes('-nations-')?'nations':mode.value][period.value];minimum.disabled=period.value==='form';render()}
- sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;render()});
+ sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;syncKind();render()});
+ // Four rankings, one table: the buttons sort by the column that measures each.
+ const kinds=[[5,tr('Career impact','Kariyer katkısı')],[6,tr('Impact per match','Maç başına katkı')],[7,tr('Team development','Takımı geliştirme')],[8,tr('Sustained excellence','Zirvede kalma')]];
+ const kindBar=node('div','');kindBar.className='rankKinds';kindBar.setAttribute('role','group');kindBar.setAttribute('aria-label',tr('Ranking','Sıralama'));
+ const syncKind=()=>{for(const b of kindBar.children)b.setAttribute('aria-pressed',String(Number(b.dataset.col)===state.col&&state.dir===-1))};
+ for(const [col,label] of kinds){const b=node('button',label);b.type='button';b.dataset.col=col;b.onclick=()=>{state.col=col;state.dir=-1;limit=30;syncKind();render();const u=new URL(location.href);u.searchParams.set('rank',col);history.replaceState(null,'',u)};kindBar.append(b)}
+ controls.before(kindBar);
+ const wantedKind=Number(new URLSearchParams(location.search).get('rank'));if(kinds.some(k=>k[0]===wantedKind))state.col=wantedKind;syncKind();
  mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
  // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.
  const scope=statScope();if(scope!=='all'&&clubs.competitions[scope]){mode.value='clubs';fillCompetitions();competition.value=clubs.competitions[scope];}

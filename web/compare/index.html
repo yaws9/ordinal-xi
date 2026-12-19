@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/profile.css"><style>.archiveLinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}.archiveLinks a{padding:.6rem .9rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none}.archiveLinks a:hover,.archiveLinks a[aria-current]{background:#173c2d;color:white}#summary{font-weight:600;margin:1rem 0}#content:empty{display:none}[hidden]{display:none!important}</style><script defer src="/translations.js"></script><script defer src="/global.js"></script><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head><body><header><div class="top"><a class="brand" href="/"><img src="/brand/ordinal-xi.png" alt="Ordinal XI" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a><nav id="nav"></nav><select id="lang" aria-label="Language"></select></div></header>
+<main class="method cmp"><section class="intro"><p id="kicker">Head to head across time</p><h1 id="heading">Compare two teams in any year</h1><p class="introLine" id="lead"></p></section>
+<form id="pickers" class="cmpForm" onsubmit="return false"></form>
+<div id="result" aria-live="polite"></div>
+<p id="note"></p>
+</main><footer></footer>
+<style>.cmp{max-width:980px}.cmpForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:1.2rem 0}.cmpSide{background:#fff;border:1px solid #d5dcd3;border-radius:10px;padding:14px;display:grid;gap:8px}.cmpSide label{font-size:13px;color:#59665f;display:grid;gap:4px}.cmpSide input,.cmpSide select{font:inherit;padding:8px 10px;border:1px solid #c9d3c8;border-radius:8px}.cmpTable{width:100%;border-collapse:collapse;margin:1rem 0}.cmpTable th,.cmpTable td{padding:9px 10px;border-bottom:1px solid #e1e6df;text-align:right}.cmpTable th:first-child,.cmpTable td:first-child{text-align:left;color:#59665f;font-weight:500}.cmpTable thead th{color:#173b32;font:600 18px var(--serif,Georgia,serif)}.cmpBar{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:.5rem 0}.cmpBar i{display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px;font-weight:600}.better{color:#1d6b3a;font-weight:700}#result h2{margin-top:1.6rem}@media(max-width:740px){.cmpForm{grid-template-columns:1fr}}</style>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const t=atlasTranslate;languageControl();
+ document.title=t('Compare two teams in any year','İki takımı herhangi bir yılda karşılaştır')+' | Ordinal XI';
+ document.getElementById('kicker').textContent=t('Head to head across time','Zamanlar arası karşılaştırma');
+ document.getElementById('heading').textContent=t('Compare two teams in any year','İki takımı herhangi bir yılda karşılaştır');
+ document.getElementById('lead').textContent=t('Was the 2000 Galatasaray stronger than today\'s? Pick two clubs and two years.','2000 Galatasaray\'ı mı daha güçlüydü, bugünkü mü? İki kulüp ve iki yıl seç.');
+ const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u);return r.json()};
+ const [catalog,meta]=await Promise.all([get('/history/clubs/teams.json'),get('/meta.json')]);
+ const years=meta.clubs.map(Number),last=years.at(-1);
+ const show=n=>(window.displayName||(x=>x))(n);
+ const byName=new Map(),label=c=>show(c[1])+' · '+competitionName(c[2]);
+ for(const c of catalog)byName.set(label(c),c);
+ const list=document.createElement('datalist');list.id='clubList';for(const c of [...byName.keys()].sort((a,b)=>a.localeCompare(b,atlasLocale)))list.append(new Option(c));document.body.append(list);
+ const q=new URLSearchParams(location.search);
+ const find=id=>catalog.find(c=>c[0]===id);
+ const sides=[[q.get('a')||'989431a324ff69a4',Number(q.get('ya'))||2000],[q.get('b')||'989431a324ff69a4',Number(q.get('yb'))||last]];
+ const form=document.getElementById('pickers');
+ const inputs=sides.map(([id,y],i)=>{
+  const box=document.createElement('div');box.className='cmpSide';
+  const l1=document.createElement('label');l1.textContent=t('Club','Kulüp');const inp=document.createElement('input');inp.setAttribute('list','clubList');inp.value=find(id)?label(find(id)):'';inp.dataset.id=id;inp.autocomplete='off';l1.append(inp);
+  const l2=document.createElement('label');l2.textContent=t('Year','Yıl');const sel=document.createElement('select');for(const yy of [...years].reverse())sel.append(new Option(yy,yy));sel.value=y;l2.append(sel);
+  box.append(l1,l2);form.append(box);
+  inp.onchange=()=>{const c=byName.get(inp.value);if(c){inp.dataset.id=c[0];run()}};sel.onchange=run;return [inp,sel];
+ });
+ const snaps={},hist={};
+ const snap=y=>snaps[y]??=get('/clubs-'+y+'.json');
+ const weekly=id=>hist[id]??=get('/history/clubs/'+id+'.json');
+ const epoch=Date.UTC(1975,11,29),W=604800000;
+ async function side(id,y){
+  const [s,h]=await Promise.all([snap(y),weekly(id)]);
+  const sorted=[...s.rows].sort((a,b)=>b[2]-a[2]),idx=sorted.findIndex(r=>r[6]===id),row=sorted[idx];
+  const from=Math.floor((Date.UTC(y,0,1)-epoch)/W),to=Math.floor((Date.UTC(y,11,31)-epoch)/W);
+  const inYear=h.filter(([w])=>w>=from&&w<=to),peak=inYear.reduce((a,b)=>!a||b[1]>a[1]?b:a,null);
+  const top20=sorted.slice(0,20).map(r=>r[2]),avg=top20.reduce((a,b)=>a+b,0)/top20.length;
+  const endElo=row?row[2]:(inYear.at(-1)?.[1]??null)/10;
+  return {id,y,name:show(find(id)?.[1]||id),elo:endElo,peak:peak?peak[1]/10:null,peakWeek:peak?new Date(epoch+peak[0]*W).toISOString().slice(0,10):null,rank:idx>=0?idx+1:null,of:sorted.length,vsTop20:endElo!=null?endElo-avg:null,rated:!!row};
+ }
+ async function run(){
+  const ids=inputs.map(([inp,sel])=>[inp.dataset.id,Number(sel.value)]);
+  const u=new URL(location.href);u.searchParams.set('a',ids[0][0]);u.searchParams.set('ya',ids[0][1]);u.searchParams.set('b',ids[1][0]);u.searchParams.set('yb',ids[1][1]);history.replaceState(null,'',u);
+  const box=document.getElementById('result');box.textContent=t('Loading…','Yükleniyor…');
+  let A,B;try{[A,B]=await Promise.all(ids.map(([id,y])=>side(id,y)))}catch{box.textContent=t('No data for this choice.','Bu seçim için veri yok.');return}
+  const f=v=>v==null?'—':v.toFixed(1),sg=v=>v==null?'—':(v>=0?'+':'')+v.toFixed(1);
+  const better=(a,b,hi=true)=>a!=null&&b!=null&&a!==b?((a>b)===hi?[' class="better"','']:['',' class="better"']):['',''];
+  const rows=[[t('Elo at year end','Yıl sonu Elo'),f(A.elo),f(B.elo),better(A.elo,B.elo)],[t('Highest Elo that year','O yılın en yüksek Elo\'su'),f(A.peak)+(A.peakWeek?' <small>('+A.peakWeek+')</small>':''),f(B.peak)+(B.peakWeek?' <small>('+B.peakWeek+')</small>':''),better(A.peak,B.peak)],
+   [t('Rank among the year\'s rated clubs','O yılki sıralama'),A.rank?'#'+A.rank+' / '+A.of:'—',B.rank?'#'+B.rank+' / '+B.of:'—',better(A.rank,B.rank,false)],
+   [t('Against that year\'s top 20 average','O yılın ilk 20 ortalamasına göre'),sg(A.vsTop20),sg(B.vsTop20),better(A.vsTop20,B.vsTop20)]];
+  const lbl=x=>x.name+' '+x.y;
+  let html='<table class="cmpTable"><thead><tr><th></th><th>'+lbl(A)+'</th><th>'+lbl(B)+'</th></tr></thead><tbody>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td'+r[3][0]+'>'+r[1]+'</td><td'+r[3][1]+'>'+r[2]+'</td></tr>').join('')+'</tbody></table>';
+  if(A.elo!=null&&B.elo!=null){
+   const rates=await get('/draw-clubs.json').catch(()=>({})),dr=rates[String(Math.max(A.y,B.y))]??.26;
+   const bar=diff=>{const e=1/(1+10**(-diff/400)),d=4*dr*e*(1-e),w=e-d/2,l=1-e-d/2,p=x=>Math.round(x*100);return '<div class="cmpBar"><i style="width:'+p(w)+'%;background:#173b32">'+p(w)+'%</i><i style="width:'+p(d)+'%;background:#a2b6a9">'+p(d)+'%</i><i style="width:'+p(l)+'%;background:#87513e">'+p(l)+'%</i></div>'};
+   html+='<h2>'+t('If they met on neutral ground','Tarafsız sahada karşılaşsalar')+'</h2><p>'+lbl(A)+' · '+t('draw','beraberlik')+' · '+lbl(B)+'</p>'+
+    '<p><small>'+t('Raw Elo','Ham Elo')+'</small></p>'+bar(A.elo-B.elo)+
+    '<p><small>'+t('Era-adjusted: each team measured against the top 20 of its own year','Döneme göre düzeltilmiş: her takım kendi yılının ilk 20\'sine göre')+'</small></p>'+bar(A.vsTop20-B.vsTop20);
+  }
+  box.innerHTML=html;
+  document.getElementById('note').innerHTML='<small>'+t('Elo ratings drift over decades as more clubs and leagues enter the archive, so the era-adjusted line compares each team with the best clubs of its own year. Year end is the last weekly close of the year; for the current year it is the latest rating.','Arşive yeni kulüp ve ligler girdikçe Elo seviyeleri on yıllar boyunca kayar; bu yüzden döneme göre düzeltilmiş satır her takımı kendi yılının en iyi kulüpleriyle karşılaştırır. Yıl sonu, yılın son haftalık kapanışıdır; içinde bulunulan yıl için en güncel puandır.')+'</small>';
+ }
+ run();
+});
+</script></body></html>
