@@ -219,3 +219,11 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 .coachTable table[data-col="12"] tr>*:nth-child(13){display:table-cell}
 .coachTable table tbody tr:not(.coachDetail){cursor:pointer}.coachDetail dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0;font-size:13px}.coachDetail dt{color:#5a6b63}.coachDetail dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.coachTable{overflow-x:visible}}
 .myWeek .weekRow{padding:7px 0;border-bottom:1px solid #eef0ea;display:grid;gap:2px}.myWeek .weekRow a{display:block;border:0;padding:0;font-weight:600;color:#173b32}.myWeek .weekRow span{font-size:13.5px;color:#3f4d46;font-variant-numeric:tabular-nums}.myWeek .weekRow small{color:#5a6b63}
+@media(max-width:740px){
+ .modelNotice{margin:6px 12px 0;padding:6px 10px;font-size:12.5px;flex-wrap:nowrap}.modelNotice span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+ body:has(#rankings) .intro{margin:12px 0 10px}body:has(#rankings) .intro h1{font-size:30px}
+ .dailyStrip{margin-top:6px;padding:6px 10px}
+ .boardhead{padding:10px 14px!important;gap:8px}.boardhead #date{font-size:12.5px}
+ .filterPanel{margin-bottom:8px}.filterPanel .readTable{margin:8px 0}
+ #rankings .rankingTable th{padding-top:6px;padding-bottom:6px}
+}
