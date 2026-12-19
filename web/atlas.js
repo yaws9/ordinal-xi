@@ -288,8 +288,8 @@ async function dailyOrdinal(){
  aside.prepend(...blocks);
 }
 function homeIntro(){
- if(document.getElementById('introLine'))return;
- const p=document.createElement('p');p.id='introLine';p.className='introLine';document.getElementById('headline').after(p);
+ let p=document.getElementById('introLine');
+ if(!p){p=document.createElement('p');p.id='introLine';p.className='introLine';document.getElementById('headline').after(p)}
  fetch('/method/backtest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
   p.textContent=mode==='nations'?t('Elo ratings for national teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi maçlarından millî takım Elo puanları. Her maçtan sonra güncellenir.')
