@@ -171,6 +171,16 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    state.seeded=true;state.nextAttempt=p.nextAttempt;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
    return {cached:true,seeded:true,nextAttempt:p.nextAttempt};
   }
+  // Once: estimates already published on finished matches of the last 45 days (kept in the day
+  // files) go into the forecast log, so team pages can show them. Never overwrites a logged row.
+  if(db&&!state.forecastBackfill){
+   let n=0;
+   for(let i=0;i<=45;i++){const snap=(await read(b,'football/days/'+isoDay(now-i*DAY)+'.json')).data;
+    const items={};for(const m of snap?.fixtures||[])if(m.prediction&&m.status!=='NS'&&m.prediction.capturedAt&&Date.parse(m.prediction.capturedAt)<=Date.parse(m.date))items[m.id]={...m.prediction,frozen:true,logged:false};
+    if(Object.keys(items).length)n+=await logForecasts(db,{items,changed:false},now).catch(()=>0);}
+   state.forecastBackfill=n||-1;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
+   return {cached:true,forecastBackfill:n,nextAttempt:p.nextAttempt};
+  }
   if(state.planDirty||(state.nextAttempt!==p.nextAttempt&&Math.abs((state.nextAttempt||0)-p.nextAttempt)>MIN)){
    delete state.planDirty;
    state.nextAttempt=p.nextAttempt;await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
