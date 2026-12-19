@@ -1,0 +1,15 @@
+# Accessibility check (axe-core, WCAG 2.1 AA) of the main pages on desktop and phone widths.
+name: a11y
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 0'
+jobs:
+  axe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.x' }
+      - run: npm i --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
+      - run: node tools/a11y.mjs | tee -a $GITHUB_STEP_SUMMARY
