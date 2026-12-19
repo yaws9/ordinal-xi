@@ -2,6 +2,12 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-19
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (Meksika'nın Nisan sonrası boşluğuna henüz gelmedi, elle doldurulmadı). Son başarılı çağrı 19 Aralık ~01:05 UTC; dakika başı sınır hatası sürüyor; 8 ve 10 Aralık günleri yeniden denenecek. Son denetim (18 Aralık 22:53) tamamen yeşil.
+- **Sonuç:** eklenmedi; denetim tüm lig haftalarını kapsanmış gösteriyor, canlı site sandbox'tan açılamadı.
+- **Hoca dönemleri (7 takım, 8 maç düzeltildi; arşivde görevden alınan hocaya yazılmıştı):** Bristol City – Louis Carey (geçici, 12 Aralık West Ham), Westerlo – Yoni Buyens (geçici, 13 Aralık Club Brugge), Antwerp – Jelle Coen (geçici, 12 Aralık La Louvière), OH Leuven – Dirk Kuyt (11 Aralık Genk), Rochdale – Carl Magnay (geçici, 28 Kasım ve 1 Aralık) ve Ian Henderson (geçici, 12 Aralık Exeter), Swindon – Andy Woodman (12 Aralık Fleetwood). Her biri iki kaynakla, `coach-merges.json` spans içinde.
+- **Eksik:** Mechelen 13 Aralık Union 0-4 maçı Vanderbiest'e yazılı, ama iki geçici hoca (Van Handenhoven, Magerman) yönetti, Hollerbach maçtan sonra geldi; tek anahtar seçilemedi. Swindon 28 Kasım ve 1 Aralık maçlarının geçici hocası bulunamadı. Bristol City'de Javi Gracia, Antwerp ve Westerlo'da kalıcı hoca henüz resmî değil. Çorum FK hâlâ hocasız (Fatih Tekke yalnızca görüşme). Málaga – Paco López ilk maçı 20 Aralık.
+
 ## 2026-12-18 (2. çalışma)
 - **Eklenen sonuç (1):** Meksika, Clausura 2026 yarı final rövanşı: Guadalajara 1-2 Cruz Azul (16 Mayıs 19:07 yerel, 17 Mayıs 01:07 UTC, Estadio Jalisco). Arşivle ortak maç yok; skor dört kaynakta aynı (cronica.com.mx, espndeportes, tudn, ESPN maç sayfası). Toplam 4-3, kayıtlı 2-2 ilk maçla uyuşuyor.
 - **Hoca:** Çorum FK – Burak Yılmaz 16 Aralık'ta ayrıldı; Fatih Tekke ile görüşüldüğü yazılıyor (milligazete), resmî açıklama yok, eklenmedi. Málaga – Paco López ilk maçı 20 Aralık (henüz oynanmadı).

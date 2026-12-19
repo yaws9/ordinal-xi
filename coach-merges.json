@@ -266,6 +266,55 @@
    "2003-07-19",
    "kevin-mahon",
    "https://www.irishtimes.com/sport/mahon-is-new-derry-manager-1.211655"
+  ],
+  [
+   "6c9f04df6bc41fdf",
+   "2026-12-10",
+   "2026-12-16",
+   "louis-carey",
+   "interim after Skubala's sacking on 10 Dec, first game West Ham 2-0 Bristol City 12 Dec: https://sports.yahoo.com/general/articles/bristol-city-sack-skubala-derby-103558767.html ; https://sports.yahoo.com/soccer/articles/charge-nosediving-robins-113329504.html"
+  ],
+  [
+   "364c1a8f9c9e77ec",
+   "2026-11-30",
+   "2026-12-16",
+   "dirk-kuyt",
+   "appointed 30 Nov (https://www.voetbalprimeur.be/nieuws/2171831/trainerswissels-jupiler-pro-league-2026-27.html); league debut Genk 0-2 OH Leuven 11 Dec: https://nos.nl/artikel/2643431-historische-zege-voor-coachende-kuijt-bij-competitiedebuut-voor-oh-leuven ; https://www.voetbalprimeur.nl/nieuws/2169217/oh-leuven-wint-in-de-cegeka-arena-van-krc-genk.html"
+  ],
+  [
+   "c20fc36381f973e6",
+   "2026-11-30",
+   "2026-12-16",
+   "yoni-buyens",
+   "interim after Charaï's dismissal 30 Nov: https://www.voetbalprimeur.be/nieuws/2164640/charai-ontslagen-bij-kvc-westerlo.html ; https://www.voetbalprimeur.be/nieuws/2171831/trainerswissels-jupiler-pro-league-2026-27.html ; Club Brugge 2-1 Westerlo under interim Buyens: https://www.voetbalprimeur.be/nieuws/2170020/yoni-buyens-verklaart-wissel-van-norman-bassette.html"
+  ],
+  [
+   "b4dc25edd291fb8f",
+   "2026-12-06",
+   "2026-12-16",
+   "jelle-coen",
+   "interim after Compper's dismissal 6 Dec (https://www.voetbalprimeur.be/nieuws/2171831/trainerswissels-jupiler-pro-league-2026-27.html); debut La Louvière 2-2 Antwerp 12 Dec: https://voetbalfocus.be/jelle-coen-antwerp-top-acht-comeback-la-louviere/ ; https://www.voetbalkrant.com/nieuws/2026-12-12/antwerp-pakt-in-extremis-nog-punt-bij-la-louviere-maar-ontsnapt-aan-blamage"
+  ],
+  [
+   "338de6336090961b",
+   "2026-11-22",
+   "2026-12-08",
+   "carl-magnay",
+   "interim coaches (Magnay, Mangan, Lillis) after Watson's sacking 22 Nov; Magnay in charge v Barnet: https://uk.sports.yahoo.com/news/former-york-city-boss-linked-104124623.html ; https://rochdaleafc.co.uk/head-coach-update-from-co-chair/"
+  ],
+  [
+   "338de6336090961b",
+   "2026-12-09",
+   "2026-12-16",
+   "ian-henderson",
+   "interim manager from 9/10 Dec, first game at Exeter 12 Dec: https://rochdaleafc.co.uk/henderson-appointed-interim-manager/ ; https://sports.yahoo.com/general/articles/dale-name-club-legend-henderson-212601839.html"
+  ],
+  [
+   "7f304e5d25cea930",
+   "2026-12-08",
+   "2026-12-16",
+   "andy-woodman",
+   "appointed 8 Dec, first game Fleetwood 2-0 Swindon 12 Dec: https://sports.yahoo.com/general/articles/swindon-appoint-woodman-manager-160142666.html ; https://www.skysports.com/football/news/13616537/fleetwood-town-2-0-swindon-town"
   ]
  ],
  "names": {
@@ -277,7 +326,12 @@
   "michel-sanchez": "Míchel Sánchez",
   "serhii-rebrov": "Serhiy Rebrov",
   "kevin-mahon": "Kevin Mahon",
-  "john-sillett": "John Sillett"
+  "john-sillett": "John Sillett",
+  "louis-carey": "Louis Carey",
+  "yoni-buyens": "Yoni Buyens",
+  "jelle-coen": "Jelle Coen",
+  "carl-magnay": "Carl Magnay",
+  "ian-henderson": "Ian Henderson"
  },
  "standin_max_run": 2,
  "providerLag": {
