@@ -39,26 +39,28 @@ def main():
         for t in batch:
             u = norm.get(t, t); u = norm.get(u, u)
             if found.get(u): title_to_qid[t] = found[u]
-    def claim(entity, prop):
-        cs = entity.get('claims', {}).get(prop, [])
-        cs = sorted(cs, key=lambda c: c.get('rank') != 'preferred')
-        for c in cs:
-            v = c.get('mainsnak', {}).get('datavalue', {}).get('value')
-            if isinstance(v, dict) and v.get('id') and c.get('rank') != 'deprecated': return v['id']
-        return None
+    def claims(entity, prop):
+        cs = sorted(entity.get('claims', {}).get(prop, []), key=lambda c: c.get('rank') != 'preferred')
+        return [c['mainsnak']['datavalue']['value']['id'] for c in cs if c.get('rank') != 'deprecated'
+                and isinstance(c.get('mainsnak', {}).get('datavalue', {}).get('value'), dict) and c['mainsnak']['datavalue']['value'].get('id')]
     person_country = {}
     for batch in chunks(sorted(set(title_to_qid.values()))):
         d = api('https://www.wikidata.org/w/api.php', {'action': 'wbgetentities', 'ids': '|'.join(batch), 'props': 'claims'})
         for qid, e in d.get('entities', {}).items():
-            c = claim(e, 'P1532') or claim(e, 'P27')
+            c = claims(e, 'P1532') or claims(e, 'P27')
             if c: person_country[qid] = c
     countries = {}
-    for batch in chunks(sorted(set(person_country.values()))):
+    dissolved = set()
+    for batch in chunks(sorted({q for v in person_country.values() for q in v})):
         d = api('https://www.wikidata.org/w/api.php', {'action': 'wbgetentities', 'ids': '|'.join(batch), 'props': 'labels|claims', 'languages': 'en|tr'})
         for qid, e in d.get('entities', {}).items():
             iso = e.get('claims', {}).get('P297', [{}])[0].get('mainsnak', {}).get('datavalue', {}).get('value', '')
             lab = e.get('labels', {})
+            if e.get('claims', {}).get('P576'): dissolved.add(qid)
             countries[qid] = [iso, lab.get('en', {}).get('value', qid), lab.get('tr', {}).get('value') or lab.get('en', {}).get('value', qid)]
+    # A citizenship of a state that still exists wins over a dissolved one (Ukraine over the USSR);
+    # coaches whose only citizenship is a former state keep it.
+    person_country = {k: next((q for q in v if q not in dissolved), v[0]) for k, v in person_country.items()}
     # Same country under two items (Kingdom of the Netherlands / Netherlands, Kingdom of Denmark ...).
     SAME = {'Q29999': 'Q55', 'Q756617': 'Q35', 'Q174193': 'Q145'}
     person_country = {k: SAME.get(v, v) for k, v in person_country.items()}
