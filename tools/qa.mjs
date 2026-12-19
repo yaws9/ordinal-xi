@@ -49,6 +49,17 @@ for (const mode of ['clubs', 'nations']) for (const f of fs.readdirSync(WEB + 'm
   if (rows.length && rows.at(-1)[0] > today) fail('future match', `${mode}/${f}: ${rows.at(-1)[0]}`);
 }
 
+// One Ordinal Index: the index page's quantile table must be exactly what the team page builds from
+// the same weekly file (global.js ordinalQuantiles), and the snapshot it is read against must exist.
+if (fs.existsSync(WEB + 'ordinal-index.json')) {
+  const oi = JSON.parse(fs.readFileSync(WEB + 'ordinal-index.json'));
+  for (const c of oi.clubs) {
+    const v = JSON.parse(fs.readFileSync(WEB + 'history/clubs/' + c.id + '.json')).map(p => p[1]).sort((a, b) => a - b), n = v.length;
+    let acc = c.q[0]; const q = c.q.map((d, i) => i ? (acc += d) : acc);
+    if (q.length !== 101 || q.some((x, k) => x !== v[Math.floor(k * (n - 1) / 100 + 0.5)])) { fail('ordinal index', `${c.name}: table differs from its weekly file`); break; }
+  }
+} else fail('ordinal index', 'web/ordinal-index.json missing (run tools/build_history_rankings.py)');
+
 console.log(`QA: ${pages} pages, ${files.length} files checked`);
 if (problems.length) { console.log(problems.slice(0, 60).map(p => '❌ ' + p).join('\n') + (problems.length > 60 ? `\n… ${problems.length - 60} more` : '')); process.exit(1); }
 console.log('✅ all checks passed');

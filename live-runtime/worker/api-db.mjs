@@ -1,21 +1,26 @@
 // Read-only world database API. Every response is browser-cacheable; nothing here
 // can spend provider quota.
 import {league,team,search,dayFixtures,currentCoaches} from './db.mjs';
+import {MODEL_LIVE,MODEL_ARCHIVE} from './predictions.mjs';
 const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
 // Brier (3-way), log loss and hit rate of logged forecasts, overall, per model, per month, with calibration.
-export function scoreForecasts(rows){
+// `current` names the models scored on their own as the model in use now (v4, live and archive-date).
+export function scoreForecasts(rows,current=[MODEL_LIVE,MODEL_ARCHIVE]){
  const blank=()=>({matches:0,brier:0,logLoss:0,hits:0});
  const add=(a,b,ll,hit)=>{a.matches++;a.brier+=b;a.logLoss+=ll;a.hits+=hit};
- const all=blank(),models={},months={},cal=Array.from({length:10},()=>({matches:0,predicted:0,actual:0}));
+ const bins=()=>Array.from({length:10},()=>({matches:0,predicted:0,actual:0}));
+ const all=blank(),now=blank(),models={},months={},cal=bins(),calNow=bins();
  for(const r of rows){
   const p=[r.ph,r.pd,r.pa],o=r.hg>r.ag?0:r.hg===r.ag?1:2;
   const b=p.reduce((s,x,i)=>s+(x-(i===o))**2,0),ll=-Math.log(Math.max(p[o],1e-9)),hit=p.indexOf(Math.max(...p))===o?1:0;
   add(all,b,ll,hit);add(models[r.model]??=blank(),b,ll,hit);add(months[r.day.slice(0,7)]??=blank(),b,ll,hit);
-  const e=r.ph+r.pd/2,c=cal[Math.min(9,Math.floor(e*10))];c.matches++;c.predicted+=e;c.actual+=o===0?1:o===1?.5:0;
+  const isNow=current.includes(r.model);if(isNow)add(now,b,ll,hit);
+  const e=r.ph+r.pd/2,bin=Math.min(9,Math.floor(e*10));for(const c of isNow?[cal[bin],calNow[bin]]:[cal[bin]]){c.matches++;c.predicted+=e;c.actual+=o===0?1:o===1?.5:0}
  }
  const fin=a=>a.matches?{matches:a.matches,brier:+(a.brier/a.matches).toFixed(4),logLoss:+(a.logLoss/a.matches).toFixed(4),hitRate:+(a.hits/a.matches).toFixed(4)}:{matches:0};
- return {overall:fin(all),models:Object.fromEntries(Object.entries(models).map(([k,v])=>[k,fin(v)])),months:Object.fromEntries(Object.entries(months).sort().map(([k,v])=>[k,fin(v)])),
-  calibration:cal.map((c,i)=>({bucket:i,matches:c.matches,predicted:c.matches?+(c.predicted/c.matches).toFixed(4):null,actual:c.matches?+(c.actual/c.matches).toFixed(4):null}))};
+ const calOut=k=>k.map((c,i)=>({bucket:i,matches:c.matches,predicted:c.matches?+(c.predicted/c.matches).toFixed(4):null,actual:c.matches?+(c.actual/c.matches).toFixed(4):null}));
+ return {currentModels:current,current:{...fin(now),calibration:calOut(calNow)},overall:fin(all),models:Object.fromEntries(Object.entries(models).map(([k,v])=>[k,fin(v)])),months:Object.fromEntries(Object.entries(months).sort().map(([k,v])=>[k,fin(v)])),
+  calibration:calOut(cal)};
 }
 const id=v=>/^\d{1,9}$/.test(v||'')?Number(v):null;
 export async function dbRoute(request,env){
@@ -83,10 +88,11 @@ export async function dbRoute(request,env){
  if(kind==='performance'){
   const {results}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.home_goals hg,f.away_goals ag,f.league_id lg
     FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status IN ('FT','AET') AND f.home_goals IS NOT NULL`).all();
-  const {results:[pending]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status NOT IN ('FT','AET','PEN','CANC','ABD','AWD','WO')`).all();
+  const {results:waiting}=await env.DB.prepare(`SELECT l.model,count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status NOT IN ('FT','AET','PEN','CANC','ABD','AWD','WO') GROUP BY l.model`).all();
+  const pendingByModel=Object.fromEntries(waiting.map(w=>[w.model,w.n])),pending=waiting.reduce((a,w)=>a+w.n,0);
   // Same rule as the archive test: matches decided on penalties are left out.
   const {results:[pens]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status='PEN'`).all();
-  return json({generatedAt:new Date().toISOString(),pending:pending?.n||0,shootouts:pens?.n||0,...scoreForecasts(results)},200,'public, max-age=600');
+  return json({generatedAt:new Date().toISOString(),pending,pendingByModel,shootouts:pens?.n||0,...scoreForecasts(results)},200,'public, max-age=600');
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);

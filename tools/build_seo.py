@@ -335,7 +335,7 @@ def main(live_path=None):
         heading = 'Club rankings · UEFA' if path == '/' else competition_name(path.split('/')[2])
         page = fill(page, '<h1 id="headline">', esc(heading))
         page = page.replace('<h1 id="headline">' + esc(heading) + '</h1>', '<h1 id="headline">' + esc(heading) + '</h1><p id="introLine" class="introLine">' + esc(intro) + '</p>'
-                            '<details id="readTable" class="readTable"><summary>How to read the table</summary><p>Every club started at 1500; today\'s best clubs are around 2000–2080. '
+                            '<details id="readTable" class="readTable"><summary>How to read the table</summary>\n<p>Every club started at 1500; today\'s best clubs are around 2000–2080. '
                             'A 100-point gap gives the stronger side an expected score of 0.64. Form = Elo change over the last 10 matches. <a href="/method/">Method &amp; accuracy →</a></p></details>', 1)
         page = fill(page, '<small id="date">', esc(f'Elo through {through} · updated {stamp}'))
         file.write_text(page)

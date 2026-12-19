@@ -27,7 +27,9 @@ function languageControl(){
  s.onchange=()=>{const u=new URL(location.href);u.searchParams.set('lang',s.value);try{localStorage.setItem('elo-atlas:lang',JSON.stringify(s.value))}catch{}location.replace(u)};
  // Site-wide statistics filter, next to the language menu: every page that ranks clubs or coaches
  // reads statScope(). Kept per browser; ?scope= in a link overrides it.
- if(!document.getElementById('statScope')){
+ // Only on pages that read it (rankings, coaches, archive tables, peaks): elsewhere it did nothing but reload.
+ const usesScope=!!document.querySelector('script[src*="atlas.js"],script[src*="coach-board.js"],script[src*="archive.js"]')||/^\/peaks\//.test(location.pathname);
+ if(usesScope&&!document.getElementById('statScope')){
   const k=document.createElement('select');k.id='statScope';k.className='scopeSwitch';k.setAttribute('aria-label',atlasTranslate('Statistics filter','İstatistik filtresi'));
   k.append(new Option(atlasTranslate('All leagues','Tüm ligler'),'all'),...Object.keys(leagueGroups).map(c=>new Option(leagueGroupLabel(c),c)));k.value=statScope();
   k.onchange=()=>{try{localStorage.setItem('ordinal:scope',JSON.stringify(k.value))}catch{}const u=new URL(location.href);u.searchParams.delete('confederation');if(k.value==='all')u.searchParams.delete('scope');else u.searchParams.set('scope',k.value);location.replace(u)};
@@ -236,6 +238,15 @@ function opponentProfile(match,mode,ids){
 }
 
 const archiveCupNames={'Copa Lib':'libertadores','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league','FIFA World Cup':'world-cup','UEFA Euro':'euro'};
+// The real league name of a snapshot league key (england-2 → Championship), shared by every page.
+function leagueTitle(k){return ({england:'Premier League','england-2':'Championship','england-3':'League One','england-4':'League Two',spain:'LaLiga',italy:'Serie A',germany:'Bundesliga',france:'Ligue 1',turkey:'Süper Lig','turkey-2':'1. Lig',portugal:'Liga Portugal',netherlands:'Eredivisie',belgium:'Pro League',greece:'Super League',scotland:'Premiership'})[k]||competitionName(k)}
+// Ordinal Index: a rating as a percentile of a club's own weekly closes, from 101 quantiles of those
+// closes (×10 integers). The team page builds the quantiles from the weekly file and the Ordinal
+// Index page reads the same ones from ordinal-index.json, so both show one value for one rating.
+function ordinalQuantiles(closes10){const v=[...closes10].sort((a,b)=>a-b),n=v.length,q=[];for(let k=0;k<=100;k++)q.push(v[Math.floor(k*(n-1)/100+0.5)]);return q}
+function ordinalIndexOf(q,elo){const c=elo*10;if(c>q[100])return 100;if(c<=q[0])return 0;let k=0;while(k<99&&q[k+1]<c)k++;const span=q[k+1]-q[k];return Math.round(10*(k+(span>0?(c-q[k])/span:1)))/10}
+const ORDINAL_BANDS=[[99,'Historic peak','Tarihî zirve'],[95,'Exceptional','Olağanüstü'],[80,'Strong','Güçlü'],[50,'Above average','Ortalamanın üstü'],[20,'Below average','Ortalamanın altı'],[5,'Weak','Zayıf'],[0,'Historic low','Tarihî dip']];
+function ordinalBand(pc){return ORDINAL_BANDS.find(b=>pc>=b[0])}
 function competitionName(name){
  if(leagueGroups[name])return leagueGroupLabel(name);
  if(archiveCupNames[name])return term(archiveCupNames[name]);
@@ -415,7 +426,7 @@ const SOCIAL=[
 ];
 function socialLinks(){
  const box=chromeEl('div','footSocial');
- for(const [name,href,svg] of SOCIAL){const x=chromeEl('a');x.href=href;x.target='_blank';x.rel='me noopener';x.title='Ordinal XI on '+name;x.setAttribute('aria-label','Ordinal XI on '+name);x.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">'+svg+'</svg>';box.append(x)}
+ for(const [name,href,svg] of SOCIAL){const x=chromeEl('a');x.href=href;x.target='_blank';x.rel='me noopener';x.title='Ordinal XI on '+name;x.setAttribute('aria-label','Ordinal XI on '+name);x.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">'+svg+'</svg>';if(box.childNodes.length)box.append(document.createTextNode(' '));box.append(x)}
  return box;
 }
 function siteMenu(){
@@ -488,9 +499,11 @@ function buildFooter(){
  const t=atlasTranslate;let f=document.querySelector('body>footer');if(!f){f=document.createElement('footer');document.body.append(f)}
  f.className='siteFooter';f.replaceChildren();
  const a=(label,href)=>{const x=chromeEl('a','',label);x.href=href.startsWith('http')||href.startsWith('mailto')?href:withLang(href);return x};
- const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.firstChild.lang='en';col1.lastChild.lang='en';
- const updated=chromeEl('span','footUpdated');col1.append(socialLinks(),updated);
+ const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),document.createTextNode(' '),chromeEl('span','',SLOGAN));col1.firstChild.lang='en';col1.lastChild.lang='en';
+ const updated=chromeEl('span','footUpdated');col1.append(document.createTextNode(' '),socialLinks(),document.createTextNode(' '),updated);
  const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Live model performance','Canlı model performansı'),'/performance/'),a(t('Model changelog','Model değişiklik geçmişi'),'/changelog/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
+ // Spaces between the links, so copied text and text-only readers do not run them together.
+ for(const el of [...col2.children].slice(1))el.before(document.createTextNode(' '));
  const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
  f.append(col1,col2,col3);
  const fmt=d=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium'}).format(new Date(d+'T12:00:00Z'));

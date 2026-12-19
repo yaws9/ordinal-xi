@@ -53,20 +53,22 @@ def main():
         top20[w] = sum(v for v, _ in best) / len(best)
         leader[w] = vals[0][1]
     last_week = max(by_week)
-    # Ordinal Index for clubs rated now (52+ weekly closes).
+    # Ordinal Index for clubs rated now (52+ weekly closes). The rating today is live and changes between
+    # deploys, so the index itself is worked out in the browser (global.js ordinalIndexOf) from each
+    # club's 101 weekly-close quantiles: the team page builds the same quantiles from the same weekly
+    # file, so both pages show the same value for the same live rating.
     index = []
     for tid, r in current.items():
         s = series.get(tid)
         if not s or len(s) < 52:
             continue
-        vals = sorted(s.values()); now = r[2]
-        below = sum(1 for v in vals if v < now)
-        pct = int(100 * below / len(vals))
+        raw = sorted(round(v * 10) for v in s.values()); n = len(raw)
+        q = [raw[int(k * (n - 1) / 100 + 0.5)] for k in range(101)]
         peak_w = max(s, key=s.get)
-        year_ago = s.get(max((w for w in s if w <= last_week - 52), default=None)) if any(w <= last_week - 52 for w in s) else None
-        index.append({'id': tid, 'name': show(r[0]), 'country': country.get(tid, r[1]), 'elo': round(now, 1), 'pct': pct, 'band': band_of(pct),
-                      'weeks': len(vals), 'since': wk(max(1, min(s)))[:4], 'peak': round(s[peak_w], 1), 'peakWeek': wk(peak_w),
-                      'fromPeak': round(now - s[peak_w], 1), 'yearChange': round(now - year_ago, 1) if year_ago is not None else None})
+        ago = [w for w in s if w <= last_week - 52]
+        index.append({'id': tid, 'name': show(r[0]), 'country': country.get(tid, r[1]), 'weeks': n, 'since': wk(max(1, min(s)))[:4],
+                      'peak': round(s[peak_w], 1), 'peakWeek': wk(peak_w), 'yearAgo': round(s[max(ago)], 1) if ago else None,
+                      'q': [q[0]] + [q[k] - q[k - 1] for k in range(1, 101)]})
     # Dynasties: best rolling average of era-adjusted strength per club and window (needs 90% coverage).
     dyn = {}
     for years in (1, 3, 5, 10):
@@ -85,15 +87,20 @@ def main():
                 if len(q) >= 0.9 * n and (top is None or run / len(q) > top[0]):
                     top = (run / len(q), q[0][0], w)
             if top:
-                best.append({'id': tid, 'name': names[tid], 'country': country[tid], 'vsElite': round(top[0], 1), 'from': wk(top[1]), 'to': wk(top[2])})
+                spell = [a for w, a in adj if top[1] <= w <= top[2]]
+                mean = sum(spell) / len(spell)
+                best.append({'id': tid, 'name': names[tid], 'country': country[tid], 'vsElite': round(top[0], 1), 'from': wk(top[1]), 'to': wk(top[2]),
+                             'weeksAbove': round(100 * sum(1 for a in spell if a > 0) / len(spell), 1), 'peak': round(max(spell), 1), 'low': round(min(spell), 1),
+                             'sd': round((sum((a - mean) ** 2 for a in spell) / len(spell)) ** .5, 1), 'coverage': round(100 * len(spell) / n, 1)})
         best.sort(key=lambda x: -x['vsElite'])
-        dyn[str(years)] = best[:30]
+        dyn[str(years)] = best[:400]
     weeks_no1 = defaultdict(int)
     for w, tid in leader.items():
         weeks_no1[tid] += 1
-    number_one = sorted(({'id': t, 'name': names[t], 'country': country[t], 'weeks': n} for t, n in weeks_no1.items()), key=lambda x: -x['weeks'])[:20]
-    out = {'through': wk(last_week), 'bands': BANDS, 'index': sorted(index, key=lambda x: -x['pct']), 'dynasties': dyn, 'numberOne': number_one}
+    number_one = sorted(({'id': t, 'name': names[t], 'country': country[t], 'weeks': n} for t, n in weeks_no1.items()), key=lambda x: -x['weeks'])
+    out = {'through': wk(last_week), 'bands': BANDS, 'dynasties': dyn, 'numberOne': number_one}
     (WEB / 'history-rankings.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+    (WEB / 'ordinal-index.json').write_text(json.dumps({'through': wk(last_week), 'bands': BANDS, 'clubs': index}, ensure_ascii=False, separators=(',', ':')))
     print(f"history rankings: {len(index)} clubs indexed, dynasties {[len(v) for v in dyn.values()]}, {len(number_one)} number ones")
 
 

@@ -101,10 +101,11 @@ check('Every league weekend is covered', weekend, 'Winter breaks are legitimate;
 // opponent, e.g. a promoted club the archive has no rating for, has none by design).
 const ids = new Set(); for (const a of clubs.applied) { ids.add(a.homeId); ids.add(a.awayId); }
 const names = Object.fromEntries(clubs.rows.map(r => [r[6], r[0]]));
-const page = [], unreachable = [];
+const page = [], unreachable = [], teamElo = new Map();
 for (const id of ids) {
   await sleep(100);
   let t; try { t = await get('/api/fixtures/team/clubs/' + id); } catch (e) { unreachable.push(`${names[id] || id}: ${e.message}`); continue; }
+  if (t.live?.elo != null) teamElo.set(id, t.live.elo);
   for (const f of t.fixtures) if (f.date.slice(0, 10) > baseline && ['FT', 'AET'].includes(f.status) && f.eloDelta == null && f.home.archiveId && f.away.archiveId)
     page.push(`${names[id]}: ${f.date.slice(0, 10)} ${f.home.name} – ${f.away.name} shows no Elo change`);
 }
@@ -296,6 +297,29 @@ try {
   }
 } catch (e) { recordBad.push('Records could not be checked: ' + e.message); }
 check('Records agree with the live Elo', recordBad, 'The team page shows max(archive peak, live Elo) as the all-time high; the daily lists use the same numbers.');
+
+// 15. One Elo per club on every page: the team page, the rankings (live snapshot), the Ordinal Index
+// (same quantiles as the team page) and the daily stories must show the same rating.
+const crossBad = [];
+try {
+  const live = new Map((clubs.rows || []).map(r => [r[6], r[2]]));
+  for (const [id, v] of teamElo) if (live.has(id) && Math.abs(live.get(id) - v) > 0.05) crossBad.push(`${names[id] || id}: team page ${v.toFixed(1)}, rankings ${live.get(id).toFixed(1)}`);
+  const oi = await get('/ordinal-index.json'), daily = await get('/api/db/daily');
+  const sample = new Set([...(daily.headlines || []).map(h => h.id).filter(Boolean), ...[...(clubs.rows || [])].sort((a, b) => b[2] - a[2]).slice(0, 15).map(r => r[6])]);
+  for (const c of oi.clubs.filter(c => sample.has(c.id))) {
+    const hist = await get(`/history/clubs/${c.id}.json`), v = hist.map(p => p[1]).sort((a, b) => a - b), n = v.length;
+    let acc = c.q[0]; const q = c.q.map((d, i) => i ? (acc += d) : acc);
+    for (let k = 0; k <= 100; k++) if (q[k] !== v[Math.floor(k * (n - 1) / 100 + 0.5)]) { crossBad.push(`${c.name}: Ordinal Index table differs from the weekly file the team page reads`); break; }
+  }
+  // The daily runs every 2 hours: a club that played since it was written moves on in between.
+  const since = String(daily.generatedAt || '').slice(0, 10), playedSince = new Set(clubs.applied.filter(a => a.date.slice(0, 10) >= since).flatMap(a => [a.homeId, a.awayId]));
+  for (const h of daily.headlines || []) {
+    const v = parseFloat(String(h.figure?.value ?? '').replace(/,/g, ''));
+    if (h.kind === 'RECORD' && h.id && live.has(h.id) && !playedSince.has(h.id) && Number.isFinite(v) && Math.abs(v - live.get(h.id)) > 0.05)
+      crossBad.push(`${h.title?.en || h.id}: daily shows ${v}, live Elo ${live.get(h.id).toFixed(1)}`);
+  }
+} catch (e) { crossBad.push('Cross-page check could not run: ' + e.message); }
+check('One Elo per club on every page', crossBad, 'Team page, rankings, Ordinal Index and the daily stories read the same live rating.');
 
 const failed = checks.filter(c => !c.ok);
 const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',

@@ -101,7 +101,7 @@ function renderSummary(){
 // the season simulation. Only for the latest year of a club.
 let peakRows=null,simCache={};
 const SIM_LEAGUE={england:39,spain:140,italy:135,germany:78,france:61,portugal:94,netherlands:88,belgium:144,turkey:203,greece:197};
-const leagueLabel=k=>({england:'Premier League','england-2':'Championship','england-3':'League One','england-4':'League Two',spain:'LaLiga',italy:'Serie A',germany:'Bundesliga',france:'Ligue 1',turkey:'Süper Lig','turkey-2':'1. Lig',portugal:'Liga Portugal',netherlands:'Eredivisie',belgium:'Pro League',greece:'Super League',scotland:'Premiership'})[k]||competitionName(k);
+const leagueLabel=leagueTitle;
 async function renderSnapshot(){
  const box=$('snapshot');if(!box)return;
  if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;delete document.body.dataset.tab;$('recentFive')?.remove();return}
@@ -116,10 +116,9 @@ async function renderSnapshot(){
  cells.push([t('Last 10 matches','Son 10 maç'),(last10>=0?'+':'')+last10.toFixed(1),t('Elo change','Elo değişimi')]);
  // Ordinal Index: today's rating against every weekly close of the club since 1976.
  const weeks=(historyData||[]).filter(p=>p[0]!==liveWeek).map(p=>p[1]/10);
- if(weeks.length>=52){const below=weeks.filter(v=>v<elo).length,pc=Math.floor(100*below/weeks.length),ord=n=>atlasLocale==='tr'?n+'.':n+(n%10===1&&n%100!==11?'st':n%10===2&&n%100!==12?'nd':n%10===3&&n%100!==13?'rd':'th');
+ if(weeks.length>=52){const pc=ordinalIndexOf(ordinalQuantiles(weeks.map(v=>Math.round(v*10))),elo),band=ordinalBand(pc),pcs=pc.toLocaleString(atlasLocale,{minimumFractionDigits:1,maximumFractionDigits:1});
   const since=weekDate(Math.max(1,historyData[0][0])).slice(0,4),nW=weeks.length.toLocaleString(atlasLocale);
-  const band=[[99,'Historic peak','Tarihî zirve'],[95,'Exceptional','Olağanüstü'],[80,'Strong','Güçlü'],[50,'Above average','Ortalamanın üstü'],[20,'Below average','Ortalamanın altı'],[5,'Weak','Zayıf'],[0,'Historic low','Tarihî dip']].find(b=>pc>=b[0]);
-  cells.push([t('Ordinal Index','Ordinal Endeksi'),ord(pc)+' · '+t(band[1],band[2]),t('Stronger than '+pc+'% of its '+nW+' weeks since '+since,'Kendi tarihine göre yüzdelik: '+since+'–bugün, '+nW+' hafta')]);}
+  cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+'\'dan bu yana her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+'\'dan bu yana '+nW+' haftanın %'+pcs+'\'inden güçlü')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.push(titleCell);
  const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const [l,v,d] of cells)grid.append(fact(l,v,d,'snapFact'));box.append(grid)};
