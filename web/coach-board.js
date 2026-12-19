@@ -34,9 +34,15 @@ async function showCoachBoard(registry){
  const head=tbl.createTHead().insertRow(),body=tbl.createTBody(),more=node('button','＋');
  more.setAttribute('aria-label',tr('Show more teams','Daha fazla göster'));
  panel.append(h,controls,detail,wrap,more,node('p',term('formula')+' '+term('coachImpactFormula')));
- const labels=[term('coach'),term('record'),tr('Wins','Galibiyet'),tr('Draws','Beraberlik'),tr('Losses','Mağlubiyet'),term('actual'),term('expected'),term('extra'),term('coachImpact'),...coachRateLabels(),term('lastGame')];
- labels.forEach(l=>head.append(node('th',l)));
- let limit=30;const state={col:8,dir:-1};
+ // Compact table: one record column (W-D-L), points with expectation, and the per-match rates side by side.
+ // Full names stay in the header tooltips; the coach column is frozen while the rest scrolls.
+ const cols=[[term('coach'),term('coach')],[tr('Matches','Maç'),term('record')],[tr('W-D-L','G-B-M'),tr('Wins - draws - losses','Galibiyet - beraberlik - mağlubiyet')],
+  [tr('Pts (exp.)','Puan (bek.)'),term('actual')+' ('+term('expected')+')'],[tr('+Exp.','+Beklenti'),term('extra')],[tr('+Exp./m','+Bek./maç'),coachRateLabels()[0]],
+  [tr('Impact','Etki'),term('coachImpact')],[tr('Impact/m','Etki/maç'),coachRateLabels()[1]],[tr('Last','Son maç'),term('lastGame')]];
+ const labels=cols.map(c=>c[0]);
+ cols.forEach(([short,full])=>{const th=node('th',short);th.title=full;head.append(th)});
+ wrap.classList.add('coachTable');
+ let limit=30;const state={col:6,dir:-1};
  const number=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:2});
  const searchTerms=coachSearchTerms(registry);
  let data=combined;
@@ -70,20 +76,24 @@ async function showCoachBoard(registry){
   const needle=coachSearchKey(search.value);
   const from=nationality.value;
   const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)&&(!from||nat.coaches[slug]===from)).map(([slug,n,w,d,exp,impact,last])=>{
-   const actual=3*w+d,extra=actual-exp;
-   return {slug,values:[registry.names[slug],n,w,d,n-w-d,actual,exp,extra,impact,...coachRates({n,extra,impact}),last]};
+   const actual=3*w+d,extra=actual-exp,[extraRate,impactRate]=coachRates({n,extra,impact});
+   // Sort keys per column; the W-D-L column sorts by points per match.
+   return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,extraRate,impact,impactRate,last]};
   }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
   orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();
-  for(const {slug,values} of rows.slice(0,limit)){
-   const r=body.insertRow();r.insertCell().append(coachPage(values[0],slug));
-   values.slice(1).forEach((v,j)=>{const cell=r.insertCell();cell.textContent=j>=8&&j<=9?metricNumber(v):typeof v==='number'?number.format(v):v;if([7,8,9,10].includes(j+1))cell.className=v<0?'down':'up'});
+  const sign=v=>v<0?'down':'up';
+  for(const r0 of rows.slice(0,limit)){
+   const v=r0.values,r=body.insertRow();r.insertCell().append(coachPage(v[0],r0.slug));
+   const cells=[[number.format(v[1])],[r0.w+'-'+r0.d+'-'+r0.l],[number.format(v[3])+' ('+number.format(Math.round(r0.exp))+')'],
+    [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5]),sign(v[5])],[metricNumber(v[6],0),sign(v[6])],[metricNumber(v[7]),sign(v[7])],[v[8]]];
+   for(const [text,cls] of cells){const c=r.insertCell();c.textContent=text;if(cls)c.className=cls}
   }
   detail.textContent=term('until')+' · '+data.through+'　|　'+term('coaches')+' · '+rows.length;more.hidden=limit>=rows.length;
   if(mode.value==='combined'&&!competition.value)detail.textContent+='　|　'+mode.options[1].text+' · '+clubs.through+' / '+mode.options[2].text+' · '+nations.through;
   if(!rows.length){const empty=body.insertRow().insertCell();empty.colSpan=labels.length;empty.textContent=term('coaches')+' · 0'}
  }
  function reset(){limit=30;minimum.value=({combined:{year:15,five:50,all:100,form:20},clubs:{year:15,five:50,all:100,form:20},nations:{year:5,five:15,all:30,form:20}})[competition.value.includes('-nations-')?'nations':mode.value][period.value];minimum.disabled=period.value==='form';render()}
- sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;render()});
+ sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;render()});
  mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
  // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.
  const scope=statScope();if(scope!=='all'&&clubs.competitions[scope]){mode.value='clubs';fillCompetitions();competition.value=clubs.competitions[scope];}
