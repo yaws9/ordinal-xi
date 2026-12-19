@@ -234,3 +234,10 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  #rankings .boardhead #search{flex:1 1 0;min-width:0;width:auto!important;padding:7px 9px}#rankings .boardhead .formPick{flex:0 0 auto;margin:0!important;padding:7px 8px}
  .modelNotice a{white-space:nowrap}
 }
+/* Home: the ranking starts higher (review Dec 2026: first club at ~500 px on a 1280×720 screen). */
+@media(min-width:741px){
+ body:has(#rankings) main>.intro{margin:8px 0 8px}body:has(#rankings) #scope{display:none}
+ body:has(#rankings) #headline{font-size:44px;line-height:1.1;margin:0 0 4px}
+ body:has(#rankings) .filterPanel{margin-bottom:10px}body:has(#rankings) .filterPanel>summary{padding:8px 16px}
+ #rankings .boardhead{padding:12px 22px}
+}

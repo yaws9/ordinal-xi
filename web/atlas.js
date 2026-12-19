@@ -234,7 +234,7 @@ function renderBoard(){
  orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
  const phoneUI=matchMedia('(max-width:740px)').matches;
  put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(phoneUI&&archive.provisional?' · '+t('live','canlı'):'')+(!phoneUI&&archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
- window.__eloDate=' · '+t('Elo ','Elo ')+archive.date+(archive.provisional?' ('+t('live','canlı')+')':'');if($('introDate'))$('introDate').textContent=window.__eloDate;
+ window.__eloDate=' · '+t('Elo ','Elo ')+new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(archive.date+'T12:00:00Z'))+(archive.provisional?', '+t('live','canlı'):'');if($('introDate'))$('introDate').textContent=window.__eloDate;
  for(const [r,pos] of rows.slice(0,limit)){
  const row=$('rows').insertRow(),rc=row.insertCell();rc.textContent=pos+(tied.has(pos)?'=':'');if(tied.has(pos))rc.title=t('Same rating to one decimal','Bir ondalığa kadar aynı puan');
  const mv=federation==='uefa'&&!place&&$('year').value===String(meta[mode].at(-1))&&dailyCache?.rankMoves?.[r[6]];
@@ -344,7 +344,7 @@ function homeIntro(){
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
   p.textContent=mode==='nations'?t('National teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi\'nden millî takımlar. Her maçtan sonra güncellenir.')
    :!a?t('Elo ratings since 1976, updated after every result.','1976\'dan bu yana Elo puanları, her sonuçtan sonra güncellenir.'):t(n(a.clubs)+' clubs, '+n(a.clubMatches)+' matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' maç. Her sonuçtan sonra güncellenir.');
-  if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations')p.textContent=t(n(a.clubs)+' clubs since '+a.firstYear+' · updated after every result',n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana · her sonuçtan sonra güncellenir');
+  if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations')p.textContent=t(n(a.clubs)+' clubs since '+a.firstYear,n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana');
   // Phones: the table's date line moves up here (one line less above the first club).
   if(matchMedia('(max-width:740px)').matches&&mode!=='nations'){const sp=document.createElement('span');sp.id='introDate';p.append(sp);if(window.__eloDate)sp.textContent=window.__eloDate}
   document.getElementById('readTable')?.remove();   // the static copy is replaced by the translated one
