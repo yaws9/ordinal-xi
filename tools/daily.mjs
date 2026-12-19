@@ -32,7 +32,10 @@ for (const id of ranked) {
   change.set(id, d);
 }
 for (const a of live.clubs.applied || []) if (a.date > weekAgo) for (const [id, v] of [[a.homeId, a.homeDelta], [a.awayId, a.awayDelta]]) if (change.has(id)) change.set(id, change.get(id) + v);
-const movers = ranked.filter(id => eloNow.has(id) && (eloNow.get(id) >= 1600)).map(id => ({id, name: name.get(id), elo: +f1(eloNow.get(id)), change: +f1(change.get(id)), href: link(id)}));
+// Stories are about top-flight clubs of the ten leagues with a season simulation (and cup sides).
+const TOP10_COUNTRIES = ['england', 'spain', 'italy', 'germany', 'france', 'portugal', 'netherlands', 'belgium', 'turkey', 'greece'];
+const topFlight = new Set(TOP10_COUNTRIES.flatMap(c => snap.leagueMembers?.[c] || []));
+const movers = ranked.filter(id => eloNow.has(id) && topFlight.has(id)).map(id => ({id, name: name.get(id), elo: +f1(eloNow.get(id)), change: +f1(change.get(id)), href: link(id)}));
 const risers = [...movers].sort((a, b) => b.change - a.change).filter(m => m.change > 0).slice(0, 5);
 const fallers = [...movers].sort((a, b) => a.change - b.change).filter(m => m.change < 0).slice(0, 5);
 
@@ -44,7 +47,7 @@ const climbs = euro.filter(id => rankNow.get(id) <= 40).map(id => ({id, from: ra
 
 // All-time highs (weekly closes in the archive) against today's live Elo.
 const peaks = read('web/peaks-clubs.json').rows;
-const near = peaks.filter(p => eloNow.has(p[0]) && p[3] >= 1700).map(p => ({id: p[0], name: name.get(p[0]) || p[1], elo: +f1(eloNow.get(p[0])), peak: p[3], week: p[4], gap: +f1(p[3] - eloNow.get(p[0])), href: link(p[0])}))
+const near = peaks.filter(p => eloNow.has(p[0]) && topFlight.has(p[0])).map(p => ({id: p[0], name: name.get(p[0]) || p[1], elo: +f1(eloNow.get(p[0])), peak: p[3], week: p[4], gap: +f1(p[3] - eloNow.get(p[0])), href: link(p[0])}))
   .filter(p => p.gap <= 15).sort((a, b) => a.gap - b.gap).slice(0, 6);
 
 // Upset of the week: the lowest pre-match chance that still won.
@@ -53,7 +56,7 @@ const upsets = (live.clubs.applied || []).filter(a => a.date > weekAgo).map(a =>
   if (gh === ga) return null;
   const homeWon = gh > ga, chance = homeWon ? a.expectedHome : 1 - a.expectedHome;
   return {winner: homeWon ? a.homeId : a.awayId, loser: homeWon ? a.awayId : a.homeId, score: homeWon ? `${gh}–${ga}` : `${ga}–${gh}`, chance, date: a.date};
-}).filter(u => u && name.get(u.winner) && name.get(u.loser)).sort((a, b) => a.chance - b.chance);
+}).filter(u => u && name.get(u.winner) && name.get(u.loser) && (topFlight.has(u.winner) || topFlight.has(u.loser))).sort((a, b) => a.chance - b.chance);
 
 // Title races from this run of the simulation.
 const LEAGUE = {39: 'Premier League', 140: 'LaLiga', 135: 'Serie A', 78: 'Bundesliga', 61: 'Ligue 1', 94: 'Liga Portugal', 88: 'Eredivisie', 144: 'Pro League', 203: 'Süper Lig', 197: 'Super League'};
@@ -87,7 +90,7 @@ const add = (kind, en, tr, href, id, figure) => H.push({kind, id, figure, title:
 const n1 = v => v.toLocaleString('en-GB', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const t1 = v => v.toLocaleString('tr-TR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const month = (d, l) => new Date(d + 'T12:00:00Z').toLocaleString(l, {month: 'long', year: 'numeric', timeZone: 'UTC'});
-for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && p[3] >= 1700).slice(0, 2)) {
+for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && topFlight.has(p[0])).slice(0, 2)) {
   const e = eloNow.get(p[0]), nm = name.get(p[0]);
   add('RECORD', [`${nm} set a new club record`, `${n1(e)} Elo, ${n1(e - p[3])} above their previous best of ${month(p[4], 'en-GB')}.`],
     [`${nm} kulüp rekoru kırdı`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`], link(p[0]), p[0], {value: n1(e), label: 'Elo, club record'});
@@ -98,7 +101,7 @@ if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
 // Match of the week: the highest match importance index in the ten simulated leagues.
 const mow = importance.sort((a, b) => b.index - a.index)[0];
 if (mow && mow.index >= 5 && mow.top) {
-  const zEn = z => z === 'Title' ? 'title' : z.toLowerCase(), sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
+  const zEn = z => { const x = z.toLowerCase(); return z === 'Title' || (x.includes('champion') && !x.includes('league')) ? 'title' : x.includes('champions league') ? 'Champions League' : x.includes('europa league') ? 'Europa League' : x.includes('conference') ? 'Conference League' : x.includes('relegation') ? 'survival' : 'top-place'; }, sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
   add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: between a home and an away win, ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points.`],
     [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında ${mow.top.name} için ${sw} puanlık fark var.`], '/sim/?league=' + mow.league, null, {value: sw, label: 'points of ' + mow.top.name + '\'s ' + zEn(mow.top.zone) + ' chance at stake'});
 }
