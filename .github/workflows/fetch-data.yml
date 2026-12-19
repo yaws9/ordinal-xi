@@ -1,0 +1,18 @@
+# Download public site data for local work (the cloud sessions cannot reach workers.dev).
+# Input: space-separated paths, e.g. "/api/db/source/262-2016 /api/elo/live". Read-only.
+name: fetch-data
+on:
+  workflow_dispatch:
+    inputs:
+      paths: { description: 'Paths to download', required: true }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out
+          for p in ${{ inputs.paths }}; do
+            curl -fsS "https://ordinal-xi.yaws99.workers.dev$p" -o "out/$(echo "$p" | tr '/' '_' | sed 's/^_//').json"
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: data, path: out, retention-days: 3 }
