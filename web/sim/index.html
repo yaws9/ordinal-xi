@@ -71,7 +71,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
  function importanceList(d){
   const nameOf=id=>d.teams.find(x=>x.archiveId===id)?.name;
   const im=(d.importance||[]).filter(k=>Date.parse(k.date)>Date.now()).slice(0,8);if(!im.length)return '';
-  const max=Math.max(...im.map(k=>k.index)),zn=z=>z==='Title'?t('title','şampiyonluk'):zoneName(z);
+  const max=Math.max(...im.map(k=>k.index)),zn=z=>({title:t('title','şampiyonluk'),champions:t('Champions League','Şampiyonlar Ligi'),europa:t('Europa League','Avrupa Ligi'),conference:t('Conference League','Konferans Ligi'),relegation:t('relegation','küme düşme'),'relegation-playoff':t('relegation play-off','düşme play-off'),playoff:t('play-offs','play-off')})[z]||zoneName(z);
   return '<section class="importance"><h2>'+t('Match importance index','Maç önem endeksi')+'</h2><p><small>'+t('How much of the season is decided in each match of the next two rounds: for the title, each European place and relegation, the share of that place that changes hands between a home win and an away win; the index is the largest, in percentage points (0–100). Both results are simulated with the same random numbers.','Önümüzdeki iki haftanın her maçında sezonun ne kadarının belirlendiği: şampiyonluk, her Avrupa kontenjanı ve küme düşme için, ev sahibi galibiyeti ile deplasman galibiyeti arasında el değiştiren pay; endeks bunların en büyüğüdür, yüzde puan olarak (0–100). İki sonuç da aynı rastgele sayılarla simüle edilir.')+'</small></p><ol>'+
    im.map(k=>'<li><div><strong>'+(nameOf(k.homeArchive)||k.homeName)+' – '+(nameOf(k.awayArchive)||k.awayName)+'</strong> <small>'+new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(k.date))+'</small><br><small>'+(k.top?t('Biggest swing: ','En büyük etki: ')+k.top.name+' · '+zn(k.top.zone)+' '+(Math.abs(k.top.swing)*100).toFixed(1)+t(' pts',' puan'):'')+'</small></div><span class="impBar"><i style="width:'+(100*k.index/max).toFixed(0)+'%"></i></span><b>'+k.index.toFixed(1)+'</b></li>').join('')+'</ol></section>';
  }
@@ -86,27 +86,13 @@ document.addEventListener('DOMContentLoaded',async()=>{
  }
  // Visitor scenario: fixed results for chosen matches, the rest simulated in a background worker
  // with the same model as the daily run (K=12 updates, draw rate, goal-difference tie-break).
- // Scenario engine: the baseline and the scenario are played with the same seed and the same random
- // numbers (every match draws its numbers whether or not its result is fixed), so the same picks
- // always give the same answer and the difference between the two is not simulation noise.
- const simCode=`onmessage=e=>{const {teams,fixtures,fixed,runs,drawRate,K,n,cols,seed}=e.data;
- const play=(fx)=>{let s=seed|0;const r=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
-  const place=new Uint8Array(runs*n),pts=new Float64Array(n);
-  for(let run=0;run<runs;run++){const p=teams.map(t=>t.points),g=teams.map(t=>t.gd),el=teams.map(t=>t.elo);
-   for(let k=0;k<fixtures.length;k++){const [h,a]=fixtures[k];const ex=1/(1+10**(-(el[h]-el[a]+teams[h].home)/400)),d=4*drawRate*ex*(1-ex);
-    const u=r(),m1=r(),m2=r(),f=fx[k],out=f!=null?f:u<ex-d/2?1:u<ex+d/2?0.5:0,m=out===0.5?0:1+(m1<0.4)+(m2<0.15);
-    if(out===1){p[h]+=3;g[h]+=m;g[a]-=m}else if(out===0){p[a]+=3;g[a]+=m;g[h]-=m}else{p[h]++;p[a]++}const dl=K*(out-ex)*(m<=1?1:m===2?1.5:(11+m)/8);el[h]+=dl;el[a]-=dl}
-   const o=[...teams.keys()].map(i=>[p[i],g[i],r(),i]).sort((x,y)=>y[0]-x[0]||y[1]-x[1]||y[2]-x[2]);o.forEach(([,,,i],pl)=>place[run*n+i]=pl+1);for(let i=0;i<n;i++)pts[i]+=p[i]}
-  return {place,pts}};
- const base=play(fixtures.map(()=>null)),scen=play(fixed);
- // For each club and column: baseline share, scenario share and the 95% half-width of the paired difference.
- const out=teams.map((_,i)=>cols.map(ranks=>{const R=new Set(ranks);let b=0,s=0,b10=0,b01=0;for(let run=0;run<runs;run++){const x=R.has(base.place[run*n+i]),y=R.has(scen.place[run*n+i]);b+=x;s+=y;if(y&&!x)b10++;if(x&&!y)b01++}
-  const dd=(b10-b01)/runs,v=((b10+b01)/runs-dd*dd)/runs;return [b/runs,s/runs,1.96*Math.sqrt(Math.max(v,0))]}));
- postMessage({cols:out,points:[...scen.pts].map(v=>v/runs),basePoints:[...base.pts].map(v=>v/runs)})}`;
+ // The scenario uses the same engine file as the daily run (/sim-engine.mjs): same clubs order, seed,
+ // runs and random numbers, so a single pinned result reproduces the published key-match numbers.
+
  let simWorker=null;
  function scenario(d,cols){
   const box=document.getElementById('picks');if(!box||!d.fixtures?.length){document.querySelector('.scenario')?.remove();return}
-  const byId=new Map(d.teams.map((x,i)=>[x.providerId,i])),fixtures=d.fixtures.map(f=>[byId.get(f[0]),byId.get(f[1]),f[2],f[3]]).filter(f=>f[0]!=null&&f[1]!=null);
+  const byId=new Map(d.teams.map((x,i)=>[x.providerId,i])),fixtures=d.fixtures.map(f=>[byId.get(f[0]),byId.get(f[1]),f[2],f[3]]);
   const fixed=new Array(fixtures.length).fill(null);
   // The next two rounds (or the next 20 matches when rounds are not given).
   const ahead=fixtures.filter(f=>Date.parse(f[2])>Date.now()),rounds=[...new Set(ahead.map(f=>f[3]).filter(Boolean))].slice(0,2);
@@ -125,8 +111,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const run=()=>{
    const chosen=fixed.filter(v=>v!=null).length,state=document.getElementById('scenarioState'),out=document.getElementById('scenarioOut');
    if(!chosen){state.textContent=t('Pick at least one result.','En az bir sonuç seç.');return}
-   state.textContent=t('Playing the season 2 × 10,000 times…','Sezon 2 × 10.000 kez oynatılıyor…');
-   simWorker?.terminate();simWorker=new Worker(URL.createObjectURL(new Blob([simCode],{type:'text/javascript'})));
+   state.textContent=t('Playing the season 2 × 20,000 times…','Sezon 2 × 20.000 kez oynatılıyor…');
+   simWorker?.terminate();simWorker=new Worker('/sim-engine.mjs',{type:'module'});
    const titleName=t('Title','Şampiyonluk'),other=cols.filter(c=>c.name!==titleName),ranksOf=c=>d.zones.filter(z=>c.labels.includes(z.label)).flatMap(z=>z.ranks),colRanks=[[1],...other.map(ranksOf)];
    simWorker.onmessage=e=>{const res=e.data;
     const lines=d.teams.map((x,i)=>({x,c:res.cols[i],pts:res.points[i],dp:res.points[i]-res.basePoints[i]}));
@@ -135,8 +121,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
      lines.sort((a,b)=>b.pts-a.pts).map(l=>'<tr><td>'+l.x.name+'</td><td>'+l.pts.toFixed(1)+(Math.abs(l.dp)>=0.05?' <small>('+(l.dp>0?'+':'−')+Math.abs(l.dp).toFixed(1)+')</small>':'')+'</td>'+l.c.map(cell).join('')+'</tr>').join('')+'</tbody></table></div><p><small>'+t('In brackets: change in percentage points against the same simulation without your picks. Both are played with the same random numbers, so the same picks always give the same answer. A change in grey is within the simulation\'s 95% margin (hover for it) and should not be read as a real difference.','Parantez içinde: seçimlerin olmadan yapılan aynı simülasyona göre yüzde puan farkı. İkisi de aynı rastgele sayılarla oynatılır; aynı seçimler her zaman aynı sonucu verir. Gri gösterilen fark simülasyonun %95 hata payı içindedir (üzerine gelince görünür) ve gerçek bir fark olarak okunmamalıdır.')+'</small></p>';
     state.textContent=t('Done: ','Bitti: ')+chosen+(chosen===1?t(' result fixed.',' sonuç sabitlendi.'):t(' results fixed.',' sonuç sabitlendi.'));
    };
-   let seed=d.league|0;for(const f of fixtures)seed=Math.imul(seed^(f[0]*31+f[1]),0x9E3779B1)|0;
-   simWorker.postMessage({teams:d.teams.map(x=>({points:x.points,gd:x.gd,elo:x.elo,home:x.home})),fixtures:fixtures.map(f=>[f[0],f[1]]),fixed,runs:10000,drawRate:d.drawRate??0.29,K:d.K??12,n:d.teams.length,cols:colRanks,seed});
+   simWorker.postMessage({teams:d.teams.map(x=>({providerId:x.providerId,points:x.points,gd:x.gd,elo:x.elo,home:x.home})),fixtures:d.fixtures.map(f=>[f[0],f[1]]),fixed:{...fixed.map((v,k)=>[k,v]).filter(([,v])=>v!=null).reduce((o,[k,v])=>(o[k]=v,o),{})},drawRate:d.drawRate??0.29,K:d.K??12,league:d.league,runs:d.runs||20000,cols:colRanks});
   };
   // A changed pick clears the old answer at once and plays the season again after a short pause.
   let timer=null;

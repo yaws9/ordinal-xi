@@ -350,6 +350,7 @@ def main(live_path=None):
               '/method/': ('Method and accuracy of the Elo model | Ordinal XI Football', 'The full Ordinal XI Elo model, its parameters and an out-of-sample accuracy test since 2015.'),
               '/coverage/': ('Data coverage | Ordinal XI Football', 'What the Ordinal XI archive covers and what is still missing, league by league.'),
               '/performance/': ('Live model performance | Ordinal XI', 'Every Ordinal XI pre-match estimate is stored at kickoff and never changed. Brier score, hit rate and calibration of the stored estimates.'),
+              '/changelog/': ('Model changelog | Ordinal XI', 'Every change to the Ordinal XI Elo model, why it was made and what it did to the ratings.'),
               '/about/': ('About | Ordinal XI Football', 'Ordinal XI measures the strength of every club and national team with one Elo model, from 1950 to today.'),
               '/world/': ('World football database | Ordinal XI Football', 'Leagues, teams and matches from around the world.'),
               '/privacy/': ('Privacy | Ordinal XI Football', 'What Ordinal XI stores and why.'),
@@ -443,7 +444,7 @@ def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitema
 # accounts. web/global.js rebuilds both on load; the static copies only need to be right and complete.
 STATIC_FOOTER = ('<footer><p><strong>Ordinal XI</strong> · <em>Football, measured through time.</em></p><nav aria-label="Site">'
     '<a href="/about/" data-tr="Hakkında">About</a> · <a href="/method/" data-tr="Yöntem ve isabet">Method &amp; accuracy</a> · '
-    '<a href="/performance/" data-tr="Canlı model performansı">Live model performance</a> · <a href="/coverage/" data-tr="Veri kapsamı">Data coverage</a> · '
+    '<a href="/performance/" data-tr="Canlı model performansı">Live model performance</a> · <a href="/changelog/" data-tr="Model değişiklik geçmişi">Model changelog</a> · <a href="/coverage/" data-tr="Veri kapsamı">Data coverage</a> · '
     '<a href="/privacy/" data-tr="Gizlilik">Privacy</a> · <a href="/terms/" data-tr="Koşullar">Terms</a> · '
     '<a href="mailto:contact@ordinalxi.com">contact@ordinalxi.com</a></nav><p>'
     + ' · '.join(f'<a href="{u}" rel="me">{n}</a>' for n, u in zip(['Instagram', 'X', 'TikTok', 'Threads'], SOCIAL)) +

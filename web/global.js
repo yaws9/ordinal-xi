@@ -127,7 +127,7 @@ function wdl(e,drawRate){
 }
 // Readable model name for a stored estimate. Live estimate names before v3: 'ordinal-live-v2' (rating
 // model v1, until 18 Dec 2026) and 'ordinal-live-v3' (rating model v2, 18-20 Dec 2026).
-function modelLabel(m){return /^ordinal-xi(-archive)?-v3/.test(m||'')?'model v3':m==='ordinal-live-v3'||/archive-v2/.test(m||'')?'model v2':m==='ordinal-live-v2'||/archive-v1|^ordinal-xi-archive$/.test(m||'')?'model v1':m||'—'}
+function modelLabel(m){return /^ordinal-xi(-archive)?-v4/.test(m||'')?'model v4':/^ordinal-xi(-archive)?-v3/.test(m||'')?'model v3':m==='ordinal-live-v3'||/archive-v2/.test(m||'')?'model v2':m==='ordinal-live-v2'||/archive-v1|^ordinal-xi-archive$/.test(m||'')?'model v1':m||'—'}
 // Three probabilities as whole percentages that add up to 100 (largest remainders).
 function pct100(p){
  const pct=p.map(n=>Math.floor(n*100)),remaining=100-pct.reduce((a,b)=>a+b,0);
@@ -426,7 +426,7 @@ function siteMenu(){
   [t('Competitions','Ligler ve kupalar'),'/#directory',[[t('Leagues','Ligler'),'/#directory'],[t('European & world cups','Avrupa ve dünya kupaları'),'/cups/']]],
   [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Hoca sıralaması'),'/coaches/']]],
   [t('Analysis','Analizler'),'/sim/',[[t('Season simulation','Sezon simülasyonu'),'/sim/'],[t('Compare teams across years','Takımları yıllar arası karşılaştır'),'/compare/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
-  [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Live model performance','Canlı model performansı'),'/performance/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
+  [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Live model performance','Canlı model performansı'),'/performance/'],[t('Model changelog','Model değişiklik geçmişi'),'/changelog/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
  ];
 }
 const withLang=href=>{if(atlasLocale==='en')return href;const u=new URL(href,location.origin);u.searchParams.set('lang',atlasLocale);return u.pathname+u.search+u.hash};
@@ -470,8 +470,19 @@ function buildChrome(){
    const href=a.getAttribute('href')||'',dup=mainPaths.has(p)||(p==='/'&&!/[#?]/.test(href.replace(/[?&]lang=[a-z]+/,'').replace(/^\/\?$/,'/')))||href==='#directory';a.hidden=dup}
   pageNav.hidden=![...pageNav.children].some(c=>!c.hidden)};
  tidy();new MutationObserver(tidy).observe(pageNav,{childList:true,subtree:true});
- buildFooter();buildTabBar();
+ buildFooter();buildTabBar();modelNotice();
  document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement?.tagName||'')){e.preventDefault();openSearch()}});
+}
+// For two weeks after a model change: one line saying ratings were recalculated, with the changelog.
+const MODEL_NOTICE={id:'v4',until:'2027-01-03'};
+function modelNotice(){
+ const t=atlasTranslate;if(new Date().toISOString().slice(0,10)>MODEL_NOTICE.until||location.pathname.startsWith('/changelog/'))return;
+ try{if(localStorage.getItem('ordinal:notice')===MODEL_NOTICE.id)return}catch{}
+ const bar=chromeEl('div','modelNotice');bar.setAttribute('role','note');
+ const txt=chromeEl('span','',t('Model v4 (20 Dec 2026): all ratings were recalculated, so numbers may differ from what you saw before. ','Model v4 (20 Ara 2026): bütün puanlar yeniden hesaplandı; sayılar önceki gördüklerinizden farklı olabilir. '));
+ const a=chromeEl('a','',t('What changed','Ne değişti'));a.href=withLang('/changelog/');
+ const x=chromeEl('button','',  '×');x.type='button';x.setAttribute('aria-label',t('Close','Kapat'));x.onclick=()=>{bar.remove();try{localStorage.setItem('ordinal:notice',MODEL_NOTICE.id)}catch{}};
+ bar.append(txt,a,x);document.querySelector('body>header')?.after(bar);
 }
 function buildFooter(){
  const t=atlasTranslate;let f=document.querySelector('body>footer');if(!f){f=document.createElement('footer');document.body.append(f)}
@@ -479,7 +490,7 @@ function buildFooter(){
  const a=(label,href)=>{const x=chromeEl('a','',label);x.href=href.startsWith('http')||href.startsWith('mailto')?href:withLang(href);return x};
  const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.firstChild.lang='en';col1.lastChild.lang='en';
  const updated=chromeEl('span','footUpdated');col1.append(socialLinks(),updated);
- const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Live model performance','Canlı model performansı'),'/performance/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
+ const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Live model performance','Canlı model performansı'),'/performance/'),a(t('Model changelog','Model değişiklik geçmişi'),'/changelog/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
  const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
  f.append(col1,col2,col3);
  const fmt=d=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium'}).format(new Date(d+'T12:00:00Z'));

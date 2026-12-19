@@ -15,10 +15,29 @@ LEAGUES = set("england spain germany italy france netherlands portugal turkey br
 LOWER_TIERS = {'england-2', 'england-3', 'england-4', 'turkey-2'}
 CLUB_CUPS = {'UEFA CL', 'UEFA EL', 'UEFA CONF L', 'Copa Lib'}
 CUP_HOME = 65.
-# Model v3 (Dec 2026): at each season start (1 July) every club's own rating moves 10% back toward
-# its league's level. Chosen on 2021-2023 among 5/10/15/20% (tools/evaluate.py); checked on 2024-2026.
+# Model v4 (Dec 2026): at its first league match of a new season, a club's own rating moves 10% of the
+# way toward the average of its current division (Premier League, Championship... each on its own).
+# Seasons follow each league's calendar (league_breaks). v3 pulled every club toward its country's
+# level on 1 July, which lifted lower divisions; see tools/evaluate.py and the Method page.
 SEASON_PULL = 0.10
-season_of = lambda d: d.year if d.month >= 7 else d.year - 1
+
+
+def league_breaks(rows):
+    """Each league's off-season month, from the data: the month before the one in which clubs new to
+    the division (promoted, relegated, or back after 150+ days away) most often play their first match
+    in it. Leagues with fewer than 10 such arrivals keep July."""
+    seen, firsts = {}, defaultdict(lambda: [0] * 13)
+    for r in rows:
+        day, h, a, comp, level = r[1], r[2], r[3], r[8], r[9]
+        if level != 'national' or not comp or day.year < 1995: continue
+        for t in (h, a):
+            k = (t, comp); prev = seen.get(k)
+            if prev is not None and (day - prev).days > 150: firsts[comp][day.month] += 1
+            seen[k] = day
+    return {c: (max(range(1, 13), key=lambda m: v[m]) - 2) % 12 + 1 for c, v in firsts.items() if sum(v) >= 10}
+
+
+league_season = lambda day, brk: day.year if day.month > brk else day.year - 1
 # Club results move ratings more when the margin is wider (1 goal x1, 2 goals x1.5, n>=3 x(11+n)/8):
 # better predictions on 2015-2026 and on 2024-2026 alone (tools/evaluate.py).
 def margin_weight(gh, ga):
@@ -105,6 +124,14 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
         if not national:
             snapshots[str(day.year)]['cupRatings']=cup_ratings
             snapshots[str(day.year)]['leagueLevels']={land:round(1500+v,1) for land,v in league.items()}
+            # For the live replay's season pull: each division's off-season month and average rating
+            # (own + country level), and each club's division and league season at this date.
+            divs={}
+            for d,ms in div_members.items():
+                tot=[1500+rating[t]+league[meta[t][1]] for t in ms if t in meta]
+                if tot: divs[d]=[round(sum(tot)/len(tot),1),breaks.get(d,6)]
+            snapshots[str(day.year)]['divisions']=divs
+            snapshots[str(day.year)]['clubDivision']={team_ids[t]:[division[t],league_sid[t]] for t in division if t in team_ids and t in league_sid}
             members=defaultdict(list)
             for team,(competition,played) in league_affiliation.items():
                 if (league_dates[competition]-played).days <= 120:
@@ -118,14 +145,10 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
                     foreign_members[competition].append(team_ids[team])
             snapshots[str(day.year)]['foreignMembers']={k:sorted(v) for k,v in foreign_members.items()}
             snapshots[str(day.year)]['latestResults']={k:list(v) for k,v in latest_results.items()}
-    current_season=None
+    breaks=league_breaks(rows) if not national else {}
+    division,league_sid,div_members={},{},defaultdict(set)
     for week, batch in groupby(rows,key=lambda x:x[0]):
         batch=list(batch)
-        if not national:
-            s=season_of(batch[0][1])
-            if current_season is not None and s!=current_season:
-                for team in rating: rating[team]*=1-SEASON_PULL
-            current_season=s
         if export and last and batch[-1][1].year!=last.year and last.year>=1976:
             snapshot(last)
             latest_results.clear()
@@ -137,6 +160,20 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
                 result=[day.isoformat(),hn,an,gh,ga,tournament]
                 latest_results[tournament].append(result)
                 latest_results['all'].append(result)
+            if not national and level=='national' and comp:
+                # v4 season pull (same code as tools/evaluate.py replay, pull='division').
+                for t in (h,a):
+                    sid=league_season(day,breaks.get(comp,6))
+                    prev=division.get(t)
+                    if prev!=comp:
+                        if prev is not None: div_members[prev].discard(t)
+                        div_members[comp].add(t);division[t]=comp
+                    if league_sid.get(t) is not None and sid!=league_sid[t]:
+                        others=[rating[o] for o in div_members[comp] if o!=t]
+                        if others:
+                            m=sum(others)/len(others)
+                            rating[t]=m+(1-SEASON_PULL)*(rating[t]-m)
+                    league_sid[t]=sid
             y=float(y)
             cross=level=='international' and hc!=ac
             home=65.
@@ -211,6 +248,7 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
             prior=[draw_counts[y] for y in range(year-10,year)]
             rates[year]=round(min(.49,(26+sum(x[0] for x in prior))/(100+sum(x[1] for x in prior))),7)
         (DIST/("draw-"+("nations" if national else "clubs")+".json")).write_text(json.dumps(rates))
+        if not national:(DIST/'league-seasons.json').write_text(json.dumps(breaks,sort_keys=True))
         directory=DIST/"history"/("nations" if national else "clubs")
         directory.mkdir(parents=True,exist_ok=True)
         details=DIST/"matches"/directory.name

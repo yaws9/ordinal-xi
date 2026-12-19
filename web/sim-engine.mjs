@@ -1,0 +1,84 @@
+// Ordinal XI season simulation engine: one file for the daily server run (tools/simulate.mjs) and the
+// visitor's scenario on /sim/ (loaded as a module worker), so the same inputs give the same numbers.
+//
+// Inputs are the published simulation file: teams (points, gd, elo, home edge, providerId) and the
+// open fixtures in published order. Clubs are indexed in providerId order, the seed comes from the
+// league and the fixture list, and every match draws its three random numbers whether or not its
+// result is pinned (common random numbers): pinning one result changes nothing else.
+
+export const RUNS = 20000;
+
+const rng = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+// Clubs in providerId order and fixtures as index pairs into it.
+export function prepare(teams, fixtures) {
+  const canon = [...teams].sort((a, b) => a.providerId - b.providerId), at = new Map(canon.map((t, i) => [t.providerId, i]));
+  const pairs = fixtures.map(f => [at.get(f[0]), at.get(f[1])]);
+  return {canon, at, pairs};
+}
+
+export function seedOf(league, fixtures) {
+  let s = league | 0;
+  for (const f of fixtures) s = Math.imul(s ^ (f[0] * 31 + f[1]), 0x9E3779B1) | 0;
+  return s;
+}
+
+// Plays the rest of the season `runs` times. fixed: {fixtureIndex: 1 | 0.5 | 0}.
+// Returns the final place (1-based) and points of every club in every run, run-major.
+export function play({canon, pairs}, {runs = RUNS, fixed = {}, drawRate, K = 12, seed}) {
+  const n = canon.length, rand = rng(seed), place = new Uint8Array(runs * n), points = new Uint16Array(runs * n);
+  const P0 = canon.map(t => t.points), G0 = canon.map(t => t.gd), E0 = canon.map(t => t.elo), H = canon.map(t => t.home);
+  const p = new Array(n), g = new Array(n), e = new Array(n), order = new Array(n);
+  for (let run = 0; run < runs; run++) {
+    for (let i = 0; i < n; i++) { p[i] = P0[i]; g[i] = G0[i]; e[i] = E0[i]; }
+    for (let k = 0; k < pairs.length; k++) {
+      const [h, a] = pairs[k];
+      const ex = 1 / (1 + 10 ** (-(e[h] - e[a] + H[h]) / 400)), d = 4 * drawRate * ex * (1 - ex);
+      const u = rand(), m1 = rand(), m2 = rand();
+      let out = fixed[k];
+      if (out == null) out = u < ex - d / 2 ? 1 : u < ex + d / 2 ? 0.5 : 0;
+      const margin = out === 0.5 ? 0 : 1 + (m1 < 0.4) + (m2 < 0.15);
+      if (out === 1) { p[h] += 3; g[h] += margin; g[a] -= margin; } else if (out === 0) { p[a] += 3; g[a] += margin; g[h] -= margin; } else { p[h]++; p[a]++; }
+      const delta = K * (out - ex) * (margin <= 1 ? 1 : margin === 2 ? 1.5 : (11 + margin) / 8); e[h] += delta; e[a] -= delta;
+    }
+    for (let i = 0; i < n; i++) order[i] = [p[i], g[i], rand(), i];
+    order.sort((x, y) => y[0] - x[0] || y[1] - x[1] || y[2] - x[2]);
+    for (let pl = 0; pl < n; pl++) { const i = order[pl][3]; place[run * n + i] = pl + 1; points[run * n + i] = p[i]; }
+  }
+  return {place, points, runs, n};
+}
+
+// The table's zones grouped as the page shows them: the title (1st place) first, then Champions
+// League, Europa League, Conference League, relegation play-off and relegation, each with all its
+// places (the provider labels 1st and 2nd as two Champions League zones, for example).
+export function zoneGroups(zones) {
+  const key = l => { const s = l.toLowerCase(); return s.includes('champions league') ? 'champions' : s.includes('europa league') ? 'europa' : s.includes('conference') ? 'conference' : s.includes('relegation') && s.includes('play') ? 'relegation-playoff' : s.includes('relegation') ? 'relegation' : s.includes('play') ? 'playoff' : s.includes('champion') ? 'title' : l; };
+  const out = [{key: 'title', ranks: [1]}];
+  for (const z of zones) { const k = key(z.label); if (k === 'title') continue; const g = out.find(x => x.key === k); if (g) g.ranks.push(...z.ranks); else out.push({key: k, ranks: [...z.ranks]}); }
+  return out;
+}
+
+// Share of runs in which club i finished in any of `ranks`.
+export function share(res, i, ranks) {
+  const R = new Set(ranks); let c = 0;
+  for (let run = 0; run < res.runs; run++) if (R.has(res.place[run * res.n + i])) c++;
+  return c / res.runs;
+}
+
+// Visitor scenario in the browser: the same simulation without and with the picked results.
+if (typeof self !== 'undefined' && typeof self.postMessage === 'function' && typeof window === 'undefined') {
+  self.onmessage = e => {
+    const {teams, fixtures, fixed, drawRate, K, league, runs, cols} = e.data;
+    const prep = prepare(teams, fixtures), seed = seedOf(league, fixtures);
+    const base = play(prep, {runs, drawRate, K, seed}), scen = play(prep, {runs, fixed, drawRate, K, seed});
+    const byTeam = teams.map(t => prep.at.get(t.providerId));
+    const out = byTeam.map(i => cols.map(ranks => {
+      const R = new Set(ranks); let b = 0, s = 0, b10 = 0, b01 = 0;
+      for (let run = 0; run < runs; run++) { const x = R.has(base.place[run * base.n + i]), y = R.has(scen.place[run * scen.n + i]); b += x; s += y; if (y && !x) b10++; if (x && !y) b01++; }
+      const dd = (b10 - b01) / runs, v = ((b10 + b01) / runs - dd * dd) / runs;
+      return [b / runs, s / runs, 1.96 * Math.sqrt(Math.max(v, 0))];
+    }));
+    const avg = (res, i) => { let s = 0; for (let run = 0; run < runs; run++) s += res.points[run * res.n + i]; return s / runs; };
+    self.postMessage({cols: out, points: byTeam.map(i => avg(scen, i)), basePoints: byTeam.map(i => avg(base, i))});
+  };
+}

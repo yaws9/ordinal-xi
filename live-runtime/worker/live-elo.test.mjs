@@ -60,15 +60,15 @@ import {marginWeight,CUP_HOME} from './live-elo.mjs';
 test('goal-margin weight and cup home edge match the archive model',()=>{
  assert.equal(marginWeight(1,0),1);assert.equal(marginWeight(0,0),1);assert.equal(marginWeight(3,1),1.5);assert.equal(marginWeight(4,1),1.75);assert.equal(marginWeight(0,7),2.25);assert.equal(CUP_HOME,65);
 });
-import {SEASON_PULL,seasonOf,replay as replayLive} from './live-elo.mjs';
-test('model v3: a club moves 10% toward its league level at the first match of a new season',()=>{
- assert.equal(SEASON_PULL,.1);assert.equal(seasonOf('2027-06-30'),2026);assert.equal(seasonOf('2027-07-01'),2027);
- const base={date:'2027-06-20',drawRate:.27,leagueLevels:{england:1700},rows:[['Alpha FC','england',1900,0,100,65,'a'],['Beta FC','england',1600,0,100,65,'b']]};
+import {SEASON_PULL,leagueSeason,divisionOf,replay as replayLive} from './live-elo.mjs';
+test('model v4: at a new league season a club moves 10% toward its division average',()=>{
+ assert.equal(SEASON_PULL,.1);assert.equal(leagueSeason('2027-07-31',7),2026);assert.equal(leagueSeason('2027-08-01',7),2027);assert.equal(divisionOf(40),'england-2');assert.equal(divisionOf(39),'england');
+ const base={date:'2027-06-20',drawRate:.27,divisions:{england:[1800,7]},clubDivision:{a:['england',2026],b:['england',2026]},rows:[['Alpha FC','england',1900,0,100,65,'a'],['Beta FC','england',1600,0,100,65,'b']]};
  const m=(id,date)=>({id,date:date+'T15:00:00Z',status:'FT',league:{id:39,name:'Premier League'},home:{name:'Alpha FC'},away:{name:'Beta FC'},goals:{home:1,away:1},score:{}});
- const before=replayLive([m(1,'2027-06-25')],base,'clubs').applied[0];
- const after=replayLive([m(2,'2027-08-10')],base,'clubs').applied[0];
- // Same-season draw: ratings as stored. New season: 1900 -> 1880, 1600 -> 1610 before the match.
+ const same=replayLive([m(1,'2027-07-25')],base,'clubs').applied[0];
+ const next=replayLive([m(2,'2027-08-14')],base,'clubs').applied[0];
+ // Same season: as stored. New season: 1900 -> 1890, 1600 -> 1620 before the match.
  const e=(d,adv)=>1/(1+10**(-(d+adv)/400));
- assert.ok(Math.abs(before.expectedHome-e(300,65))<1e-9);
- assert.ok(Math.abs(after.expectedHome-e(270,65))<1e-9);
+ assert.ok(Math.abs(same.expectedHome-e(300,65))<1e-9);
+ assert.ok(Math.abs(next.expectedHome-e(270,65))<1e-9);
 });

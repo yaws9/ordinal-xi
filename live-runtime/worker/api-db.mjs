@@ -82,9 +82,11 @@ export async function dbRoute(request,env){
  }
  if(kind==='performance'){
   const {results}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.home_goals hg,f.away_goals ag,f.league_id lg
-    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status IN ('FT','AET','PEN') AND f.home_goals IS NOT NULL`).all();
-  const {results:[pending]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status NOT IN ('FT','AET','PEN')`).all();
-  return json({generatedAt:new Date().toISOString(),pending:pending?.n||0,...scoreForecasts(results)},200,'public, max-age=600');
+    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status IN ('FT','AET') AND f.home_goals IS NOT NULL`).all();
+  const {results:[pending]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status NOT IN ('FT','AET','PEN','CANC','ABD','AWD','WO')`).all();
+  // Same rule as the archive test: matches decided on penalties are left out.
+  const {results:[pens]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status='PEN'`).all();
+  return json({generatedAt:new Date().toISOString(),pending:pending?.n||0,shootouts:pens?.n||0,...scoreForecasts(results)},200,'public, max-age=600');
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);

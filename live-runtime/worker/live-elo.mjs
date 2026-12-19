@@ -13,9 +13,12 @@ const OUTSIDE_UEFA=new Set(['brazil','argentina','uruguay','ecuador','colombia',
 // country) a unique archive club whose name begins with the provider's short form or vice versa.
 // Same rules as model.py: cup home edge and goal-margin weight for clubs.
 export const CUP_HOME=65;
-// Model v3: at each season start (1 July) a club's rating moves 10% back toward its league's level.
+// Model v4: at its first league match of a new season (each league's own calendar), a club's rating
+// moves 10% of the way toward its division's average (Premier League, Championship... separately).
 export const SEASON_PULL=.1;
-export const seasonOf=d=>{const y=+d.slice(0,4),m=+d.slice(5,7);return m>=7?y:y-1};
+export const leagueSeason=(d,brk)=>{const y=+d.slice(0,4),m=+d.slice(5,7);return m>brk?y:y-1};
+const LOWER_DIVISION={40:'england-2',41:'england-3',42:'england-4'};
+export const divisionOf=league=>LOWER_DIVISION[league]||DOMESTIC[league]||null;
 export const marginWeight=(h,a)=>{const g=Math.abs(h-a);return g<=1?1:g===2?1.5:(11+g)/8};
 export function resolveRows(rows,index,name,country){
  let all=index.get(norm(name))||(aliases[name]&&index.get(norm(aliases[name])))||[];
@@ -23,7 +26,7 @@ export function resolveRows(rows,index,name,country){
  return all;
 }
 // Bump when Elo inputs change in code (recovered results, name rules): the next idle wake recomputes.
-export const ELO_INPUTS='rules-3:leagues-2:gaps-2:aliases-'+Object.keys(aliases).length+':manual-'+MANUAL_RESULTS.length+':base-'+clubs.date;
+export const ELO_INPUTS='rules-4:leagues-2:gaps-2:aliases-'+Object.keys(aliases).length+':manual-'+MANUAL_RESULTS.length+':base-'+clubs.date;
 // One club lookup for the Elo replay and the team pages: archive name, alias, unique prefix in the
 // league's country; same-name clubs (Liverpool, Nacional...) settled by league country, and for
 // UEFA competitions by dropping clubs outside UEFA.
@@ -41,7 +44,7 @@ export function replay(fixtures,base,mode){
  // league's country, and for UEFA competitions drop non-European candidates.
  const lookup=(name,league)=>lookupClub(rows,index,name,league);
  const skipped=[],applied=[],seen=new Map();
- const levels={...(base.leagueLevels||{})};let pulled=seasonOf(base.date);
+ const divisions=base.divisions||{},clubDiv=new Map(Object.entries(base.clubDivision||{}));
  // Replay from immutable archive on each pass: corrections replace, never add twice.
  const unique=new Map(fixtures.map(m=>[m.id,m]));
  const games=[...unique.values()].filter(m=>(mode==='clubs'?CLUB_LEAGUES:NATIONAL_LEAGUES).has(m.league.id)&&(m.date.slice(0,10)>base.date||m.archiveGap)).sort((a,b)=>a.date.localeCompare(b.date)||a.id-b.id);
@@ -56,9 +59,11 @@ export function replay(fixtures,base,mode){
   if(!Number.isInteger(goals?.home)||!Number.isInteger(goals?.away))continue;
   // National neutral venue is not supplied by the compact feed: do not assume home advantage.
   if(mode==='nations'&&typeof m.neutral!=='boolean'){skipped.push({id:m.id,home:m.home.name,away:m.away.name,league:m.league.name,date:m.date,reason:'neutral_venue_unknown'});continue;}
-  if(mode==='clubs'&&seasonOf(m.date)>pulled){
-   for(const r of rows){const L=levels[r[1]];if(L!=null)r[2]=L+(1-SEASON_PULL)*(r[2]-L);}
-   pulled=seasonOf(m.date);
+  const div=mode==='clubs'?divisionOf(m.league.id):null;
+  if(div)for(const r of [h[0],a[0]]){
+   const sid=leagueSeason(m.date,divisions[div]?.[1]??6),known=clubDiv.get(r[6]),T=divisions[div]?.[0];
+   if(known&&known[1]!=null&&sid!==known[1]&&T!=null)r[2]=T+(1-SEASON_PULL)*(r[2]-T);
+   clubDiv.set(r[6],[div,sid]);
   }
   const home=h[0],away=a[0],international=[2,3,848].includes(m.league.id);
   // Clubs: 65 in European cups (home and away ties), the club's own edge at home; 0 on neutral ground.
@@ -68,11 +73,11 @@ export function replay(fixtures,base,mode){
   const gain=mode==='nations'?Math.max(-20,Math.min(20,32*(outcome-e))):12*(outcome-e)*marginWeight(goals.home,goals.away);
   const cross=international&&home[1]!==away[1],shared=cross?gain*.1:0;
   home[2]+=gain-shared;away[2]-=gain-shared;
-  if(cross){for(const r of rows){if(r[1]===home[1])r[2]+=shared;if(r[1]===away[1])r[2]-=shared;}if(levels[home[1]]!=null)levels[home[1]]+=shared;if(levels[away[1]]!=null)levels[away[1]]-=shared;}
+  if(cross)for(const r of rows){if(r[1]===home[1])r[2]+=shared;if(r[1]===away[1])r[2]-=shared;}
   seen.set(pair,[...(seen.get(pair)||[]),day]);
   applied.push({id:m.id,date:m.date.slice(0,10),league:m.league.id,fingerprint:[m.date.slice(0,10),home[6],away[6],goals.home,goals.away].join('|'),homeId:home[6],awayId:away[6],gain,expectedHome:e,homeDelta:gain-shared,awayDelta:-(gain-shared),homeAfter:home[2],awayAfter:away[2]});
  }
- rows.sort((a,b)=>b[2]-a[2]);return {mode,through:applied.length?applied.at(-1).date:base.date,baselineDate:base.date,model:'ordinal-live-sequential-v3',provisional:true,rows,applied,skipped};
+ rows.sort((a,b)=>b[2]-a[2]);return {mode,through:applied.length?applied.at(-1).date:base.date,baselineDate:base.date,model:'ordinal-live-sequential-v4',provisional:true,rows,applied,skipped};
 }
 // Every finished target-competition match after the archive baseline, from the world
 // database. The R2 ledger alone only ever saw the last seven days.

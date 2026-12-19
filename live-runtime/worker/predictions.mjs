@@ -3,8 +3,8 @@ import {lookupClub,CUP_HOME} from './live-elo.mjs';
 import {ELO_CLUB_LEAGUES} from './cadence.mjs';
 // International club cups: the standard home edge (CUP_HOME), as in the archive model.
 const cups=new Set([2,3,848,13]);
-// Model names shown with every estimate. v3 (20 Dec 2026): v2 plus a 10% pull to league level each 1 July.
-export const MODEL_LIVE='ordinal-xi-v3-live',MODEL_ARCHIVE='ordinal-xi-archive-v3';
+// Model names shown with every estimate. v4 (20 Dec 2026): v2 plus a 10% pull to the division average at each league's season start.
+export const MODEL_LIVE='ordinal-xi-v4-live',MODEL_ARCHIVE='ordinal-xi-archive-v4';
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
 // Every rated club competition can receive a pre-match estimate; callers use this to skip lookups.
 export const predictable=m=>ELO_CLUB_LEAGUES.has(m.league.id)||cups.has(m.league.id);

@@ -101,7 +101,7 @@ if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
 // Match of the week: the highest match importance index in the ten simulated leagues.
 const mow = importance.sort((a, b) => b.index - a.index)[0];
 if (mow && mow.index >= 5 && mow.top) {
-  const zEn = z => { const x = z.toLowerCase(); return z === 'Title' || (x.includes('champion') && !x.includes('league')) ? 'title' : x.includes('champions league') ? 'Champions League' : x.includes('europa league') ? 'Europa League' : x.includes('conference') ? 'Conference League' : x.includes('relegation') ? 'survival' : 'top-place'; }, sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
+  const zEn = z => ({title: 'title', champions: 'Champions League', europa: 'Europa League', conference: 'Conference League', relegation: 'survival', 'relegation-playoff': 'survival', playoff: 'play-off'})[z] || 'top-place', sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
   add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: between a home and an away win, ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points.`],
     [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında ${mow.top.name} için ${sw} puanlık fark var.`], '/sim/?league=' + mow.league, null, {value: sw, label: 'points of ' + mow.top.name + '\'s ' + zEn(mow.top.zone) + ' chance at stake'});
 }

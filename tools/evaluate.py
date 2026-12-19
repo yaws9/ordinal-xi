@@ -32,9 +32,16 @@ TOP5 = {'england', 'spain', 'germany', 'italy', 'france'}
 TOP10 = TOP5 | {'portugal', 'belgium', 'netherlands', 'turkey', 'greece'}
 FROM = 2015
 PERIODS = {'tune': (2015, 2020), 'select': (2021, 2023), 'check': (2024, 2100)}
-MODEL_VERSION = 'ordinal-xi-archive-v3'
+MODEL_VERSION = 'ordinal-xi-archive-v4'
 V2 = {'cup_home': CUP_HOME, 'margin': True}
-PRODUCTION = {**V2, 'regress': SEASON_PULL}
+V3 = {**V2, 'regress': 0.10}
+# Season boundaries per league, as model.py found and published them (web/league-seasons.json).
+BREAKS = json.loads((WEB / 'league-seasons.json').read_text()) if (WEB / 'league-seasons.json').exists() else {}
+PRODUCTION = {**V2, 'regress': SEASON_PULL, 'pull': 'division', 'breaks': BREAKS}
+# Gate: clubs that change division must not be systematically over- or underrated. Mean (actual -
+# expected score) over their first 10 league matches in the new division, for promoted and for
+# relegated clubs; a model outside +-0.04 is not published (v3 was at -0.065 for promoted clubs).
+GATE = 0.04
 ident = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
 
 
@@ -51,13 +58,42 @@ def load(club_file):
     order by week_start,date,home_ident,away_ident""").fetchall()
 
 
-def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margin_cap=None):
+def break_months(rows):
+    """Each league's off-season month, from the data: the month before the one in which clubs new to
+    the division (promoted, relegated, or back after 150+ days away from it) most often play their
+    first match in it. This follows the real season boundary even where a winter break is longer
+    than the summer one; leagues with too little evidence keep July."""
+    seen, firsts = {}, defaultdict(lambda: [0] * 13)
+    for r in rows:
+        if r[7] != 'national' or not r[6] or r[1].year < 1995: continue
+        for t in (r[2], r[3]):
+            k = (t, r[6]); prev = seen.get(k)
+            if prev is not None and (r[1] - prev).days > 150: firsts[r[6]][r[1].month] += 1
+            seen[k] = r[1]
+    return {c: (max(range(1, 13), key=lambda m: v[m]) - 2) % 12 + 1 for c, v in firsts.items() if sum(v) >= 10}
+
+
+def league_season(day, brk):
+    return day.year if day.month > brk else day.year - 1
+
+
+def tier(comp):
+    return int(comp.rsplit('-', 1)[1]) if comp[-2:-1] == '-' and comp[-1].isdigit() else 1
+
+
+def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margin_cap=None, pull='country', moves=None, breaks=None, drop=0.0):
+    """pull='country' (v3): every club's own rating x(1-regress) on 1 July, i.e. toward its country's level.
+    pull='division' (v4): at the first league match of its league's new season, a club moves `regress` of
+    the way toward the average of its current division (seasons follow each league's own calendar).
+    pull='previous': the same toward the division it played in last season. `moves`, if a list, collects
+    (direction, expected, actual) for the first 10 league matches after a change of division."""
     """Pre-match estimates of every scored match: (day, competition, home E, outcome 0/1/2, home ident, away ident)."""
     rating, league = defaultdict(float), defaultdict(float)
     home_hist = defaultdict(lambda: deque(maxlen=20))
     seen = defaultdict(int)
     out = []
     week, team_ch, league_ch, resid, season = None, defaultdict(float), defaultdict(float), [], None
+    div, lsid, members, moved = {}, {}, defaultdict(set), {}
 
     def flush():
         for t, d in team_ch.items(): rating[t] += d
@@ -69,11 +105,33 @@ def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margi
         if wk != week:
             flush(); week = wk
             s = day.year if day.month >= 7 else day.year - 1
-            if regress and season is not None and s != season:
+            if regress and pull == 'country' and season is not None and s != season:
                 for t in rating: rating[t] *= 1 - regress
             season = s
         if ft == 'P' and not penalties:
             continue
+        if level == 'national' and comp and (pull != 'country' or moves is not None):
+            for t in (h, a):
+                sid = league_season(day, (breaks or {}).get(comp, 6))
+                prev = div.get(t)
+                if prev != comp:
+                    if prev is not None:
+                        members[prev].discard(t)
+                        moved[t] = [1 if tier(comp) < tier(prev) else -1 if tier(comp) > tier(prev) else 0, 0]
+                        # Relegated clubs lose players: `drop` of the way to the new division's average at once.
+                        if drop and tier(comp) > tier(prev):
+                            others = [rating[o] for o in members[comp]]
+                            if others:
+                                m = sum(others) / len(others)
+                                rating[t] = m + (1 - drop) * (rating[t] - m)
+                    members[comp].add(t); div[t] = comp
+                if regress and pull != 'country' and lsid.get(t) is not None and sid != lsid[t]:
+                    ref = members[comp] if pull == 'division' else members.get(prev or comp, members[comp])
+                    others = [rating[o] for o in ref if o != t]
+                    if others:
+                        m = sum(others) / len(others)
+                        rating[t] = m + (1 - regress) * (rating[t] - m)
+                lsid[t] = sid
         y = 0.5 if ft == 'P' else (1 + (gh > ga) - (gh < ga)) / 2
         cross = level == 'international' and hc != ac
         home = 65.0
@@ -85,6 +143,11 @@ def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margi
         e = 1 / (1 + 10 ** (-diff / 400))
         if day.year >= FROM and seen[h] >= 10 and seen[a] >= 10 and ft != 'P':
             out.append((day.isoformat(), comp, e, 0 if gh > ga else 1 if gh == ga else 2, h, a))
+        if moves is not None and level == 'national' and ft != 'P':
+            for t, ex, res in ((h, e, y), (a, 1 - e, 1 - y)):
+                mv = moved.get(t)
+                if mv and mv[0] and mv[1] < 10 and day.year >= FROM:
+                    moves.append((mv[0], ex, res)); mv[1] += 1
         mult = margin_weight(gh, ga) if margin and ft != 'P' else 1.0
         if margin_cap: mult = min(mult, margin_cap)
         gain = 12 * (y - e) * mult
@@ -129,6 +192,16 @@ def score(preds, prior=None):
     return {k: fmt(v) for k, v in acc.items()}, {k: fmt(v) for k, v in sorted(years.items())}
 
 
+def move_bias(mv):
+    out = {}
+    for d, key in ((1, 'promoted'), (-1, 'relegated')):
+        x = [r - e for dd, e, r in mv if dd == d]
+        if x:
+            m = sum(x) / len(x); sd = math.sqrt(sum((v - m) ** 2 for v in x) / len(x))
+            out[key] = {'matches': len(x), 'bias': round(m, 4), 'ci95': round(1.96 * sd / math.sqrt(len(x)), 4)}
+    return out
+
+
 def check_published(preds):
     """The production replay must reproduce the expectations stored in the published archive."""
     stored = {}
@@ -150,24 +223,26 @@ def check_published(preds):
 
 VARIANTS = [
     ('model v1', {}),
-    ('home edge 30 in European cups', {'cup_home': 30}),
-    ('home edge 50 in European cups', {'cup_home': 50}),
     ('home edge 65 in European cups', {'cup_home': 65}),
     ('goal margin counts', {'margin': True}),
     ('model v2', V2),
-    ('v2 with goal weight capped at 1.5', {**V2, 'margin_cap': 1.5}),
-    ('v2 with goal weight capped at 1.25', {**V2, 'margin_cap': 1.25}),
-    ('v2 + 5% pull to league level each season', {**V2, 'regress': 0.05}),
-    ('v2 + 10% pull each season (model v3)', PRODUCTION),
-    ('v2 + 15% pull each season', {**V2, 'regress': 0.15}),
-    ('v2 + 20% pull each season', {**V2, 'regress': 0.20}),
-    ('v3 + shootouts rated as draws', {**PRODUCTION, 'penalties': True}),
+    ('model v3: 10% pull to the country level each 1 July', V3),
+    ('v2 + 5% pull to the division average', {**PRODUCTION, 'regress': 0.05}),
+    ('model v4: 10% pull to the division average', PRODUCTION),
+    ('v2 + 15% pull to the division average', {**PRODUCTION, 'regress': 0.15}),
+    ('v2 + 20% pull to the division average', {**PRODUCTION, 'regress': 0.20}),
+    ('v4, pull toward last season\'s division', {**PRODUCTION, 'pull': 'previous'}),
+    ('v4 + relegated clubs 20% to the new division at once', {**PRODUCTION, 'drop': 0.2}),
+    ('v4 + relegated clubs 40% to the new division at once', {**PRODUCTION, 'drop': 0.4}),
+    ('v4 + shootouts rated as draws', {**PRODUCTION, 'penalties': True}),
 ]
 
 
 def main(src):
     rows = load(src)
-    prod = replay(rows, **PRODUCTION)
+    if not BREAKS: sys.exit('evaluate.py: web/league-seasons.json missing (written by model.py)')
+    moves = []
+    prod = replay(rows, **PRODUCTION, moves=moves)
     compared = check_published(prod)
     counts = [0, 0, 0]
     for p in prod: counts[p[3]] += 1
@@ -197,7 +272,8 @@ def main(src):
         return [sum((p[i] - (i == o)) ** 2 for i in range(3)) for day, _, e, o, _, _ in preds for p in [probs(day, e)]]
     variants, first = [], None
     for name, kw in VARIANTS:
-        preds = prod if kw == PRODUCTION else [x for x in replay(rows, **kw) if (x[0], x[4], x[5]) in keys]
+        mv = moves if kw == PRODUCTION else []
+        preds = prod if kw == PRODUCTION else [x for x in replay(rows, **kw, moves=mv) if (x[0], x[4], x[5]) in keys]
         res = groups if kw == PRODUCTION else score(preds)[0]
         b = per_match(preds)
         if first is None: first = b
@@ -210,12 +286,16 @@ def main(src):
         for k, (n, s1, s2) in acc.items():
             m = s1 / n; sd = math.sqrt(max(s2 / n - m * m, 0))
             sig[k] = round(1.96 * sd / math.sqrt(n), 5)
-        variants.append({'variant': name, **{k: v for k, v in kw.items()}, 'scores': res, 'ci95': sig})
+        variants.append({'variant': name, **{k: v for k, v in kw.items() if k != 'breaks'}, 'scores': res, 'ci95': sig, 'moves': move_bias(mv)})
         print(name, {k: res[k]['brier'] for k in ('all', 'tune', 'select', 'check', 'cups')}, flush=True)
     base = variants[0]['scores']
     for v in variants:
         v['vsV1'] = {k: round(v['scores'][k]['brier'] - base[k]['brier'], 5) for k in base if k in v['scores']}
     assert all(v['scores']['all']['matches'] == len(prod) for v in variants), 'variants scored on different matches'
+    gate = move_bias(moves)
+    if any(abs(g['bias']) > GATE for g in gate.values()):
+        sys.exit(f'evaluate.py: clubs changing division are miscalibrated {gate}; nothing written')
+    backtest['divisionChanges'] = {**gate, 'gate': GATE}
     (WEB / 'method').mkdir(exist_ok=True)
     (WEB / 'method' / 'backtest.json').write_text(json.dumps(backtest, separators=(',', ':')))
     (WEB / 'method' / 'experiments.json').write_text(json.dumps({'date': date.today().isoformat(), 'model': MODEL_VERSION,

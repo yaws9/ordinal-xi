@@ -22,7 +22,7 @@ test('estimates follow the live table and freeze at kickoff',async()=>{
  const {ratingTable}=await import('./predictions.mjs');
  const live={updatedAt:'2026-12-08T10:00:00Z',clubs:{through:'2026-12-07',baselineDate:'2026-12-01',rows:[['Arsenal FC','england',1900,0,0,65,'a'],['Chelsea','england',1700,0,0,65,'b']]}};
  const t=ratingTable(live);assert.equal(t.source,'live');assert.equal(t.date,'2026-12-07');
- const p=prediction(fixture,now,t);assert.equal(p.homeElo,1900);assert.equal(p.ratedAt,'2026-12-08T10:00:00Z');assert.equal(p.model,'ordinal-xi-v3-live');
+ const p=prediction(fixture,now,t);assert.equal(p.homeElo,1900);assert.equal(p.ratedAt,'2026-12-08T10:00:00Z');assert.equal(p.model,'ordinal-xi-v4-live');
  assert.equal(prediction({...fixture,status:'1H'},Date.parse(fixture.date)+60000,t),null);
  const f=prediction({...fixture,status:'1H'},Date.parse(fixture.date)+60000,t,{atKickoff:true});assert.ok(f.frozen);assert.equal(f.homeElo,1900);
  assert.equal(ratingTable(null).source,'archive');
@@ -36,7 +36,7 @@ import {scoreForecasts} from './api-db.mjs';
 import {logForecasts} from './live.mjs';
 test('forecast log: fixed estimates are inserted once and scored with Brier, log loss and hit rate',async()=>{
  const sent=[];const db={prepare:()=>({bind:(...a)=>a}),batch:async rows=>{sent.push(...rows)}};
- const frozen={items:{10:{frozen:true,expectedHome:.6,drawRate:.25,model:'ordinal-xi-v3-live',homeId:'h',awayId:'a',capturedAt:'2026-12-20T15:00:00Z'},11:{expectedHome:.5,drawRate:.25,capturedAt:'x'}},changed:false};
+ const frozen={items:{10:{frozen:true,expectedHome:.6,drawRate:.25,model:'ordinal-xi-v4-live',homeId:'h',awayId:'a',capturedAt:'2026-12-20T15:00:00Z'},11:{expectedHome:.5,drawRate:.25,capturedAt:'x'}},changed:false};
  assert.equal(await logForecasts(db,frozen,1),1);assert.equal(sent.length,1);assert.equal(sent[0][0],10);
  assert.ok(Math.abs(sent[0][3]+sent[0][4]+sent[0][5]-1)<1e-12);
  assert.equal(await logForecasts(db,frozen,2),0);   // already logged

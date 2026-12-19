@@ -8,5 +8,5 @@ year = meta['clubs'][-1]
 snapshot = json.loads((root / f'web/clubs-{year}.json').read_text())
 rates = json.loads((root / 'web/draw-clubs.json').read_text())
 rows = {r[6]: r for r in snapshot['rows'] + list(snapshot.get('cupRatings', {}).values())}
-data = {'date': snapshot['date'], 'drawRate': rates[year], 'rows': list(rows.values()), 'leagueLevels': snapshot.get('leagueLevels', {})}
+data = {'date': snapshot['date'], 'drawRate': rates[year], 'rows': list(rows.values()), 'leagueLevels': snapshot.get('leagueLevels', {}), 'divisions': snapshot.get('divisions', {}), 'clubDivision': snapshot.get('clubDivision', {})}
 (root / 'live-runtime/worker/ratings.mjs').write_text('export default ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n')

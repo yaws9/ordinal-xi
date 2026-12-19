@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
 import ratings from '../live-runtime/worker/ratings.mjs';
 import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
+import {prepare, seedOf, play as engine, zoneGroups, share} from '../web/sim-engine.mjs';
 
 const [OUT = 'sim-out', N = '20000', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
 const RUNS = Number(N), K = 12, FINAL = new Set(['FT', 'AET', 'PEN', 'AWD', 'WO']), DEAD = new Set(['CANC', 'ABD']);
@@ -71,31 +72,16 @@ for (const league of SIM_LEAGUES) {
   }
   const left = open.map(m => [pos.get(m.home.id), pos.get(m.away.id)]);
   const n = teams.length;
-  const seed = league * 1000003 + Number(src.fixturesAt?.slice(0, 10).replace(/-/g, '') || 0);
-  // One simulation of the rest of the season; `fixed` pins results (1 / 0.5 / 0) by fixture index.
-  function play(runs, fixed = {}, s = seed) {
-    const rand = rng(s), counts = teams.map(() => new Array(n).fill(0)), pts = new Float64Array(n), hist = teams.map(() => new Map());
-    for (let run = 0; run < runs; run++) {
-      const p = teams.map(t => t.points), g = teams.map(t => t.gd), e = teams.map(t => t.elo);
-      for (let k = 0; k < left.length; k++) {
-        const [h, a] = left[k];
-        const ex = 1 / (1 + 10 ** (-(e[h] - e[a] + teams[h].home) / 400)), d = 4 * drawRate * ex * (1 - ex);
-        // Every match draws the same random numbers whether or not its result is pinned, so runs with
-        // different pinned results share everything else (common random numbers).
-        const u = rand(), m1 = rand(), m2 = rand();
-        let out = fixed[k];
-        if (out == null) out = u < ex - d / 2 ? 1 : u < ex + d / 2 ? 0.5 : 0;
-        const margin = out === 0.5 ? 0 : 1 + (m1 < 0.4) + (m2 < 0.15);
-        if (out === 1) { p[h] += 3; g[h] += margin; g[a] -= margin; } else if (out === 0) { p[a] += 3; g[a] += margin; g[h] -= margin; } else { p[h]++; p[a]++; }
-        const delta = K * (out - ex) * (margin <= 1 ? 1 : margin === 2 ? 1.5 : (11 + margin) / 8); e[h] += delta; e[a] -= delta;
-      }
-      const order = [...teams.keys()].map(i => [p[i], g[i], rand(), i]).sort((x, y) => y[0] - x[0] || y[1] - x[1] || y[2] - x[2]);
-      order.forEach(([, , , i], place) => { counts[i][place]++; });
-      for (let i = 0; i < n; i++) { pts[i] += p[i]; hist[i].set(p[i], (hist[i].get(p[i]) || 0) + 1); }
-    }
+  // The shared engine (web/sim-engine.mjs): the page's scenario tool reproduces these numbers exactly.
+  const pubFixtures = open.map(m => [m.home.id, m.away.id]);
+  const prep = prepare(teams, pubFixtures), seed = seedOf(league, pubFixtures), ci = teams.map(t => prep.at.get(t.providerId));
+  const run = fixed => engine(prep, {runs: RUNS, fixed, drawRate, K, seed});
+  const tally = res => {
+    const counts = teams.map(() => new Array(n).fill(0)), pts = new Float64Array(n), hist = teams.map(() => new Map());
+    for (let r = 0; r < res.runs; r++) for (let i = 0; i < n; i++) { const j = r * n + ci[i], pl = res.place[j], p = res.points[j]; counts[i][pl - 1]++; pts[i] += p; hist[i].set(p, (hist[i].get(p) || 0) + 1); }
     return {counts, pts, hist};
-  }
-  const {counts, pts, hist} = play(RUNS);
+  };
+  const {counts, pts, hist} = tally(run({}));
   // Final points: most likely value, median, 50% and 90% ranges.
   const spread = h => {
     const xs = [...h.entries()].sort((a, b) => a[0] - b[0]), q = f => { let c = 0; for (const [v, k] of xs) { c += k; if (c >= f * RUNS) return v; } return xs.at(-1)[0]; };
@@ -119,9 +105,9 @@ for (const league of SIM_LEAGUES) {
     const [h, a] = left[k];
     const watch = contenders.filter(i => i === h || i === a);
     if (!watch.length) return;
-    const odds = [1, 0.5, 0].map(r => play(4000, {[k]: r}, seed + k + 1).counts);
+    const odds = [1, 0.5, 0].map(r => run({[k]: r}));
     keyMatches.push({home: m.home.id, away: m.away.id, date: m.date, round: m.round,
-      title: Object.fromEntries(contenders.map(i => [teams[i].providerId, odds.map(c => Math.round(c[i][0] / 4000 * 1000) / 1000)]))});
+      title: Object.fromEntries(contenders.map(i => [teams[i].providerId, odds.map(res => Math.round(share(res, ci[i], [1]) * 1000) / 1000)]))});
   });
   // Zones from the official table: ranks sharing a description (title, Europe, relegation...).
   const zones = [];
@@ -134,18 +120,18 @@ for (const league of SIM_LEAGUES) {
   // European place, relegation) the share of that zone that changes hands between a home win and an
   // away win is summed over all clubs and halved; the index is the largest of these, in percentage
   // points (0-100), and names its zone.
-  const zoneSets = [{label: 'Title', ranks: [1]}, ...zones];
+  // Zones grouped as the page shows them (1st and 2nd are both "Champions League", not two zones).
+  const zoneSets = zoneGroups(zones);
   const importance = [];
   open.forEach((m, k) => {
     if (Date.parse(m.date) <= Date.now() || (rounds.length && !rounds.includes(m.round))) return;
-    const [hw, , aw] = [1, 0.5, 0].map(r => play(3000, {[k]: r}, seed + 7919).counts);
-    const share = (c, i, z) => z.ranks.reduce((s, r) => s + c[i][r - 1], 0) / 3000;
+    const hw = run({[k]: 1}), aw = run({[k]: 0});
     let total = 0, zoneMax = null, top = null;
     const byZone = {};
     for (const z of zoneSets) {
       let moved = 0;
-      for (let i = 0; i < n; i++) { const dlt = share(hw, i, z) - share(aw, i, z); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.label, swing: Math.round(dlt * 1000) / 1000}; }
-      byZone[z.label] = Math.round(moved / 2 * 1000) / 1000; if (moved / 2 > total) { total = moved / 2; zoneMax = z.label; }
+      for (let i = 0; i < n; i++) { const dlt = share(hw, ci[i], z.ranks) - share(aw, ci[i], z.ranks); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.key, swing: Math.round(dlt * 1000) / 1000}; }
+      byZone[z.key] = Math.round(moved / 2 * 1000) / 1000; if (moved / 2 > total) { total = moved / 2; zoneMax = z.key; }
     }
     importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, homeArchive: teams[left[k][0]].archiveId, awayArchive: teams[left[k][1]].archiveId,
       date: m.date, round: m.round, index: Math.round(total * 1000) / 10, zone: zoneMax, byZone, top: top && {...top, archiveId: teams.find(t => t.providerId === top.team)?.archiveId}});
