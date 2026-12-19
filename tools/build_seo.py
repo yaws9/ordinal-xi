@@ -352,6 +352,8 @@ def main(live_path=None):
               '/method/': ('Method and accuracy of the Elo model | Ordinal XI Football', 'The full Ordinal XI Elo model, its parameters and an out-of-sample accuracy test since 2015.'),
               '/coverage/': ('Data coverage | Ordinal XI Football', 'What the Ordinal XI archive covers and what is still missing, league by league.'),
               '/performance/': ('Live model performance | Ordinal XI', 'Every Ordinal XI pre-match estimate is stored at kickoff and never changed. Brier score, hit rate and calibration of the stored estimates.'),
+              '/ordinal-index/': ('Ordinal Index — clubs at their best and worst | Ordinal XI', 'Every club\'s rating today as a percentile of its own history since 1976: which clubs are at their best, at their worst, furthest from their peak.'),
+              '/dynasties/': ('Dynasties — the strongest eras in football | Ordinal XI', 'The strongest 1, 3, 5 and 10-year spells of every club since 1976, era-adjusted, and the weeks each club spent as the world\'s number one.'),
               '/changelog/': ('Model changelog | Ordinal XI', 'Every change to the Ordinal XI Elo model, why it was made and what it did to the ratings.'),
               '/about/': ('About | Ordinal XI Football', 'Ordinal XI measures the strength of every club and national team with one Elo model, from 1950 to today.'),
               '/world/': ('World football database | Ordinal XI Football', 'Leagues, teams and matches from around the world.'),

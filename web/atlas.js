@@ -345,6 +345,30 @@ function renderFav(){
  const list=$('favList');list.replaceChildren();
  for(const id of favorites){if(!catalog.has(id)||(federationBoard&&!inFederation(id)))continue;const row=document.createElement('div');row.className='favrow';const b=btn((selected.includes(id)?'✓ ':'+ ')+names(id),()=>choose(id));b.disabled=selected.length>=6&&!selected.includes(id);row.append(b,starButton(id));list.append(row)}
  if(!list.children.length)list.textContent=t('Star a team in the ranking to save it here.','Sıralamada yıldızladığın takımlar burada görünür.');
+ myWeek();
+}
+// "My week": for each favourite club, its rating, recent form, place move in Europe, title chance and
+// next match with the pre-match estimate. Only for the current year of the club ranking.
+const SIM_OF={england:39,spain:140,italy:135,germany:78,france:61,portugal:94,netherlands:88,belgium:144,turkey:203,greece:197};
+let weekFeed=null;const simFeeds={};
+async function myWeek(){
+ let box=document.getElementById('myWeek');
+ const favs=[...favorites].filter(id=>catalog.has(id)).slice(0,6);
+ if(mode!=='clubs'||place||!archive||$('year').value!==String(meta[mode].at(-1))||!favs.length){box?.remove();return}
+ if(!box){box=document.createElement('section');box.id='myWeek';box.className='side myWeek';$('favList').closest('section')?.after(box)}
+ weekFeed??=fetch('/api/fixtures?window=week').then(r=>r.ok?r.json():{fixtures:[]}).catch(()=>({fixtures:[]}));
+ const feed=await weekFeed,now=Date.now(),row=new Map(archive.rows.map(r=>[r[6],r]));
+ const items=await Promise.all(favs.map(async id=>{
+  const r=row.get(id),f5=forms?.[id]?.[1],mv=dailyCache?.rankMoves?.[id],lg=SIM_OF[r?.[1]];
+  let title=null;if(lg){simFeeds[lg]??=fetch('/api/db/sim/'+lg).then(x=>x.ok?x.json():null).catch(()=>null);const sim=await simFeeds[lg];const me=sim?.teams?.find(x=>x.archiveId===id);if(me)title=me.positions?.[0]}
+  const next=(feed.fixtures||[]).filter(m=>m.status==='NS'&&Date.parse(m.date)>now&&m.prediction&&(m.prediction.homeId===id||m.prediction.awayId===id)).sort((a,b)=>a.date.localeCompare(b.date))[0];
+  return {id,r,f5,mv,title,next};
+ }));
+ const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
+ box.innerHTML='<h2>'+t('My week','Haftam')+'</h2>'+items.map(({id,r,f5,mv,title,next})=>{
+  const bits=[];if(r)bits.push(r[2].toFixed(1)+' Elo');if(f5!=null)bits.push(t('last 5: ','son 5: ')+sg(f5));if(mv&&mv[0]!==mv[1])bits.push((mv[0]>mv[1]?'▲':'▼')+Math.abs(mv[0]-mv[1])+t(' in Europe',' Avrupa\'da'));if(title!=null&&title>=0.001)bits.push(t('title ','şampiyonluk ')+(title*100).toFixed(1)+'%');
+  let nx='';if(next){const p=next.prediction,home=p.homeId===id,e=p.expectedHome,d=4*p.drawRate*e*(1-e),w=Math.round(100*(home?e-d/2:1-e-d/2));nx='<small>'+t('Next: ','Sıradaki: ')+(home?next.away.name:'@ '+next.home.name)+' · '+new Intl.DateTimeFormat(atlasLocale,{weekday:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(next.date))+' · '+t('win ','galibiyet ')+w+'%</small>'}
+  return '<div class="weekRow"><a href="'+profileLink(mode,id,$('year').value)+'">'+names(id)+'</a><span>'+bits.join(' · ')+'</span>'+nx+'</div>'}).join('');
 }
 function picker(){
  const s=fold($('findTeam').value);const items=[...catalog.values()].filter(([id,n,c])=>fold(n).includes(s)&&(!federationBoard||inFederation(id))&&(s||!place||c===place||(archive?.secondTiers?.[place]||[]).includes(id))).sort((a,b)=>Number(favorites.has(b[0]))-Number(favorites.has(a[0]))||a[1].localeCompare(b[1])).slice(0,24);

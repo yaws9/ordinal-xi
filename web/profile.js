@@ -118,7 +118,8 @@ async function renderSnapshot(){
  const weeks=(historyData||[]).filter(p=>p[0]!==liveWeek).map(p=>p[1]/10);
  if(weeks.length>=52){const below=weeks.filter(v=>v<elo).length,pc=Math.floor(100*below/weeks.length),ord=n=>atlasLocale==='tr'?n+'.':n+(n%10===1&&n%100!==11?'st':n%10===2&&n%100!==12?'nd':n%10===3&&n%100!==13?'rd':'th');
   const since=weekDate(Math.max(1,historyData[0][0])).slice(0,4),nW=weeks.length.toLocaleString(atlasLocale);
-  cells.push([t('Ordinal Index','Ordinal Endeksi'),ord(pc),t('Stronger than '+pc+'% of its '+nW+' weeks since '+since,'Kendi tarihine göre yüzdelik: '+since+'–bugün, '+nW+' hafta')]);}
+  const band=[[99,'Historic peak','Tarihî zirve'],[95,'Exceptional','Olağanüstü'],[80,'Strong','Güçlü'],[50,'Above average','Ortalamanın üstü'],[20,'Below average','Ortalamanın altı'],[5,'Weak','Zayıf'],[0,'Historic low','Tarihî dip']].find(b=>pc>=b[0]);
+  cells.push([t('Ordinal Index','Ordinal Endeksi'),ord(pc)+' · '+t(band[1],band[2]),t('Stronger than '+pc+'% of its '+nW+' weeks since '+since,'Kendi tarihine göre yüzdelik: '+since+'–bugün, '+nW+' hafta')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.push(titleCell);
  const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const [l,v,d] of cells)grid.append(fact(l,v,d,'snapFact'));box.append(grid)};

@@ -421,7 +421,7 @@ function socialLinks(){
 function siteMenu(){
  const t=atlasTranslate;
  return [
-  [t('Rankings','Sıralamalar'),'/',[[t('Clubs','Kulüpler'),'/'],[t('National teams','Millî takımlar'),'/nations/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
+  [t('Rankings','Sıralamalar'),'/',[[t('Clubs','Kulüpler'),'/'],[t('National teams','Millî takımlar'),'/nations/'],[t('Ordinal Index','Ordinal Endeksi'),'/ordinal-index/'],[t('Dynasties','Hanedanlar'),'/dynasties/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
   [t('Matches','Maçlar'),'/live/',[[t('Live & results','Canlı ve sonuçlar'),'/live/'],[t('World football','Dünya futbolu'),'/world/']]],
   [t('Competitions','Ligler ve kupalar'),'/#directory',[[t('Leagues','Ligler'),'/#directory'],[t('European & world cups','Avrupa ve dünya kupaları'),'/cups/']]],
   [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Hoca sıralaması'),'/coaches/']]],

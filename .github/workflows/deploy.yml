@@ -26,7 +26,7 @@ jobs:
           curl -fsS https://ordinal-xi.yaws99.workers.dev/api/elo/live -o /tmp/live-elo.json || true
           python tools/build_cards.py /tmp/live-elo.json
       - name: Search-engine pages, sitemap (built from the archive and live Elo, not committed)
-        run: python tools/build_seo.py /tmp/live-elo.json
+        run: python tools/build_history_rankings.py && python tools/build_seo.py /tmp/live-elo.json
       - name: Quality gate (a failure stops the deploy)
         run: node tools/qa.mjs
       - name: Stamp the data version (cache key for archive files)
