@@ -54,7 +54,7 @@ async function directory(){
   const f=$('filter').value.trim().toLocaleLowerCase(atlasLocale),box=$('directory');box.replaceChildren();
   const groups=new Map();for(const l of leagues){if(f&&!(l.name+' '+(l.country||'')).toLocaleLowerCase(atlasLocale).includes(f))continue;const c=l.country||tr('International','Uluslararası');if(!groups.has(c))groups.set(c,[]);groups.get(c).push(l)}
   for(const [country,list] of [...groups].sort((a,b)=>a[0].localeCompare(b[0],atlasLocale))){
-   const d=node('details','','world-country');if(f)d.open=true;const s=node('summary');if(list[0].flag)s.append(logo(list[0].flag));s.append(node('span',country),node('small',list.length+' '+tr('leagues','lig')));
+   const d=node('details','','world-country');if(f)d.open=true;const s=node('summary');if(list[0].flag)s.append(logo(list[0].flag));s.append(node('span',country),node('small',countText(list.length,tr('leagues','lig'))));
    const inner=node('div');for(const l of list)inner.append(link(l.name,leagueUrl(l.id),logo(l.logo)));d.append(s,inner);box.append(d);
   }
   if(!box.children.length)box.append(node('p',leagues.length?tr('Nothing matches this filter.','Bu süzgece uyan bir şey yok.'):tr('The directory fills as matches are collected.','Maçlar toplandıkça liste dolacak.')));

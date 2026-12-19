@@ -29,7 +29,7 @@
    if(updated)status.append(' · '+tr('Oldest update: ','En eski güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'short',timeStyle:'short'}).format(new Date(updated)));
    for(const m of rows){
     const card=n('article','','fixture-card');const time=n('time',new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(m.date)));time.dateTime=m.date;
-    card.append(time,n('strong',m.home.name+' — '+m.away.name),n('span',(m.goals.home??'–')+' : '+(m.goals.away??'–')+' · '+m.status+(m.elapsed!=null?' '+m.elapsed+'′':''),['1H','HT','2H','ET','BT','P','LIVE'].includes(m.status)?'is-live':''));
+    card.append(time,n('strong',m.home.name+' — '+m.away.name),n('span',(m.goals.home??'–')+' : '+(m.goals.away??'–')+' · '+statusLabel(m.status,m.elapsed),['1H','HT','2H','ET','BT','P','LIVE'].includes(m.status)?'is-live':''));
     if(m.prediction){const p=m.prediction;card.append(oddsBar(wdl(p.expectedHome,p.drawRate),['1 · '+m.home.name,'X · '+tr('Draw','Beraberlik'),'2 · '+m.away.name]));card.append(n('small',predictionNote(p)));}
     else card.append(n('small',tr('Pre-match estimate unavailable: no verified pre-kickoff rating match.','Maç öncesi tahmin yok: başlangıçtan önce doğrulanmış puan eşleşmesi bulunmuyor.')));
     list.append(card);

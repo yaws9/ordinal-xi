@@ -26,7 +26,7 @@ jobs:
           curl -fsS https://ordinal-xi.yaws99.workers.dev/api/elo/live -o /tmp/live-elo.json || true
           python tools/build_cards.py /tmp/live-elo.json
       - name: Stamp the data version (cache key for archive files)
-        run: echo "{\"v\":\"${GITHUB_SHA::12}\"}" > web/data-version.json
+        run: echo "{\"v\":\"${GITHUB_SHA::12}\",\"archive\":\"$(jq -r .through web/method/backtest.json)\",\"built\":\"$(date -u +%Y-%m-%dT%H:%MZ)\"}" > web/data-version.json
       - run: git diff --exit-code -- live-runtime/worker/ratings.mjs live-runtime/worker/permanent.mjs live-runtime/worker/verified-results.mjs
         name: Worker data matches web/ (run build_cloudflare.py and commit if this fails)
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

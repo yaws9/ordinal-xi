@@ -238,8 +238,12 @@ function competitionName(name){
  if(regions[name])return new Intl.DisplayNames(atlasLocale,{type:'region'}).of(regions[name]);
  const legacy={'england-3':'EFL League One','england-4':'EFL League Two','turkey-2':'Trendyol 1. Lig','england-2':'EFL Championship','ddr':'DDR-Oberliga','Copa Lib':'Copa Libertadores','Copa Sud':'Copa Sudamericana','UEFA ITC':'UEFA Intertoto Cup','UEFA SC':'UEFA Super Cup','Fifa Club':'FIFA Club World Cup','AFC CL':'AFC Champions League','AFC Pokal':'AFC Cup'};
  const homeNations={scotland:atlasTranslate('Scotland','İskoçya'),wales:atlasTranslate('Wales','Galler'),'northern-ireland':atlasTranslate('Northern Ireland','Kuzey İrlanda')};
- const code=regionByName.get(normalizeCountry(name));
- return legacy[name]||homeNations[name]||(code?.length===2?new Intl.DisplayNames(atlasLocale,{type:'region'}).of(code.toUpperCase()):name)||'—';
+ const slugCodes={'macedonia-fyr':'MK','north-macedonia':'MK','korea-republic':'KR','china-pr':'CN','czech-republic':'CZ','bosnia-herzegovina':'BA','ir-iran':'IR','usa':'US','cote-d-ivoire':'CI','congo-dr':'CD','russia':'RU','republic-of-ireland':'IE'};
+ const historic={'serbia-and-montenegro':atlasTranslate('Serbia and Montenegro','Sırbistan ve Karadağ'),'yugoslavia':atlasTranslate('Yugoslavia','Yugoslavya'),'ussr':atlasTranslate('Soviet Union','Sovyetler Birliği'),'czechoslovakia':atlasTranslate('Czechoslovakia','Çekoslovakya'),'east-germany':atlasTranslate('East Germany','Doğu Almanya')};
+ const code=slugCodes[name]||regionByName.get(normalizeCountry(name));
+ // Never show a raw slug: unknown ones become "Words With Capitals".
+ const pretty=String(name||'').includes('-')||/^[a-z]/.test(name||'')?String(name).split('-').map(w=>w==='and'||w==='of'?w:w.charAt(0).toUpperCase()+w.slice(1)).join(' '):name;
+ return legacy[name]||homeNations[name]||historic[name]||(code?.length===2?new Intl.DisplayNames(atlasLocale,{type:'region'}).of(code.toUpperCase()):pretty)||'—';
 }
 function orderByColumn(rows,state,get){
  if(state.col==null)return rows;
@@ -287,6 +291,15 @@ function leagueRows(snapshot,code){
 }
 
 const formWindows=[5,10,20,50,100];
+// "1 team" / "2 teams": English singular for counts; other languages use their own word as given.
+// Readable match states instead of provider codes (NS, FT, PST...).
+function statusLabel(code,elapsed){
+ const t=atlasTranslate,L={NS:t('Not started','Başlamadı'),TBD:t('Time to be confirmed','Saat belli değil'),'1H':t('1st half','1. yarı'),HT:t('Half-time','Devre arası'),'2H':t('2nd half','2. yarı'),ET:t('Extra time','Uzatma'),BT:t('Break','Ara'),P:t('Penalties','Penaltılar'),LIVE:t('Live','Canlı'),FT:t('Full time','Maç sonu'),AET:t('After extra time','Uzatmalar sonunda'),PEN:t('After penalties','Penaltılar sonunda'),PST:t('Postponed','Ertelendi'),CANC:t('Cancelled','İptal'),ABD:t('Abandoned','Yarıda kaldı'),SUSP:t('Suspended','Durduruldu'),INT:t('Interrupted','Ara verildi'),AWD:t('Awarded','Hükmen'),WO:t('Walkover','Hükmen')};
+ const live=['1H','2H','ET','LIVE'].includes(code)&&elapsed!=null;
+ return live?elapsed+'′':(L[code]||code);
+}
+const SINGULAR={teams:'team',leagues:'league',matches:'match',clubs:'club',coaches:'coach',seasons:'season'};
+function countText(n,word){return n.toLocaleString(atlasLocale)+' '+(atlasLocale==='en'&&n===1&&SINGULAR[word]?SINGULAR[word]:word)}
 function formLabel(size){return term('eloForm')+' · '+size}
 function insertFormCells(row,series){
  formWindows.forEach((size,i)=>{
@@ -351,4 +364,206 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
    return new Response(JSON.stringify(snap),{status:200,headers:{'content-type':'application/json'}});
   }catch{return response}
  };
+})();
+
+// ---------------------------------------------------------------------------------------------
+// Site chrome: one header (brand, six sections, search, language), one footer and a mobile tab bar
+// on every page. A page's own #nav stays as a second row for page tools (compare, coverage...),
+// minus links the main menu already has.
+// ---------------------------------------------------------------------------------------------
+const SLOGAN='Football, measured through time.';
+const CONTACT='ordinalxi.football@gmail.com';
+function siteMenu(){
+ const t=atlasTranslate;
+ return [
+  [t('Rankings','Sıralamalar'),'/',[[t('Clubs','Kulüpler'),'/'],[t('National teams','Millî takımlar'),'/nations/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
+  [t('Matches','Maçlar'),'/live/',[[t('Live & results','Canlı ve sonuçlar'),'/live/'],[t('World football','Dünya futbolu'),'/world/']]],
+  [t('Competitions','Ligler ve kupalar'),'/#directory',[[t('Leagues','Ligler'),'/#directory'],[t('European & world cups','Avrupa ve dünya kupaları'),'/cups/']]],
+  [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Hoca sıralaması'),'/coaches/']]],
+  [t('Analysis','Analizler'),'/sim/',[[t('Season simulation','Sezon simülasyonu'),'/sim/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
+  [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
+ ];
+}
+const withLang=href=>{if(atlasLocale==='en')return href;const u=new URL(href,location.origin);u.searchParams.set('lang',atlasLocale);return u.pathname+u.search+u.hash};
+function chromeEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function buildChrome(){
+ if(document.body.dataset.chrome)return;document.body.dataset.chrome='1';
+ if(!document.querySelector('link[href="/chrome.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href='/chrome.css';document.head.append(l)}
+ const t=atlasTranslate,path=location.pathname;
+ let header=document.querySelector('body>header');if(!header){header=document.createElement('header');document.body.prepend(header)}
+ const oldTop=header.querySelector('.top'),lang=document.getElementById('lang')||Object.assign(document.createElement('select'),{id:'lang'});
+ const pageNav=document.getElementById('nav')||Object.assign(document.createElement('nav'),{id:'nav'});
+ const top=chromeEl('div','top siteTop');
+ const brand=chromeEl('a','brand');brand.href=withLang('/');brand.setAttribute('aria-label','Ordinal XI — '+t('home','ana sayfa'));
+ const img=document.createElement('img');img.src='/brand/ordinal-xi.png';img.alt='';img.width=44;img.height=44;
+ const bt=chromeEl('span','brandText');bt.lang='en';bt.append(chromeEl('span','brandName','Ordinal XI'),chromeEl('small','',SLOGAN));brand.append(img,bt);
+ const menu=chromeEl('nav','mainnav');menu.id='mainnav';menu.setAttribute('aria-label',t('Main','Ana menü'));
+ const list=chromeEl('ul');
+ const here=p=>p!=='/'&&!p.startsWith('/#')&&path.startsWith(p.split('#')[0]);
+ for(const [label,href,items] of siteMenu()){
+  const li=chromeEl('li'),a=chromeEl('a','',label);a.href=withLang(href);
+  const active=items.some(([,h])=>here(h))||(href==='/'&&(path==='/'||path.startsWith('/team/')||path.startsWith('/leagues/')||path==='/nations/'));
+  if(active)a.setAttribute('aria-current','page');li.append(a);
+  if(items.length>1){const sub=chromeEl('ul','submenu');for(const [l,h] of items){const s=chromeEl('li'),x=chromeEl('a','',l);x.href=withLang(h);s.append(x);sub.append(s)}li.append(sub)}
+  list.append(li);
+ }
+ menu.append(list);
+ const search=chromeEl('button','searchButton');search.type='button';search.setAttribute('aria-label',t('Search clubs, coaches, leagues','Kulüp, hoca, lig ara'));search.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>'+t('Search','Ara')+'</span>';search.onclick=()=>openSearch();
+ const burger=chromeEl('button','menuButton');burger.type='button';burger.setAttribute('aria-controls','mainnav');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label',t('Menu','Menü'));burger.innerHTML='<span></span><span></span><span></span>';
+ burger.onclick=()=>{const open=document.body.classList.toggle('menuOpen');burger.setAttribute('aria-expanded',String(open))};
+ const tools=chromeEl('div','siteTools');const scope=document.getElementById('statScope');tools.append(search);if(scope)tools.append(scope);tools.append(lang,burger);
+ top.append(brand,menu,tools);
+ if(oldTop)oldTop.replaceWith(top);else header.prepend(top);
+ header.classList.add('siteHeader');
+ // The page's own links: second row, without what the main menu already offers.
+ pageNav.classList.add('subnav');header.append(pageNav);
+ const mainPaths=new Set(siteMenu().flatMap(([,h,items])=>[h,...items.map(i=>i[1])]).map(h=>h.split('#')[0]).filter(h=>h!=='/'));
+ mainPaths.add('/nations/');
+ const tidy=()=>{for(const a of pageNav.querySelectorAll('a')){let p;try{p=new URL(a.getAttribute('href'),location.href).pathname}catch{continue}
+   const dup=mainPaths.has(p)||(p==='/'&&!a.getAttribute('href').includes('#'))||a.getAttribute('href')==='#directory';a.hidden=dup}
+  pageNav.hidden=![...pageNav.children].some(c=>!c.hidden)};
+ tidy();new MutationObserver(tidy).observe(pageNav,{childList:true,subtree:true});
+ buildFooter();buildTabBar();
+ document.addEventListener('keydown',e=>{if(e.key==='/'&&!/input|textarea|select/i.test(document.activeElement?.tagName||'')){e.preventDefault();openSearch()}});
+}
+function buildFooter(){
+ const t=atlasTranslate;let f=document.querySelector('body>footer');if(!f){f=document.createElement('footer');document.body.append(f)}
+ f.className='siteFooter';f.replaceChildren();
+ const a=(label,href)=>{const x=chromeEl('a','',label);x.href=href.startsWith('http')||href.startsWith('mailto')?href:withLang(href);return x};
+ const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.lastChild.lang='en';
+ const updated=chromeEl('span','footUpdated');col1.append(updated);
+ const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
+ const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
+ f.append(col1,col2,col3);
+ const fmt=d=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium'}).format(new Date(d+'T12:00:00Z'));
+ Promise.all([fetch('/data-version.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('/api/db/status').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([v,s])=>{
+  const parts=[];if(v.archive)parts.push(t('Archive: ','Arşiv: ')+fmt(v.archive));
+  if(s.lastSuccess)parts.push(t('results feed: ','sonuç akışı: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(s.lastSuccess)));
+  updated.textContent=parts.join(' · ');
+ });
+}
+function buildTabBar(){
+ const t=atlasTranslate,bar=chromeEl('nav','tabBar');bar.setAttribute('aria-label',t('Quick links','Hızlı erişim'));
+ const icon={home:'<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>',rank:'<path d="M4 20V10h4v10zM10 20V4h4v16zM16 20v-7h4v7z"/>',live:'<circle cx="12" cy="12" r="4"/><path d="M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2"/>',search:'<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',fav:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'};
+ const items=[['home',t('Home','Ana sayfa'),'/'],['rank',t('Rankings','Sıralama'),'/#rankings'],['live',t('Live','Canlı'),'/live/'],['search',t('Search','Ara'),null],['fav',t('Favorites','Favoriler'),'/#favorites']];
+ for(const [k,label,href] of items){
+  const el=chromeEl(href?'a':'button');if(href)el.href=withLang(href);else{el.type='button';el.onclick=()=>openSearch()}
+  el.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">'+icon[k]+'</svg>';el.append(chromeEl('span','',label));
+  if(href&&(href==='/live/'?location.pathname.startsWith('/live/'):href==='/'&&location.pathname==='/'&&!location.hash))el.setAttribute('aria-current','page');
+  bar.append(el);
+ }
+ document.body.append(bar);document.body.classList.add('hasTabBar');
+}
+
+// ---------------------------------------------------------------------------------------------
+// Search: clubs, national teams, coaches and leagues, with common short names (GS, Man Utd, Barça).
+// ---------------------------------------------------------------------------------------------
+const SEARCH_ALIASES={gs:'Galatasaray',cimbom:'Galatasaray',fb:'Fenerbahçe',fener:'Fenerbahçe',bjk:'Beşiktaş',bjk:'Beşiktaş',ts:'Trabzonspor',ibfk:'İstanbul Başakşehir','man utd':'Manchester United','man united':'Manchester United',mufc:'Manchester United',mu:'Manchester United','man city':'Manchester City',mcfc:'Manchester City',city:'Manchester City',barca:'FC Barcelona',barça:'FC Barcelona',fcb:'FC Barcelona',psg:'PSG','paris saint germain':'PSG','paris sg':'PSG',bayern:'Bayern München','bayern munich':'Bayern München',fcbayern:'Bayern München',juve:'Juventus FC',inter:'Inter','inter milan':'Inter',internazionale:'Inter','ac milan':'Milan',acm:'Milan',spurs:'Tottenham Hotspur',thfc:'Tottenham Hotspur',bvb:'Borussia Dortmund',dortmund:'Borussia Dortmund',gladbach:"Borussia M'gladbach",rma:'Real Madrid',real:'Real Madrid',atleti:'Atlético Madrid',atm:'Atlético Madrid','atletico':'Atlético Madrid',lfc:'Liverpool',cfc:'Chelsea',afc:'Arsenal FC',gunners:'Arsenal FC',wolves:'Wolverhampton Wanderers',toon:'Newcastle United',nufc:'Newcastle United',whu:'West Ham United',om:'Olympique Marseille',marseille:'Olympique Marseille',ol:'Olympique Lyon',lyon:'Olympique Lyon',leverkusen:'Bayer Leverkusen',b04:'Bayer Leverkusen',leipzig:'RB Leipzig',rbl:'RB Leipzig',scp:'Sporting CP',sporting:'Sporting CP',slb:'Benfica',fcp:'Porto',olympiacos:'Olympiakos Piraeus',ajax:'Ajax',psv:'PSV',feyenoord:'Feyenoord',celtic:'Celtic',rangers:'Rangers'};
+const SEARCH_LEAGUES=['argentina','australia','austria','belgium','brazil','chile','china-pr','colombia','croatia','czech-republic','denmark','ecuador','egypt','england','england-2','england-3','england-4','france','germany','greece','hungary','italy','japan','korea-republic','mexico','morocco','netherlands','norway','poland','portugal','romania','saudi-arabia','scotland','south-africa','spain','sweden','switzerland','turkey','turkey-2','ukraine','united-states','uruguay'];
+const LEAGUE_NAMES={england:'Premier League','england-2':'EFL Championship','england-3':'EFL League One','england-4':'EFL League Two',spain:'LaLiga',italy:'Serie A',germany:'Bundesliga',france:'Ligue 1',turkey:'Süper Lig','turkey-2':'1. Lig',portugal:'Liga Portugal',netherlands:'Eredivisie',belgium:'Pro League',greece:'Super League',scotland:'Premiership','united-states':'MLS','saudi-arabia':'Saudi Pro League',brazil:'Série A',argentina:'Liga Profesional',mexico:'Liga MX'};
+const searchFold=s=>String(s).toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+let searchData=null;
+async function loadSearchData(){
+ if(searchData)return searchData;
+ const j=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
+ const [clubs,nations,coaches]=await Promise.all([j('/history/clubs/teams.json'),j('/history/nations/teams.json'),j('/coach-data/index.json')]);
+ const year=new Date().getFullYear();
+ const items=[];
+ for(const [id,name,c] of clubs||[])items.push({kind:'club',name,sub:competitionName(c),href:profileLinkGlobal('clubs',id,year),key:searchFold(name)});
+ for(const [id,name] of nations||[])items.push({kind:'nation',name:atlasTranslate(name,name),sub:atlasTranslate('National team','Millî takım'),href:profileLinkGlobal('nations',id,year),key:searchFold(name)});
+ for(const [slug,name] of Object.entries(coaches?.names||{}))items.push({kind:'coach',name,sub:atlasTranslate('Coach','Hoca'),href:'/coaches/?'+new URLSearchParams({id:slug,lang:atlasLocale}),key:searchFold(name)});
+ for(const slug of SEARCH_LEAGUES){const country=competitionName(slug),name=(LEAGUE_NAMES[slug]?LEAGUE_NAMES[slug]+' · ':'')+country;items.push({kind:'league',name,sub:atlasTranslate('League','Lig'),href:withLang('/leagues/'+slug+'/'),key:searchFold(name+' '+slug)})}
+ for(const [slug,name] of [['champions-league','UEFA Champions League'],['europa-league','UEFA Europa League'],['conference-league','UEFA Conference League'],['libertadores','Copa Libertadores'],['world-cup','FIFA World Cup'],['euro','UEFA Euro']])items.push({kind:'league',name,sub:atlasTranslate('Cup','Kupa'),href:withLang('/cups/'+slug+'/'),key:searchFold(name+' '+slug+(slug==='champions-league'?' ucl cl sampiyonlar ligi':slug==='europa-league'?' uel avrupa ligi':''))});
+ return searchData=items;
+}
+function profileLinkGlobal(mode,id,year){return '/team/?'+new URLSearchParams({type:mode,id,year,lang:atlasLocale})}
+function searchRank(items,q){
+ const f=searchFold(q);if(!f)return [];
+ const alias=SEARCH_ALIASES[f]||SEARCH_ALIASES[f.replace(/ /g,'')],aliasKey=alias&&searchFold(alias);
+ const words=f.split(' ');
+ const scored=[];
+ for(const it of items){
+  let s=0;
+  if(aliasKey&&it.key===aliasKey&&it.kind==='club')s=1000;
+  else if(it.key===f)s=900;
+  else if(it.key.startsWith(f))s=700;
+  else if(it.key.split(' ').some(w=>w.startsWith(f)))s=500;
+  else if(words.length>1&&words.every(w=>it.key.split(' ').some(k=>k.startsWith(w))))s=400;
+  else if(f.length>=3&&it.key.includes(f))s=200;
+  if(!s)continue;
+  s+=it.kind==='club'?30:it.kind==='league'?25:it.kind==='nation'?20:10;s-=it.key.length/100;
+  scored.push([s,it]);
+ }
+ return scored.sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+}
+function suggestions(items,q){
+ // Nearest names by edit distance on the first word, for typos ("galatsaray").
+ const f=searchFold(q);if(f.length<4)return [];
+ const d=(a,b)=>{const m=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)m[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return m[a.length][b.length]};
+ return items.filter(i=>i.kind!=='coach'||true).map(i=>[d(f,i.key.slice(0,f.length+1)),i]).filter(([x])=>x<=2).sort((a,b)=>a[0]-b[0]).slice(0,5).map(x=>x[1]);
+}
+function openSearch(){
+ const t=atlasTranslate;let dlg=document.getElementById('siteSearch');
+ if(!dlg){
+  dlg=document.createElement('dialog');dlg.id='siteSearch';dlg.setAttribute('aria-label',t('Search','Ara'));
+  const box=chromeEl('div','searchBox');const input=document.createElement('input');input.type='search';input.placeholder=t('Club, coach or league — e.g. GS, Man Utd, Okan Buruk','Kulüp, hoca veya lig — ör. GS, Man Utd, Okan Buruk');input.setAttribute('aria-label',input.placeholder);input.autocomplete='off';
+  const close=chromeEl('button','searchClose','×');close.type='button';close.setAttribute('aria-label',t('Close','Kapat'));close.onclick=()=>dlg.close();
+  const out=chromeEl('div','searchResults');out.setAttribute('role','listbox');out.setAttribute('aria-live','polite');
+  box.append(input,close);dlg.append(box,out);document.body.append(dlg);
+  dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+  const labels={club:t('Clubs','Kulüpler'),nation:t('National teams','Millî takımlar'),coach:t('Coaches','Hocalar'),league:t('Leagues & cups','Ligler ve kupalar')};
+  const render=async()=>{
+   const items=await loadSearchData(),q=input.value;out.replaceChildren();
+   if(!searchFold(q)){out.append(chromeEl('p','searchHint',t('Type a name. Short forms work: GS, FB, BJK, Man Utd, Barça, PSG. Press / anywhere to search.','Bir isim yaz. Kısaltmalar da çalışır: GS, FB, BJK, Man Utd, Barça, PSG. Her sayfada / tuşuyla arama açılır.')));return}
+   const hits=searchRank(items,q);
+   if(!hits.length){
+    const near=suggestions(items,q);out.append(chromeEl('p','searchHint',t('Nothing found for “','“')+q+t('”.','” için sonuç yok.')));
+    if(near.length){out.append(chromeEl('p','searchHint',t('Did you mean:','Bunu mu demek istedin:')));for(const it of near)out.append(resultLink(it))}
+    return;
+   }
+   for(const kind of ['club','league','coach','nation']){
+    const group=hits.filter(h=>h.kind===kind).slice(0,kind==='club'?8:5);if(!group.length)continue;
+    out.append(chromeEl('h3','',labels[kind]));for(const it of group)out.append(resultLink(it));
+   }
+  };
+  const resultLink=it=>{const a=chromeEl('a','searchHit');a.href=it.href;a.setAttribute('role','option');a.append(chromeEl('strong','',it.name),chromeEl('small','',it.sub));return a};
+  input.addEventListener('input',render);
+  input.addEventListener('keydown',e=>{if(e.key==='Enter'){const first=out.querySelector('a');if(first)location.href=first.href}
+   if(e.key==='ArrowDown'){e.preventDefault();out.querySelector('a')?.focus()}});
+  out.addEventListener('keydown',e=>{const links=[...out.querySelectorAll('a')],i=links.indexOf(document.activeElement);if(e.key==='ArrowDown'){e.preventDefault();links[i+1]?.focus()}if(e.key==='ArrowUp'){e.preventDefault();(links[i-1]||input).focus()}});
+  render();
+ }
+ dlg.showModal();dlg.querySelector('input').focus();dlg.querySelector('input').select();
+}
+
+// ---------------------------------------------------------------------------------------------
+// One display name per club: archive and provider spellings differ (Arsenal FC / Arsenal,
+// BB Erzurumspor / Erzurumspor FK). Data keeps its own names; only the text shown changes.
+// ---------------------------------------------------------------------------------------------
+const DISPLAY_NAMES={'Arsenal FC':'Arsenal','FC Barcelona':'Barcelona','Juventus FC':'Juventus','Acf Fiorentina':'Fiorentina','Sassuolo Calcio':'Sassuolo','BB Erzurumspor':'Erzurumspor','Erzurumspor FK':'Erzurumspor','İstanbul Başakşehir':'Başakşehir','Istanbul Basaksehir':'Başakşehir','Amed':'Amedspor','Genclerbirligi':'Gençlerbirliği','Gençlerbirliği S.K.':'Gençlerbirliği','Fatih Karaguemruek SK':'Fatih Karagümrük','Fatih Karagümrük SK':'Fatih Karagümrük','Sariyer SK':'Sarıyer','Umraniyespor':'Ümraniyespor','Istanbulspor':'İstanbulspor','Iğdır FK':'Iğdır','Bodrum FK':'Bodrum','Lillestroem SK':'Lillestrøm','1 FC Koeln':'1. FC Köln','Se Palmeiras':'Palmeiras','EC Bahia':'Bahia','Sbv Excelsior':'Excelsior','Aep Iraklis FC':'Iraklis','Paris Saint Germain':'PSG','Paris Saint-Germain':'PSG','Bayern Munich':'Bayern München','Manchester United FC':'Manchester United','Brighton & Hove Albion':'Brighton','Wolverhampton Wanderers':'Wolverhampton','Olympiakos Piraeus':'Olympiakos','Sporting Braga':'Braga','CS Maritimo':'Marítimo','Academico Viseu':'Académico de Viseu','Vitória Guimarães':'Vitória SC','Lillestrom SK':'Lillestrøm','Bodø / Glimt':'Bodø/Glimt','Waasland Beveren':'Beveren','SV Zulte Waregem':'Zulte Waregem','Sint-Truiden':'Sint-Truiden','EC Vitoria Ba':'Vitória','Atletico Paranaense':'Athletico Paranaense','Clube do Remo':'Remo','Kayserispor':'Kayserispor','Gaziantep FK':'Gaziantep FK'};
+(()=>{
+ const names=Object.keys(DISPLAY_NAMES).filter(k=>DISPLAY_NAMES[k]!==k).sort((a,b)=>b.length-a.length);
+ const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+ const re=new RegExp('(^|[^\\p{L}\\p{N}])('+names.map(esc).join('|')+')(?![\\p{L}\\p{N}])','gu');
+ const fix=node=>{
+  const walk=document.createTreeWalker(node,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&!n.parentElement.closest('script,style,textarea,input,select,option,[contenteditable],svg')?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT});
+  const todo=[];while(walk.nextNode()){const n=walk.currentNode;re.lastIndex=0;if(re.test(n.data))todo.push(n)}
+  for(const n of todo){re.lastIndex=0;n.data=n.data.replace(re,(m,pre,name)=>pre+DISPLAY_NAMES[name])}
+ };
+ window.displayName=n=>DISPLAY_NAMES[n]||n;
+ const start=()=>{const root=document.querySelector('main')||document.body;fix(root);new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)fix(n);else if(n.nodeType===3&&n.parentNode)fix(n.parentNode)}}).observe(root,{childList:true,subtree:true,characterData:false})};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',buildChrome);else buildChrome();
+// Phones: wide tables inside .scrollTable become one card per row (each cell labelled with its
+// column), so nothing needs sideways scrolling.
+(()=>{
+ const label=table=>{
+  const heads=[...(table.tHead?.rows[0]?.cells||[])].map(c=>c.textContent.trim());if(!heads.length)return;
+  table.classList.add('cardify');
+  for(const tb of table.tBodies)for(const tr of tb.rows){if(tr.cells.length!==heads.length)continue;[...tr.cells].forEach((td,i)=>{if(heads[i])td.dataset.label=heads[i];else td.removeAttribute('data-label')})}
+ };
+ const scan=()=>document.querySelectorAll('.scrollTable table').forEach(label);
+ const start=()=>{scan();let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;scan()})}).observe(document.querySelector('main')||document.body,{childList:true,subtree:true})};
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();

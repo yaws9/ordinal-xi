@@ -27,7 +27,6 @@ const leagueRegions=[
  ['003',{mexico:'MX','united-states':'US'}],
  ['005',{argentina:'AR',brazil:'BR',chile:'CL',colombia:'CO',ecuador:'EC',uruguay:'UY'}],
  ['009',{australia:'AU'}],
- ['AQ',{}]
 ];
 
 Object.assign(archiveTerms,{
@@ -110,13 +109,14 @@ function labels(){
  const table=$('rows').closest('table');
  const scroll=document.createElement('div');
  scroll.className='rankingScroll';
- table.before(scroll);scroll.append(table);
+ table.before(scroll);scroll.append(table);table.classList.add('rankingTable');mobileFormPicker();
  $('form').replaceWith(...formWindows.map(size=>{
   const header=document.createElement('th');
   header.scope='col';header.className='formColumn';header.textContent=formLabel(size);
   return header;
  }));
- if(place)document.querySelector('.chartcard').before(document.querySelector('.layout'));
+ document.querySelector('.chartcard').before(document.querySelector('.layout'));
+ homeIntro();
  if(!place&&!national){
   const shortcuts=document.createElement('nav');
   shortcuts.className='competitionShortcuts';
@@ -136,7 +136,9 @@ function labels(){
    if(leagueGroups[code])button.className='leagueGroup';
    filters.append(button);
   }
-  document.querySelector('.intro').after(filters,shortcuts);
+  const panel=document.createElement('details');panel.className='filterPanel';
+  const sum=document.createElement('summary');sum.id='filterSummary';sum.textContent=t('Filters & competitions','Filtreler ve ligler');
+  panel.append(sum,filters,shortcuts);document.querySelector('.intro').after(panel);
   updateFederationHeading();
  }
 
@@ -218,7 +220,7 @@ function initialLimit(){return place?36:15}
 function renderBoard(){
  const rows=filtered.map((r,i)=>[r,i+1]).filter(([r])=>fold(r[0]).includes(fold($('search').value)));
  orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
- put('date',archive.date+' · '+rows.length+' '+term('powerTeams')+(archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
+ put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
  for(const [r,pos] of rows.slice(0,limit)){
  const row=$('rows').insertRow();row.insertCell().textContent=pos;
  const cell=row.insertCell(),name=document.createElement('a');name.className='name';name.textContent=r[0];name.prepend(teamMark(mode==='nations'?r[0]:clubCountry(r[6],r[1])));name.href=profileLink(mode,r[6],$('year').value);cell.append(name);
@@ -226,6 +228,7 @@ function renderBoard(){
  row.insertCell().textContent=r[2].toFixed(1);
  insertFormCells(row,forms[r[6]]);
  row.insertCell().append(starButton(r[6]));
+ row.classList.add('rankRow');row.onclick=e=>{if(e.target.closest('a,button')||!matchMedia('(max-width:740px)').matches)return;toggleRankDetail(row,r,forms[r[6]])};
  }
  if(federationBoard&&!filtered.length){
   const empty=$('rows').insertRow().insertCell();
@@ -233,6 +236,33 @@ function renderBoard(){
   empty.textContent=t('No ranked clubs for this year','Bu yılda sıralamaya giren kulüp yok');
  }
  $('more').hidden=rows.length<=limit;
+}
+// Phone: one form column (chosen in a menu); a tap on a row opens every form window and the star.
+function toggleRankDetail(row,r,series){
+ const next=row.nextElementSibling;if(next?.classList.contains('rankDetail')){next.remove();row.removeAttribute('aria-expanded');return}
+ const d=document.createElement('tr');d.className='rankDetail';const c=d.insertCell();c.colSpan=row.cells.length;
+ const grid=document.createElement('div');grid.className='rankDetailGrid';
+ formWindows.forEach((size,i)=>{const v=series?.[i+1];const b=document.createElement('div');b.innerHTML='<small></small><strong></strong>';b.firstChild.textContent=formLabel(size);b.lastChild.textContent=v==null?'—':(v>0?'+':'')+v.toFixed(1);if(v!=null)b.lastChild.className=v>0?'up':v<0?'down':'';grid.append(b)});
+ const fav=document.createElement('div');fav.append(starButton(r[6]));grid.append(fav);
+ c.append(grid);row.after(d);row.setAttribute('aria-expanded','true');
+}
+function mobileFormPicker(){
+ if(document.getElementById('formPick'))return;
+ const sel=document.createElement('select');sel.id='formPick';sel.className='formPick';sel.setAttribute('aria-label',t('Change over','Değişim aralığı'));
+ formWindows.forEach((size,i)=>sel.append(new Option(formLabel(size),String(i))));
+ let saved=1;try{saved=JSON.parse(localStorage.getItem('ordinal:formPick'))??1}catch{}
+ const table=$('rows').closest('table');const apply=()=>{table.dataset.form=sel.value;try{localStorage.setItem('ordinal:formPick',sel.value)}catch{}};
+ sel.value=String(saved);sel.onchange=apply;apply();
+ document.querySelector('.boardhead').append(sel);
+}
+function homeIntro(){
+ if(document.getElementById('introLine'))return;
+ const p=document.createElement('p');p.id='introLine';p.className='introLine';document.getElementById('headline').after(p);
+ fetch('/method/backtest.json').then(r=>r.ok?r.json():null).then(d=>{
+  const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
+  p.textContent=national?t('Elo ratings for national teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi maçlarından millî takım Elo puanları. Her maçtan sonra güncellenir.')
+   :a?t('Elo ratings for '+n(a.clubs)+' clubs, built from '+n(a.clubMatches)+' league and cup matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulübün Elo puanı; '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' lig ve kupa maçından hesaplandı. Her sonuçtan sonra güncellenir.'):'';
+ }).catch(()=>{});
 }
 function renderFav(){
  const list=$('favList');list.replaceChildren();

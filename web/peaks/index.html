@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
  document.getElementById('intro').textContent=t('The highest weekly Elo each club has reached since 1976, the week it happened and the match that took it there, next to where the club stands today.','Her kulübün 1976\'dan bu yana ulaştığı en yüksek haftalık Elo, bunun olduğu hafta ve onu oraya taşıyan maç; yanında kulübün bugünkü puanı.');
  const [peaks,live]=await Promise.all([fetch('/peaks-clubs.json').then(r=>r.json()),fetch('/api/elo/live').then(r=>r.ok?r.json():null).catch(()=>null)]);
  const now=new Map((live?.clubs?.rows||[]).map(r=>[r[6],r[2]]));
- const fmt=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:0}),signed=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:0,signDisplay:'exceptZero'});
+ const fmt=new Intl.NumberFormat('en-US',{minimumFractionDigits:1,maximumFractionDigits:1,useGrouping:false}),signed=new Intl.NumberFormat('en-US',{minimumFractionDigits:1,maximumFractionDigits:1,useGrouping:false,signDisplay:'exceptZero'});
  const rows=peaks.rows.map(([id,name,country,peak,day,arch,archDay,match,n])=>{const cur=now.get(id)??arch;return {id,name,country,peak:Math.max(peak,cur),day:cur>peak?(live?.clubs?.through||archDay):day,match:cur>peak?null:match,cur,gap:Math.min(0,cur-peak),fresh:cur>peak,n}});
  // Filters: league group or country, minimum matches, search.
  const box=document.getElementById('filters');
@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
    tr.insertCell().textContent=fmt.format(r.cur);const g=tr.insertCell();g.textContent=r.gap?signed.format(r.gap):'—';if(r.gap<-1)g.className='down';
   });
   document.getElementById('more').hidden=limit>=list.length;
-  document.getElementById('note').textContent=fmt.format(list.length)+t(' clubs with 100+ archived matches · weekly closes · "Now" is the live Elo',' kulüp (arşivde 100+ maç) · haftalık kapanışlar · "Şimdi" canlı Elo');
+  document.getElementById('note').textContent=list.length.toLocaleString(atlasLocale)+t(' clubs with 100+ archived matches · weekly closes · "Now" is the live Elo',' kulüp (arşivde 100+ maç) · haftalık kapanışlar · "Şimdi" canlı Elo');
   const u=new URL(location.href);scope.value?u.searchParams.set('scope',scope.value):u.searchParams.delete('scope');when.value?u.searchParams.set('when',when.value):u.searchParams.delete('when');history.replaceState(null,'',u);
  }
  scope.onchange=when.onchange=search.oninput=()=>{limit=50;render()};document.getElementById('more').onclick=()=>{limit+=100;render()};

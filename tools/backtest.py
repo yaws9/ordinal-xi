@@ -12,11 +12,12 @@ TOP10 = TOP5 | {'portugal', 'belgium', 'netherlands', 'turkey', 'greece'}
 EUROPE = {'UEFA CL', 'UEFA EL', 'UEFA CONF L'}
 FROM = '2015-01-01'
 def wdl(e, r): d = 4 * r * e * (1 - e); return [e - d / 2, d, 1 - e - d / 2]
-seen, games = set(), []
+seen, games, every = set(), [], set()
 for f in glob.glob(str(WEB / 'matches/clubs/*.json')):
     me = Path(f).stem
     for m in json.loads(Path(f).read_text()):
         day, comp, gf, ga, e, opp = m[0], m[2], m[4], m[5], m[8], m[10]
+        every.add((day,) + tuple(sorted((me, opp))))
         if day < FROM or e is None: continue
         k = (day,) + tuple(sorted((me, opp)))
         if k in seen: continue
@@ -44,7 +45,8 @@ out = {'from': FROM, 'through': max(g[0] for g in games), 'baseline': [round(x, 
        'groups': {k: score(v) for k, v in groups.items()},
        'calibration': [{'bucket': k, 'matches': v[0], 'predicted': round(v[1] / v[0], 4), 'actual': round(v[2] / v[0], 4)} for k, v in sorted(buckets.items())],
        'drawRate': {'predicted': round(sum(wdl(e, draw.get(d[:4], .26))[1] for d, _, e, _, _ in games) / total, 4), 'actual': round(base['n'][1] / total, 4)},
-       'years': {y: score(v) for y, v in sorted(years.items())}}
+       'years': {y: score(v) for y, v in sorted(years.items())},
+       'archive': {'clubMatches': len(every), 'clubs': len(glob.glob(str(WEB / 'matches/clubs/*.json'))), 'firstYear': 1976}}
 (WEB / 'method').mkdir(exist_ok=True)
 (WEB / 'method' / 'backtest.json').write_text(json.dumps(out, separators=(',', ':')))
 print(json.dumps(out['groups']), out['drawRate'])
