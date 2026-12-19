@@ -59,6 +59,15 @@ def main():
             iso = e.get('claims', {}).get('P297', [{}])[0].get('mainsnak', {}).get('datavalue', {}).get('value', '')
             lab = e.get('labels', {})
             countries[qid] = [iso, lab.get('en', {}).get('value', qid), lab.get('tr', {}).get('value') or lab.get('en', {}).get('value', qid)]
+    # Same country under two items (Kingdom of the Netherlands / Netherlands, Kingdom of Denmark ...).
+    SAME = {'Q29999': 'Q55', 'Q756617': 'Q35', 'Q174193': 'Q145'}
+    person_country = {k: SAME.get(v, v) for k, v in person_country.items()}
+    for q in sorted(set(person_country.values()) - set(countries)):
+        d = api('https://www.wikidata.org/w/api.php', {'action': 'wbgetentities', 'ids': q, 'props': 'labels|claims', 'languages': 'en|tr'})
+        for e in d.get('entities', {}).values():
+            iso = e.get('claims', {}).get('P297', [{}])[0].get('mainsnak', {}).get('datavalue', {}).get('value', '')
+            lab = e.get('labels', {})
+            countries[q] = [iso, lab.get('en', {}).get('value', q), lab.get('tr', {}).get('value') or lab.get('en', {}).get('value', q)]
     coaches = {slug: person_country[title_to_qid[w]] for slug, w in wiki.items() if title_to_qid.get(w) in person_country}
     out = WEB / 'coach-data' / 'nationality.json'
     out.write_text(json.dumps({'source': 'Wikidata P1532 / P27 (CC0)', 'countries': countries, 'coaches': dict(sorted(coaches.items()))}, ensure_ascii=False, separators=(',', ':')))
