@@ -266,7 +266,7 @@ function mobileFormPicker(){
 // The Daily Ordinal: headlines and movers (tools/daily.mjs, refreshed with the simulation every 2 hours).
 // The Daily Ordinal sits at the top of the side column (after the ranking on phones). For the latest
 // year it shows the day's stories; for an archive year, a review of that year from its snapshots.
-const DAILY_KIND={RECORD:['Record','Rekor'],UPSET:['Upset','Sürpriz'],'TITLE RACE':['Title race','Şampiyonluk'],RISING:['Rising','Yükseliş'],DECLINING:['Declining','Düşüş'],MILESTONE:['Milestone','Zirve']};
+const DAILY_KIND={RECORD:['Record','Rekor'],UPSET:['Upset','Sürpriz'],'TITLE RACE':['Title race','Şampiyonluk'],RISING:['Rising','Yükseliş'],DECLINING:['Declining','Düşüş'],MILESTONE:['Milestone','Zirve'],'BIG MATCH':['Big match','Haftanın maçı']};
 let dailyCache=null;const fixtureDays=new Map();
 async function dailyOrdinal(){
  const aside=document.querySelector('.layout aside');if(!aside||place||mode!=='clubs')return;

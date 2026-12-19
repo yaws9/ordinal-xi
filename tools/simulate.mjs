@@ -80,9 +80,12 @@ for (const league of SIM_LEAGUES) {
       for (let k = 0; k < left.length; k++) {
         const [h, a] = left[k];
         const ex = 1 / (1 + 10 ** (-(e[h] - e[a] + teams[h].home) / 400)), d = 4 * drawRate * ex * (1 - ex);
+        // Every match draws the same random numbers whether or not its result is pinned, so runs with
+        // different pinned results share everything else (common random numbers).
+        const u = rand(), m1 = rand(), m2 = rand();
         let out = fixed[k];
-        if (out == null) { const u = rand(); out = u < ex - d / 2 ? 1 : u < ex + d / 2 ? 0.5 : 0; }
-        const margin = out === 0.5 ? 0 : 1 + (rand() < 0.4) + (rand() < 0.15);
+        if (out == null) out = u < ex - d / 2 ? 1 : u < ex + d / 2 ? 0.5 : 0;
+        const margin = out === 0.5 ? 0 : 1 + (m1 < 0.4) + (m2 < 0.15);
         if (out === 1) { p[h] += 3; g[h] += margin; g[a] -= margin; } else if (out === 0) { p[a] += 3; g[a] += margin; g[h] -= margin; } else { p[h]++; p[a]++; }
         const delta = K * (out - ex) * (margin <= 1 ? 1 : margin === 2 ? 1.5 : (11 + margin) / 8); e[h] += delta; e[a] -= delta;
       }
@@ -126,6 +129,26 @@ for (const league of SIM_LEAGUES) {
     if (!t.zone) continue;
     const z = zones.find(z => z.label === t.zone); if (z) z.ranks.push(t.rank); else zones.push({label: t.zone, ranks: [t.rank]});
   }
+  // Match importance: for every match of the next two rounds, how much the season's outcome depends
+  // on it. Each result is pinned in turn with the same random numbers; the index is the share of
+  // title, European and relegation places that changes hands between a home win and an away win,
+  // summed over all clubs and halved (percentage points).
+  const zoneSets = [{label: 'Title', ranks: [1]}, ...zones];
+  const importance = [];
+  open.forEach((m, k) => {
+    if (Date.parse(m.date) <= Date.now() || (rounds.length && !rounds.includes(m.round))) return;
+    const [hw, , aw] = [1, 0.5, 0].map(r => play(3000, {[k]: r}, seed + 7919).counts);
+    const share = (c, i, z) => z.ranks.reduce((s, r) => s + c[i][r - 1], 0) / 3000;
+    let total = 0, top = null;
+    const byZone = {};
+    for (const z of zoneSets) {
+      let moved = 0;
+      for (let i = 0; i < n; i++) { const dlt = share(hw, i, z) - share(aw, i, z); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.label, swing: Math.round(dlt * 1000) / 1000}; }
+      byZone[z.label] = Math.round(moved / 2 * 1000) / 1000; total += moved / 2;
+    }
+    importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, date: m.date, round: m.round, index: Math.round(total * 1000) / 10, byZone, top});
+  });
+  importance.sort((a, b) => b.index - a.index);
   // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
   let history = [];
   try { const prev = await get('/api/db/sim/' + league); if (prev.season === src.season) history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); } catch {}
@@ -135,7 +158,7 @@ for (const league of SIM_LEAGUES) {
     // The matches still to play, so the page can rerun the season with results a visitor picks.
     fixtures: open.map(m => [m.home.id, m.away.id, m.date, m.round]),
     inputs: {fixturesAt: src.fixturesAt, standingsAt: src.standingsAt, eloThrough: live.clubs.through}, zones,
-    checks, keyMatches,
+    checks, keyMatches, importance: importance.slice(0, 12),
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10, pointsRange: spread(hist[i]),
       positions: counts[i].map(c => Math.round(c / RUNS * 10000) / 10000),
       zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(z.ranks.reduce((s, r) => s + counts[i][r - 1], 0) / RUNS * 10000) / 10000]))}))
