@@ -14,5 +14,7 @@ jobs:
           for p in ${{ inputs.paths }}; do
             curl -fsS "https://ordinal-xi.yaws99.workers.dev$p" -o "out/$(echo "$p" | tr '/' '_' | sed 's/^_//').json"
           done
+      - name: Print (first 4000 characters of each)
+        run: for f in out/*; do echo "== $f"; head -c 4000 "$f"; echo; done
       - uses: actions/upload-artifact@v4
         with: { name: data, path: out, retention-days: 3 }
