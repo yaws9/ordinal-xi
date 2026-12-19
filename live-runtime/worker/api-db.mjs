@@ -41,6 +41,12 @@ export async function dbRoute(request,env){
   const o=await env.BUCKET.get('daily.json');
   return o?json(await o.json(),200,'public, max-age=300'):json({error:'not_found'},404,'public, max-age=60');
  }
+ // Ready-to-post images from The Daily Ordinal (tools/social_images.py, season-sim workflow).
+ if(kind==='social'){
+  const f=arg||'index.json';if(!/^(index\.json|\d{1,2}\.png)$/.test(f))return json({error:'invalid_id'},400);
+  const o=await env.BUCKET.get('social/'+f);if(!o)return json({error:'not_found'},404,'public, max-age=60');
+  return new Response(o.body,{headers:{'Content-Type':f.endsWith('.png')?'image/png':'application/json','Cache-Control':'public, max-age=600'}});
+ }
  if(kind==='sim'||kind==='sim-source'){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
   const o=await env.BUCKET.get((kind==='sim'?'sim/':'sim-source/')+lid+'.json');

@@ -81,43 +81,43 @@ big.sort((a, b) => b.sum - a.sum);
 
 // Headlines, most newsworthy first: a category, a short title and one sentence, in English and Turkish.
 const H = [];
-const add = (kind, en, tr, href, id) => H.push({kind, id, title: {en: en[0], tr: tr[0]}, text: {en: en[1], tr: tr[1]}, en: en[0] + '. ' + en[1], tr: tr[0] + '. ' + tr[1], href});
+const add = (kind, en, tr, href, id, figure) => H.push({kind, id, figure, title: {en: en[0], tr: tr[0]}, text: {en: en[1], tr: tr[1]}, en: en[0] + '. ' + en[1], tr: tr[0] + '. ' + tr[1], href});
 const n1 = v => v.toLocaleString('en-GB', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const t1 = v => v.toLocaleString('tr-TR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const month = (d, l) => new Date(d + 'T12:00:00Z').toLocaleString(l, {month: 'long', year: 'numeric', timeZone: 'UTC'});
 for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && p[3] >= 1700).slice(0, 2)) {
   const e = eloNow.get(p[0]), nm = name.get(p[0]);
   add('RECORD', [`${nm} set a new club record`, `${n1(e)} Elo, ${n1(e - p[3])} above their previous best of ${month(p[4], 'en-GB')}.`],
-    [`${nm} kulüp rekoru kırdı`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`], link(p[0]), p[0]);
+    [`${nm} kulüp rekoru kırdı`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`], link(p[0]), p[0], {value: n1(e), label: 'Elo, club record'});
 }
 if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
   add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${pct(u.chance)} pre-match chance, the biggest surprise of the week.`],
-    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kazanma ihtimali ${pct(u.chance)} idi.`], link(u.winner)); }
+    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kazanma ihtimali ${pct(u.chance)} idi.`], link(u.winner), u.winner, {value: pct(u.chance), label: 'pre-match chance of winning'}); }
 // Match of the week: the highest match importance index in the ten simulated leagues.
 const mow = importance.sort((a, b) => b.index - a.index)[0];
 if (mow && mow.index >= 5) {
   const zEn = z => z === 'Title' ? 'title' : z.toLowerCase(), sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
   add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: ${mow.index.toFixed(1)} points of the season's outcome change hands between a home and an away win${sw ? `; ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points` : ''}.`],
-    [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında sezonun ${mow.index.toFixed(1)} puanlık kısmı el değiştiriyor${sw ? `; ${mow.top.name} için ${sw} puanlık fark` : ''}.`], '/sim/?league=' + mow.league);
+    [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında sezonun ${mow.index.toFixed(1)} puanlık kısmı el değiştiriyor${sw ? `; ${mow.top.name} için ${sw} puanlık fark` : ''}.`], '/sim/?league=' + mow.league, null, {value: mow.index.toFixed(1), label: 'match importance index'});
 }
 const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
 if (swing) { const up = swing.weekChange > 0, d = f1(Math.abs(swing.weekChange) * 100);
   add('TITLE RACE', [`${swing.leader}'s title chance ${up ? 'rises' : 'falls'} to ${pct(swing.p)}`, `${swing.name}: ${up ? '+' : '−'}${d} points in a week.`],
-    [`${swing.leader}: şampiyonluk ihtimali ${pct(swing.p)}`, `${swing.name}: bir haftada ${up ? '+' : '−'}${d} puan.`], '/sim/?league=' + swing.league); }
+    [`${swing.leader}: şampiyonluk ihtimali ${pct(swing.p)}`, `${swing.name}: bir haftada ${up ? '+' : '−'}${d} puan.`], '/sim/?league=' + swing.league, null, {value: pct(swing.p), label: 'title chance'}); }
 if (risers[0] && risers[0].change >= 8) add('RISING', [`${risers[0].name} rise ${n1(risers[0].change)} Elo`, `The biggest gain among top clubs this week.`],
-  [`${risers[0].name} ${t1(risers[0].change)} Elo kazandı`, `Bu hafta büyük kulüpler arasındaki en büyük yükseliş.`], risers[0].href);
+  [`${risers[0].name} ${t1(risers[0].change)} Elo kazandı`, `Bu hafta büyük kulüpler arasındaki en büyük yükseliş.`], risers[0].href, risers[0].id, {value: '+' + n1(risers[0].change), label: 'Elo in 7 days'});
 if (fallers[0] && fallers[0].change <= -8) add('DECLINING', [`${fallers[0].name} drop ${n1(-fallers[0].change)} Elo`, `The biggest fall among top clubs this week.`],
-  [`${fallers[0].name} ${t1(-fallers[0].change)} Elo kaybetti`, `Bu hafta büyük kulüpler arasındaki en büyük düşüş.`], fallers[0].href);
+  [`${fallers[0].name} ${t1(-fallers[0].change)} Elo kaybetti`, `Bu hafta büyük kulüpler arasındaki en büyük düşüş.`], fallers[0].href, fallers[0].id, {value: '−' + n1(-fallers[0].change), label: 'Elo in 7 days'});
 if (climbs[0]) { const c = climbs[0];
   add('RISING', [`${name.get(c.id)} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago.`],
-    [`${name.get(c.id)} Avrupa'da ${c.to}. sıraya yükseldi`, `Bir hafta önce ${c.from}. sıradaydı.`], link(c.id)); }
+    [`${name.get(c.id)} Avrupa'da ${c.to}. sıraya yükseldi`, `Bir hafta önce ${c.from}. sıradaydı.`], link(c.id), c.id, {value: '#' + c.to, label: 'in Europe, up from #' + c.from}); }
 const close = races.filter(r => r.p < 0.6).sort((a, b) => a.p - b.p)[0];
 if (close) add('TITLE RACE', [`The ${close.name} is the tightest race`, `${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)} in 20,000 simulated seasons.`],
-  [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`], '/sim/?league=' + close.league);
+  [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`], '/sim/?league=' + close.league, null, {value: pct(close.p), label: close.leader + ' title chance'});
 const topEuro = [...euro].sort((a, b) => eloNow.get(b) - eloNow.get(a));
 if (topEuro.length > 1) { const g = eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]);
   add('MILESTONE', [`${name.get(topEuro[0])} lead Europe`, `${n1(g)} Elo ahead of ${name.get(topEuro[1])}.`],
-    [`Avrupa'nın zirvesinde ${name.get(topEuro[0])}`, `${name.get(topEuro[1])} karşısında ${t1(g)} Elo önde.`], link(topEuro[0])); }
+    [`Avrupa'nın zirvesinde ${name.get(topEuro[0])}`, `${name.get(topEuro[1])} karşısında ${t1(g)} Elo önde.`], link(topEuro[0]), topEuro[0], {value: n1(eloNow.get(topEuro[0])), label: 'Elo, number one in Europe'}); }
 
 const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8)};
 fs.writeFileSync(OUT, JSON.stringify(out));

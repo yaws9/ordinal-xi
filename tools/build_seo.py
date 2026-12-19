@@ -374,7 +374,7 @@ def main(live_path=None):
         urls.append(f'<url><loc>{SITE}{path}</loc><lastmod>{mod}</lastmod>{alts}</url>')
     (WEB / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
     finalize_static_html()
-    (WEB / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n')
+    (WEB / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /social/\n\nSitemap: {SITE}/sitemap.xml\n')
     print(f'pages: {sum(1 for p, _ in sitemap if p.startswith("/teams/"))} clubs, {sum(1 for p, _ in sitemap if p.startswith("/nations/") and p != "/nations/")} nations, {made} coaches, {cmp_pages} comparisons; sitemap {len(urls)} urls')
 
 

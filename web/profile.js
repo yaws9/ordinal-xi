@@ -207,7 +207,27 @@ function coachEras(){
   const last=eras.at(-1);if(last&&last.slug===slug)last.end=w;else eras.push({slug,start:w,end:w});}
  return eraCache=eras.filter(e=>e.end>e.start);
 }
+// Chart tools: the weekly series as CSV, the chart as a PNG, and full screen.
+function chartTools(){
+ if($('chartTools'))return;
+ const bar=element('div','chartTools','');bar.id='chartTools';
+ const mk=(label,fn)=>{const b=element('button','',label);b.type='button';b.onclick=fn;bar.append(b)};
+ const file=ext=>($('teamName').textContent.trim().replace(/[^\p{L}\p{N}]+/gu,'-')||'team')+'-elo-ordinal-xi.'+ext;
+ const save=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+ mk('CSV',()=>{const rows=['week_start,elo',...historyData.map(([w,v])=>weekDate(w)+','+(v/10).toFixed(1))];save(new Blob([rows.join('\n')+'\n'],{type:'text/csv'}),file('csv'))});
+ mk(t('Image','Görsel'),()=>{const svg=$('plot'),box=svg.getBoundingClientRect(),clone=svg.cloneNode(true);clone.setAttribute('xmlns','http://www.w3.org/2000/svg');clone.setAttribute('width',box.width);clone.setAttribute('height',box.height);
+  const css=getComputedStyle(svg);clone.style.background='#122b23';clone.style.color=css.color;
+  // Stylesheet colours do not travel with the SVG: copy each element's computed paint inline.
+  const src=[svg,...svg.querySelectorAll('*')],dst=[clone,...clone.querySelectorAll('*')];
+  src.forEach((e,i)=>{const c=getComputedStyle(e);dst[i].setAttribute('style',['fill','stroke','stroke-width','stroke-dasharray','opacity','font-size','font-family','font-weight','text-anchor'].map(k=>k+':'+c.getPropertyValue(k)).join(';'))});
+  const img=new Image(),scale=2;img.onload=()=>{const c=document.createElement('canvas');c.width=box.width*scale;c.height=(box.height+40)*scale;const g=c.getContext('2d');g.scale(scale,scale);g.fillStyle='#122b23';g.fillRect(0,0,box.width,box.height+40);g.drawImage(img,0,0,box.width,box.height);g.fillStyle='#e8efe9';g.font='14px Georgia, serif';g.fillText($('teamName').textContent.trim()+' · Elo · '+$('periodText').textContent,12,box.height+26);g.textAlign='right';g.fillText('ordinalxi.com',box.width-12,box.height+26);c.toBlob(b=>save(b,file('png')))};
+  img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(clone))});
+ if(document.fullscreenEnabled)mk(t('Full screen','Tam ekran'),()=>{const sec=$('ratingHistory');document.fullscreenElement?document.exitFullscreen():sec.requestFullscreen().then(()=>setTimeout(renderGraph,100))});
+ document.addEventListener('fullscreenchange',()=>setTimeout(renderGraph,100));
+ $('ranges').after(bar);
+}
 function renderGraph(){
+ chartTools();
  const el=$('plot'),cutoff=Math.max(Math.floor((Date.parse(asOf)-epoch)/weekMs),points.at(-1)?.[0]||0);
  const bounds=historyWindow([points],cutoff,range),{start,end}=bounds||{start:cutoff,end:cutoff};
  const series=weeklySeries(historyData,start,end,true);graphInfo=null;$('tip').hidden=true;

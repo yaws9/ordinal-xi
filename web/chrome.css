@@ -195,3 +195,5 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 }
 .boardLinks{display:flex;flex-wrap:wrap;gap:6px 14px;padding:12px 18px;border-top:1px solid #e2e7df;font-size:14px}.boardLinks a{color:#173b32}
 .popularPairs{margin:12px 0 0;font-size:14px;line-height:1.7;color:#3f4d46}.popularPairs a{color:#173b32}
+.chartTools{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 0}.chartTools button{font:500 13px var(--sans,Arial,sans-serif);padding:4px 10px;border:1px solid #4b6559;border-radius:3px;color:#cfddd5;background:transparent;cursor:pointer}
+#ratingHistory:fullscreen{background:#122b23;padding:24px;overflow:auto}#ratingHistory:fullscreen svg{height:75vh}
