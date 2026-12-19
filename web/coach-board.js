@@ -85,12 +85,15 @@ async function showCoachBoard(registry){
    return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,impact,adjusted,dev??null,level??null,last]};
   }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
   orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();
+  // Percentile among the coaches listed, for the measure the table is ranked by.
+  const pc=new Map();if([5,6,7,8].includes(state.col)){const vals=rows.map(r=>r.values[state.col]).filter(v=>v!=null).sort((a,b)=>b-a);for(const r of rows){const v=r.values[state.col];if(v==null)continue;const top=(vals.indexOf(v)+1)/vals.length;pc.set(r,top)}}
   const sign=v=>v<0?'down':'up';
   for(const r0 of rows.slice(0,limit)){
    const v=r0.values,r=body.insertRow();r.insertCell().append(coachPage(v[0],r0.slug));
    const cells=[[number.format(v[1])],[r0.w+'-'+r0.d+'-'+r0.l],[number.format(v[3])+' ('+number.format(Math.round(r0.exp))+')'],
     [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5],0),sign(v[5])],[metricNumber(v[6],2),sign(v[6])],[v[7]==null?'—':metricNumber(v[7],0),v[7]==null?'':sign(v[7])],[v[8]==null?'—':metricNumber(v[8],0),v[8]==null?'':sign(v[8])],[v[9]]];
-   for(const [text,cls] of cells){const c=r.insertCell();c.textContent=text;if(cls)c.className=cls}
+   cells.forEach(([text,cls],i)=>{const c=r.insertCell();c.textContent=text;if(cls)c.className=cls;
+    if(i+1===state.col&&pc.has(r0)){const p=pc.get(r0),s=node('small',p<=0.5?tr(' · top ',' · ilk %')+(p<0.01?'1':Math.ceil(p*100))+tr('%',''):tr(' · bottom ',' · son %')+Math.ceil((1-p)*100+1)+tr('%',''));s.className='pctTag';c.append(s)}});
   }
   detail.textContent=term('until')+' · '+data.through+'　|　'+term('coaches')+' · '+rows.length;more.hidden=limit>=rows.length;
   if(mode.value==='combined'&&!competition.value)detail.textContent+='　|　'+mode.options[1].text+' · '+clubs.through+' / '+mode.options[2].text+' · '+nations.through;
@@ -101,9 +104,13 @@ async function showCoachBoard(registry){
  // Four rankings, one table: the buttons sort by the column that measures each.
  const kinds=[[5,tr('Career impact','Kariyer katkısı')],[6,tr('Impact per match','Maç başına katkı')],[7,tr('Team development','Takımı geliştirme')],[8,tr('Sustained excellence','Zirvede kalma')]];
  const kindBar=node('div','');kindBar.className='rankKinds';kindBar.setAttribute('role','group');kindBar.setAttribute('aria-label',tr('Ranking','Sıralama'));
- const syncKind=()=>{for(const b of kindBar.children)b.setAttribute('aria-pressed',String(Number(b.dataset.col)===state.col&&state.dir===-1))};
+ const notes={5:tr('Career impact: Elo points his teams won above what the model expected before each match, added over his whole career. A surprise win adds up to 12 points, an expected win only a little.','Kariyer katkısı: takımlarının, her maçtan önce modelin beklediğinin üstünde kazandığı Elo puanlarının kariyer toplamı. Sürpriz bir galibiyet 12 puana kadar ekler, beklenen bir galibiyet çok az.'),
+  6:tr('Impact per match, adjusted for sample size: career impact ÷ (matches + 30). A coach with few matches is pulled toward zero, so luck over a short spell cannot top the list.','Maç başına katkı, örneklem büyüklüğüne göre düzeltilmiş: kariyer katkısı ÷ (maç + 30). Az maçı olan hoca sıfıra doğru çekilir; kısa bir dönemdeki şans listenin başına çıkaramaz.'),
+  7:tr('Team development: for each club he coached, how much stronger it was when he left than when he arrived, measured against the 20 best teams of each year, in Elo points, summed over his spells.','Takımı geliştirme: çalıştırdığı her kulübün, ayrıldığında geldiği zamana göre ne kadar güçlendiği; her yılın en iyi 20 takımına göre Elo puanı olarak ölçülür ve görevleri boyunca toplanır.'),
+  8:tr('Sustained excellence: how strong his teams were on average during his matches, compared with the average of the 20 best teams of each year. 0 = as strong as the elite; −100 = 100 Elo points below it.','Zirvede kalma: maçları boyunca takımlarının ortalama gücü, her yılın en iyi 20 takımının ortalamasıyla karşılaştırılır. 0 = elit seviyesinde; −100 = elitin 100 Elo puan altında.')};
+ const syncKind=()=>{for(const b of kindBar.children)b.setAttribute('aria-pressed',String(Number(b.dataset.col)===state.col&&state.dir===-1));kindNote.textContent=notes[state.col]||''};
  for(const [col,label] of kinds){const b=node('button',label);b.type='button';b.dataset.col=col;b.onclick=()=>{state.col=col;state.dir=-1;limit=30;syncKind();render();const u=new URL(location.href);u.searchParams.set('rank',col);history.replaceState(null,'',u)};kindBar.append(b)}
- controls.before(kindBar);
+ const kindNote=node('p','');kindNote.className='kindNote';controls.before(kindBar,kindNote);
  const wantedKind=Number(new URLSearchParams(location.search).get('rank'));if(kinds.some(k=>k[0]===wantedKind))state.col=wantedKind;syncKind();
  mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
  // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.

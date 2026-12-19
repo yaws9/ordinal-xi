@@ -233,10 +233,85 @@ for audit in ucl_audits:
         + ''.join(f'<td>{value}</td>' for value in cells_for_season)
         + '</tr>'
     )
+TR_EN = [
+ ('Veri kapsamı ve eksikler', 'Data coverage and gaps'),
+ ('Şampiyonlar Ligi · sezon denetimi', 'Champions League · season audit'),
+ ('UEFA’nın 1955/56’dan itibaren yayımladığı sonuçlar eleme turları dahil karşılaştırıldı. Hoca sayıları oynanan maçların iki takım tarafını kapsar. Kaynak farkları ve hükmen kararlar ikinci dosyada yer alır.', 'Results published by UEFA since 1955/56, qualifying rounds included, compared with the archive. Coach counts cover both sides of every match played. Source differences and awarded results are in the second file.'),
+ ('Sezon sonuçları ve hoca kapsamı (CSV)', 'Season results and coach coverage (CSV)'),
+ ('Fikstür ve kaynak farkları (CSV)', 'Fixture and source differences (CSV)'),
+ ('Tüm dönemlerin eksik maç-hoca bağlantıları (CSV)', 'Missing match–coach links, all seasons (CSV)'),
+ ('eksik takım tarafı. Penaltılı maçlar dahildir; hükmen kararla sonuçlanan kayıtlar ayrı tutulur.', 'team sides without a coach. Matches decided on penalties are included; awarded results are kept apart.'),
+ ('72 sezonun kapsamı', 'Coverage of 72 seasons'),
+ ('Son UEFA maçı', 'Last UEFA match'), ('Eleme maçları', 'Qualifying matches'), ('UEFA sonucu', 'UEFA results'), ('Eşleşen maç', 'Matched'),
+ ('Öncelikli ligler ve Şampiyonlar Ligi · yıllara göre', 'Priority leagues and the Champions League · by year'),
+ ('Hoca sayıları takvim yılına, kaynak karşılaştırmaları belirtilen sezonun yayımlanmış maçlarına aittir. Takımların maç günü hocaları ayrı ayrı sayılır.', 'Coach counts are per calendar year; source comparisons cover the published matches of the season shown. Each side’s match-day coach is counted separately.'),
+ ('Sezon karşılaştırmaları (CSV)', 'Season comparisons (CSV)'), ('İnceleme bekleyen maçlar (CSV)', 'Matches awaiting review (CSV)'),
+ ('Geçmiş lig sezonlarının kaynak karşılaştırması (CSV)', 'Source comparison of past league seasons (CSV)'), ('Tarih, skor ve fikstür farkları (CSV)', 'Date, score and fixture differences (CSV)'),
+ ('Kaynak karşılaştırmasındaki farklar ayrıca doğrulanır. Oynanmayan veya tamamlanmadan hükmen sonuçlanan kayıtlar Elo ve hoca açığı sayılarına girmez.', 'Differences found by the source comparison are checked separately. Matches not played, or awarded before completion, do not count as Elo or coach gaps.'),
+ ('Hükmen sonuçlar ve ertelenen fikstürler (CSV)', 'Awarded results and postponed fixtures (CSV)'),
+ ('Lig maçlarının kapsamı', 'League match coverage'),
+ ('2026 sütunu takvim yılına ait maçları, temmuz sonrası sütunu ise 1 Temmuz’dan itibaren kaydedilen maçları gösterir. Kaynak karşılaştırması belirtilen tarih aralığı için geçerlidir. Gelecekte oynanacak maçlar eksik sayılmaz.', 'The 2026 column counts matches in the calendar year; the after-July column counts matches recorded from 1 July. A source comparison covers the dates shown. Matches still to be played are not counted as missing.'),
+ ('Kaynak ve veri araları', 'Source and gaps'), ('Temmuz 2026 sonrası', 'Since July 2026'), ('2026 maçları', '2026 matches'),
+ ('Kupa maçlarının kapsamı', 'Cup match coverage'),
+ ('Hoca sütunları, o kupanın maç arşivindeki ev sahibi ve deplasman kayıtlarını ayrı ayrı sayar.', 'The coach columns count home and away sides of that cup’s matches separately.'),
+ ('Öncelikli işler', 'Next priorities'),
+ ('2026’dan geriye doğru Şampiyonlar Ligi, Premier League, La Liga, Bundesliga, Serie A, Ligue 1 ve Süper Lig’i önceliklendir. Maç sonuçlarını sezon listeleriyle, hocaları maç günü kayıtlarıyla karşılaştır.', 'Working back from 2026: Champions League, Premier League, LaLiga, Bundesliga, Serie A, Ligue 1 and Süper Lig first. Results are checked against season lists and coaches against match-day records.'),
+ ('Türkiye 1. Lig’de 2021/22–2023/24 arasındaki eksik haftaları, daha eski sezonları ve play-off maçlarını tamamla. Belçika 2025/26 play-off kapsamını doğrula.', 'Complete the missing weeks of the Turkish 1. Lig in 2021/22–2023/24, older seasons and play-offs. Verify the Belgian 2025/26 play-offs.'),
+ ('Üst ligler ve millî maçlar için kaynak bazında eksik tarihleri denetle. Tam sezon fikstürlerini arşivle karşılaştır.', 'Audit missing dates source by source for top leagues and national-team matches. Compare full-season fixtures with the archive.'),
+ ('Fikstürleri ve biten maçları düzenli alan bir kaynak bağla. Maç öncesi olasılıkları sakla ve haftalık Elo güncellemelerini otomatikleştir.', 'Connect a source that delivers fixtures and finals regularly. Store pre-match probabilities and automate Elo updates.'),
+ ('Yayımlanacak veri ve görsellerin ticari kullanım koşullarını kaynak bazında doğrula.', 'Check the commercial terms of every source for published data and images.'),
+ ('Teknik direktör kapsamı · tüm arşiv', 'Coach coverage · whole archive'),
+ ('Her satır, maçın bir takım tarafını sayar. Bir maçta ev ve deplasman hocaları ayrı kayıtlardır.', 'Each row counts one side of a match; home and away coaches are separate records.'),
+ ('Son beş yılın maç denetimi', 'Match audit of the last five years'),
+ ('6 Aralık 2021 ile 6 Aralık 2026 arasında doğrulanan tamamlanmış maçlar. UEFA elemeleri dahildir. Oynanmadan hükmen sonuçlanan maçlar ayrı sınıflandırılır.', 'Completed matches verified between 6 December 2021 and 6 December 2026, UEFA qualifiers included. Matches awarded without being played are classified separately.'),
+ ('Sezon ve kaynak ayrıntıları (CSV)', 'Season and source details (CSV)'),
+ ('Öncelikli veri eksikleri', 'Priority data gaps'),
+ ('Premier League’de Elo arşivine aktarılmayı bekleyen', 'Premier League results waiting for the Elo archive:'),
+ ('Doğrulanan maçları indir (CSV)', 'Download the verified matches (CSV)'),
+ ('2026’da organizasyon bazında eksikler', 'Gaps in 2026 by competition'),
+ ('2026’da hocası eksik takım kayıtlarını indir (CSV)', 'Download 2026 team records without a coach (CSV)'),
+ ('Tablo Elo arşivindeki takım kayıtlarını ölçer. Kupa sayfalarında yer alan diğer takımlar ve penaltılı maçlar ayrıca denetlenebilir.', 'The table measures team records in the Elo archive. Other teams on the cup pages and matches decided on penalties can be checked separately.'),
+ ('Eksik hoca kayıtları (CSV)', 'Missing coach records (CSV)'), ('· eksik hoca kayıtları', '· missing coach records'),
+ ('Son sezon karşılaştırması', 'Latest season comparison'), ('Elo arşivindeki maç', 'Matches in the Elo archive'),
+ ('Kaynak karşılaştırması bekliyor', 'Source comparison pending'), ('Kaynak bekliyor', 'Source pending'),
+ ('Temmuz 2026’dan sonra kayıt yok', 'No records after July 2026'), ('2026’da kayıt yok', 'No records in 2026'),
+ ('Arşivde uzun aralar (sezon arası olabilir)', 'Long gaps in the archive (may be the season break)'),
+ ('eşleşmedi', 'unmatched'), ('Takım kaydı', 'Team records'), ('Hoca biliniyor', 'Coach known'), ('Hoca eksik', 'Coach missing'),
+ ('Organizasyon', 'Competition'), ('Kaynakta', 'In source'), ('Arşivde', 'In archive'), ('Kapsama', 'Coverage'), ('Kapsam', 'Scope'),
+ ('Belçika Pro League', 'Belgian Pro League'), ('Suudi Pro League', 'Saudi Pro League'),
+ ('Şampiyonlar Ligi', 'Champions League'), ('Avrupa Ligi', 'Europa League'), ('Konferans Ligi', 'Conference League'),
+ ('Türkiye 1. Lig', 'Turkish 1. Lig'), ('Kulüpler', 'Clubs'), ('Millî takımlar', 'National teams'),
+ ('Son maç', 'Last match'), ('Sezon', 'Season'), ('Kupa', 'Cup'), ('Lig', 'League'), ('Eksik', 'Missing'), (' sonuç var.', ' results.'), (' sonuç', ' results'),
+]
+
+
+def bilingual(page):
+    """English page, Turkish kept on each phrase (data-tr) for the Turkish site (global.js swaps)."""
+    head, body = page.split('<body>', 1)
+    tokens = []
+    for tr, en in sorted(TR_EN, key=lambda p: -len(p[0])):
+        if tr in body:
+            body = body.replace('>' + tr + '<', '>\x00%d\x00<' % len(tokens)) if False else body
+            parts = body.split(tr)
+            # Only text, never inside a tag's attributes: a match is in text when the last '<' before it is closed.
+            out = parts[0]
+            for chunk in parts[1:]:
+                if out.rfind('<') > out.rfind('>'):
+                    out += tr + chunk
+                else:
+                    out += '\x00%d\x00' % len(tokens) + chunk
+            if out != body:
+                tokens.append((tr, en))
+            body = out
+    for i, (tr, en) in enumerate(tokens):
+        body = body.replace('\x00%d\x00' % i, '<span data-tr="' + html.escape(tr, quote=True) + '">' + html.escape(en) + '</span>')
+    head = head.replace('<html lang="tr">', '<html lang="en">').replace('<title>Veri kapsamı · Ordinal XI</title>', '<title>Data coverage · Ordinal XI</title>')
+    return head + '<body>' + body.replace('&amp;lang=tr', '').replace('?lang=tr"', '"')
+
 year_rows = ''.join(cells(c, *stats) for (_, c), stats in sorted(groups.items(), key=lambda entry: entry[1][0]-entry[1][1], reverse=True))
 all_rows = ''.join(cells(mode, *stats) for mode, stats in overall.items())
 head = '<thead><tr><th>Kapsam</th><th>Takım kaydı</th><th>Hoca biliniyor</th><th>Hoca eksik</th><th>Kapsama</th></tr></thead>'
-(folder / 'index.html').write_text(f"""<!doctype html>
+(folder / 'index.html').write_text(bilingual(f"""<!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Veri kapsamı · Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head>
 <body><header><div class="top"><a class="brand" href="/?lang=tr"><img src="/brand/ordinal-xi.png" alt="" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a></div></header>
@@ -280,5 +355,5 @@ head = '<thead><tr><th>Kapsam</th><th>Takım kaydı</th><th>Hoca biliniyor</th><
 <section class="board lower"><h2>2026’da organizasyon bazında eksikler</h2>
 <p><a href="/coverage/missing-coaches-2026.csv" download>2026’da hocası eksik takım kayıtlarını indir (CSV)</a></p>
 <p>Tablo Elo arşivindeki takım kayıtlarını ölçer. Kupa sayfalarında yer alan diğer takımlar ve penaltılı maçlar ayrıca denetlenebilir.</p>
-<div class="scrollTable"><table>{head}<tbody>{year_rows}</tbody></table></div></section></main></body></html>""", encoding='utf-8')
+<div class="scrollTable"><table>{head}<tbody>{year_rows}</tbody></table></div></section></main></body></html>"""), encoding='utf-8')
 print({mode: stats for mode, stats in overall.items()}, len(missing))

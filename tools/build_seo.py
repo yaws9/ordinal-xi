@@ -309,7 +309,7 @@ def main(live_path=None):
                     f'<td>{format(elo[tid], ".1f") if tid in elo else ""}</td><td>{"" if f10 is None else format(f10, "+.1f")}</td><td></td></tr>')
         return out
     # The home board opens on UEFA clubs (atlas.js default), so the pre-built rows are UEFA too.
-    uefa = set(re.search(r"uefa:'([^']+)'", (WEB / 'global.js').read_text()).group(1).split())
+    uefa = set(re.search(r"federationCountries=\{\s*uefa:'([^']+)'", (WEB / 'global.js').read_text()).group(1).split())
 
     pages = {'/': (WEB / 'index.html', [r[6] for r in ranked if country_of.get(r[6], r[1]) in uefa], 'Ordinal XI Football — club Elo ratings, rankings and history since 1976',
                    'Elo ratings for every club since 1976, updated after every match: world and league rankings, all-time highs, coaches, season simulations and head-to-head history.')}

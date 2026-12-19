@@ -600,3 +600,5 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 // Search-engine summaries baked into coach pages are English; other languages get the page's own text.
 document.addEventListener('DOMContentLoaded',()=>{if(atlasLocale!=='en')document.querySelectorAll('.seoStatic').forEach(e=>e.remove())});
+// Pages written in English with the Turkish kept on each phrase (data-tr): the Turkish site shows it.
+document.addEventListener('DOMContentLoaded',()=>{if(atlasLocale!=='tr')return;for(const e of document.querySelectorAll('[data-tr]'))e.textContent=e.dataset.tr;if(location.pathname.startsWith('/coverage/'))document.title='Veri kapsamı · Ordinal XI'});

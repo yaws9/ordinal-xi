@@ -128,3 +128,4 @@
 .rankKinds button[aria-pressed=true]{background:#173b32;color:#fff;border-color:#173b32}
 .live-row .prematch-note,.live-row .elo-swing{display:block;grid-column:1/-1;color:#59665f;font-size:12.5px;margin-top:2px}
 .bestHit{background:#eef2ec;border-left:3px solid #d8c6a0}
+.kindNote{color:#59665f;max-width:820px;margin:-.4rem 0 1rem;font-size:15px}.pctTag{display:block;color:#87513e;font-size:11px;white-space:nowrap}

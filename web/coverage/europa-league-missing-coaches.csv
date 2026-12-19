@@ -28,10 +28,7 @@
 2020/21,2021-05-26,Villarreal,Manchester United
 2020/21,2021-05-26,Manchester United,Villarreal
 2020/21,2020-12-10,Qarabağ,Villarreal
-2020/21,2020-12-03,Slavia Praha,Hapoel Be'er Sheva
 2020/21,2020-12-03,Hapoel Be'er Sheva,Slavia Praha
-2020/21,2020-11-26,Slavia Praha,Nice
-2020/21,2020-11-05,Slavia Praha,Nice
 2020/21,2020-11-05,Hapoel Be'er Sheva,Bayer Leverkusen
 2020/21,2020-10-01,Rio Ave,Milan
 2020/21,2020-10-01,Milan,Rio Ave
@@ -52,7 +49,6 @@
 2020/21,2020-09-17,TSC,FCSB
 2020/21,2020-09-17,Slovan Bratislava,KuPS
 2020/21,2020-09-17,Sileks,Drita
-2020/21,2020-09-17,Osijek,Basel
 2020/21,2020-09-17,OFI,Apollon
 2020/21,2020-09-17,Motherwell,Coleraine
 2020/21,2020-09-17,Lokomotiv Tbilisi,Dinamo Moskva
@@ -62,7 +58,6 @@
 2020/21,2020-09-17,FCSB,TSC
 2020/21,2020-09-17,FC Sfintul Gheorghe,Partizan
 2020/21,2020-09-17,Coleraine,Motherwell
-2020/21,2020-09-17,Aris,Kolos Kovalivka
 2020/21,2020-09-17,AGF,Mura
 2020/21,2020-09-16,The New Saints,B36
 2020/21,2020-09-16,B36,The New Saints
@@ -72,7 +67,6 @@
 2020/21,2020-08-27,Sirens,CSKA Sofia
 2020/21,2020-08-27,Shamrock Rovers,Ilves
 2020/21,2020-08-27,Shakhter Soligorsk,FC Sfintul Gheorghe
-2020/21,2020-08-27,Puskás,Hammarby
 2020/21,2020-08-27,Maribor,Coleraine
 2020/21,2020-08-27,Lokomotiv Tbilisi,Universitatea Craiova
 2020/21,2020-08-27,Laçi,Şamaxı
@@ -87,35 +81,20 @@
 2020/21,2020-08-22,Lincoln Red Imps,Prishtina
 2020/21,2020-08-20,Iskra Danilovgrad,FC Santa Coloma
 2020/21,2020-08-20,FC Santa Coloma,Iskra Danilovgrad
-2019/20,2019-12-12,Oleksandria,Gent
-2019/20,2019-11-28,Oleksandria,Wolfsburg
-2019/20,2019-11-07,Oleksandria,Saint-Étienne
-2019/20,2019-10-24,Oleksandria,Saint-Étienne
-2019/20,2019-10-03,Oleksandria,Gent
-2019/20,2019-09-19,Oleksandria,Wolfsburg
 2019/20,2019-08-29,F91 Dudelange,Ararat-Armenia FC
 2019/20,2019-08-29,Ararat-Armenia FC,F91 Dudelange
 2019/20,2019-08-15,Norrköping,Hapoel Be'er Sheva
 2019/20,2019-08-15,FK Illichivets,AZ
-2019/20,2019-08-15,Aris,Molde
-2019/20,2019-08-14,Atromitos FC,Legia Warszawa
 2019/20,2019-08-08,Norrköping,Hapoel Be'er Sheva
 2019/20,2019-08-08,FK Illichivets,AZ
-2019/20,2019-08-08,Atromitos FC,Legia Warszawa
-2019/20,2019-08-08,Aris,Molde
 2019/20,2019-08-01,Universitatea Craiova,Budapest Honved
 2019/20,2019-08-01,Osijek,CSKA Sofia
 2019/20,2019-08-01,Norrköping,Liepāja
 2019/20,2019-08-01,FC Viitorul Constanta,Gent
 2019/20,2019-08-01,CSKA Sofia,Osijek
 2019/20,2019-08-01,Budapest Honved,Universitatea Craiova
-2019/20,2019-08-01,Atromitos FC,DAC 1904
-2019/20,2019-08-01,Aris,AEL
-2019/20,2019-07-25,Osijek,CSKA Sofia
 2019/20,2019-07-25,Norrköping,Liepāja
 2019/20,2019-07-25,FC Viitorul Constanta,Gent
-2019/20,2019-07-25,Atromitos FC,DAC 1904
-2019/20,2019-07-25,Aris,AEL
 2019/20,2019-07-18,Səbail,Universitatea Craiova
 2019/20,2019-07-18,Speranta Nisporeni,Neftçi
 2019/20,2019-07-18,Spartak Trnava,Radnik Bijeljina
@@ -149,26 +128,21 @@
 2018/19,2018-08-09,FK Illichivets,Girondins Bordeaux
 2018/19,2018-08-09,Dinamo Brest,Apollon
 2018/19,2018-08-02,Rudar Velenje,FCSB
-2018/19,2018-08-02,Osijek,Rangers
 2018/19,2018-08-02,Lillestroem SK,LASK
 2018/19,2018-08-02,FK Illichivets,Djurgården
 2018/19,2018-08-02,FC Viitorul Constanta,Vitesse
 2018/19,2018-08-02,Dinamo Brest,Atromitos FC
-2018/19,2018-08-02,Atromitos FC,Dinamo Brest
 2018/19,2018-08-02,Asteras Tripolis,Hibernian
 2018/19,2018-07-26,Rudar Velenje,FCSB
-2018/19,2018-07-26,Osijek,Rangers
 2018/19,2018-07-26,Lillestroem SK,LASK
 2018/19,2018-07-26,FK Illichivets,Djurgården
 2018/19,2018-07-26,FC Viitorul Constanta,Vitesse
 2018/19,2018-07-26,Dinamo Brest,Atromitos FC
-2018/19,2018-07-26,Atromitos FC,Dinamo Brest
 2018/19,2018-07-19,ÍBV,Sarpsborg 08
 2018/19,2018-07-19,Rudar Velenje,Tre Fiori
 2018/19,2018-07-19,Riga,CSKA Sofia
 2018/19,2018-07-19,Racing FC Union Luxemburg,FC Viitorul Constanta
 2018/19,2018-07-19,Prishtina,CS Fola Esch
-2018/19,2018-07-19,Osijek,Petrocub
 2018/19,2018-07-19,Luftetari Gjirokaster,FK Ventspils
 2018/19,2018-07-19,Irtysh Pavlodar,Riteriai
 2018/19,2018-07-19,Ilves,Slavia Sofia
@@ -181,7 +155,6 @@
 2018/19,2018-07-12,ÍBV,Sarpsborg 08
 2018/19,2018-07-12,Rudar Velenje,Tre Fiori
 2018/19,2018-07-12,Racing FC Union Luxemburg,FC Viitorul Constanta
-2018/19,2018-07-12,Osijek,Petrocub
 2018/19,2018-07-12,Luftetari Gjirokaster,FK Ventspils
 2018/19,2018-07-12,Irtysh Pavlodar,Riteriai
 2018/19,2018-07-12,Ilves,Slavia Sofia
@@ -191,64 +164,34 @@
 2018/19,2018-07-12,FC Stumbras,Apollon
 2018/19,2018-07-05,St Joseph's,B36
 2018/19,2018-07-05,B36,St Joseph's
-2017/18,2018-02-22,Oestersunds FK,Arsenal FC
-2017/18,2018-02-15,Oestersunds FK,Arsenal FC
-2017/18,2017-12-07,Oestersunds FK,Hertha BSC Berlin
 2017/18,2017-12-07,FC Fastav Zlin,Lokomotiv Moskva
-2017/18,2017-11-23,Oestersunds FK,Zorya
 2017/18,2017-11-23,FC Fastav Zlin,Sheriff
-2017/18,2017-11-02,Oestersunds FK,Athletic Club
 2017/18,2017-11-02,FC Fastav Zlin,København
-2017/18,2017-10-19,Oestersunds FK,Athletic Club
 2017/18,2017-10-19,FC Fastav Zlin,København
-2017/18,2017-09-28,Oestersunds FK,Hertha BSC Berlin
 2017/18,2017-09-28,FC Fastav Zlin,Lokomotiv Moskva
-2017/18,2017-09-14,Oestersunds FK,Zorya
 2017/18,2017-09-14,FC Fastav Zlin,Sheriff
-2017/18,2017-08-24,Rheindorf Altach,Maccabi Tel Aviv
-2017/18,2017-08-24,Osijek,Austria Wien
-2017/18,2017-08-24,Oleksandria,BATE
-2017/18,2017-08-24,Oestersunds FK,PAOK
 2017/18,2017-08-24,FC Viitorul Constanta,Salzburg
-2017/18,2017-08-17,Rheindorf Altach,Maccabi Tel Aviv
-2017/18,2017-08-17,Osijek,Austria Wien
-2017/18,2017-08-17,Oleksandria,BATE
-2017/18,2017-08-17,Oestersunds FK,PAOK
 2017/18,2017-08-17,FC Viitorul Constanta,Salzburg
 2017/18,2017-08-03,Skënderbeu Korçë,Mladá Boleslav
-2017/18,2017-08-03,Rheindorf Altach,Gent
 2017/18,2017-08-03,Panionios Gss,Maccabi Tel Aviv
-2017/18,2017-08-03,Osijek,PSV
-2017/18,2017-08-03,Oleksandria,Astra Giurgiu
-2017/18,2017-08-03,Oestersunds FK,CS Fola Esch
 2017/18,2017-08-03,Mladá Boleslav,Skënderbeu Korçë
 2017/18,2017-08-03,Lyngby,Krasnodar
 2017/18,2017-08-03,Dinamo Bucureşti,Athletic Club
 2017/18,2017-08-03,Arka Gdynia,Midtjylland
-2017/18,2017-07-27,Rheindorf Altach,Gent
 2017/18,2017-07-27,Panionios Gss,Maccabi Tel Aviv
-2017/18,2017-07-27,Osijek,PSV
-2017/18,2017-07-27,Oleksandria,Astra Giurgiu
-2017/18,2017-07-27,Oestersunds FK,CS Fola Esch
 2017/18,2017-07-27,Lyngby,Krasnodar
 2017/18,2017-07-27,Dinamo Bucureşti,Athletic Club
 2017/18,2017-07-27,Arka Gdynia,Midtjylland
 2017/18,2017-07-20,VPS,Brøndby
 2017/18,2017-07-20,Riteriai,Norrköping
-2017/18,2017-07-20,Rheindorf Altach,Dinamo Brest
 2017/18,2017-07-20,Panionios Gss,Nd Gorica
-2017/18,2017-07-20,Osijek,Luzern
-2017/18,2017-07-20,Oestersunds FK,Galatasaray
 2017/18,2017-07-20,Norrköping,Riteriai
 2017/18,2017-07-20,Lyngby,Slovan Bratislava
 2017/18,2017-07-20,Irtysh Pavlodar,Crvena zvezda
 2017/18,2017-07-20,FC Zaria,Apollon
 2017/18,2017-07-20,Dinamo Brest,Rheindorf Altach
 2017/18,2017-07-13,VPS,Brøndby
-2017/18,2017-07-13,Rheindorf Altach,Dinamo Brest
 2017/18,2017-07-13,Panionios Gss,Nd Gorica
-2017/18,2017-07-13,Osijek,Luzern
-2017/18,2017-07-13,Oestersunds FK,Galatasaray
 2017/18,2017-07-13,Norrköping,Riteriai
 2017/18,2017-07-13,Lyngby,Slovan Bratislava
 2017/18,2017-07-13,Irtysh Pavlodar,Crvena zvezda
@@ -256,9 +199,7 @@
 2017/18,2017-07-13,Dinamo Brest,Rheindorf Altach
 2017/18,2017-07-06,VPS,Olimpija
 2017/18,2017-07-06,Sarajevo,FC Zaria
-2017/18,2017-07-06,Rheindorf Altach,Chikhura Sachkhere
 2017/18,2017-07-06,Pelister,Lech Poznań
-2017/18,2017-07-06,Osijek,UE Santa Coloma
 2017/18,2017-07-06,Norrköping,Prishtina
 2017/18,2017-07-06,Lyngby,Bangor City
 2017/18,2017-07-06,Irtysh Pavlodar,FC Dunav Ruse
@@ -267,9 +208,7 @@
 2017/18,2017-07-06,FC Zaria,Sarajevo
 2017/18,2017-07-06,Budapesti Vasas,Beitar Jerusalem
 2016/17,2017-06-29,VPS,Olimpija
-2016/17,2017-06-29,Rheindorf Altach,Chikhura Sachkhere
 2016/17,2017-06-29,Pelister,Lech Poznań
-2016/17,2017-06-29,Osijek,UE Santa Coloma
 2016/17,2017-06-29,Norrköping,Prishtina
 2016/17,2017-06-29,Lyngby,Bangor City
 2016/17,2017-06-29,Irtysh Pavlodar,FC Dunav Ruse
@@ -285,15 +224,12 @@
 2016/17,2016-08-18,SønderjyskE,Sparta Praha
 2016/17,2016-08-04,SønderjyskE,Zagłębie Lubin
 2016/17,2016-08-04,Spartak Trnava,Austria Wien
-2016/17,2016-08-04,Oleksandria,Hajduk Split
 2016/17,2016-08-04,FC Viitorul Constanta,Gent
 2016/17,2016-08-04,Austria Wien,Spartak Trnava
 2016/17,2016-07-28,SønderjyskE,Zagłębie Lubin
-2016/17,2016-07-28,Oleksandria,Hajduk Split
 2016/17,2016-07-28,FC Viitorul Constanta,Gent
 2016/17,2016-07-21,Zagłębie Lubin,Partizan
 2016/17,2016-07-21,SønderjyskE,Strømsgodset
-2016/17,2016-07-21,Strømsgodset,SønderjyskE
 2016/17,2016-07-21,Rovaniemi Ps,Lokomotiva Zagreb
 2016/17,2016-07-21,Politehnica Iași,Hajduk Split
 2016/17,2016-07-21,Partizan,Zagłębie Lubin
@@ -306,7 +242,6 @@
 2016/17,2016-07-21,Brøndby,Hibernian
 2016/17,2016-07-20,Kapaz,FC Admira Wacker
 2016/17,2016-07-14,SønderjyskE,Strømsgodset
-2016/17,2016-07-14,Strømsgodset,SønderjyskE
 2016/17,2016-07-14,Rovaniemi Ps,Lokomotiva Zagreb
 2016/17,2016-07-14,Politehnica Iași,Hajduk Split
 2016/17,2016-07-14,MTK,FK Qabala
@@ -326,7 +261,6 @@
 2015/16,2016-06-30,Stabaek If,Connah's Quay
 2015/16,2016-06-30,Sileks,Vaduz
 2015/16,2016-06-30,Rovaniemi Ps,Shamrock Rovers
-2015/16,2016-06-30,Midtjylland,Sūduva
 2015/16,2016-06-30,Mariehamn,Odds Bk
 2015/16,2016-06-30,MTK,Aktobe
 2015/16,2016-06-30,FK Atlantas,HJK
@@ -336,31 +270,18 @@
 2015/16,2016-04-14,Sevilla,Athletic Club
 2015/16,2016-04-14,Athletic Club,Sevilla
 2015/16,2015-08-27,Salzburg,Dinamo Minsk
-2015/16,2015-08-27,Rheindorf Altach,Os Belenenses
 2015/16,2015-08-27,Dinamo Minsk,Salzburg
-2015/16,2015-08-27,Atromitos FC,Fenerbahçe
-2015/16,2015-08-20,Rheindorf Altach,Os Belenenses
-2015/16,2015-08-20,Atromitos FC,Fenerbahçe
-2015/16,2015-08-06,Strømsgodset,Hajduk Split
-2015/16,2015-08-06,Rheindorf Altach,Vitória Guimarães
-2015/16,2015-08-06,Atromitos FC,AIK
 2015/16,2015-08-06,Asa Targu Mures,Saint-Étienne
-2015/16,2015-07-30,Strømsgodset,Hajduk Split
-2015/16,2015-07-30,Rheindorf Altach,Vitória Guimarães
-2015/16,2015-07-30,Atromitos FC,AIK
 2015/16,2015-07-30,Asa Targu Mures,Saint-Étienne
 2015/16,2015-07-23,West Ham United,Birkirkara FC
 2015/16,2015-07-23,Uc Dublin,Slovan Bratislava
-2015/16,2015-07-23,Strømsgodset,Mladá Boleslav
 2015/16,2015-07-23,Skonto FC,Debrecen
 2015/16,2015-07-23,Birkirkara FC,West Ham United
 2015/16,2015-07-16,Uc Dublin,Slovan Bratislava
-2015/16,2015-07-16,Strømsgodset,Mladá Boleslav
 2015/16,2015-07-16,Skonto FC,Debrecen
 2015/16,2015-07-09,VPS,AIK
 2015/16,2015-07-09,Ulisses FC,Birkirkara FC
 2015/16,2015-07-09,Uc Dublin,F91 Dudelange
-2015/16,2015-07-09,Strømsgodset,Partizani Tirana
 2015/16,2015-07-09,Spartaki Tskhinvali,Botoșani
 2015/16,2015-07-09,Skonto FC,St Patrick's Athletic
 2015/16,2015-07-09,PFC Litex Lovech,FK Jelgava
@@ -374,7 +295,6 @@
 2015/16,2015-07-02,VPS,AIK
 2015/16,2015-07-02,Ulisses FC,Birkirkara FC
 2015/16,2015-07-02,Uc Dublin,F91 Dudelange
-2015/16,2015-07-02,Strømsgodset,Partizani Tirana
 2015/16,2015-07-02,Spartaki Tskhinvali,Botoșani
 2015/16,2015-07-02,Skonto FC,St Patrick's Athletic
 2015/16,2015-07-02,PFC Litex Lovech,FK Jelgava
@@ -401,17 +321,9 @@
 2014/15,2014-08-07,SV Groedig,Zimbru
 2014/15,2014-08-07,SKN St Poelten,PSV
 2014/15,2014-08-07,Ermis FC Aradippou,Young Boys
-2014/15,2014-08-07,Diósgyőr,Krasnodar
-2014/15,2014-08-07,Chornomorets,Rnk Split
-2014/15,2014-08-07,Brommapojkarna,Torino
-2014/15,2014-08-07,Atromitos FC,Sarajevo
 2014/15,2014-07-31,SV Groedig,Zimbru
 2014/15,2014-07-31,SKN St Poelten,PSV
 2014/15,2014-07-31,Ermis FC Aradippou,Young Boys
-2014/15,2014-07-31,Diósgyőr,Krasnodar
-2014/15,2014-07-31,Chornomorets,Rnk Split
-2014/15,2014-07-31,Brommapojkarna,Torino
-2014/15,2014-07-31,Atromitos FC,Sarajevo
 2014/15,2014-07-24,Şamaxı,Elfsborg
 2014/15,2014-07-24,Tromsø,Víkingur
 2014/15,2014-07-24,St. Johnstone,Luzern
@@ -427,10 +339,8 @@
 2014/15,2014-07-24,FK Atlantas,FC Shakhter Karagandy
 2014/15,2014-07-24,FC Vss Kosice,Slovan Liberec
 2014/15,2014-07-24,Elfsborg,Şamaxı
-2014/15,2014-07-24,Diósgyőr,PFC Litex Lovech
 2014/15,2014-07-24,Chikhura Sachkhere,Bursaspor
 2014/15,2014-07-24,Bursaspor,Chikhura Sachkhere
-2014/15,2014-07-24,Brommapojkarna,Crusaders
 2014/15,2014-07-17,Şamaxı,Elfsborg
 2014/15,2014-07-17,Tromsø,Víkingur
 2014/15,2014-07-17,SV Groedig,Čukarički
@@ -444,8 +354,6 @@
 2014/15,2014-07-17,FK Atlantas,FC Shakhter Karagandy
 2014/15,2014-07-17,FC Vss Kosice,Slovan Liberec
 2014/15,2014-07-17,Elfsborg,Şamaxı
-2014/15,2014-07-17,Diósgyőr,PFC Litex Lovech
-2014/15,2014-07-17,Brommapojkarna,Crusaders
 2014/15,2014-07-11,Veris FC Singerei,PFC Litex Lovech
 2014/15,2014-07-11,PFC Litex Lovech,Veris FC Singerei
 2014/15,2014-07-10,VPS,Brommapojkarna
@@ -461,8 +369,6 @@
 2014/15,2014-07-10,FK Turnovo,Chikhura Sachkhere
 2014/15,2014-07-10,FK Jurmala,Aberdeen
 2014/15,2014-07-10,FK Atlantas,FC Differdange 03
-2014/15,2014-07-10,Diósgyőr,Birkirkara FC
-2014/15,2014-07-10,Brommapojkarna,VPS
 2014/15,2014-07-10,Banga,Sligo Rovers
 2014/15,2014-07-10,Airbus Uk,Haugesund
 2014/15,2014-07-10,Aberdeen,FK Jurmala
@@ -480,53 +386,36 @@
 2014/15,2014-07-03,FK Turnovo,Chikhura Sachkhere
 2014/15,2014-07-03,FK Jurmala,Aberdeen
 2014/15,2014-07-03,FK Atlantas,FC Differdange 03
-2014/15,2014-07-03,Diósgyőr,Birkirkara FC
-2014/15,2014-07-03,Brommapojkarna,VPS
 2014/15,2014-07-03,Banga,Sligo Rovers
 2014/15,2014-07-03,Airbus Uk,Haugesund
 2013/14,2014-05-14,Sevilla,Benfica
 2013/14,2014-05-14,Benfica,Sevilla
 2013/14,2014-03-20,Sevilla,Real Betis
 2013/14,2014-03-20,Real Betis,Sevilla
-2013/14,2014-02-27,Chornomorets,Olympique Lyon
-2013/14,2014-02-20,Chornomorets,Olympique Lyon
 2013/14,2013-12-12,Tromsø,Sheriff
-2013/14,2013-12-12,Chornomorets,PSV
 2013/14,2013-11-28,Tromsø,Tottenham Hotspur
-2013/14,2013-11-28,Chornomorets,Dinamo Zagreb
 2013/14,2013-11-07,Tromsø,Anzhi Makhachkala
-2013/14,2013-11-07,Chornomorets,Ludogorets Razgrad
 2013/14,2013-10-24,Tromsø,Anzhi Makhachkala
-2013/14,2013-10-24,Chornomorets,Ludogorets Razgrad
 2013/14,2013-10-03,Tromsø,Sheriff
-2013/14,2013-10-03,Chornomorets,PSV
 2013/14,2013-09-19,Tromsø,Tottenham Hotspur
-2013/14,2013-09-19,Chornomorets,Dinamo Zagreb
 2013/14,2013-08-30,Atromitos FC,AZ
 2013/14,2013-08-29,Tromsø,Beşiktaş
 2013/14,2013-08-29,Skënderbeu Korçë,Chornomorets
 2013/14,2013-08-29,Chornomorets,Skënderbeu Korçë
 2013/14,2013-08-22,Tromsø,Beşiktaş
-2013/14,2013-08-22,Chornomorets,Skënderbeu Korçë
-2013/14,2013-08-22,Atromitos FC,AZ
 2013/14,2013-08-08,Tromsø,FC Differdange 03
-2013/14,2013-08-08,Strømsgodset,Jablonec
 2013/14,2013-08-08,St. Johnstone,Minsk
 2013/14,2013-08-08,Skoda Xanthi,Standard Liège
 2013/14,2013-08-08,Minsk,St. Johnstone
 2013/14,2013-08-08,FC Metalurh Donetsk,KS Perparimi Kukes
 2013/14,2013-08-08,FC Differdange 03,Tromsø
-2013/14,2013-08-08,Chornomorets,Crvena zvezda
 2013/14,2013-08-08,Breidablik,Aktobe
 2013/14,2013-08-08,Aktobe,Breidablik
 2013/14,2013-08-01,Tromsø,FC Differdange 03
-2013/14,2013-08-01,Strømsgodset,Jablonec
 2013/14,2013-08-01,Skoda Xanthi,Standard Liège
 2013/14,2013-08-01,FC Metalurh Donetsk,KS Perparimi Kukes
-2013/14,2013-08-01,Chornomorets,Crvena zvezda
 2013/14,2013-07-25,ÍBV,Crvena zvezda
 2013/14,2013-07-25,Tromsø,Şamaxı
-2013/14,2013-07-25,Strømsgodset,Debrecen
 2013/14,2013-07-25,Skonto FC,Slovan Liberec
 2013/14,2013-07-25,Skoda Xanthi,Linfield
 2013/14,2013-07-25,Shakhter Soligorsk,Milsami
@@ -536,10 +425,8 @@
 2013/14,2013-07-25,Il Hoedd,Aktobe
 2013/14,2013-07-25,FK Turnovo,Hajduk Split
 2013/14,2013-07-25,FK Senica,Fk Mladost Podgorica
-2013/14,2013-07-25,Chornomorets,Dacia Chisinu
 2013/14,2013-07-18,ÍBV,Crvena zvezda
 2013/14,2013-07-18,Tromsø,Şamaxı
-2013/14,2013-07-18,Strømsgodset,Debrecen
 2013/14,2013-07-18,Skonto FC,Slovan Liberec
 2013/14,2013-07-18,Skoda Xanthi,Linfield
 2013/14,2013-07-18,Khazar Lankaran,Maccabi Haifa
@@ -547,7 +434,6 @@
 2013/14,2013-07-18,Il Hoedd,Aktobe
 2013/14,2013-07-18,FK Turnovo,Hajduk Split
 2013/14,2013-07-18,FK Senica,Fk Mladost Podgorica
-2013/14,2013-07-18,Chornomorets,Dacia Chisinu
 2013/14,2013-07-11,ÍBV,HB
 2013/14,2013-07-11,Tromsø,Celje
 2013/14,2013-07-11,Sūduva,FK Turnovo
@@ -598,12 +484,10 @@
 2012/13,2012-08-30,Metalist Kharkov,Dinamo Bucureşti
 2012/13,2012-08-30,Fehérvár,Trabzonspor
 2012/13,2012-08-30,Dinamo Bucureşti,Metalist Kharkov
-2012/13,2012-08-30,Atromitos FC,Newcastle United
 2012/13,2012-08-23,Tromsø,Partizan
 2012/13,2012-08-23,Nd Mura 05,Lazio
 2012/13,2012-08-23,Metalist Kharkov,Dinamo Bucureşti
 2012/13,2012-08-23,Dinamo Bucureşti,Metalist Kharkov
-2012/13,2012-08-23,Atromitos FC,Newcastle United
 2012/13,2012-08-09,Tromsø,FC Metalurh Donetsk
 2012/13,2012-08-09,Slaven Koprivnica,Athletic Club
 2012/13,2012-08-09,Rapid Bucureşti,Heerenveen
@@ -629,7 +513,6 @@
 2012/13,2012-07-26,Slaven Koprivnica,Portadown
 2012/13,2012-07-26,Skonto FC,Hajduk Split
 2012/13,2012-07-26,Rapid Bucureşti,Mypa Kouvola
-2012/13,2012-07-26,Osijek,Kalmar Ff
 2012/13,2012-07-26,Nd Mura 05,CSKA Sofia
 2012/13,2012-07-26,Naftan,Crvena zvezda
 2012/13,2012-07-26,Mypa Kouvola,Rapid Bucureşti
@@ -645,7 +528,6 @@
 2012/13,2012-07-19,Slaven Koprivnica,Portadown
 2012/13,2012-07-19,Skonto FC,Hajduk Split
 2012/13,2012-07-19,Rapid Bucureşti,Mypa Kouvola
-2012/13,2012-07-19,Osijek,Kalmar Ff
 2012/13,2012-07-19,Nd Mura 05,CSKA Sofia
 2012/13,2012-07-19,Naftan,Crvena zvezda
 2012/13,2012-07-19,Mypa Kouvola,Rapid Bucureşti
@@ -659,7 +541,6 @@
 2012/13,2012-07-12,ÍBV,St Patrick's Athletic
 2012/13,2012-07-12,Zhetysu,Lech Poznań
 2012/13,2012-07-12,Stabaek If,Jjk Jyvaskyla
-2012/13,2012-07-12,Osijek,FC Santa Coloma
 2012/13,2012-07-12,Nd Mura 05,FK Baku
 2012/13,2012-07-12,Mypa Kouvola,Cefn Druids
 2012/13,2012-07-12,MTK,FK Senica
@@ -673,7 +554,6 @@
 2012/13,2012-07-05,ÍBV,St Patrick's Athletic
 2012/13,2012-07-05,Zhetysu,Lech Poznań
 2012/13,2012-07-05,Stabaek If,Jjk Jyvaskyla
-2012/13,2012-07-05,Osijek,FC Santa Coloma
 2012/13,2012-07-05,Nd Mura 05,FK Baku
 2012/13,2012-07-05,Mypa Kouvola,Cefn Druids
 2012/13,2012-07-05,MTK,FK Senica
@@ -998,7 +878,6 @@
 2011/12,2011-08-04,Vålerenga,PAOK
 2011/12,2011-08-04,Varaždin,Dinamo Bucureşti
 2011/12,2011-08-04,Vaduz,Hapoel Tel Aviv
-2011/12,2011-08-04,Strømsgodset,Atlético Madrid
 2011/12,2011-08-04,St Patrick's Athletic,Karpaty Lviv
 2011/12,2011-08-04,Spartak Trnava,Levski Sofia
 2011/12,2011-08-04,Sligo Rovers,Vorskla
@@ -1051,7 +930,6 @@
 2011/12,2011-07-28,Vålerenga,PAOK
 2011/12,2011-07-28,Varaždin,Dinamo Bucureşti
 2011/12,2011-07-28,Vaduz,Hapoel Tel Aviv
-2011/12,2011-07-28,Strømsgodset,Atlético Madrid
 2011/12,2011-07-28,St Patrick's Athletic,Karpaty Lviv
 2011/12,2011-07-28,Sligo Rovers,Vorskla
 2011/12,2011-07-28,Sarajevo,Sparta Praha
@@ -6099,7 +5977,6 @@
 2000/01,2000-12-07,Porto,Espanyol
 2000/01,2000-12-07,Parma,TSV 1860 Muenchen
 2000/01,2000-12-07,PAOK,PSV
-2000/01,2000-12-07,Osijek,Slavia Praha
 2000/01,2000-12-07,Olympiakos Piraeus,Liverpool
 2000/01,2000-12-07,Lausanne-Sport,Nantes
 2000/01,2000-12-07,Inter,Hertha BSC Berlin
@@ -6120,7 +5997,6 @@
 2000/01,2000-11-23,Porto,Espanyol
 2000/01,2000-11-23,Parma,TSV 1860 Muenchen
 2000/01,2000-11-23,PAOK,PSV
-2000/01,2000-11-23,Osijek,Slavia Praha
 2000/01,2000-11-23,Olympiakos Piraeus,Liverpool
 2000/01,2000-11-23,Lausanne-Sport,Nantes
 2000/01,2000-11-23,Inter,Hertha BSC Berlin
@@ -6144,7 +6020,6 @@
 2000/01,2000-11-09,Porto,Wisla Krakow
 2000/01,2000-11-09,Parma,Dinamo Zagreb
 2000/01,2000-11-09,PAOK,Udinese
-2000/01,2000-11-09,Osijek,Rapid
 2000/01,2000-11-09,OFI,Slavia Praha
 2000/01,2000-11-09,MTK,Nantes
 2000/01,2000-11-09,Lillestroem SK,Deportivo Alavés
@@ -6180,7 +6055,6 @@
 2000/01,2000-10-26,Porto,Wisla Krakow
 2000/01,2000-10-26,Parma,Dinamo Zagreb
 2000/01,2000-10-26,PAOK,Udinese
-2000/01,2000-10-26,Osijek,Rapid
 2000/01,2000-10-26,OFI,Slavia Praha
 2000/01,2000-10-26,MTK,Nantes
 2000/01,2000-10-26,Lillestroem SK,Deportivo Alavés
@@ -6228,7 +6102,6 @@
 2000/01,2000-09-28,Partizan,Porto
 2000/01,2000-09-28,Parma,FK Pobeda
 2000/01,2000-09-28,PAOK,Beitar Jerusalem
-2000/01,2000-09-28,Osijek,Brøndby
 2000/01,2000-09-28,Olimpija,Espanyol
 2000/01,2000-09-28,Oergryte Is,Rapid
 2000/01,2000-09-28,OFI,Napredak
@@ -6305,7 +6178,6 @@
 2000/01,2000-09-14,Partizan,Porto
 2000/01,2000-09-14,Parma,FK Pobeda
 2000/01,2000-09-14,PAOK,Beitar Jerusalem
-2000/01,2000-09-14,Osijek,Brøndby
 2000/01,2000-09-14,Olimpija,Espanyol
 2000/01,2000-09-14,Oergryte Is,Rapid
 2000/01,2000-09-14,OFI,Napredak
