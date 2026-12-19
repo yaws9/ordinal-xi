@@ -4,7 +4,7 @@
 <div id="result" aria-live="polite"></div>
 <p id="note"></p>
 </main><footer></footer>
-<style>.cmp{max-width:980px}.cmpForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:1.2rem 0}.cmpSide{background:#fff;border:1px solid #d5dcd3;border-radius:10px;padding:14px;display:grid;gap:8px}.cmpSide label{font-size:13px;color:#59665f;display:grid;gap:4px}.cmpSide input,.cmpSide select{font:inherit;padding:8px 10px;border:1px solid #c9d3c8;border-radius:8px}.cmpTable{width:100%;border-collapse:collapse;margin:1rem 0}.cmpTable th,.cmpTable td{padding:9px 10px;border-bottom:1px solid #e1e6df;text-align:right}.cmpTable th:first-child,.cmpTable td:first-child{text-align:left;color:#59665f;font-weight:500}.cmpTable thead th{color:#173b32;font:600 18px var(--serif,Georgia,serif)}.cmpBar{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:.5rem 0}.cmpBar i{display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px;font-weight:600}.better{color:#1d6b3a;font-weight:700}#result h2{margin-top:1.6rem}@media(max-width:740px){.cmpForm{grid-template-columns:1fr}}</style>
+<style>.cmp{max-width:980px}.cmpForm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:1.2rem 0}.cmpSide{background:#fff;border:1px solid #d5dcd3;border-radius:10px;padding:14px;display:grid;gap:8px}.cmpSide label{font-size:13px;color:#59665f;display:grid;gap:4px}.cmpSide input,.cmpSide select{font:inherit;padding:8px 10px;border:1px solid #c9d3c8;border-radius:8px}.cmpTable{width:100%;border-collapse:collapse;margin:1rem 0}.cmpTable th,.cmpTable td{padding:9px 10px;border-bottom:1px solid #e1e6df;text-align:right}.cmpTable th:first-child,.cmpTable td:first-child{text-align:left;color:#59665f;font-weight:500}.cmpTable thead th{color:#173b32;font:600 18px var(--serif,Georgia,serif)}.cmpBar{display:flex;height:30px;border-radius:6px;overflow:hidden;margin:.5rem 0}.cmpBar i{display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px;font-weight:600}.better{color:#1d6b3a;font-weight:700}#result h2{margin-top:1.6rem}@media(max-width:740px){.cmpForm{grid-template-columns:1fr}}.cmp .intro{display:block}.cmp .intro h1{margin:.2rem 0 .4rem}.cmpSide input[aria-invalid=true]{border-color:#a2483a;background:#fdf3f1}.cmpWarn{color:#a2483a;font-size:13px}.verdict{font:600 22px/1.3 var(--serif,Georgia,serif);color:#173b32;margin:1.2rem 0 .3rem}.verdictSub{margin:0 0 1rem;color:#3f4d46}</style>
 <script>
 document.addEventListener('DOMContentLoaded',async()=>{
  const t=atlasTranslate;languageControl();
@@ -23,47 +23,68 @@ document.addEventListener('DOMContentLoaded',async()=>{
  const find=id=>catalog.find(c=>c[0]===id);
  const sides=[[q.get('a')||'989431a324ff69a4',Number(q.get('ya'))||2000],[q.get('b')||'989431a324ff69a4',Number(q.get('yb'))||last]];
  const form=document.getElementById('pickers');
+ const fold=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i');
+ const labels=[...byName.keys()];
+ // A typed name counts only if it is a club's full entry or matches exactly one club; otherwise the
+ // side has no club and the old result goes away.
+ const resolve=v=>{if(byName.has(v))return byName.get(v);const f=fold(v.trim());if(!f)return null;const hits=labels.filter(l=>fold(l).startsWith(f)||fold(l.split(' · ')[0])===f);const exact=hits.filter(l=>fold(l.split(' · ')[0])===f);const pick=exact.length===1?exact:hits.length===1?hits:null;return pick?byName.get(pick[0]):null};
+ const POINTS=[['end',t('Year end','Yıl sonu')],['peak',t('Best week of the year','Yılın en iyi haftası')],['date',t('A chosen date','Seçilen tarih')]];
  const inputs=sides.map(([id,y],i)=>{
   const box=document.createElement('div');box.className='cmpSide';
   const l1=document.createElement('label');l1.textContent=t('Club','Kulüp');const inp=document.createElement('input');inp.setAttribute('list','clubList');inp.value=find(id)?label(find(id)):'';inp.dataset.id=id;inp.autocomplete='off';l1.append(inp);
+  const warn=document.createElement('span');warn.className='cmpWarn';warn.hidden=true;warn.textContent=t('Pick a club from the list.','Listeden bir kulüp seç.');l1.append(warn);
   const l2=document.createElement('label');l2.textContent=t('Year','Yıl');const sel=document.createElement('select');for(const yy of [...years].reverse())sel.append(new Option(yy,yy));sel.value=y;l2.append(sel);
-  box.append(l1,l2);form.append(box);
-  inp.onchange=()=>{const c=byName.get(inp.value);if(c){inp.dataset.id=c[0];run()}};sel.onchange=run;return [inp,sel];
+  const l3=document.createElement('label');l3.textContent=t('Which rating','Hangi puan');const pt=document.createElement('select');for(const [k,v] of POINTS)pt.append(new Option(v,k));pt.value=q.get(i?'pb':'pa')||'end';l3.append(pt);
+  const dt=document.createElement('input');dt.type='date';dt.value=q.get(i?'db':'da')||'';dt.hidden=pt.value!=='date';l3.append(dt);
+  box.append(l1,l2,l3);form.append(box);
+  const accept=()=>{const c=resolve(inp.value);if(c){inp.value=label(c);inp.dataset.id=c[0];inp.removeAttribute('aria-invalid');warn.hidden=true}else{inp.dataset.id='';inp.setAttribute('aria-invalid','true');warn.hidden=!inp.value.trim()}run()};
+  inp.onchange=accept;inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();accept()}};inp.oninput=()=>{if(!byName.has(inp.value)){inp.dataset.id='';document.getElementById('result').replaceChildren()}};
+  sel.onchange=()=>{if(dt.value&&!dt.value.startsWith(sel.value))dt.value='';run()};pt.onchange=()=>{dt.hidden=pt.value!=='date';if(pt.value==='date'&&!dt.value)dt.value=sel.value+'-06-30';run()};dt.onchange=()=>{if(dt.value)sel.value=dt.value.slice(0,4);run()};
+  return [inp,sel,pt,dt];
  });
  const snaps={},hist={};
  const snap=y=>snaps[y]??=get('/clubs-'+y+'.json');
  const weekly=id=>hist[id]??=get('/history/clubs/'+id+'.json');
  const epoch=Date.UTC(1975,11,29),W=604800000;
- async function side(id,y){
+ async function side(id,y,point='end',date=''){
   const [s,h]=await Promise.all([snap(y),weekly(id)]);
   const sorted=[...s.rows].sort((a,b)=>b[2]-a[2]),idx=sorted.findIndex(r=>r[6]===id),row=sorted[idx];
   const from=Math.floor((Date.UTC(y,0,1)-epoch)/W),to=Math.floor((Date.UTC(y,11,31)-epoch)/W);
   const inYear=h.filter(([w])=>w>=from&&w<=to),peak=inYear.reduce((a,b)=>!a||b[1]>a[1]?b:a,null);
   const top20=sorted.slice(0,20).map(r=>r[2]),avg=top20.reduce((a,b)=>a+b,0)/top20.length;
   const endElo=row?row[2]:(inYear.at(-1)?.[1]??null)/10;
-  return {id,y,name:show(find(id)?.[1]||id),elo:endElo,peak:peak?peak[1]/10:null,peakWeek:peak?new Date(epoch+peak[0]*W).toISOString().slice(0,10):null,rank:idx>=0?idx+1:null,of:sorted.length,vsTop20:endElo!=null?endElo-avg:null,rated:!!row};
+ const dw=date?Math.floor((Date.parse(date)-epoch)/W):null,atDate=dw!=null?h.filter(([w])=>w<=dw).at(-1):null;
+ const value=point==='peak'?(peak?peak[1]/10:null):point==='date'?(atDate?atDate[1]/10:null):endElo,when=point==='peak'?(peak?new Date(epoch+peak[0]*W).toISOString().slice(0,10):null):point==='date'?(atDate?new Date(epoch+atDate[0]*W).toISOString().slice(0,10):null):s.date;
+  return {id,y,point,when,value,name:show(find(id)?.[1]||id),elo:endElo,peak:peak?peak[1]/10:null,peakWeek:peak?new Date(epoch+peak[0]*W).toISOString().slice(0,10):null,rank:idx>=0?idx+1:null,of:sorted.length,vsTop20:value!=null?value-avg:null,rated:!!row};
  }
  async function run(){
-  const ids=inputs.map(([inp,sel])=>[inp.dataset.id,Number(sel.value)]);
-  const u=new URL(location.href);u.searchParams.set('a',ids[0][0]);u.searchParams.set('ya',ids[0][1]);u.searchParams.set('b',ids[1][0]);u.searchParams.set('yb',ids[1][1]);history.replaceState(null,'',u);
+  const box0=document.getElementById('result');
+ if(inputs.some(([inp])=>!inp.dataset.id)){box0.innerHTML='<p class="cmpWarn">'+t('Choose a club on both sides to compare.','Karşılaştırmak için iki tarafta da bir kulüp seç.')+'</p>';return}
+ const ids=inputs.map(([inp,sel,pt,dt])=>[inp.dataset.id,Number(sel.value),pt.value,pt.value==='date'?dt.value:'']);
+  const u=new URL(location.href);u.searchParams.set('a',ids[0][0]);u.searchParams.set('ya',ids[0][1]);u.searchParams.set('b',ids[1][0]);u.searchParams.set('yb',ids[1][1]);for(const [k,v] of [['pa',ids[0][2]],['pb',ids[1][2]],['da',ids[0][3]],['db',ids[1][3]]])v&&v!=='end'?u.searchParams.set(k,v):u.searchParams.delete(k);history.replaceState(null,'',u);
   const box=document.getElementById('result');box.textContent=t('Loading…','Yükleniyor…');
-  let A,B;try{[A,B]=await Promise.all(ids.map(([id,y])=>side(id,y)))}catch{box.textContent=t('No data for this choice.','Bu seçim için veri yok.');return}
+  let A,B;try{[A,B]=await Promise.all(ids.map(([id,y,p,d])=>side(id,y,p,d)))}catch{box.textContent=t('No data for this choice.','Bu seçim için veri yok.');return}
   const f=v=>v==null?'—':v.toFixed(1),sg=v=>v==null?'—':(v>=0?'+':'')+v.toFixed(1);
   const better=(a,b,hi=true)=>a!=null&&b!=null&&a!==b?((a>b)===hi?[' class="better"','']:['',' class="better"']):['',''];
-  const rows=[[t('Elo at year end','Yıl sonu Elo'),f(A.elo),f(B.elo),better(A.elo,B.elo)],[t('Highest Elo that year','O yılın en yüksek Elo\'su'),f(A.peak)+(A.peakWeek?' <small>('+A.peakWeek+')</small>':''),f(B.peak)+(B.peakWeek?' <small>('+B.peakWeek+')</small>':''),better(A.peak,B.peak)],
+  const pl=x=>({end:t('year end','yıl sonu'),peak:t('best week','en iyi hafta'),date:t('on ','tarih: ')+(x.when||'—')})[x.point];
+ const rows=[[t('Rating compared','Karşılaştırılan puan'),f(A.value)+' <small>('+pl(A)+')</small>',f(B.value)+' <small>('+pl(B)+')</small>',better(A.value,B.value)],[t('Elo at year end','Yıl sonu Elo'),f(A.elo),f(B.elo),better(A.elo,B.elo)],[t('Highest Elo that year','O yılın en yüksek Elo\'su'),f(A.peak)+(A.peakWeek?' <small>('+A.peakWeek+')</small>':''),f(B.peak)+(B.peakWeek?' <small>('+B.peakWeek+')</small>':''),better(A.peak,B.peak)],
    [t('Rank among the year\'s rated clubs','O yılki sıralama'),A.rank?'#'+A.rank+' / '+A.of:'—',B.rank?'#'+B.rank+' / '+B.of:'—',better(A.rank,B.rank,false)],
    [t('Against that year\'s top 20 average','O yılın ilk 20 ortalamasına göre'),sg(A.vsTop20),sg(B.vsTop20),better(A.vsTop20,B.vsTop20)]];
   const lbl=x=>x.name+' '+x.y;
-  let html='<table class="cmpTable"><thead><tr><th></th><th>'+lbl(A)+'</th><th>'+lbl(B)+'</th></tr></thead><tbody>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td'+r[3][0]+'>'+r[1]+'</td><td'+r[3][1]+'>'+r[2]+'</td></tr>').join('')+'</tbody></table>';
+  const gap=A.vsTop20!=null&&B.vsTop20!=null?A.vsTop20-B.vsTop20:null,rawGap=A.value!=null&&B.value!=null?A.value-B.value:null;
+ let html='';
+ if(gap!=null){const W2=gap>=0?A:B,L2=gap>=0?B:A,g=Math.abs(gap);
+  html+='<p class="verdict">'+(g<10?t('Level for their eras: ','Dönemlerine göre denk: ')+lbl(A)+' – '+lbl(B):lbl(W2)+t(' was stronger for its era',' dönemine göre daha güçlüydü'))+'</p><p class="verdictSub">'+(g<10?t('Less than 10 points apart against the best clubs of their own years.','Kendi yıllarının en iyi kulüplerine göre aralarında 10 puandan az fark var.'):t('It was ','')+g.toFixed(1)+t(' Elo points closer to the elite of its time (the average of that year\'s 20 best clubs).',' Elo puan, kendi döneminin elitine (o yılın en iyi 20 kulübünün ortalaması) daha yakındı.'))+(rawGap!=null&&Math.sign(rawGap)!==Math.sign(gap)&&g>=10?' '+t('On raw Elo the order is the other way round.','Ham Elo\'da sıralama terstir.'):'')+'</p>'}
+ html+='<table class="cmpTable"><thead><tr><th></th><th>'+lbl(A)+'</th><th>'+lbl(B)+'</th></tr></thead><tbody>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td'+r[3][0]+'>'+r[1]+'</td><td'+r[3][1]+'>'+r[2]+'</td></tr>').join('')+'</tbody></table>';
   if(A.elo!=null&&B.elo!=null){
    const rates=await get('/draw-clubs.json').catch(()=>({})),dr=rates[String(Math.max(A.y,B.y))]??.26;
    const bar=diff=>{const e=1/(1+10**(-diff/400)),d=4*dr*e*(1-e),w=e-d/2,l=1-e-d/2,p=x=>Math.round(x*100);return '<div class="cmpBar"><i style="width:'+p(w)+'%;background:#173b32">'+p(w)+'%</i><i style="width:'+p(d)+'%;background:#a2b6a9">'+p(d)+'%</i><i style="width:'+p(l)+'%;background:#87513e">'+p(l)+'%</i></div>'};
    html+='<h2>'+t('If they met on neutral ground','Tarafsız sahada karşılaşsalar')+'</h2><p>'+lbl(A)+' · '+t('draw','beraberlik')+' · '+lbl(B)+'</p>'+
-    '<p><small>'+t('Raw Elo','Ham Elo')+'</small></p>'+bar(A.elo-B.elo)+
+    '<p><small>'+t('Raw Elo','Ham Elo')+'</small></p>'+bar(A.value-B.value)+
     '<p><small>'+t('Era-adjusted: each team measured against the top 20 of its own year','Döneme göre düzeltilmiş: her takım kendi yılının ilk 20\'sine göre')+'</small></p>'+bar(A.vsTop20-B.vsTop20);
   }
   box.innerHTML=html;
-  document.getElementById('note').innerHTML='<small>'+t('Elo ratings drift over decades as more clubs and leagues enter the archive, so the era-adjusted line compares each team with the best clubs of its own year. Year end is the last weekly close of the year; for the current year it is the latest rating.','Arşive yeni kulüp ve ligler girdikçe Elo seviyeleri on yıllar boyunca kayar; bu yüzden döneme göre düzeltilmiş satır her takımı kendi yılının en iyi kulüpleriyle karşılaştırır. Yıl sonu, yılın son haftalık kapanışıdır; içinde bulunulan yıl için en güncel puandır.')+'</small>';
+  document.getElementById('note').innerHTML='<small>'+t('Elo ratings drift over decades as more clubs and leagues enter the archive, so the era-adjusted comparison measures each team against the average of the 20 best clubs of its own year. This is a reasonable way to compare eras, not a tested forecast: no 2000 side ever played a 2026 side. Year end is the last weekly close of the year (for the current year, the latest rating); a chosen date uses the weekly close of that week; the era average is always that year\'s.','Arşive yeni kulüp ve ligler girdikçe Elo seviyeleri on yıllar boyunca kayar; bu yüzden döneme göre düzeltilmiş karşılaştırma her takımı kendi yılının en iyi 20 kulübünün ortalamasıyla ölçer. Bu, dönemleri karşılaştırmanın makul bir yoludur, test edilmiş bir tahmin değildir: hiçbir 2000 takımı bir 2026 takımıyla oynamadı. Yıl sonu, yılın son haftalık kapanışıdır (içinde bulunulan yıl için en güncel puan); seçilen tarih o haftanın kapanışını kullanır; dönem ortalaması her zaman o yılınkidir.')+'</small>';
  }
  run();
 });

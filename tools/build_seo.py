@@ -325,7 +325,7 @@ def main(live_path=None):
             pages[f'/leagues/{lg}/'] = (lg_dir / 'index.html', ids, f'{nm} Elo ranking {snap_year} — club ratings and history | Ordinal XI Football',
                                         f'{nm} ({country_name(lg)}) clubs ranked by Elo, updated after every match: current ratings, form, all-time highs and results.')
     arch = rd(WEB / 'method/backtest.json').get('archive', {})
-    intro = f"Elo ratings for {arch.get('clubs', len(catalog)):,} clubs, built from {arch.get('clubMatches', 0):,} league and cup matches since {arch.get('firstYear', 1976)}. Updated after every result. Scale: every club started at 1500; today's best clubs are around 2000–2100. Form = Elo change over the last 10 matches."
+    intro = f"Elo ratings for {arch.get('clubs', len(catalog)):,} clubs, built from {arch.get('clubMatches', 0):,} league and cup matches since {arch.get('firstYear', 1976)}. Updated after every result."
     through = live['clubs']['through'] if live else snap.get('date')
     stamp = datetime.now(timezone.utc).strftime('%d %b %Y %H:%M UTC')
     for path, (file, ids, title, desc) in pages.items():
@@ -334,7 +334,9 @@ def main(live_path=None):
         page = fill(page, '<tbody id="rows">', rank_rows(ids))
         heading = 'Club rankings · UEFA' if path == '/' else competition_name(path.split('/')[2])
         page = fill(page, '<h1 id="headline">', esc(heading))
-        page = page.replace('<h1 id="headline">' + esc(heading) + '</h1>', '<h1 id="headline">' + esc(heading) + '</h1><p id="introLine" class="introLine">' + esc(intro) + '</p>', 1)
+        page = page.replace('<h1 id="headline">' + esc(heading) + '</h1>', '<h1 id="headline">' + esc(heading) + '</h1><p id="introLine" class="introLine">' + esc(intro) + '</p>'
+                            '<details id="readTable" class="readTable"><summary>How to read the table</summary><p>Every club started at 1500; today\'s best clubs are around 2000–2080. '
+                            'A 100-point gap gives the stronger side an expected score of 0.64. Form = Elo change over the last 10 matches. <a href="/method/">Method &amp; accuracy →</a></p></details>', 1)
         page = fill(page, '<small id="date">', esc(f'Elo through {through} · updated {stamp}'))
         file.write_text(page)
         sitemap.append((path, TODAY))

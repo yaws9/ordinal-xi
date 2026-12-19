@@ -198,3 +198,23 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 .chartTools{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 0}.chartTools button{font:500 13px var(--sans,Arial,sans-serif);padding:4px 10px;border:1px solid #4b6559;border-radius:3px;color:#cfddd5;background:transparent;cursor:pointer}
 #ratingHistory:fullscreen{background:#122b23;padding:24px;overflow:auto}#ratingHistory:fullscreen svg{height:75vh}
 .modelNotice{max-width:1280px;margin:10px auto 0;padding:8px 14px;background:#fbf6e9;border-left:3px solid #c9a45c;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.modelNotice a{color:#173b32;font-weight:600}.modelNotice button{margin-left:auto;border:0;background:none;font-size:18px;cursor:pointer;color:#5a6b63}
+.readTable{margin:4px 0 0;font-size:14px;color:#3f4d46}.readTable summary{cursor:pointer;color:#173b32;font-weight:600}.readTable p{margin:6px 0 0;max-width:62ch}
+.rankMove{display:block;font-size:10.5px;line-height:1;font-weight:700}.rankMove.up{color:#1d6b3a}.rankMove.down{color:#9b2f22}
+.dailyStrip{display:block;margin:8px 0 0;padding:8px 10px;background:#fff;border-left:3px solid #c9a45c;color:#173b32;text-decoration:none;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dailyStrip b{font-weight:700;letter-spacing:.04em}
+@media(max-width:740px){
+.coachTable table th,.coachTable table td{display:none}
+.coachTable table tr>*:nth-child(1),.coachTable table tr>*:nth-child(2){display:table-cell}
+.coachTable table tr.coachDetail>td{display:table-cell}
+.coachTable table[data-col="1"] tr>*:nth-child(2){display:table-cell}
+.coachTable table[data-col="2"] tr>*:nth-child(3){display:table-cell}
+.coachTable table[data-col="3"] tr>*:nth-child(4){display:table-cell}
+.coachTable table[data-col="4"] tr>*:nth-child(5){display:table-cell}
+.coachTable table[data-col="5"] tr>*:nth-child(6){display:table-cell}
+.coachTable table[data-col="6"] tr>*:nth-child(7){display:table-cell}
+.coachTable table[data-col="7"] tr>*:nth-child(8){display:table-cell}
+.coachTable table[data-col="8"] tr>*:nth-child(9){display:table-cell}
+.coachTable table[data-col="9"] tr>*:nth-child(10){display:table-cell}
+.coachTable table[data-col="10"] tr>*:nth-child(11){display:table-cell}
+.coachTable table[data-col="11"] tr>*:nth-child(12){display:table-cell}
+.coachTable table[data-col="12"] tr>*:nth-child(13){display:table-cell}
+.coachTable table tbody tr:not(.coachDetail){cursor:pointer}.coachDetail dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:4px 0;font-size:13px}.coachDetail dt{color:#5a6b63}.coachDetail dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}.coachTable{overflow-x:visible}}

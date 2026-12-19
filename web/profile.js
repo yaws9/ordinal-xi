@@ -117,7 +117,7 @@ async function renderSnapshot(){
  // Ordinal Index: today's rating against every weekly close of the club since 1976.
  const weeks=(historyData||[]).filter(p=>p[0]!==liveWeek).map(p=>p[1]/10);
  if(weeks.length>=52){const below=weeks.filter(v=>v<elo).length,pc=Math.floor(100*below/weeks.length),ord=n=>atlasLocale==='tr'?n+'.':n+(n%10===1&&n%100!==11?'st':n%10===2&&n%100!==12?'nd':n%10===3&&n%100!==13?'rd':'th');
-  const since=weekDate(historyData[0][0]).slice(0,4),nW=weeks.length.toLocaleString(atlasLocale);
+  const since=weekDate(Math.max(1,historyData[0][0])).slice(0,4),nW=weeks.length.toLocaleString(atlasLocale);
   cells.push([t('Ordinal Index','Ordinal Endeksi'),ord(pc),t('Stronger than '+pc+'% of its '+nW+' weeks since '+since,'Kendi tarihine göre yüzdelik: '+since+'–bugün, '+nW+' hafta')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.push(titleCell);
@@ -126,7 +126,9 @@ async function renderSnapshot(){
  try{
   peakRows??=await get('/peaks-clubs.json');const p=(peakRows.rows||peakRows).find(r=>r[0]===id);
   // The all-time high includes the live rating: a club above its best weekly close holds a new record.
-  if(p){const gap=p[3]-elo;peakCell[0]=t('All-time high','Tüm zamanların zirvesi');peakCell[1]=Math.max(p[3],elo).toFixed(1);
+  // Clubs whose archive starts after 1976 get "highest recorded": the record may not cover their whole history.
+  const firstYear=historyData?.length?weekDate(Math.max(1,historyData[0][0])).slice(0,4):'1976',partial=firstYear>'1976';
+  if(p){const gap=p[3]-elo;peakCell[0]=partial?t('Highest recorded Elo (since '+firstYear+')','Kayıtlı en yüksek Elo ('+firstYear+'\'dan beri)'):t('All-time high','Tüm zamanların zirvesi');peakCell[1]=Math.max(p[3],elo).toFixed(1);
    peakCell[2]=gap<=0?t('New record · previous ','Yeni rekor · önceki ')+p[3].toFixed(1)+' ('+p[4]+'), +'+(-gap).toFixed(1):t('Week of ','Hafta: ')+p[4]+' · '+gap.toFixed(1)+t(' below',' puan geride');
    const line=gap<=0?team[1]+t(' is at its highest Elo ever.',' tarihinin en yüksek Elo seviyesinde.'):gap<10?team[1]+t(' is only '+gap.toFixed(1)+' points below its all-time high.',' tarihinin en yüksek Elo seviyesinin yalnızca '+gap.toFixed(1)+' puan gerisinde.'):'';
    box.dataset.headline=line;}

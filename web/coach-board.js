@@ -91,7 +91,7 @@ async function showCoachBoard(registry){
    // Sort keys per column; the W-D-L column sorts by points per match.
    return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,impact,adjusted,dev??null,level??null,elite??null,best??null,raised??null,last]};
   }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
-  orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();
+  orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();tbl.dataset.col=state.col;
   // Percentile among the coaches listed, for the measure the table is ranked by.
   const pc=new Map();if([5,6,7,8].includes(state.col)){const vals=rows.map(r=>r.values[state.col]).filter(v=>v!=null).sort((a,b)=>b-a);for(const r of rows){const v=r.values[state.col];if(v==null)continue;const top=(vals.indexOf(v)+1)/vals.length;pc.set(r,top)}}
   const sign=v=>v<0?'down':'up';
@@ -99,6 +99,8 @@ async function showCoachBoard(registry){
    const v=r0.values,r=body.insertRow();r.insertCell().append(coachPage(v[0],r0.slug));
    const cells=[[number.format(v[1])],[r0.w+'-'+r0.d+'-'+r0.l],[number.format(v[3])+' ('+number.format(Math.round(r0.exp))+')'],
     [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5],0),sign(v[5])],[metricNumber(v[6],2),sign(v[6])],[v[7]==null?'—':metricNumber(v[7],0),v[7]==null?'':sign(v[7])],[v[8]==null?'—':metricNumber(v[8],0),v[8]==null?'':sign(v[8])],[v[9]==null?'—':number.format(v[9])],[v[10]==null?'—':metricNumber(v[10],0),v[10]==null?'':sign(v[10])],[v[11]==null?'—':number.format(v[11])],[v[12]]];
+   // Phones show coach, matches and the ranked measure; a tap opens the rest under the row.
+   r.onclick=e=>{if(e.target.closest('a')||!matchMedia('(max-width:740px)').matches)return;const nx=r.nextElementSibling;if(nx?.classList.contains('coachDetail')){nx.remove();return}const d=body.insertRow(r.sectionRowIndex+1);d.className='coachDetail';const c=d.insertCell();c.colSpan=labels.length;c.innerHTML='<dl>'+cells.map(([x],i)=>'<dt>'+labels[i+1]+'</dt><dd>'+x+'</dd>').join('')+'</dl>'};
    cells.forEach(([text,cls],i)=>{const c=r.insertCell();c.textContent=text;if(cls)c.className=cls;
     if(i+1===state.col&&pc.has(r0)){const p=pc.get(r0),s=node('small',p<=0.5?tr(' · top ',' · ilk %')+(p<0.01?'1':Math.ceil(p*100))+tr('%',''):tr(' · bottom ',' · son %')+Math.ceil((1-p)*100+1)+tr('%',''));s.className='pctTag';c.append(s)}});
   }
@@ -121,7 +123,10 @@ async function showCoachBoard(registry){
  const kindNote=node('p','');kindNote.className='kindNote';
  if(matchMedia('(max-width:740px)').matches){const how=document.createElement('details');how.className='kindHow';const hs=document.createElement('summary');hs.textContent=tr('How this ranking works','Bu sıralama nasıl hesaplanır');how.append(hs,kindNote);controls.before(kindBar,how)}else controls.before(kindBar,kindNote);
  const wantedKind=Number(new URLSearchParams(location.search).get('rank'));if(kinds.some(k=>k[0]===wantedKind))state.col=wantedKind;syncKind();
- mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
+ mode.onchange=()=>{fillCompetitions();choose();const u=new URL(location.href);u.searchParams.set('scope',mode.value);history.replaceState(null,'',u)};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
+ // Clubs and national teams are ranked apart by default: their rating changes use different formulas
+ // (K 12 with goal margin, K 32 capped at 20), so their impact totals are not on one scale.
+ {const m=new URLSearchParams(location.search).get('scope');mode.value=['combined','clubs','nations'].includes(m)?m:'clubs';fillCompetitions()}
  // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.
  const scope=statScope();if(scope!=='all'&&clubs.competitions[scope]){mode.value='clubs';fillCompetitions();competition.value=clubs.competitions[scope];}
  const wanted=new URLSearchParams(location.search).get('nationality');if(wanted&&tally[wanted])nationality.value=wanted;

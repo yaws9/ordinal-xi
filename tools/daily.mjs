@@ -15,7 +15,8 @@ const f1 = v => v.toFixed(1), pct = p => (p * 100).toFixed(p >= 0.995 ? 0 : 1) +
 const ordinal = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
 
 const live = await get('/api/elo/live');
-const rows = live.clubs.rows, name = new Map(rows.map(r => [r[6], r[0]])), eloNow = new Map(rows.map(r => [r[6], r[2]]));
+const DISPLAY = JSON.parse(fs.readFileSync(new URL('../web/global.js', import.meta.url), 'utf8').match(/const DISPLAY_NAMES=(\{.*?\});/s)[1].replace(/'/g, '"'));
+const rows = live.clubs.rows, name = new Map(rows.map(r => [r[6], DISPLAY[r[0]] || r[0]])), eloNow = new Map(rows.map(r => [r[6], r[2]]));
 const globalJs = fs.readFileSync(new URL('../web/global.js', import.meta.url), 'utf8');
 const uefa = new Set(globalJs.match(/federationCountries=\{\s*uefa:'([^']+)'/)[1].split(' '));
 const catalog = read('web/history/clubs/teams.json'), country = new Map(catalog.map(c => [c[0], c[2]]));
@@ -43,6 +44,7 @@ const fallers = [...movers].sort((a, b) => a.change - b.change).filter(m => m.ch
 const euro = ranked.filter(id => uefa.has(country.get(id)) && eloNow.has(id));
 const rankBy = f => new Map([...euro].sort((a, b) => f(b) - f(a)).map((id, i) => [id, i + 1]));
 const rankNow = rankBy(id => eloNow.get(id)), rankThen = rankBy(id => eloNow.get(id) - change.get(id));
+const rankMoves = Object.fromEntries(euro.filter(id => rankNow.get(id) <= 150).map(id => [id, [rankThen.get(id), rankNow.get(id)]]));
 const climbs = euro.filter(id => rankNow.get(id) <= 40).map(id => ({id, from: rankThen.get(id), to: rankNow.get(id)})).filter(c => c.from - c.to >= 3).sort((a, b) => (b.from - b.to) - (a.from - a.to));
 
 // All-time highs (weekly closes in the archive) against today's live Elo.
@@ -124,6 +126,6 @@ if (topEuro.length > 1) { const g = eloNow.get(topEuro[0]) - eloNow.get(topEuro[
   add('MILESTONE', [`${name.get(topEuro[0])} lead Europe`, `${n1(g)} Elo ahead of ${name.get(topEuro[1])}.`],
     [`Avrupa'nın zirvesinde ${name.get(topEuro[0])}`, `${name.get(topEuro[1])} karşısında ${t1(g)} Elo önde.`], link(topEuro[0]), topEuro[0], {value: n1(eloNow.get(topEuro[0])), label: 'Elo, number one in Europe'}); }
 
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8)};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));

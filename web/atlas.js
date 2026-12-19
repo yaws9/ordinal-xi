@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const path=location.pathname.split('/').filter(Boolean), place=path[0]==='leagues'?path[1]:'', mode=path[0]==='nations'?'nations':'clubs';
 const url=new URL(location.href), params=url.searchParams, key='elo-atlas:'+mode, colors=['#e0c894','#91c3c0','#e5a78d','#b9b2d9','#d8ddd1','#d89bb1'];
 const federationBoard=mode==='clubs'&&!place;
-let federation=Object.hasOwn(confederations,params.get('confederation'))||Object.hasOwn(leagueGroups,params.get('confederation'))?params.get('confederation'):statScope()!=='all'?statScope():'uefa';
+let federation=params.get('confederation')==='world'||Object.hasOwn(confederations,params.get('confederation'))||Object.hasOwn(leagueGroups,params.get('confederation'))?params.get('confederation'):statScope()!=='all'?statScope():'uefa';
 let scenarioRows=[];
 const escapeText=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function stored(key,other){try{return JSON.parse(localStorage.getItem(key))??other}catch{return other}}
@@ -132,7 +132,7 @@ function labels(){
   filters.id='federationFilters';
   filters.className='federationFilters';
   filters.setAttribute('aria-label',t('Confederation','Konfederasyon'));
-  for(const [code,label] of [...Object.keys(leagueGroups).map(code=>[code,leagueGroupLabel(code)]),...Object.entries(confederations)]){
+  for(const [code,label] of [['world',t('World','Dünya')],...Object.keys(leagueGroups).map(code=>[code,leagueGroupLabel(code)]),...Object.entries(confederations)]){
    const button=btn(label,()=>changeFederation(code));
    button.dataset.federation=code;
    if(leagueGroups[code])button.className='leagueGroup';
@@ -148,13 +148,14 @@ function labels(){
  put('tests',t('Validation · 2020–23 MSE by league share: ','Test · 2020–23 lig payına göre hata: ')+meta.tests.filter(x=>x[0]).map(x=>100*x[1]+'% = '+x[3].toFixed(5)).join(' / '));
 }
 function updateFederationHeading(){
- const label=leagueGroups[federation]?leagueGroupLabel(federation):confederations[federation];
+ const label=federation==='world'?t('World','Dünya'):leagueGroups[federation]?leagueGroupLabel(federation):confederations[federation];
  put('headline',t('Club rankings','Kulüp sıralaması')+' · '+label);
- put('rankTitle',term('eloPower')+' · '+label);
+ put('rankTitle',term('eloPower')+' · '+label);$('rankTitle').classList.add('sr-only');
  document.title=$('headline').textContent+' | Ordinal XI';
  for(const button of $('federationFilters').children)button.setAttribute('aria-pressed',button.dataset.federation===federation);
 }
 function inFederation(id){
+ if(federation==='world')return true;
  if(leagueGroups[federation])return leagueGroupRows(archive,federation).some(r=>r[6]===id);
  return clubConfederation(id,catalog.get(id)?.[2],Number(archive.date.slice(0,4)))===federation;
 }
@@ -230,7 +231,9 @@ function renderBoard(){
  orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
  put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
  for(const [r,pos] of rows.slice(0,limit)){
- const row=$('rows').insertRow();row.insertCell().textContent=pos;
+ const row=$('rows').insertRow(),rc=row.insertCell();rc.textContent=pos;
+ const mv=federation==='uefa'&&!place&&$('year').value===String(meta[mode].at(-1))&&dailyCache?.rankMoves?.[r[6]];
+ if(mv&&mv[0]!==mv[1]){const up=mv[0]>mv[1],s=document.createElement('small');s.className='rankMove '+(up?'up':'down');s.textContent=(up?'▲':'▼')+Math.abs(mv[0]-mv[1]);s.title=t('Place a week ago: ','Bir hafta önceki sıra: ')+mv[0];rc.append(s)}
  const cell=row.insertCell(),name=document.createElement('a');name.className='name';name.textContent=r[0];name.prepend(teamMark(mode==='nations'?r[0]:clubCountry(r[6],r[1])));name.href=profileLink(mode,r[6],$('year').value);cell.append(name);
  if(!place&&r[1]){const small=document.createElement('small');small.textContent=leagues[r[1]]||competitionName(clubCountry(r[6],r[1]));cell.append(small)}
  row.insertCell().textContent=r[2].toFixed(1);
@@ -282,6 +285,10 @@ async function dailyOrdinal(){
  if(latest){
   try{dailyCache??=await fetch('/api/db/daily').then(r=>r.ok?r.json():null)}catch{}
   const d=dailyCache;if(!d||token!==loadToken)return;
+  if(d.rankMoves&&federation==='uefa')renderBoard();
+  // Phones: one line under the heading that leads to the day's stories further down.
+  document.getElementById('dailyStrip')?.remove();
+  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='#daily';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.onclick=e=>{e.preventDefault();document.getElementById('daily')?.scrollIntoView({behavior:'smooth'})};document.getElementById('introLine')?.after(strip)}
   if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';box.append(el('h2','','The Daily Ordinal'));const ul=el('ul','dailyCards');
    for(const h of d.headlines)ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
@@ -329,9 +336,9 @@ function homeIntro(){
  if(!p){p=document.createElement('p');p.id='introLine';p.className='introLine';document.getElementById('headline').after(p)}
  fetch('/method/backtest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
-  p.textContent=mode==='nations'?t('Elo ratings for national teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi maçlarından millî takım Elo puanları. Her maçtan sonra güncellenir.')
-   :!a?t('Elo ratings for every club since 1976, from every league and cup result in the archive. Updated after every result.','1976\'dan bu yana her kulübün Elo puanı; arşivdeki bütün lig ve kupa sonuçlarından hesaplanır. Her sonuçtan sonra güncellenir.'):t('Elo ratings for '+n(a.clubs)+' clubs, built from '+n(a.clubMatches)+' league and cup matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulübün Elo puanı; '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' lig ve kupa maçından hesaplandı. Her sonuçtan sonra güncellenir.');
-  if(mode!=='nations')p.textContent+=' '+t('Scale: every club started at 1500; today\'s best clubs are around 2000–2100. Form = Elo change over the last N matches.','Ölçek: her kulüp 1500\'den başladı; bugünün en iyi kulüpleri 2000–2100 civarında. Form = son N maçtaki Elo değişimi.');
+  p.textContent=mode==='nations'?t('National teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi\'nden millî takımlar. Her maçtan sonra güncellenir.')
+   :!a?t('Elo ratings since 1976, updated after every result.','1976\'dan bu yana Elo puanları, her sonuçtan sonra güncellenir.'):t(n(a.clubs)+' clubs, '+n(a.clubMatches)+' matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' maç. Her sonuçtan sonra güncellenir.');
+  if(mode!=='nations'&&!document.getElementById('readTable')){const det=document.createElement('details');det.id='readTable';det.className='readTable';const sm=document.createElement('summary');sm.textContent=t('How to read the table','Tablo nasıl okunur');const body=document.createElement('p');body.textContent=t('Every club started at 1500; today\'s best clubs are around 2000–2080. A 100-point gap gives the stronger side an expected score of 0.64. Form = Elo change over the last N matches (choose N in the column heading). ▲▼ = places gained or lost in Europe this week.','Her kulüp 1500\'den başladı; bugünün en iyi kulüpleri 2000–2080 civarında. 100 puan fark, güçlü tarafa 0,64 beklenen skor verir. Form = son N maçtaki Elo değişimi (N\'yi sütun başlığından seç). ▲▼ = bu hafta Avrupa sıralamasında kazanılan ya da kaybedilen sıra.');const more=document.createElement('a');more.href=withLang('/method/');more.textContent=' '+t('Method & accuracy','Yöntem ve isabet')+' →';body.append(more);det.append(sm,body);p.after(det)}
  }).catch(()=>{});
 }
 function renderFav(){

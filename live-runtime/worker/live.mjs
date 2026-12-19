@@ -1,7 +1,7 @@
 import {relevant,COACH_LEAGUES,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
-import {prediction,predictable,ratingTable} from './predictions.mjs';
+import {prediction,predictable,ratingTable,unresolved} from './predictions.mjs';
 import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
 import {nextSource,sourceKey,compactSeason} from './archive-source.mjs';
 import {nextSim,simSeasons,compactFixtures,compactStandings} from './sim-source.mjs';
@@ -82,7 +82,11 @@ function withPredictions(list,previous,frozen,now,table){
   if(!p&&!started)p=prior;
   if(p&&!p.homeProviderId)p={...p,homeProviderId:m.home.id,awayProviderId:m.away.id};
   if(p&&!same(p,frozen.items[m.id])||p?.frozen&&!frozen.items[m.id]?.frozen){frozen.items[m.id]=p;frozen.changed=true;}
-  m.prediction=p||null;return m;
+  m.prediction=p||null;
+  // Why a rated competition's match has no estimate: a club the ratings cannot identify, or a match
+  // that started before any estimate was stored.
+  if(!p&&predictable(m))m.noEstimate=started?'not_stored':unresolved(m,table).length?'unmatched':'no_rating';else delete m.noEstimate;
+  return m;
  });
 }
 // After the ratings change, bring every not-started estimate in the 8-day window up to date.
