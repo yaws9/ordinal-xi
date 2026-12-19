@@ -1,1 +1,703 @@
 date,competition,home_ident,away_ident,gh,ga,new_home_ident,new_home,new_away_ident,new_away,source
+2016-07-17,mexico,Guadalajara (Mexico),Toluca (Mexico),1,1,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 143763
+2016-07-17,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 143767
+2016-07-24,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),0,0,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143771
+2016-07-24,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,0,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 143772
+2016-07-31,mexico,Guadalajara (Mexico),TR de la Veracruz (Mexico),1,0,Atlas (Mexico),Atlas,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 143781
+2016-07-31,mexico,Tigres UANL (Mexico),Club Leon (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 143784
+2016-08-04,CONCACAF CC,W Connection (Trinidad And Tobago),Tigres UANL (Mexico),2,4,W Connection (Trinidad And Tobago),W Connection,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 253489
+2016-08-07,mexico,Monarcas Morelia (Mexico),Guadalajara (Mexico),3,2,Monarcas Morelia (Mexico),Monarcas Morelia,Atlas (Mexico),Atlas,API-Football fixture 143788
+2016-08-07,mexico,Necaxa (Mexico),Tigres UANL (Mexico),2,2,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143792
+2016-08-14,mexico,Guadalajara (Mexico),Puebla FC (Mexico),3,2,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 143799
+2016-08-14,mexico,Pachuca (Mexico),Tigres UANL (Mexico),3,0,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143800
+2016-08-19,CONCACAF CC,Tigres UANL (Mexico),CD Honduras Progreso (Honduras),2,0,Pumas UNAM (Mexico),Pumas UNAM,CD Honduras Progreso (Honduras),CD Honduras Progreso,API-Football fixture 253501
+2016-08-21,mexico,Guadalajara (Mexico),Guadalajara (Mexico),2,2,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 143811
+2016-08-21,mexico,Tigres UANL (Mexico),Monterrey (Mexico),5,3,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 143812
+2016-08-27,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),1,0,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143814
+2016-08-28,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),1,1,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 143816
+2016-09-11,mexico,Club Leon (Mexico),Guadalajara (Mexico),4,1,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 143827
+2016-09-11,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),4,1,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 143830
+2016-09-16,CONCACAF CC,CD Honduras Progreso (Honduras),Tigres UANL (Mexico),2,1,CD Honduras Progreso (Honduras),CD Honduras Progreso,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 253517
+2016-09-18,mexico,Guadalajara (Mexico),Necaxa (Mexico),0,0,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 143836
+2016-09-19,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),3,1,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143840
+2016-09-22,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 143847
+2016-09-25,mexico,Guadalajara (Mexico),Monterrey (Mexico),3,1,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 143854
+2016-09-25,mexico,Club América (Mexico),Tigres UANL (Mexico),2,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143856
+2016-10-01,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),1,0,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 143859
+2016-10-02,mexico,Tigres UANL (Mexico),Chiapas FC (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Chiapas FC (Mexico),Chiapas FC,API-Football fixture 143866
+2016-10-16,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),2,1,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 143871
+2016-10-16,mexico,Toluca (Mexico),Tigres UANL (Mexico),2,1,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143875
+2016-10-21,CONCACAF CC,Tigres UANL (Mexico),W Connection (Trinidad And Tobago),8,1,Pumas UNAM (Mexico),Pumas UNAM,W Connection (Trinidad And Tobago),W Connection,API-Football fixture 253534
+2016-10-23,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,3,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 143883
+2016-10-24,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),2,2,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 143884
+2016-10-29,mexico,TR de la Veracruz (Mexico),Tigres UANL (Mexico),1,4,TR de la Veracruz (Mexico),TR de la Veracruz,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143886
+2016-10-30,mexico,Pachuca (Mexico),Guadalajara (Mexico),3,2,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 143890
+2016-11-06,mexico,Guadalajara (Mexico),Club América (Mexico),1,1,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 143899
+2016-11-06,mexico,Tigres UANL (Mexico),Monarcas Morelia (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 143902
+2016-11-20,mexico,Chiapas FC (Mexico),Guadalajara (Mexico),1,0,Chiapas FC (Mexico),Chiapas FC,Atlas (Mexico),Atlas,API-Football fixture 143905
+2016-11-21,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),0,3,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143912
+2016-11-24,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 143601
+2016-11-27,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),5,0,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143602
+2017-01-08,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143612
+2017-01-08,mexico,Toluca (Mexico),Guadalajara (Mexico),4,1,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 143613
+2017-01-15,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,0,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 143618
+2017-01-15,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 143622
+2017-01-21,mexico,TR de la Veracruz (Mexico),Guadalajara (Mexico),1,0,TR de la Veracruz (Mexico),TR de la Veracruz,Atlas (Mexico),Atlas,API-Football fixture 143625
+2017-01-22,mexico,Club Leon (Mexico),Tigres UANL (Mexico),0,1,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143629
+2017-01-29,mexico,Guadalajara (Mexico),Monarcas Morelia (Mexico),3,1,Atlas (Mexico),Atlas,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 143636
+2017-01-29,mexico,Tigres UANL (Mexico),Necaxa (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 143640
+2017-02-04,mexico,Puebla FC (Mexico),Guadalajara (Mexico),1,1,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 143643
+2017-02-05,mexico,Tigres UANL (Mexico),Pachuca (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 143650
+2017-02-12,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,2,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 143654
+2017-02-12,mexico,Monterrey (Mexico),Tigres UANL (Mexico),2,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143655
+2017-02-19,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),0,1,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 143662
+2017-02-19,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),3,3,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 143668
+2017-02-23,CONCACAF CC,Tigres UANL (Mexico),Tigres UANL (Mexico),1,1,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 253483
+2017-02-26,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),4,3,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143671
+2017-02-26,mexico,Guadalajara (Mexico),Club Leon (Mexico),2,0,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 143673
+2017-03-02,CONCACAF CC,Tigres UANL (Mexico),Tigres UANL (Mexico),0,3,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 253484
+2017-03-05,mexico,Necaxa (Mexico),Guadalajara (Mexico),1,1,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 143684
+2017-03-05,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 143686
+2017-03-19,mexico,Monterrey (Mexico),Guadalajara (Mexico),2,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 143700
+2017-03-19,mexico,Tigres UANL (Mexico),Club América (Mexico),2,3,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 143704
+2017-04-02,mexico,Chiapas FC (Mexico),Tigres UANL (Mexico),0,3,Chiapas FC (Mexico),Chiapas FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143707
+2017-04-02,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),3,3,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 143708
+2017-04-09,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),1,4,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 143717
+2017-04-09,mexico,Tigres UANL (Mexico),Toluca (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 143722
+2017-04-13,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143695
+2017-04-16,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),4,0,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143727
+2017-04-16,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),1,1,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 143728
+2017-04-23,mexico,Guadalajara (Mexico),Pachuca (Mexico),1,0,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 143737
+2017-04-23,mexico,Tigres UANL (Mexico),TR de la Veracruz (Mexico),0,2,Pumas UNAM (Mexico),Pumas UNAM,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 143740
+2017-04-30,mexico,Monarcas Morelia (Mexico),Tigres UANL (Mexico),4,0,Monarcas Morelia (Mexico),Monarcas Morelia,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143745
+2017-04-30,mexico,Club América (Mexico),Guadalajara (Mexico),1,2,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 143748
+2017-05-07,mexico,Guadalajara (Mexico),Chiapas FC (Mexico),0,1,Atlas (Mexico),Atlas,Chiapas FC (Mexico),Chiapas FC,API-Football fixture 143755
+2017-05-07,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 143758
+2017-05-12,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,0,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 143591
+2017-05-15,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,0,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 143592
+2017-07-23,mexico,Club Leon (Mexico),Guadalajara (Mexico),0,3,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 143431
+2017-07-23,mexico,Tigres UANL (Mexico),Pachuca (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 143433
+2017-07-29,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,1,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143436
+2017-08-06,mexico,Club América (Mexico),Tigres UANL (Mexico),2,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143449
+2017-08-06,mexico,Toluca (Mexico),Guadalajara (Mexico),3,2,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 143451
+2017-08-12,mexico,Guadalajara (Mexico),Club América (Mexico),0,1,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 143454
+2017-08-13,mexico,Tigres UANL (Mexico),Lobos De La Buap (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Lobos De La Buap (Mexico),Lobos De La Buap,API-Football fixture 143460
+2017-08-20,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),2,1,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 143465
+2017-08-20,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,0,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143466
+2017-08-23,mexico,Guadalajara (Mexico),Lobos De La Buap (Mexico),1,1,Atlas (Mexico),Atlas,Lobos De La Buap (Mexico),Lobos De La Buap,API-Football fixture 143472
+2017-08-23,mexico,Tigres UANL (Mexico),Monarcas Morelia (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 143473
+2017-08-27,mexico,Necaxa (Mexico),Guadalajara (Mexico),2,1,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 143485
+2017-08-28,mexico,TR de la Veracruz (Mexico),Tigres UANL (Mexico),1,0,TR de la Veracruz (Mexico),TR de la Veracruz,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143488
+2017-09-10,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),0,2,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 143495
+2017-09-17,mexico,Monterrey (Mexico),Guadalajara (Mexico),2,1,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 143501
+2017-09-17,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143504
+2017-09-27,mexico,Puebla FC (Mexico),Guadalajara (Mexico),1,2,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 143517
+2017-09-28,mexico,Toluca (Mexico),Tigres UANL (Mexico),2,1,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143521
+2017-09-30,mexico,Guadalajara (Mexico),TR de la Veracruz (Mexico),2,0,Atlas (Mexico),Atlas,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 143526
+2017-10-01,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),1,4,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 143532
+2017-10-15,mexico,Necaxa (Mexico),Tigres UANL (Mexico),0,0,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143540
+2017-10-16,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),0,1,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 143542
+2017-10-18,mexico,Tigres UANL (Mexico),Club Leon (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 143510
+2017-10-18,mexico,Guadalajara (Mexico),Monarcas Morelia (Mexico),0,1,Atlas (Mexico),Atlas,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 143511
+2017-10-21,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),1,0,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 143544
+2017-10-22,mexico,Tigres UANL (Mexico),Monterrey (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 143550
+2017-10-28,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),3,0,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143552
+2017-10-29,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),2,2,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 143554
+2017-11-02,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 143497
+2017-11-05,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,2,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 143566
+2017-11-05,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 143567
+2017-11-18,mexico,Guadalajara (Mexico),Pachuca (Mexico),1,1,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 143571
+2017-11-19,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),1,1,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143573
+2017-11-24,mexico,Guadalajara (Mexico),Monterrey (Mexico),1,2,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 143271
+2017-11-27,mexico,Monterrey (Mexico),Guadalajara (Mexico),4,1,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 143272
+2018-01-06,mexico,Guadalajara (Mexico),Club Leon (Mexico),1,2,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 143274
+2018-01-07,mexico,Pachuca (Mexico),Tigres UANL (Mexico),2,3,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143277
+2018-01-14,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 143289
+2018-01-20,mexico,Guadalajara (Mexico),Toluca (Mexico),1,3,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 143292
+2018-01-21,mexico,Tigres UANL (Mexico),Club América (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 143298
+2018-01-28,mexico,Lobos De La Buap (Mexico),Tigres UANL (Mexico),1,1,Lobos De La Buap (Mexico),Lobos De La Buap,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143302
+2018-01-28,mexico,Club América (Mexico),Guadalajara (Mexico),1,0,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 143305
+2018-02-03,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),2,1,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 143310
+2018-02-04,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 143317
+2018-02-10,mexico,Monarcas Morelia (Mexico),Tigres UANL (Mexico),1,2,Monarcas Morelia (Mexico),Monarcas Morelia,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143318
+2018-02-11,mexico,Lobos De La Buap (Mexico),Guadalajara (Mexico),3,1,Lobos De La Buap (Mexico),Lobos De La Buap,Atlas (Mexico),Atlas,API-Football fixture 143320
+2018-02-14,mexico,Guadalajara (Mexico),Necaxa (Mexico),1,1,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 143327
+2018-02-15,mexico,Tigres UANL (Mexico),TR de la Veracruz (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 143333
+2018-02-18,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,0,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 143338
+2018-02-18,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),4,1,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143340
+2018-02-24,mexico,Guadalajara (Mexico),Monterrey (Mexico),0,1,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 143346
+2018-02-25,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 143352
+2018-03-03,mexico,Monarcas Morelia (Mexico),Guadalajara (Mexico),2,1,Monarcas Morelia (Mexico),Monarcas Morelia,Atlas (Mexico),Atlas,API-Football fixture 143354
+2018-03-04,mexico,Club Leon (Mexico),Tigres UANL (Mexico),3,0,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143358
+2018-03-10,mexico,Guadalajara (Mexico),Puebla FC (Mexico),1,0,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 143364
+2018-03-11,mexico,Tigres UANL (Mexico),Toluca (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 143370
+2018-03-18,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),1,1,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143374
+2018-03-19,mexico,TR de la Veracruz (Mexico),Guadalajara (Mexico),3,1,TR de la Veracruz (Mexico),TR de la Veracruz,Atlas (Mexico),Atlas,API-Football fixture 143380
+2018-03-31,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),3,2,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 143382
+2018-04-01,mexico,Tigres UANL (Mexico),Necaxa (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 143388
+2018-04-07,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),2,2,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 143391
+2018-04-08,mexico,Monterrey (Mexico),Tigres UANL (Mexico),2,1,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143393
+2018-04-14,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),1,0,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 143400
+2018-04-15,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),4,2,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 143406
+2018-04-21,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,0,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 143409
+2018-04-23,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),1,2,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143416
+2018-04-29,mexico,Pachuca (Mexico),Guadalajara (Mexico),0,0,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 143421
+2018-04-29,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 143424
+2018-05-03,mexico,Tigres UANL (Mexico),Club América (Mexico),1,4,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 143251
+2018-05-06,mexico,Club América (Mexico),Tigres UANL (Mexico),2,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 143252
+2018-07-21,mexico,TR de la Veracruz (Mexico),Tigres UANL (Mexico),0,2,TR de la Veracruz (Mexico),TR de la Veracruz,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120325
+2018-07-21,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),0,0,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 120326
+2018-07-29,mexico,Club América (Mexico),Guadalajara (Mexico),3,0,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 120337
+2018-07-29,mexico,Tigres UANL (Mexico),Necaxa (Mexico),5,3,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 120339
+2018-08-04,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,3,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120344
+2018-08-12,mexico,Lobos De La Buap (Mexico),Guadalajara (Mexico),0,0,Lobos De La Buap (Mexico),Lobos De La Buap,Atlas (Mexico),Atlas,API-Football fixture 120354
+2018-08-12,mexico,Tigres UANL (Mexico),Pachuca (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 120358
+2018-08-18,mexico,Guadalajara (Mexico),Monarcas Morelia (Mexico),0,1,Atlas (Mexico),Atlas,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 120362
+2018-08-19,mexico,Monterrey (Mexico),Tigres UANL (Mexico),1,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120367
+2018-08-22,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 120371
+2018-08-22,mexico,Puebla FC (Mexico),Guadalajara (Mexico),2,0,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 120372
+2018-08-25,mexico,Guadalajara (Mexico),Guadalajara (Mexico),0,1,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 120379
+2018-08-26,mexico,Club América (Mexico),Tigres UANL (Mexico),2,2,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120381
+2018-09-02,mexico,Club Leon (Mexico),Tigres UANL (Mexico),1,2,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120392
+2018-09-02,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),3,1,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 120393
+2018-09-16,mexico,Tigres UANL (Mexico),Lobos De La Buap (Mexico),4,2,Pumas UNAM (Mexico),Pumas UNAM,Lobos De La Buap (Mexico),Lobos De La Buap,API-Football fixture 120403
+2018-09-17,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),0,1,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 120405
+2018-09-22,mexico,Monarcas Morelia (Mexico),Tigres UANL (Mexico),0,0,Monarcas Morelia (Mexico),Monarcas Morelia,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120406
+2018-09-23,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),2,0,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 120410
+2018-09-29,mexico,Guadalajara (Mexico),Toluca (Mexico),2,0,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 120416
+2018-09-30,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 120421
+2018-10-06,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),3,1,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 120424
+2018-10-07,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,2,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120429
+2018-10-20,mexico,Guadalajara (Mexico),TR de la Veracruz (Mexico),4,3,Atlas (Mexico),Atlas,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 120433
+2018-10-21,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),3,3,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 120440
+2018-10-28,mexico,Necaxa (Mexico),Guadalajara (Mexico),2,2,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 120444
+2018-10-28,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),0,1,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120448
+2018-11-04,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 120457
+2018-11-05,mexico,Guadalajara (Mexico),Club Leon (Mexico),0,0,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 120459
+2018-11-10,mexico,Guadalajara (Mexico),Pachuca (Mexico),0,0,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 120461
+2018-11-11,mexico,Toluca (Mexico),Tigres UANL (Mexico),0,1,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120467
+2018-11-25,mexico,Monterrey (Mexico),Guadalajara (Mexico),3,1,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 120475
+2018-11-25,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 120476
+2018-11-30,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,1,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120170
+2018-12-02,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 120171
+2018-12-07,mexico,Tigres UANL (Mexico),Club América (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 120162
+2018-12-10,mexico,Club América (Mexico),Tigres UANL (Mexico),6,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120163
+2019-01-06,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),1,2,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 120174
+2019-01-06,mexico,Tigres UANL (Mexico),TR de la Veracruz (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 120178
+2019-01-12,mexico,Guadalajara (Mexico),Club América (Mexico),1,2,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 120182
+2019-01-13,mexico,Necaxa (Mexico),Tigres UANL (Mexico),2,1,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120186
+2019-01-20,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 120195
+2019-01-26,mexico,Guadalajara (Mexico),Lobos De La Buap (Mexico),3,1,Atlas (Mexico),Atlas,Lobos De La Buap (Mexico),Lobos De La Buap,API-Football fixture 120200
+2019-01-27,mexico,Pachuca (Mexico),Tigres UANL (Mexico),1,0,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120203
+2019-02-02,mexico,Monarcas Morelia (Mexico),Guadalajara (Mexico),1,2,Monarcas Morelia (Mexico),Monarcas Morelia,Atlas (Mexico),Atlas,API-Football fixture 120208
+2019-02-03,mexico,Tigres UANL (Mexico),Monterrey (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 120214
+2019-02-09,mexico,Guadalajara (Mexico),Puebla FC (Mexico),1,2,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 120218
+2019-02-17,mexico,Guadalajara (Mexico),Guadalajara (Mexico),3,0,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 120232
+2019-02-17,mexico,Tigres UANL (Mexico),Club América (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 120233
+2019-02-23,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,1,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 120236
+2019-02-24,mexico,Tigres UANL (Mexico),Club Leon (Mexico),1,3,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 120242
+2019-03-02,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),3,1,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 120245
+2019-03-03,mexico,Lobos De La Buap (Mexico),Tigres UANL (Mexico),2,1,Lobos De La Buap (Mexico),Lobos De La Buap,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120251
+2019-03-09,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),0,2,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 120254
+2019-03-10,mexico,Tigres UANL (Mexico),Monarcas Morelia (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 120260
+2019-03-16,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),1,0,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120263
+2019-03-17,mexico,Toluca (Mexico),Guadalajara (Mexico),2,0,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 120268
+2019-03-30,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),1,0,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 120272
+2019-03-31,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 120278
+2019-04-06,mexico,TR de la Veracruz (Mexico),Guadalajara (Mexico),0,1,TR de la Veracruz (Mexico),TR de la Veracruz,Atlas (Mexico),Atlas,API-Football fixture 120280
+2019-04-07,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,0,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120283
+2019-04-13,mexico,Guadalajara (Mexico),Necaxa (Mexico),1,2,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 120290
+2019-04-14,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 120294
+2019-04-21,mexico,Club Leon (Mexico),Guadalajara (Mexico),5,2,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 120301
+2019-04-21,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),2,1,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120302
+2019-04-28,mexico,Pachuca (Mexico),Guadalajara (Mexico),1,0,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 120309
+2019-04-28,mexico,Tigres UANL (Mexico),Toluca (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 120313
+2019-05-05,mexico,Guadalajara (Mexico),Monterrey (Mexico),2,0,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 120323
+2019-05-06,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),5,2,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 120324
+2019-07-20,mexico,Guadalajara (Mexico),Fc Juarez (Mexico),1,0,Atlas (Mexico),Atlas,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 169072
+2019-07-21,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),0,2,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169073
+2019-07-27,mexico,Monarcas Morelia (Mexico),Guadalajara (Mexico),0,1,Monarcas Morelia (Mexico),Monarcas Morelia,Atlas (Mexico),Atlas,API-Football fixture 169080
+2019-07-28,mexico,Tigres UANL (Mexico),Necaxa (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 169085
+2019-08-03,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),1,2,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 169090
+2019-08-04,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 169096
+2019-08-10,mexico,TR de la Veracruz (Mexico),Guadalajara (Mexico),1,2,TR de la Veracruz (Mexico),TR de la Veracruz,Atlas (Mexico),Atlas,API-Football fixture 169100
+2019-08-10,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),1,0,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169099
+2019-08-17,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),1,3,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 169108
+2019-08-18,mexico,Tigres UANL (Mexico),TR de la Veracruz (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,TR de la Veracruz (Mexico),TR de la Veracruz,API-Football fixture 169113
+2019-08-24,mexico,Monarcas Morelia (Mexico),Tigres UANL (Mexico),2,0,Monarcas Morelia (Mexico),Monarcas Morelia,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169117
+2019-08-25,mexico,Pachuca (Mexico),Guadalajara (Mexico),3,1,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 169120
+2019-08-28,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 169127
+2019-08-30,mexico,Monterrey (Mexico),Tigres UANL (Mexico),2,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169133
+2019-08-31,mexico,Guadalajara (Mexico),Club América (Mexico),3,0,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 169135
+2019-09-01,mexico,Tigres UANL (Mexico),Toluca (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 169140
+2019-09-15,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,0,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 169148
+2019-09-15,mexico,Club América (Mexico),Tigres UANL (Mexico),1,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169151
+2019-09-21,mexico,Guadalajara (Mexico),Toluca (Mexico),0,1,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 169153
+2019-09-22,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 169159
+2019-09-25,mexico,Club Leon (Mexico),Guadalajara (Mexico),1,1,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 169164
+2019-09-28,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),2,0,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 169171
+2019-09-29,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 169176
+2019-10-06,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169184
+2019-10-06,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),2,2,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 169179
+2019-10-19,mexico,Puebla FC (Mexico),Guadalajara (Mexico),0,1,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 169188
+2019-10-20,mexico,Tigres UANL (Mexico),Club Leon (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 169194
+2019-10-26,mexico,Guadalajara (Mexico),Necaxa (Mexico),0,2,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 169199
+2019-10-27,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),3,0,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169200
+2019-10-30,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),5,1,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 169209
+2019-11-02,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),1,1,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169215
+2019-11-02,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),1,2,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 169216
+2019-11-10,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 169231
+2019-11-24,mexico,Monterrey (Mexico),Guadalajara (Mexico),2,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 169237
+2019-11-24,mexico,Pachuca (Mexico),Tigres UANL (Mexico),2,0,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 169238
+2020-01-12,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),1,2,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 293420
+2020-01-12,mexico,Tigres UANL (Mexico),Pachuca (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 293424
+2020-01-17,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),4,4,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 293427
+2020-01-18,mexico,Guadalajara (Mexico),Puebla FC (Mexico),0,1,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 293429
+2020-01-26,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,1,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 293439
+2020-01-26,mexico,Tigres UANL (Mexico),Monterrey (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 293442
+2020-02-01,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),2,1,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 293447
+2020-02-02,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),1,1,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 293452
+2020-02-07,mexico,Guadalajara (Mexico),Monarcas Morelia (Mexico),1,3,Atlas (Mexico),Atlas,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 293454
+2020-02-09,mexico,Tigres UANL (Mexico),Atletico San Luis (Mexico),4,0,Pumas UNAM (Mexico),Pumas UNAM,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 293460
+2020-02-16,mexico,Toluca (Mexico),Tigres UANL (Mexico),2,3,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 293469
+2020-02-16,mexico,Club América (Mexico),Guadalajara (Mexico),2,0,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 293466
+2020-02-22,mexico,Guadalajara (Mexico),Pachuca (Mexico),0,2,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 293472
+2020-02-23,mexico,Tigres UANL (Mexico),Monarcas Morelia (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Monarcas Morelia (Mexico),Monarcas Morelia,API-Football fixture 293478
+2020-03-01,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),3,0,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 293486
+2020-03-02,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),1,0,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 293489
+2020-03-07,mexico,Tigres UANL (Mexico),Club América (Mexico),3,3,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 293496
+2020-03-08,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,2,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 293495
+2020-03-15,mexico,Club Leon (Mexico),Tigres UANL (Mexico),3,1,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 293503
+2020-03-15,mexico,Toluca (Mexico),Guadalajara (Mexico),2,3,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 293505
+2020-07-26,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),3,1,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 570965
+2020-07-26,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),3,2,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 569665
+2020-08-04,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,2,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569672
+2020-08-09,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 569684
+2020-08-10,mexico,Atletico San Luis (Mexico),Guadalajara (Mexico),1,1,Atletico San Luis (Mexico),Atletico San Luis,Atlas (Mexico),Atlas,API-Football fixture 569685
+2020-08-13,mexico,Tigres UANL (Mexico),Monterrey (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 569692
+2020-08-14,mexico,Guadalajara (Mexico),Toluca (Mexico),1,2,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 569693
+2020-08-16,mexico,Mazatlan (Mexico),Tigres UANL (Mexico),0,0,Mazatlan (Mexico),Mazatlan,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569699
+2020-08-17,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),0,0,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 569701
+2020-08-23,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),1,0,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 569707
+2020-08-23,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,1,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569708
+2020-08-30,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 569719
+2020-09-01,mexico,Club Leon (Mexico),Guadalajara (Mexico),2,1,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 569721
+2020-09-06,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),4,1,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 569726
+2020-09-06,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),1,0,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 569727
+2020-09-09,mexico,Monterrey (Mexico),Guadalajara (Mexico),1,1,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 569733
+2020-09-10,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),1,2,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569738
+2020-09-13,mexico,Guadalajara (Mexico),Mazatlan (Mexico),1,1,Atlas (Mexico),Atlas,Mazatlan (Mexico),Mazatlan,API-Football fixture 569742
+2020-09-13,mexico,Tigres UANL (Mexico),Atletico San Luis (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 569745
+2020-09-20,mexico,Guadalajara (Mexico),Pachuca (Mexico),0,1,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 569752
+2020-09-22,mexico,Club Leon (Mexico),Tigres UANL (Mexico),2,0,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569757
+2020-09-26,mexico,Fc Juarez (Mexico),Guadalajara (Mexico),0,1,Fc Juarez (Mexico),Fc Juarez,Atlas (Mexico),Atlas,API-Football fixture 569759
+2020-09-27,mexico,Tigres UANL (Mexico),Necaxa (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 569761
+2020-10-04,mexico,Guadalajara (Mexico),Necaxa (Mexico),0,1,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 569769
+2020-10-04,mexico,Club América (Mexico),Tigres UANL (Mexico),2,2,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569771
+2020-10-18,mexico,Guadalajara (Mexico),Guadalajara (Mexico),3,2,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 569780
+2020-10-18,mexico,Tigres UANL (Mexico),Toluca (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 569782
+2020-10-25,mexico,Club América (Mexico),Guadalajara (Mexico),1,0,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 569789
+2020-10-27,mexico,Pachuca (Mexico),Tigres UANL (Mexico),1,1,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569793
+2020-11-01,mexico,Guadalajara (Mexico),Puebla FC (Mexico),0,1,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 569798
+2020-11-01,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 569799
+2020-11-08,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,1,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 569806
+2020-11-08,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),1,2,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 569807
+2020-11-27,mexico,Pachuca (Mexico),Tigres UANL (Mexico),0,1,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 648097
+2020-11-29,mexico,Tigres UANL (Mexico),Pachuca (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 648098
+2020-12-04,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),4,0,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 648847
+2020-12-07,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),4,0,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 648848
+2020-12-11,mexico,Tigres UANL (Mexico),Club Leon (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 650234
+2020-12-14,mexico,Club Leon (Mexico),Tigres UANL (Mexico),2,0,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 650235
+2021-01-09,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),0,0,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652804
+2021-01-10,mexico,Guadalajara (Mexico),Monterrey (Mexico),0,2,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 652806
+2021-01-17,mexico,Tigres UANL (Mexico),Mazatlan (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Mazatlan (Mexico),Mazatlan,API-Football fixture 652817
+2021-01-18,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),1,0,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 652819
+2021-01-24,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,2,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 652825
+2021-01-25,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),2,0,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652828
+2021-01-31,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 652836
+2021-02-07,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),1,1,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 652843
+2021-02-07,mexico,Monterrey (Mexico),Tigres UANL (Mexico),1,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652845
+2021-02-14,mexico,Toluca (Mexico),Tigres UANL (Mexico),1,0,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652854
+2021-02-16,mexico,Pachuca (Mexico),Guadalajara (Mexico),0,1,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 652856
+2021-02-21,mexico,Tigres UANL (Mexico),Club Leon (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 652862
+2021-02-28,mexico,Toluca (Mexico),Guadalajara (Mexico),0,0,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 652869
+2021-03-01,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652874
+2021-03-03,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),3,1,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 652875
+2021-03-05,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 652883
+2021-03-07,mexico,Guadalajara (Mexico),Fc Juarez (Mexico),2,0,Atlas (Mexico),Atlas,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 652886
+2021-03-08,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 652891
+2021-03-13,mexico,Puebla FC (Mexico),Guadalajara (Mexico),0,1,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 652893
+2021-03-13,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),1,1,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652894
+2021-03-21,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),0,1,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652905
+2021-03-21,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),3,2,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 652907
+2021-04-04,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),1,0,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 652913
+2021-04-04,mexico,Tigres UANL (Mexico),Pachuca (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 652916
+2021-04-10,mexico,Necaxa (Mexico),Tigres UANL (Mexico),0,1,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652920
+2021-04-11,mexico,Guadalajara (Mexico),Club Leon (Mexico),1,3,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 652922
+2021-04-17,mexico,Mazatlan (Mexico),Guadalajara (Mexico),0,0,Mazatlan (Mexico),Mazatlan,Atlas (Mexico),Atlas,API-Football fixture 652930
+2021-04-18,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 652934
+2021-04-24,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),0,0,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 652938
+2021-04-25,mexico,Guadalajara (Mexico),Guadalajara (Mexico),0,1,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 652943
+2021-05-01,mexico,Necaxa (Mexico),Guadalajara (Mexico),1,5,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 652948
+2021-05-03,mexico,Tigres UANL (Mexico),Club América (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 652954
+2021-05-09,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,0,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 701896
+2021-05-13,mexico,Guadalajara (Mexico),Puebla FC (Mexico),1,0,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 702934
+2021-05-16,mexico,Puebla FC (Mexico),Guadalajara (Mexico),1,0,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 702937
+2021-07-25,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 721727
+2021-08-01,mexico,Monterrey (Mexico),Tigres UANL (Mexico),2,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721734
+2021-08-01,mexico,Guadalajara (Mexico),Fc Juarez (Mexico),2,0,Atlas (Mexico),Atlas,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 721735
+2021-08-08,mexico,Tigres UANL (Mexico),Atletico San Luis (Mexico),1,3,Pumas UNAM (Mexico),Pumas UNAM,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 721746
+2021-08-10,mexico,Pachuca (Mexico),Guadalajara (Mexico),0,1,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 721748
+2021-08-15,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 721755
+2021-08-16,mexico,Guadalajara (Mexico),Club América (Mexico),0,1,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 721757
+2021-08-18,mexico,Necaxa (Mexico),Tigres UANL (Mexico),3,0,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721760
+2021-08-19,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),1,1,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 721763
+2021-08-22,mexico,Guadalajara (Mexico),Toluca (Mexico),0,0,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 721772
+2021-08-22,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 721771
+2021-08-29,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,1,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 721779
+2021-08-29,mexico,Toluca (Mexico),Tigres UANL (Mexico),2,1,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721781
+2021-09-12,mexico,Guadalajara (Mexico),Monterrey (Mexico),2,1,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 721790
+2021-09-13,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 721792
+2021-09-18,mexico,Necaxa (Mexico),Guadalajara (Mexico),0,3,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 721795
+2021-09-19,mexico,Mazatlan (Mexico),Tigres UANL (Mexico),2,2,Mazatlan (Mexico),Mazatlan,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721796
+2021-09-26,mexico,Guadalajara (Mexico),Club Leon (Mexico),2,0,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 721810
+2021-09-26,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),0,0,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721807
+2021-09-29,mexico,Guadalajara (Mexico),Puebla FC (Mexico),0,1,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 721813
+2021-10-03,mexico,Guadalajara (Mexico),Guadalajara (Mexico),0,1,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 721823
+2021-10-04,mexico,Club América (Mexico),Tigres UANL (Mexico),2,0,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721824
+2021-10-16,mexico,Mazatlan (Mexico),Guadalajara (Mexico),1,0,Mazatlan (Mexico),Mazatlan,Atlas (Mexico),Atlas,API-Football fixture 721832
+2021-10-17,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 721836
+2021-10-20,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),0,0,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 721842
+2021-10-21,mexico,Club Leon (Mexico),Tigres UANL (Mexico),1,2,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721845
+2021-10-24,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 721851
+2021-10-25,mexico,Atletico San Luis (Mexico),Guadalajara (Mexico),2,6,Atletico San Luis (Mexico),Atletico San Luis,Atlas (Mexico),Atlas,API-Football fixture 721855
+2021-10-29,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),0,2,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 721857
+2021-10-31,mexico,Pachuca (Mexico),Tigres UANL (Mexico),1,1,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 721861
+2021-11-05,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),0,3,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 721820
+2021-11-05,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),2,0,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 721866
+2021-11-08,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),4,3,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 721873
+2021-11-22,mexico,Toluca (Mexico),Tigres UANL (Mexico),1,2,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 812183
+2021-11-25,mexico,Tigres UANL (Mexico),Club América (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 813305
+2021-11-25,mexico,Monterrey (Mexico),Guadalajara (Mexico),0,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 813307
+2021-11-28,mexico,Club América (Mexico),Tigres UANL (Mexico),1,3,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 813306
+2021-11-28,mexico,Guadalajara (Mexico),Monterrey (Mexico),1,1,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 813308
+2021-12-03,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 814003
+2021-12-06,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,1,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 814004
+2021-12-10,mexico,Club Leon (Mexico),Guadalajara (Mexico),3,2,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 815205
+2021-12-13,mexico,Guadalajara (Mexico),Club Leon (Mexico),1,0,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 815206
+2022-01-11,mexico,Tigres UANL (Mexico),Toluca (Mexico),5,0,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 816335
+2022-01-15,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),1,3,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816338
+2022-01-16,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),1,0,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 816340
+2022-01-20,mexico,Club Leon (Mexico),Guadalajara (Mexico),1,1,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 816337
+2022-01-23,mexico,Club América (Mexico),Guadalajara (Mexico),0,2,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 816352
+2022-01-23,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 816354
+2022-02-06,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),1,0,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816359
+2022-02-07,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),2,1,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 816361
+2022-02-12,mexico,Puebla FC (Mexico),Guadalajara (Mexico),1,1,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 816366
+2022-02-13,mexico,Tigres UANL (Mexico),Club Leon (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 816370
+2022-02-17,CONCACAF CC,Deportivo Saprissa (Costa Rica),Tigres UANL (Mexico),2,2,Deportivo Saprissa (Costa Rica),Deportivo Saprissa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 817894
+2022-02-21,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,0,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816382
+2022-02-24,CONCACAF CC,Tigres UANL (Mexico),Deportivo Saprissa (Costa Rica),4,1,Pumas UNAM (Mexico),Pumas UNAM,Deportivo Saprissa (Costa Rica),Deportivo Saprissa,API-Football fixture 817895
+2022-02-26,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),2,0,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 816386
+2022-02-27,mexico,Tigres UANL (Mexico),Club América (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 816390
+2022-03-03,mexico,Guadalajara (Mexico),Pachuca (Mexico),0,1,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 816397
+2022-03-03,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),3,2,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816400
+2022-03-10,CONCACAF CC,New England Revolution (United States),Tigres UANL (Mexico),3,0,New England Revolution (United States),New England Revolution,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 844595
+2022-03-12,mexico,Fc Juarez (Mexico),Guadalajara (Mexico),1,2,Fc Juarez (Mexico),Fc Juarez,Atlas (Mexico),Atlas,API-Football fixture 816412
+2022-03-13,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),2,1,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816415
+2022-03-17,CONCACAF CC,Tigres UANL (Mexico),New England Revolution (United States),3,0,Pumas UNAM (Mexico),Pumas UNAM,New England Revolution (United States),New England Revolution,API-Football fixture 844596
+2022-03-20,mexico,Tigres UANL (Mexico),Necaxa (Mexico),1,3,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 816423
+2022-03-21,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,1,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 816427
+2022-03-27,mexico,Tigres UANL (Mexico),Mazatlan (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Mazatlan (Mexico),Mazatlan,API-Football fixture 816407
+2022-04-03,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),1,0,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 816429
+2022-04-03,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),0,1,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816432
+2022-04-06,CONCACAF CC,Tigres UANL (Mexico),Cruz Azul (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 851088
+2022-04-08,mexico,Guadalajara (Mexico),Necaxa (Mexico),2,1,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 816437
+2022-04-09,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),2,2,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816438
+2022-04-13,CONCACAF CC,Cruz Azul (Mexico),Tigres UANL (Mexico),0,0,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 851089
+2022-04-15,mexico,Guadalajara (Mexico),Mazatlan (Mexico),1,2,Atlas (Mexico),Atlas,Mazatlan (Mexico),Mazatlan,API-Football fixture 816446
+2022-04-17,mexico,Tigres UANL (Mexico),Monterrey (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 816454
+2022-04-21,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),2,0,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816460
+2022-04-21,mexico,Monterrey (Mexico),Guadalajara (Mexico),0,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 816462
+2022-04-24,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),3,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 816468
+2022-04-24,mexico,Toluca (Mexico),Guadalajara (Mexico),2,4,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 816469
+2022-04-28,CONCACAF CC,Tigres UANL (Mexico),Seattle Sounders (United States),2,2,Pumas UNAM (Mexico),Pumas UNAM,Seattle Sounders (United States),Seattle Sounders,API-Football fixture 857622
+2022-05-01,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 816476
+2022-05-01,mexico,Tigres UANL (Mexico),Pachuca (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 816479
+2022-05-05,CONCACAF CC,Seattle Sounders (United States),Tigres UANL (Mexico),3,0,Seattle Sounders (United States),Seattle Sounders,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 857623
+2022-05-09,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),4,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 860914
+2022-05-13,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,2,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 861506
+2022-05-16,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,1,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 861507
+2022-05-19,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),3,0,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 862203
+2022-05-22,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),4,2,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 862204
+2022-05-27,mexico,Guadalajara (Mexico),Pachuca (Mexico),2,0,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 862941
+2022-05-30,mexico,Pachuca (Mexico),Guadalajara (Mexico),2,1,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 862942
+2022-07-03,mexico,Club América (Mexico),Guadalajara (Mexico),0,0,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 864098
+2022-07-03,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 864099
+2022-07-10,mexico,Club Leon (Mexico),Tigres UANL (Mexico),3,3,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864111
+2022-07-10,mexico,Toluca (Mexico),Guadalajara (Mexico),3,2,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 864109
+2022-07-17,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),3,2,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 864115
+2022-07-17,mexico,Tigres UANL (Mexico),Necaxa (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 864117
+2022-07-24,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,0,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 864127
+2022-07-25,mexico,Pachuca (Mexico),Tigres UANL (Mexico),0,0,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864129
+2022-07-27,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),1,2,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 864130
+2022-07-28,mexico,Tigres UANL (Mexico),Mazatlan (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Mazatlan (Mexico),Mazatlan,API-Football fixture 864137
+2022-07-31,mexico,Tigres UANL (Mexico),Monterrey (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 864145
+2022-08-01,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),1,0,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 864146
+2022-08-05,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),3,1,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 864148
+2022-08-14,mexico,Tigres UANL (Mexico),Club América (Mexico),0,3,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 864162
+2022-08-14,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,1,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 864163
+2022-08-17,mexico,Guadalajara (Mexico),Fc Juarez (Mexico),0,1,Atlas (Mexico),Atlas,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 864166
+2022-08-19,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),3,2,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864173
+2022-08-21,mexico,Guadalajara (Mexico),Puebla FC (Mexico),1,1,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 864178
+2022-08-21,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),1,5,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 864181
+2022-08-25,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 864234
+2022-08-26,mexico,Pachuca (Mexico),Guadalajara (Mexico),3,1,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 864235
+2022-08-28,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),3,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864188
+2022-08-29,mexico,Club Leon (Mexico),Guadalajara (Mexico),4,2,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 864191
+2022-09-04,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,0,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864199
+2022-09-08,mexico,Mazatlan (Mexico),Guadalajara (Mexico),1,0,Mazatlan (Mexico),Mazatlan,Atlas (Mexico),Atlas,API-Football fixture 864210
+2022-09-08,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),4,1,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 864208
+2022-09-11,mexico,Toluca (Mexico),Tigres UANL (Mexico),2,2,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864215
+2022-09-12,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),1,3,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 864218
+2022-09-18,mexico,Monterrey (Mexico),Guadalajara (Mexico),2,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 864223
+2022-09-19,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 864225
+2022-09-24,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),2,1,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864149
+2022-10-01,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),3,1,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 864239
+2022-10-02,mexico,Guadalajara (Mexico),Necaxa (Mexico),1,0,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 864242
+2023-01-08,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 973615
+2023-01-13,mexico,Guadalajara (Mexico),Mazatlan (Mexico),2,1,Atlas (Mexico),Atlas,Mazatlan (Mexico),Mazatlan,API-Football fixture 973619
+2023-01-15,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),3,0,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 973624
+2023-01-22,mexico,Tigres UANL (Mexico),Club Leon (Mexico),4,1,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 974329
+2023-01-23,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),3,3,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 974330
+2023-01-27,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),2,2,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 974332
+2023-01-28,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),0,0,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974334
+2023-02-02,mexico,Guadalajara (Mexico),Toluca (Mexico),0,0,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 973613
+2023-02-05,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 974347
+2023-02-10,mexico,Guadalajara (Mexico),Monterrey (Mexico),0,2,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 974351
+2023-02-12,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),4,2,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974356
+2023-02-16,mexico,Necaxa (Mexico),Tigres UANL (Mexico),3,1,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974364
+2023-02-19,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,1,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 974372
+2023-02-19,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,2,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 974373
+2023-02-23,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),1,0,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 974366
+2023-02-25,mexico,Mazatlan (Mexico),Tigres UANL (Mexico),1,2,Mazatlan (Mexico),Mazatlan,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974378
+2023-02-26,mexico,Guadalajara (Mexico),Club América (Mexico),2,2,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 974381
+2023-03-04,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),1,1,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 974388
+2023-03-05,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),2,4,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 974393
+2023-03-09,CONCACAF CC,CD Olimpia (Honduras),Guadalajara (Mexico),4,1,CD Olimpia (Honduras),CD Olimpia,Atlas (Mexico),Atlas,API-Football fixture 972947
+2023-03-12,mexico,Guadalajara (Mexico),Club Leon (Mexico),0,1,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 974397
+2023-03-12,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),1,0,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974398
+2023-03-15,CONCACAF CC,Guadalajara (Mexico),CD Olimpia (Honduras),4,0,Atlas (Mexico),Atlas,CD Olimpia (Honduras),CD Olimpia,API-Football fixture 972948
+2023-03-18,mexico,Puebla FC (Mexico),Guadalajara (Mexico),0,4,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 974404
+2023-03-19,mexico,Tigres UANL (Mexico),Pachuca (Mexico),0,2,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 974410
+2023-04-02,mexico,Guadalajara (Mexico),Guadalajara (Mexico),3,3,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 974418
+2023-04-03,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),1,0,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974421
+2023-04-05,CONCACAF CC,Philadelphia Union (United States),Guadalajara (Mexico),1,0,Philadelphia Union (United States),Philadelphia Union,Atlas (Mexico),Atlas,API-Football fixture 1015592
+2023-04-09,mexico,Tigres UANL (Mexico),Atletico San Luis (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 974428
+2023-04-10,mexico,Fc Juarez (Mexico),Guadalajara (Mexico),1,1,Fc Juarez (Mexico),Fc Juarez,Atlas (Mexico),Atlas,API-Football fixture 974430
+2023-04-13,CONCACAF CC,Guadalajara (Mexico),Philadelphia Union (United States),2,2,Atlas (Mexico),Atlas,Philadelphia Union (United States),Philadelphia Union,API-Football fixture 1015593
+2023-04-16,mexico,Guadalajara (Mexico),Pachuca (Mexico),4,1,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 974434
+2023-04-16,mexico,Tigres UANL (Mexico),Toluca (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 974437
+2023-04-22,mexico,Necaxa (Mexico),Guadalajara (Mexico),1,3,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 974441
+2023-04-23,mexico,Club América (Mexico),Tigres UANL (Mexico),1,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974446
+2023-04-30,mexico,Atletico San Luis (Mexico),Guadalajara (Mexico),0,0,Atletico San Luis (Mexico),Atletico San Luis,Atlas (Mexico),Atlas,API-Football fixture 974451
+2023-04-30,mexico,Monterrey (Mexico),Tigres UANL (Mexico),4,1,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 974452
+2023-05-07,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),0,1,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 1024695
+2023-05-12,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,0,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 1026495
+2023-05-15,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,0,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 1026494
+2023-07-01,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),2,3,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031276
+2023-07-02,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),2,0,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1031280
+2023-07-09,mexico,Tigres UANL (Mexico),Mazatlan (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Mazatlan (Mexico),Mazatlan,API-Football fixture 1031289
+2023-07-10,mexico,Monterrey (Mexico),Guadalajara (Mexico),1,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 1031287
+2023-07-14,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),0,0,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 1031293
+2023-07-17,mexico,Pachuca (Mexico),Tigres UANL (Mexico),1,1,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031301
+2023-08-19,mexico,Tigres UANL (Mexico),Toluca (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 1031308
+2023-08-21,mexico,Club América (Mexico),Guadalajara (Mexico),1,1,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 1031307
+2023-08-23,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),4,1,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031312
+2023-08-27,mexico,Guadalajara (Mexico),Toluca (Mexico),0,0,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 1031320
+2023-08-28,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1031324
+2023-08-31,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),1,2,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 1031313
+2023-09-03,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),2,1,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031332
+2023-09-04,mexico,Atletico San Luis (Mexico),Guadalajara (Mexico),2,0,Atletico San Luis (Mexico),Atletico San Luis,Atlas (Mexico),Atlas,API-Football fixture 1031327
+2023-09-17,mexico,Tigres UANL (Mexico),Atletico San Luis (Mexico),3,2,Pumas UNAM (Mexico),Pumas UNAM,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 1031341
+2023-09-18,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,0,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1031343
+2023-09-23,mexico,Fc Juarez (Mexico),Guadalajara (Mexico),1,2,Fc Juarez (Mexico),Fc Juarez,Atlas (Mexico),Atlas,API-Football fixture 1031346
+2023-09-23,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),0,2,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031347
+2023-09-29,mexico,Guadalajara (Mexico),Puebla FC (Mexico),2,3,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 1031353
+2023-10-01,mexico,Club América (Mexico),Tigres UANL (Mexico),1,0,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031359
+2023-10-05,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),4,0,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 1031364
+2023-10-08,mexico,Guadalajara (Mexico),Guadalajara (Mexico),4,1,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 1031373
+2023-10-08,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),1,4,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031374
+2023-10-21,mexico,Guadalajara (Mexico),Mazatlan (Mexico),1,3,Atlas (Mexico),Atlas,Mazatlan (Mexico),Mazatlan,API-Football fixture 1031379
+2023-10-22,mexico,Tigres UANL (Mexico),Monterrey (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 1031384
+2023-10-25,mexico,Club Leon (Mexico),Guadalajara (Mexico),1,1,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 1031427
+2023-10-28,mexico,Necaxa (Mexico),Tigres UANL (Mexico),1,0,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031387
+2023-10-30,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),2,0,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 1031395
+2023-11-01,mexico,Club Leon (Mexico),Tigres UANL (Mexico),1,1,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1031397
+2023-11-02,mexico,Guadalajara (Mexico),Pachuca (Mexico),0,2,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 1031399
+2023-11-05,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 1031409
+2023-11-11,mexico,Guadalajara (Mexico),Necaxa (Mexico),0,0,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 1031413
+2023-11-12,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 1031418
+2023-12-01,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,0,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1142042
+2023-12-04,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 1142043
+2023-12-08,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1145602
+2023-12-11,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,1,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1145603
+2024-01-14,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 1150217
+2024-01-15,mexico,Necaxa (Mexico),Guadalajara (Mexico),2,1,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 1150218
+2024-01-20,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),3,1,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150221
+2024-01-21,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),0,0,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 1150225
+2024-01-29,mexico,Tigres UANL (Mexico),Pachuca (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 1150236
+2024-01-29,mexico,Guadalajara (Mexico),Fc Juarez (Mexico),2,1,Atlas (Mexico),Atlas,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 1150235
+2024-02-01,mexico,Pachuca (Mexico),Guadalajara (Mexico),4,3,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 1150244
+2024-02-01,mexico,Tigres UANL (Mexico),Necaxa (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 1150246
+2024-02-04,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,2,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150252
+2024-02-05,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),3,0,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 1150254
+2024-02-10,mexico,Mazatlan (Mexico),Guadalajara (Mexico),2,0,Mazatlan (Mexico),Mazatlan,Atlas (Mexico),Atlas,API-Football fixture 1150256
+2024-02-11,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 1150264
+2024-02-15,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,0,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150283
+2024-02-18,mexico,Guadalajara (Mexico),Club Leon (Mexico),0,1,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 1150271
+2024-02-19,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 1150272
+2024-02-25,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,1,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 1150279
+2024-02-25,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),3,1,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150278
+2024-03-03,mexico,Guadalajara (Mexico),Club América (Mexico),1,5,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 1150298
+2024-03-04,mexico,Monterrey (Mexico),Tigres UANL (Mexico),3,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150299
+2024-03-09,mexico,Puebla FC (Mexico),Guadalajara (Mexico),2,2,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 1150301
+2024-03-10,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),3,3,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 1150308
+2024-03-18,mexico,Guadalajara (Mexico),Monterrey (Mexico),1,2,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 1150317
+2024-03-18,mexico,Toluca (Mexico),Tigres UANL (Mexico),3,0,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150314
+2024-03-31,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1150324
+2024-04-01,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),2,3,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 1150325
+2024-04-06,mexico,Mazatlan (Mexico),Tigres UANL (Mexico),0,4,Mazatlan (Mexico),Mazatlan,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150328
+2024-04-07,mexico,Toluca (Mexico),Guadalajara (Mexico),4,1,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 1150335
+2024-04-15,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),2,1,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 1150343
+2024-04-15,mexico,Tigres UANL (Mexico),Club Leon (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 1150344
+2024-04-21,mexico,Tigres UANL (Mexico),Club América (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 1150352
+2024-04-22,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),2,2,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 1150353
+2024-04-27,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),1,1,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1150356
+2024-04-28,mexico,Guadalajara (Mexico),Guadalajara (Mexico),0,1,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 1150361
+2024-05-03,mexico,Pachuca (Mexico),Tigres UANL (Mexico),0,0,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1197971
+2024-05-10,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),0,2,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1198551
+2024-05-13,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),2,2,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1198552
+2024-07-06,mexico,Fc Juarez (Mexico),Guadalajara (Mexico),2,2,Fc Juarez (Mexico),Fc Juarez,Atlas (Mexico),Atlas,API-Football fixture 1206005
+2024-07-07,mexico,Tigres UANL (Mexico),Club Leon (Mexico),4,1,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 1206010
+2024-07-13,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),1,1,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1206015
+2024-07-14,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),1,1,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206019
+2024-07-17,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),1,0,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 1206022
+2024-07-18,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),1,2,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206026
+2024-07-20,mexico,Puebla FC (Mexico),Guadalajara (Mexico),1,2,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 1206031
+2024-07-22,mexico,Tigres UANL (Mexico),Pachuca (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 1206037
+2024-08-25,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,1,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206044
+2024-08-31,mexico,Atletico San Luis (Mexico),Guadalajara (Mexico),2,1,Atletico San Luis (Mexico),Atletico San Luis,Atlas (Mexico),Atlas,API-Football fixture 1206048
+2024-09-02,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,3,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1206055
+2024-09-14,mexico,Guadalajara (Mexico),Pachuca (Mexico),2,0,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 1206058
+2024-09-14,mexico,Necaxa (Mexico),Tigres UANL (Mexico),2,0,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206061
+2024-09-18,mexico,Club América (Mexico),Guadalajara (Mexico),3,0,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 1206070
+2024-09-18,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 1206068
+2024-09-21,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),0,1,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 1206075
+2024-09-23,mexico,Tigres UANL (Mexico),Club Tijuana (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 1206081
+2024-09-29,mexico,Toluca (Mexico),Guadalajara (Mexico),4,1,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 1206088
+2024-09-30,mexico,Club América (Mexico),Tigres UANL (Mexico),0,1,Club América (Mexico),Club América,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206092
+2024-10-06,mexico,Toluca (Mexico),Tigres UANL (Mexico),1,1,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206099
+2024-10-06,mexico,Guadalajara (Mexico),Guadalajara (Mexico),2,3,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 1206097
+2024-10-19,mexico,Guadalajara (Mexico),Mazatlan (Mexico),0,0,Atlas (Mexico),Atlas,Mazatlan (Mexico),Mazatlan,API-Football fixture 1206102
+2024-10-20,mexico,Tigres UANL (Mexico),Atletico San Luis (Mexico),3,0,Pumas UNAM (Mexico),Pumas UNAM,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 1206110
+2024-10-24,mexico,Monterrey (Mexico),Tigres UANL (Mexico),0,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206117
+2024-10-24,mexico,Club Leon (Mexico),Guadalajara (Mexico),0,0,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 1206118
+2024-10-27,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),0,2,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1206123
+2024-10-27,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),0,0,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 1206125
+2024-11-03,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,0,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206134
+2024-11-03,mexico,Monterrey (Mexico),Guadalajara (Mexico),4,0,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 1206135
+2024-11-06,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 1206139
+2024-11-07,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),2,2,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1206146
+2024-11-09,mexico,Mazatlan (Mexico),Tigres UANL (Mexico),0,1,Mazatlan (Mexico),Mazatlan,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1206148
+2024-11-11,mexico,Necaxa (Mexico),Guadalajara (Mexico),0,0,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 1206153
+2024-11-22,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,2,Guadalajara (Mexico),Guadalajara,Atlas (Mexico),Atlas,API-Football fixture 1315388
+2024-11-25,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),3,0,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 1316504
+2024-11-29,mexico,Monterrey (Mexico),Tigres UANL (Mexico),1,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1315385
+2024-12-01,mexico,Tigres UANL (Mexico),Monterrey (Mexico),3,5,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 1315386
+2025-01-12,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),1,1,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 1323489
+2025-01-12,mexico,Tigres UANL (Mexico),Necaxa (Mexico),2,1,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 1323786
+2025-01-19,mexico,Guadalajara (Mexico),Club Leon (Mexico),1,2,Atlas (Mexico),Atlas,Club Leon (Mexico),Club Leon,API-Football fixture 1323497
+2025-01-20,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),3,2,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323787
+2025-01-26,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 1323507
+2025-01-30,mexico,Guadalajara (Mexico),Monterrey (Mexico),3,3,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 1323513
+2025-01-30,mexico,Tigres UANL (Mexico),Toluca (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 1323515
+2025-02-02,mexico,Pachuca (Mexico),Guadalajara (Mexico),0,0,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 1323521
+2025-02-03,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),2,3,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323525
+2025-02-09,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),2,1,Tigres UANL (Mexico),Tigres UANL,Atlas (Mexico),Atlas,API-Football fixture 1323530
+2025-02-10,mexico,Tigres UANL (Mexico),Mazatlan (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Mazatlan (Mexico),Mazatlan,API-Football fixture 1323788
+2025-02-16,mexico,Guadalajara (Mexico),Puebla FC (Mexico),3,2,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 1323536
+2025-02-17,mexico,Pachuca (Mexico),Tigres UANL (Mexico),2,1,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323789
+2025-02-19,mexico,Guadalajara (Mexico),Necaxa (Mexico),0,4,Atlas (Mexico),Atlas,Necaxa (Mexico),Necaxa,API-Football fixture 1323551
+2025-02-23,mexico,Tigres UANL (Mexico),Club América (Mexico),0,2,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 1323790
+2025-02-24,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),2,0,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 1323548
+2025-02-26,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),4,2,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323791
+2025-03-02,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),0,1,Pumas UNAM (Mexico),Pumas UNAM,Guadalajara (Mexico),Guadalajara,API-Football fixture 1323792
+2025-03-03,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),3,1,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 1323564
+2025-03-08,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),1,3,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323568
+2025-03-10,mexico,Club Tijuana (Mexico),Guadalajara (Mexico),3,4,Club Tijuana (Mexico),Club Tijuana,Atlas (Mexico),Atlas,API-Football fixture 1323574
+2025-03-16,mexico,Guadalajara (Mexico),Club América (Mexico),1,3,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 1323581
+2025-03-17,mexico,Tigres UANL (Mexico),Monterrey (Mexico),1,3,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 1323793
+2025-03-29,mexico,Mazatlan (Mexico),Guadalajara (Mexico),3,2,Mazatlan (Mexico),Mazatlan,Atlas (Mexico),Atlas,API-Football fixture 1323585
+2025-03-31,mexico,Club Leon (Mexico),Tigres UANL (Mexico),1,2,Club Leon (Mexico),Club Leon,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323794
+2025-04-06,mexico,Guadalajara (Mexico),Fc Juarez (Mexico),1,1,Atlas (Mexico),Atlas,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 1323594
+2025-04-06,mexico,Cruz Azul (Mexico),Tigres UANL (Mexico),3,2,Cruz Azul (Mexico),Cruz Azul,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323597
+2025-04-13,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 1323602
+2025-04-13,mexico,Guadalajara (Mexico),Toluca (Mexico),2,3,Atlas (Mexico),Atlas,Toluca (Mexico),Toluca,API-Football fixture 1323604
+2025-04-17,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),1,2,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 1323614
+2025-04-17,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 1323795
+2025-04-20,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),2,1,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1323796
+2025-04-20,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,1,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 1323621
+2025-04-28,mexico,Fc Juarez (Mexico),Tigres UANL (Mexico),1,1,Fc Juarez (Mexico),Fc Juarez,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1372470
+2025-05-05,mexico,Monterrey (Mexico),Tigres UANL (Mexico),2,0,Monterrey (Mexico),Monterrey,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1373369
+2025-07-12,mexico,Puebla FC (Mexico),Guadalajara (Mexico),2,3,Puebla FC (Mexico),Puebla FC,Atlas (Mexico),Atlas,API-Football fixture 1379481
+2025-07-13,mexico,Santos Laguna (Mexico),Tigres UANL (Mexico),3,0,Santos Laguna (Mexico),Santos Laguna,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1379484
+2025-07-20,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),3,3,Atlas (Mexico),Atlas,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1379496
+2025-07-20,mexico,Tigres UANL (Mexico),Pachuca (Mexico),2,3,Pumas UNAM (Mexico),Pumas UNAM,Pachuca (Mexico),Pachuca,API-Football fixture 1379497
+2025-07-26,mexico,Gallos Blancos (Mexico),Tigres UANL (Mexico),0,2,Gallos Blancos (Mexico),Gallos Blancos,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1379499
+2025-07-27,mexico,Monterrey (Mexico),Guadalajara (Mexico),3,1,Monterrey (Mexico),Monterrey,Atlas (Mexico),Atlas,API-Football fixture 1379506
+2025-08-10,mexico,Guadalajara (Mexico),Pachuca (Mexico),0,3,Atlas (Mexico),Atlas,Pachuca (Mexico),Pachuca,API-Football fixture 1379509
+2025-08-11,mexico,Tigres UANL (Mexico),Necaxa (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Necaxa (Mexico),Necaxa,API-Football fixture 1379511
+2025-08-17,mexico,Toluca (Mexico),Tigres UANL (Mexico),1,1,Toluca (Mexico),Toluca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1379519
+2025-08-17,mexico,Gallos Blancos (Mexico),Guadalajara (Mexico),3,3,Gallos Blancos (Mexico),Gallos Blancos,Atlas (Mexico),Atlas,API-Football fixture 1379523
+2025-08-24,mexico,Tigres UANL (Mexico),Puebla FC (Mexico),0,0,Pumas UNAM (Mexico),Pumas UNAM,Puebla FC (Mexico),Puebla FC,API-Football fixture 1379532
+2025-08-25,mexico,Guadalajara (Mexico),Club América (Mexico),2,4,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 1379533
+2025-08-25,mexico,Guadalajara (Mexico),Club América (Mexico),2,4,Atlas (Mexico),Atlas,Club América (Mexico),Club América,API-Football fixture 1379533
+2025-08-31,mexico,Tigres UANL (Mexico),Guadalajara (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Atlas (Mexico),Atlas,API-Football fixture 1379541
+2025-09-13,mexico,Mazatlan (Mexico),Tigres UANL (Mexico),1,4,Mazatlan (Mexico),Mazatlan,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1379545
+2025-09-14,mexico,Guadalajara (Mexico),Santos Laguna (Mexico),2,2,Atlas (Mexico),Atlas,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 1379547
+2025-09-20,mexico,Mazatlan (Mexico),Guadalajara (Mexico),1,1,Mazatlan (Mexico),Mazatlan,Atlas (Mexico),Atlas,API-Football fixture 1379556
+2025-09-21,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1379559
+2026-01-10,mexico,Guadalajara (Mexico),Puebla FC (Mexico),1,0,Atlas (Mexico),Atlas,Puebla FC (Mexico),Puebla FC,API-Football fixture 1491791
+2026-01-11,mexico,Tigres UANL (Mexico),Gallos Blancos (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 1491798
+2026-01-14,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),2,0,Cruz Azul (Mexico),Cruz Azul,Atlas (Mexico),Atlas,API-Football fixture 1491803
+2026-01-15,mexico,Tigres UANL (Mexico),Tigres UANL (Mexico),0,1,Tigres UANL (Mexico),Tigres UANL,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1491807
+2026-01-17,mexico,Necaxa (Mexico),Guadalajara (Mexico),0,1,Necaxa (Mexico),Necaxa,Atlas (Mexico),Atlas,API-Football fixture 1491811
+2026-01-18,mexico,Tigres UANL (Mexico),Club Leon (Mexico),1,1,Pumas UNAM (Mexico),Pumas UNAM,Club Leon (Mexico),Club Leon,API-Football fixture 1491815
+2026-01-31,mexico,Guadalajara (Mexico),Mazatlan (Mexico),1,0,Atlas (Mexico),Atlas,Mazatlan (Mexico),Mazatlan,API-Football fixture 1492493
+2026-01-31,mexico,Tigres UANL (Mexico),Santos Laguna (Mexico),4,0,Pumas UNAM (Mexico),Pumas UNAM,Santos Laguna (Mexico),Santos Laguna,API-Football fixture 1492492
+2026-02-08,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,2,Atlas (Mexico),Atlas,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492505
+2026-02-14,mexico,Pachuca (Mexico),Guadalajara (Mexico),3,1,Pachuca (Mexico),Pachuca,Atlas (Mexico),Atlas,API-Football fixture 1492513
+2026-02-14,mexico,Puebla FC (Mexico),Tigres UANL (Mexico),2,3,Puebla FC (Mexico),Puebla FC,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492508
+2026-02-21,mexico,Guadalajara (Mexico),Atletico San Luis (Mexico),3,2,Atlas (Mexico),Atlas,Atletico San Luis (Mexico),Atletico San Luis,API-Football fixture 1492519
+2026-02-22,mexico,Tigres UANL (Mexico),Monterrey (Mexico),2,0,Pumas UNAM (Mexico),Pumas UNAM,Monterrey (Mexico),Monterrey,API-Football fixture 1492523
+2026-02-28,mexico,Club Tijuana (Mexico),Tigres UANL (Mexico),1,1,Club Tijuana (Mexico),Club Tijuana,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492528
+2026-02-28,mexico,Fc Juarez (Mexico),Guadalajara (Mexico),3,1,Fc Juarez (Mexico),Fc Juarez,Atlas (Mexico),Atlas,API-Football fixture 1492529
+2026-03-04,mexico,Tigres UANL (Mexico),Toluca (Mexico),2,3,Pumas UNAM (Mexico),Pumas UNAM,Toluca (Mexico),Toluca,API-Football fixture 1492538
+2026-03-05,mexico,Guadalajara (Mexico),Club Tijuana (Mexico),2,1,Atlas (Mexico),Atlas,Club Tijuana (Mexico),Club Tijuana,API-Football fixture 1492541
+2026-03-07,mexico,Necaxa (Mexico),Tigres UANL (Mexico),0,1,Necaxa (Mexico),Necaxa,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492545
+2026-03-08,mexico,Guadalajara (Mexico),Guadalajara (Mexico),1,2,Atlas (Mexico),Atlas,Guadalajara (Mexico),Guadalajara,API-Football fixture 1492548
+2026-03-15,mexico,Tigres UANL (Mexico),Cruz Azul (Mexico),2,2,Pumas UNAM (Mexico),Pumas UNAM,Cruz Azul (Mexico),Cruz Azul,API-Football fixture 1492560
+2026-03-15,mexico,Toluca (Mexico),Guadalajara (Mexico),1,1,Toluca (Mexico),Toluca,Atlas (Mexico),Atlas,API-Football fixture 1492559
+2026-03-21,mexico,Guadalajara (Mexico),Gallos Blancos (Mexico),0,0,Atlas (Mexico),Atlas,Gallos Blancos (Mexico),Gallos Blancos,API-Football fixture 1492564
+2026-03-22,mexico,Tigres UANL (Mexico),Club América (Mexico),1,0,Pumas UNAM (Mexico),Pumas UNAM,Club América (Mexico),Club América,API-Football fixture 1492568
+2026-04-05,mexico,Club Leon (Mexico),Guadalajara (Mexico),2,0,Club Leon (Mexico),Club Leon,Atlas (Mexico),Atlas,API-Football fixture 1492575
+2026-04-06,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),2,2,Guadalajara (Mexico),Guadalajara,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492579
+2026-04-12,mexico,Guadalajara (Mexico),Monterrey (Mexico),0,0,Atlas (Mexico),Atlas,Monterrey (Mexico),Monterrey,API-Football fixture 1492584
+2026-04-12,mexico,Tigres UANL (Mexico),Mazatlan (Mexico),3,1,Pumas UNAM (Mexico),Pumas UNAM,Mazatlan (Mexico),Mazatlan,API-Football fixture 1492587
+2026-04-18,mexico,Atletico San Luis (Mexico),Tigres UANL (Mexico),0,2,Atletico San Luis (Mexico),Atletico San Luis,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492589
+2026-04-20,mexico,Santos Laguna (Mexico),Guadalajara (Mexico),0,1,Santos Laguna (Mexico),Santos Laguna,Atlas (Mexico),Atlas,API-Football fixture 1492597
+2026-04-22,mexico,Tigres UANL (Mexico),Fc Juarez (Mexico),4,2,Pumas UNAM (Mexico),Pumas UNAM,Fc Juarez (Mexico),Fc Juarez,API-Football fixture 1492599
+2026-04-23,mexico,Guadalajara (Mexico),Tigres UANL (Mexico),0,0,Atlas (Mexico),Atlas,Tigres UANL (Mexico),Tigres UANL,API-Football fixture 1492602
+2026-04-26,mexico,Club América (Mexico),Guadalajara (Mexico),0,1,Club América (Mexico),Club América,Atlas (Mexico),Atlas,API-Football fixture 1492612
+2026-04-26,mexico,Pachuca (Mexico),Tigres UANL (Mexico),0,2,Pachuca (Mexico),Pachuca,Pumas UNAM (Mexico),Pumas UNAM,API-Football fixture 1492608
