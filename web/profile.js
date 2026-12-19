@@ -35,7 +35,7 @@ async function get(path){const r=await fetch(path);if(!r.ok)throw Error('Missing
 function showStar(){text('favorite',(stars.has(id)?'★ ':'☆ ')+(stars.has(id)?t('Saved','Favorilerde'):t('Save team','Favorilere ekle')));$('favorite').setAttribute('aria-pressed',stars.has(id))}
 function labels(){
  languageControl();document.title=team[1]+' | Ordinal XI';
- text('teamName',team[1]);shareButton();$('teamName').prepend(teamMark(national?team[1]:clubCountry(id,team[2])));text('context',national?t('National team archive','Millî takım arşivi'):t('Club archive','Kulüp arşivi')+' / '+competitionName(clubCountry(id,team[2])));
+ text('teamName',team[1]);shareButton();splitNote();$('teamName').prepend(teamMark(national?team[1]:clubCountry(id,team[2])));text('context',national?t('National team archive','Millî takım arşivi'):t('Club archive','Kulüp arşivi')+' / '+competitionName(clubCountry(id,team[2])));
  $('back').href=national?'/nations/':'/leagues/'+team[2]+'/';text('back',national?t('National rankings','Millî sıralama'):t('League rankings','Lig sıralaması'));
  text('chartTitle',t('Elo timeline','Elo zaman çizelgesi'));text('yearText',t('Archive year','Arşiv yılı'));text('recordTitle',t('Match record','Maç bilançosu'));text('splitTitle',t('Record by venue','Sahaya göre sonuçlar'));text('matchesTitle',t('Match history','Maç geçmişi'));text('more',t('Show more matches','Daha fazla maç'));text('impactTitle',t('Contribution to league Elo','Lig Elo’suna katkı'));text('impactExplain',t('Bars show the net contribution by calendar year. Only matches between clubs from different countries transfer 10% of the match change to each league.','Çubuklar takvim yılına göre net katkıyı gösterir. Farklı ülkelerden kulüplerin maçlarında değişimin %10’u her takımın kendi ligine yazılır.'));
  text('caveat',t('Statistics cover recorded matches from 1976 through the selected archive date. Ratings use weekly closes. Club shootouts and matches labelled as national friendlies are excluded; domestic cup coverage is partial. Club H/A follows fixture designation; neutral venues are not identified in the club archive.','İstatistikler 1976’dan seçili arşiv tarihine kadar kayıtlı maçları kapsar. Puanlar haftalık kapanış değerleridir. Penaltılı kulüp maçları ve hazırlık olarak etiketlenen millî maçlar dışarıdadır; ulusal kupaların kapsamı kısmidir. Kulüplerde ev/deplasman fikstürdeki sıraya göredir; tarafsız saha bilgisi arşivde yoktur.'));
@@ -192,4 +192,16 @@ function shareButton(){
   }catch(e){if(e?.name!=='AbortError')window.open(card,'_blank');}
  };
  $('teamName').parentElement.append(b);
+}
+
+// Clubs the source archive spelled as one (split from mid-2016 with provider fixtures; see Method).
+function splitNote(){
+ const notes={
+  'b566ef8bf1e1f8ed':t('Before June 2016 the source archive records Guadalajara and Atlas under one name, so earlier matches here include Atlas games.','Haziran 2016 öncesinde kaynak arşiv Guadalajara ile Atlas\'ı tek isimle kaydediyor; buradaki önceki maçlar Atlas maçlarını da içerir.'),
+  'f9426e08b8575b9e':t('Before June 2016 the source archive records Tigres and Pumas UNAM under one name, so earlier matches here include Pumas games.','Haziran 2016 öncesinde kaynak arşiv Tigres ile Pumas UNAM\'ı tek isimle kaydediyor; buradaki önceki maçlar Pumas maçlarını da içerir.'),
+  'ea3a4a714ba55e0e':t('Atlas has its own record from June 2016; earlier games sit with Guadalajara in the source archive.','Atlas\'ın ayrı kaydı Haziran 2016\'da başlar; önceki maçlar kaynak arşivde Guadalajara ile birlikte.'),
+  '53dc52f3c081cb09':t('Pumas UNAM has its own record from June 2016; earlier games sit with Tigres in the source archive.','Pumas UNAM\'ın ayrı kaydı Haziran 2016\'da başlar; önceki maçlar kaynak arşivde Tigres ile birlikte.')};
+ if(national||!notes[id]||document.getElementById('splitNote'))return;
+ const p=document.createElement('p');p.id='splitNote';p.className='splitNote';p.textContent=notes[id];
+ $('teamName').parentElement.append(p);
 }
