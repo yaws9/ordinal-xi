@@ -261,6 +261,23 @@ const eloDrift = [];
 }
 check('Simulation Elo matches the live Elo', eloDrift, 'The simulation runs every 2 hours; a newer final in between shows here until the next run.');
 
+// 13. Simulation integrity: odds add up, nothing finished is simulated again, results are recent.
+const simBad = [];
+{
+  const done = new Set((clubs.applied || []).map(a => a.homeId + '|' + a.awayId));
+  for (const lid of Object.keys(TOP10)) {
+    let s; try { s = await get('/api/db/sim/' + lid); } catch { simBad.push(`league ${lid}: no simulation`); continue; }
+    const title = s.teams.reduce((a, t) => a + (t.positions?.[0] || 0), 0);
+    if (Math.abs(title - 1) > 0.002) simBad.push(`league ${lid}: title odds add up to ${(title * 100).toFixed(1)}%`);
+    if (s.checks?.duplicates?.length) simBad.push(`league ${lid}: fixtures listed twice: ${s.checks.duplicates.join(', ')}`);
+    const arch = new Map(s.teams.map(t => [t.providerId, t.archiveId]));
+    for (const [h, a, date] of s.fixtures || []) if (Date.parse(date) < Date.parse(s.generatedAt) - 3 * 3600000 && done.has(arch.get(h) + '|' + arch.get(a))) simBad.push(`league ${lid}: a finished match (${date.slice(0, 10)}) is still simulated`);
+    if (now - Date.parse(s.generatedAt) > 6 * 3600000) simBad.push(`league ${lid}: simulation is ${Math.round((now - Date.parse(s.generatedAt)) / 3600000)} h old`);
+  }
+  try { const d = await get('/api/db/daily'); if (now - Date.parse(d.generatedAt) > 6 * 3600000) simBad.push('The Daily Ordinal is more than 6 h old'); } catch { simBad.push('The Daily Ordinal is missing'); }
+}
+check('Season simulation is consistent and fresh', simBad);
+
 const failed = checks.filter(c => !c.ok);
 const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',
   ...checks.map(c => `- ${c.ok ? '✅' : '❌'} **${c.name}**${c.ok ? '' : ` — ${c.total} problem(s)`}`),

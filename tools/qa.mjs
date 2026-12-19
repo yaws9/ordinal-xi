@@ -1,0 +1,53 @@
+// Pre-deploy quality gate: runs on the built web/ folder (after tools/build_seo.py) and stops the
+// deploy when a check fails. node tools/qa.mjs
+// Checks: scripts parse · in-page links survive <base href="/"> · pre-built tables have as many
+// cells as headings · every sitemap address exists · structured data parses · no archive match
+// is dated in the future · win + draw + loss = matches on every club page.
+import fs from 'node:fs';
+import path from 'node:path';
+import {execFileSync} from 'node:child_process';
+
+const WEB = new URL('../web/', import.meta.url).pathname;
+const problems = [];
+const fail = (check, detail) => problems.push(`${check}: ${detail}`);
+const walk = (dir, out = []) => { for (const e of fs.readdirSync(dir, {withFileTypes: true})) { const p = path.join(dir, e.name); if (e.isDirectory()) walk(p, out); else out.push(p); } return out; };
+const files = walk(WEB), html = files.filter(f => f.endsWith('.html'));
+
+// 1. Scripts parse.
+for (const f of files.filter(f => f.endsWith('.js') && !f.includes('/dist/'))) {
+  try { execFileSync('node', ['--check', f], {stdio: 'pipe'}); } catch (e) { fail('script', path.relative(WEB, f) + ' ' + String(e.stderr).split('\n')[0]); }
+}
+
+// 2-4. Pages.
+let pages = 0;
+for (const f of html) {
+  const s = fs.readFileSync(f, 'utf8'), rel = path.relative(WEB, f);
+  pages++;
+  if (s.includes('<base href="/">') && /href="#[a-zA-Z]/.test(s)) fail('in-page link', `${rel}: "#..." resolves to the home page under <base href="/">`);
+  for (const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1].replace(/<\\\//g, '</')); } catch { fail('structured data', rel); } }
+  const rows = s.match(/<tbody id="rows">([\s\S]*?)<\/tbody>/);
+  if (rows && rows[1]) {
+    const head = s.slice(0, s.indexOf('<tbody id="rows">')), th = (head.slice(head.lastIndexOf('<thead')).match(/<th[\s>]/g) || []).length;
+    for (const tr of rows[1].match(/<tr>[\s\S]*?<\/tr>/g) || []) { const td = (tr.match(/<td[\s>]/g) || []).length; if (td !== th) { fail('table cells', `${rel}: ${td} cells under ${th} headings`); break; } }
+  }
+  const rec = s.match(/<small>Recorded matches<\/small><strong>([\d,]+)<\/strong><span>(\d+) W · (\d+) D · (\d+) L/);
+  if (rec && +rec[1].replace(/,/g, '') !== +rec[2] + +rec[3] + +rec[4]) fail('match record', `${rel}: ${rec[1]} ≠ ${rec[2]}+${rec[3]}+${rec[4]}`);
+}
+
+// 5. Sitemap addresses exist.
+if (fs.existsSync(WEB + 'sitemap.xml')) {
+  const locs = [...fs.readFileSync(WEB + 'sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/ordinalxi\.com([^<]*)<\/loc>/g)].map(m => m[1]);
+  if (!locs.length) fail('sitemap', 'no addresses');
+  for (const p of locs) if (!fs.existsSync(path.join(WEB, p, 'index.html'))) fail('sitemap', p + ' has no page');
+}
+
+// 6. No archive match in the future.
+const today = new Date().toISOString().slice(0, 10);
+for (const mode of ['clubs', 'nations']) for (const f of fs.readdirSync(WEB + 'matches/' + mode)) {
+  const rows = JSON.parse(fs.readFileSync(WEB + 'matches/' + mode + '/' + f));
+  if (rows.length && rows.at(-1)[0] > today) fail('future match', `${mode}/${f}: ${rows.at(-1)[0]}`);
+}
+
+console.log(`QA: ${pages} pages, ${files.length} files checked`);
+if (problems.length) { console.log(problems.slice(0, 60).map(p => '❌ ' + p).join('\n') + (problems.length > 60 ? `\n… ${problems.length - 60} more` : '')); process.exit(1); }
+console.log('✅ all checks passed');
