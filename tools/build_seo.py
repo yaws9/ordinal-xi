@@ -271,8 +271,8 @@ def main(live_path=None):
         desc = f'{name}: {total} matches as head coach ({spells[0][0][:4]}–{spells[-1][1][:4]}) at {teams_txt}.' + (f' Coach impact {impact} Elo over expectation.' if impact else '') + ' Record, best and worst matches.'
         title = f'{name} — coach record and impact | Ordinal XI Football'
         path = f'/coaches/{slug}/'
-        items = ''.join(f'<li><a href="{team_url(s[2]) if s[3] == "clubs" else "/nations/" + nation_slugs.get(s[2], "") + "/"}">{esc(show(s[4]))}</a> · {s[0]} — {s[1]} · {s[5]} matches</li>' for s in reversed(spells))
-        body = f'<p>{esc(desc)}</p><ul class="seoSpells">{items}</ul>'
+        items = ''.join(f'<li><a href="{team_url(s[2]) if s[3] == "clubs" else "/nations/" + nation_slugs.get(s[2], "") + "/"}">{esc(show(s[4]))}</a> · {s[0]} — {s[1]} · {s[5]} matches</li>' for s in reversed(spells)).replace('<li>', '<span class="seoSpell">').replace('</li>', '</span>')
+        body = f'<span class="seoStatic"><span class="seoLead">{esc(desc)}</span><span class="seoSpells">{items}</span></span>'
         page = set_head(coach_tpl, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'Person', 'name': name, 'jobTitle': 'Football coach', 'url': SITE + path})))
         page = fill(page, '<h1 id="heading">', esc(name))
         page = re.sub(r'(<p id="summary">)(</p>)', lambda m: m.group(1) + body + m.group(2), page, count=1)

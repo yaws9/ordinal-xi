@@ -569,3 +569,6 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  const start=()=>{scan();let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;scan()})}).observe(document.querySelector('main')||document.body,{childList:true,subtree:true})};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
+
+// Search-engine summaries baked into coach pages are English; other languages get the page's own text.
+document.addEventListener('DOMContentLoaded',()=>{if(atlasLocale!=='en')document.querySelectorAll('.seoStatic').forEach(e=>e.remove())});
