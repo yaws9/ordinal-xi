@@ -413,6 +413,8 @@ function buildChrome(){
  burger.onclick=()=>{const open=document.body.classList.toggle('menuOpen');burger.setAttribute('aria-expanded',String(open))};
  const tools=chromeEl('div','siteTools');const scope=document.getElementById('statScope');tools.append(search);if(scope)tools.append(scope);tools.append(lang,burger);
  top.append(brand,menu,tools);
+ // Keep every page element the old header held (e.g. the team page's #back link) in the page row.
+ if(oldTop){for(const n of oldTop.querySelectorAll('nav:not(#nav)'))pageNav.append(...n.childNodes);for(const el of oldTop.querySelectorAll('[id]'))if(el!==lang&&el!==pageNav&&!pageNav.contains(el)&&!el.closest('.brand'))pageNav.append(el)}
  if(oldTop)oldTop.replaceWith(top);else header.prepend(top);
  header.classList.add('siteHeader');
  // The page's own links: second row, without what the main menu already offers.
