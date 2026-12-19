@@ -72,27 +72,44 @@ for (const d of [iso(now), iso(now + DAY)]) {
   let day; try { day = await get('/api/fixtures?date=' + d); } catch { continue; }
   for (const m of day.fixtures || []) if (m.status === 'NS' && m.prediction && Date.parse(m.date) > now) {
     const p = m.prediction, e = p.expectedHome, dr = 4 * p.drawRate * e * (1 - e);
-    big.push({home: m.home.name, away: m.away.name, league: m.league.name, date: m.date, sum: p.homeElo + p.awayElo, probs: [e - dr / 2, dr, 1 - e - dr / 2].map(x => Math.round(x * 100)),
+    big.push({id: m.id, home: m.home.name, away: m.away.name, league: m.league.name, date: m.date, sum: p.homeElo + p.awayElo, probs: [e - dr / 2, dr, 1 - e - dr / 2].map(x => Math.round(x * 100)),
       homeHref: link(p.homeId), awayHref: link(p.awayId)});
   }
 }
 big.sort((a, b) => b.sum - a.sum);
 
-// Headlines, most newsworthy first; each in English and Turkish.
+// Headlines, most newsworthy first: a category, a short title and one sentence, in English and Turkish.
 const H = [];
-const add = (en, tr, href) => H.push({en, tr, href});
-for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && p[3] >= 1700).slice(0, 2))
-  add(`${name.get(p[0])} reach their highest Elo ever: ${f1(eloNow.get(p[0]))}, above the ${f1(p[3])} of ${p[4].slice(0, 7)}.`, `${name.get(p[0])} tarihinin en yüksek Elo seviyesinde: ${f1(eloNow.get(p[0]))} (önceki zirve ${f1(p[3])}, ${p[4].slice(0, 7)}).`, link(p[0]));
-if (risers[0] && risers[0].change >= 8) add(`${risers[0].name} gain ${f1(risers[0].change)} Elo this week, the biggest rise among top clubs.`, `Haftanın yükselişi: ${risers[0].name}, +${f1(risers[0].change)} Elo.`, risers[0].href);
-if (fallers[0] && fallers[0].change <= -8) add(`${fallers[0].name} drop ${f1(-fallers[0].change)} Elo in a week.`, `Haftanın düşüşü: ${fallers[0].name}, −${f1(-fallers[0].change)} Elo.`, fallers[0].href);
-if (climbs[0]) { const c = climbs[0]; add(`${name.get(c.id)} climb from ${ordinal(c.from)} to ${ordinal(c.to)} in Europe this week.`, `${name.get(c.id)}: bu hafta Avrupa sıralamasında ${c.from}. sıradan ${c.to}. sıraya.`, link(c.id)); }
-if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0]; add(`Upset of the week: ${name.get(u.winner)} beat ${name.get(u.loser)} ${u.score} with a ${pct(u.chance)} pre-match chance.`, `Haftanın sürprizi: ${name.get(u.winner)} – ${name.get(u.loser)}: ${u.score}. Kazananın maç öncesi ihtimali: ${pct(u.chance)}.`, link(u.winner)); }
-const topEuro = [...euro].sort((a, b) => eloNow.get(b) - eloNow.get(a));
-if (topEuro.length > 1) add(`${name.get(topEuro[0])} remain Europe's highest-rated club, ${f1(eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]))} Elo ahead of ${name.get(topEuro[1])}.`, `Avrupa'nın en yüksek puanlı kulübü: ${name.get(topEuro[0])}. İkinci sıradaki ${name.get(topEuro[1])} ile fark ${f1(eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]))} Elo.`, link(topEuro[0]));
+const add = (kind, en, tr, href, id) => H.push({kind, id, title: {en: en[0], tr: tr[0]}, text: {en: en[1], tr: tr[1]}, en: en[0] + '. ' + en[1], tr: tr[0] + '. ' + tr[1], href});
+const n1 = v => v.toLocaleString('en-GB', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const t1 = v => v.toLocaleString('tr-TR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
+const month = (d, l) => new Date(d + 'T12:00:00Z').toLocaleString(l, {month: 'long', year: 'numeric', timeZone: 'UTC'});
+for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && p[3] >= 1700).slice(0, 2)) {
+  const e = eloNow.get(p[0]), nm = name.get(p[0]);
+  add('RECORD', [`${nm} set a new club record`, `${n1(e)} Elo, ${n1(e - p[3])} above their previous best of ${month(p[4], 'en-GB')}.`],
+    [`${nm} kulüp rekoru kırdı`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`], link(p[0]), p[0]);
+}
+if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
+  add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${pct(u.chance)} pre-match chance, the biggest surprise of the week.`],
+    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kazanma ihtimali ${pct(u.chance)} idi.`], link(u.winner)); }
 const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
-if (swing) add(`${swing.name}: ${swing.leader}'s title chance ${swing.weekChange > 0 ? 'rises' : 'falls'} to ${pct(swing.p)} (${swing.weekChange > 0 ? '+' : '−'}${f1(Math.abs(swing.weekChange) * 100)} points in a week).`, `${swing.name}: lider aday ${swing.leader}, şampiyonluk ihtimali ${pct(swing.p)} (bir haftada ${swing.weekChange > 0 ? '+' : '−'}${f1(Math.abs(swing.weekChange) * 100)} puan).`, '/sim/?league=' + swing.league);
+if (swing) { const up = swing.weekChange > 0, d = f1(Math.abs(swing.weekChange) * 100);
+  add('TITLE RACE', [`${swing.leader}'s title chance ${up ? 'rises' : 'falls'} to ${pct(swing.p)}`, `${swing.name}: ${up ? '+' : '−'}${d} points in a week.`],
+    [`${swing.leader}: şampiyonluk ihtimali ${pct(swing.p)}`, `${swing.name}: bir haftada ${up ? '+' : '−'}${d} puan.`], '/sim/?league=' + swing.league); }
+if (risers[0] && risers[0].change >= 8) add('RISING', [`${risers[0].name} rise ${n1(risers[0].change)} Elo`, `The biggest gain among top clubs this week.`],
+  [`${risers[0].name} ${t1(risers[0].change)} Elo kazandı`, `Bu hafta büyük kulüpler arasındaki en büyük yükseliş.`], risers[0].href);
+if (fallers[0] && fallers[0].change <= -8) add('DECLINING', [`${fallers[0].name} drop ${n1(-fallers[0].change)} Elo`, `The biggest fall among top clubs this week.`],
+  [`${fallers[0].name} ${t1(-fallers[0].change)} Elo kaybetti`, `Bu hafta büyük kulüpler arasındaki en büyük düşüş.`], fallers[0].href);
+if (climbs[0]) { const c = climbs[0];
+  add('RISING', [`${name.get(c.id)} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago.`],
+    [`${name.get(c.id)} Avrupa'da ${c.to}. sıraya yükseldi`, `Bir hafta önce ${c.from}. sıradaydı.`], link(c.id)); }
 const close = races.filter(r => r.p < 0.6).sort((a, b) => a.p - b.p)[0];
-if (close) add(`The tightest title race is in the ${close.name}: ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`, `En çekişmeli şampiyonluk yarışı: ${close.name} — ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`, '/sim/?league=' + close.league);
+if (close) add('TITLE RACE', [`The ${close.name} is the tightest race`, `${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)} in 20,000 simulated seasons.`],
+  [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`], '/sim/?league=' + close.league);
+const topEuro = [...euro].sort((a, b) => eloNow.get(b) - eloNow.get(a));
+if (topEuro.length > 1) { const g = eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]);
+  add('MILESTONE', [`${name.get(topEuro[0])} lead Europe`, `${n1(g)} Elo ahead of ${name.get(topEuro[1])}.`],
+    [`Avrupa'nın zirvesinde ${name.get(topEuro[0])}`, `${name.get(topEuro[1])} karşısında ${t1(g)} Elo önde.`], link(topEuro[0])); }
 
 const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races};
 fs.writeFileSync(OUT, JSON.stringify(out));

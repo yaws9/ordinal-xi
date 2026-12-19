@@ -29,7 +29,11 @@ async function showCoachBoard(registry){
  nationality.append(new Option(tr('All nationalities','Tüm uyruklar'),''));
  for(const q of Object.keys(tally).sort((a,b)=>countryName(a).localeCompare(countryName(b),atlasLocale)))nationality.append(new Option(countryName(q),q));
  nationality.hidden=!Object.keys(tally).length;
- const threshold=node('label',term('minimum'));threshold.append(minimum);controls.append(mode,competition,period,nationality,threshold,search);
+ const threshold=node('label',term('minimum'));threshold.append(minimum);
+ // Phones: the filters fold into one panel so the table starts on the first screen; search stays out.
+ const phone=matchMedia('(max-width:740px)').matches,filters=document.createElement('details');filters.className='coachFilters';filters.open=!phone;
+ const fsum=document.createElement('summary');fsum.textContent=tr('Filters','Filtreler');filters.append(fsum,mode,competition,period,nationality,threshold);
+ controls.append(filters,search);
  const detail=node('p',''),wrap=node('div',''),tbl=node('table','');wrap.className='scrollTable';wrap.append(tbl);
  const head=tbl.createTHead().insertRow(),body=tbl.createTBody(),more=node('button','＋');
  more.setAttribute('aria-label',tr('Show more teams','Daha fazla göster'));
@@ -114,7 +118,8 @@ async function showCoachBoard(registry){
   8:tr('Sustained excellence: how strong his teams were on average during his matches, compared with the average of the 20 best teams of each year (0 = elite level; −100 = 100 Elo points below it). Next to it: matches at elite level, the strongest his team ever was, and teams he raised from 150+ below the elite to elite level.','Zirvede kalma: maçları boyunca takımlarının ortalama gücü, her yılın en iyi 20 takımının ortalamasıyla karşılaştırılır (0 = elit seviye; −100 = elitin 100 Elo puan altı). Yanında: elit seviyedeki maç sayısı, takımının ulaştığı en yüksek güç ve elitin 150+ puan altından elite çıkardığı takımlar.')};
  const syncKind=()=>{for(const b of kindBar.children)b.setAttribute('aria-pressed',String(Number(b.dataset.col)===state.col&&state.dir===-1));kindNote.textContent=(typeof notes[state.col]==='function'?notes[state.col]():notes[state.col])||''};
  for(const [col,label] of kinds){const b=node('button',label);b.type='button';b.dataset.col=col;b.onclick=()=>{state.col=col;state.dir=-1;limit=30;syncKind();render();const u=new URL(location.href);u.searchParams.set('rank',col);history.replaceState(null,'',u)};kindBar.append(b)}
- const kindNote=node('p','');kindNote.className='kindNote';controls.before(kindBar,kindNote);
+ const kindNote=node('p','');kindNote.className='kindNote';
+ if(matchMedia('(max-width:740px)').matches){const how=document.createElement('details');how.className='kindHow';const hs=document.createElement('summary');hs.textContent=tr('How this ranking works','Bu sıralama nasıl hesaplanır');how.append(hs,kindNote);controls.before(kindBar,how)}else controls.before(kindBar,kindNote);
  const wantedKind=Number(new URLSearchParams(location.search).get('rank'));if(kinds.some(k=>k[0]===wantedKind))state.col=wantedKind;syncKind();
  mode.onchange=()=>{fillCompetitions();choose()};competition.onchange=choose;period.onchange=reset;minimum.oninput=search.oninput=nationality.onchange=()=>{limit=30;render();const u=new URL(location.href);if(nationality.value)u.searchParams.set('nationality',nationality.value);else u.searchParams.delete('nationality');history.replaceState(null,'',u)};more.onclick=()=>{limit+=50;render()};fillCompetitions();
  // The site-wide filter (Top 5 / Top 10) opens the board on that league group's club ranking.

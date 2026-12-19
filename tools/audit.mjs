@@ -278,6 +278,25 @@ const simBad = [];
 }
 check('Season simulation is consistent and fresh', simBad);
 
+// 14. Records: a club above its best weekly close holds a new all-time high. Every club shown as a
+// record or near-record must agree with the live Elo and the archive peak.
+const recordBad = [];
+try {
+  const d = await get('/api/db/daily'), peaks = new Map((await get('/peaks-clubs.json')).rows.map(p => [p[0], p[3]]));
+  const live = new Map((clubs.rows || []).map(r => [r[6], r[2]]));
+  for (const p of d.nearPeaks || []) {
+    const elo = live.get(p.id), peak = peaks.get(p.id);
+    if (elo == null || peak == null) continue;
+    const gap = Math.round((peak - elo) * 10) / 10;
+    if (Math.abs(gap - p.gap) > 0.6) recordBad.push(`${p.name}: daily says ${p.gap} below the peak, live Elo says ${gap}`);
+  }
+  for (const h of d.headlines || []) if (h.kind === 'RECORD') {
+    const id = h.id;
+    if (id && peaks.has(id) && live.get(id) <= peaks.get(id)) recordBad.push(`${h.title?.en || h.en}: live Elo ${live.get(id).toFixed(1)} is not above the peak ${peaks.get(id).toFixed(1)}`);
+  }
+} catch (e) { recordBad.push('Records could not be checked: ' + e.message); }
+check('Records agree with the live Elo', recordBad, 'The team page shows max(archive peak, live Elo) as the all-time high; the daily lists use the same numbers.');
+
 const failed = checks.filter(c => !c.ok);
 const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',
   ...checks.map(c => `- ${c.ok ? '✅' : '❌'} **${c.name}**${c.ok ? '' : ` — ${c.total} problem(s)`}`),

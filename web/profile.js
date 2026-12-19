@@ -104,7 +104,7 @@ const SIM_LEAGUE={england:39,spain:140,italy:135,germany:78,france:61,portugal:9
 const leagueLabel=k=>({england:'Premier League','england-2':'Championship','england-3':'League One','england-4':'League Two',spain:'LaLiga',italy:'Serie A',germany:'Bundesliga',france:'Ligue 1',turkey:'Süper Lig','turkey-2':'1. Lig',portugal:'Liga Portugal',netherlands:'Eredivisie',belgium:'Pro League',greece:'Super League',scotland:'Premiership'})[k]||competitionName(k);
 async function renderSnapshot(){
  const box=$('snapshot');if(!box)return;
- if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;return}
+ if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;delete document.body.dataset.tab;$('recentFive')?.remove();return}
  box.hidden=false;profileTabs();
  const {snap,rankings,position}=snapshotContext,row=snap.rows.find(r=>r[6]===id);
  const live=feedState?.live,elo=live?.elo??(row?row[2]:null);if(elo==null){box.hidden=true;return}
@@ -128,7 +128,7 @@ async function renderSnapshot(){
  }catch{}
  if(lid){try{simCache[lid]??=await get('/api/db/sim/'+lid);const s=simCache[lid],me=(s.teams||[]).find(x=>x.archiveId===id);
   if(me){const p=me.positions?.[0]||0;titleCell[1]=p>=.999?'>99.9%':p<.001?'<0.1%':(p*100).toFixed(1)+'%';titleCell[2]=t('Season simulation','Sezon simülasyonu');}else cells.splice(cells.indexOf(titleCell),1);}catch{cells.splice(cells.indexOf(titleCell),1)}}
- draw();if(box.dataset.headline)box.prepend(element('p','snapHeadline',box.dataset.headline));
+ draw();if(box.dataset.headline)box.prepend(element('p','snapHeadline',box.dataset.headline));renderRecentFive();
 }
 // Club monogram in the club's own colours (no crest: crests are trademarks).
 async function clubMonogram(){
@@ -142,12 +142,37 @@ async function clubMonogram(){
   $('teamName').querySelector('.monogram')?.remove();$('teamName').prepend(m);
  }catch{}
 }
+// Real tabs on a club's current page: each tab shows its own sections and hides the rest
+// (body[data-tab], profile.css). The address keeps the tab (#matches), so a link opens it.
+const TABS=[['overview',['Overview','Genel']],['history',['Rating history','Elo geçmişi']],['matches',['Matches','Maçlar']],['coaches',['Coaches','Hocalar']],['records',['Records','Rekorlar']]];
+const OLD_TARGETS={snapshot:'overview',ratingHistory:'history',matchesSection:'matches',coachesSection:'coaches',records:'records'};
+function showTab(key,push){
+ if(!TABS.some(([k])=>k===key))key='overview';
+ document.body.dataset.tab=key;
+ for(const b of $('profileTabs').querySelectorAll('[role=tab]')){const on=b.dataset.tab===key;b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1}
+ if(push)history.replaceState(null,'',location.pathname+location.search+'#'+key);
+ if(key==='history'&&typeof renderGraph==='function')renderGraph();
+}
 function profileTabs(){
- const nav=$('profileTabs');if(nav.childElementCount)return;nav.hidden=false;nav.setAttribute('aria-label',t('Sections','Bölümler'));
- for(const [label,target] of [[t('Overview','Genel'),'snapshot'],[t('Rating history','Elo geçmişi'),'ratingHistory'],[t('Matches','Maçlar'),'matchesSection'],[t('Coaches','Hocalar'),'coachesSection'],[t('Records','Rekorlar'),'records']]){
-  // The page has <base href="/">: a bare "#x" would point at the home page, so links carry this page's own address.
-  const a=document.createElement('a');a.href=location.pathname+location.search+'#'+target;a.textContent=label;
-  a.onclick=e=>{e.preventDefault();$(target)?.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',location.pathname+location.search+'#'+target)};nav.append(a)}
+ const nav=$('profileTabs');if(nav.childElementCount)return;nav.hidden=false;nav.setAttribute('role','tablist');nav.setAttribute('aria-label',t('Sections','Bölümler'));
+ for(const [key,[en,tr]] of TABS){
+  const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.tab=key;b.textContent=t(en,tr);
+  b.onclick=()=>{showTab(key,true);nav.scrollIntoView({block:'nearest'})};
+  b.onkeydown=e=>{const i=TABS.findIndex(([k])=>k===key),n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){const k=TABS[(i+n+TABS.length)%TABS.length][0];showTab(k,true);nav.querySelector('[data-tab="'+k+'"]').focus()}};
+  nav.append(b);
+ }
+ const h=location.hash.slice(1);showTab(OLD_TARGETS[h]||h||'overview',false);
+}
+// Overview: the last five results under the summary card.
+function renderRecentFive(){
+ let box=$('recentFive');
+ if(!box){box=element('section','recentFive','');box.id='recentFive';$('snapshot').after(box)}
+ const rows=shownRows().slice(-5).reverse();box.replaceChildren(element('h2','',t('Last five matches','Son beş maç')));
+ const ul=element('ul','recentList','');
+ for(const m of rows){const li=element('li','','');const o=m[4]>m[5]?'W':m[4]<m[5]?'L':'D';
+  li.append(element('span','res res'+o,t(o,o==='W'?'G':o==='D'?'B':'M')),element('span','recDate',m[0]),element('span','recOpp',(m[3]==='A'?'@ ':'')+(m[1]||'—')),element('span','recScore',m[4]+'–'+m[5]),element('span','recDelta '+(m[6]>=0?'up':'down'),m[6]==null?'—':signed(m[6],1)));ul.append(li)}
+ const more=element('button','moreButton',t('All matches','Tüm maçlar'));more.type='button';more.onclick=()=>showTab('matches',true);
+ box.append(ul,more);
 }
 const matchOrder={col:0,dir:-1};
 function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');const searchTerm=norm($('search').value),kind=$('kind').value,res=$('result').value;
@@ -265,7 +290,7 @@ async function refreshTeamFeed(){
 function shareButton(){
  if(national||document.getElementById('shareCard'))return;
  const card='/cards/clubs/'+id+'.png',b=document.createElement('button');b.id='shareCard';b.type='button';b.className='shareCard';
- b.textContent=t('Share','Paylaş');
+ b.title=t('Share this club','Bu kulübü paylaş');b.setAttribute('aria-label',b.title);b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 10.8l7.4-4.3M8.3 13.2l7.4 4.3" stroke="currentColor" stroke-width="1.8"/></svg>';
  b.onclick=async()=>{
   const url=location.origin+'/team/?type=clubs&id='+id,title=$('teamName').textContent;
   try{
@@ -275,7 +300,7 @@ function shareButton(){
    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
   }catch(e){if(e?.name!=='AbortError')window.open(card,'_blank');}
  };
- $('teamName').parentElement.append(b);
+ document.querySelector('.intro .year').after(b);
 }
 
 // Clubs the source archive spelled as one (split from mid-2016 with provider fixtures; see Method).

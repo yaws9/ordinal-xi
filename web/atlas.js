@@ -119,7 +119,6 @@ function labels(){
  if(!table.querySelector('th.favColumn')){const fh=document.createElement('th');fh.scope='col';fh.className='favColumn';fh.innerHTML='<span class="sr-only">'+t('Favourite','Favori')+'</span>';table.tHead.rows[0].append(fh)}
  document.querySelector('.chartcard').before(document.querySelector('.layout'));
  homeIntro();
- if(!place&&mode==='clubs')dailyOrdinal();
  if(!place&&!national){
   const shortcuts=document.createElement('nav');
   shortcuts.className='competitionShortcuts';
@@ -187,7 +186,7 @@ async function loadYear(first=false){
  const year=$('year').value;
  const [data,readForms]=await Promise.all([json(mode+'-'+year+'.json'),json('/form/'+mode+'/'+year+'.json')]);
  if(token!==loadToken)return;
- archive=data;forms=readForms;selectRanking();
+ archive=data;forms=readForms;selectRanking();dailyOrdinal();
  for(const link of document.querySelectorAll('[data-league-comparison]'))link.href='/leagues/?'+new URLSearchParams({lang:atlasLocale,year});
  if(first){
   const incoming=params.has('teams')?params.get('teams').split(','):null;
@@ -265,29 +264,65 @@ function mobileFormPicker(){
  document.querySelector('.boardhead').append(sel);
 }
 // The Daily Ordinal: headlines and movers (tools/daily.mjs, refreshed with the simulation every 2 hours).
+// The Daily Ordinal sits at the top of the side column (after the ranking on phones). For the latest
+// year it shows the day's stories; for an archive year, a review of that year from its snapshots.
+const DAILY_KIND={RECORD:['Record','Rekor'],UPSET:['Upset','Sürpriz'],'TITLE RACE':['Title race','Şampiyonluk'],RISING:['Rising','Yükseliş'],DECLINING:['Declining','Düşüş'],MILESTONE:['Milestone','Zirve']};
+let dailyCache=null;const fixtureDays=new Map();
 async function dailyOrdinal(){
- let d;try{const r=await fetch('/api/db/daily');if(!r.ok)return;d=await r.json()}catch{return}
+ const aside=document.querySelector('.layout aside');if(!aside||place||mode!=='clubs')return;
+ const token=loadToken;
  const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
  const a=(text,href)=>{const x=el('a','',text);x.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;return x};
- const tr=atlasLocale==='tr';
- if(d.headlines?.length){
-  const box=el('section','dailyBox');box.id='daily';box.append(el('h2','',t('The Daily Ordinal','The Daily Ordinal')));
-  const list=el('ul','dailyList');for(const h of d.headlines){const li=el('li');li.append(a(tr?h.tr:h.en,h.href||'/'));list.append(li)}
-  box.append(list,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));
-  document.querySelector('.layout').before(box);
- }
- const aside=document.querySelector('.layout aside');if(!aside)return;
- const side=(title,items)=>{if(!items.length)return null;const s=el('section','side dailySide');s.append(el('h2','',title));const ol=el('ol','dailyRows');for(const it of items)ol.append(it);s.append(ol);return s};
+ const tr=atlasLocale==='tr',year=$('year').value,latest=year===String(meta[mode].at(-1));
+ const side=(title,items,cls='')=>{if(!items.length)return null;const s=el('section','side dailySide dailyGen '+cls);s.append(el('h2','',title));const ol=el('ol','dailyRows');for(const it of items)ol.append(it);s.append(ol);return s};
  const row=(label,href,value,cls)=>{const li=el('li');li.append(a(label,href),el('span','dailyVal'+(cls?' '+cls:''),value));return li};
  const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
- const blocks=[
-  side(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up'))),
-  side(t('Biggest fallers · 7 days','En çok düşenler · 7 gün'),(d.fallers||[]).map(m=>row(m.name,m.href,sg(m.change),'down'))),
-  side(t('Near their all-time high','Zirvesine yakın'),(d.nearPeaks||[]).map(p=>row(p.name,p.href,p.gap<=0?t('new high','yeni zirve'):'−'+p.gap.toFixed(1)))),
-  side(t('Biggest matches ahead','Öne çıkan maçlar'),(d.bigMatches||[]).map(m=>{const li=el('li','bigMatch');li.append(el('span','',m.home+' – '+m.away),el('small','',new Intl.DateTimeFormat(atlasLocale,{weekday:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(m.date))+' · '+m.probs.join(' / ')+'%'));return li})),
-  side(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((x,y)=>x.p-y.p).slice(0,6).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,(r.p*100).toFixed(r.p>=.995?0:1)+'%')))
- ].filter(Boolean);
- aside.prepend(...blocks);
+ const card=(kind,title,text,href)=>{const li=el('li','dailyCard');const tag=el('span','dailyKind k'+kind.replace(/\s/g,''),(DAILY_KIND[kind]||[kind,kind])[tr?1:0]);const h=a(title,href);h.className='dailyTitle';li.append(tag,h);if(text)li.append(el('p','dailyText',text));return li};
+ const blocks=[];
+ if(latest){
+  try{dailyCache??=await fetch('/api/db/daily').then(r=>r.ok?r.json():null)}catch{}
+  const d=dailyCache;if(!d||token!==loadToken)return;
+  if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';box.append(el('h2','','The Daily Ordinal'));const ul=el('ul','dailyCards');
+   for(const h of d.headlines)ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
+   box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
+  blocks.push(side(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up'))));
+  blocks.push(side(t('Biggest fallers · 7 days','En çok düşenler · 7 gün'),(d.fallers||[]).map(m=>row(m.name,m.href,sg(m.change),'down'))));
+  blocks.push(side(t('Near their all-time high','Zirvesine yakın'),(d.nearPeaks||[]).map(p=>row(p.name,p.href,p.gap<=0?t('new record','yeni rekor'):'−'+p.gap.toFixed(1)))));
+  // Matches ahead: status from the live feed, so a match that has started is shown as live or finished.
+  const big=d.bigMatches||[];
+  for(const day of new Set(big.map(m=>m.date.slice(0,10)))){if(!fixtureDays.has(day))fixtureDays.set(day,fetch('/api/fixtures?date='+day).then(r=>r.ok?r.json():{fixtures:[]}).catch(()=>({fixtures:[]})))}
+  const feeds=await Promise.all([...new Set(big.map(m=>m.date.slice(0,10)))].map(d=>fixtureDays.get(d)));if(token!==loadToken)return;
+  const all=feeds.flatMap(f=>f.fixtures||[]),find=m=>all.find(f=>f.id===m.id)||all.find(f=>f.home.name===m.home&&f.away.name===m.away);
+  const liveSet=new Set(['1H','HT','2H','ET','BT','P','LIVE','INT']),doneSet=new Set(['FT','AET','PEN','AWD','WO']);
+  const items=big.map(m=>{const f=find(m),st=f?.status||'NS',li=el('li','bigMatch');
+   const state=liveSet.has(st)?'live':doneSet.has(st)?'done':'ahead';li.dataset.state=state;
+   li.append(el('span','bigTeams',m.home+' – '+m.away));
+   const meta=el('small','bigMeta');
+   if(state==='ahead')meta.textContent=new Intl.DateTimeFormat(atlasLocale,{weekday:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(m.date));
+   else meta.textContent=(state==='live'?(statusLabel?statusLabel(st,f.elapsed):t('Live','Canlı')):t('Full time','Maç sonu'))+' · '+(f.goals.home??'–')+'–'+(f.goals.away??'–');
+   if(state==='live')meta.classList.add('is-live');
+   li.append(meta,oddsBar(m.probs,[m.home,t('Draw','Beraberlik'),m.away]));return li});
+  blocks.push(side(t('Biggest matches · today and tomorrow','Öne çıkan maçlar · bugün ve yarın'),items,'bigMatches'));
+  blocks.push(side(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((x,y)=>x.p-y.p).slice(0,6).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,(r.p*100).toFixed(r.p>=.995?0:1)+'%'))));
+ }else{
+  // Year in review from the year-end snapshot and the one before it.
+  const prev=await json(mode+'-'+(+year-1)+'.json').catch(()=>null);if(token!==loadToken)return;
+  const rows=archive.rows.filter(r=>!federationBoard||inFederation(r[6])),before=new Map((prev?.rows||[]).map(r=>[r[6],r[2]]));
+  const deltas=rows.filter(r=>before.has(r[6])&&r[2]>=1500).map(r=>[r,r[2]-before.get(r[6])]).sort((x,y)=>y[1]-x[1]);
+  const box=el('section','side dailyBox dailyGen');box.append(el('h2','',t('The Ordinal · '+year+' in review','The Ordinal · '+year+' değerlendirmesi')));const ul=el('ul','dailyCards');
+  const href=id=>profileLink(mode,id,year),nm=r=>names(r[6])||r[0];
+  if(rows[0])ul.append(card('MILESTONE',t('Strongest club: ','En güçlü kulüp: ')+nm(rows[0]),rows[0][2].toFixed(1)+' Elo'+(rows[1]?t(' at the end of the year, ',' ile yılı kapattı; ')+(rows[0][2]-rows[1][2]).toFixed(1)+t(' ahead of ',' puan önünde: ')+nm(rows[1]):''),href(rows[0][6])));
+  if(deltas[0])ul.append(card('RISING',t('Climber of the year: ','Yılın yükseleni: ')+nm(deltas[0][0]),'+'+deltas[0][1].toFixed(1)+t(' Elo over the year, to ',' Elo; yıl sonunda ')+deltas[0][0][2].toFixed(1)+'.',href(deltas[0][0][6])));
+  const fall=deltas.at(-1);if(fall&&fall[1]<0)ul.append(card('DECLINING',t('Biggest fall: ','En büyük düşüş: ')+nm(fall[0]),'−'+(-fall[1]).toFixed(1)+t(' Elo over the year.',' Elo kaybetti.'),href(fall[0][6])));
+  const lv=archive.leagueLevels;if(lv){const scope=Object.entries(lv).filter(([c])=>!federationBoard||!federationCountries[federation]||federationCountries[federation].split(' ').includes(c)).sort((x,y)=>y[1]-x[1]);
+   if(scope[0])ul.append(card('MILESTONE',t('Strongest league: ','En güçlü lig: ')+competitionName(scope[0][0]),t('League level ','Lig seviyesi ')+scope[0][1].toFixed(1)+(scope[1]?t(', ahead of ',', ardından ')+competitionName(scope[1][0])+' ('+scope[1][1].toFixed(1)+')':'')+'.','/leagues/'+scope[0][0]+'/?year='+year))}
+  box.append(ul,el('small','dailyStamp',t('Year-end ratings, ','Yıl sonu puanları, ')+archive.date+'. '+t('Today\'s stories return when you pick ','Günün haberleri için şu yılı seç: ')+meta[mode].at(-1)+'.'));blocks.push(box);
+  blocks.push(side(t('Biggest climbers of '+year,year+' yılının en çok yükselenleri'),deltas.slice(0,5).map(([r,v])=>row(nm(r),href(r[6]),sg(v),'up'))));
+  blocks.push(side(t('Biggest fallers of '+year,year+' yılının en çok düşenleri'),deltas.slice(-5).reverse().filter(([,v])=>v<0).map(([r,v])=>row(nm(r),href(r[6]),sg(v),'down'))));
+ }
+ if(token!==loadToken)return;
+ for(const old of aside.querySelectorAll('.dailyGen'))old.remove();
+ aside.prepend(...blocks.filter(Boolean));
 }
 function homeIntro(){
  let p=document.getElementById('introLine');

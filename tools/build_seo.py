@@ -373,6 +373,7 @@ def main(live_path=None):
         alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{path}{"" if l == "en" else "?lang=" + l}"/>' for l in LANGS)
         urls.append(f'<url><loc>{SITE}{path}</loc><lastmod>{mod}</lastmod>{alts}</url>')
     (WEB / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
+    finalize_static_html()
     (WEB / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n')
     print(f'pages: {sum(1 for p, _ in sitemap if p.startswith("/teams/"))} clubs, {sum(1 for p, _ in sitemap if p.startswith("/nations/") and p != "/nations/")} nations, {made} coaches, {cmp_pages} comparisons; sitemap {len(urls)} urls')
 
@@ -408,6 +409,32 @@ def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitema
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page)
     sitemap.append((path, TODAY))
+
+
+# Every page's HTML before JavaScript runs (what search engines and screen readers get first): the
+# brand line with its slogan apart from the name, and one footer with the site's links, contact and
+# accounts. web/global.js rebuilds both on load; the static copies only need to be right and complete.
+STATIC_FOOTER = ('<footer><p><strong>Ordinal XI</strong> · <em>Football, measured through time.</em></p><nav aria-label="Site">'
+    '<a href="/about/" data-tr="Hakkında">About</a> · <a href="/method/" data-tr="Yöntem ve isabet">Method &amp; accuracy</a> · '
+    '<a href="/performance/" data-tr="Canlı model performansı">Live model performance</a> · <a href="/coverage/" data-tr="Veri kapsamı">Data coverage</a> · '
+    '<a href="/privacy/" data-tr="Gizlilik">Privacy</a> · <a href="/terms/" data-tr="Koşullar">Terms</a> · '
+    '<a href="mailto:contact@ordinalxi.com">contact@ordinalxi.com</a></nav><p>'
+    + ' · '.join(f'<a href="{u}" rel="me">{n}</a>' for n, u in zip(['Instagram', 'X', 'TikTok', 'Threads'], SOCIAL)) +
+    '</p><p><small>Data: <a href="https://github.com/schochastics/football-data">schochastics/football-data (ODC-By)</a> · '
+    '<a href="https://github.com/martj42/international_results">International results (CC0)</a> · <a href="/coach-data/SOURCES.txt">Coach data (CC BY-SA 4.0)</a> · API-Football</small></p></footer>')
+
+
+def finalize_static_html():
+    brand_old = '<span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span>'
+    brand_new = '<span class="brandText"><span class="brandName">Ordinal XI</span> <small>Football, measured through time.</small></span>'
+    changed = 0
+    for f in WEB.rglob('*.html'):
+        page = f.read_text()
+        new = page.replace(brand_old, brand_new)
+        new = re.sub(r'<footer\b[^>]*>.*?</footer>', lambda m: STATIC_FOOTER, new, count=1, flags=re.S)
+        if new != page:
+            f.write_text(new); changed += 1
+    print(f'static brand line and footer: {changed} pages')
 
 
 if __name__ == '__main__':
