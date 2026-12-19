@@ -24,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / 'web'
 SITE = 'https://ordinalxi.com'
+# Official accounts; keep in step with SOCIAL in web/global.js.
+SOCIAL = ['https://www.instagram.com/ordinal.xi/', 'https://x.com/ordinalxi']
 LANGS = ['en', 'tr', 'es', 'fr', 'ar', 'pt', 'de', 'it', 'nl']
 TODAY = date.today().isoformat()
 rd = lambda p: json.loads(Path(p).read_text())
@@ -326,7 +328,7 @@ def main(live_path=None):
     stamp = datetime.now(timezone.utc).strftime('%d %b %Y %H:%M UTC')
     for path, (file, ids, title, desc) in pages.items():
         page = file.read_text()
-        page = set_head(page, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Ordinal XI', 'url': SITE + '/'}) if path == '/' else ''))
+        page = set_head(page, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', 'name': 'Ordinal XI', 'url': SITE + '/'}, {'@type': 'Organization', '@id': SITE + '/#org', 'name': 'Ordinal XI', 'url': SITE + '/', 'logo': SITE + '/brand/ordinal-xi.png', 'email': 'contact@ordinalxi.com', 'sameAs': SOCIAL}]}) if path == '/' else ''))
         page = fill(page, '<tbody id="rows">', rank_rows(ids))
         heading = 'Club rankings · UEFA' if path == '/' else competition_name(path.split('/')[2])
         page = fill(page, '<h1 id="headline">', esc(heading))

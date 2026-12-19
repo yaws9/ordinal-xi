@@ -147,3 +147,5 @@ main .intro h1{font-size:clamp(30px,4.2vw,52px)}
 .board table td,.board table th{padding-top:.42rem;padding-bottom:.42rem}
 #rankTitle{font-size:20px}
 .snapFact strong,.dailyVal,.board td{font-variant-numeric:lining-nums tabular-nums}
+
+.footSocial{display:flex;gap:10px;margin:10px 0 6px}.footSocial a{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;border:1px solid #c9d6d1;border-radius:50%;color:#173b32}.footSocial a:hover,.footSocial a:focus-visible{background:#173b32;color:#fff}

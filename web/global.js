@@ -400,6 +400,16 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
 // ---------------------------------------------------------------------------------------------
 const SLOGAN='Football, measured through time.';
 const CONTACT='contact@ordinalxi.com';
+// Official Ordinal XI accounts. Keep in step with SOCIAL in tools/build_seo.py (JSON-LD sameAs).
+const SOCIAL=[
+ ['Instagram','https://www.instagram.com/ordinal.xi/','<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/>'],
+ ['X','https://x.com/ordinalxi','<path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>']
+];
+function socialLinks(){
+ const box=chromeEl('div','footSocial');
+ for(const [name,href,svg] of SOCIAL){const x=chromeEl('a');x.href=href;x.target='_blank';x.rel='me noopener';x.title='Ordinal XI on '+name;x.setAttribute('aria-label','Ordinal XI on '+name);x.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">'+svg+'</svg>';box.append(x)}
+ return box;
+}
 function siteMenu(){
  const t=atlasTranslate;
  return [
@@ -460,7 +470,7 @@ function buildFooter(){
  f.className='siteFooter';f.replaceChildren();
  const a=(label,href)=>{const x=chromeEl('a','',label);x.href=href.startsWith('http')||href.startsWith('mailto')?href:withLang(href);return x};
  const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.firstChild.lang='en';col1.lastChild.lang='en';
- const updated=chromeEl('span','footUpdated');col1.append(updated);
+ const updated=chromeEl('span','footUpdated');col1.append(socialLinks(),updated);
  const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
  const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
  f.append(col1,col2,col3);
