@@ -394,7 +394,7 @@ function buildChrome(){
  const oldTop=header.querySelector('.top'),lang=document.getElementById('lang')||Object.assign(document.createElement('select'),{id:'lang'});
  const pageNav=document.getElementById('nav')||Object.assign(document.createElement('nav'),{id:'nav'});
  const top=chromeEl('div','top siteTop');
- const brand=chromeEl('a','brand');brand.href=withLang('/');brand.setAttribute('aria-label','Ordinal XI — '+t('home','ana sayfa'));
+ const brand=chromeEl('a','brand');brand.href=withLang('/');
  const img=document.createElement('img');img.src='/brand/ordinal-xi.png';img.alt='';img.width=44;img.height=44;
  const bt=chromeEl('span','brandText');bt.lang='en';bt.append(chromeEl('span','brandName','Ordinal XI'),chromeEl('small','',SLOGAN));brand.append(img,bt);
  const menu=chromeEl('nav','mainnav');menu.id='mainnav';menu.setAttribute('aria-label',t('Main','Ana menü'));
@@ -408,7 +408,7 @@ function buildChrome(){
   list.append(li);
  }
  menu.append(list);
- const search=chromeEl('button','searchButton');search.type='button';search.setAttribute('aria-label',t('Search clubs, coaches, leagues','Kulüp, hoca, lig ara'));search.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>'+t('Search','Ara')+'</span>';search.onclick=()=>openSearch();
+ const search=chromeEl('button','searchButton');search.type='button';search.title=t('Search clubs, coaches and leagues (press /)','Kulüp, hoca ve lig ara (/ tuşu)');search.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>'+t('Search','Ara')+'</span>';search.onclick=()=>openSearch();
  const burger=chromeEl('button','menuButton');burger.type='button';burger.setAttribute('aria-controls','mainnav');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label',t('Menu','Menü'));burger.innerHTML='<span></span><span></span><span></span>';
  burger.onclick=()=>{const open=document.body.classList.toggle('menuOpen');burger.setAttribute('aria-expanded',String(open))};
  const tools=chromeEl('div','siteTools');const scope=document.getElementById('statScope');tools.append(search);if(scope)tools.append(scope);tools.append(lang,burger);

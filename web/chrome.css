@@ -62,7 +62,7 @@
  .siteHeader .brand img{width:32px;height:32px}
  .siteHeader .brandName{font-size:20px}
  .siteHeader .brandText small{font-size:11px}
- .searchButton span{display:none}.searchButton{width:38px;padding:0;justify-content:center}
+ .searchButton span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.searchButton{width:38px;padding:0;justify-content:center}
  .siteTools{gap:6px}.siteTools select{max-width:84px;padding:0 20px 0 9px;font-size:13px}
  .siteTools .scopeSwitch{display:none}
  .tabBar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid #d5dcd3;padding:4px 0 calc(4px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(18,37,30,.08)}
