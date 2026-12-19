@@ -49,6 +49,24 @@ async function call(fetcher,env,path,waits=RETRY_WAITS,sleep=ms=>new Promise(r=>
  if(!response.ok||Object.keys(data.errors||{}).length||!Array.isArray(data.response)){const e=new Error(providerError(response,data));e.detail=JSON.stringify(data?.errors||{}).slice(0,300);e.path=path.split('?')[0]+'?'+(path.split('?')[1]||'').replace(/key=[^&]*/,'');throw e;}
  return data.response;
 }
+let appliedCache={at:0,map:new Map()};
+async function appliedById(b,now){
+ if(now-appliedCache.at<60000)return appliedCache.map;
+ const d=(await read(b,'football/live-elo.json')).data,map=new Map();
+ for(const a of d?.clubs?.applied||[])map.set(a.id,{home:+a.homeDelta.toFixed(2),away:+a.awayDelta.toFixed(2),model:d.clubs.model});
+ appliedCache={at:now,map};return map;
+}
+// Every estimate fixed at kickoff goes once into the permanent forecast log (never updated).
+export async function logForecasts(db,frozen,now){
+ if(!db)return 0;
+ const fresh=Object.entries(frozen.items).filter(([,p])=>p?.frozen&&!p.logged);
+ if(!fresh.length)return 0;
+ const st=db.prepare('INSERT OR IGNORE INTO forecast_log (fixture_id,model,expected_home,p_home,p_draw,p_away,home_key,away_key,home_elo,away_elo,home_advantage,rating_date,captured_at,logged_at) VALUES (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10,?11,?12,?13,?14)');
+ const rows=fresh.map(([id,p])=>{const e=p.expectedHome,d=p.drawRate*4*e*(1-e);return st.bind(+id,p.model||'unknown',e,e-d/2,d,1-e-d/2,p.homeId||null,p.awayId||null,p.homeElo??null,p.awayElo??null,p.homeAdvantage??null,p.ratingDate||null,p.capturedAt,now)});
+ for(let i=0;i<rows.length;i+=50)await db.batch(rows.slice(i,i+50));
+ for(const [,p] of fresh)p.logged=true;
+ frozen.changed=true;return fresh.length;
+}
 // Pre-kickoff estimates: recomputed from the latest ratings until the match starts, then frozen
 // (the shared index keeps the frozen estimate when a day file is rebuilt).
 const same=(a,b)=>a&&b&&a.homeElo===b.homeElo&&a.awayElo===b.awayElo&&a.homeAdvantage===b.homeAdvantage&&a.ratingDate===b.ratingDate;
@@ -141,7 +159,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  if(!job&&state.eloInputs!==ELO_INPUTS){
   // Elo inputs changed in code (recovered results, name rules): recompute once, no provider call.
   let live=null;try{live=await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
-  try{const fz={items:(await read(b,PREDICTIONS)).data||{},changed:false};if(live&&await refreshPredictions(b,now,fz,ratingTable(live)))await rebuildWeek(b,now);if(fz.changed)await b.put(PREDICTIONS,JSON.stringify(fz.items));}catch{}
+  try{const fz={items:(await read(b,PREDICTIONS)).data||{},changed:false};if(live&&await refreshPredictions(b,now,fz,ratingTable(live)))await rebuildWeek(b,now);try{await logForecasts(db,fz,now);}catch{}if(fz.changed)await b.put(PREDICTIONS,JSON.stringify(fz.items));}catch{}
   await b.put(META,JSON.stringify(state),{onlyIf:old.etag?{etagMatches:old.etag}:{etagDoesNotMatch:'*'}});
   return {cached:true,elo:'recomputed',nextAttempt:p.nextAttempt};
  }
@@ -269,8 +287,9 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   let live=null;try{live=await updateElo(b,db);state.eloError=null;state.eloInputs=ELO_INPUTS;}catch{state.eloError='elo_update_failed';}
   try{if(live&&await refreshPredictions(b,now,frozen,ratingTable(live)))await rebuildWeek(b,now);}catch{state.warnings.push({code:'prediction_refresh_failed'});}
  }
+ try{await logForecasts(db,frozen,now);}catch{state.warnings.push({code:'forecast_log_failed'});}
  if(frozen.changed){
-  for(const [id,p] of Object.entries(frozen.items))if(now-Date.parse(p.capturedAt)>45*DAY)delete frozen.items[id];
+  for(const [id,p] of Object.entries(frozen.items))if(now-Date.parse(p.capturedAt)>45*DAY&&(p.logged||!p.frozen))delete frozen.items[id];
   try{await b.put(PREDICTIONS,JSON.stringify(frozen.items));}catch{state.warnings.push({code:'prediction_index_write_failed'});}
  }
  const after=(await read(b,'football/days/'+day+'.json')).data;
@@ -327,6 +346,8 @@ export async function liveRoute(request,env,{publicMode=true}={}){
    updatedAt=[updatedAt,fetched].filter(Boolean).sort().at(-1)||null;
   }
  }
+ // Finished matches: the Elo change the live table actually applied (same model, ratings of that moment).
+ try{const applied=await appliedById(env.BUCKET,now);fixtures=fixtures.map(m=>{const a=applied.get(m.id);return a?{...m,eloApplied:a}:m});}catch{}
  const stale=!updatedAt||(date===isoDay(now)&&control.nextAttempt&&now>control.nextAttempt+20*MIN);
  return json({...meta,date,updatedAt,fixtures,stale,eloStatus:'Results feed; historical Elo rebuild is separate.'},200,cacheFor(date,now));
 }

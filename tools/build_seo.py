@@ -304,12 +304,13 @@ def main(live_path=None):
 
     # ---- ranking rows in the static home / league / national pages --------------------------
     def rank_rows(ids, limit=50):
-        # Same columns as the table head (#, club, Elo, form over 10 matches, favourite).
+        # Same columns as the static table head (#, club, Elo, form over 10 matches); the favourite
+        # star column is added by atlas.js with its own header.
         out = ''
         for i, tid in enumerate(ids[:limit]):
             f10 = forms.get(tid, [None, None, None])[2]
             out += (f'<tr><td>{i + 1}</td><td><a class="name" href="{team_url(tid)}">{esc(show(name_of.get(tid, tid)))}</a></td>'
-                    f'<td>{format(elo[tid], ".1f") if tid in elo else ""}</td><td>{"" if f10 is None else format(f10, "+.1f")}</td><td></td></tr>')
+                    f'<td>{format(elo[tid], ".1f") if tid in elo else ""}</td><td>{"" if f10 is None else format(f10, "+.1f")}</td></tr>')
         return out
     # The home board opens on UEFA clubs (atlas.js default), so the pre-built rows are UEFA too.
     uefa = set(re.search(r"federationCountries=\{\s*uefa:'([^']+)'", (WEB / 'global.js').read_text()).group(1).split())
@@ -324,7 +325,7 @@ def main(live_path=None):
             pages[f'/leagues/{lg}/'] = (lg_dir / 'index.html', ids, f'{nm} Elo ranking {snap_year} — club ratings and history | Ordinal XI Football',
                                         f'{nm} ({country_name(lg)}) clubs ranked by Elo, updated after every match: current ratings, form, all-time highs and results.')
     arch = rd(WEB / 'method/backtest.json').get('archive', {})
-    intro = f"Elo ratings for {arch.get('clubs', len(catalog)):,} clubs, built from {arch.get('clubMatches', 0):,} league and cup matches since {arch.get('firstYear', 1976)}. Updated after every result."
+    intro = f"Elo ratings for {arch.get('clubs', len(catalog)):,} clubs, built from {arch.get('clubMatches', 0):,} league and cup matches since {arch.get('firstYear', 1976)}. Updated after every result. Scale: every club started at 1500; today's best clubs are around 2000–2100. Form = Elo change over the last 10 matches."
     through = live['clubs']['through'] if live else snap.get('date')
     stamp = datetime.now(timezone.utc).strftime('%d %b %Y %H:%M UTC')
     for path, (file, ids, title, desc) in pages.items():
@@ -348,6 +349,7 @@ def main(live_path=None):
               '/peaks/': ('All-time highs — every club’s best Elo | Ordinal XI Football', 'The highest Elo each club ever reached, the week, the match before it and how far it is today.'),
               '/method/': ('Method and accuracy of the Elo model | Ordinal XI Football', 'The full Ordinal XI Elo model, its parameters and an out-of-sample accuracy test since 2015.'),
               '/coverage/': ('Data coverage | Ordinal XI Football', 'What the Ordinal XI archive covers and what is still missing, league by league.'),
+              '/performance/': ('Live model performance | Ordinal XI', 'Every Ordinal XI pre-match estimate is stored at kickoff and never changed. Brier score, hit rate and calibration of the stored estimates.'),
               '/about/': ('About | Ordinal XI Football', 'Ordinal XI measures the strength of every club and national team with one Elo model, from 1950 to today.'),
               '/world/': ('World football database | Ordinal XI Football', 'Leagues, teams and matches from around the world.'),
               '/privacy/': ('Privacy | Ordinal XI Football', 'What Ordinal XI stores and why.'),

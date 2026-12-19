@@ -22,5 +22,5 @@ python3 coverage.py
 python3 coach_rankings.py
 python3 tools/build_coverage.py
 python3 tools/build_peaks.py
-python3 tools/backtest.py
+python3 tools/evaluate.py "$SRC/games.parquet"
 python3 build_cloudflare.py

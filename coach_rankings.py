@@ -42,6 +42,43 @@ def sustained(games):
     return round(sum(vals) / len(vals), 1) if vals else None
 
 
+ELITE, RAISED_FROM = 0.0, -150.0   # 0 = the average of that year's 20 best teams
+
+
+def elite_record(games):
+    """Matches with his team at elite level (era-adjusted strength >= 0 before the match), the
+    strongest his team ever was during his matches, and the spells that started 150+ below the
+    elite and reached it."""
+    elite = sum(1 for g in games if g[7] is not None and g[7] >= ELITE)
+    vals = [v for g in games for v in (g[7], g[8]) if v is not None]
+    best = round(max(vals), 1) if vals else None
+    raised, spell = 0, None
+    for g in sorted(games, key=lambda g: g[0]):
+        if spell is None or spell[0] != g[1]:
+            if spell and spell[1] is not None and spell[1] < RAISED_FROM and spell[2] >= ELITE:
+                raised += 1
+            spell = [g[1], g[7], g[8] if g[8] is not None else -1e9]
+        elif g[8] is not None:
+            spell[2] = max(spell[2], g[8])
+    if spell and spell[1] is not None and spell[1] < RAISED_FROM and spell[2] >= ELITE:
+        raised += 1
+    return elite, best, raised
+
+
+def shrinkage(grouped):
+    """Sample-size correction for impact per match: noise variance of one match divided by the
+    variance of true coach effects (method of moments over coaches with 50+ matches)."""
+    allv = [g[6] for games in grouped.values() for g in games]
+    mu = sum(allv) / len(allv)
+    noise = sum((x - mu) ** 2 for x in allv) / len(allv)
+    big = [games for games in grouped.values() if len(games) >= 50]
+    means = [sum(g[6] for g in games) / len(games) for games in big]
+    mm = sum(means) / len(means)
+    observed = sum((x - mm) ** 2 for x in means) / len(means)
+    true = observed - sum(noise / len(games) for games in big) / len(big)
+    return round(noise / true) if true > 0 else 500
+
+
 def summarize(grouped, through):
     end = date.fromisoformat(through)
 
@@ -62,7 +99,7 @@ def summarize(grouped, through):
                 periods[key].append([
                     coach, len(items), sum(g[3] for g in items), sum(g[4] for g in items),
                     round(sum(g[5] for g in items), 6), round(sum(g[6] for g in items), 6), items[-1][0],
-                    development(items), sustained(items)
+                    development(items), sustained(items), *elite_record(items)
                 ])
     return {'through': through, 'after': cuts, 'rows': periods}
 
@@ -77,7 +114,7 @@ def build_rankings(dist):
     out = dist / 'coach-data'
     indexed = set(read(out / 'index.json')['teams'])
     combined = defaultdict(list)
-    scopes = {}
+    scopes, shrink = {}, {}
     epoch, week = date(1975, 12, 29), 7
     for mode in ('clubs', 'nations'):
         rates = read(dist / f'draw-{mode}.json')
@@ -111,7 +148,9 @@ def build_rankings(dist):
                 draw = 4 * rates[day[:4]] * e * (1 - e)
                 win, tie = scored > conceded, scored == conceded
                 g = abs(scored - conceded)
-                impact = 12 * (win + 0.5 * tie - e) * (1 if g <= 1 else 1.5 if g == 2 else (11 + g) / 8)
+                # The rating change the model gave: clubs K=12 with the goal-margin weight, national teams 32 capped at ±20.
+                y = win + 0.5 * tie
+                impact = max(-20, min(20, 32 * (y - e))) if mode == 'nations' else 12 * (y - e) * (1 if g <= 1 else 1.5 if g == 2 else (11 + g) / 8)
                 game = (day, team, int(index), win, tie, 3 * e - draw / 2, impact, strength(series, day), strength(series, day, True))
                 grouped[coach].append(game)
                 combined[coach].append(game)
@@ -122,15 +161,17 @@ def build_rankings(dist):
                     if competition in LEAGUE_GROUPS[code] or (competition in INTERNATIONAL and {str(y - 1), str(y), str(y + 1)} & years):
                         competitions[code][coach].append(game)
         data = summarize(grouped, last)
-        scopes[mode] = {key: data[key] for key in ('through', 'after')}
+        shrink[mode] = data['shrink'] = shrinkage(grouped)
+        scopes[mode] = {key: data[key] for key in ('through', 'after', 'shrink')}
         data['competitions'] = {}
         for number, name in enumerate(sorted(competitions)):
             file = f'competition-{mode}-{number}.json'
             data['competitions'][name] = file
-            write(file, summarize(competitions[name], last))
+            write(file, {**summarize(competitions[name], last), 'shrink': shrink[mode]})
         write(f'ranking-{mode}.json', data)
     combined_ranking = summarize(combined, max(scope['through'] for scope in scopes.values()))
     combined_ranking['scopes'] = scopes
+    combined_ranking['shrink'] = shrink['clubs']
     write('ranking-combined.json', combined_ranking)
 
 

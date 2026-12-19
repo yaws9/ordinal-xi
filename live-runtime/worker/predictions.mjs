@@ -3,6 +3,8 @@ import {lookupClub,CUP_HOME} from './live-elo.mjs';
 import {ELO_CLUB_LEAGUES} from './cadence.mjs';
 // International club cups: the standard home edge (CUP_HOME), as in the archive model.
 const cups=new Set([2,3,848,13]);
+// Model names shown with every estimate. v3 (20 Dec 2026): v2 plus a 10% pull to league level each 1 July.
+export const MODEL_LIVE='ordinal-xi-v3-live',MODEL_ARCHIVE='ordinal-xi-archive-v3';
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
 // Every rated club competition can receive a pre-match estimate; callers use this to skip lookups.
 export const predictable=m=>ELO_CLUB_LEAGUES.has(m.league.id)||cups.has(m.league.id);
@@ -32,7 +34,7 @@ export function prediction(m,now,data=ratingTable(null),{atKickoff=false}={}){
  const round=x=>Math.round(x*10)/10;
  const expected=1/(1+10**(-(h[0][2]-a[0][2]+homeAdvantage)/400));
  return {expectedHome:expected,drawRate:data.drawRate,homeElo:round(h[0][2]),awayElo:round(a[0][2]),homeId:h[0][6],awayId:a[0][6],homeAdvantage,
-  ratingDate:data.date,ratedAt:data.ratedAt,capturedAt:new Date(now).toISOString(),frozen:atKickoff||undefined,model:data.source==='live'?'ordinal-live-v3':'ordinal-xi-archive-v2'};
+  ratingDate:data.date,ratedAt:data.ratedAt,capturedAt:new Date(now).toISOString(),frozen:atKickoff||undefined,model:data.source==='live'?MODEL_LIVE:MODEL_ARCHIVE};
 }
 // Why a rated competition's fixture has no estimate (audit): which side did not resolve.
 export function unresolved(m,data){

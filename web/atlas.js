@@ -115,6 +115,8 @@ function labels(){
   header.scope='col';header.className='formColumn';header.textContent=formLabel(size);
   return header;
  }));
+ // Favourite stars: a JavaScript-only column, so its header is added here, not in the static page.
+ if(!table.querySelector('th.favColumn')){const fh=document.createElement('th');fh.scope='col';fh.className='favColumn';fh.innerHTML='<span class="sr-only">'+t('Favourite','Favori')+'</span>';table.tHead.rows[0].append(fh)}
  document.querySelector('.chartcard').before(document.querySelector('.layout'));
  homeIntro();
  if(!place&&mode==='clubs')dailyOrdinal();
@@ -294,6 +296,7 @@ function homeIntro(){
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
   p.textContent=mode==='nations'?t('Elo ratings for national teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi maçlarından millî takım Elo puanları. Her maçtan sonra güncellenir.')
    :!a?t('Elo ratings for every club since 1976, from every league and cup result in the archive. Updated after every result.','1976\'dan bu yana her kulübün Elo puanı; arşivdeki bütün lig ve kupa sonuçlarından hesaplanır. Her sonuçtan sonra güncellenir.'):t('Elo ratings for '+n(a.clubs)+' clubs, built from '+n(a.clubMatches)+' league and cup matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulübün Elo puanı; '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' lig ve kupa maçından hesaplandı. Her sonuçtan sonra güncellenir.');
+  if(mode!=='nations')p.textContent+=' '+t('Scale: every club started at 1500; today\'s best clubs are around 2000–2100. Form = Elo change over the last N matches.','Ölçek: her kulüp 1500\'den başladı; bugünün en iyi kulüpleri 2000–2100 civarında. Form = son N maçtaki Elo değişimi.');
  }).catch(()=>{});
 }
 function renderFav(){

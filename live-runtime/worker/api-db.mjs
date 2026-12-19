@@ -2,6 +2,21 @@
 // can spend provider quota.
 import {league,team,search,dayFixtures,currentCoaches} from './db.mjs';
 const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
+// Brier (3-way), log loss and hit rate of logged forecasts, overall, per model, per month, with calibration.
+export function scoreForecasts(rows){
+ const blank=()=>({matches:0,brier:0,logLoss:0,hits:0});
+ const add=(a,b,ll,hit)=>{a.matches++;a.brier+=b;a.logLoss+=ll;a.hits+=hit};
+ const all=blank(),models={},months={},cal=Array.from({length:10},()=>({matches:0,predicted:0,actual:0}));
+ for(const r of rows){
+  const p=[r.ph,r.pd,r.pa],o=r.hg>r.ag?0:r.hg===r.ag?1:2;
+  const b=p.reduce((s,x,i)=>s+(x-(i===o))**2,0),ll=-Math.log(Math.max(p[o],1e-9)),hit=p.indexOf(Math.max(...p))===o?1:0;
+  add(all,b,ll,hit);add(models[r.model]??=blank(),b,ll,hit);add(months[r.day.slice(0,7)]??=blank(),b,ll,hit);
+  const e=r.ph+r.pd/2,c=cal[Math.min(9,Math.floor(e*10))];c.matches++;c.predicted+=e;c.actual+=o===0?1:o===1?.5:0;
+ }
+ const fin=a=>a.matches?{matches:a.matches,brier:+(a.brier/a.matches).toFixed(4),logLoss:+(a.logLoss/a.matches).toFixed(4),hitRate:+(a.hits/a.matches).toFixed(4)}:{matches:0};
+ return {overall:fin(all),models:Object.fromEntries(Object.entries(models).map(([k,v])=>[k,fin(v)])),months:Object.fromEntries(Object.entries(months).sort().map(([k,v])=>[k,fin(v)])),
+  calibration:cal.map((c,i)=>({bucket:i,matches:c.matches,predicted:c.matches?+(c.predicted/c.matches).toFixed(4):null,actual:c.matches?+(c.actual/c.matches).toFixed(4):null}))};
+}
 const id=v=>/^\d{1,9}$/.test(v||'')?Number(v):null;
 export async function dbRoute(request,env){
  const url=new URL(request.url);
@@ -51,6 +66,19 @@ export async function dbRoute(request,env){
  if(kind==='search'){
   const q=(url.searchParams.get('q')||'').slice(0,60);
   return json({results:await search(env.DB,q)},200,'public, max-age=600');
+ }
+ // Forecast log: estimates fixed at kickoff, never changed afterwards, with the result when known.
+ if(kind==='forecasts'){
+  if(!/^[0-9a-f]{16}$/.test(arg||''))return json({error:'invalid_id'},400);
+  const {results}=await env.DB.prepare(`SELECT l.fixture_id id,l.model,l.p_home ph,l.p_draw pd,l.p_away pa,l.home_key hk,l.away_key ak,l.home_elo he,l.away_elo ae,l.captured_at at,
+    f.day,f.status,f.home_goals hg,f.away_goals ag FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE l.home_key=?1 OR l.away_key=?1 ORDER BY f.kickoff DESC LIMIT 400`).bind(arg).all();
+  return json({team:arg,forecasts:results},200,'public, max-age=300');
+ }
+ if(kind==='performance'){
+  const {results}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.home_goals hg,f.away_goals ag,f.league_id lg
+    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status IN ('FT','AET','PEN') AND f.home_goals IS NOT NULL`).all();
+  const {results:[pending]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status NOT IN ('FT','AET','PEN')`).all();
+  return json({generatedAt:new Date().toISOString(),pending:pending?.n||0,...scoreForecasts(results)},200,'public, max-age=600');
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);

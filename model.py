@@ -15,8 +15,12 @@ LEAGUES = set("england spain germany italy france netherlands portugal turkey br
 LOWER_TIERS = {'england-2', 'england-3', 'england-4', 'turkey-2'}
 CLUB_CUPS = {'UEFA CL', 'UEFA EL', 'UEFA CONF L', 'Copa Lib'}
 CUP_HOME = 65.
+# Model v3 (Dec 2026): at each season start (1 July) every club's own rating moves 10% back toward
+# its league's level. Chosen on 2021-2023 among 5/10/15/20% (tools/evaluate.py); checked on 2024-2026.
+SEASON_PULL = 0.10
+season_of = lambda d: d.year if d.month >= 7 else d.year - 1
 # Club results move ratings more when the margin is wider (1 goal x1, 2 goals x1.5, n>=3 x(11+n)/8):
-# better predictions on 2015-2026 and on 2024-2026 alone (tools/model_experiments.py).
+# better predictions on 2015-2026 and on 2024-2026 alone (tools/evaluate.py).
 def margin_weight(gh, ga):
     g = abs(gh - ga)
     return 1 if g <= 1 else 1.5 if g == 2 else (11 + g) / 8
@@ -100,6 +104,7 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
         snapshots[str(day.year)]={'date':day.isoformat(),'rows':sorted(active,key=lambda x:-x[2])}
         if not national:
             snapshots[str(day.year)]['cupRatings']=cup_ratings
+            snapshots[str(day.year)]['leagueLevels']={land:round(1500+v,1) for land,v in league.items()}
             members=defaultdict(list)
             for team,(competition,played) in league_affiliation.items():
                 if (league_dates[competition]-played).days <= 120:
@@ -113,8 +118,14 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
                     foreign_members[competition].append(team_ids[team])
             snapshots[str(day.year)]['foreignMembers']={k:sorted(v) for k,v in foreign_members.items()}
             snapshots[str(day.year)]['latestResults']={k:list(v) for k,v in latest_results.items()}
+    current_season=None
     for week, batch in groupby(rows,key=lambda x:x[0]):
         batch=list(batch)
+        if not national:
+            s=season_of(batch[0][1])
+            if current_season is not None and s!=current_season:
+                for team in rating: rating[team]*=1-SEASON_PULL
+            current_season=s
         if export and last and batch[-1][1].year!=last.year and last.year>=1976:
             snapshot(last)
             latest_results.clear()
@@ -133,7 +144,7 @@ def run(rows, national=False, share=.1, adaptive=True, export=False):
                 home=0 if comp=='TRUE' else 65
             elif level=='international':
                 # European cup ties are played home and away: the standard 65 (tested Dec 2026,
-                # tools/model_experiments.py: cup Brier 0.592 -> 0.575). Neutral finals are not marked.
+                # tools/evaluate.py: cup Brier 0.592 -> 0.575). Neutral finals are not marked.
                 home=CUP_HOME
             elif adaptive and home_history[h]:
                 home+=max(-30,min(30,200*sum(home_history[h])/(20+len(home_history[h]))))

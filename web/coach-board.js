@@ -39,9 +39,12 @@ async function showCoachBoard(registry){
  const cols=[[term('coach'),term('coach')],[tr('Matches','Maç'),term('record')],[tr('W-D-L','G-B-M'),tr('Wins - draws - losses','Galibiyet - beraberlik - mağlubiyet')],
   [tr('Pts (exp.)','Puan (bek.)'),term('actual')+' ('+term('expected')+')'],[tr('+Exp.','+Beklenti'),term('extra')],
   [tr('Impact','Etki'),tr('Career impact: Elo points the teams gained above the model\'s expectation','Kariyer katkısı: takımların modelin beklentisinin üstünde kazandığı Elo puanı')],
-  [tr('Impact/m*','Etki/maç*'),tr('Impact per match, adjusted for sample size: impact ÷ (matches + 30), so a short spell cannot top the list by luck','Maç başına etki, örneklem büyüklüğüne göre düzeltilmiş: etki ÷ (maç + 30); kısa bir görev şansla listenin başına çıkamaz')],
+  [tr('Impact/m*','Etki/maç*'),tr('Impact per match, adjusted for sample size: impact ÷ (matches + k), with k estimated from the data, so a short spell cannot top the list by luck','Maç başına etki, örneklem büyüklüğüne göre düzeltilmiş: etki ÷ (maç + k); k veriden hesaplanır, kısa bir görev şansla listenin başına çıkamaz')],
   [tr('Development','Gelişim'),tr('Team development: how much stronger his teams were when he left than when he arrived, measured against the 20 best teams of each year','Takımı geliştirme: ayrıldığında takımın, geldiği zamana göre ne kadar güçlendiği; her yılın en iyi 20 takımına göre ölçülür')],
   [tr('Level','Seviye'),tr('Sustained excellence: the average strength of his teams during his matches, against the 20 best teams of each year (0 = top-20 average)','Zirvede kalma: maçları boyunca takımlarının ortalama gücü, her yılın en iyi 20 takımına göre (0 = ilk 20 ortalaması)')],
+  [tr('Elite m.','Elit maç'),tr('Matches with his team at elite level: at or above the average of that year\'s 20 best teams','Takımının elit seviyede olduğu maçlar: o yılın en iyi 20 takımının ortalamasında ya da üzerinde')],
+  [tr('Best','En iyi'),tr('The strongest his team ever was during his matches, against the 20 best teams of that year','Maçları sırasında takımının ulaştığı en yüksek güç, o yılın en iyi 20 takımına göre')],
+  [tr('Raised','Yükseltti'),tr('Teams he took from 150+ points below the elite to elite level within one spell','Tek bir görevde elitin 150+ puan altından elit seviyeye çıkardığı takımlar')],
   [tr('Last','Son maç'),term('lastGame')]];
  const labels=cols.map(c=>c[0]);
  cols.forEach(([short,full])=>{const th=node('th',short);th.title=full;head.append(th)});
@@ -79,10 +82,10 @@ async function showCoachBoard(registry){
   if(!data)return;
   const needle=coachSearchKey(search.value);
   const from=nationality.value;
-  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)&&(!from||nat.coaches[slug]===from)).map(([slug,n,w,d,exp,impact,last,dev,level])=>{
-   const actual=3*w+d,extra=actual-exp,adjusted=impact/(n+30);
+  const rows=data.rows[period.value].filter(([slug,n])=>n>=Math.max(1,minimum.valueAsNumber||1)&&searchTerms.get(slug)?.includes(needle)&&(!from||nat.coaches[slug]===from)).map(([slug,n,w,d,exp,impact,last,dev,level,elite,best,raised])=>{
+   const actual=3*w+d,extra=actual-exp,adjusted=impact/(n+(data.shrink||combined.shrink||475));
    // Sort keys per column; the W-D-L column sorts by points per match.
-   return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,impact,adjusted,dev??null,level??null,last]};
+   return {slug,w,d,l:n-w-d,exp,values:[registry.names[slug],n,n?actual/n:0,actual,extra,impact,adjusted,dev??null,level??null,elite??null,best??null,raised??null,last]};
   }).sort((a,b)=>a.values[0].localeCompare(b.values[0],atlasLocale));
   orderByColumn(rows,state,(r,i)=>r.values[i]);body.replaceChildren();
   // Percentile among the coaches listed, for the measure the table is ranked by.
@@ -91,7 +94,7 @@ async function showCoachBoard(registry){
   for(const r0 of rows.slice(0,limit)){
    const v=r0.values,r=body.insertRow();r.insertCell().append(coachPage(v[0],r0.slug));
    const cells=[[number.format(v[1])],[r0.w+'-'+r0.d+'-'+r0.l],[number.format(v[3])+' ('+number.format(Math.round(r0.exp))+')'],
-    [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5],0),sign(v[5])],[metricNumber(v[6],2),sign(v[6])],[v[7]==null?'—':metricNumber(v[7],0),v[7]==null?'':sign(v[7])],[v[8]==null?'—':metricNumber(v[8],0),v[8]==null?'':sign(v[8])],[v[9]]];
+    [metricNumber(v[4],0),sign(v[4])],[metricNumber(v[5],0),sign(v[5])],[metricNumber(v[6],2),sign(v[6])],[v[7]==null?'—':metricNumber(v[7],0),v[7]==null?'':sign(v[7])],[v[8]==null?'—':metricNumber(v[8],0),v[8]==null?'':sign(v[8])],[v[9]==null?'—':number.format(v[9])],[v[10]==null?'—':metricNumber(v[10],0),v[10]==null?'':sign(v[10])],[v[11]==null?'—':number.format(v[11])],[v[12]]];
    cells.forEach(([text,cls],i)=>{const c=r.insertCell();c.textContent=text;if(cls)c.className=cls;
     if(i+1===state.col&&pc.has(r0)){const p=pc.get(r0),s=node('small',p<=0.5?tr(' · top ',' · ilk %')+(p<0.01?'1':Math.ceil(p*100))+tr('%',''):tr(' · bottom ',' · son %')+Math.ceil((1-p)*100+1)+tr('%',''));s.className='pctTag';c.append(s)}});
   }
@@ -100,15 +103,16 @@ async function showCoachBoard(registry){
   if(!rows.length){const empty=body.insertRow().insertCell();empty.colSpan=labels.length;empty.textContent=term('coaches')+' · 0'}
  }
  function reset(){limit=30;minimum.value=({combined:{year:15,five:50,all:100,form:20},clubs:{year:15,five:50,all:100,form:20},nations:{year:5,five:15,all:30,form:20}})[competition.value.includes('-nations-')?'nations':mode.value][period.value];minimum.disabled=period.value==='form';render()}
- sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;syncKind();render()});
+ sortHeaders(head,state,[1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1],()=>{limit=30;syncKind();render()});
  // Four rankings, one table: the buttons sort by the column that measures each.
  const kinds=[[5,tr('Career impact','Kariyer katkısı')],[6,tr('Impact per match','Maç başına katkı')],[7,tr('Team development','Takımı geliştirme')],[8,tr('Sustained excellence','Zirvede kalma')]];
  const kindBar=node('div','');kindBar.className='rankKinds';kindBar.setAttribute('role','group');kindBar.setAttribute('aria-label',tr('Ranking','Sıralama'));
- const notes={5:tr('Career impact: Elo points his teams won above what the model expected before each match, added over his whole career. A surprise win adds up to 12 points, an expected win only a little.','Kariyer katkısı: takımlarının, her maçtan önce modelin beklediğinin üstünde kazandığı Elo puanlarının kariyer toplamı. Sürpriz bir galibiyet 12 puana kadar ekler, beklenen bir galibiyet çok az.'),
-  6:tr('Impact per match, adjusted for sample size: career impact ÷ (matches + 30). A coach with few matches is pulled toward zero, so luck over a short spell cannot top the list.','Maç başına katkı, örneklem büyüklüğüne göre düzeltilmiş: kariyer katkısı ÷ (maç + 30). Az maçı olan hoca sıfıra doğru çekilir; kısa bir dönemdeki şans listenin başına çıkaramaz.'),
+ const K=()=>data?.shrink||combined.shrink||475;
+ const notes={5:tr('Career impact: Elo points his teams won above what the model expected before each match, added over his whole career. A surprise one-goal win adds up to 12 points; wider wins weigh more (×1.5 for two goals, ×1.75 for three), so a surprise 3–0 can add up to 21. An expected win adds only a little.','Kariyer katkısı: takımlarının, her maçtan önce modelin beklediğinin üstünde kazandığı Elo puanlarının kariyer toplamı. Tek farklı sürpriz bir galibiyet 12 puana kadar ekler; farklı galibiyetler daha ağır basar (iki farkta ×1,5, üç farkta ×1,75), yani sürpriz bir 3–0 21 puana kadar ekleyebilir. Beklenen bir galibiyet çok az ekler.'),
+  6:()=>tr('Impact per match, adjusted for sample size: career impact ÷ (matches + '+K()+'). Why '+K()+': one match is mostly luck. Across 4,000+ coaches, the variance of a single match\'s impact is about '+K()+' times the variance of real differences between coaches (estimated from the data at each rebuild). So about '+K()+' matches are needed before a coach\'s own record counts as much as the average. A short spell cannot top the list.','Maç başına katkı, örneklem büyüklüğüne göre düzeltilmiş: kariyer katkısı ÷ (maç + '+K()+'). Neden '+K()+'? Tek bir maç çoğunlukla şanstır. 4.000\'den fazla hocada, tek maçlık katkının varyansı, hocalar arasındaki gerçek farkların varyansının yaklaşık '+K()+' katı (her yeniden üretimde veriden hesaplanır). Yani bir hocanın kendi sicilinin ortalama kadar ağırlık taşıması için yaklaşık '+K()+' maç gerekir. Kısa bir görev listenin başına çıkamaz.'),
   7:tr('Team development: for each club he coached, how much stronger it was when he left than when he arrived, measured against the 20 best teams of each year, in Elo points, summed over his spells.','Takımı geliştirme: çalıştırdığı her kulübün, ayrıldığında geldiği zamana göre ne kadar güçlendiği; her yılın en iyi 20 takımına göre Elo puanı olarak ölçülür ve görevleri boyunca toplanır.'),
-  8:tr('Sustained excellence: how strong his teams were on average during his matches, compared with the average of the 20 best teams of each year. 0 = as strong as the elite; −100 = 100 Elo points below it.','Zirvede kalma: maçları boyunca takımlarının ortalama gücü, her yılın en iyi 20 takımının ortalamasıyla karşılaştırılır. 0 = elit seviyesinde; −100 = elitin 100 Elo puan altında.')};
- const syncKind=()=>{for(const b of kindBar.children)b.setAttribute('aria-pressed',String(Number(b.dataset.col)===state.col&&state.dir===-1));kindNote.textContent=notes[state.col]||''};
+  8:tr('Sustained excellence: how strong his teams were on average during his matches, compared with the average of the 20 best teams of each year (0 = elite level; −100 = 100 Elo points below it). Next to it: matches at elite level, the strongest his team ever was, and teams he raised from 150+ below the elite to elite level.','Zirvede kalma: maçları boyunca takımlarının ortalama gücü, her yılın en iyi 20 takımının ortalamasıyla karşılaştırılır (0 = elit seviye; −100 = elitin 100 Elo puan altı). Yanında: elit seviyedeki maç sayısı, takımının ulaştığı en yüksek güç ve elitin 150+ puan altından elite çıkardığı takımlar.')};
+ const syncKind=()=>{for(const b of kindBar.children)b.setAttribute('aria-pressed',String(Number(b.dataset.col)===state.col&&state.dir===-1));kindNote.textContent=(typeof notes[state.col]==='function'?notes[state.col]():notes[state.col])||''};
  for(const [col,label] of kinds){const b=node('button',label);b.type='button';b.dataset.col=col;b.onclick=()=>{state.col=col;state.dir=-1;limit=30;syncKind();render();const u=new URL(location.href);u.searchParams.set('rank',col);history.replaceState(null,'',u)};kindBar.append(b)}
  const kindNote=node('p','');kindNote.className='kindNote';controls.before(kindBar,kindNote);
  const wantedKind=Number(new URLSearchParams(location.search).get('rank'));if(kinds.some(k=>k[0]===wantedKind))state.col=wantedKind;syncKind();

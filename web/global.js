@@ -123,7 +123,13 @@ function confederationRows(snapshot,group){
 }
 // Expected score E equals P(win) + half P(draw). Scale draws with rating balance.
 function wdl(e,drawRate){
- const d=4*drawRate*e*(1-e),p=[e-d/2,d,1-e-d/2];
+ const d=4*drawRate*e*(1-e);return pct100([e-d/2,d,1-e-d/2]);
+}
+// Readable model name for a stored estimate. 'ordinal-live-v3' was the live estimate name while the
+// rating model was v2 (18-20 Dec 2026).
+function modelLabel(m){return /^ordinal-xi(-archive)?-v3/.test(m||'')?'model v3':m==='ordinal-live-v3'||/archive-v2/.test(m||'')?'model v2':m||'—'}
+// Three probabilities as whole percentages that add up to 100 (largest remainders).
+function pct100(p){
  const pct=p.map(n=>Math.floor(n*100)),remaining=100-pct.reduce((a,b)=>a+b,0);
  const order=p.map((n,i)=>[n*100-pct[i],i]).sort((a,b)=>b[0]-a[0]);
  for(let i=0;i<remaining;i++)pct[order[i][1]]++;
@@ -193,7 +199,7 @@ Object.assign(archiveTerms,{
  observed:['First and last recorded match','İlk ve son kayıtlı maç','Primer y último partido registrado','Premier et dernier match archivé','أول وآخر مباراة مسجلة','Primeiro e último jogo registrado','Erstes und letztes erfasstes Spiel','Prima e ultima partita registrata','Eerste en laatste geregistreerde wedstrijd'],
  coachImpact:['Coach impact','Hoca etki puanı','Impacto del entrenador','Impact de l’entraîneur','أثر المدرب','Impacto do treinador','Trainereinfluss','Impatto dell’allenatore','Trainersimpact'],
  teamEloChange:['Team Elo change','Takım Elo değişimi','Cambio Elo del equipo','Variation Elo de l’équipe','تغير إيلو الفريق','Variação Elo da equipe','Team-Elo-Änderung','Variazione Elo della squadra','Elo-verandering team'],
- coachImpactFormula:['Coach impact = 12 × (result − pre-match expected score) × goal-margin weight, the Elo the team gained. A win counts as 1, a draw as 0.5 and a loss as 0; the weight is 1 up to one goal, 1.5 for two, (11 + n) ÷ 8 beyond.','Hoca etki puanı = 12 × (sonuç − maç öncesi Elo beklentisi) × gol farkı ağırlığı; takımın kazandığı Elo. Galibiyet 1, beraberlik 0,5, mağlubiyet 0 sayılır; ağırlık bir farka kadar 1, iki farkta 1,5, daha fazlasında (11 + n) ÷ 8.','Impacto = 12 × (resultado − puntuación Elo esperada antes del partido). Victoria 1, empate 0,5, derrota 0. Misma escala para clubes y selecciones.','Impact = 12 × (résultat − score Elo attendu avant le match). Victoire 1, nul 0,5, défaite 0. Même échelle pour les clubs et les sélections.','أثر المدرب = ١٢ × (النتيجة − درجة إيلو المتوقعة قبل المباراة). الفوز ١، والتعادل ٠٫٥، والخسارة ٠. المقياس نفسه للأندية والمنتخبات.','Impacto = 12 × (resultado − pontuação Elo esperada antes do jogo). Vitória 1, empate 0,5, derrota 0. Mesma escala para clubes e seleções.','Trainereinfluss = 12 × (Ergebnis − Elo-Erwartungswert vor dem Spiel). Sieg 1, Remis 0,5, Niederlage 0. Gleiche Skala für Klubs und Nationalteams.','Impatto = 12 × (risultato − punteggio Elo atteso prima della partita). Vittoria 1, pareggio 0,5, sconfitta 0. Stessa scala per club e nazionali.','Impact = 12 × (resultaat − verwachte Elo-score vóór de wedstrijd). Winst 1, gelijkspel 0,5, verlies 0. Dezelfde schaal voor clubs en landenteams.'],
+ coachImpactFormula:['Coach impact = the Elo his team gained above expectation. Clubs: 12 × (result − pre-match expected score) × goal-margin weight (1 up to one goal, 1.5 for two, (11 + n) ÷ 8 beyond). National teams: 32 × (result − expected score), at most ±20. A win counts 1, a draw 0.5, a loss 0.','Hoca etki puanı = takımının beklentinin üstünde kazandığı Elo. Kulüpler: 12 × (sonuç − maç öncesi beklenen skor) × gol farkı ağırlığı (bir farka kadar 1, iki farkta 1,5, daha fazlasında (11 + n) ÷ 8). Millî takımlar: 32 × (sonuç − beklenen skor), en fazla ±20. Galibiyet 1, beraberlik 0,5, mağlubiyet 0 sayılır.'],
  nationalCap:['National teams can gain or lose up to 20 Elo points per match.','Millî takımlar maç başına en fazla 20 Elo puanı kazanabilir veya kaybedebilir.','Las selecciones pueden ganar o perder hasta 20 puntos Elo por partido.','Les sélections peuvent gagner ou perdre jusqu’à 20 points Elo par match.','يمكن للمنتخبات كسب أو خسارة حتى ٢٠ نقطة إيلو في المباراة.','As seleções podem ganhar ou perder até 20 pontos Elo por partida.','Nationalteams können pro Spiel bis zu 20 Elo-Punkte gewinnen oder verlieren.','Le nazionali possono guadagnare o perdere fino a 20 punti Elo a partita.','Landenteams kunnen per wedstrijd maximaal 20 Elo-punten winnen of verliezen.'],
  formula:['Points use 3 for a win and 1 for a draw across all competitions. Expected points = 3 × pre-match win probability + draw probability.','Her turnuvada galibiyet 3, beraberlik 1 puan sayılır. Beklenen puan = 3 × maç öncesi galibiyet olasılığı + beraberlik olasılığı.','Victoria: 3 puntos, empate: 1. Puntos esperados = 3 × probabilidad de victoria + probabilidad de empate.','Victoire : 3 points, nul : 1. Points attendus = 3 × probabilité de victoire + probabilité de nul.','الفوز ٣ نقاط والتعادل نقطة. النقاط المتوقعة = ٣ × احتمال الفوز قبل المباراة + احتمال التعادل.','Vitória: 3 pontos, empate: 1. Pontos esperados = 3 × probabilidade de vitória + probabilidade de empate.','Sieg: 3 Punkte, Remis: 1. Erwartete Punkte = 3 × Siegwahrscheinlichkeit + Remiswahrscheinlichkeit.','Vittoria: 3 punti, pareggio: 1. Punti attesi = 3 × probabilità di vittoria + probabilità di pareggio.','Winst: 3 punten, gelijkspel: 1. Verwachte punten = 3 × winstkans + kans op gelijkspel.']
 });
@@ -420,7 +426,7 @@ function siteMenu(){
   [t('Competitions','Ligler ve kupalar'),'/#directory',[[t('Leagues','Ligler'),'/#directory'],[t('European & world cups','Avrupa ve dünya kupaları'),'/cups/']]],
   [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Hoca sıralaması'),'/coaches/']]],
   [t('Analysis','Analizler'),'/sim/',[[t('Season simulation','Sezon simülasyonu'),'/sim/'],[t('Compare teams across years','Takımları yıllar arası karşılaştır'),'/compare/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
-  [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
+  [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Live model performance','Canlı model performansı'),'/performance/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
  ];
 }
 const withLang=href=>{if(atlasLocale==='en')return href;const u=new URL(href,location.origin);u.searchParams.set('lang',atlasLocale);return u.pathname+u.search+u.hash};
@@ -473,7 +479,7 @@ function buildFooter(){
  const a=(label,href)=>{const x=chromeEl('a','',label);x.href=href.startsWith('http')||href.startsWith('mailto')?href:withLang(href);return x};
  const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.firstChild.lang='en';col1.lastChild.lang='en';
  const updated=chromeEl('span','footUpdated');col1.append(socialLinks(),updated);
- const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
+ const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Live model performance','Canlı model performansı'),'/performance/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
  const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
  f.append(col1,col2,col3);
  const fmt=d=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium'}).format(new Date(d+'T12:00:00Z'));
