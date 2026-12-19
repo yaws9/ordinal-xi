@@ -34,7 +34,7 @@ words = lambda s: {w for w in re.findall(r'[a-z]+', unicodedata.normalize('NFD',
 
 def get(path):
     try:
-        with urllib.request.urlopen(urllib.request.Request(BASE + path, headers={'cache-control': 'no-cache'}), timeout=60) as r:
+        with urllib.request.urlopen(urllib.request.Request(BASE + path, headers={'cache-control': 'no-cache', 'user-agent': 'ordinal-xi-split'}), timeout=60) as r:
             return json.loads(r.read())
     except Exception:
         return None
@@ -49,6 +49,7 @@ def main(parquet):
             fid, when, status, rnd, hid, hname, aid, aname, gh, ga = f
             if gh is None or ga is None or not (watched(hname) or watched(aname)): continue
             fixtures[when[:10]].append(dict(home=(hid, hname), away=(aid, aname), gh=gh, ga=ga, id=fid))
+    print('provider fixtures with a split club:', sum(map(len, fixtures.values())))
     con = duckdb.connect()
     rows = con.execute(f"""select date::varchar, competition, home_ident, away_ident, home, away, gh, ga from read_parquet('{parquet}')
         where home_ident in ('Guadalajara (Mexico)','Tigres UANL (Mexico)') or away_ident in ('Guadalajara (Mexico)','Tigres UANL (Mexico)')""").fetchall()
