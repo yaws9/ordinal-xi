@@ -162,9 +162,10 @@ test('archive-split seasons take spare requests first, once each, then spare wor
  const sched=[...saturday('2026-12-05',20)];
  const api=provider(sched),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k',ARCHIVE_SOURCE:'1'};
  const start=T('2026-12-16T00:00:00Z');await runDay(env,api,start,start+DAY);
- const seasons=api.calls.filter(u=>/league=262&season=\d{4}/.test(u));
- assert.equal(seasons.length,32);assert.equal(new Set(seasons).size,32);
- const c=env.BUCKET.read('football/control.json');assert.equal(Object.keys(c.sourceDone).length,32);
+ const {SOURCE_SEASONS}=await import('./archive-source.mjs'),n=SOURCE_SEASONS.length;
+ const seasons=api.calls.filter(u=>SOURCE_SEASONS.some(([l,y])=>u.includes('fixtures?league='+l+'&season='+y)));
+ assert.equal(seasons.length,n);assert.equal(new Set(seasons).size,n);
+ const c=env.BUCKET.read('football/control.json');assert.equal(Object.keys(c.sourceDone).length,n);
  assert.ok(env.BUCKET.read('archive-source/262-2015.json').fixtures);
  assert.ok(api.calls.filter(u=>u.includes('coachs')).length>0,'spare work resumes');
 });

@@ -39,7 +39,7 @@ def install_games(connection, historical):
             ) from updates_input;
     """)
     connection.execute("""
-        create temp view raw as
+        create temp view raw_unsplit as
         select * from historical
         union all by name
         select u.date::date as date, u.home_ident, u.away_ident, u.home, u.away, u.home_country, u.away_country,
@@ -54,4 +54,15 @@ def install_games(connection, historical):
               and h.home_ident=u.home_ident and h.away_ident=u.away_ident
               and h.gh>=0 and h.ga>=0 and h.full_time in ('F','E','P')
         )
+    """)
+    # Archive IDs that held two clubs (tools/split_clubs.py): matched rows move to the second club.
+    connection.read_csv(str(root/'club-splits.csv'), header=True, all_varchar=True).create_view('club_splits')
+    connection.execute("""
+        create temp view raw as
+        select r.* replace (
+            coalesce(s.new_home_ident, r.home_ident) as home_ident, coalesce(s.new_home, r.home) as home,
+            coalesce(s.new_away_ident, r.away_ident) as away_ident, coalesce(s.new_away, r.away) as away
+        ) from raw_unsplit r left join club_splits s
+          on s.date::date = r.date and s.home_ident = r.home_ident and s.away_ident = r.away_ident
+         and s.gh::integer = r.gh and s.ga::integer = r.ga
     """)

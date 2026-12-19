@@ -10,6 +10,8 @@ SRC=${SRC:-/tmp/ordinal-sources}; mkdir -p "$SRC"
 [ -s "$SRC/results.csv" ] || curl -fsSL -o "$SRC/results.csv" https://raw.githubusercontent.com/martj42/international_results/master/results.csv
 # Finals the live Elo already applied become permanent.
 if [ -n "${1:-}" ]; then python3 tools/export_provider_results.py "$1" "$SRC/games.parquet"; fi
+# Archive IDs holding two clubs: matched rows move to the second club (needs the live site).
+python3 tools/split_clubs.py "$SRC/games.parquet" || echo "club split skipped"
 rm -rf "$SRC/old-matches"; cp -r web/matches "$SRC/old-matches"
 python3 model.py "$SRC/games.parquet" "$SRC/results.csv"
 python3 competitions.py "$SRC/games.parquet" "$SRC/results.csv"
