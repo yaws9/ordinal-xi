@@ -62,7 +62,9 @@ for (const [lid, lname] of Object.entries(LEAGUE)) {
   let s; try { s = JSON.parse(fs.readFileSync(`${SIM}/${lid}.json`)); } catch { continue; }
   const t = [...s.teams].sort((a, b) => b.positions[0] - a.positions[0]);
   const past = (s.history || []).filter(h => Date.parse(h.date) <= now - 6.5 * DAY).at(-1);
-  for (const m of s.importance || []) if (Date.parse(m.date) > now) importance.push({...m, league: +lid, leagueName: lname});
+  // Archive spellings (Union Saint-Gilloise, not the provider's Union St. Gilloise).
+  const nm = (id, fallback) => (id && name.get(id)) || fallback;
+  for (const m of s.importance || []) if (Date.parse(m.date) > now) importance.push({...m, homeName: nm(m.homeArchive, m.homeName), awayName: nm(m.awayArchive, m.awayName), top: m.top && {...m.top, name: nm(m.top.archiveId, m.top.name)}, league: +lid, leagueName: lname});
   races.push({league: +lid, name: lname, leader: t[0].name, leaderId: t[0].archiveId, p: t[0].positions[0], second: t[1]?.name, p2: t[1]?.positions[0] || 0,
     weekChange: past ? t[0].positions[0] - (past.title[t[0].providerId] || 0) : null});
 }
@@ -95,10 +97,10 @@ if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
     [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kazanma ihtimali ${pct(u.chance)} idi.`], link(u.winner), u.winner, {value: pct(u.chance), label: 'pre-match chance of winning'}); }
 // Match of the week: the highest match importance index in the ten simulated leagues.
 const mow = importance.sort((a, b) => b.index - a.index)[0];
-if (mow && mow.index >= 5) {
+if (mow && mow.index >= 5 && mow.top) {
   const zEn = z => z === 'Title' ? 'title' : z.toLowerCase(), sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
-  add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: ${mow.index.toFixed(1)} points of the season's outcome change hands between a home and an away win${sw ? `; ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points` : ''}.`],
-    [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında sezonun ${mow.index.toFixed(1)} puanlık kısmı el değiştiriyor${sw ? `; ${mow.top.name} için ${sw} puanlık fark` : ''}.`], '/sim/?league=' + mow.league, null, {value: mow.index.toFixed(1), label: 'match importance index'});
+  add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: between a home and an away win, ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points.`],
+    [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında ${mow.top.name} için ${sw} puanlık fark var.`], '/sim/?league=' + mow.league, null, {value: sw, label: 'points of ' + mow.top.name + '\'s ' + zEn(mow.top.zone) + ' chance at stake'});
 }
 const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
 if (swing) { const up = swing.weekChange > 0, d = f1(Math.abs(swing.weekChange) * 100);

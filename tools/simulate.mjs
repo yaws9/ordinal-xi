@@ -130,23 +130,25 @@ for (const league of SIM_LEAGUES) {
     const z = zones.find(z => z.label === t.zone); if (z) z.ranks.push(t.rank); else zones.push({label: t.zone, ranks: [t.rank]});
   }
   // Match importance: for every match of the next two rounds, how much the season's outcome depends
-  // on it. Each result is pinned in turn with the same random numbers; the index is the share of
-  // title, European and relegation places that changes hands between a home win and an away win,
-  // summed over all clubs and halved (percentage points).
+  // on it. Each result is pinned in turn with the same random numbers. For each zone (title, each
+  // European place, relegation) the share of that zone that changes hands between a home win and an
+  // away win is summed over all clubs and halved; the index is the largest of these, in percentage
+  // points (0-100), and names its zone.
   const zoneSets = [{label: 'Title', ranks: [1]}, ...zones];
   const importance = [];
   open.forEach((m, k) => {
     if (Date.parse(m.date) <= Date.now() || (rounds.length && !rounds.includes(m.round))) return;
     const [hw, , aw] = [1, 0.5, 0].map(r => play(3000, {[k]: r}, seed + 7919).counts);
     const share = (c, i, z) => z.ranks.reduce((s, r) => s + c[i][r - 1], 0) / 3000;
-    let total = 0, top = null;
+    let total = 0, zoneMax = null, top = null;
     const byZone = {};
     for (const z of zoneSets) {
       let moved = 0;
       for (let i = 0; i < n; i++) { const dlt = share(hw, i, z) - share(aw, i, z); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.label, swing: Math.round(dlt * 1000) / 1000}; }
-      byZone[z.label] = Math.round(moved / 2 * 1000) / 1000; total += moved / 2;
+      byZone[z.label] = Math.round(moved / 2 * 1000) / 1000; if (moved / 2 > total) { total = moved / 2; zoneMax = z.label; }
     }
-    importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, date: m.date, round: m.round, index: Math.round(total * 1000) / 10, byZone, top});
+    importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, homeArchive: teams[left[k][0]].archiveId, awayArchive: teams[left[k][1]].archiveId,
+      date: m.date, round: m.round, index: Math.round(total * 1000) / 10, zone: zoneMax, byZone, top: top && {...top, archiveId: teams.find(t => t.providerId === top.team)?.archiveId}});
   });
   importance.sort((a, b) => b.index - a.index);
   // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
