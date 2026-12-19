@@ -430,7 +430,7 @@ function buildFooter(){
  const t=atlasTranslate;let f=document.querySelector('body>footer');if(!f){f=document.createElement('footer');document.body.append(f)}
  f.className='siteFooter';f.replaceChildren();
  const a=(label,href)=>{const x=chromeEl('a','',label);x.href=href.startsWith('http')||href.startsWith('mailto')?href:withLang(href);return x};
- const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.lastChild.lang='en';
+ const col1=chromeEl('div','footBrand');col1.append(chromeEl('strong','','Ordinal XI'),chromeEl('span','',SLOGAN));col1.firstChild.lang='en';col1.lastChild.lang='en';
  const updated=chromeEl('span','footUpdated');col1.append(updated);
  const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
  const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));

@@ -120,3 +120,5 @@
  .cardify tbody td:first-child,.cardify tbody td:nth-child(2){font-weight:600}
 }
 .monogram{display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;margin-inline-end:.35em;font:700 .5em/1 var(--sans,Arial,sans-serif);letter-spacing:.02em;vertical-align:.35em;box-shadow:0 0 0 2px #fff,0 0 0 3px #c9d3c8}
+@media(max-width:740px){.siteHeader .siteTools #lang{max-width:76px;width:76px}.siteHeader .siteTop{padding-inline:14px}}
+@media(max-width:440px){.siteHeader .brandText small{display:none}.siteHeader .brandName{font-size:19px}.siteHeader .siteTools #lang{max-width:64px;width:64px}}

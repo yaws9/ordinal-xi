@@ -258,10 +258,10 @@ function mobileFormPicker(){
 function homeIntro(){
  if(document.getElementById('introLine'))return;
  const p=document.createElement('p');p.id='introLine';p.className='introLine';document.getElementById('headline').after(p);
- fetch('/method/backtest.json').then(r=>r.ok?r.json():null).then(d=>{
+ fetch('/method/backtest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
   p.textContent=national?t('Elo ratings for national teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi maçlarından millî takım Elo puanları. Her maçtan sonra güncellenir.')
-   :a?t('Elo ratings for '+n(a.clubs)+' clubs, built from '+n(a.clubMatches)+' league and cup matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulübün Elo puanı; '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' lig ve kupa maçından hesaplandı. Her sonuçtan sonra güncellenir.'):'';
+   :!a?t('Elo ratings for every club since 1976, from every league and cup result in the archive. Updated after every result.','1976\'dan bu yana her kulübün Elo puanı; arşivdeki bütün lig ve kupa sonuçlarından hesaplanır. Her sonuçtan sonra güncellenir.'):t('Elo ratings for '+n(a.clubs)+' clubs, built from '+n(a.clubMatches)+' league and cup matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulübün Elo puanı; '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' lig ve kupa maçından hesaplandı. Her sonuçtan sonra güncellenir.');
  }).catch(()=>{});
 }
 function renderFav(){
