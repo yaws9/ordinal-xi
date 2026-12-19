@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/profile.css"><style>.archiveLinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}.archiveLinks a{padding:.6rem .9rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none}.archiveLinks a:hover,.archiveLinks a[aria-current]{background:#173c2d;color:white}#summary{font-weight:600;margin:1rem 0}#content:empty{display:none}[hidden]{display:none!important}</style><script defer src="/translations.js"></script><script defer src="/global.js"></script><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head><body><header><div class="top"><a class="brand" href="/"><img src="/brand/ordinal-xi.png" alt="Ordinal XI" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a><nav id="nav"></nav><select id="lang" aria-label="Language"></select></div></header>
+<main class="method"><section class="intro"><div><p id="kicker"></p><h1 id="heading"></h1></div></section><p id="intro"></p>
+<div class="coachFilters" id="filters"></div><p id="note"></p><div class="simwrap peakTable"><table class="sim" id="table"><thead><tr id="head"></tr></thead><tbody id="body"></tbody></table></div><button id="more" type="button">＋</button></main>
+<footer>Ordinal XI · <a href="/method/">Method &amp; accuracy</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer>
+<style>.method{max-width:1150px}.sim{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}.sim th,.sim td{padding:.45rem .55rem;border-bottom:1px solid #d6dfd9;white-space:nowrap;text-align:right}.sim th:nth-child(2),.sim td:nth-child(2),.sim td:nth-child(5),.sim th:nth-child(5){text-align:left}.simwrap{overflow-x:auto}.peakTable td:nth-child(2),.peakTable th:nth-child(2){position:sticky;left:0;background:#f6f5f0;box-shadow:1px 0 0 #d6dfd9}.coachFilters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.coachFilters select,.coachFilters input{padding:.45rem .6rem;font:inherit;border:1px solid #a2b6a9;border-radius:.4rem;background:#fff}#note,.small{color:#5b6b62;font-size:.92rem}.new{color:#9a6b12;font-weight:700}.sortHead{background:none;border:0;font:inherit;font-weight:600;cursor:pointer;color:inherit;padding:0}#more{margin:1rem 0;padding:.4rem 1.2rem;border:1px solid #a2b6a9;border-radius:.4rem;background:#fff;cursor:pointer}.flagMark{vertical-align:-2px;margin-right:.35rem}</style>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const t=atlasTranslate;languageControl();
+ document.title='Ordinal XI | '+t('All-time highs','Tüm zamanların zirveleri');
+ document.getElementById('nav').innerHTML='<a href="/">'+t('Clubs','Kulüpler')+'</a><a href="/coaches/">'+t('Coaches','Hocalar')+'</a><a href="/sim/">'+t('Season simulation','Sezon simülasyonu')+'</a>';
+ document.getElementById('kicker').textContent=t('Every club at its best','Her kulüp en iyi anında');
+ document.getElementById('heading').textContent=t('All-time highs','Tüm zamanların zirveleri');
+ document.getElementById('intro').textContent=t('The highest weekly Elo each club has reached since 1976, the week it happened and the match that took it there, next to where the club stands today.','Her kulübün 1976\'dan bu yana ulaştığı en yüksek haftalık Elo, bunun olduğu hafta ve onu oraya taşıyan maç; yanında kulübün bugünkü puanı.');
+ const [peaks,live]=await Promise.all([fetch('/peaks-clubs.json').then(r=>r.json()),fetch('/api/elo/live').then(r=>r.ok?r.json():null).catch(()=>null)]);
+ const now=new Map((live?.clubs?.rows||[]).map(r=>[r[6],r[2]]));
+ const fmt=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:0}),signed=new Intl.NumberFormat(atlasLocale,{maximumFractionDigits:0,signDisplay:'exceptZero'});
+ const rows=peaks.rows.map(([id,name,country,peak,day,arch,archDay,match,n])=>{const cur=now.get(id)??arch;return {id,name,country,peak:Math.max(peak,cur),day:cur>peak?(live?.clubs?.through||archDay):day,match:cur>peak?null:match,cur,gap:Math.min(0,cur-peak),fresh:cur>peak,n}});
+ // Filters: league group or country, minimum matches, search.
+ const box=document.getElementById('filters');
+ const scope=document.createElement('select');scope.setAttribute('aria-label',t('Leagues','Ligler'));
+ scope.append(new Option(t('All countries','Tüm ülkeler'),''));
+ for(const g of Object.keys(leagueGroups))scope.append(new Option(leagueGroupLabel(g),'g:'+g));
+ const countries=[...new Set(rows.map(r=>r.country))].sort((a,b)=>competitionName(a).localeCompare(competitionName(b),atlasLocale));
+ const og=document.createElement('optgroup');og.label=t('Country','Ülke');for(const c of countries)og.append(new Option(competitionName(c),'c:'+c));scope.append(og);
+ const when=document.createElement('select');when.setAttribute('aria-label',t('Peak era','Zirve dönemi'));
+ when.append(new Option(t('Any year','Her yıl'),''),new Option(t('Peak in the last 12 months','Zirve son 12 ayda'),'12'),new Option(t('At its peak now','Şu an zirvede'),'now'),new Option(t('Furthest from its peak','Zirvesinden en uzak'),'far'));
+ const search=document.createElement('input');search.type='search';search.placeholder=t('Search club','Kulüp ara');search.setAttribute('aria-label',search.placeholder);
+ box.append(scope,when,search);
+ const q=new URLSearchParams(location.search);if(q.get('scope'))scope.value=q.get('scope');else if(statScope()!=='all')scope.value='g:'+statScope();if(q.get('when'))when.value=q.get('when');
+ const cols=[['#',null],[t('Club','Kulüp'),'name'],[t('Peak Elo','Zirve Elo'),'peak'],[t('Week','Hafta'),'day'],[t('Match before the peak','Zirveden önceki maç'),null],[t('Now','Şimdi'),'cur'],[t('From peak','Zirveden fark'),'gap']];
+ const state={key:'peak',dir:-1};let limit=50;
+ const head=document.getElementById('head');
+ cols.forEach(([label,key])=>{const th=document.createElement('th');if(key){const b=document.createElement('button');b.className='sortHead';b.type='button';b.textContent=label;b.onclick=()=>{state.dir=state.key===key?-state.dir:(key==='name'?1:-1);state.key=key;limit=50;render()};th.append(b)}else th.textContent=label;head.append(th)});
+ const year=new Date(Date.now()-365*864e5).toISOString().slice(0,10);
+ function render(){
+  const s=scope.value,needle=search.value.trim().toLocaleLowerCase(atlasLocale);
+  let list=rows.filter(r=>(!s||(s.startsWith('g:')?leagueGroups[s.slice(2)]?.includes(r.country):r.country===s.slice(2)))&&(!needle||r.name.toLocaleLowerCase(atlasLocale).includes(needle)));
+  if(when.value==='12')list=list.filter(r=>r.day>=year);if(when.value==='now')list=list.filter(r=>r.fresh||r.gap>-1);
+  const key=when.value==='far'&&state.key==='peak'?'gap':state.key,dir=when.value==='far'&&state.key==='peak'?1:state.dir;
+  list.sort((a,b)=>dir*(typeof a[key]==='string'?a[key].localeCompare(b[key],atlasLocale):a[key]-b[key]));
+  const body=document.getElementById('body');body.replaceChildren();
+  list.slice(0,limit).forEach((r,i)=>{
+   const tr=body.insertRow();tr.insertCell().textContent=i+1;
+   const c=tr.insertCell(),a=document.createElement('a');a.href='/team/?type=clubs&id='+r.id;a.textContent=r.name;c.append(teamMark(r.country),a);
+   tr.insertCell().textContent=fmt.format(r.peak);tr.insertCell().textContent=r.day;
+   const m=tr.insertCell();if(r.fresh){m.className='new';m.textContent=t('New high (live)','Yeni zirve (canlı)')}else if(r.match){const [d,opp,comp,side,gf,ga]=r.match;m.textContent=d+' · '+(side==='A'?'@ ':'')+opp+' '+gf+'-'+ga+' · '+competitionName(comp)}
+   tr.insertCell().textContent=fmt.format(r.cur);const g=tr.insertCell();g.textContent=r.gap?signed.format(r.gap):'—';if(r.gap<-1)g.className='down';
+  });
+  document.getElementById('more').hidden=limit>=list.length;
+  document.getElementById('note').textContent=fmt.format(list.length)+t(' clubs with 100+ archived matches · weekly closes · "Now" is the live Elo',' kulüp (arşivde 100+ maç) · haftalık kapanışlar · "Şimdi" canlı Elo');
+  const u=new URL(location.href);scope.value?u.searchParams.set('scope',scope.value):u.searchParams.delete('scope');when.value?u.searchParams.set('when',when.value):u.searchParams.delete('when');history.replaceState(null,'',u);
+ }
+ scope.onchange=when.onchange=search.oninput=()=>{limit=50;render()};document.getElementById('more').onclick=()=>{limit+=100;render()};
+ render();
+});
+</script></body></html>
