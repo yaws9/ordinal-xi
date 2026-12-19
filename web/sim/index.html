@@ -10,7 +10,11 @@ document.addEventListener('DOMContentLoaded',async()=>{
  document.getElementById('nav').innerHTML='<a href="/">'+t('Clubs','Kulüpler')+'</a><a href="/coaches/">'+t('Coaches','Hocalar')+'</a><a href="/method/">'+t('Method','Yöntem')+'</a>';
  document.getElementById('kicker').textContent=t('Who finishes where?','Kim nerede bitirir?');
  document.getElementById('heading').textContent=t('Season simulation','Sezon simülasyonu');
+ // Split-format leagues (Greece, Belgium): after the regular season the table divides into groups or
+ // play-offs that decide the title; the simulation plays the regular season only.
+ const SPLIT={197:true,144:true};
  const zoneName=z=>{const s=z.toLowerCase();
+  if(s.includes('group')){const g=(z.match(/\(([^)]*)\)/)||[,z])[1].toLowerCase();return g.includes('championship')?t('Championship group','Şampiyonluk grubu'):g.includes('conference')?t('Conference League group','Konferans Ligi grubu'):g.includes('relegation')?t('Relegation group','Küme düşme grubu'):g.replace(/^./,c=>c.toUpperCase())}
   if(s.includes('champions league'))return t('Champions League','Şampiyonlar Ligi');if(s.includes('europa league'))return t('Europa League','Avrupa Ligi');
   if(s.includes('conference'))return t('Conference League','Konferans Ligi');if(s.includes('relegation')&&s.includes('play'))return t('Relegation play-off','Düşme play-off');
   if(s.includes('relegation'))return t('Relegation','Küme düşme');if(s.includes('play'))return t('Play-offs','Play-off');if(s.includes('champion'))return t('Title','Şampiyonluk');return z;};
@@ -24,16 +28,18 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const box=document.getElementById('content');box.textContent=t('Loading…','Yükleniyor…');
   let d;try{const r=await fetch('/api/db/sim/'+id);if(!r.ok)throw 0;d=await r.json();}catch{box.textContent=t('No simulation for this league yet.','Bu lig için henüz simülasyon yok.');document.getElementById('note').textContent='';return;}
   // Zones in table order, duplicates merged by display name.
-  const cols=[];for(const z of d.zones){const n=zoneName(z.label);const c=cols.find(c=>c.name===n);if(c)c.labels.push(z.label);else cols.push({name:n,labels:[z.label]});}
+  const cols=[];for(const z of d.zones){const n=zoneName(z.label);const c=cols.find(c=>c.name===n);if(c){c.labels.push(z.label);c.ranks.push(...z.ranks)}else cols.push({name:n,labels:[z.label],ranks:[...z.ranks]});}
+  for(const c of cols)if(/group|grubu/i.test(c.name)){const r=c.ranks.sort((a,b)=>a-b);c.name+=' ('+r[0]+(r.length>1?'–'+r.at(-1):'')+')'}
   const title=cols.some(c=>c.name===t('Title','Şampiyonluk'));
   document.getElementById('note').textContent=t('Rest of the season played ','Sezonun kalanı ')+int(d.runs)+t(' times from today\'s Elo',' kez oynatıldı, bugünkü Elo ile')+' · '+t('margin ±','hata payı ±')+(196*Math.sqrt(.25/d.runs)).toFixed(1)+t(' points at most (95%)',' puan en fazla (%95)')+' · '+int(d.remaining)+t(' matches left',' maç kaldı')+' · '+t('Elo through ','Elo: ')+(d.inputs?.eloThrough||'')+t('',' itibarıyla')+' · '+t('updated ','güncelleme ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt));
+  if(SPLIT[id])document.getElementById('note').textContent+=' · '+(id===197?t('After the regular season the table splits into groups (1–4, 5–8, 9–14) and the title is decided in the championship group, which is not simulated: the columns show the regular season only.','Normal sezondan sonra tablo gruplara ayrılır (1–4, 5–8, 9–14) ve şampiyon, simüle edilmeyen şampiyonluk grubunda belirlenir: sütunlar yalnızca normal sezonu gösterir.'):t('After the regular season the top six play the Champions\' play-offs with halved points, which decide the title and are not simulated: the columns show the regular season only.','Normal sezondan sonra ilk altı, puanları yarıya inmiş olarak şampiyonluk play-off\'unu oynar; şampiyonu bu belirler ve simüle edilmez: sütunlar yalnızca normal sezonu gösterir.'));
   const elo=Object.fromEntries(d.teams.map(x=>[x.providerId,x.elo])),opp={},sched={};
   for(const [h,a] of d.fixtures||[]){(opp[h]||=[]).push(elo[a]);(opp[a]||=[]).push(elo[h]);}
   for(const [k,v] of Object.entries(opp))sched[k]=v.reduce((p,c)=>p+c,0)/v.length;
   const past=(d.history||[]).filter(h=>Date.parse(h.date)<=Date.parse(d.generatedAt)-6.5*864e5).at(-1);
   const weekly=x=>{if(!past)return '<small>—</small>';const diff=(x.positions[0]||0)-(past.title[x.providerId]||0);if(Math.abs(diff)<0.0005)return '<small>0</small>';return '<span class="'+(diff>0?'up':'down')+'">'+(diff>0?'+':'−')+(Math.abs(diff)*100).toFixed(1)+'</span>'};
   // Phones show #, club, points, expected points and one probability column (chosen below).
-  const titleName=t('Title','Şampiyonluk'),zoneCols=(title?[]:[{name:titleName,labels:null}]).concat(cols);
+  const titleName=SPLIT[id]?t('1st after regular season','Normal sezon 1.'):t('Title','Şampiyonluk'),zoneCols=(title?[]:[{name:titleName,labels:null}]).concat(cols);
   const zoneVal=(x,c)=>c.labels?c.labels.reduce((s,l)=>s+(x.zoneOdds[l]||0),0):x.positions[0];
   const range=x=>x.pointsRange?'<td class="mh" title="'+t('90% range: ','%90 aralık: ')+x.pointsRange.p5+'–'+x.pointsRange.p95+'">'+x.pointsRange.p25+'–'+x.pointsRange.p75+'</td>':'<td class="mh">—</td>';
   const hasRange=d.teams.some(x=>x.pointsRange);
@@ -41,7 +47,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
    '<div class="simwrap"><table class="sim" id="simTable" data-zone="0"><thead><tr><th>#</th><th>'+t('Club','Kulüp')+'</th><th class="mh">Elo</th><th>'+t('Pts','Puan')+'</th><th>'+t('Exp. pts','Beklenen puan')+'</th>'+
    (hasRange?'<th class="mh" title="'+t('Half of the simulated seasons end in this range','Simüle sezonların yarısı bu aralıkta biter')+'">'+t('Likely pts','Olası puan')+'</th>':'')+
    '<th class="mh" title="'+t('Average Elo of the remaining opponents','Kalan rakiplerin ortalama Elo\'su')+'">'+t('Opp. Elo left','Kalan rakip Elo')+'</th>'+
-   (past?'<th class="mh">'+t('Title, 7-day change','Şampiyonluk, 7 günlük değişim')+'</th>':'')+zoneCols.map((c,i)=>'<th class="zc z'+i+'">'+c.name+'</th>').join('')+'</tr></thead><tbody>'+
+   (past?'<th class="mh">'+(SPLIT[id]?t('1st, 7-day change','1., 7 günlük değişim'):t('Title, 7-day change','Şampiyonluk, 7 günlük değişim'))+'</th>':'')+zoneCols.map((c,i)=>'<th class="zc z'+i+'">'+c.name+'</th>').join('')+'</tr></thead><tbody>'+
    d.teams.map((x,i)=>'<tr><td>'+(i+1)+'</td><td>'+(x.archiveId?'<a href="/team/?type=clubs&id='+x.archiveId+'">'+x.name+'</a>':x.name)+(x.estimated?' <small title="'+t('Not rated yet: league floor used','Henüz puanı yok: ligin alt seviyesi kullanıldı')+'">*</small>':'')+'</td><td class="mh">'+Number(x.elo).toFixed(1)+'</td><td>'+x.points+'</td><td>'+x.expectedPoints.toFixed(1)+'</td>'+
     (hasRange?range(x):'')+'<td class="mh">'+(sched[x.providerId]?sched[x.providerId].toFixed(0):'—')+'</td>'+(past?'<td class="mh">'+weekly(x)+'</td>':'')+
     zoneCols.map((c,j)=>cell(zoneVal(x,c)).replace('<td class="p"','<td class="p zc z'+j+'"')).join('')+'</tr>').join('')+'</tbody></table></div>'+importanceList(d)+keyMatchList(d)+
@@ -64,7 +70,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   for(const p of [0,.25,.5,.75,1])svg+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(p)+'" y2="'+Y(p)+'" stroke="#d5dcd3"/><text x="2" y="'+(Y(p)+4)+'" font-size="11" fill="#59665f">'+Math.round(p*100)+'%</text>';
   svg+='<text x="'+L+'" y="'+(H-6)+'" font-size="11" fill="#59665f">'+h[0].date+'</text><text x="'+(W-R)+'" y="'+(H-6)+'" font-size="11" fill="#59665f" text-anchor="end">'+h.at(-1).date+'</text>';
   top.forEach((x,i)=>{const pts=h.map(e=>X(e.date)+','+Y(e.title[x.providerId]||0)).join(' ');svg+='<polyline points="'+pts+'" fill="none" stroke="'+colors[i]+'" stroke-width="2.4"/>'});
-  return '<figure class="titleFig"><figcaption>'+t('Title chance over time','Şampiyonluk ihtimali zaman içinde')+' · '+top.map((x,i)=>'<span style="color:'+colors[i]+'">■</span> '+x.name).join(' · ')+'</figcaption>'+svg+'</svg></figure>';
+  return '<figure class="titleFig"><figcaption>'+(SPLIT[d.league]?t('Chance of 1st after the regular season, over time','Normal sezonu 1. bitirme ihtimali, zaman içinde'):t('Title chance over time','Şampiyonluk ihtimali zaman içinde'))+' · '+top.map((x,i)=>'<span style="color:'+colors[i]+'">■</span> '+x.name).join(' · ')+'</figcaption>'+svg+'</svg></figure>';
  }
  // Match importance index: how much of the season's outcome (title, European places, relegation)
  // changes hands between a home win and an away win, in percentage points summed over all clubs.

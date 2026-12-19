@@ -52,7 +52,8 @@ export function play({canon, pairs}, {runs = RUNS, fixed = {}, drawRate, K = 12,
 // League, Europa League, Conference League, relegation play-off and relegation, each with all its
 // places (the provider labels 1st and 2nd as two Champions League zones, for example).
 export function zoneGroups(zones) {
-  const key = l => { const s = l.toLowerCase(); return s.includes('champions league') ? 'champions' : s.includes('europa league') ? 'europa' : s.includes('conference') ? 'conference' : s.includes('relegation') && s.includes('play') ? 'relegation-playoff' : s.includes('relegation') ? 'relegation' : s.includes('play') ? 'playoff' : s.includes('champion') ? 'title' : l; };
+  // A split league's groups ("Championship Group") are places in a later round, not the title.
+  const key = l => { const s = l.toLowerCase(); if (s.includes('group')) return 'group:' + l; return s.includes('champions league') ? 'champions' : s.includes('europa league') ? 'europa' : s.includes('conference') ? 'conference' : s.includes('relegation') && s.includes('play') ? 'relegation-playoff' : s.includes('relegation') ? 'relegation' : s.includes('play') ? 'playoff' : s.includes('champion') ? 'title' : l; };
   const out = [{key: 'title', ranks: [1]}];
   for (const z of zones) { const k = key(z.label); if (k === 'title') continue; const g = out.find(x => x.key === k); if (g) g.ranks.push(...z.ranks); else out.push({key: k, ranks: [...z.ranks]}); }
   return out;

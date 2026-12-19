@@ -63,6 +63,9 @@ const upsets = (live.clubs.applied || []).filter(a => a.date > weekAgo).map(a =>
 // Title races from this run of the simulation.
 const LEAGUE = {39: 'Premier League', 140: 'LaLiga', 135: 'Serie A', 78: 'Bundesliga', 61: 'Ligue 1', 94: 'Liga Portugal', 88: 'Eredivisie', 144: 'Pro League', 203: 'Süper Lig', 197: 'Super League'};
 const races = [], importance = [];
+// Greece and Belgium decide the title in groups or play-offs after the regular season (not simulated):
+// their simulated first place is not a title chance, so they are left out of the title stories.
+const SPLIT = new Set(['197', '144']);
 for (const [lid, lname] of Object.entries(LEAGUE)) {
   let s; try { s = JSON.parse(fs.readFileSync(`${SIM}/${lid}.json`)); } catch { continue; }
   const t = [...s.teams].sort((a, b) => b.positions[0] - a.positions[0]);
@@ -70,7 +73,7 @@ for (const [lid, lname] of Object.entries(LEAGUE)) {
   // Archive spellings (Union Saint-Gilloise, not the provider's Union St. Gilloise).
   const nm = (id, fallback) => (id && name.get(id)) || fallback;
   for (const m of s.importance || []) if (Date.parse(m.date) > now) importance.push({...m, homeName: nm(m.homeArchive, m.homeName), awayName: nm(m.awayArchive, m.awayName), top: m.top && {...m.top, name: nm(m.top.archiveId, m.top.name)}, league: +lid, leagueName: lname});
-  races.push({league: +lid, name: lname, leader: t[0].name, leaderId: t[0].archiveId, p: t[0].positions[0], second: t[1]?.name, p2: t[1]?.positions[0] || 0,
+  if (!SPLIT.has(lid)) races.push({league: +lid, name: lname, leader: t[0].name, leaderId: t[0].archiveId, p: t[0].positions[0], second: t[1]?.name, p2: t[1]?.positions[0] || 0,
     weekChange: past ? t[0].positions[0] - (past.title[t[0].providerId] || 0) : null});
 }
 
@@ -103,7 +106,7 @@ if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
 // Match of the week: the highest match importance index in the ten simulated leagues.
 const mow = importance.sort((a, b) => b.index - a.index)[0];
 if (mow && mow.index >= 5 && mow.top) {
-  const zEn = z => ({title: 'title', champions: 'Champions League', europa: 'Europa League', conference: 'Conference League', relegation: 'survival', 'relegation-playoff': 'survival', playoff: 'play-off'})[z] || 'top-place', sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
+  const zEn = z => z.startsWith('group:') ? ((z.match(/\(([^)]*)\)/) || [, 'group'])[1].toLowerCase()) : SPLIT.has(String(mow.league)) && z === 'title' ? 'first place after the regular season' : ({title: 'title', champions: 'Champions League', europa: 'Europa League', conference: 'Conference League', relegation: 'survival', 'relegation-playoff': 'survival', playoff: 'play-off'})[z] || 'top-place', sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
   add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: between a home and an away win, ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points.`],
     [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında ${mow.top.name} için ${sw} puanlık fark var.`], '/sim/?league=' + mow.league, null, {value: sw, label: 'points of ' + mow.top.name + '\'s ' + zEn(mow.top.zone) + ' chance at stake'});
 }
