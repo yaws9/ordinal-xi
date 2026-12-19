@@ -227,3 +227,8 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  .filterPanel{margin-bottom:8px}.filterPanel .readTable{margin:8px 0}
  #rankings .rankingTable th{padding-top:6px;padding-bottom:6px}
 }
+@media(max-width:740px){
+ #rankings .boardhead{display:flex;flex-wrap:wrap;align-items:center}#rankings .boardhead>div:first-child{flex:1 1 100%}
+ #rankings .boardhead #search{flex:1 1 0;min-width:0;width:auto!important;padding:7px 9px}#rankings .boardhead .formPick{flex:0 0 auto;margin:0!important;padding:7px 8px}
+ .modelNotice a{white-space:nowrap}
+}
