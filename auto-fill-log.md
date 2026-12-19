@@ -2,6 +2,13 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-19 (2. çalışma)
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi; Meksika'nın Nisan boşluğuna henüz gelmedi). Son başarılı çağrı 12:30 UTC; dakika başı sınır hatası sürüyor; 8 ve 10 Aralık yeniden denenecek. Denetimde tek ❌: "Current coach matches the provider" (12 kulüp); sezon simülasyonu artık yeşil.
+- **Sonuç:** eklenmedi; denetim tüm lig haftalarını kapsanmış gösteriyor.
+- **Hoca dönemleri (41 maç düzeltildi, `coach-merges.json` spans):** Sporting – Paulo Fonseca 7 Kasım'dan (Record, maxifoot, topmercato); Nacional – Alexandre Santos (6 Eyl–20 Eki, RTP x2) ve João Henriques 1 Kasım'dan (A Bola x2, DN); Vitória SC – Tiago Margarido (sezon başı–6 Ara) ve Álvaro Pacheco 9 Ara'dan (A Bola, RTP, DN); Estoril – João Gião (Aralık maçları; Flashscore, DN); Marítimo – Mitchell van der Gaag (sezon başı–4 Ara; Record, RTP, dnoticias). Académico Viseu – Bruno Pinheiro `changes.json`'a eklendi (A Bola 18 Haz ve 10 Ara).
+- **Sağlayıcı gecikmesi (`providerLag`):** Groningen (Goedkoop yalnızca bir maç; Lukkien), Heerenveen (yazım), Utrecht (Otten), Fiorentina (Vanoli), Westerlo (Buyens), OH Leuven (Kuyt), Sporting (Fonseca), Vitória SC (Pacheco), Estoril (sağlayıcıdaki Leandro Pires bir oyuncu).
+- **Eksik:** Marítimo 12 Aralık Rio Ave maçı hâlâ José Gomes'e yazılı; João Pereira (34 yaşında, 10 Ara'da tanıtıldı) mevcut `joao-pereira` anahtarı iki kişiyi karıştırdığı için eklenmedi. Estoril'de Vasco Matos ve Sérgio Raimundo dönemleri yalnızca hafta numarasıyla bilindiği için yazılmadı. Académico Viseu'de Pedro Bessa geçici hoca olduğu bir başlıkta geçiyor, doğrulanamadı.
+
 ## 2026-12-19
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (Meksika'nın Nisan sonrası boşluğuna henüz gelmedi, elle doldurulmadı). Son başarılı çağrı 19 Aralık ~01:05 UTC; dakika başı sınır hatası sürüyor; 8 ve 10 Aralık günleri yeniden denenecek. Son denetim (18 Aralık 22:53) tamamen yeşil.
 - **Sonuç:** eklenmedi; denetim tüm lig haftalarını kapsanmış gösteriyor, canlı site sandbox'tan açılamadı.

@@ -1,5 +1,13 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
  "names": {},
- "teams": {}
+ "teams": {
+  "444ca89227bd3aa7": [
+   [
+    "2026-08-09",
+    "bruno-pinheiro",
+    "https://www.abola.pt/noticias/mercado-bruno-pinheiro-e-o-novo-treinador-do-academico-de-viseu-2026061821070273937"
+   ]
+  ]
+ }
 }
