@@ -12,4 +12,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22.x' }
       - run: npm i --no-save playwright@1 @axe-core/playwright@4 && npx playwright install --with-deps chromium
-      - run: node tools/a11y.mjs | tee -a $GITHUB_STEP_SUMMARY
+      - run: set -o pipefail; node tools/a11y.mjs | tee -a $GITHUB_STEP_SUMMARY

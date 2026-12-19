@@ -7,7 +7,7 @@ const PAGES = ['/?lang=tr', '/team/?type=clubs&id=989431a324ff69a4&lang=tr', '/c
 const browser = await chromium.launch();
 let total = 0;
 for (const width of [1280, 390]) {
-  const page = await browser.newPage({viewport: {width, height: 900}});
+  const context = await browser.newContext({viewport: {width, height: 900}}), page = await context.newPage();
   for (const path of PAGES) {
     await page.goto(BASE + path, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {});
     await page.waitForTimeout(2500);
@@ -18,7 +18,7 @@ for (const width of [1280, 390]) {
       for (const n of v.nodes.slice(0, 3)) console.log('    ' + n.target.join(' ') + ' :: ' + (n.failureSummary || '').split('\n').slice(1, 2).join(' ').slice(0, 160));
     }
   }
-  await page.close();
+  await context.close();
 }
 await browser.close();
 console.log(total ? `${total} violation groups` : 'no violations');
