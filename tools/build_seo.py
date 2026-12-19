@@ -1,0 +1,389 @@
+"""Search-engine pages, built at deploy time (not committed).
+
+Every club with 100+ archive matches, every national team, every coach with 100+ matches and the
+derby pairs of the Top 10 leagues get their own readable address with the important content in the
+HTML itself, so search engines and link previews see it without running JavaScript:
+
+  /teams/<slug>/              club page (template: web/team/index.html)
+  /nations/<slug>/            national team page (same template)
+  /coaches/<slug>/            coach page (template: web/coaches/index.html; coach slugs already exist)
+  /compare/<a>-vs-<b>/        two clubs: ratings, all-time highs, head-to-head
+  /sitemap.xml, /robots.txt
+
+It also fills the top of the ranking tables on the home, national-team and league pages, and gives
+every static page a title, description, canonical address and language alternates.
+Slugs are kept in slugs.json (committed): a slug, once given, never changes.
+
+Usage: python tools/build_seo.py [live-elo.json]
+"""
+import html, json, re, subprocess, sys, unicodedata
+from collections import defaultdict
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+WEB = ROOT / 'web'
+SITE = 'https://ordinalxi.com'
+LANGS = ['en', 'tr', 'es', 'fr', 'ar', 'pt', 'de', 'it', 'nl']
+TODAY = date.today().isoformat()
+rd = lambda p: json.loads(Path(p).read_text())
+esc = lambda s: html.escape(str(s), quote=True)
+
+COUNTRY = {'england': 'England', 'england-2': 'England', 'england-3': 'England', 'england-4': 'England', 'turkey-2': 'Turkey',
+           'korea-republic': 'South Korea', 'china-pr': 'China', 'czech-republic': 'Czechia', 'macedonia-fyr': 'North Macedonia',
+           'united-states': 'United States', 'saudi-arabia': 'Saudi Arabia', 'south-africa': 'South Africa',
+           'bosnia-herzegovina': 'Bosnia and Herzegovina', 'serbia-and-montenegro': 'Serbia and Montenegro', 'ddr': 'East Germany'}
+COMPETITION = {'UEFA CL': 'Champions League', 'UEFA EL': 'Europa League', 'UEFA CONF L': 'Conference League', 'Copa Lib': 'Copa Libertadores',
+               'Copa Sud': 'Copa Sudamericana', 'UEFA SC': 'UEFA Super Cup', 'UEFA ITC': 'Intertoto Cup', 'Fifa Club': 'Club World Cup',
+               'england': 'Premier League', 'england-2': 'Championship', 'england-3': 'League One', 'england-4': 'League Two',
+               'spain': 'LaLiga', 'italy': 'Serie A', 'germany': 'Bundesliga', 'france': 'Ligue 1', 'turkey': 'Süper Lig', 'turkey-2': '1. Lig',
+               'portugal': 'Liga Portugal', 'netherlands': 'Eredivisie', 'belgium': 'Pro League', 'greece': 'Super League Greece',
+               'scotland': 'Scottish Premiership', 'united-states': 'MLS', 'mexico': 'Liga MX', 'brazil': 'Série A (Brazil)', 'argentina': 'Liga Profesional'}
+TOP10 = ['england', 'spain', 'italy', 'germany', 'france', 'portugal', 'netherlands', 'belgium', 'turkey', 'greece']
+
+
+def country_name(c):
+    return COUNTRY.get(c) or ' '.join(w if w in ('and', 'of') else w.capitalize() for w in str(c).split('-'))
+
+
+def competition_name(c):
+    return COMPETITION.get(c) or country_name(c)
+
+
+def display_names():
+    """The display names the site uses (global.js DISPLAY_NAMES), so pages and slugs agree."""
+    src = (WEB / 'global.js').read_text()
+    m = re.search(r'const DISPLAY_NAMES=(\{.*?\});', src, re.S)
+    out = subprocess.run(['node', '-e', 'process.stdout.write(JSON.stringify(' + m.group(1) + '))'], capture_output=True, text=True, check=True)
+    return json.loads(out.stdout)
+
+
+DISPLAY = display_names()
+show = lambda n: DISPLAY.get(n, n)
+
+
+def slugify(name):
+    s = name.replace('ı', 'i').replace('İ', 'I').replace('ß', 'ss').replace('ø', 'o').replace('Ø', 'O').replace('æ', 'ae').replace('đ', 'd').replace('ł', 'l').replace('Ł', 'L').replace("'", '')
+    s = unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
+    s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+    s = re.sub(r'^(fc|afc)-|-(fc|afc)$', '', s)
+    return s or 'team'
+
+
+def assign_slugs(registry, kind, entries):
+    """entries: [(id, name, country)] most prominent first. Existing slugs never change."""
+    have = registry.setdefault(kind, {})
+    used = set(have.values())
+    for tid, name, country in entries:
+        if tid in have:
+            continue
+        base = slugify(show(name))
+        for cand in (base, base + '-' + slugify(country_name(country)), base + '-' + tid[:6]):
+            if cand not in used:
+                have[tid] = cand; used.add(cand); break
+    return have
+
+
+def head_tags(title, desc, path, image=None, extra=''):
+    url = SITE + path
+    alt = ''.join(f'<link rel="alternate" hreflang="{l}" href="{url}{"" if l == "en" else "?lang=" + l}">' for l in LANGS)
+    alt += f'<link rel="alternate" hreflang="x-default" href="{url}">'
+    og = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="Ordinal XI"><meta property="og:title" content="{esc(title)}">'
+          f'<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">')
+    if image:
+        og += f'<meta property="og:image" content="{SITE}{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{image}">'
+    return f'<meta name="description" content="{esc(desc)}"><link rel="canonical" href="{url}">{alt}{og}{extra}'
+
+
+def set_head(page, title, tags):
+    page = re.sub(r'<title>.*?</title>', '<title>' + esc(title) + '</title>', page, count=1, flags=re.S)
+    # Drop tags a template already had, then add ours.
+    page = re.sub(r'<meta name="description"[^>]*>|<link rel="canonical"[^>]*>|<link rel="alternate" hreflang[^>]*>|<meta (?:property="og:|name="twitter:)[^>]*>|<script type="application/ld\+json">.*?</script>', '', page, flags=re.S)
+    return page.replace('</head>', tags + '</head>', 1)
+
+
+def fill(page, element_open, inner):
+    """Put inner HTML into the (empty) element whose opening tag is element_open."""
+    i = page.find(element_open)
+    if i < 0:
+        return page
+    j = i + len(element_open)
+    tag = re.match(r'<(\w+)', element_open).group(1)
+    k = page.find('</' + tag + '>', j)
+    return page[:j] + inner + page[k:]
+
+
+def ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+
+
+def main(live_path=None):
+    live = rd(live_path) if live_path and Path(live_path).exists() and Path(live_path).stat().st_size > 100 else None
+    snap_year = max(int(p.stem.split('-')[1]) for p in WEB.glob('clubs-20*.json'))
+    snap = rd(WEB / f'clubs-{snap_year}.json')
+    catalog = rd(WEB / 'history/clubs/teams.json')
+    nations_catalog = rd(WEB / 'history/nations/teams.json')
+    peaks = {r[0]: r for r in rd(WEB / 'peaks-clubs.json')['rows']}
+    coach_index = rd(WEB / 'coach-data/index.json')
+    coach_names = coach_index['names']
+
+    # Current Elo: the live table (deploy downloads it), else the archive snapshot.
+    rows = live['clubs']['rows'] if live else snap['rows']
+    elo = {r[6]: r[2] for r in rows}
+    country_of = {tid: c for tid, _, c in catalog}
+    name_of = {tid: n for tid, n, _ in catalog}
+    ranked = [r for r in sorted(snap['rows'], key=lambda r: -elo.get(r[6], r[2]))]
+    world_rank = {r[6]: i + 1 for i, r in enumerate(ranked)}
+    league_rank, league_size = {}, {}
+    for lg, ids in snap['leagueMembers'].items():
+        ordered = sorted(ids, key=lambda i: -elo.get(i, -1e9))
+        league_size[lg] = len(ordered)
+        for i, tid in enumerate(ordered):
+            league_rank.setdefault(tid, (lg, i + 1))
+
+    def matches(mode, tid):
+        p = WEB / 'matches' / mode / f'{tid}.json'
+        return rd(p) if p.exists() else []
+
+    # Slugs: prominent clubs first so they get the plain name.
+    registry = rd(ROOT / 'slugs.json') if (ROOT / 'slugs.json').exists() else {}
+    counts = {tid: len(matches('clubs', tid)) for tid, _, _ in catalog}
+    club_entries = sorted(catalog, key=lambda c: (-(elo.get(c[0]) or 0) if c[0] in world_rank else 1, -counts[c[0]]))
+    club_slugs = assign_slugs(registry, 'clubs', [(t, n, c) for t, n, c in club_entries if counts[t] >= 100])
+    nation_slugs = assign_slugs(registry, 'nations', [(t, n, '') for t, n, *_ in nations_catalog])
+    (ROOT / 'slugs.json').write_text(json.dumps(registry, ensure_ascii=False, indent=0, sort_keys=True))
+    # The site reads only the ids that have a page.
+    (WEB / 'slugs.json').write_text(json.dumps({'clubs': {t: s for t, s in club_slugs.items() if counts.get(t, 0) >= 100}, 'nations': nation_slugs}, separators=(',', ':')))
+    team_url = lambda tid: '/teams/' + club_slugs[tid] + '/' if tid in club_slugs and counts.get(tid, 0) >= 100 else '/team/?type=clubs&id=' + tid
+    sitemap = []
+
+    # ---- club and national team pages -------------------------------------------------------
+    template = (WEB / 'team/index.html').read_text()
+    template = template.replace('<script defer', '<script>window.ORDINAL_PAGE=__PAGE__</script><script defer', 1)
+    current_coach = {}
+
+    def coach_of(tid, idx):
+        p = WEB / 'coach-data/teams' / f'{tid}.json'
+        if not p.exists():
+            return None
+        tab = rd(p)
+        return tab.get(str(idx))
+
+    def team_page(mode, tid, slug, name, country):
+        ms = matches(mode, tid)
+        if not ms:
+            return
+        shown = show(name)
+        e = elo.get(tid) if mode == 'clubs' else None
+        if mode == 'nations' and live:
+            e = next((r[2] for r in live['nations']['rows'] if r[6] == tid), None)
+        wins = sum(m[4] > m[5] for m in ms); draws = sum(m[4] == m[5] for m in ms); losses = len(ms) - wins - draws
+        facts, sentence = [], []
+        if e is not None:
+            facts.append(('Current Elo', f'{e:.1f}', 'Live rating'))
+        if mode == 'clubs':
+            lr = league_rank.get(tid)
+            if lr:
+                facts.append((f'Rank in {competition_name(lr[0])}', f'#{lr[1]}', f'of {league_size[lr[0]]} clubs'))
+            if tid in world_rank:
+                facts.append(('World club rank', f'#{world_rank[tid]}', f'of {len(ranked)} ranked clubs'))
+            pk = peaks.get(tid)
+            if pk:
+                gap = pk[3] - (e or pk[5])
+                facts.append(('All-time high', f'{pk[3]:.1f}', f'Week of {pk[4]}'))
+                if e is not None:
+                    sentence.append(f'{shown} is {"at its highest Elo ever" if gap <= 0 else f"{gap:.1f} points below its all-time high of {pk[3]:.1f} (week of {pk[4]})"}.')
+        last10 = [m for m in ms if m[6] is not None][-10:]
+        if last10:
+            ch = sum(m[6] for m in last10)
+            facts.append(('Last 10 matches', ('+' if ch >= 0 else '') + f'{ch:.1f}', 'Elo change'))
+        facts.append(('Recorded matches', f'{len(ms):,}', f'{wins} W · {draws} D · {losses} L since {ms[0][0][:4]}'))
+        coach = coach_of(tid, len(ms) - 1) if mode == 'clubs' else None
+        if coach and coach in coach_names:
+            current_coach[tid] = coach
+            sentence.append(f'Latest coach on record: {coach_names[coach]}.')
+        place = country_name(country) if mode == 'clubs' else 'national team'
+        if e is not None:
+            sentence.insert(0, f'{shown} ({place}) has an Elo rating of {e:.1f}' + (f', #{league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + '.')
+        snap_html = ('<p class="snapHeadline">' + esc(' '.join(sentence)) + '</p>' if sentence else '') + '<div class="snapGrid">' + ''.join(
+            f'<div class="snapFact"><small>{esc(a)}</small><strong>{esc(b)}</strong><span>{esc(c)}</span></div>' for a, b, c in facts) + '</div>'
+        head = '<tr>' + ''.join(f'<th>{h}</th>' for h in ['Date', 'Opponent', 'Competition', 'Venue', 'Score', 'Elo Δ']) + '</tr>'
+        body = ''
+        for m in reversed(ms[-25:]):
+            opp = esc(show(m[1]))
+            link = f'<a href="{team_url(m[10])}">{opp}</a>' if mode == 'clubs' and m[10] in club_slugs else opp
+            body += (f'<tr><td>{m[0]}</td><td>{link}</td><td>{esc(competition_name(m[2]))}</td><td>{ {"H": "Home", "A": "Away", "N": "Neutral"}.get(m[3], m[3])}</td>'
+                     f'<td>{m[4]}–{m[5]}</td><td>{"" if m[6] is None else ("+" if m[6] >= 0 else "") + format(m[6], ".2f")}</td></tr>')
+        path = ('/teams/' if mode == 'clubs' else '/nations/') + slug + '/'
+        title = f'{shown} — Elo rating, ranking and match history | Ordinal XI Football'
+        desc = (f'{shown} ({place}): Elo {e:.1f}' if e is not None else f'{shown} ({place})') + (
+            f', #{league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + (
+            f', all-time high {peaks[tid][3]:.1f}' if tid in peaks else '') + f'. {len(ms):,} matches since {ms[0][0][:4]}, form, coaches and rating history.'
+        image = f'/cards/clubs/{tid}.png' if mode == 'clubs' and (WEB / 'cards/clubs' / f'{tid}.png').exists() else '/cards/home.png'
+        team_ld = {'@context': 'https://schema.org', '@type': 'SportsTeam', 'name': shown, 'sport': 'Soccer', 'url': SITE + path,
+                   **({'location': {'@type': 'Country', 'name': country_name(country)}} if mode == 'clubs' else {}),
+                   **({'coach': {'@type': 'Person', 'name': coach_names[coach]}} if coach and coach in coach_names else {})}
+        crumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Ordinal XI', 'item': SITE + '/'},
+            {'@type': 'ListItem', 'position': 2, 'name': competition_name(country) if mode == 'clubs' else 'National teams', 'item': SITE + ('/leagues/' + country + '/' if mode == 'clubs' and (WEB / 'leagues' / country).exists() else '/nations/')},
+            {'@type': 'ListItem', 'position': 3, 'name': shown, 'item': SITE + path}]}
+        page = template.replace('__PAGE__', json.dumps({'type': mode, 'id': tid}))
+        page = set_head(page, title, head_tags(title, desc, path, image, ld(team_ld) + ld(crumbs)))
+        page = fill(page, '<h1 id="teamName">', esc(shown))
+        page = fill(page, '<p id="context">', esc(('Club archive / ' + country_name(country)) if mode == 'clubs' else 'National team archive'))
+        page = fill(page, '<section id="snapshot" class="snapshot" aria-live="polite">', snap_html)
+        page = fill(page, '<thead id="head">', head)
+        page = fill(page, '<tbody id="matches">', body)
+        out = WEB / path.strip('/') / 'index.html'
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page)
+        sitemap.append((path, TODAY))
+
+    for tid, name, country in catalog:
+        if tid in club_slugs and counts[tid] >= 100:
+            team_page('clubs', tid, club_slugs[tid], name, country)
+    for tid, name, *_ in nations_catalog:
+        team_page('nations', tid, nation_slugs[tid], name, '')
+
+    # ---- coach pages -----------------------------------------------------------------------
+    coach_tpl = (WEB / 'coaches/index.html').read_text()
+    ranking = {r[0]: r for r in rd(WEB / 'coach-data/ranking-combined.json')['rows']['all']}
+    made = 0
+    for f in sorted((WEB / 'coach-data/people').glob('*.json')):
+        slug = f.stem
+        if slug not in coach_names:
+            continue
+        person = rd(f)
+        spells = []
+        for tid, (mode, tname, idx) in person['teams'].items():
+            ms = matches(mode, tid)
+            dates = [ms[i][0] for i in idx if i < len(ms)]
+            if dates:
+                spells.append((min(dates), max(dates), tid, mode, tname, len(dates)))
+        total = sum(s[5] for s in spells)
+        if total < 100:
+            continue
+        spells.sort()
+        name = coach_names[slug]
+        r = ranking.get(slug)
+        impact = f'{r[5]:+.1f}' if r else None
+        teams_txt = ', '.join(show(s[4]) for s in spells[-4:])
+        desc = f'{name}: {total} matches as head coach ({spells[0][0][:4]}–{spells[-1][1][:4]}) at {teams_txt}.' + (f' Coach impact {impact} Elo over expectation.' if impact else '') + ' Record, best and worst matches.'
+        title = f'{name} — coach record and impact | Ordinal XI Football'
+        path = f'/coaches/{slug}/'
+        items = ''.join(f'<li><a href="{team_url(s[2]) if s[3] == "clubs" else "/nations/" + nation_slugs.get(s[2], "") + "/"}">{esc(show(s[4]))}</a> · {s[0]} — {s[1]} · {s[5]} matches</li>' for s in reversed(spells))
+        body = f'<p>{esc(desc)}</p><ul class="seoSpells">{items}</ul>'
+        page = set_head(coach_tpl, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'Person', 'name': name, 'jobTitle': 'Football coach', 'url': SITE + path})))
+        page = fill(page, '<h1 id="heading">', esc(name))
+        page = re.sub(r'(<p id="summary">)(</p>)', lambda m: m.group(1) + body + m.group(2), page, count=1)
+        out = WEB / 'coaches' / slug / 'index.html'
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page)
+        sitemap.append((path, TODAY)); made += 1
+
+    # ---- comparison pages: top 8 clubs of each Top 10 league, every pair --------------------
+    cmp_pages = 0
+    for lg in TOP10:
+        ids = [i for i in sorted(snap['leagueMembers'].get(lg, []), key=lambda i: -elo.get(i, -1e9)) if i in club_slugs][:8]
+        for a_i in range(len(ids)):
+            for b_i in range(a_i + 1, len(ids)):
+                compare_page(ids[a_i], ids[b_i], lg, elo, peaks, name_of, club_slugs, team_url, matches, sitemap)
+                cmp_pages += 1
+
+    # ---- ranking rows in the static home / league / national pages --------------------------
+    def rank_rows(ids, mode='clubs', limit=50):
+        out = ''
+        for i, tid in enumerate(ids[:limit]):
+            nm = name_of.get(tid) if mode == 'clubs' else next((n for t, n, *_ in nations_catalog if t == tid), tid)
+            href = team_url(tid) if mode == 'clubs' else '/nations/' + nation_slugs.get(tid, '') + '/'
+            val = elo.get(tid) if mode == 'clubs' else next((r[2] for r in (live['nations']['rows'] if live else [])), None)
+            out += f'<tr><td>{i + 1}</td><td><a class="name" href="{href}">{esc(show(nm))}</a></td><td>{"" if val is None else format(val, ".1f")}</td></tr>'
+        return out
+
+    pages = {'/': (WEB / 'index.html', [r[6] for r in ranked], 'Ordinal XI Football — club Elo ratings, rankings and history since 1976',
+                   'Elo ratings for every club since 1976, updated after every match: world and league rankings, all-time highs, coaches, season simulations and head-to-head history.')}
+    for lg_dir in sorted((WEB / 'leagues').iterdir()):
+        if lg_dir.is_dir() and (lg_dir / 'index.html').exists():
+            lg = lg_dir.name
+            ids = sorted(snap['leagueMembers'].get(lg, []), key=lambda i: -elo.get(i, -1e9))
+            nm = competition_name(lg)
+            pages[f'/leagues/{lg}/'] = (lg_dir / 'index.html', ids, f'{nm} Elo ranking {snap_year} — club ratings and history | Ordinal XI Football',
+                                        f'{nm} ({country_name(lg)}) clubs ranked by Elo, updated after every match: current ratings, form, all-time highs and results.')
+    for path, (file, ids, title, desc) in pages.items():
+        page = file.read_text()
+        page = set_head(page, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Ordinal XI', 'url': SITE + '/'}) if path == '/' else ''))
+        page = fill(page, '<tbody id="rows">', rank_rows(ids))
+        file.write_text(page)
+        sitemap.append((path, TODAY))
+
+    # ---- other static pages: title stays, add description/canonical/alternates --------------
+    static = {'/nations/': ('National team Elo rankings | Ordinal XI Football', 'Elo ratings for national teams from World Cups, continental championships and Nations Leagues.'),
+              '/coaches/': ('Coach rankings — impact over expectation | Ordinal XI Football', 'Football coaches ranked by how far their teams beat the Elo expectation, by league group, nationality and era.'),
+              '/cups/': ('European and world cups — Elo history | Ordinal XI Football', 'Champions League, Europa League, Conference League, Libertadores, World Cup and Euro: results, coaches and club strength by season.'),
+              '/live/': ('Live scores with Elo estimates | Ordinal XI Football', 'Today’s matches with pre-match Elo estimates and live scores.'),
+              '/sim/': ('Season simulation — title and relegation odds | Ordinal XI Football', 'The rest of the season in the Top 10 European leagues played 20,000 times from today’s Elo.'),
+              '/peaks/': ('All-time highs — every club’s best Elo | Ordinal XI Football', 'The highest Elo each club ever reached, the week, the match before it and how far it is today.'),
+              '/method/': ('Method and accuracy of the Elo model | Ordinal XI Football', 'The full Ordinal XI Elo model, its parameters and an out-of-sample accuracy test since 2015.'),
+              '/coverage/': ('Data coverage | Ordinal XI Football', 'What the Ordinal XI archive covers and what is still missing, league by league.'),
+              '/about/': ('About | Ordinal XI Football', 'Ordinal XI measures the strength of every club and national team with one Elo model, from 1950 to today.'),
+              '/world/': ('World football database | Ordinal XI Football', 'Leagues, teams and matches from around the world.'),
+              '/privacy/': ('Privacy | Ordinal XI Football', 'What Ordinal XI stores and why.'),
+              '/terms/': ('Terms | Ordinal XI Football', 'Terms of use for Ordinal XI.')}
+    for slug in ['champions-league', 'europa-league', 'conference-league', 'libertadores', 'world-cup', 'euro']:
+        nm = {'champions-league': 'Champions League', 'europa-league': 'Europa League', 'conference-league': 'Conference League', 'libertadores': 'Copa Libertadores', 'world-cup': 'FIFA World Cup', 'euro': 'UEFA Euro'}[slug]
+        static[f'/cups/{slug}/'] = (f'{nm} — results, coaches and Elo by season | Ordinal XI Football', f'Every {nm} match in the archive with both coaches, standings and club strength by season.')
+    for path, (title, desc) in static.items():
+        f = WEB / path.strip('/') / 'index.html'
+        if not f.exists():
+            continue
+        f.write_text(set_head(f.read_text(), title, head_tags(title, desc, path, '/cards/home.png')))
+        sitemap.append((path, TODAY))
+
+    # ---- sitemap and robots -------------------------------------------------------------------
+    seen, urls = set(), []
+    for path, mod in sitemap:
+        if path in seen:
+            continue
+        seen.add(path)
+        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{path}{"" if l == "en" else "?lang=" + l}"/>' for l in LANGS)
+        urls.append(f'<url><loc>{SITE}{path}</loc><lastmod>{mod}</lastmod>{alts}</url>')
+    (WEB / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
+    (WEB / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: {SITE}/sitemap.xml\n')
+    print(f'pages: {sum(1 for p, _ in sitemap if p.startswith("/teams/"))} clubs, {sum(1 for p, _ in sitemap if p.startswith("/nations/") and p != "/nations/")} nations, {made} coaches, {cmp_pages} comparisons; sitemap {len(urls)} urls')
+
+
+def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitemap):
+    A, B = show(name_of[a]), show(name_of[b])
+    ms = [m for m in matches('clubs', a) if m[10] == b]
+    w = sum(m[4] > m[5] for m in ms); d = sum(m[4] == m[5] for m in ms); l = len(ms) - w - d
+    gf = sum(m[4] for m in ms); ga = sum(m[5] for m in ms)
+    path = f'/compare/{slugs[a]}-vs-{slugs[b]}/'
+    ea, eb = elo.get(a), elo.get(b)
+    lead = (A if ea >= eb else B) + f' is ahead on Elo by {abs(ea - eb):.1f} points' if ea is not None and eb is not None else ''
+    desc = f'{A} vs {B}: Elo {ea:.1f} vs {eb:.1f}. Head-to-head since 1976: {len(ms)} matches, {A} {w} wins, {d} draws, {B} {l} wins. All-time highs and recent meetings.'
+    title = f'{A} vs {B} — Elo comparison and head-to-head | Ordinal XI Football'
+
+    def card(tid, name, e):
+        pk = peaks.get(tid)
+        return (f'<div class="snapFact"><small><a href="{team_url(tid)}">{esc(name)}</a></small><strong>{e:.1f}</strong>'
+                f'<span>{("All-time high " + format(pk[3], ".1f") + " · week of " + pk[4]) if pk else ""}</span></div>')
+    rows = ''.join(f'<tr><td>{m[0]}</td><td>{esc(competition_name(m[2]))}</td><td>{A if m[3] == "H" else B} – {B if m[3] == "H" else A}</td>'
+                   f'<td>{m[4] if m[3] == "H" else m[5]}–{m[5] if m[3] == "H" else m[4]}</td></tr>' for m in reversed(ms[-12:]))
+    tpl = (WEB / 'about/index.html').read_text()
+    head = head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'WebPage', 'name': f'{A} vs {B}', 'url': SITE + path,
+                     'about': [{'@type': 'SportsTeam', 'name': A, 'url': SITE + team_url(a)}, {'@type': 'SportsTeam', 'name': B, 'url': SITE + team_url(b)}]}))
+    page = set_head(tpl, title, head)
+    page = page[:page.index('<main')] + f'''<main class="method compare"><section class="intro"><p>{esc(competition_name(lg))} · {esc('Elo comparison')}</p><h1>{esc(A)} vs {esc(B)}</h1><p class="introLine">{esc(lead)}.</p></section>
+<div class="snapGrid">{card(a, A, ea)}{card(b, B, eb)}</div>
+<h2>Head-to-head since 1976</h2><div class="snapGrid"><div class="snapFact"><small>{esc(A)} wins</small><strong>{w}</strong></div><div class="snapFact"><small>Draws</small><strong>{d}</strong></div><div class="snapFact"><small>{esc(B)} wins</small><strong>{l}</strong></div><div class="snapFact"><small>Goals</small><strong>{gf}–{ga}</strong></div></div>
+<p><a href="/?teams={a},{b}&amp;range=all">Compare both Elo lines on the chart →</a></p>
+<h2>Latest meetings</h2><div class="scrollTable"><table><thead><tr><th>Date</th><th>Competition</th><th>Match</th><th>Score</th></tr></thead><tbody>{rows}</tbody></table></div>
+</main><footer></footer><style>.compare h2{{margin-top:1.8rem}}.compare .snapGrid{{margin:1rem 0}}</style><script>document.addEventListener('DOMContentLoaded',()=>languageControl())</script></body></html>'''
+    out = WEB / path.strip('/') / 'index.html'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(page)
+    sitemap.append((path, TODAY))
+
+
+if __name__ == '__main__':
+    main(sys.argv[1] if len(sys.argv) > 1 else None)

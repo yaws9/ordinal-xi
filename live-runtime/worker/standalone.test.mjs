@@ -40,3 +40,12 @@ test('database API serves league, team, search and status from stored fixtures',
   const dir=await (await get(e,'/api/db/leagues')).json();assert.equal(dir.leagues[0].id,203);
  });
 });
+import {readableAddress} from './standalone.mjs';
+test('old team addresses move to readable ones, keeping year and language',async()=>{
+ const env={ASSETS:{fetch:async()=>new Response(JSON.stringify({clubs:{abc:'galatasaray'},nations:{n1:'turkey'}}))}};
+ const r=await readableAddress(new Request('https://x.test/team/?type=clubs&id=abc&year=2020&lang=tr'),env);
+ assert.equal(r.status,301);assert.equal(r.headers.get('location'),'https://x.test/teams/galatasaray/?year=2020&lang=tr');
+ assert.equal((await readableAddress(new Request('https://x.test/team/?type=nations&id=n1'),env)).headers.get('location'),'https://x.test/nations/turkey/');
+ assert.equal(await readableAddress(new Request('https://x.test/team/?type=clubs&id=zzz'),env),null);
+ assert.equal(await readableAddress(new Request('https://x.test/live/'),env),null);
+});

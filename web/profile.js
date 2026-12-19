@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const q=new URLSearchParams(location.search), mode=q.get('type')==='nations'?'nations':'clubs', national=mode==='nations', id=(mode==='clubs'&&q.get('id')==='11749bcc1c167f86')?'1c0494cfc987fbe2':q.get('id');
+const q=new URLSearchParams(location.search),P=window.ORDINAL_PAGE||{}, mode=(P.type||q.get('type'))==='nations'?'nations':'clubs', national=mode==='nations', id=P.id||((mode==='clubs'&&q.get('id')==='11749bcc1c167f86')?'1c0494cfc987fbe2':q.get('id'));
 const epoch=Date.UTC(1975,11,29), weekMs=604800000;
 const weekDate=w=>new Date(epoch+w*weekMs).toISOString().slice(0,10);
 const signed=(v,p=1)=>(v>=0?'+':'')+v.toFixed(p);

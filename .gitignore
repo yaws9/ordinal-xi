@@ -19,3 +19,11 @@ audit-report.json
 audit-report.md
 .autopush.log
 web/cards/
+# Built at deploy time by tools/build_seo.py (search-engine pages); slugs.json at the root is the record.
+/web/teams/
+/web/compare/
+/web/nations/*/
+/web/coaches/*/
+/web/sitemap.xml
+/web/robots.txt
+/web/slugs.json

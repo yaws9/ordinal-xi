@@ -13,7 +13,7 @@ export function shareTags(url){
   // Numbers live on the card (redrawn daily from the live Elo); the text stays true between redraws.
   title=t.name+' | Ordinal XI';desc=t.name+' ('+country(t.country)+'): Elo rating, world and league rank, rating history, form, coaches and results.';
   image=origin+'/cards/clubs/'+url.searchParams.get('id')+'.png';
- }else if(url.pathname!=='/'&&url.pathname!=='/index.html')return null;
+ }else return null; // the home page and the readable team pages carry their own tags (tools/build_seo.py)
  return [['og:type','website'],['og:site_name','Ordinal XI'],['og:title',title],['og:description',desc],['og:image',image],['og:image:width','1200'],['og:image:height','630'],['og:url',url.href]]
   .map(([k,v])=>'<meta property="'+k+'" content="'+esc(v)+'">').join('')
   +'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+esc(image)+'"><meta name="description" content="'+esc(desc)+'">';
