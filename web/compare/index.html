@@ -39,7 +39,12 @@ document.addEventListener('DOMContentLoaded',async()=>{
   box.append(l1,l2,l3);form.append(box);
   const accept=()=>{const c=resolve(inp.value);if(c){inp.value=label(c);inp.dataset.id=c[0];inp.removeAttribute('aria-invalid');warn.hidden=true}else{inp.dataset.id='';inp.setAttribute('aria-invalid','true');warn.hidden=!inp.value.trim()}run()};
   inp.onchange=accept;inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();accept()}};inp.oninput=()=>{if(!byName.has(inp.value)){inp.dataset.id='';document.getElementById('result').replaceChildren()}};
-  sel.onchange=()=>{if(dt.value&&!dt.value.startsWith(sel.value))dt.value='';run()};pt.onchange=()=>{dt.hidden=pt.value!=='date';if(pt.value==='date'&&!dt.value)dt.value=sel.value+'-06-30';run()};dt.onchange=()=>{if(dt.value)sel.value=dt.value.slice(0,4);run()};
+  // The date stays inside the chosen archive year and never passes today: a later date used to empty the year (ya=0).
+  const today=new Date().toISOString().slice(0,10),bound=()=>{dt.min=sel.value+'-01-01';dt.max=sel.value+'-12-31'<today?sel.value+'-12-31':today};bound();
+  const clamp=()=>{if(!dt.value)return;let y=dt.value.slice(0,4);const ys=[...sel.options].map(o=>o.value),lo=ys.at(-1),hi=ys[0];
+   if(y>hi){y=hi;dt.value=hi+'-12-31'<today?hi+'-12-31':today}else if(y<lo){y=lo;dt.value=lo+'-01-01'}
+   if(dt.value>today)dt.value=today;sel.value=y;bound()};clamp();
+  sel.onchange=()=>{bound();if(dt.value&&!dt.value.startsWith(sel.value))dt.value='';run()};pt.onchange=()=>{dt.hidden=pt.value!=='date';if(pt.value==='date'&&!dt.value){dt.value=sel.value+'-06-30';clamp()}run()};dt.onchange=()=>{clamp();run()};
   return [inp,sel,pt,dt];
  });
  const snaps={},hist={};
@@ -68,8 +73,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const better=(a,b,hi=true)=>a!=null&&b!=null&&a!==b?((a>b)===hi?[' class="better"','']:['',' class="better"']):['',''];
   const pl=x=>({end:t('year end','yıl sonu'),peak:t('best week','en iyi hafta'),date:t('on ','tarih: ')+(x.when||'—')})[x.point];
  const rows=[[t('Rating compared','Karşılaştırılan puan'),f(A.value)+' <small>('+pl(A)+')</small>',f(B.value)+' <small>('+pl(B)+')</small>',better(A.value,B.value)],[t('Elo at year end','Yıl sonu Elo'),f(A.elo),f(B.elo),better(A.elo,B.elo)],[t('Highest Elo that year','O yılın en yüksek Elo\'su'),f(A.peak)+(A.peakWeek?' <small>('+A.peakWeek+')</small>':''),f(B.peak)+(B.peakWeek?' <small>('+B.peakWeek+')</small>':''),better(A.peak,B.peak)],
-   [t('Rank among the year\'s rated clubs','O yılki sıralama'),A.rank?'#'+A.rank+' / '+A.of:'—',B.rank?'#'+B.rank+' / '+B.of:'—',better(A.rank,B.rank,false)],
-   [t('Against that year\'s top 20 average','O yılın ilk 20 ortalamasına göre'),sg(A.vsTop20),sg(B.vsTop20),better(A.vsTop20,B.vsTop20)]];
+   [t('Rank at year end, among the year\'s rated clubs','Yıl sonu sıralaması (o yıl puanı olan kulüpler)'),A.rank?'#'+A.rank+' / '+A.of:'—',B.rank?'#'+B.rank+' / '+B.of:'—',better(A.rank,B.rank,false)],
+   [t('Against that year\'s year-end top 20 average','O yılın yıl sonu ilk 20 ortalamasına göre'),sg(A.vsTop20),sg(B.vsTop20),better(A.vsTop20,B.vsTop20)]];
   const lbl=x=>x.name+' '+x.y;
   const gap=A.vsTop20!=null&&B.vsTop20!=null?A.vsTop20-B.vsTop20:null,rawGap=A.value!=null&&B.value!=null?A.value-B.value:null;
  let html='';

@@ -106,8 +106,12 @@ for (const league of SIM_LEAGUES) {
     const watch = contenders.filter(i => i === h || i === a);
     if (!watch.length) return;
     const odds = [1, 0.5, 0].map(r => run({[k]: r}));
+    // Swings are rounded once, from the unrounded shares, as the importance index rounds its own: the
+    // same match then shows the same swing in both lists (it showed 17.4 and 17.5 before).
+    const r4 = x => Math.round(x * 10000) / 10000;
     keyMatches.push({home: m.home.id, away: m.away.id, date: m.date, round: m.round,
-      title: Object.fromEntries(contenders.map(i => [teams[i].providerId, odds.map(res => Math.round(share(res, ci[i], [1]) * 1000) / 1000)]))});
+      title: Object.fromEntries(contenders.map(i => [teams[i].providerId, odds.map(res => r4(share(res, ci[i], [1])))])),
+      swing: Object.fromEntries(contenders.map(i => { const v = odds.map(res => share(res, ci[i], [1])); return [teams[i].providerId, r4(Math.max(...v) - Math.min(...v))]; }))});
   });
   // Zones from the official table: ranks sharing a description (title, Europe, relegation...).
   const zones = [];
@@ -130,7 +134,7 @@ for (const league of SIM_LEAGUES) {
     const byZone = {};
     for (const z of zoneSets) {
       let moved = 0;
-      for (let i = 0; i < n; i++) { const dlt = share(hw, ci[i], z.ranks) - share(aw, ci[i], z.ranks); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.key, swing: Math.round(dlt * 1000) / 1000}; }
+      for (let i = 0; i < n; i++) { const dlt = share(hw, ci[i], z.ranks) - share(aw, ci[i], z.ranks); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.key, swing: Math.round(dlt * 10000) / 10000}; }
       byZone[z.key] = Math.round(moved / 2 * 1000) / 1000; if (moved / 2 > total) { total = moved / 2; zoneMax = z.key; }
     }
     importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, homeArchive: teams[left[k][0]].archiveId, awayArchive: teams[left[k][1]].archiveId,

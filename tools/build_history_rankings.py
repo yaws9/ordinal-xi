@@ -98,7 +98,18 @@ def main():
     for w, tid in leader.items():
         weeks_no1[tid] += 1
     number_one = sorted(({'id': t, 'name': names[t], 'country': country[t], 'weeks': n} for t, n in weeks_no1.items()), key=lambda x: -x['weeks'])
-    out = {'through': wk(last_week), 'bands': BANDS, 'dynasties': dyn, 'numberOne': number_one}
+    # By decade: weeks at No. 1 per country, and how many clubs of each country the archive rates
+    # that decade (coverage changes over time, so a country's share is read against it).
+    decades, rated = defaultdict(lambda: defaultdict(int)), defaultdict(lambda: defaultdict(set))
+    for w, tid in leader.items():
+        decades[str(int(wk(w)[:4]) // 10 * 10)][country[tid]] += 1
+    for tid, s in series.items():
+        for w in s:
+            rated[str(int(wk(w)[:4]) // 10 * 10)][country[tid]].add(tid)
+    by_decade = {d: {'numberOne': dict(sorted(v.items(), key=lambda kv: -kv[1])),
+                     'clubsRated': {c: len(rated[d][c]) for c in ('england', 'spain', 'italy', 'germany', 'france', 'netherlands', 'portugal', 'turkey', 'brazil', 'argentina')}}
+                 for d, v in sorted(decades.items())}
+    out = {'through': wk(last_week), 'bands': BANDS, 'dynasties': dyn, 'numberOne': number_one, 'numberOneByDecade': by_decade}
     (WEB / 'history-rankings.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
     (WEB / 'ordinal-index.json').write_text(json.dumps({'through': wk(last_week), 'bands': BANDS, 'clubs': index}, ensure_ascii=False, separators=(',', ':')))
     print(f"history rankings: {len(index)} clubs indexed, dynasties {[len(v) for v in dyn.values()]}, {len(number_one)} number ones")

@@ -81,13 +81,16 @@ def tier(comp):
     return int(comp.rsplit('-', 1)[1]) if comp[-2:-1] == '-' and comp[-1].isdigit() else 1
 
 
-def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margin_cap=None, pull='country', moves=None, breaks=None, drop=0.0):
+def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margin_cap=None, pull='country', moves=None, breaks=None, drop=0.0, since=None):
     """pull='country' (v3): every club's own rating x(1-regress) on 1 July, i.e. toward its country's level.
     pull='division' (v4): at the first league match of its league's new season, a club moves `regress` of
     the way toward the average of its current division (seasons follow each league's own calendar).
     pull='previous': the same toward the division it played in last season. `moves`, if a list, collects
     (direction, expected, actual) for the first 10 league matches after a change of division."""
-    """Pre-match estimates of every scored match: (day, competition, home E, outcome 0/1/2, home ident, away ident)."""
+    """Pre-match estimates of every scored match: (day, competition, home E, outcome 0/1/2, home ident, away ident,
+    kind, home country, away country); kind is 'cross' for a match between clubs of two countries, 'lower' for a
+    domestic match below the top division, else ''. `since` (default FROM) is the first year scored."""
+    since = since or FROM
     rating, league = defaultdict(float), defaultdict(float)
     home_hist = defaultdict(lambda: deque(maxlen=20))
     seen = defaultdict(int)
@@ -141,8 +144,9 @@ def replay(rows, cup_home=0.0, margin=False, regress=0.0, penalties=False, margi
             home += max(-30, min(30, 200 * sum(home_hist[h]) / (20 + len(home_hist[h]))))
         diff = rating[h] - rating[a] + league[hc] - league[ac] + home
         e = 1 / (1 + 10 ** (-diff / 400))
-        if day.year >= FROM and seen[h] >= 10 and seen[a] >= 10 and ft != 'P':
-            out.append((day.isoformat(), comp, e, 0 if gh > ga else 1 if gh == ga else 2, h, a))
+        if day.year >= since and seen[h] >= 10 and seen[a] >= 10 and ft != 'P':
+            kind = 'cross' if cross else 'lower' if level == 'national' and comp and tier(comp) > 1 else ''
+            out.append((day.isoformat(), comp, e, 0 if gh > ga else 1 if gh == ga else 2, h, a, kind, hc, ac))
         if moves is not None and level == 'national' and ft != 'P':
             for t, ex, res in ((h, e, y), (a, 1 - e, 1 - y)):
                 mv = moved.get(t)
@@ -166,12 +170,13 @@ def probs(day, e):
     return [e - d / 2, d, 1 - e - d / 2]
 
 
-def groups_of(day, comp):
+def groups_of(day, comp, kind=''):
     y = int(day[:4])
     keys = ['all'] + [k for k, (a, b) in PERIODS.items() if a <= y <= b]
     if comp in CUPS: keys.append('cups')
     if comp in TOP10: keys.append('top10')
     if comp in TOP5: keys.append('top5')
+    if kind: keys.append(kind)
     m, d = int(day[5:7]), int(day[8:10])
     if (m in (7, 8) or (m == 9 and d <= 15)) and comp not in CUPS: keys.append('season start')
     return keys
@@ -180,16 +185,21 @@ def groups_of(day, comp):
 def score(preds, prior=None):
     acc = defaultdict(lambda: [0, 0, 0.0, 0.0, 0.0])        # matches, hits, brier, log loss, base-rate brier
     years = defaultdict(lambda: [0, 0, 0.0, 0.0, 0.0])
-    for day, comp, e, o, _, _ in preds:
+    fav = [0, 0.0, 0.0]                                  # favourite (E or 1-E >= 0.70): matches, expected, actual
+    for day, comp, e, o, _, _, kind, *_ in preds:
         p = probs(day, e)
+        if max(e, 1 - e) >= 0.7:
+            fav[0] += 1; fav[1] += max(e, 1 - e); fav[2] += (1, .5, 0)[o] if e >= .5 else (0, .5, 1)[o]
         b = sum((p[i] - (i == o)) ** 2 for i in range(3)); ll = -math.log(max(p[o], 1e-9))
         hit = max(range(3), key=lambda i: p[i]) == o
         nb = sum((prior[i] - (i == o)) ** 2 for i in range(3)) if prior else 0.0
-        for row in [acc[k] for k in groups_of(day, comp)] + [years[day[:4]]]:
+        for row in [acc[k] for k in groups_of(day, comp, kind)] + [years[day[:4]]]:
             row[0] += 1; row[1] += hit; row[2] += b; row[3] += ll; row[4] += nb
     fmt = lambda r: {'matches': r[0], 'hitRate': round(r[1] / r[0], 4), 'brier': round(r[2] / r[0], 5),
                      'logLoss': round(r[3] / r[0], 5), **({'baselineBrier': round(r[4] / r[0], 5)} if prior else {})}
-    return {k: fmt(v) for k, v in acc.items()}, {k: fmt(v) for k, v in sorted(years.items())}
+    out = {k: fmt(v) for k, v in acc.items()}
+    out['favourites'] = {'matches': fav[0], 'expected': round(fav[1] / fav[0], 4), 'actual': round(fav[2] / fav[0], 4)}
+    return out, {k: fmt(v) for k, v in sorted(years.items())}
 
 
 def move_bias(mv):
@@ -202,6 +212,26 @@ def move_bias(mv):
     return out
 
 
+def league_bias(preds, min_matches=300):
+    """Are a country's clubs rated right against the rest of the world? Over matches between clubs of
+    two countries (mostly European cups), the mean of (actual - expected score) for each country's
+    clubs, overall and by decade. Near zero: the country's level is right. Negative: its clubs are
+    rated too high (they score less than the ratings expect). 95% interval from the match spread."""
+    acc = defaultdict(lambda: defaultdict(list))
+    for day, _, e, o, _, _, kind, hc, ac in preds:
+        if kind != 'cross' or not hc or not ac: continue
+        r = (1, .5, 0)[o] - e
+        dec = str((int(day[:4]) - 1976) // 10 * 10 + 1976)
+        for c, x in ((hc, r), (ac, -r)):
+            acc[c]['all'].append(x); acc[c][dec].append(x)
+            if int(day[:4]) >= 2015: acc[c]['2015+'].append(x)
+    def stat(x):
+        m = sum(x) / len(x); sd = math.sqrt(sum((v - m) ** 2 for v in x) / len(x))
+        return {'matches': len(x), 'bias': round(m, 4), 'ci95': round(1.96 * sd / math.sqrt(len(x)), 4)}
+    return {c: {k: stat(v) for k, v in sorted(g.items()) if len(v) >= 30}
+            for c, g in sorted(acc.items(), key=lambda kv: -len(kv[1]['all'])) if len(g['all']) >= min_matches}
+
+
 def check_published(preds):
     """The production replay must reproduce the expectations stored in the published archive."""
     stored = {}
@@ -211,7 +241,7 @@ def check_published(preds):
             if m[0] >= f'{FROM}' and m[3] == 'H' and m[8] is not None:
                 stored[(m[0], me, m[10])] = m[8]
     worst, compared = 0.0, 0
-    for day, _, e, _, h, a in preds:
+    for day, _, e, _, h, a, *_ in preds:
         s = stored.get((day, ident(h), ident(a)))
         if s is not None:
             compared += 1; worst = max(worst, abs(s - e))
@@ -249,7 +279,7 @@ def main(src):
     prior = [c / len(prod) for c in counts]
     groups, years = score(prod, prior)
     buckets = defaultdict(lambda: [0, 0.0, 0.0]); pred_draw = 0.0
-    for day, _, e, o, _, _ in prod:
+    for day, _, e, o, *_ in prod:
         b = buckets[min(9, int(e * 10))]; b[0] += 1; b[1] += e; b[2] += (1, .5, 0)[o]
         pred_draw += probs(day, e)[1]
     every = set()
@@ -269,8 +299,8 @@ def main(src):
     }
     keys = {(x[0], x[4], x[5]) for x in prod}
     def per_match(preds):
-        return [sum((p[i] - (i == o)) ** 2 for i in range(3)) for day, _, e, o, _, _ in preds for p in [probs(day, e)]]
-    variants, first = [], None
+        return [sum((p[i] - (i == o)) ** 2 for i in range(3)) for day, _, e, o, *_ in preds for p in [probs(day, e)]]
+    variants, first, prev_model = [], None, None
     for name, kw in VARIANTS:
         mv = moves if kw == PRODUCTION else []
         preds = prod if kw == PRODUCTION else [x for x in replay(rows, **kw, moves=mv) if (x[0], x[4], x[5]) in keys]
@@ -280,22 +310,38 @@ def main(src):
         # Paired difference against model v1 on the same matches: mean and 95% interval half-width.
         sig = {}
         acc = defaultdict(lambda: [0, 0.0, 0.0])
-        for (day, comp, *_), x, y in zip(preds, b, first):
-            for k in groups_of(day, comp):
+        for (day, comp, _, _, _, _, kind, *_), x, y in zip(preds, b, first):
+            for k in groups_of(day, comp, kind):
                 a = acc[k]; a[0] += 1; a[1] += x - y; a[2] += (x - y) ** 2
         for k, (n, s1, s2) in acc.items():
+            if n < 2: continue
             m = s1 / n; sd = math.sqrt(max(s2 / n - m * m, 0))
             sig[k] = round(1.96 * sd / math.sqrt(n), 5)
-        variants.append({'variant': name, **{k: v for k, v in kw.items() if k != 'breaks'}, 'scores': res, 'ci95': sig, 'moves': move_bias(mv)})
+        # Each published model against the one before it, on the same matches (mean difference, 95% interval).
+        vs_prev = None
+        if name.startswith('model v') and prev_model is not None:
+            acc2 = defaultdict(lambda: [0, 0.0, 0.0])
+            for (day, comp, _, _, _, _, kind, *_), x, y in zip(preds, b, prev_model[1]):
+                for k in groups_of(day, comp, kind):
+                    a = acc2[k]; a[0] += 1; a[1] += x - y; a[2] += (x - y) ** 2
+            vs_prev = {'model': prev_model[0], **{k: {'diff': round(s1 / n, 5), 'ci95': round(1.96 * math.sqrt(max(s2 / n - (s1 / n) ** 2, 0)) / math.sqrt(n), 5)}
+                                                   for k, (n, s1, s2) in acc2.items() if n >= 2}}
+        if name.startswith('model v'): prev_model = (name.split(':')[0], b)
+        variants.append({'variant': name, **{k: v for k, v in kw.items() if k != 'breaks'}, 'scores': res, 'ci95': sig, 'moves': move_bias(mv), **({'vsPrevious': vs_prev} if vs_prev else {})})
         print(name, {k: res[k]['brier'] for k in ('all', 'tune', 'select', 'check', 'cups')}, flush=True)
     base = variants[0]['scores']
     for v in variants:
-        v['vsV1'] = {k: round(v['scores'][k]['brier'] - base[k]['brier'], 5) for k in base if k in v['scores']}
+        v['vsV1'] = {k: round(v['scores'][k]['brier'] - base[k]['brier'], 5) for k in base if k in v['scores'] and 'brier' in base[k]}
     assert all(v['scores']['all']['matches'] == len(prod) for v in variants), 'variants scored on different matches'
     gate = move_bias(moves)
     if any(abs(g['bias']) > GATE for g in gate.values()):
         sys.exit(f'evaluate.py: clubs changing division are miscalibrated {gate}; nothing written')
     backtest['divisionChanges'] = {**gate, 'gate': GATE}
+    # Country levels: the production rules over every cross-country club match since 1976.
+    backtest['leagueBias'] = league_bias(replay(rows, **PRODUCTION, since=1976))
+    for c in ('england', 'spain', 'italy', 'germany', 'france', 'portugal', 'netherlands', 'turkey'):
+        b = backtest['leagueBias'].get(c, {})
+        print('league bias', c, {k: (v['bias'], v['ci95'], v['matches']) for k, v in b.items()}, flush=True)
     (WEB / 'method').mkdir(exist_ok=True)
     (WEB / 'method' / 'backtest.json').write_text(json.dumps(backtest, separators=(',', ':')))
     (WEB / 'method' / 'experiments.json').write_text(json.dumps({'date': date.today().isoformat(), 'model': MODEL_VERSION,

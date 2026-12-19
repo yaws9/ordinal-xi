@@ -490,8 +490,8 @@ function modelNotice(){
  const t=atlasTranslate;if(new Date().toISOString().slice(0,10)>MODEL_NOTICE.until||location.pathname.startsWith('/changelog/'))return;
  try{if(localStorage.getItem('ordinal:notice')===MODEL_NOTICE.id)return}catch{}
  const bar=chromeEl('div','modelNotice');bar.setAttribute('role','note');
- const txt=chromeEl('span','',t('Model v4 (20 Dec 2026): all ratings were recalculated, so numbers may differ from what you saw before. ','Model v4 (20 Ara 2026): bütün puanlar yeniden hesaplandı; sayılar önceki gördüklerinizden farklı olabilir. '));
- const a=chromeEl('a','',t('What changed','Ne değişti'));a.href=withLang('/changelog/');
+ const txt=chromeEl('span','',t('Model v4 released · ','Model v4 yayında · '));txt.title=t('20 Dec 2026: all ratings recalculated','20 Ara 2026: bütün puanlar yeniden hesaplandı');
+ const a=chromeEl('a','',t('See changes','Değişiklikler'));a.href=withLang('/changelog/');
  const x=chromeEl('button','',  '×');x.type='button';x.setAttribute('aria-label',t('Close','Kapat'));x.onclick=()=>{bar.remove();try{localStorage.setItem('ordinal:notice',MODEL_NOTICE.id)}catch{}};
  bar.append(txt,a,x);document.querySelector('body>header')?.after(bar);
 }
