@@ -129,3 +129,21 @@
 .live-row .prematch-note,.live-row .elo-swing{display:block;grid-column:1/-1;color:#59665f;font-size:12.5px;margin-top:2px}
 .bestHit{background:#eef2ec;border-left:3px solid #d8c6a0}
 .kindNote{color:#59665f;max-width:820px;margin:-.4rem 0 1rem;font-size:15px}.pctTag{display:block;color:#87513e;font-size:11px;white-space:nowrap}
+/* The Daily Ordinal */
+.dailyBox{margin:0 0 18px;padding:14px 18px;background:#fff;border-left:3px solid #d8c6a0;border-radius:2px}
+.dailyBox h2{font:600 13px var(--sans,Arial,sans-serif);letter-spacing:.14em;text-transform:uppercase;color:#87513e;margin:0 0 8px}
+.dailyList{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.dailyList li{font:500 17px/1.35 var(--serif,Georgia,serif)}.dailyList a{color:#173b32;text-decoration:none}.dailyList a:hover{text-decoration:underline}
+.dailyStamp{display:block;margin-top:8px;color:#59665f}
+.dailyRows{margin:0;padding:0;list-style:none}.dailyRows li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #eef0ea;font-size:15px}
+.dailyRows a{color:#173b32;text-decoration:none;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dailyVal{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}.dailyVal.up{color:#1d6b3a}.dailyVal.down{color:#9b2f22}
+.bigMatch{flex-direction:column;gap:0!important}.bigMatch small{color:#59665f}
+/* Editorial tightening: smaller page title, square corners, denser tables */
+main .intro{margin:20px 0 16px}
+main .intro h1{font-size:clamp(30px,4.2vw,52px)}
+.board,.side,.snapFact,.filterPanel,.searchHit,.cmpSide{border-radius:3px}
+.profileTabs a,.rankKinds button{border-radius:3px}
+.board table td,.board table th{padding-top:.42rem;padding-bottom:.42rem}
+#rankTitle{font-size:20px}
+.snapFact strong,.dailyVal,.board td{font-variant-numeric:lining-nums tabular-nums}

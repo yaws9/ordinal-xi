@@ -117,6 +117,7 @@ function labels(){
  }));
  document.querySelector('.chartcard').before(document.querySelector('.layout'));
  homeIntro();
+ if(!place&&mode==='clubs')dailyOrdinal();
  if(!place&&!national){
   const shortcuts=document.createElement('nav');
   shortcuts.className='competitionShortcuts';
@@ -260,6 +261,31 @@ function mobileFormPicker(){
  const table=$('rows').closest('table');const apply=()=>{table.dataset.form=sel.value;try{localStorage.setItem('ordinal:formPick',sel.value)}catch{}};
  sel.value=String(saved);sel.onchange=apply;apply();
  document.querySelector('.boardhead').append(sel);
+}
+// The Daily Ordinal: headlines and movers (tools/daily.mjs, refreshed with the simulation every 2 hours).
+async function dailyOrdinal(){
+ let d;try{const r=await fetch('/api/db/daily');if(!r.ok)return;d=await r.json()}catch{return}
+ const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+ const a=(text,href)=>{const x=el('a','',text);x.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;return x};
+ const tr=atlasLocale==='tr';
+ if(d.headlines?.length){
+  const box=el('section','dailyBox');box.id='daily';box.append(el('h2','',t('The Daily Ordinal','The Daily Ordinal')));
+  const list=el('ul','dailyList');for(const h of d.headlines){const li=el('li');li.append(a(tr?h.tr:h.en,h.href||'/'));list.append(li)}
+  box.append(list,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));
+  document.querySelector('.layout').before(box);
+ }
+ const aside=document.querySelector('.layout aside');if(!aside)return;
+ const side=(title,items)=>{if(!items.length)return null;const s=el('section','side dailySide');s.append(el('h2','',title));const ol=el('ol','dailyRows');for(const it of items)ol.append(it);s.append(ol);return s};
+ const row=(label,href,value,cls)=>{const li=el('li');li.append(a(label,href),el('span','dailyVal'+(cls?' '+cls:''),value));return li};
+ const sg=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(1);
+ const blocks=[
+  side(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up'))),
+  side(t('Biggest fallers · 7 days','En çok düşenler · 7 gün'),(d.fallers||[]).map(m=>row(m.name,m.href,sg(m.change),'down'))),
+  side(t('Near their all-time high','Zirvesine yakın'),(d.nearPeaks||[]).map(p=>row(p.name,p.href,p.gap<=0?t('new high','yeni zirve'):'−'+p.gap.toFixed(1)))),
+  side(t('Biggest matches ahead','Öne çıkan maçlar'),(d.bigMatches||[]).map(m=>{const li=el('li','bigMatch');li.append(el('span','',m.home+' – '+m.away),el('small','',new Intl.DateTimeFormat(atlasLocale,{weekday:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(m.date))+' · '+m.probs.join(' / ')+'%'));return li})),
+  side(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((x,y)=>x.p-y.p).slice(0,6).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,(r.p*100).toFixed(r.p>=.995?0:1)+'%')))
+ ].filter(Boolean);
+ aside.prepend(...blocks);
 }
 function homeIntro(){
  if(document.getElementById('introLine'))return;

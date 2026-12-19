@@ -21,6 +21,11 @@ export async function dbRoute(request,env){
   return o?json(await o.json(),200,'public, max-age=600'):json({error:'not_found'},404,'public, max-age=60');
  }
  // Season simulation: inputs (fixtures + table, compact) and the latest simulated outcome.
+ // The Daily Ordinal: headlines and movers, written by the season-sim workflow (tools/daily.mjs).
+ if(kind==='daily'){
+  const o=await env.BUCKET.get('daily.json');
+  return o?json(await o.json(),200,'public, max-age=300'):json({error:'not_found'},404,'public, max-age=60');
+ }
  if(kind==='sim'||kind==='sim-source'){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
   const o=await env.BUCKET.get((kind==='sim'?'sim/':'sim-source/')+lid+'.json');

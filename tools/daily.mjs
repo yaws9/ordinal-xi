@@ -1,0 +1,99 @@
+// The Daily Ordinal: rule-based headlines and movers for the home page, from data the site
+// already has. Run by the season-sim workflow after the simulation (needs its sim-out files):
+//   node tools/daily.mjs SIM_DIR OUT_FILE [BASE]
+// Rules (each needs a real number behind it, nothing is invented):
+//   new all-time high · near an all-time high (≤ 15 Elo) · biggest weekly rise and fall ·
+//   biggest climb in the European ranking this week · upset of the week · Europe's number one ·
+//   title races from the season simulation · today's biggest matches by combined Elo.
+import fs from 'node:fs';
+
+const [SIM = 'sim-out', OUT = 'daily.json', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
+const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
+const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)));
+const DAY = 86400000, now = Date.now(), iso = t => new Date(t).toISOString().slice(0, 10), weekAgo = iso(now - 7 * DAY);
+const f1 = v => v.toFixed(1), pct = p => (p * 100).toFixed(p >= 0.995 ? 0 : 1) + '%';
+const ordinal = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
+
+const live = await get('/api/elo/live');
+const rows = live.clubs.rows, name = new Map(rows.map(r => [r[6], r[0]])), eloNow = new Map(rows.map(r => [r[6], r[2]]));
+const globalJs = fs.readFileSync(new URL('../web/global.js', import.meta.url), 'utf8');
+const uefa = new Set(globalJs.match(/federationCountries=\{\s*uefa:'([^']+)'/)[1].split(' '));
+const catalog = read('web/history/clubs/teams.json'), country = new Map(catalog.map(c => [c[0], c[2]]));
+const year = Math.max(...fs.readdirSync(new URL('../web/', import.meta.url)).filter(f => /^clubs-\d{4}\.json$/.test(f)).map(f => +f.slice(6, 10)));
+const snap = read(`web/clubs-${year}.json`), ranked = snap.rows.map(r => r[6]);
+const slugs = fs.existsSync(new URL('../slugs.json', import.meta.url)) ? read('slugs.json').clubs : {};
+const link = id => slugs[id] ? '/teams/' + slugs[id] + '/' : '/team/?type=clubs&id=' + id;
+
+// Elo change over the last 7 days: archived matches in the window plus live results since.
+const change = new Map();
+for (const id of ranked) {
+  let d = 0;
+  try { for (const m of read(`web/matches/clubs/${id}.json`)) if (m[0] > weekAgo && m[0] <= live.clubs.baselineDate && m[6] != null) d += m[6]; } catch {}
+  change.set(id, d);
+}
+for (const a of live.clubs.applied || []) if (a.date > weekAgo) for (const [id, v] of [[a.homeId, a.homeDelta], [a.awayId, a.awayDelta]]) if (change.has(id)) change.set(id, change.get(id) + v);
+const movers = ranked.filter(id => eloNow.has(id) && (eloNow.get(id) >= 1600)).map(id => ({id, name: name.get(id), elo: +f1(eloNow.get(id)), change: +f1(change.get(id)), href: link(id)}));
+const risers = [...movers].sort((a, b) => b.change - a.change).filter(m => m.change > 0).slice(0, 5);
+const fallers = [...movers].sort((a, b) => a.change - b.change).filter(m => m.change < 0).slice(0, 5);
+
+// European ranking now and a week ago.
+const euro = ranked.filter(id => uefa.has(country.get(id)) && eloNow.has(id));
+const rankBy = f => new Map([...euro].sort((a, b) => f(b) - f(a)).map((id, i) => [id, i + 1]));
+const rankNow = rankBy(id => eloNow.get(id)), rankThen = rankBy(id => eloNow.get(id) - change.get(id));
+const climbs = euro.filter(id => rankNow.get(id) <= 40).map(id => ({id, from: rankThen.get(id), to: rankNow.get(id)})).filter(c => c.from - c.to >= 3).sort((a, b) => (b.from - b.to) - (a.from - a.to));
+
+// All-time highs (weekly closes in the archive) against today's live Elo.
+const peaks = read('web/peaks-clubs.json').rows;
+const near = peaks.filter(p => eloNow.has(p[0]) && p[3] >= 1700).map(p => ({id: p[0], name: name.get(p[0]) || p[1], elo: +f1(eloNow.get(p[0])), peak: p[3], week: p[4], gap: +f1(p[3] - eloNow.get(p[0])), href: link(p[0])}))
+  .filter(p => p.gap <= 15).sort((a, b) => a.gap - b.gap).slice(0, 6);
+
+// Upset of the week: the lowest pre-match chance that still won.
+const upsets = (live.clubs.applied || []).filter(a => a.date > weekAgo).map(a => {
+  const [, , , gh, ga] = a.fingerprint.split('|').map(Number);
+  if (gh === ga) return null;
+  const homeWon = gh > ga, chance = homeWon ? a.expectedHome : 1 - a.expectedHome;
+  return {winner: homeWon ? a.homeId : a.awayId, loser: homeWon ? a.awayId : a.homeId, score: homeWon ? `${gh}–${ga}` : `${ga}–${gh}`, chance, date: a.date};
+}).filter(u => u && name.get(u.winner) && name.get(u.loser)).sort((a, b) => a.chance - b.chance);
+
+// Title races from this run of the simulation.
+const LEAGUE = {39: 'Premier League', 140: 'LaLiga', 135: 'Serie A', 78: 'Bundesliga', 61: 'Ligue 1', 94: 'Liga Portugal', 88: 'Eredivisie', 144: 'Pro League', 203: 'Süper Lig', 197: 'Super League'};
+const races = [];
+for (const [lid, lname] of Object.entries(LEAGUE)) {
+  let s; try { s = JSON.parse(fs.readFileSync(`${SIM}/${lid}.json`)); } catch { continue; }
+  const t = [...s.teams].sort((a, b) => b.positions[0] - a.positions[0]);
+  const past = (s.history || []).filter(h => Date.parse(h.date) <= now - 6.5 * DAY).at(-1);
+  races.push({league: +lid, name: lname, leader: t[0].name, leaderId: t[0].archiveId, p: t[0].positions[0], second: t[1]?.name, p2: t[1]?.positions[0] || 0,
+    weekChange: past ? t[0].positions[0] - (past.title[t[0].providerId] || 0) : null});
+}
+
+// Today's and tomorrow's biggest matches by combined Elo, with the pre-match estimate.
+const big = [];
+for (const d of [iso(now), iso(now + DAY)]) {
+  let day; try { day = await get('/api/fixtures?date=' + d); } catch { continue; }
+  for (const m of day.fixtures || []) if (m.status === 'NS' && m.prediction && Date.parse(m.date) > now) {
+    const p = m.prediction, e = p.expectedHome, dr = 4 * p.drawRate * e * (1 - e);
+    big.push({home: m.home.name, away: m.away.name, league: m.league.name, date: m.date, sum: p.homeElo + p.awayElo, probs: [e - dr / 2, dr, 1 - e - dr / 2].map(x => Math.round(x * 100)),
+      homeHref: link(p.homeId), awayHref: link(p.awayId)});
+  }
+}
+big.sort((a, b) => b.sum - a.sum);
+
+// Headlines, most newsworthy first; each in English and Turkish.
+const H = [];
+const add = (en, tr, href) => H.push({en, tr, href});
+for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && p[3] >= 1700).slice(0, 2))
+  add(`${name.get(p[0])} reach their highest Elo ever: ${f1(eloNow.get(p[0]))}, above the ${f1(p[3])} of ${p[4].slice(0, 7)}.`, `${name.get(p[0])} tarihinin en yüksek Elo seviyesinde: ${f1(eloNow.get(p[0]))} (önceki zirve ${f1(p[3])}, ${p[4].slice(0, 7)}).`, link(p[0]));
+if (risers[0] && risers[0].change >= 8) add(`${risers[0].name} gain ${f1(risers[0].change)} Elo this week, the biggest rise among top clubs.`, `Haftanın yükselişi: ${risers[0].name}, +${f1(risers[0].change)} Elo.`, risers[0].href);
+if (fallers[0] && fallers[0].change <= -8) add(`${fallers[0].name} drop ${f1(-fallers[0].change)} Elo in a week.`, `Haftanın düşüşü: ${fallers[0].name}, −${f1(-fallers[0].change)} Elo.`, fallers[0].href);
+if (climbs[0]) { const c = climbs[0]; add(`${name.get(c.id)} climb from ${ordinal(c.from)} to ${ordinal(c.to)} in Europe this week.`, `${name.get(c.id)}: bu hafta Avrupa sıralamasında ${c.from}. sıradan ${c.to}. sıraya.`, link(c.id)); }
+if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0]; add(`Upset of the week: ${name.get(u.winner)} beat ${name.get(u.loser)} ${u.score} with a ${pct(u.chance)} pre-match chance.`, `Haftanın sürprizi: ${name.get(u.winner)} – ${name.get(u.loser)}: ${u.score}. Kazananın maç öncesi ihtimali: ${pct(u.chance)}.`, link(u.winner)); }
+const topEuro = [...euro].sort((a, b) => eloNow.get(b) - eloNow.get(a));
+if (topEuro.length > 1) add(`${name.get(topEuro[0])} remain Europe's highest-rated club, ${f1(eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]))} Elo ahead of ${name.get(topEuro[1])}.`, `Avrupa'nın en yüksek puanlı kulübü: ${name.get(topEuro[0])}. İkinci sıradaki ${name.get(topEuro[1])} ile fark ${f1(eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]))} Elo.`, link(topEuro[0]));
+const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
+if (swing) add(`${swing.name}: ${swing.leader}'s title chance ${swing.weekChange > 0 ? 'rises' : 'falls'} to ${pct(swing.p)} (${swing.weekChange > 0 ? '+' : '−'}${f1(Math.abs(swing.weekChange) * 100)} points in a week).`, `${swing.name}: lider aday ${swing.leader}, şampiyonluk ihtimali ${pct(swing.p)} (bir haftada ${swing.weekChange > 0 ? '+' : '−'}${f1(Math.abs(swing.weekChange) * 100)} puan).`, '/sim/?league=' + swing.league);
+const close = races.filter(r => r.p < 0.6).sort((a, b) => a.p - b.p)[0];
+if (close) add(`The tightest title race is in the ${close.name}: ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`, `En çekişmeli şampiyonluk yarışı: ${close.name} — ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`, '/sim/?league=' + close.league);
+
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races};
+fs.writeFileSync(OUT, JSON.stringify(out));
+console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));
