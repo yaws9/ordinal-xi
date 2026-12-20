@@ -90,13 +90,20 @@ export async function dbRoute(request,env){
   return json({team:arg,forecasts:results},200,'public, max-age=300');
  }
  if(kind==='performance'){
-  const {results}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.home_goals hg,f.away_goals ag,f.league_id lg
-    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status IN ('FT','AET') AND f.home_goals IS NOT NULL`).all();
-  const {results:waiting}=await env.DB.prepare(`SELECT l.model,count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status NOT IN ('FT','AET','PEN','CANC','ABD','AWD','WO') GROUP BY l.model`).all();
-  const pendingByModel=Object.fromEntries(waiting.map(w=>[w.model,w.n])),pending=waiting.reduce((a,w)=>a+w.n,0);
+  // One scan of the forecast log, kept in R2 for 3 hours: each request used to run three joins
+  // (~130,000 rows read) and the endpoint alone took most of D1's free 5 million rows a day.
+  const KEY='cache/performance.json',MAX=3*3600000;
+  const o=await env.BUCKET.get(KEY).catch(()=>null),cached=o?await o.json():null;
+  if(cached&&Date.now()-Date.parse(cached.generatedAt)<MAX)return json(cached,200,'public, max-age=600');
+  let all;try{({results:all}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
+    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id`).all())}catch(e){if(cached)return json(cached,200,'public, max-age=300');throw e}
+  const DONE=new Set(['FT','AET','PEN','CANC','ABD','AWD','WO']),pendingByModel={};let pens=0;
+  for(const r of all){if(!DONE.has(r.st))pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;if(r.st==='PEN')pens++}
+  const pending=Object.values(pendingByModel).reduce((a,n)=>a+n,0);
   // Same rule as the archive test: matches decided on penalties are left out.
-  const {results:[pens]}=await env.DB.prepare(`SELECT count(*) n FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE f.status='PEN'`).all();
-  return json({generatedAt:new Date().toISOString(),pending,pendingByModel,shootouts:pens?.n||0,...scoreForecasts(results)},200,'public, max-age=600');
+  const out={generatedAt:new Date().toISOString(),pending,pendingByModel,shootouts:pens,...scoreForecasts(all.filter(r=>(r.st==='FT'||r.st==='AET')&&r.hg!=null))};
+  await env.BUCKET.put(KEY,JSON.stringify(out),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
+  return json(out,200,'public, max-age=600');
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);
