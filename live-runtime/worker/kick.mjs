@@ -7,6 +7,12 @@
 const REPO = 'yaws9/ordinal-xi', STATE = 'state/kick.json', MIN = 60000;
 export async function kickSimulation(env, now = Date.now()) {
   if (!env.GH_DISPATCH_TOKEN || !env.BUCKET) return {skipped: 'no_token'};
+  // Once per token: a harmless read proves the token works (status shown in /api/db/status).
+  const st0 = await env.BUCKET.get(STATE).then(o => o ? o.json() : {}).catch(() => ({}));
+  if (!st0.checked) {
+    const c = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/season-sim.yml`, {headers: {authorization: 'Bearer ' + env.GH_DISPATCH_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'ordinal-xi-worker'}});
+    await env.BUCKET.put(STATE, JSON.stringify({...st0, checked: now, tokenStatus: c.status}));
+  }
   const sim = await env.BUCKET.head('sim/203.json');
   const age = sim ? now - sim.uploaded.getTime() : Infinity;
   if (age < 150 * MIN) return {skipped: 'fresh', ageMin: Math.round(age / MIN)};
@@ -15,6 +21,7 @@ export async function kickSimulation(env, now = Date.now()) {
   const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/season-sim.yml/dispatches`, {method: 'POST',
     headers: {authorization: 'Bearer ' + env.GH_DISPATCH_TOKEN, accept: 'application/vnd.github+json', 'user-agent': 'ordinal-xi-worker', 'content-type': 'application/json'},
     body: JSON.stringify({ref: 'main'})});
-  await env.BUCKET.put(STATE, JSON.stringify({at: now, status: r.status, ageMin: Math.round(age / MIN)}));
+  const prev = await env.BUCKET.get(STATE).then(o => o ? o.json() : {}).catch(() => ({}));
+  await env.BUCKET.put(STATE, JSON.stringify({...prev, at: now, status: r.status, ageMin: Math.round(age / MIN)}));
   return {kicked: r.status, ageMin: Math.round(age / MIN)};
 }

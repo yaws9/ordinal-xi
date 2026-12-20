@@ -35,7 +35,8 @@ async function route(request,env){
  const [,,,kind,arg]=url.pathname.split('/');
  if(kind==='status'){
   const c=(await (await env.BUCKET.get('football/control.json'))?.json())||{};
-  return json({counts:c.counts||null,requestsToday:c.requests||0,dbWritesToday:c.dbWrites||0,nextAttempt:c.nextAttempt||null,lastSuccess:c.lastSuccess||null,
+  const kick=(await (await env.BUCKET.get('state/kick.json'))?.json().catch(()=>null))||null;   // Worker-started simulations (kick.mjs)
+  return json({kick:kick&&{tokenStatus:kick.tokenStatus??null,checked:kick.checked?new Date(kick.checked).toISOString():null,lastKick:kick.at?new Date(kick.at).toISOString():null,lastKickStatus:kick.status??null},counts:c.counts||null,requestsToday:c.requests||0,dbWritesToday:c.dbWrites||0,nextAttempt:c.nextAttempt||null,lastSuccess:c.lastSuccess||null,
    history:c.backfill||null,coachesChecked:c.coachesChecked||0,sourceDone:c.sourceDone||null,sim:c.sim||null,error:c.error||null,providerError:c.lastProviderError||null,databaseError:c.dbError||null,plan:c.plan||null,gapDone:c.gapDone||null,gapTries:c.gapTries||null,gapRetry:c.gapRetry||null,future:c.future||null,futureDenied:c.futureDenied||null,coachBlockedUntil:c.coachBlockedUntil||null,accountRequests:c.accountRequests||null,rateLimitedAt:c.rateLimitedAt||null,dailyLimit:c.dailyLimit||null,planCheckedAt:c.planAt||null},200,'public, max-age=60');
  }
  // Archive-split source seasons (temporary; removed once the split is built).
