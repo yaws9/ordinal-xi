@@ -99,7 +99,8 @@ const impacts = [];
       }
       return out;
     };
-    impacts.push({id: a.id, date: a.date, league: a.league, homeArchive: a.homeId, awayArchive: a.awayId, leagueName: LEAGUE[a.league] || null, score: gh != null ? `${gh}–${ga}` : null,
+    const recorded = Object.values(simOf).some(sm => (sm.impacts || []).some(m => m.homeArchive === a.homeId && m.awayArchive === a.awayId && m.date === a.date));   // link only to a Match Impact that exists
+    impacts.push({id: a.id, date: a.date, league: a.league, homeArchive: recorded ? a.homeId : null, awayArchive: recorded ? a.awayId : null, leagueName: LEAGUE[a.league] || null, score: gh != null ? `${gh}–${ga}` : null,
       home: side(a.homeId, a.homeDelta), away: side(a.awayId, a.awayDelta)});
   }
   const weight = m => Math.max(...[m.home, m.away].map(x => Math.max(Math.abs(x.delta), x.title ? 100 * Math.abs(x.title[1] - x.title[0]) : 0)));
@@ -182,17 +183,20 @@ const weekMatch = id => { let best = null;
   const opp = name.get(best.home ? best.a.awayId : best.a.homeId); if (!opp) return null;
   const f = best.home ? +gh : +ga, g = best.home ? +ga : +gh, res = f > g ? 'win' : f < g ? 'defeat' : 'draw', sc = Math.max(f, g) + '–' + Math.min(f, g);
   const en = best.home ? `a ${sc} home ${res} ${res === 'win' ? 'over' : res === 'draw' ? 'with' : 'to'} ${opp}` : `a ${sc} ${res} at ${opp}`;
-  return {en, tr: `${opp} karşısında${best.home ? ' iç sahada' : ' deplasmanda'} ${f}–${g} ${res === 'win' ? 'galibiyet' : res === 'draw' ? 'beraberlik' : 'yenilgi'}`}; };
+  return {en, d: best.d, tr: `${opp} karşısında${best.home ? ' iç sahada' : ' deplasmanda'} ${f}–${g} ${res === 'win' ? 'galibiyet' : res === 'draw' ? 'beraberlik' : 'yenilgi'}`}; };
+// What share of the week's change one match explains, said as it is: "most" only above half, else the number
+// (20 Dec 2026: "most of it from Venezia" when that match gave 6.4 of Monza's 16.5).
+const part = (m, change) => !m ? null : Math.abs(m.d) > Math.abs(change) / 2 ? {en: ', most of them in ' + m.en, tr: '; çoğu ' + m.tr + ' ile'} : {en: `, ${n1(Math.abs(m.d))} of them in ${m.en}`, tr: `; ${t1(Math.abs(m.d))} puanı ${m.tr} ile`};
 const told = new Set();
 if (risers[0] && risers[0].change >= 8) { const r = risers[0], c = climbs.find(x => x.id === r.id), m = weekMatch(r.id);
-  if (c) add('RISING', [`${r.name} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago after gaining ${n1(r.change)} rating points${m ? ', most of them in ' + m.en : ''}.`],
-    [`${r.name} Avrupa'da ${c.to}. sıraya yükseldi`, `Bu hafta +${t1(r.change)} Elo${m ? ', çoğu ' + m.tr + ' ile' : ''}; bir hafta önce ${c.from}. sıradaydı.`], r.href, r.id, {value: '#' + c.to, label: 'in Europe, up from #' + c.from + ' (+' + n1(r.change) + ' Elo)'});
-  else add('RISING', [`${r.name} make the week's biggest gain`, `${n1(r.change)} rating points among top-flight clubs${m ? ', most of them in ' + m.en : ''}.`],
-    [`${r.name} ${t1(r.change)} Elo kazandı`, `Bu hafta büyük kulüpler arasındaki en büyük yükseliş${m ? '; çoğu ' + m.tr + ' ile' : ''}.`], r.href, r.id, {value: '+' + n1(r.change), label: 'Elo in 7 days'});
+  if (c) add('RISING', [`${r.name} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago after gaining ${n1(r.change)} rating points${part(m, r.change)?.en || ''}.`],
+    [`${r.name} Avrupa'da ${c.to}. sıraya yükseldi`, `Bu hafta +${t1(r.change)} Elo${part(m, r.change)?.tr || ''}; bir hafta önce ${c.from}. sıradaydı.`], r.href, r.id, {value: '#' + c.to, label: 'in Europe, up from #' + c.from + ' (+' + n1(r.change) + ' Elo)'});
+  else add('RISING', [`${r.name} make the week's biggest gain`, `${n1(r.change)} rating points among top-flight clubs${part(m, r.change)?.en || ''}.`],
+    [`${r.name} ${t1(r.change)} Elo kazandı`, `Bu hafta büyük kulüpler arasındaki en büyük yükseliş${part(m, r.change)?.tr || ''}.`], r.href, r.id, {value: '+' + n1(r.change), label: 'Elo in 7 days'});
   told.add(r.id); }
 if (fallers[0] && fallers[0].change <= -8) { const r = fallers[0], m = weekMatch(r.id);
-  add('DECLINING', [`${r.name} suffer the week's biggest fall`, `${n1(-r.change)} rating points lost among top-flight clubs${m ? ', most of them in ' + m.en : ''}.`],
-    [`${r.name} ${t1(-r.change)} Elo kaybetti`, `Bu hafta büyük kulüpler arasındaki en büyük düşüş${m ? '; çoğu ' + m.tr + ' ile' : ''}.`], r.href, r.id, {value: '−' + n1(-r.change), label: 'Elo in 7 days'}); told.add(r.id); }
+  add('DECLINING', [`${r.name} suffer the week's biggest fall`, `${n1(-r.change)} rating points lost among top-flight clubs${part(m, r.change)?.en || ''}.`],
+    [`${r.name} ${t1(-r.change)} Elo kaybetti`, `Bu hafta büyük kulüpler arasındaki en büyük düşüş${part(m, r.change)?.tr || ''}.`], r.href, r.id, {value: '−' + n1(-r.change), label: 'Elo in 7 days'}); told.add(r.id); }
 { const c = climbs.find(x => !told.has(x.id));
   if (c) add('RISING', [`${name.get(c.id)} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago.`],
     [`${name.get(c.id)} Avrupa'da ${c.to}. sıraya yükseldi`, `Bir hafta önce ${c.from}. sıradaydı.`], link(c.id), c.id, {value: '#' + c.to, label: 'in Europe, up from #' + c.from}); }

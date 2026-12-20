@@ -162,7 +162,9 @@ for (const league of SIM_LEAGUES) {
   // together share the change; they are named with it ("together with").
   {
     const was = new Set((prevSim?.fixtures || []).map(f => f[0] + '|' + f[1]));
-    const fresh = finals.filter(f => was.has(teams[f.h].providerId + '|' + teams[f.a].providerId));
+    // Only matches of the last few days: a long-postponed fixture that the feed marks final late (a
+    // September date on 20 Dec) moved nothing and is not a result of this round.
+    const fresh = finals.filter(f => was.has(teams[f.h].providerId + '|' + teams[f.a].providerId) && Date.parse(f.date) > Date.now() - 4 * 864e5);
     const P = new Map((prevSim?.teams || []).map(t => [t.providerId, t])), N = new Map(result.teams.map(t => [t.providerId, t]));
     const snap = t => t && {points: t.points, played: t.played, elo: Math.round(t.elo * 10) / 10, expectedPoints: t.expectedPoints, zoneOdds: t.zoneOdds, title: t.positions?.[0],
       likely: (t.positions || []).reduce((m, v, i, a) => v > a[m] ? i : m, 0) + 1};
@@ -172,7 +174,14 @@ for (const league of SIM_LEAGUES) {
         together: fresh.filter(g => g !== f).map(g => teams[g.h].name + ' ' + g.gh + '–' + g.ga + ' ' + teams[g.a].name),
         clubs: {[H.providerId]: {before: snap(P.get(H.providerId)), after: snap(N.get(H.providerId))}, [A.providerId]: {before: snap(P.get(A.providerId)), after: snap(N.get(A.providerId))}}}; });
     const key = m => m.date + '|' + m.home + '|' + m.away, keep = new Set(made.map(key)), cutoff = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10);
-    result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && String(m.after || m.date).slice(0, 10) >= cutoff)].slice(0, 300);
+    const recent = m => Date.parse(m.date) > Date.parse(m.after || m.date) - 4 * 864e5;   // drops the late postponed records already kept
+    result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m) && String(m.after || m.date).slice(0, 10) >= cutoff)].slice(0, 300);
+    // Kept for good in a file of its own (served at /api/db/impacts/<league>).
+    let archive = [];
+    try { archive = (await get('/api/db/impacts/' + league)).impacts || []; } catch {}
+    const all = [...made, ...archive.filter(m => !keep.has(key(m)) && recent(m)), ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m))];
+    const seen = new Set(), merged = all.filter(m => !seen.has(key(m)) && seen.add(key(m))).sort((x, y) => String(y.after || y.date).localeCompare(String(x.after || x.date)));
+    fs.writeFileSync(`${OUT}/impacts-${league}.json`, JSON.stringify({league, updatedAt: result.generatedAt, impacts: merged.slice(0, 5000)}));
   }
   fs.writeFileSync(`${OUT}/${league}.json`, JSON.stringify(result));
   summary[league] = {season: src.season, remaining: left.length, checks: {titleSum: checks.titleSum, liveResultsUsed: checks.liveResultsUsed, adjusted: adjusted.length, uneven: uneven.length}, unrated: teams.filter(t => t.estimated).map(t => t.name),

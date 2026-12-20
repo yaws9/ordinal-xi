@@ -147,7 +147,10 @@ async function renderSnapshot(){
    box.dataset.headline=line;}
  }catch{}
  if(lid){try{simCache[lid]??=await get('/api/db/sim/'+lid);const s=simCache[lid],me=(s.teams||[]).find(x=>x.archiveId===id);
-  if(me){const p=me.positions?.[0]||0;titleCell[1]=p>=.999?'>99.9%':p<.001?'<0.1%':(p*100).toFixed(1)+'%';titleCell[2]=t('Season simulation','Sezon simülasyonu');if(lid===197){titleCell[0]=t('1st after regular season','Normal sezon 1.');titleCell[2]=t('Title decided in play-offs (not simulated)','Şampiyon play-off\'ta belirlenir (simüle edilmez)')}}else cells.splice(cells.indexOf(titleCell),1);}catch{cells.splice(cells.indexOf(titleCell),1)}}
+  if(me){const p=me.positions?.[0]||0;titleCell[1]=p>=.999?'>99.9%':p<.001?'<0.1%':(p*100).toFixed(1)+'%';titleCell[2]=t('Season simulation','Sezon simülasyonu');
+   // A match of this club that should be over by now but the simulation still plays: say so beside the odds.
+   if((s.fixtures||[]).some(f=>(f[0]===me.providerId||f[1]===me.providerId)&&Date.parse(f[2])+135*60000<Date.now()))titleCell[2]=t('Season simulation · last match not yet included, being recalculated','Sezon simülasyonu · son maç henüz dahil değil, yeniden hesaplanıyor');
+   if(lid===197){titleCell[0]=t('1st after regular season','Normal sezon 1.');titleCell[2]=t('Title decided in play-offs (not simulated)','Şampiyon play-off\'ta belirlenir (simüle edilmez)')}}else cells.splice(cells.indexOf(titleCell),1);}catch{cells.splice(cells.indexOf(titleCell),1)}}
  draw();if(box.dataset.headline)box.prepend(element('p','snapHeadline',box.dataset.headline));renderRecentFive();
 }
 // Club monogram in the club's own colours (no crest: crests are trademarks).

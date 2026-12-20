@@ -60,6 +60,12 @@ async function route(request,env){
   const o=await env.BUCKET.get('social/'+f);if(!o)return json({error:'not_found'},404,'public, max-age=60');
   return new Response(o.body,{headers:{'Content-Type':f.endsWith('.png')?'image/png':'application/json','Cache-Control':'public, max-age=600'}});
  }
+ if(kind==='impacts'){
+  // Every Match Impact record of a league, kept for good (the simulation file keeps the last 21 days).
+  const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
+  const o=await env.BUCKET.get('sim/impacts-'+lid+'.json');
+  return o?json(await o.json(),200,'public, max-age=120'):json({league:lid,impacts:[]},200,'public, max-age=60');
+ }
  if(kind==='sim'||kind==='sim-source'){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
   const o=await env.BUCKET.get((kind==='sim'?'sim/':'sim-source/')+lid+'.json');
@@ -95,20 +101,36 @@ async function route(request,env){
   return json({team:arg,forecasts:results},200,'public, max-age=300');
  }
  if(kind==='performance'){
-  // One scan of the forecast log, kept in R2 for 3 hours: each request used to run three joins
-  // (~130,000 rows read) and the endpoint alone took most of D1's free 5 million rows a day.
-  const KEY='cache/performance.json',MAX=3*3600000;
-  const o=await env.BUCKET.get(KEY).catch(()=>null),cached=o?await o.json():null;
-  if(cached&&Date.now()-Date.parse(cached.generatedAt)<MAX)return json(cached,200,'public, max-age=600');
-  let all;try{({results:all}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
-    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id`).all())}catch(e){if(cached)return json(cached,200,'public, max-age=300');throw e}
-  const DONE=new Set(['FT','AET','PEN','CANC','ABD','AWD','WO']),pendingByModel={};let pens=0;
-  for(const r of all){if(!DONE.has(r.st))pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;if(r.st==='PEN')pens++}
-  const pending=Object.values(pendingByModel).reduce((a,n)=>a+n,0);
-  // Same rule as the archive test: matches decided on penalties are left out.
-  const out={generatedAt:new Date().toISOString(),pending,pendingByModel,shootouts:pens,...scoreForecasts(all.filter(r=>(r.st==='FT'||r.st==='AET')&&r.hg!=null))};
-  await env.BUCKET.put(KEY,JSON.stringify(out),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
-  return json(out,200,'public, max-age=600');
+  // One scan of the forecast log every 3 hours, kept in R2 (each visit used to run three joins,
+  // ~130,000 rows read: most of D1's free 5 million a day). The current model's matches are then
+  // brought up to date on every request from the live Elo file in R2: a match whose result the
+  // ratings already applied counts as finished and is scored, even while the database lags behind
+  // (20 Dec 2026: 38 finished v4 matches showed as 4).
+  const KEY='cache/performance.json',MAX=3*3600000,CUR=[MODEL_LIVE,MODEL_ARCHIVE];
+  const o=await env.BUCKET.get(KEY).catch(()=>null);let base=o?await o.json():null;
+  if(!base||base.v!==2||Date.now()-Date.parse(base.generatedAt)>=MAX){
+   let all=null;try{({results:all}=await env.DB.prepare(`SELECT l.fixture_id id,l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.kickoff ko,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
+     FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id`).all())}catch(e){if(!base)throw e}
+   if(all){
+    const DONE=new Set(['FT','AET','PEN','CANC','ABD','AWD','WO']);let pens=0;const pending=[];
+    for(const r of all){if(r.st==='PEN')pens++;if(!DONE.has(r.st))pending.push({id:r.id,model:r.model,ph:r.ph,pd:r.pd,pa:r.pa,day:r.day,ko:r.ko,lg:r.lg})}
+    const fin=all.filter(r=>(r.st==='FT'||r.st==='AET')&&r.hg!=null);
+    base={v:2,generatedAt:new Date().toISOString(),shootouts:pens,scored:scoreForecasts(fin),curRows:fin.filter(r=>CUR.includes(r.model)).map(({model,ph,pd,pa,day,hg,ag,lg})=>({model,ph,pd,pa,day,hg,ag,lg})),pending};
+    await env.BUCKET.put(KEY,JSON.stringify(base),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
+   }
+  }
+  // Up to date now: results the live Elo already applied.
+  const live=await env.BUCKET.get('football/live-elo.json').then(x=>x&&x.json()).catch(()=>null),done=new Map();
+  for(const a of live?.clubs?.applied||[]){const f=String(a.fingerprint).split('|');done.set(a.id,{hg:+f[3],ag:+f[4]})}
+  const now=Date.now(),late=[],states={published:0,inPlay:0,finishedFromFeed:0},pendingByModel={};
+  for(const r of base.pending){const d=done.get(r.id);
+   if(d){late.push({...r,hg:d.hg,ag:d.ag});if(CUR.includes(r.model))states.finishedFromFeed++;continue}
+   pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
+   if(CUR.includes(r.model))Date.parse(r.ko)<=now?states.inPlay++:states.published++}
+  const cur=scoreForecasts([...base.curRows,...late.filter(r=>CUR.includes(r.model))]);
+  const out={generatedAt:base.generatedAt,checkedAt:new Date(now).toISOString(),pending:Object.values(pendingByModel).reduce((a,n)=>a+n,0),pendingByModel,states,shootouts:base.shootouts,
+   ...base.scored,current:cur.current};
+  return json(out,200,'public, max-age=300');
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);
