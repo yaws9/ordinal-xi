@@ -300,7 +300,7 @@ async function dailyOrdinal(){
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
   blocks.push(side(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up'))));
   blocks.push(side(t('Biggest fallers · 7 days','En çok düşenler · 7 gün'),(d.fallers||[]).map(m=>row(m.name,m.href,sg(m.change),'down'))));
-  blocks.push(side(t('Near their all-time high','Zirvesine yakın'),(d.nearPeaks||[]).map(p=>row(p.name,p.href,p.gap<=0?t('new record','yeni rekor'):'−'+p.gap.toFixed(1)))));
+  blocks.push(side(t('Near their all-time high','Zirvesine yakın'),(d.nearPeaks||[]).map(p=>row(p.name,p.href,Math.round(p.gap*10)<0?t('new record','yeni rekor'):Math.round(p.gap*10)===0?t('level with best','zirveyle aynı'):'−'+p.gap.toFixed(1)))));
   // Matches ahead: status from the live feed, so a match that has started is shown as live or finished.
   const big=d.bigMatches||[];
   for(const day of new Set(big.map(m=>m.date.slice(0,10)))){if(!fixtureDays.has(day))fixtureDays.set(day,fetch('/api/fixtures?date='+day).then(r=>r.ok?r.json():{fixtures:[]}).catch(()=>({fixtures:[]})))}

@@ -620,9 +620,13 @@ const DISPLAY_NAMES={'Arsenal FC':'Arsenal','FC Barcelona':'Barcelona','Juventus
  const re=new RegExp('(^|[^\\p{L}\\p{N}])('+names.map(esc).join('|')+')(?![\\p{L}\\p{N}])','gu');
  const fix=node=>{
   const walk=document.createTreeWalker(node,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&!n.parentElement.closest('script,style,textarea,input,select,option,[contenteditable],svg')?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT});
-  const todo=[];while(walk.nextNode()){const n=walk.currentNode;re.lastIndex=0;if(re.test(n.data))todo.push(n)}
-  for(const n of todo){re.lastIndex=0;n.data=n.data.replace(re,(m,pre,name)=>pre+DISPLAY_NAMES[name])}
+  const todo=[];while(walk.nextNode()){const n=walk.currentNode;re.lastIndex=0;if(re.test(n.data)&&displayText(n.data)!==n.data)todo.push(n)}
+  // Idempotent: a name already shown in full (PSV Eindhoven) is left alone. Before this, 'PSV' inside
+  // 'PSV Eindhoven' was replaced again each time the page changed ('PSV Eindhoven Eindhoven…').
+  for(const n of todo){re.lastIndex=0;const v=displayText(n.data);if(v!==n.data)n.data=v}
  };
+ function displayText(str){re.lastIndex=0;return str.replace(re,(m,pre,name,off,all)=>all.startsWith(DISPLAY_NAMES[name],off+pre.length)?m:pre+DISPLAY_NAMES[name])}
+ window.displayText=displayText;
  window.displayName=n=>DISPLAY_NAMES[n]||n;
  const start=()=>{const root=document.querySelector('main')||document.body;fix(root);new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)fix(n);else if(n.nodeType===3&&n.parentNode)fix(n.parentNode)}}).observe(root,{childList:true,subtree:true,characterData:false})};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();

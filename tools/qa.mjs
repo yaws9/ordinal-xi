@@ -60,6 +60,20 @@ if (fs.existsSync(WEB + 'ordinal-index.json')) {
   }
 } else fail('ordinal index', 'web/ordinal-index.json missing (run tools/build_history_rankings.py)');
 
+// Club names: the display mapping (global.js) applied to every club name must be stable when applied
+// again, and no shown name may repeat a word ('PSV Eindhoven Eindhoven').
+{
+  const g = fs.readFileSync(WEB + 'global.js', 'utf8'), DN = eval('(' + g.match(/const DISPLAY_NAMES=(\{[^;]*\});/)[1] + ')');
+  const keys = Object.keys(DN).filter(k => DN[k] !== k).sort((a, b) => b.length - a.length), esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp('(^|[^\\p{L}\\p{N}])(' + keys.map(esc).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
+  const show = str => str.replace(re, (m, pre, name, off, all) => all.startsWith(DN[name], off + pre.length) ? m : pre + DN[name]);
+  const meta = JSON.parse(fs.readFileSync(WEB + 'meta.json')), names = new Set();
+  for (const y of meta.clubs || []) for (const r of JSON.parse(fs.readFileSync(WEB + 'clubs-' + y + '.json')).rows) names.add(r[0]);
+  let bad = 0;
+  for (const n of names) { const a = show(n), b = show(a), c = show(show(a + ' vs ' + a));
+    if (a !== b || c !== a + ' vs ' + a || (/(\p{L}{3,})\s+\1(?!\p{L})/u.test(a) && !/(\p{L}{3,})\s+\1(?!\p{L})/u.test(n))) { if (bad++ < 5) fail('club names', `"${n}" shows as "${a}", then "${b}"`); } }
+}
+
 console.log(`QA: ${pages} pages, ${files.length} files checked`);
 if (problems.length) { console.log(problems.slice(0, 60).map(p => '❌ ' + p).join('\n') + (problems.length > 60 ? `\n… ${problems.length - 60} more` : '')); process.exit(1); }
 console.log('✅ all checks passed');

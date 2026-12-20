@@ -135,9 +135,10 @@ async function renderSnapshot(){
   // The all-time high includes the live rating: a club above its best weekly close holds a new record.
   // Clubs whose archive starts after 1976 get "highest recorded": the record may not cover their whole history.
   const firstYear=historyData?.length?weekDate(Math.max(1,historyData[0][0])).slice(0,4):'1976',partial=firstYear>'1976';
-  if(p){const gap=p[3]-elo;peakCell[0]=partial?t('Highest recorded Elo (since '+firstYear+')','Kayıtlı en yüksek Elo ('+firstYear+'\'dan beri)'):t('All-time high','Tüm zamanların zirvesi');peakCell[1]=Math.max(p[3],elo).toFixed(1);
-   peakCell[2]=gap<=0?t('New record · previous ','Yeni rekor · önceki ')+p[3].toFixed(1)+' ('+p[4]+'), +'+(-gap).toFixed(1):t('Week of ','Hafta: ')+p[4]+' · '+gap.toFixed(1)+t(' below',' puan geride');
-   const line=gap<=0?team[1]+t(' is at its highest Elo ever.',' tarihinin en yüksek Elo seviyesinde.'):gap<10?team[1]+t(' is only '+gap.toFixed(1)+' points below its all-time high.',' tarihinin en yüksek Elo seviyesinin yalnızca '+gap.toFixed(1)+' puan gerisinde.'):'';
+  // Compared at the shown precision: a rating level with the record to 0.1 is no new record (it showed '+0.0').
+  if(p){const gap=Math.round((p[3]-elo)*10)/10;peakCell[0]=partial?t('Highest recorded Elo (since '+firstYear+')','Kayıtlı en yüksek Elo ('+firstYear+'\'dan beri)'):t('All-time high','Tüm zamanların zirvesi');peakCell[1]=Math.max(p[3],elo).toFixed(1);
+   peakCell[2]=gap<0?t('New record · previous ','Yeni rekor · önceki ')+p[3].toFixed(1)+' ('+p[4]+'), +'+(-gap).toFixed(1):gap===0?t('Level with its best (week of '+p[4]+')','Zirvesiyle aynı seviyede ('+p[4]+' haftası)'):t('Week of ','Hafta: ')+p[4]+' · '+gap.toFixed(1)+t(' below',' puan geride');
+   const line=gap<0?team[1]+t(' is at its highest Elo ever.',' tarihinin en yüksek Elo seviyesinde.'):gap===0?team[1]+t(' is level with its all-time high.',' tarihinin en yüksek Elo seviyesiyle aynı yerde.'):gap<10?team[1]+t(' is only '+gap.toFixed(1)+' points below its all-time high.',' tarihinin en yüksek Elo seviyesinin yalnızca '+gap.toFixed(1)+' puan gerisinde.'):'';
    box.dataset.headline=line;}
  }catch{}
  if(lid){try{simCache[lid]??=await get('/api/db/sim/'+lid);const s=simCache[lid],me=(s.teams||[]).find(x=>x.archiveId===id);
@@ -150,7 +151,7 @@ async function clubMonogram(){
   const words=team[1].replace(/\b(FC|AFC|CF|SC|SK|FK|AC|AS|SS|SV|1\.?|FC\.)\b/gi,'').trim().split(/\s+/).filter(Boolean);
   const initials=(words.length>1?words[0][0]+words[1][0]:words[0].slice(0,2)).toLocaleUpperCase(atlasLocale==='tr'?'tr':'en');
   const [a,b]=[colors[0],colors[1]||colors[0]],light=c=>{const n=parseInt(c.slice(1),16);return ((n>>16)*299+((n>>8&255)*587)+(n&255)*114)/1000>150};
-  const m=document.createElement('span');m.className='monogram';m.setAttribute('aria-hidden','true');m.textContent=initials;
+  const m=document.createElement('span');m.className='monogram';m.setAttribute('aria-hidden','true');m.dataset.mono=initials;// drawn by CSS (::before), so the heading's text is only the club's name
   m.style.background='linear-gradient(135deg,'+a+' 0 50%,'+b+' 50% 100%)';m.style.color=light(a)&&light(b)?'#173b32':'#fff';
   if(light(a)!==light(b))m.style.textShadow='0 0 3px rgba(0,0,0,.55)';
   $('teamName').querySelector('.monogram')?.remove();$('teamName').prepend(m);

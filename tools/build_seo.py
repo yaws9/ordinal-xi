@@ -168,6 +168,17 @@ def main(live_path=None):
         d = [m[6] for m in matches('clubs', tid) if m[6] is not None][-100:]
         tails[tid] = [round(x * 10000) for x in d]
     (WEB / 'form/clubs/tail.json').write_text(json.dumps({'year': snap_year, 'scale': 10000, 'tails': tails}, separators=(',', ':')))
+    # The pre-built rows show the same form as the page after it loads: archive tail plus every live
+    # result since, added exactly as global.js does (they differed before: archive form first, live after).
+    if live and live['clubs'].get('applied'):
+        extra = {}
+        for a in sorted(live['clubs']['applied'], key=lambda a: a['date']):
+            for t_, d_ in ((a['homeId'], a['homeDelta']), (a['awayId'], a['awayDelta'])):
+                extra.setdefault(t_, []).append(d_)
+        for t_, lst in extra.items():
+            if t_ in tails and t_ in forms:
+                allv = [v / 10000 for v in tails[t_]] + lst
+                forms[t_] = [min(100, len(allv))] + [sum(allv[-n:]) for n in (5, 10, 20, 50, 100)]
 
     # ---- club and national team pages -------------------------------------------------------
     template = (WEB / 'team/index.html').read_text()

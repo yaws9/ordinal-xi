@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
  const head=c=>'<table><thead><tr><th>'+t('Club','Kulüp')+'</th><th>'+t('League','Lig')+'</th><th title="'+t('With the change over about 30 days','Yaklaşık 30 günlük değişimle')+'">Index</th><th>'+t('Band','Seviye')+'</th><th>Elo</th><th>'+c+'</th></tr></thead><tbody>';
  const big=clubs.filter(x=>x.peak>=1900);
  const lists=[
-  ['best',t('At their best','En iyi dönemlerinde'),clubs.filter(x=>x.pct>=97).sort((a,b)=>b.pct-a.pct||b.elo-a.elo).slice(0,30),t('Peak (week)','Zirve (hafta)'),x=>x.fromPeak>=0?'<strong>'+t('Record now','Şu an rekor')+'</strong>':x.peak.toFixed(1)+' <small>('+x.peakWeek+')</small>'],
+  ['best',t('At their best','En iyi dönemlerinde'),clubs.filter(x=>x.pct>=97).sort((a,b)=>b.pct-a.pct||b.elo-a.elo).slice(0,30),t('Peak (week)','Zirve (hafta)'),x=>x.fromPeak>0?'<strong>'+t('New all-time high','Yeni zirve')+'</strong>':x.fromPeak===0?t('Level with its best','Zirvesiyle aynı')+' <small>('+x.peakWeek+')</small>':x.peak.toFixed(1)+' <small>('+x.peakWeek+')</small>'],
   ['worst',t('At their worst','En kötü dönemlerinde'),clubs.filter(x=>x.pct<=10).sort((a,b)=>a.pct-b.pct||b.peak-a.peak).slice(0,30),t('Since','Başlangıç'),x=>x.since],
   ['peak',t('Furthest from their peak','Zirvesinden en uzak'),[...big].sort((a,b)=>a.fromPeak-b.fromPeak).slice(0,30),t('Below peak (week)','Zirvenin altında (hafta)'),x=>num(x.fromPeak)+' <small>('+x.peakWeek+')</small>'],
   ['year',t('Recovered most in a year','Bir yılda en çok toparlanan'),clubs.filter(x=>x.yearChange!=null).sort((a,b)=>b.yearChange-a.yearChange).slice(0,30),t('Elo change, 12 months','Elo değişimi, 12 ay'),x=>(x.yearChange>0?'+':'')+num(x.yearChange)]];

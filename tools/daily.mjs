@@ -95,7 +95,8 @@ const add = (kind, en, tr, href, id, figure) => H.push({kind, id, figure, title:
 const n1 = v => v.toLocaleString('en-GB', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const t1 = v => v.toLocaleString('tr-TR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const month = (d, l) => new Date(d + 'T12:00:00Z').toLocaleString(l, {month: 'long', year: 'numeric', timeZone: 'UTC'});
-for (const p of peaks.filter(p => eloNow.has(p[0]) && eloNow.get(p[0]) > p[3] && topFlight.has(p[0])).slice(0, 2)) {
+// A record only when it beats the old one at the shown precision (no '+0.0' records).
+for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]) * 10) > Math.round(p[3] * 10) && topFlight.has(p[0])).slice(0, 2)) {
   const e = eloNow.get(p[0]), nm = name.get(p[0]);
   add('RECORD', [`${nm} set a new club record`, `${n1(e)} Elo, ${n1(e - p[3])} above their previous best of ${month(p[4], 'en-GB')}.`],
     [`${nm} kulüp rekoru kırdı`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`], link(p[0]), p[0], {value: n1(e), label: 'Elo, club record'});
