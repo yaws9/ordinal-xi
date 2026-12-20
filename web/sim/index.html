@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const box=document.getElementById('content');box.textContent=t('Loading…','Yükleniyor…');
   ZK||=await import('/sim-engine.mjs');
   if(!RULES){try{RULES=await (await fetch('/league-rules.json')).json();for(const [k,v] of Object.entries(RULES.leagues))if(v.format==='split')SPLIT[k]=true}catch{RULES={leagues:{}}}}
-  let d;try{const r=await fetch('/api/db/sim/'+id);if(!r.ok)throw 0;d=await r.json();}catch{box.textContent=t('No simulation for this league yet.','Bu lig için henüz simülasyon yok.');document.getElementById('note').textContent='';return;}
+  let d;try{const r=await fetch('/api/db/sim/'+id,{cache:'no-cache'});if(!r.ok)throw 0;d=await r.json();}catch{box.textContent=t('No simulation for this league yet.','Bu lig için henüz simülasyon yok.');document.getElementById('note').textContent='';return;}
   // Zones in table order, duplicates merged by display name.
   const cols=[];for(const z of d.zones){const n=zoneName(z.label);const c=cols.find(c=>c.name===n);if(c){c.labels.push(z.label);c.ranks.push(...z.ranks)}else cols.push({name:n,labels:[z.label],ranks:[...z.ranks]});}
   for(const c of cols)if(/group|grubu|play-off|ön eleme|qualifying/i.test(c.name)&&c.ranks.length>1){const r=c.ranks.sort((a,b)=>a-b);c.name+=' ('+r[0]+(r.length>1?'–'+r.at(-1):'')+')'}

@@ -58,7 +58,8 @@ export async function dbRoute(request,env){
  if(kind==='sim'||kind==='sim-source'){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
   const o=await env.BUCKET.get((kind==='sim'?'sim/':'sim-source/')+lid+'.json');
-  return o?json(await o.json(),200,'public, max-age=900'):json({error:'not_found'},404,'public, max-age=60');
+  // Two minutes: a simulation rerun after a finished match should reach visitors quickly.
+  return o?json(await o.json(),200,'public, max-age=120'):json({error:'not_found'},404,'public, max-age=60');
  }
  if(kind==='leagues'){
   const o=await env.BUCKET.get('football/db/leagues.json');
