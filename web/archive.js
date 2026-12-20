@@ -67,13 +67,13 @@ function renderCupStandings(standings,side){
  sortTableBody(body,[1,1,-1,-1,-1,-1,-1,-1,-1,-1]);
 }
 Object.assign(archiveTerms,{
- compareCoaches:['Compare coaches','Hocaları karşılaştır','Comparar entrenadores','Comparer les entraîneurs','قارن المدربين','Comparar treinadores','Trainer vergleichen','Confronta allenatori','Trainers vergelijken'],
+ compareCoaches:['Compare coaches','Teknik direktörleri karşılaştır','Comparar entrenadores','Comparer les entraîneurs','قارن المدربين','Comparar treinadores','Trainer vergleichen','Confronta allenatori','Trainers vergelijken'],
  chooseCoaches:['Choose 2 to 4 coaches.','2 ila 4 hoca seç.','Elige de 2 a 4 entrenadores.','Choisissez 2 à 4 entraîneurs.','اختر من مدربين إلى أربعة.','Escolha de 2 a 4 treinadores.','Wähle 2 bis 4 Trainer.','Scegli da 2 a 4 allenatori.','Kies 2 tot 4 trainers.'],
  noCoachFound:['No matching coaches.','Eşleşen hoca bulunamadı.','No se encontraron entrenadores.','Aucun entraîneur trouvé.','لم يتم العثور على مدربين.','Nenhum treinador encontrado.','Keine passenden Trainer gefunden.','Nessun allenatore trovato.','Geen passende trainers gevonden.'],
  matchType:['Match type','Maç türü','Tipo de partido','Type de match','نوع المباراة','Tipo de jogo','Spieltyp','Tipo di partita','Wedstrijdtype'],
  removeCoach:['Remove','Kaldır','Quitar','Retirer','إزالة','Remover','Entfernen','Rimuovi','Verwijder'],
- bestCoachMatches:['Biggest positive coach impacts','Hoca etki puanı en yüksek maçlar','Mayor impacto positivo','Plus forts impacts positifs','أكبر أثر إيجابي للمدرب','Maiores impactos positivos','Größte positive Trainereinflüsse','Maggiori impatti positivi','Grootste positieve trainersimpact'],
- worstCoachMatches:['Biggest negative coach impacts','Hoca etki puanı en düşük maçlar','Mayor impacto negativo','Plus forts impacts négatifs','أكبر أثر سلبي للمدرب','Maiores impactos negativos','Größte negative Trainereinflüsse','Maggiori impatti negativi','Grootste negatieve trainersimpact'],
+ bestCoachMatches:['Biggest positive coach impacts','Teknik direktör etki puanı en yüksek maçlar','Mayor impacto positivo','Plus forts impacts positifs','أكبر أثر إيجابي للمدرب','Maiores impactos positivos','Größte positive Trainereinflüsse','Maggiori impatti positivi','Grootste positieve trainersimpact'],
+ worstCoachMatches:['Biggest negative coach impacts','Teknik direktör etki puanı en düşük maçlar','Mayor impacto negativo','Plus forts impacts négatifs','أكبر أثر سلبي للمدرب','Maiores impactos negativos','Größte negative Trainereinflüsse','Maggiori impatti negativi','Grootste negatieve trainersimpact'],
  noCoachMatches:['No matches for this selection.','Bu seçimde maç yok.','No hay partidos para esta selección.','Aucun match pour cette sélection.','لا توجد مباريات لهذا الاختيار.','Não há jogos para esta seleção.','Keine Spiele für diese Auswahl.','Nessuna partita per questa selezione.','Geen wedstrijden voor deze selectie.']
 });
 function coachComparisonUrl(selected){

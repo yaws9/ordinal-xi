@@ -129,6 +129,10 @@ function wdl(e,drawRate){
 }
 // Readable model name for a stored estimate. Live estimate names before v3: 'ordinal-live-v2' (rating
 // model v1, until 18 Dec 2026) and 'ordinal-live-v3' (rating model v2, 18-20 Dec 2026).
+// Every stored estimate names the model version and how it was made: 'archive' = from the weekly
+// archive rating (matches before the live feed caught up), 'live' = from the live rating at kick-off.
+function modelKind(m){return /archive/.test(m||'')?'archive':'live'}
+function modelFullLabel(m){const v=modelLabel(m);return v==='—'?v:v+' · '+(modelKind(m)==='archive'?atlasTranslate('archive rating','arşiv puanı'):atlasTranslate('live rating','canlı puan'))}
 function modelLabel(m){return /^ordinal-xi(-archive)?-v4/.test(m||'')?'model v4':/^ordinal-xi(-archive)?-v3/.test(m||'')?'model v3':m==='ordinal-live-v3'||/archive-v2/.test(m||'')?'model v2':m==='ordinal-live-v2'||/archive-v1|^ordinal-xi-archive$/.test(m||'')?'model v1':m||'—'}
 // Three probabilities as whole percentages that add up to 100 (largest remainders).
 function pct100(p){
@@ -194,14 +198,14 @@ Object.assign(archiveTerms,{
  extra:['Points above expectation','Beklenti üstü puan','Puntos sobre lo esperado','Points au-dessus des attentes','النقاط فوق المتوقع','Pontos acima do esperado','Punkte über Erwartung','Punti oltre le attese','Punten boven verwachting'],
  actual:['Points','Puan','Puntos','Points','النقاط','Pontos','Punkte','Punti','Punten'],
  expected:['Expected points','Beklenen puan','Puntos esperados','Points attendus','النقاط المتوقعة','Pontos esperados','Erwartete Punkte','Punti attesi','Verwachte punten'],
- coverage:['Matches with an identified coach','Hocası belirlenen maçlar','Partidos con entrenador identificado','Matchs avec entraîneur identifié','مباريات بمدرب معروف','Jogos com treinador identificado','Spiele mit bekanntem Trainer','Partite con allenatore identificato','Wedstrijden met bekende trainer'],
+ coverage:['Matches with an identified coach','Teknik direktörü belirlenen maçlar','Partidos con entrenador identificado','Matchs avec entraîneur identifié','مباريات بمدرب معروف','Jogos com treinador identificado','Spiele mit bekanntem Trainer','Partite con allenatore identificato','Wedstrijden met bekende trainer'],
  managed:['Teams coached','Çalıştırdığı takımlar','Equipos dirigidos','Équipes entraînées','الفرق التي دربها','Equipes treinadas','Trainierte Teams','Squadre allenate','Gecoachte teams'],
  searchCoach:['Search coaches','Teknik direktör ara','Buscar entrenadores','Chercher un entraîneur','ابحث عن مدرب','Buscar treinadores','Trainer suchen','Cerca allenatore','Zoek trainers'],
  career:['Career history','Kariyer geçmişi','Trayectoria','Parcours','المسيرة التدريبية','Carreira','Karriere','Carriera','Loopbaan'],
  observed:['First and last recorded match','İlk ve son kayıtlı maç','Primer y último partido registrado','Premier et dernier match archivé','أول وآخر مباراة مسجلة','Primeiro e último jogo registrado','Erstes und letztes erfasstes Spiel','Prima e ultima partita registrata','Eerste en laatste geregistreerde wedstrijd'],
- coachImpact:['Coach impact','Hoca etki puanı','Impacto del entrenador','Impact de l’entraîneur','أثر المدرب','Impacto do treinador','Trainereinfluss','Impatto dell’allenatore','Trainersimpact'],
+ coachImpact:['Coach impact','Teknik direktör etki puanı','Impacto del entrenador','Impact de l’entraîneur','أثر المدرب','Impacto do treinador','Trainereinfluss','Impatto dell’allenatore','Trainersimpact'],
  teamEloChange:['Team Elo change','Takım Elo değişimi','Cambio Elo del equipo','Variation Elo de l’équipe','تغير إيلو الفريق','Variação Elo da equipe','Team-Elo-Änderung','Variazione Elo della squadra','Elo-verandering team'],
- coachImpactFormula:['Coach impact = the Elo his team gained above expectation. Clubs: 12 × (result − pre-match expected score) × goal-margin weight (1 up to one goal, 1.5 for two, (11 + n) ÷ 8 beyond). National teams: 32 × (result − expected score), at most ±20. A win counts 1, a draw 0.5, a loss 0.','Hoca etki puanı = takımının beklentinin üstünde kazandığı Elo. Kulüpler: 12 × (sonuç − maç öncesi beklenen skor) × gol farkı ağırlığı (bir farka kadar 1, iki farkta 1,5, daha fazlasında (11 + n) ÷ 8). Millî takımlar: 32 × (sonuç − beklenen skor), en fazla ±20. Galibiyet 1, beraberlik 0,5, mağlubiyet 0 sayılır.'],
+ coachImpactFormula:['Coach impact = the Elo his team gained above expectation. Clubs: 12 × (result − pre-match expected score) × goal-margin weight (1 up to one goal, 1.5 for two, (11 + n) ÷ 8 beyond). National teams: 32 × (result − expected score), at most ±20. A win counts 1, a draw 0.5, a loss 0.','Teknik direktör etki puanı = takımının beklentinin üstünde kazandığı Elo. Kulüpler: 12 × (sonuç − maç öncesi beklenen skor) × gol farkı ağırlığı (bir farka kadar 1, iki farkta 1,5, daha fazlasında (11 + n) ÷ 8). Millî takımlar: 32 × (sonuç − beklenen skor), en fazla ±20. Galibiyet 1, beraberlik 0,5, mağlubiyet 0 sayılır.'],
  nationalCap:['National teams can gain or lose up to 20 Elo points per match.','Millî takımlar maç başına en fazla 20 Elo puanı kazanabilir veya kaybedebilir.','Las selecciones pueden ganar o perder hasta 20 puntos Elo por partido.','Les sélections peuvent gagner ou perdre jusqu’à 20 points Elo par match.','يمكن للمنتخبات كسب أو خسارة حتى ٢٠ نقطة إيلو في المباراة.','As seleções podem ganhar ou perder até 20 pontos Elo por partida.','Nationalteams können pro Spiel bis zu 20 Elo-Punkte gewinnen oder verlieren.','Le nazionali possono guadagnare o perdere fino a 20 punti Elo a partita.','Landenteams kunnen per wedstrijd maximaal 20 Elo-punten winnen of verliezen.'],
  formula:['Points use 3 for a win and 1 for a draw across all competitions. Expected points = 3 × pre-match win probability + draw probability.','Her turnuvada galibiyet 3, beraberlik 1 puan sayılır. Beklenen puan = 3 × maç öncesi galibiyet olasılığı + beraberlik olasılığı.','Victoria: 3 puntos, empate: 1. Puntos esperados = 3 × probabilidad de victoria + probabilidad de empate.','Victoire : 3 points, nul : 1. Points attendus = 3 × probabilité de victoire + probabilité de nul.','الفوز ٣ نقاط والتعادل نقطة. النقاط المتوقعة = ٣ × احتمال الفوز قبل المباراة + احتمال التعادل.','Vitória: 3 pontos, empate: 1. Pontos esperados = 3 × probabilidade de vitória + probabilidade de empate.','Sieg: 3 Punkte, Remis: 1. Erwartete Punkte = 3 × Siegwahrscheinlichkeit + Remiswahrscheinlichkeit.','Vittoria: 3 punti, pareggio: 1. Punti attesi = 3 × probabilità di vittoria + probabilità di pareggio.','Winst: 3 punten, gelijkspel: 1. Verwachte punten = 3 × winstkans + kans op gelijkspel.']
 });
@@ -436,7 +440,7 @@ function siteMenu(){
   [t('Rankings','Sıralamalar'),'/',[[t('Clubs','Kulüpler'),'/'],[t('National teams','Millî takımlar'),'/nations/'],[t('Ordinal Index','Ordinal Endeksi'),'/ordinal-index/'],[t('Dynasties','Hanedanlar'),'/dynasties/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
   [t('Matches','Maçlar'),'/live/',[[t('Live & results','Canlı ve sonuçlar'),'/live/'],[t('World football','Dünya futbolu'),'/world/']]],
   [t('Competitions','Ligler ve kupalar'),'/#directory',[[t('Leagues','Ligler'),'/#directory'],[t('European & world cups','Avrupa ve dünya kupaları'),'/cups/']]],
-  [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Hoca sıralaması'),'/coaches/']]],
+  [t('Coaches','Hocalar'),'/coaches/',[[t('Coach rankings','Teknik direktör sıralaması'),'/coaches/']]],
   [t('Analysis','Analizler'),'/sim/',[[t('Season simulation','Sezon simülasyonu'),'/sim/'],[t('Compare teams across years','Takımları yıllar arası karşılaştır'),'/compare/'],[t('All-time highs','Tüm zamanların zirveleri'),'/peaks/']]],
   [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Live model performance','Canlı model performansı'),'/performance/'],[t('Model changelog','Model değişiklik geçmişi'),'/changelog/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
  ];
@@ -505,7 +509,7 @@ function buildFooter(){
  const col2=chromeEl('div','footLinks');col2.append(a(t('Method & accuracy','Yöntem ve isabet'),'/method/'),a(t('Live model performance','Canlı model performansı'),'/performance/'),a(t('Model changelog','Model değişiklik geçmişi'),'/changelog/'),a(t('Data coverage','Veri kapsamı'),'/coverage/'),a(t('About','Hakkında'),'/about/'),a(t('Privacy','Gizlilik'),'/privacy/'),a(t('Terms','Koşullar'),'/terms/'),a(t('Contact','İletişim'),'mailto:'+CONTACT));
  // Spaces between the links, so copied text and text-only readers do not run them together.
  for(const el of [...col2.children].slice(1))el.before(document.createTextNode(' '));
- const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Hoca verisi (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
+ const col3=chromeEl('div','footSources');col3.append(chromeEl('span','',t('Data: ','Veri: ')),a('schochastics/football-data (ODC-By)','https://github.com/schochastics/football-data'),document.createTextNode(' · '),a(t('International results (CC0)','Milli maç sonuçları (CC0)'),'https://github.com/martj42/international_results'),document.createTextNode(' · '),a(t('Coach data (CC BY-SA 4.0)','Teknik direktör verileri (CC BY-SA 4.0)'),'/coach-data/SOURCES.txt'),document.createTextNode(' · API-Football'));
  f.append(col1,col2,col3);
  const fmt=d=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium'}).format(new Date(d+'T12:00:00Z'));
  Promise.all([fetch('/data-version.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('/api/db/status').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([v,s])=>{
@@ -543,7 +547,7 @@ async function loadSearchData(){
  const items=[];
  for(const [id,name,c] of clubs||[])items.push({kind:'club',name:(window.displayName||(x=>x))(name),sub:competitionName(c),href:profileLinkGlobal('clubs',id,year),key:searchFold(name)});
  for(const [id,name] of nations||[])items.push({kind:'nation',name:atlasTranslate(name,name),sub:atlasTranslate('National team','Millî takım'),href:profileLinkGlobal('nations',id,year),key:searchFold(name)});
- for(const [slug,name] of Object.entries(coaches?.names||{}))items.push({kind:'coach',name,sub:atlasTranslate('Coach','Hoca'),href:'/coaches/?'+new URLSearchParams({id:slug,lang:atlasLocale}),key:searchFold(name)});
+ for(const [slug,name] of Object.entries(coaches?.names||{}))items.push({kind:'coach',name,sub:atlasTranslate('Coach','Teknik direktör'),href:'/coaches/?'+new URLSearchParams({id:slug,lang:atlasLocale}),key:searchFold(name)});
  for(const slug of SEARCH_LEAGUES){const country=competitionName(slug),name=(LEAGUE_NAMES[slug]?LEAGUE_NAMES[slug]+' · ':'')+country;items.push({kind:'league',name,sub:atlasTranslate('League','Lig'),href:withLang('/leagues/'+slug+'/'),key:searchFold(name+' '+slug)})}
  for(const [slug,name] of [['champions-league','UEFA Champions League'],['europa-league','UEFA Europa League'],['conference-league','UEFA Conference League'],['libertadores','Copa Libertadores'],['world-cup','FIFA World Cup'],['euro','UEFA Euro']])items.push({kind:'league',name,sub:atlasTranslate('Cup','Kupa'),href:withLang('/cups/'+slug+'/'),key:searchFold(name+' '+slug+(slug==='champions-league'?' ucl cl sampiyonlar ligi':slug==='europa-league'?' uel avrupa ligi':''))});
  return searchData=items;
@@ -619,13 +623,16 @@ const DISPLAY_NAMES={'Arsenal FC':'Arsenal','FC Barcelona':'Barcelona','Juventus
  const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
  const re=new RegExp('(^|[^\\p{L}\\p{N}])('+names.map(esc).join('|')+')(?![\\p{L}\\p{N}])','gu');
  const fix=node=>{
-  const walk=document.createTreeWalker(node,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&!n.parentElement.closest('script,style,textarea,input,select,option,[contenteditable],svg')?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT});
-  const todo=[];while(walk.nextNode()){const n=walk.currentNode;re.lastIndex=0;if(re.test(n.data)&&displayText(n.data)!==n.data)todo.push(n)}
+  const walk=document.createTreeWalker(node,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&!n.parentElement.closest('script,style,textarea,input,select,option,[contenteditable],svg,code,pre,[data-raw]')?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT});
+  const todo=[];while(walk.nextNode()){const n=walk.currentNode;if(displayText(n.data)!==n.data)todo.push(n)}
   // Idempotent: a name already shown in full (PSV Eindhoven) is left alone. Before this, 'PSV' inside
   // 'PSV Eindhoven' was replaced again each time the page changed ('PSV Eindhoven Eindhoven…').
   for(const n of todo){re.lastIndex=0;const v=displayText(n.data);if(v!==n.data)n.data=v}
  };
- function displayText(str){re.lastIndex=0;return str.replace(re,(m,pre,name,off,all)=>all.startsWith(DISPLAY_NAMES[name],off+pre.length)?m:pre+DISPLAY_NAMES[name])}
+ // Turkish numbers wherever a page built them the English way: 80.5% → %80,5, 79.0 → 79,0,
+ // <0.1% → <%0,1. Only one- or two-decimal numbers that are not part of a date or a thousands group.
+ const trNum=str=>str.replace(/(?<![\d.,])(\d+)\.(\d{1,2})(?![\d.])/g,'$1,$2').replace(/([<>]?)(\d+(?:,\d+)?)\s?%/g,(m,sign,v)=>sign+'%'+v);
+ function displayText(str){re.lastIndex=0;const v=str.replace(re,(m,pre,name,off,all)=>all.startsWith(DISPLAY_NAMES[name],off+pre.length)?m:pre+DISPLAY_NAMES[name]);return atlasLocale==='tr'?trNum(v):v}
  window.displayText=displayText;
  window.displayName=n=>DISPLAY_NAMES[n]||n;
  const start=()=>{const root=document.querySelector('main')||document.body;fix(root);new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)fix(n);else if(n.nodeType===3&&n.parentNode)fix(n.parentNode)}}).observe(root,{childList:true,subtree:true,characterData:false})};

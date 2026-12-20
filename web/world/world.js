@@ -94,7 +94,7 @@ async function teamPage(){
  const cb=$('coaches');
  for(const c of data.coaches){const d=node('div','','coach'+(c.id===data.currentCoachId&&!c.end?' current':''));const img=node('img');img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';if(c.photo)img.src=c.photo;
   const info=node('div');info.append(node('strong',c.name),node('span',[c.nationality,(c.start?fmt(c.start,{year:'numeric',month:'short'}):'?')+' – '+(c.end?fmt(c.end,{year:'numeric',month:'short'}):tr('present','günümüz'))].filter(Boolean).join(' · ')));d.append(img,info);cb.append(d)}
- if(!data.coaches.length)cb.append(node('p',data.coachCheckedAt?tr('The source lists no coach for this team.','Kaynak bu takım için hoca kaydı vermiyor.'):tr('Coach records are collected for the major competitions first; this team is not covered yet.','Hoca kayıtları önce büyük turnuvalar için toplanıyor; bu takım henüz kapsamda değil.'),'world-meta'));
+ if(!data.coaches.length)cb.append(node('p',data.coachCheckedAt?tr('The source lists no coach for this team.','Kaynak bu takım için hoca kaydı vermiyor.'):tr('Coach records are collected for the major competitions first; this team is not covered yet.','Teknik direktör kayıtları önce büyük turnuvalar için toplanıyor; bu takım henüz kapsamda değil.'),'world-meta'));
  $('nextTitle').textContent=tr('Upcoming','Yaklaşan maçlar');$('recentTitle').textContent=tr('Results','Sonuçlar');
  for(const m of data.upcoming)$('upcoming').append(row(m,{showLeague:true,team:t.id}));
  if(!data.upcoming.length)$('upcoming').append(node('p',tr('No scheduled matches collected yet.','Henüz toplanmış planlı maç yok.'),'world-meta'));

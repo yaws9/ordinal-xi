@@ -46,12 +46,14 @@ def main():
     for tid, s in series.items():
         for w, v in s.items():
             by_week[w].append((v, tid))
-    top20, leader = {}, {}
+    top20, leader, rank_of = {}, {}, defaultdict(dict)
     for w, vals in by_week.items():
         vals.sort(reverse=True)
         best = vals[:20]
         top20[w] = sum(v for v, _ in best) / len(best)
         leader[w] = vals[0][1]
+        for i, (_, tid) in enumerate(vals):
+            rank_of[tid][w] = i + 1
     last_week = max(by_week)
     # Ordinal Index for clubs rated now (52+ weekly closes). The rating today is live and changes between
     # deploys, so the index itself is worked out in the browser (global.js ordinalIndexOf) from each
@@ -80,21 +82,36 @@ def main():
             if len(weeks) < n:
                 continue
             adj = [(w, s[w] - top20[w]) for w in weeks]
-            top, run, q = None, 0.0, []
+            # Every window with enough coverage is a candidate; a club keeps up to three eras that
+            # overlap each other by less than a quarter of the window (Barcelona's Guardiola and MSN teams).
+            cands, run, q = [], 0.0, []
             for w, a in adj:
                 q.append((w, a)); run += a
                 while q[0][0] <= w - n:
                     run -= q.pop(0)[1]
-                if len(q) >= 0.9 * n and (top is None or run / len(q) > top[0]):
-                    top = (run / len(q), q[0][0], w)
-            if top:
-                spell = [a for w, a in adj if top[1] <= w <= top[2]]
+                if len(q) >= 0.9 * n:
+                    cands.append((run / len(q), q[0][0], w))
+            cands.sort(key=lambda c: -c[0])
+            eras = []
+            for c in cands:
+                if all(min(c[2], e[2]) - max(c[1], e[1]) < n / 4 for e in eras):
+                    eras.append(c)
+                    if len(eras) == 3: break
+            for era_no, top in enumerate(eras, 1):
+                spell_w = [(w, a) for w, a in adj if top[1] <= w <= top[2]]
+                spell = [a for _, a in spell_w]
                 mean = sum(spell) / len(spell)
-                best.append({'id': tid, 'name': names[tid], 'country': country[tid], 'vsElite': round(top[0], 1), 'from': wk(top[1]), 'to': wk(top[2]),
+                ranks = [rank_of[tid].get(w) for w, _ in spell_w if rank_of[tid].get(w)]
+                share = lambda k: round(100 * sum(1 for r in ranks if r <= k) / len(ranks), 1) if ranks else 0
+                best.append({'id': tid, 'name': names[tid], 'country': country[tid], 'era': era_no, 'vsElite': round(top[0], 1), 'from': wk(top[1]), 'to': wk(top[2]),
                              'weeksAbove': round(100 * sum(1 for a in spell if a > 0) / len(spell), 1), 'peak': round(max(spell), 1), 'low': round(min(spell), 1),
-                             'sd': round((sum((a - mean) ** 2 for a in spell) / len(spell)) ** .5, 1), 'coverage': round(100 * len(spell) / n, 1)})
+                             'sd': round((sum((a - mean) ** 2 for a in spell) / len(spell)) ** .5, 1), 'coverage': round(100 * len(spell) / n, 1),
+                             'top10': share(10), 'top20': share(20), 'top50': share(50), 'bestRank': min(ranks) if ranks else None,
+                             'avgRank': round(sum(ranks) / len(ranks), 1) if ranks else None})
         best.sort(key=lambda x: -x['vsElite'])
-        dyn[str(years)] = best[:400]
+        firsts = [x for x in best if x['era'] == 1][:400]
+        more = [x for x in best if x['era'] > 1 and x['vsElite'] >= firsts[min(len(firsts), 150) - 1]['vsElite']]
+        dyn[str(years)] = firsts + more
     weeks_no1 = defaultdict(int)
     for w, tid in leader.items():
         weeks_no1[tid] += 1
@@ -112,6 +129,7 @@ def main():
                  for d, v in sorted(decades.items())}
     out = {'through': wk(last_week), 'bands': BANDS, 'dynasties': dyn, 'numberOne': number_one, 'numberOneByDecade': by_decade}
     (WEB / 'history-rankings.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+    (WEB / 'elite-weekly.json').write_text(json.dumps({'first': min(top20), 'top20': [round(top20.get(w, 0), 1) for w in range(min(top20), last_week + 1)]}, separators=(',', ':')))
     (WEB / 'ordinal-index.json').write_text(json.dumps({'through': wk(last_week), 'bands': BANDS, 'clubs': index}, ensure_ascii=False, separators=(',', ':')))
     print(f"history rankings: {len(index)} clubs indexed, dynasties {[len(v) for v in dyn.values()]}, {len(number_one)} number ones")
 
