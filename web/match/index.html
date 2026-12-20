@@ -38,7 +38,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
  const uefa=L?confederationRows({date:L.through,rows:L.rows},'uefa'):[];
  const qOf=new Map((oi?.clubs||[]).map(x=>{let v=x.q[0];return [x.id,x.q.map((dv,i)=>i?(v+=dv):v)]}));
  const groups=ZK.zoneGroups(s.zones||[]);
- const row=(label,b,af,fmt,dir=1)=>{const dv=b!=null&&af!=null?af-b:null;const cls=dv==null||Math.abs(dv)<1e-9?'':((dv>0)===(dir>0)?'up':'dn');return '<tr><td>'+label+'</td><td>'+(b==null?'—':fmt(b))+'</td><td>'+(af==null?'—':fmt(af))+'</td><td class="'+cls+'">'+(dv==null?'—':(dv>0?'+':dv<0?'−':'±')+fmt(Math.abs(dv)).replace(/^[+−]/,''))+'</td></tr>'};
+ const row=(label,b,af,fmt,dir=1)=>{const dv=b!=null&&af!=null?af-b:null;const cls=dv==null||Math.abs(dv)<1e-9?'':((dv>0)===(dir>0)?'up':'dn');const ch=dv==null?'—':Math.abs(dv)<1e-9?'—':dir===-1?(dv<0?'▲':'▼')+Math.abs(dv):(dv>0?'+':'−')+fmt(Math.abs(dv));   // places: ▲ up the table, ▼ down
+  return '<tr><td>'+label+'</td><td>'+(b==null?'—':fmt(b))+'</td><td>'+(af==null?'—':fmt(af))+'</td><td class="'+cls+'">'+ch+'</td></tr>'};
  const club=(pid,arch,name,delta)=>{const c=m.clubs[pid]||{},B=c.before,A=c.after;
   const eA=A?.elo??null,eB=eA!=null&&delta!=null?eA-delta:B?.elo??null;
   const vals=uefa.filter(r=>r[6]!==arch).map(r=>r[2]),place=v=>v==null||!uefa.length?null:eloPlace([...vals,v],v).place;
@@ -52,9 +53,10 @@ document.addEventListener('DOMContentLoaded',async()=>{
    row(t('Most likely place','En olası sıra'),B?.likely,A?.likely,x=>x+'.',-1);
   for(const g of groups){const sum=o=>o?.zoneOdds?(s.zones||[]).filter(z=>g.key==='title'?false:ZK.zoneKind(z.label)===g.key).reduce((a,z)=>a+(o.zoneOdds[z.label]||0),0):null;
    const val=o=>g.key==='title'?(o?.title??null):sum(o);
+   if(g.key==='champions'&&g.ranks.join()==='1')continue;   // same as the title row
    const b=val(B),af=val(A);if((b||0)<0.0005&&(af||0)<0.0005)continue;
    const name=g.key.startsWith('group:')?g.key.slice(6):(ZK.ZONE_NAMES[g.key]?t(...ZK.ZONE_NAMES[g.key]):g.key);
-   html+=row(name,b,af,pc,/relegation/.test(g.key)?-1:1)}
+   html+=row(name,b,af,pc,/relegation/.test(g.key)?-0.5:1)}
   return html+'</tbody></table></section>'};
  out.innerHTML='<div class="miGrid">'+club(m.home,m.homeArchive,m.homeName,ap?.homeDelta)+club(m.away,m.awayArchive,m.awayName,ap?.awayDelta)+'</div>'+
   '<p class="miNote">'+t('Before and after are the season simulations published just before and just after the result reached the ratings (','Önce ve sonra, sonucun puanlara işlenmesinden hemen önce ve hemen sonra yayımlanan sezon simülasyonlarıdır (')+time(m.before)+' → '+time(m.after)+t('; 20,000 seasons each). Rank in Europe and the Ordinal Index use today\'s ratings of the other clubs.','; her biri 20.000 sezon). Avrupa sırası ve Ordinal Endeksi diğer kulüplerin bugünkü puanlarıyla hesaplanır.')+
