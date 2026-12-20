@@ -28,6 +28,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           npx wrangler r2 object put "ordinal-xi-live/daily.json" --file daily.json --content-type application/json --remote
+          # One copy per day (the day's last run wins): the archive of /daily/.
+          npx wrangler r2 object put "ordinal-xi-live/daily/$(date -u +%F).json" --file daily.json --content-type application/json --remote
           for f in social-out/*; do
             type=application/json; case "$f" in *.png) type=image/png;; esac
             npx wrangler r2 object put "ordinal-xi-live/social/$(basename $f)" --file "$f" --content-type $type --remote

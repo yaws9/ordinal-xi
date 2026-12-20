@@ -151,6 +151,6 @@ if (topEuro.length > 1) { const g = eloNow.get(topEuro[0]) - eloNow.get(topEuro[
   add('MILESTONE', [`${name.get(topEuro[0])} lead Europe`, `${n1(g)} Elo ahead of ${name.get(topEuro[1])}.`],
     [`Avrupa'nın zirvesinde ${name.get(topEuro[0])}`, `${name.get(topEuro[1])} karşısında ${t1(g)} Elo önde.`], link(topEuro[0]), topEuro[0], {value: n1(eloNow.get(topEuro[0])), label: 'Elo, number one in Europe'}); }
 
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));

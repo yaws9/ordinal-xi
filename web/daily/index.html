@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/profile.css"><style>.archiveLinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}.archiveLinks a{padding:.6rem .9rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none}.archiveLinks a:hover,.archiveLinks a[aria-current]{background:#173c2d;color:white}#summary{font-weight:600;margin:1rem 0}#content:empty{display:none}[hidden]{display:none!important}.countryPick{display:inline-flex;gap:.4rem;align-items:center;margin:.6rem 0;font:500 14px var(--sans,Arial,sans-serif)}.countryPick select{padding:4px 6px}</style><script defer src="/translations.js"></script><script defer src="/global.js"></script><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head><body><header><div class="top"><a class="brand" href="/"><img src="/brand/ordinal-xi.png" alt="Ordinal XI" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a><nav id="nav"></nav><select id="lang" aria-label="Language"></select></div></header>
+<main class="method"><section class="intro"><h1 id="heading">The Daily Ordinal</h1><p id="dlead" data-tr="Futbol dünyasında dün ne değişti: rekorlar, sürprizler, sıralama değişimleri ve haftanın en önemli maçları. Günde birkaç kez güncellenir.">What changed in football yesterday: records, upsets, ranking moves and the matches that matter most. Updated several times a day.</p></section><label class="countryPick" id="dayPick"></label><div id="paper"></div></main><footer></footer>
+<style>.method{max-width:1000px}.method h2{margin-top:1.8rem}.dCards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin:1rem 0}.dCard{border:1px solid #d6dfd9;border-left:4px solid #173b32;background:#fff;padding:14px 16px;border-radius:4px}.dCard small{display:block;font:700 12px var(--sans,Arial,sans-serif);letter-spacing:.08em;color:#87513e;text-transform:uppercase}.dCard h3{margin:.3rem 0;font:600 21px/1.25 var(--serif,Georgia,serif)}.dCard h3 a{color:#173b32;text-decoration:none}.dCard p{margin:0;color:#3d4a44}.dCols{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}.dCols ol{padding-left:1.2rem;margin:.3rem 0}.dCols li{padding:.25rem 0;border-bottom:1px solid #eef1ee}.up{color:#1f6b46}.down{color:#9b2c2c}.countryPick{display:inline-flex;gap:.4rem;align-items:center;margin:.6rem 0;font:500 14px var(--sans,Arial,sans-serif)}.countryPick select{padding:4px 6px}</style>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const t=atlasTranslate;languageControl();document.title='Ordinal XI | The Daily Ordinal';
+ const KIND={RECORD:['Record','Rekor'],UPSET:['Upset','Sürpriz'],'BIG MATCH':['Big match','Büyük maç'],'TITLE RACE':['Title race','Şampiyonluk yarışı'],RISING:['Rising','Yükselen'],DECLINING:['Declining','Düşen'],MILESTONE:['Milestone','Zirve'],OVERTAKE:['Overtake','Sıralama'],LOW:['Low point','Dip']};
+ const L=o=>o?(atlasLocale==='tr'?o.tr:o.en)||o.en:'';
+ const pickBox=document.getElementById('dayPick'),paper=document.getElementById('paper');
+ const dates=(await fetch('/api/db/daily/dates').then(r=>r.ok?r.json():{dates:[]}).catch(()=>({dates:[]}))).dates;
+ const want=new URLSearchParams(location.search).get('date');
+ pickBox.innerHTML=t('Edition ','Sayı ')+'<select><option value="">'+t('Latest','En son')+'</option>'+dates.map(d=>'<option>'+d+'</option>').join('')+'</select>';
+ const sel=pickBox.querySelector('select');if(want&&dates.includes(want))sel.value=want;
+ const num=(v,d=1)=>v.toLocaleString(atlasLocale,{minimumFractionDigits:d,maximumFractionDigits:d}),sg=v=>(v>0?'+':v<0?'−':'')+num(Math.abs(v));
+ const list=(title,items)=>items.length?'<section><h2>'+title+'</h2><ol>'+items.join('')+'</ol></section>':'';
+ const show=async()=>{
+  const day=sel.value,u=new URL(location.href);day?u.searchParams.set('date',day):u.searchParams.delete('date');history.replaceState(null,'',u);
+  const d=await fetch('/api/db/daily'+(day?'/'+day:'')).then(r=>r.ok?r.json():null).catch(()=>null);
+  if(!d){paper.innerHTML='<p>'+t('This edition is not available.','Bu sayı bulunamadı.')+'</p>';return}
+  const H=d.allHeadlines||d.headlines||[];
+  let h='<p><small>'+t('Edition of ','Sayı: ')+new Date(d.generatedAt).toLocaleString(atlasLocale,{dateStyle:'long',timeStyle:'short'})+' · '+t('Elo through ','Elo: ')+(d.eloThrough||'')+'</small></p>';
+  h+='<div class="dCards">'+H.map(x=>'<article class="dCard"><small>'+t(...(KIND[x.kind]||[x.kind,x.kind]))+'</small><h3>'+(x.href?'<a href="'+x.href+'">'+L(x.title)+'</a>':L(x.title))+'</h3><p>'+L(x.text)+'</p></article>').join('')+'</div>';
+  const row=(name,href,val,cls='')=>'<li><a href="'+href+'">'+name+'</a> <span class="'+cls+'">'+val+'</span></li>';
+  h+='<div class="dCols">'+
+   list(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up')))+
+   list(t('Biggest fallers · 7 days','En çok düşenler · 7 gün'),(d.fallers||[]).map(m=>row(m.name,m.href,sg(m.change),'down')))+
+   list(t('Near their all-time high','Zirvesine yakın'),(d.nearPeaks||[]).slice(0,8).map(p=>row(p.name,p.href,Math.round(p.gap*10)<0?t('new record','yeni rekor'):Math.round(p.gap*10)===0?t('level with best','zirveyle aynı'):'−'+num(p.gap))))+
+   list(t('Matches that decide the most','En çok şey belirleyecek maçlar'),(d.importance||[]).map(m=>'<li><a href="/sim/?league='+m.league+'">'+m.homeName+' – '+m.awayName+'</a> <small>'+m.leagueName+' · '+new Date(m.date).toLocaleDateString(atlasLocale,{day:'numeric',month:'short'})+'</small> <strong>'+num(m.index,1)+'</strong></li>'))+
+   list(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((a,b)=>a.p-b.p).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,num(r.p*100)+'%')))+
+   list(t('Biggest matches · today and tomorrow','Öne çıkan maçlar · bugün ve yarın'),(d.bigMatches||[]).map(m=>'<li>'+m.home+' – '+m.away+' <small>'+m.league+'</small> <span>'+m.probs.join(' · ')+'</span></li>'))+
+  '</div>';
+  paper.innerHTML=h};
+ sel.onchange=show;show();
+});
+</script></body></html>

@@ -243,3 +243,14 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 }
 .strongestLine{margin:4px 0 12px;font:italic 500 19px/1.35 var(--serif,Georgia,serif);color:#173b32}
 .monogram::before{content:attr(data-mono)}
+/* Phones: home page tabs */
+.mTabs{display:none}
+@media(max-width:740px){
+ body.mtabs .mTabs{display:flex;gap:4px;position:sticky;top:0;z-index:5;background:var(--paper,#f6f5f0);padding:6px 0;margin:0 0 8px;border-bottom:1px solid #d6dfd9}
+ .mTabs button{flex:1;padding:8px 2px;border:1px solid #c9d4cc;border-radius:6px;background:#fff;font:600 13px var(--sans,Arial,sans-serif);color:#173b32}
+ .mTabs button[aria-pressed="true"]{background:#173b32;color:#fff;border-color:#173b32}
+ body.mtabs[data-mtab] main [data-m]{display:none}
+ body.mtabs[data-mtab="rankings"] main [data-m="rankings"],body.mtabs[data-mtab="today"] main [data-m="today"],body.mtabs[data-mtab="predict"] main [data-m="predict"],body.mtabs[data-mtab="favs"] main [data-m="favs"]{display:revert}
+ body.mtabs:not([data-mtab="rankings"]) #dailyStrip{display:none}
+}
+.shareCardBtn{margin-left:.4rem;padding:3px 10px;border:1px solid #173b32;border-radius:999px;background:#fff;color:#173b32;font:600 13px var(--sans,Arial,sans-serif);font-style:normal;cursor:pointer}

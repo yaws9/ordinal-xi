@@ -43,6 +43,9 @@ export async function dbRoute(request,env){
  // Season simulation: inputs (fixtures + table, compact) and the latest simulated outcome.
  // The Daily Ordinal: headlines and movers, written by the season-sim workflow (tools/daily.mjs).
  if(kind==='daily'){
+  // /api/db/daily/dates: the days kept; /api/db/daily/<YYYY-MM-DD>: that day's last edition.
+  if(arg==='dates'){const out=[];let cursor;do{const l=await env.BUCKET.list({prefix:'daily/',cursor});for(const o of l.objects){const m=o.key.match(/^daily\/(\d{4}-\d{2}-\d{2})\.json$/);if(m)out.push(m[1])}cursor=l.truncated?l.cursor:null}while(cursor);return json({dates:out.sort().reverse()},200,'public, max-age=300')}
+  if(arg){if(!/^\d{4}-\d{2}-\d{2}$/.test(arg))return json({error:'invalid_id'},400);const o=await env.BUCKET.get('daily/'+arg+'.json');return o?json(await o.json(),200,'public, max-age=3600'):json({error:'not_found'},404,'public, max-age=60')}
   const o=await env.BUCKET.get('daily.json');
   return o?json(await o.json(),200,'public, max-age=300'):json({error:'not_found'},404,'public, max-age=60');
  }

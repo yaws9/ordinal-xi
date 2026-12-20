@@ -294,8 +294,8 @@ async function dailyOrdinal(){
   if(d.rankMoves&&federation==='uefa')renderBoard();
   // Phones: one line under the heading that leads to the day's stories further down.
   document.getElementById('dailyStrip')?.remove();
-  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='#daily';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.onclick=e=>{e.preventDefault();document.getElementById('daily')?.scrollIntoView({behavior:'smooth'})};document.getElementById('introLine')?.after(strip)}
-  if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';box.append(el('h2','','The Daily Ordinal'));const ul=el('ul','dailyCards');
+  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.onclick=e=>{e.preventDefault();document.getElementById('daily')?.scrollIntoView({behavior:'smooth'})};document.getElementById('introLine')?.after(strip)}
+  if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
    for(const h of d.headlines)ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
   blocks.push(side(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up'))));
@@ -316,7 +316,7 @@ async function dailyOrdinal(){
    if(state==='live')meta.classList.add('is-live');
    li.append(meta,oddsBar(m.probs,[m.home,t('Draw','Beraberlik'),m.away]));return li});
   blocks.push(side(t('Biggest matches · today and tomorrow','Öne çıkan maçlar · bugün ve yarın'),items,'bigMatches'));
-  blocks.push(side(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((x,y)=>x.p-y.p).slice(0,6).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,(r.p*100).toFixed(r.p>=.995?0:1)+'%'))));
+  blocks.push(side(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((x,y)=>x.p-y.p).slice(0,6).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,(r.p*100).toFixed(r.p>=.995?0:1)+'%')),'titleRaces'));
  }else{
   // Year in review from the year-end snapshot and the one before it.
   const prev=await json(mode+'-'+(+year-1)+'.json').catch(()=>null);if(token!==loadToken)return;
@@ -440,3 +440,28 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
 (async()=>{const [m,teams,cal,feed]=await Promise.all([json('meta.json'),json('history/'+mode+'/teams.json'),json('draw-'+mode+'.json'),json('fixtures.json')]);rates=cal;schedule=feed;meta=m;catalog=new Map(teams.map(r=>[r[0],r]));labels();sortHeaders($('rows').closest('table').tHead.rows[0],boardOrder,[1,1,-1,...formWindows.map(()=>-1),null],()=>{limit=initialLimit();renderBoard()});fixtures(schedule.filter(f=>f.mode===mode&&(!place||f.league===place)));
  const years=meta.leagueYears?.[place]?.length?meta.leagueYears[place]:meta[mode];
  $('year').replaceChildren(...years.slice().reverse().map(y=>opt(y,y)));if(years.includes(params.get('year')))$('year').value=params.get('year');await loadYear(true)})().catch(e=>{put('date',t('Archive could not load. Refresh to retry.','Arşiv yüklenemedi. Sayfayı yenileyin.'));console.error(e)});
+
+// Phones: the home page in four tabs (Rankings / Today / Predictions / Favourites) instead of one
+// 6,000 px column. Desktop keeps the full page. Tab kept in the URL (?tab=today).
+(()=>{
+ if(!document.getElementById('rankings')||!document.querySelector('.layout'))return;
+ const mq=matchMedia('(max-width:740px)'),TABS=[['rankings','Rankings','Sıralama'],['today','Today','Bugün'],['predict','Predictions','Tahminler'],['favs','Favourites','Favoriler']];
+ const tabOf=e=>e.matches('#daily,.dailySide:not(.titleRaces),#recentResults,#fixtures')?'today':e.matches('.titleRaces,#predictLink')||e.querySelector?.(':scope>#simTitle')?'predict':e.matches('#favorites,#myWeek')?'favs':'rankings';
+ const main=document.querySelector('main');
+ const classify=()=>{for(const e of [...main.children,...document.querySelector('.layout').children,...(document.querySelector('.layout aside')?.children||[])])if(!e.matches('.intro,.layout,aside'))e.dataset.m=tabOf(e)};
+ let bar=null;
+ const set=k=>{document.body.dataset.mtab=k;for(const b of bar.children)b.setAttribute('aria-pressed',String(b.dataset.k===k));const u=new URL(location.href);k==='rankings'?u.searchParams.delete('tab'):u.searchParams.set('tab',k);history.replaceState(null,'',u)};
+ const setup=()=>{
+  if(!mq.matches){document.body.classList.remove('mtabs');return}
+  document.body.classList.add('mtabs');
+  if(!bar){bar=document.createElement('nav');bar.className='mTabs';bar.setAttribute('aria-label',atlasTranslate('Home sections','Ana sayfa bölümleri'));
+   for(const [k,en,tr] of TABS){const b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=atlasTranslate(en,tr);b.onclick=()=>{set(k);scrollTo({top:0})};bar.append(b)}
+   document.querySelector('.intro').after(bar);
+   // Predictions tab: a way into the season simulations.
+   const aside=document.querySelector('.layout aside');if(aside&&!document.getElementById('predictLink')){const s=document.createElement('section');s.className='side';s.id='predictLink';s.innerHTML='<h2>'+atlasTranslate('Season simulations','Sezon simülasyonları')+'</h2><p><a href="/sim/">'+atlasTranslate('Who finishes where in ten leagues, 20,000 seasons each →','On ligde kim nerede bitirir, her biri 20.000 sezon →')+'</a></p>';aside.prepend(s)}
+  }
+  classify();const k=new URLSearchParams(location.search).get('tab');set(TABS.some(x=>x[0]===k)?k:'rankings')};
+ new MutationObserver(()=>{if(document.body.classList.contains('mtabs'))classify()}).observe(main,{childList:true,subtree:true});
+ mq.addEventListener('change',setup);
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+})();

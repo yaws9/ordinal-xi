@@ -125,7 +125,11 @@ async function renderSnapshot(){
    if(!prior)ln.textContent=t('The strongest '+name0+' in the archive: no week since '+since+' closed higher.','Arşivdeki en güçlü '+name0+': '+since+'\'dan bu yana hiçbir hafta daha yüksek kapanmadı.');
    else{const d=weekDate(prior[0]),yrs=(Date.now()-Date.parse(d))/(365.25*864e5),best=Math.max(...historyData.filter(p=>p[0]!==liveWeek).map(p=>p[1]))/10;
     if(Math.round(best*10)===Math.round(elo*10))ln.textContent=t('Level with the strongest '+name0+' on record (week of '+d+').','Kayıtlardaki en güçlü '+name0+' ile aynı seviyede ('+d+' haftası).');else ln.textContent=yrs>=1?t('The strongest '+name0+' since '+new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'.',new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'\'dan bu yana en güçlü '+name0+'.'):''}
-   if(ln.textContent&&!ln.isConnected)box.before(ln)}
+   if(ln.textContent&&!ln.isConnected){box.before(ln);
+    // A shareable card of the same line (canvas, brand colours), shared or downloaded as PNG.
+    const kick=!prior?t('The strongest in '+(new Date().getFullYear()-+since)+' years of records','Kayıtlı '+(new Date().getFullYear()-+since)+' yılın en güçlüsü'):Math.round(Math.max(...historyData.filter(p=>p[0]!==liveWeek).map(p=>p[1])))===Math.round(elo*10)?t('Level with its best ever','Tarihinin zirvesiyle aynı seviyede'):t('Strongest since '+new Date(weekDate(prior[0])).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'}),new Date(weekDate(prior[0])).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'\'dan bu yana en güçlü');
+    const b=document.createElement('button');b.type='button';b.className='shareCardBtn';b.textContent=t('Share this as an image','Bunu görsel olarak paylaş');b.onclick=()=>shareCard({name:name0,kick,elo,pc,date:(feedState?.live?.through||'')});ln.append(' ',b)}}
+
   cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+'\'dan bu yana her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+'\'dan bu yana '+nW+' haftanın %'+pcs+'\'inden güçlü')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.push(titleCell);
@@ -349,4 +353,22 @@ function splitNote(){
  if(national||!notes[id]||document.getElementById('splitNote'))return;
  const p=document.createElement('p');p.id='splitNote';p.className='splitNote';p.textContent=notes[id];
  $('teamName').parentElement.append(p);
+}
+
+
+// 1080×1350 card in the site's colours: club, the record line, Elo and Ordinal Index.
+async function shareCard({name,kick,elo,pc,date}){
+ const c=document.createElement('canvas');c.width=1080;c.height=1350;const g=c.getContext('2d'),serif=getComputedStyle(document.querySelector('h1')).fontFamily,sans=getComputedStyle(document.body).fontFamily;
+ try{await document.fonts.ready}catch{}
+ g.fillStyle='#173b32';g.fillRect(0,0,1080,1350);g.strokeStyle='#d8c6a0';g.lineWidth=3;g.strokeRect(48,48,984,1254);
+ g.fillStyle='#d8c6a0';g.textAlign='center';g.font='600 34px '+sans;g.fillText('ORDINAL XI',540,150);
+ const fit=(txt,size,font,maxW)=>{let s=size;do{g.font=font.replace('{s}',s);s-=4}while(g.measureText(txt).width>maxW&&s>30);return g.font};
+ g.fillStyle='#ffffff';g.font=fit(name.toUpperCase(),110,'600 {s}px '+serif,900);g.fillText(name.toUpperCase(),540,430);
+ g.fillStyle='#d8c6a0';g.font=fit(kick.toUpperCase(),48,'500 {s}px '+sans,900);g.fillText(kick.toUpperCase(),540,520);
+ g.fillStyle='#ffffff';g.font='600 150px '+serif;g.fillText(elo.toFixed(1),540,780);g.font='500 36px '+sans;g.fillStyle='#d8c6a0';g.fillText('ELO',540,840);
+ g.fillStyle='#ffffff';g.font='600 110px '+serif;g.fillText(pc.toFixed(1),540,1020);g.font='500 36px '+sans;g.fillStyle='#d8c6a0';g.fillText('ORDINAL INDEX',540,1075);
+ g.font='400 28px '+sans;g.fillText('ordinalxi.com'+(date?' · '+date:''),540,1230);
+ const blob=await new Promise(r=>c.toBlob(r,'image/png'));const file=new File([blob],name.replace(/[^\p{L}\p{N}]+/gu,'-')+'-ordinal-xi.png',{type:'image/png'});
+ if(navigator.canShare?.({files:[file]}))try{await navigator.share({files:[file],title:name,text:kick+' · ordinalxi.com'});return}catch{}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 }
