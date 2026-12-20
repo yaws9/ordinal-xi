@@ -385,6 +385,27 @@
    "2027-06-30",
    "javier-aguirre",
    "Valencia CF: Corberán sacked 13 Sep 2026, Óscar Sánchez caretaker; Javier Aguirre appointed 23 Sep 2026 (club statement via N+ and Tiempo, both quoting @valenciacf)"
+  ],
+  [
+   "cce055846967fd78",
+   "2026-11-03",
+   "2027-06-30",
+   "goncalo-feio",
+   "Asteras Tripolis: Gonçalo Feio head coach from 3 Nov 2026, after Savvas Pantelidis (iefimerida.gr 'Asteras AKTOR: Εποχή Γκονσάλο Φέιο'; fanatik.ro: Asteras reached agreement with Feio, who arrived in Greece)"
+  ],
+  [
+   "a37cb54debdd4198",
+   "2026-11-10",
+   "2028-06-30",
+   "ugur-ucar",
+   "Alanyaspor: João Pereira left by mutual consent 10 Nov 2026; Uğur Uçar appointed the same day (beIN Sports TR, Evrensel/AA)"
+  ],
+  [
+   "916ad417f10f6dc8",
+   "2026-06-24",
+   "2028-06-30",
+   "ilias-charalampous",
+   "Levadiakos: Elias Charalambous appointed 24 Jun 2026 on a two-year contract (informat.ro, Flashscore RO); still in charge in December (Flashscore RO, FotMob)"
   ]
  ],
  "names": {
@@ -536,6 +557,24 @@
    "provider": "Tim Bakens",
    "ours": "Sascha Kotysch",
    "source": "https://sporza.be/nl/2026/11/11/het-houdt-maar-niet-op-ook-sk-beveren-grijpt-in-en-ontslaat-trainer-tim-bakens-en-zijn-assistent~1794431525438/ ; https://www.dhnet.be/dernieres-depeches/2026/11/11/jupiler-pro-league-sk-beveren-remercie-son-entraineur-tim-bakens-UAPYKFJLX5BFRKP323RXUDHQ3Q/",
+   "checked": "2026-12-20"
+  },
+  "79b741f6af457665": {
+   "provider": "Martin Anselmi",
+   "ours": "Pepe Contreras",
+   "source": "https://www.primicias.ec/deportes/futbol/martin-anselmi-despido-elche-liga-espana-138780/ ; https://www.elgoldigital.com/futbol/elche-cf/martin-anselmi-destituido-entrenador-elche-pepe-contreras/",
+   "checked": "2026-12-20"
+  },
+  "ad7b32eab20a6be7": {
+   "provider": "Jess Thorup",
+   "ours": "Timmy Simons",
+   "source": "https://sporza.be/nl/2026/11/17/nu-is-het-officieel-timmy-simons-volgt-ontslagen-jess-thorup-op-bij-racing-genk-igor-de-camargo-wordt-assistent~1794905814848/ ; https://www.livescore.com/en/news/football/eredivisie/former-psv-player-timmy-simons-hits-back-you-cant-be-angry-when-someone-leaves-goal/",
+   "checked": "2026-12-20"
+  },
+  "015743e659748b35": {
+   "provider": "Bernd Storck",
+   "ours": "Çağdaş Atan",
+   "source": "https://beinsports.com.tr/haber/trendyol-super-lig-ekibinin-yeni-teknik-direktoru-belli-oluyor-flas-gelisme ; https://www.istiklal.com.tr/spor/genclerbirliginde-yeni-teknik-direktor-belli-oldu-1112796h",
    "checked": "2026-12-20"
   }
  }
