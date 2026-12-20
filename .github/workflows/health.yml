@@ -9,6 +9,7 @@ on:
 permissions:
   issues: write
   actions: write
+  contents: read
 concurrency: { group: health, cancel-in-progress: true }
 jobs:
   health:
