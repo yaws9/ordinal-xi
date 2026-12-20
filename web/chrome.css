@@ -253,3 +253,9 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  body.mtabs:not([data-mtab="rankings"]) #dailyStrip{display:none}
 }
 .shareCardBtn{margin-left:.4rem;padding:3px 10px;border:1px solid #173b32;border-radius:999px;background:#fff;color:#173b32;font:600 13px var(--sans,Arial,sans-serif);font-style:normal;cursor:pointer}
+.moreToggle{display:none}
+@media(max-width:740px){
+ body.mtabs .moreToggle{display:block;width:100%;margin:12px 0;padding:10px;border:1px solid #c9d4cc;border-radius:6px;background:#fff;font:600 14px var(--sans,Arial,sans-serif);color:#173b32}
+ body.mtabs:not([data-mtab="rankings"]) .moreToggle{display:none}
+ body.mtabs:not(.showMore) main>.chartcard,body.mtabs:not(.showMore) #insights,body.mtabs:not(.showMore) .leagueDirectory{display:none!important}
+}

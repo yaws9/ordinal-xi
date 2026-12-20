@@ -457,6 +457,10 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
   if(!bar){bar=document.createElement('nav');bar.className='mTabs';bar.setAttribute('aria-label',atlasTranslate('Home sections','Ana sayfa bölümleri'));
    for(const [k,en,tr] of TABS){const b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=atlasTranslate(en,tr);b.onclick=()=>{set(k);scrollTo({top:0})};bar.append(b)}
    document.querySelector('.intro').after(bar);
+   // Rankings tab: the chart, its insights and the league directory fold behind one button.
+   const chart=document.querySelector('main>.chartcard');if(chart&&!document.getElementById('moreToggle')){const b2=document.createElement('button');b2.type='button';b2.id='moreToggle';b2.className='moreToggle';
+    const lab=()=>b2.textContent=document.body.classList.contains('showMore')?atlasTranslate('Hide the Elo timeline and league directory','Elo zaman çizelgesini ve lig dizinini gizle'):atlasTranslate('Show the Elo timeline and league directory','Elo zaman çizelgesini ve lig dizinini göster');
+    document.getElementById('leagueTitle')?.closest('section')?.classList.add('leagueDirectory');b2.onclick=()=>{document.body.classList.toggle('showMore');lab();if(document.body.classList.contains('showMore'))window.dispatchEvent(new Event('resize'))};lab();chart.before(b2)}
    // Predictions tab: a way into the season simulations.
    const aside=document.querySelector('.layout aside');if(aside&&!document.getElementById('predictLink')){const s=document.createElement('section');s.className='side';s.id='predictLink';s.innerHTML='<h2>'+atlasTranslate('Season simulations','Sezon simülasyonları')+'</h2><p><a href="/sim/">'+atlasTranslate('Who finishes where in ten leagues, 20,000 seasons each →','On ligde kim nerede bitirir, her biri 20.000 sezon →')+'</a></p>';aside.prepend(s)}
   }
