@@ -1,0 +1,28 @@
+# Which D1 queries read the most rows (the free plan allows 5 million rows read a day).
+name: d1-usage
+on: workflow_dispatch
+jobs:
+  usage:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          since=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ); until=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          q='query($a:String!,$s:Time!,$u:Time!){viewer{accounts(filter:{accountTag:$a}){d1AnalyticsAdaptiveGroups(limit:1000,filter:{datetimeHour_geq:$s,datetimeHour_leq:$u}){sum{rowsRead rowsWritten readQueries writeQueries}dimensions{datetimeHour}} d1QueriesAdaptiveGroups(limit:25,filter:{datetime_geq:$s,datetime_leq:$u},orderBy:[sum_rowsRead_DESC]){sum{rowsRead rowsWritten queryDurationMs}count dimensions{query}}}}}'
+          body=$(python3 -c "import json,sys;print(json.dumps({'query':sys.argv[1],'variables':{'a':sys.argv[2],'s':sys.argv[3],'u':sys.argv[4]}}))" "$q" "$CF_ACCOUNT" "$since" "$until")
+          curl -s https://api.cloudflare.com/client/v4/graphql -H "Authorization: Bearer $CF_TOKEN" -H 'content-type: application/json' -d "$body" > d1.json
+          python3 - <<'EOF' | tee -a $GITHUB_STEP_SUMMARY
+          import json
+          d=json.load(open('d1.json'))
+          if d.get('errors'): print('errors:', json.dumps(d['errors'])[:800])
+          acc=(((d.get('data') or {}).get('viewer') or {}).get('accounts') or [{}])[0]
+          hours=sorted(acc.get('d1AnalyticsAdaptiveGroups') or [], key=lambda g:g['dimensions']['datetimeHour'])
+          print('rows read per hour (last 24 h):')
+          for g in hours: print(' ', g['dimensions']['datetimeHour'], g['sum']['rowsRead'], 'reads', g['sum']['readQueries'])
+          print('total', sum(g['sum']['rowsRead'] for g in hours))
+          print('\ntop queries by rows read:')
+          for g in acc.get('d1QueriesAdaptiveGroups') or []:
+              print(f"  {g['sum']['rowsRead']:>10} rows  {g['count']:>6}x  {g['dimensions']['query'][:220]}")
+          EOF
