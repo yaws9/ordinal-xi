@@ -1,6 +1,9 @@
 # Which D1 queries read the most rows (the free plan allows 5 million rows read a day).
 name: d1-usage
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule: [{ cron: '37 19 * * *' }]   # daily, before the limit resets at midnight UTC
+permissions: { issues: write }
 jobs:
   usage:
     runs-on: ubuntu-latest
@@ -25,4 +28,15 @@ jobs:
           print('\ntop queries by rows read:')
           for g in acc.get('d1QueriesAdaptiveGroups') or []:
               print(f"  {g['sum']['rowsRead']:>10} rows  {g['count']:>6}x  {g['dimensions']['query'][:220]}")
+          open('total.txt','w').write(str(sum(g['sum']['rowsRead'] for g in hours)))
           EOF
+      # Warning at 4 million of the free plan's 5 million rows a day: over the limit, D1 refuses reads
+      # until midnight UTC (on 20 Dec 2026 that froze live scores for a while).
+      - if: always()
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          total=$(cat total.txt 2>/dev/null || echo 0); echo "rows read in 24 h: $total"
+          if [ "$total" -gt 4000000 ]; then
+            gh issue create --title "D1: $total rows read in 24 h (free limit 5,000,000)" --body "See the d1-usage run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true
+            exit 1
+          fi
