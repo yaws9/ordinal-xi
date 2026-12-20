@@ -270,12 +270,17 @@ const simBad = [];
     let s; try { s = await get('/api/db/sim/' + lid); } catch { simBad.push(`league ${lid}: no simulation`); continue; }
     const title = s.teams.reduce((a, t) => a + (t.positions?.[0] || 0), 0);
     if (Math.abs(title - 1) > 0.002) simBad.push(`league ${lid}: title odds add up to ${(title * 100).toFixed(1)}%`);
+    // Every zone holds as many clubs as it has places: the odds of a zone add up to its places.
+    for (const z of s.zones || []) { const sum = s.teams.reduce((a, t) => a + (t.zoneOdds?.[z.label] || 0), 0); if (Math.abs(sum - z.ranks.length) > 0.003 * z.ranks.length) simBad.push(`league ${lid}: "${z.label}" odds add up to ${(sum * 100).toFixed(1)}% for ${z.ranks.length} place(s)`); }
     if (s.checks?.duplicates?.length) simBad.push(`league ${lid}: fixtures listed twice: ${s.checks.duplicates.join(', ')}`);
     const arch = new Map(s.teams.map(t => [t.providerId, t.archiveId]));
     for (const [h, a, date] of s.fixtures || []) if (Date.parse(date) < Date.parse(s.generatedAt) - 3 * 3600000 && done.has(arch.get(h) + '|' + arch.get(a))) simBad.push(`league ${lid}: a finished match (${date.slice(0, 10)}) is still simulated`);
     if (now - Date.parse(s.generatedAt) > 6 * 3600000) simBad.push(`league ${lid}: simulation is ${Math.round((now - Date.parse(s.generatedAt)) / 3600000)} h old`);
   }
-  try { const d = await get('/api/db/daily'); if (now - Date.parse(d.generatedAt) > 6 * 3600000) simBad.push('The Daily Ordinal is more than 6 h old'); } catch { simBad.push('The Daily Ordinal is missing'); }
+  try { const d = await get('/api/db/daily'); if (now - Date.parse(d.generatedAt) > 6 * 3600000) simBad.push('The Daily Ordinal is more than 6 h old');
+    // "Match of the week" is a match of the next 7 days; a later one (to 30 days) is "the biggest upcoming match".
+    for (const h of d.allHeadlines || d.headlines || []) if (h.kind === 'BIG MATCH' && h.figure?.date) { const days = (Date.parse(h.figure.date) - Date.parse(d.generatedAt)) / 864e5;
+      if (/match of the week/i.test(h.en) ? days > 7 : days > 30) simBad.push(`The Daily Ordinal: "${h.title.en}" is ${days.toFixed(0)} days ahead`); } } catch { simBad.push('The Daily Ordinal is missing'); }
 }
 check('Season simulation is consistent and fresh', simBad);
 

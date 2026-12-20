@@ -228,7 +228,7 @@ function renderBoard(){
  const q=fold($('search').value).trim(),alias=typeof SEARCH_ALIASES!=='undefined'&&(SEARCH_ALIASES[q]||SEARCH_ALIASES[q.replace(/ /g,'')]);
  const shown=n=>fold((window.displayName||(x=>x))(n));
  // Equal ratings share a place (shown as 28=): the rating is the only order the table claims.
- const place1=[];filtered.forEach((r,i)=>place1.push(i&&filtered[i-1][2].toFixed(1)===r[2].toFixed(1)?place1[i-1]:i+1));
+ const place1=[];filtered.sort(byElo);filtered.forEach((r,i)=>place1.push(i&&eloKey(filtered[i-1][2])===eloKey(r[2])?place1[i-1]:i+1));
  const tied=new Set(place1.filter((p,i)=>place1.indexOf(p)!==i));
  const rows=filtered.map((r,i)=>[r,place1[i]]).filter(([r])=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)||shown(r[0]).includes(q));
  orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
@@ -236,7 +236,7 @@ function renderBoard(){
  put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(phoneUI&&archive.provisional?' · '+t('live','canlı'):'')+(!phoneUI&&archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
  window.__eloDate=' · '+t('Elo ','Elo ')+new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(archive.date+'T12:00:00Z'))+(archive.provisional?', '+t('live','canlı'):'');if($('introDate'))$('introDate').textContent=window.__eloDate;
  for(const [r,pos] of rows.slice(0,limit)){
- const row=$('rows').insertRow(),rc=row.insertCell();rc.textContent=pos+(tied.has(pos)?'=':'');if(tied.has(pos))rc.title=t('Same rating to one decimal','Bir ondalığa kadar aynı puan');
+ const row=$('rows').insertRow(),rc=row.insertCell();rc.textContent=pos+(tied.has(pos)?'=':'');if(tied.has(pos))rc.title=t('Same Elo to one decimal: shared place, listed by name','Bir ondalığa kadar aynı Elo: ortak sıra, isme göre sıralı');
  const mv=federation==='uefa'&&!place&&$('year').value===String(meta[mode].at(-1))&&dailyCache?.rankMoves?.[r[6]];
  if(mv&&mv[0]!==mv[1]){const up=mv[0]>mv[1],s=document.createElement('small');s.className='rankMove '+(up?'up':'down');s.textContent=(up?'▲':'▼')+Math.abs(mv[0]-mv[1]);s.title=t('Place a week ago: ','Bir hafta önceki sıra: ')+mv[0];rc.append(s)}
  const cell=row.insertCell(),name=document.createElement('a');name.className='name';name.textContent=r[0];name.prepend(teamMark(mode==='nations'?r[0]:clubCountry(r[6],r[1])));name.href=profileLink(mode,r[6],$('year').value);cell.append(name);

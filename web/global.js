@@ -121,8 +121,14 @@ function confederationRows(snapshot,group){
  const year=Number(snapshot.date.slice(0,4));
  const rows=new Map([...snapshot.rows,...Object.values(snapshot.cupRatings||{})].map(row=>[row[6],row]));
  return [...rows.values()].filter(row=>clubConfederation(row[6],row[1],year)===group)
-  .sort((a,b)=>b[2]-a[2]||a[0].localeCompare(b[0],'en')||a[6].localeCompare(b[6]));
+  .sort(byElo);
 }
+// One ranking rule on every page: Elo as shown (one decimal) decides the place, equal shown ratings
+// share it (39=) and are listed by name. The archive keeps ratings to one decimal, so a finer order
+// between clubs that have not played since would be invented.
+const eloKey=x=>Math.round(x*10);
+function byElo(a,b){return eloKey(b[2])-eloKey(a[2])||a[0].localeCompare(b[0],'en')||String(a[6]).localeCompare(String(b[6]))}
+function eloPlace(values,v){let above=0,same=0;const k=eloKey(v);for(const x of values){const y=eloKey(x);if(y>k)above++;else if(y===k)same++}return {place:above+1,tied:same>1,text:'#'+(above+1)+(same>1?'=':'')}}
 // Expected score E equals P(win) + half P(draw). Scale draws with rating balance.
 function wdl(e,drawRate){
  const d=4*drawRate*e*(1-e);return pct100([e-d/2,d,1-e-d/2]);

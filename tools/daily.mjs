@@ -6,6 +6,7 @@
 //   biggest climb in the European ranking this week · upset of the week · Europe's number one ·
 //   title races from the season simulation · today's biggest matches by combined Elo.
 import fs from 'node:fs';
+import {ZONE_NAMES} from '../web/sim-engine.mjs';
 
 const [SIM = 'sim-out', OUT = 'daily.json', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
 const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
@@ -42,7 +43,8 @@ const fallers = [...movers].sort((a, b) => a.change - b.change).filter(m => m.ch
 
 // European ranking now and a week ago.
 const euro = ranked.filter(id => uefa.has(country.get(id)) && eloNow.has(id));
-const rankBy = f => new Map([...euro].sort((a, b) => f(b) - f(a)).map((id, i) => [id, i + 1]));
+// Same rule as the pages: Elo to one decimal decides the place; equal shown ratings share it.
+const rankBy = f => { const k = id => Math.round(f(id) * 10); return new Map(euro.map(id => [id, 1 + euro.filter(o => k(o) > k(id)).length])); };
 const rankNow = rankBy(id => eloNow.get(id)), rankThen = rankBy(id => eloNow.get(id) - change.get(id));
 const rankMoves = Object.fromEntries(euro.filter(id => rankNow.get(id) <= 150).map(id => [id, [rankThen.get(id), rankNow.get(id)]]));
 const climbs = euro.filter(id => rankNow.get(id) <= 40).map(id => ({id, from: rankThen.get(id), to: rankNow.get(id)})).filter(c => c.from - c.to >= 3).sort((a, b) => (b.from - b.to) - (a.from - a.to));
@@ -131,12 +133,23 @@ for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]
 if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
   add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${pct(u.chance)} pre-match chance, the biggest surprise of the week.`],
     [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kazanma ihtimali ${pct(u.chance)} idi.`], link(u.winner), u.winner, {value: pct(u.chance), label: 'pre-match chance of winning'}); }
-// Match of the week: the highest match importance index in the ten simulated leagues.
-const mow = importance.sort((a, b) => b.index - a.index)[0];
-if (mow && mow.index >= 5 && mow.top) {
-  const zEn = z => z.startsWith('group:') ? ((z.match(/\(([^)]*)\)/) || [, 'group'])[1].toLowerCase()) : SPLIT.has(String(mow.league)) && z === 'title' ? 'first place after the regular season' : ({title: 'title', champions: 'Champions League', europa: 'Europa League', conference: 'Conference League', relegation: 'survival', 'relegation-playoff': 'survival', playoff: 'play-off'})[z] || 'top-place', sw = mow.top ? (Math.abs(mow.top.swing) * 100).toFixed(1) : null;
-  add('BIG MATCH', [`${mow.homeName} – ${mow.awayName} is the match of the week`, `${mow.leagueName}: between a home and an away win, ${mow.top.name}'s ${zEn(mow.top.zone)} chance moves ${sw} points.`],
-    [`Haftanın maçı: ${mow.homeName} – ${mow.awayName}`, `${mow.leagueName}: ev sahibi ve deplasman galibiyeti arasında ${mow.top.name} için ${sw} puanlık fark var.`], '/sim/?league=' + mow.league, null, {value: sw, label: 'points of ' + mow.top.name + '\'s ' + zEn(mow.top.zone) + ' chance at stake'});
+// Match of the week: the highest match importance index among matches of the next 7 days. In a break
+// (winter, international weeks) the next rounds can be weeks away: then the biggest match of the next
+// 30 days is "the biggest upcoming match", dated, and nothing further ahead is a story.
+const ahead = m => (Date.parse(m.date) - now) / DAY;
+const soon = importance.filter(m => ahead(m) > 0 && m.index >= 5 && m.top).sort((a, b) => b.index - a.index);
+const mow = soon.find(m => ahead(m) <= 7) || soon.find(m => ahead(m) <= 30);
+if (mow) {
+  const week = ahead(mow) <= 7, day = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'long', timeZone: 'Europe/Amsterdam'}).format(new Date(mow.date)),
+    gun = new Intl.DateTimeFormat('tr-TR', {day: 'numeric', month: 'long', timeZone: 'Europe/Istanbul'}).format(new Date(mow.date));
+  const zEn = z => z.startsWith('group:') ? ((z.match(/\(([^)]*)\)/) || [, 'group'])[1].toLowerCase()) : SPLIT.has(String(mow.league)) && z === 'title' ? 'first place after the regular season' : (ZONE_NAMES[z]?.[0] || 'top-place').replace(/^(?!Champions|Europa|Conference)./, c => c.toLowerCase()),
+    zTr = z => z.startsWith('group:') ? 'grup' : SPLIT.has(String(mow.league)) && z === 'title' ? 'normal sezon birinciliği' : (ZONE_NAMES[z]?.[1] || 'üst sıra'),
+    sw = (Math.abs(mow.top.swing) * 100).toFixed(1), imp = mow.index.toFixed(1);
+  add('BIG MATCH', [week ? `${mow.homeName} – ${mow.awayName} is the match of the week` : `Biggest upcoming match: ${mow.homeName} – ${mow.awayName}, ${day}`,
+      `${mow.leagueName} · importance ${imp}. Most affected: ${mow.top.name}, whose ${zEn(mow.top.zone)} chance moves ${sw} points between a home and an away win.`],
+    [week ? `Haftanın maçı: ${mow.homeName} – ${mow.awayName}` : `Yaklaşan en büyük maç: ${mow.homeName} – ${mow.awayName}, ${gun}`,
+      `${mow.leagueName} · önem ${imp}. En çok etkilenen: ${mow.top.name}; ev sahibi ve deplasman galibiyeti arasında ${zTr(mow.top.zone)} ihtimali ${sw} puan değişiyor.`],
+    '/sim/?league=' + mow.league, null, {value: imp, label: 'match importance (most affected club: ' + sw + ' points)', date: mow.date});
 }
 const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
 if (swing) { const up = swing.weekChange > 0, d = f1(Math.abs(swing.weekChange) * 100);

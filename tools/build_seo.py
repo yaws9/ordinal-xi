@@ -135,14 +135,21 @@ def main(live_path=None):
     elo = {r[6]: r[2] for r in rows}
     country_of = {tid: c for tid, _, c in catalog}
     name_of = {tid: n for tid, n, _ in catalog}
-    ranked = [r for r in sorted(snap['rows'], key=lambda r: -elo.get(r[6], r[2]))]
-    world_rank = {r[6]: i + 1 for i, r in enumerate(ranked)}
+    # One ranking rule with the pages (global.js byElo / eloPlace): Elo to one decimal decides the place,
+    # equal shown ratings share it ("#39=") and are listed by name.
+    key = lambda v: round(v * 10)
+    def places(ids, val):
+        ks = [key(val(i)) for i in ids]
+        return {i: f'#{1 + sum(1 for x in ks if x > k)}' + ('=' if ks.count(k) > 1 else '') for i, k in zip(ids, ks)}
+    ranked = sorted(snap['rows'], key=lambda r: (-key(elo.get(r[6], r[2])), r[0]))
+    world_rank = places([r[6] for r in ranked], lambda i: elo.get(i, -1e9))
     league_rank, league_size = {}, {}
     for lg, ids in snap['leagueMembers'].items():
-        ordered = sorted(ids, key=lambda i: -elo.get(i, -1e9))
+        ordered = sorted(ids, key=lambda i: -key(elo.get(i, -1e9)))
         league_size[lg] = len(ordered)
-        for i, tid in enumerate(ordered):
-            league_rank.setdefault(tid, (lg, i + 1))
+        pl = places(ordered, lambda i: elo.get(i, -1e9))
+        for tid in ordered:
+            league_rank.setdefault(tid, (lg, pl[tid]))
 
     def matches(mode, tid):
         p = WEB / 'matches' / mode / f'{tid}.json'
@@ -207,9 +214,9 @@ def main(live_path=None):
         if mode == 'clubs':
             lr = league_rank.get(tid)
             if lr:
-                facts.append((f'Rank in {competition_name(lr[0])}', f'#{lr[1]}', f'of {league_size[lr[0]]} clubs'))
+                facts.append((f'Rank in {competition_name(lr[0])}', lr[1], f'of {league_size[lr[0]]} clubs'))
             if tid in world_rank:
-                facts.append(('World club rank', f'#{world_rank[tid]}', f'of {len(ranked)} ranked clubs'))
+                facts.append(('World club rank', world_rank[tid], f'of {len(ranked)} ranked clubs'))
             pk = peaks.get(tid)
             if pk:
                 gap = pk[3] - (e or pk[5])
@@ -227,7 +234,7 @@ def main(live_path=None):
             sentence.append(f'Latest coach on record: {coach_names[coach]}.')
         place = country_name(country) if mode == 'clubs' else 'national team'
         if e is not None:
-            sentence.insert(0, f'{shown} ({place}) has an Elo rating of {e:.1f}' + (f', #{league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + '.')
+            sentence.insert(0, f'{shown} ({place}) has an Elo rating of {e:.1f}' + (f', {league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + '.')
         snap_html = ('<p class="snapHeadline">' + esc(' '.join(sentence)) + '</p>' if sentence else '') + '<div class="snapGrid">' + ''.join(
             f'<div class="snapFact"><small>{esc(a)}</small><strong>{esc(b)}</strong><span>{esc(c)}</span></div>' for a, b, c in facts) + '</div>'
         head = '<tr>' + ''.join(f'<th>{h}</th>' for h in ['Date', 'Opponent', 'Competition', 'Venue', 'Score', 'Elo Δ']) + '</tr>'
@@ -240,7 +247,7 @@ def main(live_path=None):
         path = ('/teams/' if mode == 'clubs' else '/nations/') + slug + '/'
         title = f'{shown} — Elo rating, ranking and match history | Ordinal XI Football'
         desc = (f'{shown} ({place}): Elo {e:.1f}' if e is not None else f'{shown} ({place})') + (
-            f', #{league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + (
+            f', {league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + (
             f', all-time high {peaks[tid][3]:.1f}' if tid in peaks else '') + f'. {len(ms):,} matches since {ms[0][0][:4]}, form, coaches and rating history.'
         image = f'/cards/clubs/{tid}.png' if mode == 'clubs' and (WEB / 'cards/clubs' / f'{tid}.png').exists() else '/cards/home.png'
         team_ld = {'@context': 'https://schema.org', '@type': 'SportsTeam', 'name': shown, 'sport': 'Soccer', 'url': SITE + path,
@@ -317,10 +324,10 @@ def main(live_path=None):
     def rank_rows(ids, limit=50):
         # Same columns as the static table head (#, club, Elo, form over 10 matches); the favourite
         # star column is added by atlas.js with its own header.
-        out = ''
+        out, pl = '', places(ids, lambda i: elo.get(i, -1e9))
         for i, tid in enumerate(ids[:limit]):
             f10 = forms.get(tid, [None, None, None])[2]
-            out += (f'<tr><td>{i + 1}</td><td><a class="name" href="{team_url(tid)}">{esc(show(name_of.get(tid, tid)))}</a></td>'
+            out += (f'<tr><td>{pl[tid][1:]}</td><td><a class="name" href="{team_url(tid)}">{esc(show(name_of.get(tid, tid)))}</a></td>'
                     f'<td>{format(elo[tid], ".1f") if tid in elo else ""}</td><td>{"" if f10 is None else format(f10, "+.1f")}</td></tr>')
         return out
     # The home board opens on UEFA clubs (atlas.js default), so the pre-built rows are UEFA too.
@@ -331,7 +338,7 @@ def main(live_path=None):
     for lg_dir in sorted((WEB / 'leagues').iterdir()):
         if lg_dir.is_dir() and (lg_dir / 'index.html').exists():
             lg = lg_dir.name
-            ids = sorted(snap['leagueMembers'].get(lg, []), key=lambda i: -elo.get(i, -1e9))
+            ids = sorted(snap['leagueMembers'].get(lg, []), key=lambda i: (-key(elo.get(i, -1e9)), name_of.get(i, i)))
             nm = competition_name(lg)
             pages[f'/leagues/{lg}/'] = (lg_dir / 'index.html', ids, f'{nm} Elo ranking {snap_year} — club ratings and history | Ordinal XI Football',
                                         f'{nm} ({country_name(lg)}) clubs ranked by Elo, updated after every match: current ratings, form, all-time highs and results.')

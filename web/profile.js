@@ -51,8 +51,8 @@ async function selectYear(){
  const v=++revision;const snap=await get(mode+'-'+$('year').value+'.json');if(v!==revision)return;
  const group=national?null:clubConfederation(id,team[2],Number(snap.date.slice(0,4)));
  const rankings=national?snap.rows:group?confederationRows(snap,group):[];
- const position=rankings.findIndex(r=>r[6]===id);
- rankText=position<0?'—':'#'+(position+1)+' / '+rankings.length;
+ const position=rankings.findIndex(r=>r[6]===id),placed=position<0?null:eloPlace(rankings.map(r=>r[2]),rankings[position][2]);
+ rankText=position<0?'—':placed.text+' / '+rankings.length;
  snapshotContext={snap,rankings,position,group};
  rankScope=national?t('National teams','Millî takımlar'):confederations[group]||'';
  if(group){
@@ -108,11 +108,11 @@ async function renderSnapshot(){
  box.hidden=false;profileTabs();
  const {snap,rankings,position}=snapshotContext,row=snap.rows.find(r=>r[6]===id);
  const live=feedState?.live,elo=live?.elo??(row?row[2]:null);if(elo==null){box.hidden=true;return}
- const lg=Object.keys(snap.leagueMembers||{}).find(k=>snap.leagueMembers[k].includes(id)),eloOf=new Map(snap.rows.map(r=>[r[6],r[2]])),domestic=lg?[...snap.leagueMembers[lg]].sort((a,b)=>(eloOf.get(b)??-1e9)-(eloOf.get(a)??-1e9)):[],dRank=domestic.indexOf(id);
+ const lg=Object.keys(snap.leagueMembers||{}).find(k=>snap.leagueMembers[k].includes(id)),eloOf=new Map(snap.rows.map(r=>[r[6],r[2]])),domestic=lg?[...snap.leagueMembers[lg]]:[],dRank=domestic.indexOf(id),dPlace=dRank<0?null:eloPlace(domestic.map(i=>eloOf.get(i)??-1e9),eloOf.get(id));
  const last10=shownRows().filter(m=>m[6]!=null).slice(-10).reduce((a,m)=>a+m[6],0);
  const cells=[[t('Current Elo','Güncel Elo'),elo.toFixed(1),live?t('Live · through ','Canlı · son maç: ')+live.through:snap.date]];
- if(dRank>=0)cells.push([t('League rank','Lig sırası'),'#'+(dRank+1),t('of ','')+countText(domestic.length,t('clubs','kulüp'))+t(' in ',' · ')+leagueLabel(lg)]);
- if(position>=0)cells.push([t('Rank in ','Sıra: ')+(confederations[snapshotContext.group]||t('confederation','konfederasyon')),'#'+(position+1),countText(rankings.length,term('powerTeams'))]);
+ if(dRank>=0)cells.push([t('League rank','Lig sırası'),dPlace.text,t('of ','')+countText(domestic.length,t('clubs','kulüp'))+t(' in ',' · ')+leagueLabel(lg)]);
+ if(position>=0)cells.push([t('Rank in ','Sıra: ')+(confederations[snapshotContext.group]||t('confederation','konfederasyon')),eloPlace(rankings.map(r=>r[2]),rankings[position][2]).text,countText(rankings.length,term('powerTeams'))]);
  cells.push([t('Last 10 matches','Son 10 maç'),(last10>=0?'+':'')+last10.toFixed(1),t('Elo change','Elo değişimi')]);
  // Ordinal Index: today's rating against every weekly close of the club since 1976.
  const weeks=(historyData||[]).filter(p=>p[0]!==liveWeek).map(p=>p[1]/10);

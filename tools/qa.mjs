@@ -75,6 +75,26 @@ if (fs.existsSync(WEB + 'ordinal-index.json')) {
     if (a !== b || c !== a + ' vs ' + a || (/(\p{L}{3,})\s+\1(?!\p{L})/u.test(a) && !/(\p{L}{3,})\s+\1(?!\p{L})/u.test(n))) { if (bad++ < 5) fail('club names', `"${n}" shows as "${a}", then "${b}"`); } }
 }
 
+// Zone names: play-offs and qualifying rounds are never shown as the place they may lead to.
+{
+  const {zoneKind} = await import(new URL('../web/sim-engine.mjs', import.meta.url));
+  const expect = {'Promotion - Champions League (League phase)': 'champions', 'Promotion - Champions League (Qualification)': 'champions-q',
+    'Promotion - Europa League (Qualification)': 'europa-q', 'Promotion - Eredivisie (Conference League - Play Offs)': 'europe-playoff',
+    'Promotion - Conference League (Qualification)': 'conference-q', 'Eredivisie (Relegation)': 'relegation-playoff', 'Liga Portugal (Relegation)': 'relegation-playoff',
+    'Relegation Playoffs': 'relegation-playoff', 'Relegation - Eerste Divisie': 'relegation', 'Relegation': 'relegation', 'Play-offs': 'europe-playoff'};
+  for (const [l, k] of Object.entries(expect)) if (zoneKind(l) !== k) fail('zones', `"${l}" read as ${zoneKind(l)}, should be ${k}`);
+}
+
+// One ranking rule: in the pre-built home table, equal shown Elo shares a place and a lower Elo never
+// has a better place; the club pages state the same place as the home table.
+{
+  const home = fs.readFileSync(WEB + 'index.html', 'utf8'), body = home.match(/<tbody id="rows">([\s\S]*?)<\/tbody>/);
+  const rows = body ? [...body[1].matchAll(/<tr><td>([^<]*)<\/td><td><a class="name" href="([^"]+)">[^<]*<\/a><\/td><td>([^<]*)<\/td>/g)].map(m => ({place: m[1], href: m[2], elo: m[3]})) : [];
+  if (!rows.length) fail('ranking', 'no pre-built rows on the home page');
+  rows.forEach((r, i) => { const p = rows[i - 1]; if (!p) return;
+    if (p.elo === r.elo ? p.place !== r.place || !r.place.endsWith('=') : parseInt(r.place) !== i + 1 || r.place.endsWith('=') !== (rows[i + 1]?.elo === r.elo)) fail('ranking', `home row ${i + 1}: ${r.place} at Elo ${r.elo} after ${p.place} at ${p.elo}`); });
+}
+
 console.log(`QA: ${pages} pages, ${files.length} files checked`);
 if (problems.length) { console.log(problems.slice(0, 60).map(p => '❌ ' + p).join('\n') + (problems.length > 60 ? `\n… ${problems.length - 60} more` : '')); process.exit(1); }
 console.log('✅ all checks passed');

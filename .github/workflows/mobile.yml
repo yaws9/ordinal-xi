@@ -1,0 +1,19 @@
+# Phone layout check (360, 390 and 430 px) of the live site after every deploy.
+name: mobile
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [test-and-deploy]
+    types: [completed]
+jobs:
+  phone:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.x' }
+      - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - run: sleep 330  # the front Worker caches static files for 5 minutes
+        if: github.event_name == 'workflow_run'
+      - run: set -o pipefail; node tools/mobile.mjs | tee -a $GITHUB_STEP_SUMMARY

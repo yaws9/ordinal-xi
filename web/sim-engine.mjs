@@ -51,11 +51,33 @@ export function play({canon, pairs}, {runs = RUNS, fixed = {}, drawRate, K = 12,
 // The table's zones grouped as the page shows them: the title (1st place) first, then Champions
 // League, Europa League, Conference League, relegation play-off and relegation, each with all its
 // places (the provider labels 1st and 2nd as two Champions League zones, for example).
+// One reading of the provider's zone descriptions for every page. Qualifying rounds and play-offs are
+// kept apart from the places they may lead to: a club in a "Conference League play-off" place has not
+// qualified for the Conference League, and "Eredivisie (Relegation)" (16th) plays a relegation
+// play-off, while "Relegation - Eerste Divisie" goes down directly.
+export function zoneKind(label) {
+  const s = String(label).toLowerCase().trim();
+  if (s.includes('group')) return 'group:' + label;
+  const qual = /qualif/.test(s), play = /play/.test(s);
+  if (s.includes('relegation')) return play || !s.startsWith('relegation') ? 'relegation-playoff' : 'relegation';
+  if (s.includes('conference')) return play ? 'europe-playoff' : qual ? 'conference-q' : 'conference';
+  if (s.includes('champions league')) return qual ? 'champions-q' : 'champions';
+  if (s.includes('europa league')) return qual ? 'europa-q' : 'europa';
+  if (play) return 'europe-playoff';
+  if (qual) return 'europe-q';
+  if (s.includes('champion')) return 'title';
+  return label;
+}
+export const ZONE_NAMES = {
+  title: ['Title', 'Şampiyonluk'], champions: ['Champions League', 'Şampiyonlar Ligi'], 'champions-q': ['CL qualifying', 'ŞL ön eleme'],
+  europa: ['Europa League', 'Avrupa Ligi'], 'europa-q': ['EL qualifying', 'AL ön eleme'],
+  conference: ['Conference League', 'Konferans Ligi'], 'conference-q': ['UECL qualifying', 'KL ön eleme'],
+  'europe-playoff': ['European play-offs', 'Avrupa play-off'], 'europe-q': ['European qualifying', 'Avrupa ön eleme'],
+  'relegation-playoff': ['Relegation play-off', 'Düşme play-off'], relegation: ['Relegation', 'Küme düşme']};
+
 export function zoneGroups(zones) {
-  // A split league's groups ("Championship Group") are places in a later round, not the title.
-  const key = l => { const s = l.toLowerCase(); if (s.includes('group')) return 'group:' + l; return s.includes('champions league') ? 'champions' : s.includes('europa league') ? 'europa' : s.includes('conference') ? 'conference' : s.includes('relegation') && s.includes('play') ? 'relegation-playoff' : s.includes('relegation') ? 'relegation' : s.includes('play') ? 'playoff' : s.includes('champion') ? 'title' : l; };
   const out = [{key: 'title', ranks: [1]}];
-  for (const z of zones) { const k = key(z.label); if (k === 'title') continue; const g = out.find(x => x.key === k); if (g) g.ranks.push(...z.ranks); else out.push({key: k, ranks: [...z.ranks]}); }
+  for (const z of zones) { const k = zoneKind(z.label); if (k === 'title') continue; const g = out.find(x => x.key === k); if (g) g.ranks.push(...z.ranks); else out.push({key: k, ranks: [...z.ranks]}); }
   return out;
 }
 
