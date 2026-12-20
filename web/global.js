@@ -635,7 +635,8 @@ const DISPLAY_NAMES={'Arsenal FC':'Arsenal','FC Barcelona':'Barcelona','Juventus
  function displayText(str){re.lastIndex=0;const v=str.replace(re,(m,pre,name,off,all)=>all.startsWith(DISPLAY_NAMES[name],off+pre.length)?m:pre+DISPLAY_NAMES[name]);return atlasLocale==='tr'?trNum(v):v}
  window.displayText=displayText;
  window.displayName=n=>DISPLAY_NAMES[n]||n;
- const start=()=>{const root=document.querySelector('main')||document.body;fix(root);new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)fix(n);else if(n.nodeType===3&&n.parentNode)fix(n.parentNode)}}).observe(root,{childList:true,subtree:true,characterData:false})};
+ const start=()=>{const root=document.querySelector('main')||document.body;fix(root);
+  const tt=()=>{const v=displayText(document.title);if(v!==document.title)document.title=v};tt();const te=document.querySelector('title');if(te)new MutationObserver(tt).observe(te,{childList:true});new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes){if(n.nodeType===1)fix(n);else if(n.nodeType===3&&n.parentNode)fix(n.parentNode)}}).observe(root,{childList:true,subtree:true,characterData:false})};
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',buildChrome);else buildChrome();

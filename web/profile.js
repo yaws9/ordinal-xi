@@ -123,7 +123,8 @@ async function renderSnapshot(){
   document.getElementById('strongestLine')?.remove();
   if(pc>=95){const ln=document.createElement('p');ln.id='strongestLine';ln.className='strongestLine';
    if(!prior)ln.textContent=t('The strongest '+name0+' in the archive: no week since '+since+' closed higher.','Arşivdeki en güçlü '+name0+': '+since+'\'dan bu yana hiçbir hafta daha yüksek kapanmadı.');
-   else{const d=weekDate(prior[0]),yrs=(Date.now()-Date.parse(d))/(365.25*864e5);ln.textContent=yrs>=1?t('The strongest '+name0+' since '+new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'.',new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'\'dan bu yana en güçlü '+name0+'.'):''}
+   else{const d=weekDate(prior[0]),yrs=(Date.now()-Date.parse(d))/(365.25*864e5),best=Math.max(...historyData.filter(p=>p[0]!==liveWeek).map(p=>p[1]))/10;
+    if(Math.round(best*10)===Math.round(elo*10))ln.textContent=t('Level with the strongest '+name0+' on record (week of '+d+').','Kayıtlardaki en güçlü '+name0+' ile aynı seviyede ('+d+' haftası).');else ln.textContent=yrs>=1?t('The strongest '+name0+' since '+new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'.',new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'\'dan bu yana en güçlü '+name0+'.'):''}
    if(ln.textContent&&!ln.isConnected)box.before(ln)}
   cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+'\'dan bu yana her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+'\'dan bu yana '+nW+' haftanın %'+pcs+'\'inden güçlü')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
