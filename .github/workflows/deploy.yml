@@ -48,3 +48,13 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # The Worker's cron starts the season simulation when GitHub skips its schedule (live-runtime/
+      # worker/kick.mjs). The token lives as a repository secret and is copied to the Worker here.
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        name: Worker secret for starting the simulation
+        run: |
+          if [ -n "$GH_DISPATCH_TOKEN" ]; then printf '%s' "$GH_DISPATCH_TOKEN" | npx wrangler secret put GH_DISPATCH_TOKEN; else echo "GH_DISPATCH_TOKEN not set: the Worker cannot start the simulation"; fi
+        env:
+          GH_DISPATCH_TOKEN: ${{ secrets.GH_DISPATCH_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
