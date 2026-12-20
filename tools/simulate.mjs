@@ -172,7 +172,7 @@ for (const league of SIM_LEAGUES) {
         together: fresh.filter(g => g !== f).map(g => teams[g.h].name + ' ' + g.gh + '–' + g.ga + ' ' + teams[g.a].name),
         clubs: {[H.providerId]: {before: snap(P.get(H.providerId)), after: snap(N.get(H.providerId))}, [A.providerId]: {before: snap(P.get(A.providerId)), after: snap(N.get(A.providerId))}}}; });
     const key = m => m.date + '|' + m.home + '|' + m.away, keep = new Set(made.map(key)), cutoff = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10);
-    result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && m.date >= cutoff)].slice(0, 300);
+    result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && String(m.after || m.date).slice(0, 10) >= cutoff)].slice(0, 300);
   }
   fs.writeFileSync(`${OUT}/${league}.json`, JSON.stringify(result));
   summary[league] = {season: src.season, remaining: left.length, checks: {titleSum: checks.titleSum, liveResultsUsed: checks.liveResultsUsed, adjusted: adjusted.length, uneven: uneven.length}, unrated: teams.filter(t => t.estimated).map(t => t.name),

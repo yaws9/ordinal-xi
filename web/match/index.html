@@ -25,11 +25,11 @@ document.addEventListener('DOMContentLoaded',async()=>{
   // Index: recent results of the ten simulated leagues, newest first.
   const sims=await Promise.all(LEAGUES.map(getSim));const all=[];
   sims.forEach((s,i)=>{for(const m of s?.impacts||[])all.push([LEAGUES[i],s,m])});
-  all.sort((x,y)=>y[2].date.localeCompare(x[2].date)||moved(y[2])-moved(x[2]));
+  all.sort((x,y)=>String(y[2].after||y[2].date).slice(0,13).localeCompare(String(x[2].after||x[2].date).slice(0,13))||moved(y[2])-moved(x[2]));   // newest result first (a postponed match keeps its old date)
   out.innerHTML=all.length?'<p class="miNote">'+t('Results of the ten simulated leagues since this page began (20 December 2026), newest first. "Season moved" adds up how far both clubs\' place odds shifted, in points.','Simüle edilen on ligin sonuçları (bu sayfa 20 Aralık 2026\'da başladı), en yeni önce. "Sezon değişimi", iki kulübün sıra ihtimallerinin toplam kaç puan kaydığını gösterir.')+'</p><ul class="miList">'+all.slice(0,80).map(([lg,s,m])=>'<li><a href="'+link(lg,m)+'"><span class="miScore">'+nm(m.homeName)+' '+esc(m.score)+' '+nm(m.awayName)+'</span></a><small>'+esc(lgName(lg))+' · '+day(m.date)+' · '+t('season moved ','sezon değişimi ')+moved(m).toFixed(1)+t(' pts',' puan')+'</small></li>').join('')+'</ul>':'<p>'+t('No results recorded yet: the first appear after the next league round.','Henüz kayıtlı sonuç yok: ilkleri bir sonraki lig haftasından sonra görünecek.')+'</p>';
   return}
  const [s,live,oi]=await Promise.all([getSim(l),fetch('/api/elo/live').then(r=>r.json()).catch(()=>null),fetch('/ordinal-index.json').then(r=>r.json()).catch(()=>null)]);
- const m=(s?.impacts||[]).find(x=>x.home===h&&x.away===a&&(!d||x.date===d));
+ const m=(s?.impacts||[]).find(x=>String(x.home)===String(h)&&String(x.away)===String(a)&&(!d||x.date===d));   // ids from the URL are text
  if(!m){out.innerHTML='<p>'+t('This result is not in the record (results are kept for 21 days).','Bu sonuç kayıtta yok (sonuçlar 21 gün tutulur).')+' <a href="/match/">'+t('All recent results','Bütün son sonuçlar')+'</a></p>';return}
  document.getElementById('heading').textContent=(window.displayName?displayName(m.homeName):m.homeName)+' '+m.score+' '+(window.displayName?displayName(m.awayName):m.awayName);
  document.title='Ordinal XI | '+document.getElementById('heading').textContent;
