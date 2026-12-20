@@ -1,8 +1,11 @@
-# Data audit: twice a day and on request. Problems open (or update) one GitHub issue, which emails
-# the repo owner; a clean run closes it. Read-only against the live site. Not after every deploy any
-# more: about 10 minutes a run, it used most of the free Actions minutes (Dec 2026).
+# Data audit: after every deploy, twice a day and on request. Problems open (or update) one GitHub
+# issue, which emails the repo owner; a clean run closes it. Read-only against the live site.
+# (The repository is public since 21 Dec 2026: Actions minutes are not limited.)
 name: data-audit
 on:
+  workflow_run:
+    workflows: [test-and-deploy]
+    types: [completed]
   schedule:
     - cron: '41 17 * * *'  # 20:41 Istanbul, after the evening matches
     - cron: '17 5 * * *'   # 08:17 Istanbul

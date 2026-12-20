@@ -4,7 +4,7 @@
 name: health
 on:
   schedule:
-    - cron: '13 * * * *'   # hourly, off the hour; the Worker cron (kick.mjs) now restarts the simulation itself
+    - cron: '13,43 * * * *'   # off the hour: GitHub drops many runs scheduled at :00/:30
   workflow_dispatch:
 permissions:
   issues: write

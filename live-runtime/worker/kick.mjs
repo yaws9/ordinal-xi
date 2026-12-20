@@ -16,7 +16,7 @@ export async function kickSimulation(env, now = Date.now()) {
   const sim = await env.BUCKET.head('sim/203.json');
   const age = sim ? now - sim.uploaded.getTime() : Infinity;
   const st = await env.BUCKET.get(STATE).then(o => o ? o.json() : {}).catch(() => ({}));
-  if (st.at && now - st.at < 30 * MIN) return {skipped: 'recent_kick'};   // every run costs ~5 Actions minutes
+  if (st.at && now - st.at < 15 * MIN) return {skipped: 'recent_kick'};
   // A result already in the live Elo that a published simulation still plays: rerun now, so a
   // finished match reaches the season odds, Match Impact and The Daily within ~15 minutes.
   // Cheap first: only when the live Elo changed after the last simulation are the files read.
