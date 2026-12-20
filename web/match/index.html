@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ordinal XI</title><link rel="stylesheet" href="/atlas.css"><link rel="stylesheet" href="/profile.css"><style>.archiveLinks{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0}.archiveLinks a{padding:.6rem .9rem;border:1px solid #a2b6a9;border-radius:.4rem;color:inherit;text-decoration:none}.archiveLinks a:hover,.archiveLinks a[aria-current]{background:#173c2d;color:white}#summary{font-weight:600;margin:1rem 0}#content:empty{display:none}[hidden]{display:none!important}.countryPick{display:inline-flex;gap:.4rem;align-items:center;margin:.6rem 0;font:500 14px var(--sans,Arial,sans-serif)}.countryPick select{padding:4px 6px}.impact{border-collapse:collapse;width:100%}.mi{border-collapse:collapse;width:100%;margin:.4rem 0 1.4rem}.mi th,.mi td{padding:.45rem .5rem;border-bottom:1px solid #d6dfd9;text-align:right;font-variant-numeric:tabular-nums}.mi th:first-child,.mi td:first-child{text-align:left}.mi td.up{color:#1d6b3a}.mi td.dn{color:#9b2f22}.miGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:4px 32px}.miGrid h2{margin:.6rem 0 .2rem;font-size:22px}.miNote{color:#59665f;font-size:14px}.miList{list-style:none;padding:0}.miList li{padding:.55rem 0;border-bottom:1px solid #d6dfd9;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.miList small{color:#59665f}.miScore{font-weight:600}.impact td{padding:.5rem .4rem;border-bottom:1px solid #d6dfd9;vertical-align:top;text-align:left}</style><script defer src="/translations.js"></script><script defer src="/global.js"></script><link rel="stylesheet" href="/ordinal.css"><link rel="icon" type="image/png" href="/brand/ordinal-xi.png"><meta name="theme-color" content="#173b32"><meta name="application-name" content="Ordinal XI"></head><body><header><div class="top"><a class="brand" href="/"><img src="/brand/ordinal-xi.png" alt="Ordinal XI" width="52" height="52"><span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span></a><nav id="nav"></nav><select id="lang" aria-label="Language"></select></div></header>
+<main class="method"><section class="intro"><h1 id="heading">Match Impact</h1><p id="lede" data-tr="Bir maç bittiğinde neyin değiştiği, tek ekranda: Elo, Avrupa sırası, puan tablosu, beklenen puan, şampiyonluk, Avrupa ve küme düşme ihtimalleri, Ordinal Endeksi.">What a finished match changed, on one screen: Elo, European rank, league table, expected points, title, European and relegation odds, Ordinal Index.</p></section>
+<div id="miOut"></div></main><footer></footer>
+<script>
+document.addEventListener('DOMContentLoaded',async()=>{
+ const t=atlasTranslate;languageControl();document.title='Ordinal XI | Match Impact';
+ const out=document.getElementById('miOut'),q=new URLSearchParams(location.search);
+ const LEAGUES=[39,140,135,78,61,94,88,144,203,197];
+ const ZK=await import('/sim-engine.mjs');
+ const getSim=l=>fetch('/api/db/sim/'+l,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+ const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+ const nm=x=>esc(window.displayName?displayName(x):x);
+ const day=d=>new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
+ const time=d=>new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(d));
+ const pc=x=>x==null?'—':(x*100<0.05&&x>0?'<0.1':(x*100).toFixed(1))+'%';
+ // How much the season moved for both clubs: sum of every place odds change, in points.
+ const moved=m=>Object.values(m.clubs).reduce((a,c)=>a+(c.before&&c.after?Object.keys(c.after.zoneOdds||{}).reduce((s,k)=>s+Math.abs((c.after.zoneOdds[k]||0)-(c.before.zoneOdds?.[k]||0)),0):0),0)*100;
+ const link=(l,m)=>'/match/?l='+l+'&h='+m.home+'&a='+m.away+'&d='+m.date;
+ let l=Number(q.get('l')),h=q.get('h'),a=q.get('a'),d=q.get('d');const ha=q.get('ha'),aa=q.get('aa');
+ // Linked by club (archive ids, from The Daily Ordinal): find the league whose record holds it.
+ if((!l||!h)&&ha&&aa){const sims=await Promise.all(LEAGUES.map(getSim));sims.some((s,i)=>{const m=(s?.impacts||[]).find(x=>x.homeArchive===ha&&x.awayArchive===aa&&(!d||x.date===d));if(m){l=LEAGUES[i];h=m.home;a=m.away;return true}})}
+ if(!l||!h||!a){
+  if(ha&&aa){out.innerHTML='<p>'+t('This result is not in the record yet: only matches of the ten simulated leagues, from 20 December 2026, kept 21 days.','Bu sonuç henüz kayıtta yok: yalnızca simüle edilen on ligin 20 Aralık 2026 sonrası maçları, 21 gün tutulur.')+' <a href="/match/">'+t('All recent results','Bütün son sonuçlar')+'</a></p>';return}
+  // Index: recent results of the ten simulated leagues, newest first.
+  const sims=await Promise.all(LEAGUES.map(getSim));const all=[];
+  sims.forEach((s,i)=>{for(const m of s?.impacts||[])all.push([LEAGUES[i],s,m])});
+  all.sort((x,y)=>y[2].date.localeCompare(x[2].date)||moved(y[2])-moved(x[2]));
+  out.innerHTML=all.length?'<p class="miNote">'+t('Results of the ten simulated leagues since this page began (20 December 2026), newest first. "Season moved" adds up how far both clubs\' place odds shifted, in points.','Simüle edilen on ligin sonuçları (bu sayfa 20 Aralık 2026\'da başladı), en yeni önce. "Sezon değişimi", iki kulübün sıra ihtimallerinin toplam kaç puan kaydığını gösterir.')+'</p><ul class="miList">'+all.slice(0,80).map(([lg,s,m])=>'<li><a href="'+link(lg,m)+'"><span class="miScore">'+nm(m.homeName)+' '+esc(m.score)+' '+nm(m.awayName)+'</span></a><small>'+esc(competitionName(lg))+' · '+day(m.date)+' · '+t('season moved ','sezon değişimi ')+moved(m).toFixed(1)+t(' pts',' puan')+'</small></li>').join('')+'</ul>':'<p>'+t('No results recorded yet: the first appear after the next league round.','Henüz kayıtlı sonuç yok: ilkleri bir sonraki lig haftasından sonra görünecek.')+'</p>';
+  return}
+ const [s,live,oi]=await Promise.all([getSim(l),fetch('/api/elo/live').then(r=>r.json()).catch(()=>null),fetch('/ordinal-index.json').then(r=>r.json()).catch(()=>null)]);
+ const m=(s?.impacts||[]).find(x=>x.home===h&&x.away===a&&(!d||x.date===d));
+ if(!m){out.innerHTML='<p>'+t('This result is not in the record (results are kept for 21 days).','Bu sonuç kayıtta yok (sonuçlar 21 gün tutulur).')+' <a href="/match/">'+t('All recent results','Bütün son sonuçlar')+'</a></p>';return}
+ document.getElementById('heading').textContent=(window.displayName?displayName(m.homeName):m.homeName)+' '+m.score+' '+(window.displayName?displayName(m.awayName):m.awayName);
+ document.title='Ordinal XI | '+document.getElementById('heading').textContent;
+ document.getElementById('lede').textContent=competitionName(l)+' · '+day(m.date);
+ const L=live?.clubs||live,ap=(L?.applied||[]).find(x=>x.fingerprint.startsWith(m.date+'|'+m.homeArchive+'|'+m.awayArchive+'|'));
+ const uefa=L?confederationRows({date:L.through,rows:L.rows},'uefa'):[];
+ const qOf=new Map((oi?.clubs||[]).map(x=>{let v=x.q[0];return [x.id,x.q.map((dv,i)=>i?(v+=dv):v)]}));
+ const groups=ZK.zoneGroups(s.zones||[]);
+ const row=(label,b,af,fmt,dir=1)=>{const dv=b!=null&&af!=null?af-b:null;const cls=dv==null||Math.abs(dv)<1e-9?'':((dv>0)===(dir>0)?'up':'dn');return '<tr><td>'+label+'</td><td>'+(b==null?'—':fmt(b))+'</td><td>'+(af==null?'—':fmt(af))+'</td><td class="'+cls+'">'+(dv==null?'—':(dv>0?'+':dv<0?'−':'±')+fmt(Math.abs(dv)).replace(/^[+−]/,''))+'</td></tr>'};
+ const club=(pid,arch,name,delta)=>{const c=m.clubs[pid]||{},B=c.before,A=c.after;
+  const eA=A?.elo??null,eB=eA!=null&&delta!=null?eA-delta:B?.elo??null;
+  const vals=uefa.filter(r=>r[6]!==arch).map(r=>r[2]),place=v=>v==null||!uefa.length?null:eloPlace([...vals,v],v).place;
+  const q=qOf.get(arch);
+  let html='<section><h2><a href="/team/?type=clubs&id='+esc(arch)+'">'+nm(name)+'</a></h2><table class="mi"><thead><tr><th></th><th>'+t('Before','Önce')+'</th><th>'+t('After','Sonra')+'</th><th>'+t('Change','Değişim')+'</th></tr></thead><tbody>'+
+   row('Elo',eB,eA,x=>x.toFixed(1))+
+   row(t('Rank in Europe','Avrupa sırası'),place(eB),place(eA),x=>'#'+x,-1)+
+   (q?row(t('Ordinal Index','Ordinal Endeksi'),eB!=null?ordinalIndexOf(q,eB):null,eA!=null?ordinalIndexOf(q,eA):null,x=>x.toFixed(1)):'')+
+   row(t('League points','Lig puanı'),B?.points,A?.points,x=>String(x))+
+   row(t('Expected final points','Beklenen sezon puanı'),B?.expectedPoints,A?.expectedPoints,x=>x.toFixed(1))+
+   row(t('Most likely place','En olası sıra'),B?.likely,A?.likely,x=>x+'.',-1);
+  for(const g of groups){const sum=o=>o?.zoneOdds?(s.zones||[]).filter(z=>g.key==='title'?false:ZK.zoneKind(z.label)===g.key).reduce((a,z)=>a+(o.zoneOdds[z.label]||0),0):null;
+   const val=o=>g.key==='title'?(o?.title??null):sum(o);
+   const b=val(B),af=val(A);if((b||0)<0.0005&&(af||0)<0.0005)continue;
+   const name=g.key.startsWith('group:')?g.key.slice(6):(ZK.ZONE_NAMES[g.key]?t(...ZK.ZONE_NAMES[g.key]):g.key);
+   html+=row(name,b,af,pc,/relegation/.test(g.key)?-1:1)}
+  return html+'</tbody></table></section>'};
+ out.innerHTML='<div class="miGrid">'+club(m.home,m.homeArchive,m.homeName,ap?.homeDelta)+club(m.away,m.awayArchive,m.awayName,ap?.awayDelta)+'</div>'+
+  '<p class="miNote">'+t('Before and after are the season simulations published just before and just after the result reached the ratings (','Önce ve sonra, sonucun puanlara işlenmesinden hemen önce ve hemen sonra yayımlanan sezon simülasyonlarıdır (')+time(m.before)+' → '+time(m.after)+t('; 20,000 seasons each). Rank in Europe and the Ordinal Index use today\'s ratings of the other clubs.','; her biri 20.000 sezon). Avrupa sırası ve Ordinal Endeksi diğer kulüplerin bugünkü puanlarıyla hesaplanır.')+
+  (m.together?.length?' '+t('Results that came in at the same time share the change: ','Aynı anda gelen sonuçlar değişimi paylaşır: ')+m.together.map(esc).join(', ')+'.':'')+'</p>'+
+  '<p><a href="/sim/?league='+l+'">'+t('Season simulation','Sezon simülasyonu')+' →</a> · <a href="/match/">'+t('All recent results','Bütün son sonuçlar')+' →</a></p>';
+});
+</script></body></html>

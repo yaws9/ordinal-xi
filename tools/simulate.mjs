@@ -142,8 +142,8 @@ for (const league of SIM_LEAGUES) {
   });
   importance.sort((a, b) => b.index - a.index);
   // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
-  let history = [];
-  try { const prev = await get('/api/db/sim/' + league); if (prev.season === src.season) history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); } catch {}
+  let history = [], prevSim = null;
+  try { const prev = await get('/api/db/sim/' + league); if (prev.season === src.season) { prevSim = prev; history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); } } catch {}
   history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, Math.round(counts[i][0] / RUNS * 10000) / 10000]).filter(([, v]) => v > 0))});
   history = history.slice(-120);
   const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length, drawRate, K, history,
@@ -157,6 +157,23 @@ for (const league of SIM_LEAGUES) {
       positions: counts[i].map(c => Math.round(c / RUNS * 10000) / 10000),
       zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(z.ranks.reduce((s, r) => s + counts[i][r - 1], 0) / RUNS * 10000) / 10000]))}))
       .sort((a, b) => b.expectedPoints - a.expectedPoints)};
+  // Match impact: a match the previous simulation still played and this one counts as a result. Both
+  // clubs' table, expected points and place odds before and after, as published. Results that came in
+  // together share the change; they are named with it ("together with").
+  {
+    const was = new Set((prevSim?.fixtures || []).map(f => f[0] + '|' + f[1]));
+    const fresh = finals.filter(f => was.has(teams[f.h].providerId + '|' + teams[f.a].providerId));
+    const P = new Map((prevSim?.teams || []).map(t => [t.providerId, t])), N = new Map(result.teams.map(t => [t.providerId, t]));
+    const snap = t => t && {points: t.points, played: t.played, elo: Math.round(t.elo * 10) / 10, expectedPoints: t.expectedPoints, zoneOdds: t.zoneOdds, title: t.positions?.[0],
+      likely: (t.positions || []).reduce((m, v, i, a) => v > a[m] ? i : m, 0) + 1};
+    const made = fresh.map(f => { const H = teams[f.h], A = teams[f.a];
+      return {date: String(f.date).slice(0, 10), home: H.providerId, away: A.providerId, homeName: H.name, awayName: A.name, homeArchive: H.archiveId, awayArchive: A.archiveId,
+        score: f.gh + '–' + f.ga, before: prevSim.generatedAt, after: result.generatedAt,
+        together: fresh.filter(g => g !== f).map(g => teams[g.h].name + ' ' + g.gh + '–' + g.ga + ' ' + teams[g.a].name),
+        clubs: {[H.providerId]: {before: snap(P.get(H.providerId)), after: snap(N.get(H.providerId))}, [A.providerId]: {before: snap(P.get(A.providerId)), after: snap(N.get(A.providerId))}}}; });
+    const key = m => m.date + '|' + m.home + '|' + m.away, keep = new Set(made.map(key)), cutoff = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10);
+    result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && m.date >= cutoff)].slice(0, 300);
+  }
   fs.writeFileSync(`${OUT}/${league}.json`, JSON.stringify(result));
   summary[league] = {season: src.season, remaining: left.length, checks: {titleSum: checks.titleSum, liveResultsUsed: checks.liveResultsUsed, adjusted: adjusted.length, uneven: uneven.length}, unrated: teams.filter(t => t.estimated).map(t => t.name),
     leader: result.teams[0].name, titleOdds: result.teams[0].positions[0],

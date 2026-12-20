@@ -99,7 +99,7 @@ const impacts = [];
       }
       return out;
     };
-    impacts.push({id: a.id, date: a.date, league: a.league, leagueName: LEAGUE[a.league] || null, score: gh != null ? `${gh}–${ga}` : null,
+    impacts.push({id: a.id, date: a.date, league: a.league, homeArchive: a.homeId, awayArchive: a.awayId, leagueName: LEAGUE[a.league] || null, score: gh != null ? `${gh}–${ga}` : null,
       home: side(a.homeId, a.homeDelta), away: side(a.awayId, a.awayDelta)});
   }
   const weight = m => Math.max(...[m.home, m.away].map(x => Math.max(Math.abs(x.delta), x.title ? 100 * Math.abs(x.title[1] - x.title[0]) : 0)));
