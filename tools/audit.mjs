@@ -280,9 +280,27 @@ const simBad = [];
   try { const d = await get('/api/db/daily'); if (now - Date.parse(d.generatedAt) > 6 * 3600000) simBad.push('The Daily Ordinal is more than 6 h old');
     // "Match of the week" is a match of the next 7 days; a later one (to 30 days) is "the biggest upcoming match".
     for (const h of d.allHeadlines || d.headlines || []) if (h.kind === 'BIG MATCH' && h.figure?.date) { const days = (Date.parse(h.figure.date) - Date.parse(d.generatedAt)) / 864e5;
-      if (/match of the week/i.test(h.en) ? days > 7 : days > 30) simBad.push(`The Daily Ordinal: "${h.title.en}" is ${days.toFixed(0)} days ahead`); } } catch { simBad.push('The Daily Ordinal is missing'); }
+      if (/match of the week/i.test(h.en) ? days > 7 : days > 30) simBad.push(`The Daily Ordinal: "${h.title.en}" is ${days.toFixed(0)} days ahead`); }
+    // The list of matches that decide the most is in order, across leagues.
+    const imp = d.importance || []; if (imp.some((m, i) => i && m.index > imp[i - 1].index)) simBad.push('The Daily Ordinal: "matches that decide the most" is not in order of importance'); } catch { simBad.push('The Daily Ordinal is missing'); }
 }
 check('Season simulation is consistent and fresh', simBad);
+
+// 13b. Season rules (web/league-rules.json) against the provider's table: same number of clubs, and
+// the relegation, relegation play-off and European play-off places where the rules list them.
+const ruleBad = [];
+{
+  const {zoneKind} = await import('../web/sim-engine.mjs');
+  const rules = JSON.parse(fs.readFileSync(new URL('../web/league-rules.json', import.meta.url))).leagues;
+  for (const [lid, r] of Object.entries(rules)) {
+    let s; try { s = await get('/api/db/sim/' + lid); } catch { continue; }
+    if (s.teams.length !== r.teams) ruleBad.push(`${r.name}: ${s.teams.length} clubs in the table, the rules say ${r.teams}`);
+    const ranksOf = k => (s.zones || []).filter(z => zoneKind(z.label) === k).flatMap(z => z.ranks).sort((a, b) => a - b).join(',');
+    for (const [key, kind] of [['relegation', 'relegation'], ['relegationPlayoff', 'relegation-playoff'], ['europePlayoff', 'europe-playoff']])
+      if (r[key] && r.format !== 'split' && ranksOf(kind) !== r[key].join(',')) ruleBad.push(`${r.name}: ${kind} places ${ranksOf(kind) || 'none'} in the table, ${r[key].join(',')} in the rules`);
+  }
+}
+check('Season rules match the league tables', ruleBad, 'web/league-rules.json holds each league\'s format for the season, with its source; update it when a league changes format.');
 
 // 14. Records: a club above its best weekly close holds a new all-time high. Every club shown as a
 // record or near-record must agree with the live Elo and the archive peak.

@@ -67,7 +67,7 @@ const LEAGUE = {39: 'Premier League', 140: 'LaLiga', 135: 'Serie A', 78: 'Bundes
 const races = [], importance = [];
 // Greece and Belgium decide the title in groups or play-offs after the regular season (not simulated):
 // their simulated first place is not a title chance, so they are left out of the title stories.
-const SPLIT = new Set(['197', '144']);
+const SPLIT = new Set(Object.entries(read('web/league-rules.json').leagues).filter(([, v]) => v.format === 'split').map(([k]) => k));   // web/league-rules.json
 for (const [lid, lname] of Object.entries(LEAGUE)) {
   let s; try { s = JSON.parse(fs.readFileSync(`${SIM}/${lid}.json`)); } catch { continue; }
   const t = [...s.teams].sort((a, b) => b.positions[0] - a.positions[0]);
@@ -136,6 +136,8 @@ if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
 // Match of the week: the highest match importance index among matches of the next 7 days. In a break
 // (winter, international weeks) the next rounds can be weeks away: then the biggest match of the next
 // 30 days is "the biggest upcoming match", dated, and nothing further ahead is a story.
+// The importance list itself is sorted too (the match of the week is its first entry, whatever league).
+importance.sort((a, b) => b.index - a.index);
 const ahead = m => (Date.parse(m.date) - now) / DAY;
 const soon = importance.filter(m => ahead(m) > 0 && m.index >= 5 && m.top).sort((a, b) => b.index - a.index);
 const mow = soon.find(m => ahead(m) <= 7) || soon.find(m => ahead(m) <= 30);

@@ -1,0 +1,16 @@
+{
+ "_doc": "Season rules of the ten simulated leagues, one entry per league and season. format: 'league' (the table decides) or 'split' (after the regular season the table splits into groups or play-offs that the simulation does not play). Ranks are places in the regular-season table. The audit checks the provider's zone descriptions against these ranks every day; 'confirmed' names the official or news source that was checked, 'checked' the date.",
+ "season": "2026-27",
+ "leagues": {
+  "39":  {"name": "Premier League", "teams": 20, "format": "league", "relegation": [18, 19, 20], "source": "https://www.premierleague.com/tables", "confirmed": null},
+  "140": {"name": "LaLiga", "teams": 20, "format": "league", "relegation": [18, 19, 20], "source": "https://www.laliga.com/en-GB/laliga-easports/standing", "confirmed": null},
+  "135": {"name": "Serie A", "teams": 20, "format": "league", "relegation": [18, 19, 20], "source": "https://www.legaseriea.it/en/serie-a/standings", "confirmed": null},
+  "78":  {"name": "Bundesliga", "teams": 18, "format": "league", "relegationPlayoff": [16], "relegation": [17, 18], "source": "https://www.bundesliga.com/en/bundesliga/table", "confirmed": null},
+  "61":  {"name": "Ligue 1", "teams": 18, "format": "league", "relegationPlayoff": [16], "relegation": [17, 18], "source": "https://ligue1.com/ranking", "confirmed": null},
+  "94":  {"name": "Liga Portugal", "teams": 18, "format": "league", "relegationPlayoff": [16], "relegation": [17, 18], "source": "https://www.ligaportugal.pt/en/liga/classificacao", "confirmed": null},
+  "88":  {"name": "Eredivisie", "teams": 18, "format": "league", "europePlayoff": [4, 5, 6, 7], "relegationPlayoff": [16], "relegation": [17, 18], "source": "https://www.knvb.nl/downloads/bestand/30196/reglement-play-off-europees-ticket-seizoen-2026-27", "confirmed": "KNVB play-off rules 2026/27; VI: numbers 4 to 7 play the European play-offs", "checked": "2026-12-20"},
+  "144": {"name": "Pro League", "teams": 18, "format": "league", "relegation": [17, 18], "note": "From 2026/27: 18 clubs, 34 rounds, no play-offs.", "source": "https://www.proleague.be/nieuws/vanaf-seizoen-26-27-met-18-clubs-in-de-jupiler-pro-league", "confirmed": "Pro League decision 27 Feb 2025 (DH, Paris Match, Sporza): 18 clubs without play-offs from 2026/27, 1-4 to Europe, 17-18 relegated", "checked": "2026-12-20"},
+  "203": {"name": "Süper Lig", "teams": 18, "format": "league", "relegation": [16, 17, 18], "source": "https://www.tff.org/default.aspx?pageID=198", "confirmed": "AA (13 Aug 2026): 18 clubs, 306 matches, three relegated", "checked": "2026-12-20"},
+  "197": {"name": "Super League", "teams": 14, "format": "split", "groups": [[1, 4], [5, 8], [9, 14]], "note": "After 26 rounds: title play-offs (1-4), European play-offs (5-8, points halved), relegation play-outs (9-14).", "source": "https://www.slgr.gr/", "confirmed": "Protothema (Aug 2026), bet365 guide: play-offs 1-4 and 5-8, play-outs for the bottom six", "checked": "2026-12-20"}
+ }
+}

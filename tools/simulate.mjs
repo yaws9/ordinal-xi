@@ -149,7 +149,9 @@ for (const league of SIM_LEAGUES) {
   const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length, drawRate, K, history,
     // The matches still to play, so the page can rerun the season with results a visitor picks.
     fixtures: open.map(m => [m.home.id, m.away.id, m.date, m.round]),
-    inputs: {fixturesAt: src.fixturesAt, standingsAt: src.standingsAt, eloThrough: live.clubs.through}, zones,
+    inputs: {fixturesAt: src.fixturesAt, standingsAt: src.standingsAt, eloThrough: live.clubs.through,
+      // The latest result in this simulation, shown on the page ("includes results through ...").
+      lastResult: (f => f && {date: f.date, home: teams[f.h].name, away: teams[f.a].name, homeArchive: teams[f.h].archiveId, awayArchive: teams[f.a].archiveId, score: f.gh + '–' + f.ga})(finals.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1))}, zones,
     checks, keyMatches, importance: importance.slice(0, 12),
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10, pointsRange: spread(hist[i]),
       positions: counts[i].map(c => Math.round(c / RUNS * 10000) / 10000),

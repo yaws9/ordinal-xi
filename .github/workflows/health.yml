@@ -1,5 +1,5 @@
 # Uptime and feed watch every 30 minutes: the public domain answers, live scores are fresh, live
-# Elo is recent. A problem opens one GitHub issue (GitHub e-mails the owner; the GitHub mobile app
+# Elo is recent, the season simulation has every finished match. A problem opens one GitHub issue (GitHub e-mails the owner; the GitHub mobile app
 # pushes it to the phone); recovery closes it. Read-only.
 name: health
 on:
@@ -14,6 +14,19 @@ jobs:
   health:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: tools }
+      # A result reached the live Elo after the last season simulation (which runs every 2 hours):
+      # start the simulation now, so a finished match is out of the season's odds within ~40 minutes.
+      - name: Simulation has every result
+        continue-on-error: true
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          out=$(node tools/sim-stale.mjs); echo "$out"
+          n=$(echo "$out" | python3 -c "import json,sys;print(len(json.load(sys.stdin)['stale']))")
+          running=$(gh run list --workflow season-sim.yml --status in_progress --json databaseId --jq length)
+          queued=$(gh run list --workflow season-sim.yml --status queued --json databaseId --jq length)
+          if [ "$n" -gt 0 ] && [ "$running" = "0" ] && [ "$queued" = "0" ]; then gh workflow run season-sim.yml && echo "started season-sim for $n finished match(es)"; fi
       # GitHub runs scheduled workflows late or not at all when busy: if the season simulation is
       # more than three hours old, start it from here (a second chance on every health run).
       - name: Simulation fresh

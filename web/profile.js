@@ -147,7 +147,7 @@ async function renderSnapshot(){
    box.dataset.headline=line;}
  }catch{}
  if(lid){try{simCache[lid]??=await get('/api/db/sim/'+lid);const s=simCache[lid],me=(s.teams||[]).find(x=>x.archiveId===id);
-  if(me){const p=me.positions?.[0]||0;titleCell[1]=p>=.999?'>99.9%':p<.001?'<0.1%':(p*100).toFixed(1)+'%';titleCell[2]=t('Season simulation','Sezon simülasyonu');}else cells.splice(cells.indexOf(titleCell),1);}catch{cells.splice(cells.indexOf(titleCell),1)}}
+  if(me){const p=me.positions?.[0]||0;titleCell[1]=p>=.999?'>99.9%':p<.001?'<0.1%':(p*100).toFixed(1)+'%';titleCell[2]=t('Season simulation','Sezon simülasyonu');if(lid===197){titleCell[0]=t('1st after regular season','Normal sezon 1.');titleCell[2]=t('Title decided in play-offs (not simulated)','Şampiyon play-off\'ta belirlenir (simüle edilmez)')}}else cells.splice(cells.indexOf(titleCell),1);}catch{cells.splice(cells.indexOf(titleCell),1)}}
  draw();if(box.dataset.headline)box.prepend(element('p','snapHeadline',box.dataset.headline));renderRecentFive();
 }
 // Club monogram in the club's own colours (no crest: crests are trademarks).
