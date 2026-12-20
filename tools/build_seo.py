@@ -391,13 +391,16 @@ def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitema
     path = f'/compare/{slugs[a]}-vs-{slugs[b]}/'
     ea, eb = elo.get(a), elo.get(b)
     lead = (A if ea >= eb else B) + f' is ahead on Elo by {abs(ea - eb):.1f} points' if ea is not None and eb is not None else ''
+    lead_tr = (A if ea >= eb else B) + f' Elo\'da {abs(ea - eb):.1f} puan önde'.replace('.', ',') if ea is not None and eb is not None else ''
+    # Turkish on each phrase (data-tr): global.js swaps it in on the Turkish site.
+    T = lambda en, tr, tag='span': f'<{tag} data-tr="{esc(tr)}">{esc(en)}</{tag}>'
     desc = f'{A} vs {B}: Elo {ea:.1f} vs {eb:.1f}. Head-to-head since 1976: {len(ms)} matches, {A} {w} wins, {d} draws, {B} {l} wins. All-time highs and recent meetings.'
     title = f'{A} vs {B} — Elo comparison and head-to-head | Ordinal XI Football'
 
     def card(tid, name, e):
         pk = peaks.get(tid)
         return (f'<div class="snapFact"><small><a href="{team_url(tid)}">{esc(name)}</a></small><strong>{e:.1f}</strong>'
-                f'<span>{("All-time high " + format(pk[3], ".1f") + " · week of " + pk[4]) if pk else ""}</span></div>')
+                + (T('All-time high ' + format(pk[3], '.1f') + ' · week of ' + pk[4], 'Tüm zamanların zirvesi ' + format(pk[3], '.1f').replace('.', ',') + ' · ' + pk[4] + ' haftası') if pk else '<span></span>') + '</div>')
     # Strength over time: weekly closes of both clubs since 1976 (web/history), compared week by week.
     def weekly(tid):
         f = WEB / 'history' / 'clubs' / f'{tid}.json'
@@ -409,9 +412,9 @@ def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitema
     if common:
         ahead = sum(ha[w] > hb[w] for w in common)
         ga_w = max(common, key=lambda w: ha[w] - hb[w]); gb_w = max(common, key=lambda w: hb[w] - ha[w])
-        strength = (f'<h2>Who was stronger?</h2><div class="snapGrid"><div class="snapFact"><small>Weeks {esc(A)} rated higher</small><strong>{ahead:,}</strong><span>of {len(common):,} weeks both were rated ({100 * ahead / len(common):.0f}%)</span></div>'
-                    f'<div class="snapFact"><small>Biggest gap for {esc(A)}</small><strong>{ha[ga_w] - hb[ga_w]:+.1f}</strong><span>week of {wk(ga_w)}</span></div>'
-                    f'<div class="snapFact"><small>Biggest gap for {esc(B)}</small><strong>{hb[gb_w] - ha[gb_w]:+.1f}</strong><span>week of {wk(gb_w)}</span></div></div>')
+        strength = (T('Who was stronger?', 'Hangisi daha güçlüydü?', 'h2') + '<div class="snapGrid"><div class="snapFact">' + T(f'Weeks {A} rated higher', f'{A} daha yüksek puanlı hafta', 'small') + f'<strong>{ahead:,}</strong>' + T(f'of {len(common):,} weeks both were rated ({100 * ahead / len(common):.0f}%)', f'ikisinin de puanlı olduğu {len(common):,} haftadan (%{100 * ahead / len(common):.0f})'.replace(',', '.')) + '</div>'
+                    + '<div class="snapFact">' + T(f'Biggest gap for {A}', f'{A} lehine en büyük fark', 'small') + f'<strong>{ha[ga_w] - hb[ga_w]:+.1f}</strong>' + T(f'week of {wk(ga_w)}', f'{wk(ga_w)} haftası') + '</div>'
+                    + '<div class="snapFact">' + T(f'Biggest gap for {B}', f'{B} lehine en büyük fark', 'small') + f'<strong>{hb[gb_w] - ha[gb_w]:+.1f}</strong>' + T(f'week of {wk(gb_w)}', f'{wk(gb_w)} haftası') + '</div></div>')
     # Today's estimate if they met now: each club at home (standard edge 65) and on neutral ground.
     odds = ''
     if ea is not None and eb is not None:
@@ -420,22 +423,22 @@ def compare_page(a, b, lg, elo, peaks, name_of, slugs, team_url, matches, sitema
         def wdl(diff):
             e = 1 / (1 + 10 ** (-diff / 400)); dr = 4 * r * e * (1 - e)
             return [round(100 * (e - dr / 2)), round(100 * dr), round(100 * (1 - e - dr / 2))]
-        line = lambda label, p, x, y: f'<tr><td>{label}</td><td>{x} {p[0]}%</td><td>Draw {p[1]}%</td><td>{y} {p[2]}%</td></tr>'
-        odds = ('<h2>If they met today</h2><div class="scrollTable"><table><tbody>'
-                + line(f'At {esc(A)}', wdl(ea - eb + 65), esc(A), esc(B)) + line(f'At {esc(B)}', wdl(eb - ea + 65)[::-1], esc(A), esc(B))
-                + line('Neutral ground', wdl(ea - eb), esc(A), esc(B)) + '</tbody></table></div><p><small>From today\'s Elo with the standard home edge of 65; each club\'s own home edge and the live estimate before a real match can differ.</small></p>')
+        line = lambda label, p, x, y: f'<tr><td>{label}</td><td>{x} {p[0]}%</td><td>' + T(f'Draw {p[1]}%', f'Beraberlik %{p[1]}') + f'</td><td>{y} {p[2]}%</td></tr>'
+        odds = (T('If they met today', 'Bugün karşılaşsalar', 'h2') + '<div class="scrollTable"><table><tbody>'
+                + line(T(f'At {A}', f'{A} sahasında'), wdl(ea - eb + 65), esc(A), esc(B)) + line(T(f'At {B}', f'{B} sahasında'), wdl(eb - ea + 65)[::-1], esc(A), esc(B))
+                + line(T('Neutral ground', 'Tarafsız saha'), wdl(ea - eb), esc(A), esc(B)) + '</tbody></table></div><p>' + T('From today\'s Elo with the standard home edge of 65; each club\'s own home edge and the live estimate before a real match can differ.', 'Bugünkü Elo ve standart 65 puanlık ev avantajıyla; her kulübün kendi ev avantajı ve gerçek bir maçtan önceki canlı tahmin farklı olabilir.', 'small') + '</p>')
     rows = ''.join(f'<tr><td>{m[0]}</td><td>{esc(competition_name(m[2]))}</td><td>{A if m[3] == "H" else B} – {B if m[3] == "H" else A}</td>'
                    f'<td>{m[4] if m[3] == "H" else m[5]}–{m[5] if m[3] == "H" else m[4]}</td></tr>' for m in reversed(ms[-12:]))
     tpl = (WEB / 'about/index.html').read_text()
     head = head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@type': 'WebPage', 'name': f'{A} vs {B}', 'url': SITE + path,
                      'about': [{'@type': 'SportsTeam', 'name': A, 'url': SITE + team_url(a)}, {'@type': 'SportsTeam', 'name': B, 'url': SITE + team_url(b)}]}))
     page = set_head(tpl, title, head)
-    page = page[:page.index('<main')] + f'''<main class="method compare"><section class="intro"><p>{esc(competition_name(lg))} · {esc('Elo comparison')}</p><h1>{esc(A)} vs {esc(B)}</h1><p class="introLine">{esc(lead)}.</p></section>
+    page = page[:page.index('<main')] + f'''<main class="method compare"><section class="intro"><p>{esc(competition_name(lg))} · {T('Elo comparison', 'Elo karşılaştırması')}</p><h1>{esc(A)} vs {esc(B)}</h1><p class="introLine" data-tr="{esc(lead_tr)}.">{esc(lead)}.</p></section>
 <div class="snapGrid">{card(a, A, ea)}{card(b, B, eb)}</div>
-<h2>Head-to-head since 1976</h2><div class="snapGrid"><div class="snapFact"><small>{esc(A)} wins</small><strong>{w}</strong></div><div class="snapFact"><small>Draws</small><strong>{d}</strong></div><div class="snapFact"><small>{esc(B)} wins</small><strong>{l}</strong></div><div class="snapFact"><small>Goals</small><strong>{gf}–{ga}</strong></div></div>
+{T('Head-to-head since 1976', '1976\'dan bu yana aralarındaki maçlar', 'h2')}<div class="snapGrid"><div class="snapFact">{T(A + ' wins', A + ' galibiyeti', 'small')}<strong>{w}</strong></div><div class="snapFact">{T('Draws', 'Beraberlik', 'small')}<strong>{d}</strong></div><div class="snapFact">{T(B + ' wins', B + ' galibiyeti', 'small')}<strong>{l}</strong></div><div class="snapFact">{T('Goals', 'Goller', 'small')}<strong>{gf}–{ga}</strong></div></div>
 {strength}{odds}
-<p><a href="/?teams={a},{b}&amp;range=all">Compare both Elo lines on the chart →</a> · <a href="/compare/?a={a}&amp;b={b}">Compare them in any two years →</a></p>
-<h2>Latest meetings</h2><div class="scrollTable"><table><thead><tr><th>Date</th><th>Competition</th><th>Match</th><th>Score</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p><a href="/?teams={a},{b}&amp;range=all" data-tr="İki Elo çizgisini grafikte karşılaştır →">Compare both Elo lines on the chart →</a> · <a href="/compare/?a={a}&amp;b={b}" data-tr="İstediğin iki yılda karşılaştır →">Compare them in any two years →</a></p>
+{T('Latest meetings', 'Son karşılaşmalar', 'h2')}<div class="scrollTable"><table><thead><tr><th data-tr="Tarih">Date</th><th data-tr="Organizasyon">Competition</th><th data-tr="Maç">Match</th><th data-tr="Skor">Score</th></tr></thead><tbody>{rows}</tbody></table></div>
 </main><footer></footer><style>.compare h2{{margin-top:1.8rem}}.compare .snapGrid{{margin:1rem 0}}</style><script>document.addEventListener('DOMContentLoaded',()=>languageControl())</script></body></html>'''
     out = WEB / path.strip('/') / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True)
