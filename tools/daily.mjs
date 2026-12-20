@@ -121,6 +121,27 @@ if (fallers[0] && fallers[0].change <= -8) add('DECLINING', [`${fallers[0].name}
 if (climbs[0]) { const c = climbs[0];
   add('RISING', [`${name.get(c.id)} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago.`],
     [`${name.get(c.id)} Avrupa'da ${c.to}. sıraya yükseldi`, `Bir hafta önce ${c.from}. sıradaydı.`], link(c.id), c.id, {value: '#' + c.to, label: 'in Europe, up from #' + c.from}); }
+try {
+// Big clubs passing each other in Europe's ranking this week (both in the top 20 now).
+const pass = euro.filter(a => rankNow.get(a) <= 20).flatMap(a => euro.filter(b => rankNow.get(b) <= 20 && rankThen.get(a) > rankThen.get(b) && rankNow.get(a) < rankNow.get(b)).map(b => ({a, b})))
+  .sort((x, y) => rankNow.get(x.a) - rankNow.get(y.a))[0];
+if (pass) add('OVERTAKE', [`${name.get(pass.a)} pass ${name.get(pass.b)}`, `Now ${ordinal(rankNow.get(pass.a))} in Europe, one place or more ahead of ${name.get(pass.b)} after a week in which they were behind.`],
+  [`${name.get(pass.a)}, ${name.get(pass.b)} takımını geçti`, `Artık Avrupa'da ${rankNow.get(pass.a)}. sırada; bir hafta önce ${name.get(pass.b)} gerisindeydi.`], link(pass.a), pass.a, {value: ordinal(rankNow.get(pass.a)), label: 'in Europe'});
+// A top-flight club at its lowest level in at least ten years of weekly closes.
+const lows = [];
+for (const id of topFlight) {
+  if (!eloNow.has(id)) continue;
+  let h; try { h = read(`web/history/clubs/${id}.json`); } catch { continue; }
+  if (h.length < 520) continue;
+  const last = h.slice(-520), floor = Math.min(...last.map(p => p[1] / 10));
+  if (eloNow.get(id) < floor) { const below = h.slice(0, -520).filter(p => p[1] / 10 <= eloNow.get(id)).at(-1); lows.push({id, e: eloNow.get(id), since: below ? below[0] : null, peak: Math.max(...h.map(p => p[1] / 10))}); }
+}
+const low = lows.sort((a, b) => b.peak - a.peak)[0];
+if (low) { const wk = n => new Date(Date.UTC(1975, 11, 29) + n * 7 * DAY).toISOString().slice(0, 10);
+  const yrs = low.since ? Math.floor((now - Date.parse(wk(low.since))) / (365.25 * DAY)) : null;
+  add('LOW', [`${name.get(low.id)} at their lowest in ${yrs ? yrs + ' years' : 'the archive'}`, `${n1(low.e)} Elo${low.since ? ', the lowest since ' + month(wk(low.since), 'en-GB') : ''}.`],
+    [`${name.get(low.id)} ${yrs ? yrs + ' yılın' : 'arşivin'} en düşük seviyesinde`, `${t1(low.e)} Elo${low.since ? '; ' + month(wk(low.since), 'tr-TR') + '\'dan bu yana en düşük' : ''}.`], link(low.id), low.id, {value: n1(low.e), label: 'Elo'}); }
+} catch (e) { console.error('overtake/low stories skipped:', e.message); }
 const close = races.filter(r => r.p < 0.6).sort((a, b) => a.p - b.p)[0];
 if (close) add('TITLE RACE', [`The ${close.name} is the tightest race`, `${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)} in 20,000 simulated seasons.`],
   [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`], '/sim/?league=' + close.league, null, {value: pct(close.p), label: close.leader + ' title chance'});

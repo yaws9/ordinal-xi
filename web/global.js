@@ -645,3 +645,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 document.addEventListener('DOMContentLoaded',()=>{if(atlasLocale!=='en')document.querySelectorAll('.seoStatic').forEach(e=>e.remove())});
 // Pages written in English with the Turkish kept on each phrase (data-tr): the Turkish site shows it.
 document.addEventListener('DOMContentLoaded',()=>{if(atlasLocale!=='tr')return;for(const e of document.querySelectorAll('[data-tr]'))e.textContent=e.dataset.tr;if(location.pathname.startsWith('/coverage/'))document.title='Veri kapsamı · Ordinal XI'});
+
+// One URL per club: links built as /team/?type=clubs&id=… anywhere on the site are rewritten to the
+// club's permanent page /teams/<slug>/ (slugs.json, written at deploy), other parameters kept.
+(()=>{
+ let slugs=null;
+ const fix=root=>{if(!slugs)return;for(const a of (root.querySelectorAll?root.querySelectorAll('a[href*="/team/?"]'):[])){
+  const u=new URL(a.getAttribute('href'),location.origin);if(u.pathname!=='/team/'||u.origin!==location.origin)continue;
+  const kind=u.searchParams.get('type')||'clubs',id=u.searchParams.get('id'),s=slugs[kind]?.[id];if(!s)continue;
+  u.searchParams.delete('type');u.searchParams.delete('id');a.setAttribute('href',(kind==='nations'?'/nations/':'/teams/')+s+'/'+(u.search||'')+u.hash)}};
+ fetch('/slugs.json').then(r=>r.ok?r.json():null).then(d=>{if(!d)return;slugs=d;fix(document);
+  new MutationObserver(ms=>{for(const m of ms)for(const n of m.addedNodes)if(n.nodeType===1){if(n.matches?.('a[href*="/team/?"]'))fix(n.parentNode||n);else fix(n)}}).observe(document.documentElement,{childList:true,subtree:true})}).catch(()=>{});
+})();

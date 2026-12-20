@@ -241,3 +241,4 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  body:has(#rankings) .filterPanel{margin-bottom:10px}body:has(#rankings) .filterPanel>summary{padding:8px 16px}
  #rankings .boardhead{padding:12px 22px}
 }
+.strongestLine{margin:4px 0 12px;font:italic 500 19px/1.35 var(--serif,Georgia,serif);color:#173b32}

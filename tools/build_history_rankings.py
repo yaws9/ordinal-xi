@@ -66,8 +66,9 @@ def main():
         q = [raw[int(k * (n - 1) / 100 + 0.5)] for k in range(101)]
         peak_w = max(s, key=s.get)
         ago = [w for w in s if w <= last_week - 52]
+        month = [w for w in s if w <= last_week - 4]
         index.append({'id': tid, 'name': show(r[0]), 'country': country.get(tid, r[1]), 'weeks': n, 'since': wk(max(1, min(s)))[:4],
-                      'peak': round(s[peak_w], 1), 'peakWeek': wk(peak_w), 'yearAgo': round(s[max(ago)], 1) if ago else None,
+                      'peak': round(s[peak_w], 1), 'peakWeek': wk(peak_w), 'yearAgo': round(s[max(ago)], 1) if ago else None, 'monthAgo': round(s[max(month)], 1) if month else None,
                       'q': [q[0]] + [q[k] - q[k - 1] for k in range(1, 101)]})
     # Dynasties: best rolling average of era-adjusted strength per club and window (needs 90% coverage).
     dyn = {}

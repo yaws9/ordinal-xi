@@ -118,6 +118,13 @@ async function renderSnapshot(){
  const weeks=(historyData||[]).filter(p=>p[0]!==liveWeek).map(p=>p[1]/10);
  if(weeks.length>=52){const pc=ordinalIndexOf(ordinalQuantiles(weeks.map(v=>Math.round(v*10))),elo),band=ordinalBand(pc),pcs=pc.toLocaleString(atlasLocale,{minimumFractionDigits:1,maximumFractionDigits:1});
   const since=weekDate(Math.max(1,historyData[0][0])).slice(0,4),nW=weeks.length.toLocaleString(atlasLocale);
+  // A line worth sharing: the last week the club stood this high, when it is long ago (or never).
+  const prior=(historyData||[]).filter(p=>p[0]!==liveWeek&&p[1]/10>=elo).at(-1),name0=(window.displayName||(n=>n))(row?.[0]||'');
+  document.getElementById('strongestLine')?.remove();
+  if(pc>=95){const ln=document.createElement('p');ln.id='strongestLine';ln.className='strongestLine';
+   if(!prior)ln.textContent=t('The strongest '+name0+' in the archive: no week since '+since+' closed higher.','Arşivdeki en güçlü '+name0+': '+since+'\'dan bu yana hiçbir hafta daha yüksek kapanmadı.');
+   else{const d=weekDate(prior[0]),yrs=(Date.now()-Date.parse(d))/(365.25*864e5);ln.textContent=yrs>=1?t('The strongest '+name0+' since '+new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'.',new Date(d).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+'\'dan bu yana en güçlü '+name0+'.'):''}
+   if(ln.textContent&&!ln.isConnected)box.before(ln)}
   cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+'\'dan bu yana her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+'\'dan bu yana '+nW+' haftanın %'+pcs+'\'inden güçlü')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.push(titleCell);

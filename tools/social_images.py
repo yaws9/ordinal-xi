@@ -20,9 +20,9 @@ GREEN, DEEP, GOLD, CREAM, MUTED = (23, 59, 50), (15, 40, 34), (201, 164, 92), (2
 F = lambda n, s: ImageFont.truetype(str(WEB / 'fonts' / f'ordinal-{n}.ttf'), s)
 SERIF, SANS, SANSB = 2, 6, 8
 KIND = {'RECORD': 'NEW RECORD', 'UPSET': 'UPSET OF THE WEEK', 'TITLE RACE': 'TITLE RACE', 'RISING': 'RISING',
-        'DECLINING': 'FALLING', 'MILESTONE': 'TOP OF EUROPE', 'BIG MATCH': 'MATCH OF THE WEEK'}
+        'DECLINING': 'FALLING', 'MILESTONE': 'TOP OF EUROPE', 'OVERTAKE': 'OVERTAKE', 'LOW': 'LOW POINT', 'BIG MATCH': 'MATCH OF THE WEEK'}
 TAGS = {'RECORD': '#football #elo #record', 'UPSET': '#football #upset #elo', 'TITLE RACE': '#football #titlerace #simulation',
-        'RISING': '#football #elo #form', 'DECLINING': '#football #elo #form', 'MILESTONE': '#football #elo #ranking',
+        'RISING': '#football #elo #form', 'DECLINING': '#football #elo #form', 'MILESTONE': '#football #elo #ranking', 'OVERTAKE': '#football #elo #ranking', 'LOW': '#football #elo #history',
         'BIG MATCH': '#football #matchday #elo'}
 _l = Image.open(WEB / 'brand' / 'ordinal-xi.png').convert('RGBA').resize((96, 96))
 LOGO = Image.new('RGBA', _l.size, CREAM + (0,)); LOGO.putalpha(_l.getchannel('A'))
