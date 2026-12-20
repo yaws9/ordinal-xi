@@ -92,7 +92,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-12-02,scotland,Falkirk FC (Scotland),Motherwell (Scotland),Falkirk FC,Motherwell,scotland,scotland,1,1,F,API-Football fixture 1556719
 2026-12-02,scotland,Hearts (Scotland),Aberdeen (Scotland),Hearts,Aberdeen,scotland,scotland,4,1,F,API-Football fixture 1556720
 2026-12-02,scotland,Kilmarnock (Scotland),Hibernian (Scotland),Kilmarnock,Hibernian,scotland,scotland,1,2,F,API-Football fixture 1556721
-2026-12-02,scotland,Rangers (Scotland),Dundee (Scotland),Rangers,Dundee,scotland,scotland,3,0,F,API-Football fixture 1556722
 2026-12-02,scotland,Rangers (Scotland),Dundee United (Scotland),Rangers,Dundee United,scotland,scotland,3,0,F,API-Football fixture -20261202505
 2026-12-02,scotland,St. Johnstone (Scotland),St. Mirren (Scotland),St. Johnstone,St. Mirren,scotland,scotland,1,4,F,API-Football fixture 1556723
 2026-12-02,spain,FC Barcelona (Spain),Atlético Madrid (Spain),FC Barcelona,Atlético Madrid,spain,spain,2,1,F,API-Football fixture -2026120250
@@ -189,7 +188,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-12-05,romania,CFR Cluj (Romania),Rapid (Austria),CFR Cluj,Rapid,romania,austria,0,1,F,API-Football fixture 1565319
 2026-12-05,saudi-arabia,Al Fayha (Saudi Arabia),Al Fateh (Saudi Arabia),Al Fayha,Al Fateh,saudi-arabia,saudi-arabia,3,1,F,API-Football fixture 1603090
 2026-12-05,saudi-arabia,Al Riyadh (Saudi Arabia),Al Hazm (Saudi Arabia),Al Riyadh,Al Hazm,saudi-arabia,saudi-arabia,2,6,F,API-Football fixture 1603094
-2026-12-05,scotland,Aberdeen (Scotland),Dundee (Scotland),Aberdeen,Dundee,scotland,scotland,1,2,F,API-Football fixture 1556724
 2026-12-05,scotland,Aberdeen (Scotland),Dundee United (Scotland),Aberdeen,Dundee United,scotland,scotland,1,2,F,API-Football fixture -20261205517
 2026-12-05,scotland,Celtic (Scotland),St. Johnstone (Scotland),Celtic,St. Johnstone,scotland,scotland,5,1,F,API-Football fixture 1556725
 2026-12-05,scotland,Dundee (Scotland),Falkirk FC (Scotland),Dundee,Falkirk FC,scotland,scotland,1,0,F,API-Football fixture 1556726
@@ -446,7 +444,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-12-12,saudi-arabia,Al Ettifaq (Saudi Arabia),Al Hazm (Saudi Arabia),Al Ettifaq,Al Hazm,saudi-arabia,saudi-arabia,2,1,F,API-Football fixture 1603100
 2026-12-12,saudi-arabia,Al Nassr (Saudi Arabia),Al Shabab (Saudi Arabia),Al Nassr,Al Shabab,saudi-arabia,saudi-arabia,2,1,F,API-Football fixture 1603104
 2026-12-12,saudi-arabia,NEOM (Saudi Arabia),Al Taawoun (Saudi Arabia),NEOM,Al Taawoun,saudi-arabia,saudi-arabia,0,0,F,API-Football fixture 1603106
-2026-12-12,scotland,Dundee (Scotland),St. Mirren (Scotland),Dundee,St. Mirren,scotland,scotland,0,2,F,API-Football fixture 1556731
 2026-12-12,scotland,Dundee United (Scotland),St. Mirren (Scotland),Dundee United,St. Mirren,scotland,scotland,0,2,F,API-Football fixture -20261212537
 2026-12-12,scotland,Falkirk FC (Scotland),Aberdeen (Scotland),Falkirk FC,Aberdeen,scotland,scotland,0,0,F,API-Football fixture 1556732
 2026-12-12,scotland,Kilmarnock (Scotland),Dundee (Scotland),Kilmarnock,Dundee,scotland,scotland,3,1,F,API-Football fixture 1556734

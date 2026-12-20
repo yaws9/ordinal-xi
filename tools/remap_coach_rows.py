@@ -77,7 +77,9 @@ def main(old_dir, splits=None):
             if i in old_rows[tid]: continue      # already in the old archive without a coach: leave it
             change = [c for c in changes.get(tid, []) if since < c[0] <= day]
             if change: slug, since = change[-1][1], change[-1][0]
-            elif (date.fromisoformat(day) - date.fromisoformat(rows[i - 1][0])).days > 60: break
+            # 60 days from the last known coach (not from the previous match: rows of the old
+            # archive without a coach are skipped above and must not extend the carry).
+            elif (date.fromisoformat(day[:10]) - date.fromisoformat(since[:10])).days > 60: break
             table[str(i)] = slug; added += 1
             new_rows.setdefault(slug, {}).setdefault(tid, []).append(i)
     for f in teams_dir.glob('*.json'):

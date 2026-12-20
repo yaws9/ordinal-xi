@@ -2,6 +2,14 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-20 (2. çalışma)
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi, birkaç gündür ilerlemiyor; Meksika'nın Nisan boşluğu elle doldurulmadı). Dakika başı sınır hatası sürüyor; 8 ve 10 Aralık yeniden denenecek. Son denetim (12:27 UTC) tamamen yeşil.
+- **İsim düzeltmesi:** API-Football'un "Dundee Utd" adı Dundee'ye eşleniyordu; `live-elo.mjs` alias eklendi. Dundee United'ın 2, 5 ve 12 Aralık maçları (Rangers 3-0, Aberdeen 1-2, St. Mirren 0-2) Dundee'ye de yazılmıştı; `provider-results.csv`'den 3 yanlış satır çıkarıldı (sağlayıcı 1556722/1556724/1556731; Dundee'nin o günkü kendi maçları 1556718/1556726/1556734). Arşivdeki çift satırlar bir sonraki arşiv yeniden kurulumunda kalkar.
+- **Hoca taşıma hatası:** `tools/remap_coach_rows.py` önceki hocayı maç arası boşluğa göre taşıyordu; eski arşivin hocasız satırları atlanınca yıllar önceki hoca Aralık maçlarına yazılıyordu (Kilmarnock'a McInnes, St. Johnstone'a 2021'den Callum Davidson). Artık 60 gün son bilinen hocadan sayılıyor (profile.js ile aynı). Kaynaksız taşınmış 161 satır (77 takım, Kasım–Aralık) kaldırıldı; spans/verified/changes ile desteklenen satırlar korundu.
+- **Hoca dönemleri (Estoril, 11 maç):** Vasco Matos 7 Ağu–10 Eki (8 lig maçı, 2B 6M; RTP, Lusa/dnoticias), Sérgio Raimundo Moreirense ve Porto maçları (A Bola 3 Kas, Flashscore), João Gião 29 Kas Gil Vicente'den (A Bola atama ve maç raporu, Flashscore/Lusa).
+- **Sonuç:** eklenmedi. Estoril–Marítimo (8 Kas) hava nedeniyle ertelendi, yeni tarih resmî değil (Flashscore, dailysports).
+- **Eksik:** Rotherham – McClaren (geçici) ilk maçı henüz oynanmadı. Kaldırılan 161 satırın gerçek hocaları (ör. Kilmarnock, Aberdeen, Suudi ve Brezilya kulüpleri) kaynakla yeniden doldurulmalı. Elche – Coudet ilk maçı Ocak'ta.
+
 ## 2026-12-20
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi; Meksika'nın Nisan boşluğuna gelmedi, elle doldurulmadı). Son başarılı çağrı 20 Aralık 00:30 UTC; dakika başı sınır hatası sürüyor; 8 ve 10 Aralık yeniden denenecek. Son denetimde tek ❌: "Current coach matches the provider" (Académico Viseu, Marítimo).
 - **Düzeltme:** Académico Viseu'nun hoca tablosu hiç yoktu, bu yüzden Bruno Pinheiro dönemi uygulanmıyordu; `tools/merge_coaches.py` artık kaynaklı dönemden tablo oluşturuyor (14 maç Pinheiro'ya). Marítimo – João Pereira (34 yaşında, ilk maçı 12 Ara Marítimo 1-2 Rio Ave; flashscore, RTP, A Bola) ayrı anahtarla (`joao-pereira-maritimo`) eklendi, eski `joao-pereira` (Sporting/Casa Pia/Alanyaspor) ile birleştirilmedi; sağlayıcı hâlâ van der Gaag gösterdiği için `providerLag`.

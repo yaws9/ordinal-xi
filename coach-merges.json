@@ -353,10 +353,10 @@
   ],
   [
    "fa7060c18dda4e89",
-   "2026-12-01",
+   "2026-11-25",
    "2026-12-17",
    "joao-giao",
-   "Vasco Matos -> Sérgio Raimundo (interim, round 8) -> João Gião (after round 11), coach on 8 Dec: https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-metade-das-equipas-ja-mudaram-de-treinador-em-2026-27/OYqyOh0m/ ; https://www.dn.pt/11x11/metade-das-equipas-da-i-liga-j-mudaram-a-treinador-em-202627"
+   "Vasco Matos -> Sérgio Raimundo (interim, round 8) -> João Gião (after round 11), coach on 8 Dec: https://www.flashscore.pt/noticias/futebol-liga-portugal-betclic-liga-portugal-metade-das-equipas-ja-mudaram-de-treinador-em-2026-27/OYqyOh0m/ ; https://www.dn.pt/11x11/metade-das-equipas-da-i-liga-j-mudaram-a-treinador-em-202627 ; appointed 25 Nov, debut at Gil Vicente 29 Nov (A Bola https://www.abola.pt/noticias/oficial-joao-giao-e-o-novo-treinador-do-estoril-2026112520142917689 ; A Bola crónica https://www.abola.pt/noticias/ao-terceiro-tiro-de-partida-mais-tiros-nos-pes-cronica-2026112920383712379 ; Flashscore/Lusa https://www.flashscore.pt/noticias/giao-prepara-estreia-pelo-estoril-em-barcelos-vai-ser-dificil-mostrar-ja-uma-ideia-de-jogo/I3FleUcT/ )"
   ],
   [
    "164450610d19dc41",
@@ -413,6 +413,20 @@
    "2029-06-30",
    "giorgos-petrakis",
    "Panaitolikos: Giorgos Petrakis (38) appointed 14 Nov 2026 on a 2.5-year contract after Giannis Anastasiou left (club statement via in.gr, athletic.gr, filathlos.gr); not his father Giannis Petrakis, who coached the club 2023-25"
+  ],
+  [
+   "fa7060c18dda4e89",
+   "2026-08-07",
+   "2026-10-15",
+   "vasco-matos",
+   "Estoril: Vasco Matos appointed 8 Jul 2026 (RTP/Lusa https://www.rtp.pt/noticias/futebol-nacional/vasco-matos-e-o-novo-treinador-do-estoril-praia_d1752125 ); left 15 Oct after round 8, 2 draws and 6 defeats in 8 league games (Lusa via https://www.dnoticias.pt/2026/10/15/509154-vasco-matos-deixa-comando-tecnico-do-estoril-praia/ ; https://www.rtp.pt/noticias/futebol-nacional/vasco-matos-deixa-estoril-e-protagoniza-terceira-chicotada-psicologica_d1771903 )"
+  ],
+  [
+   "fa7060c18dda4e89",
+   "2026-10-16",
+   "2026-11-22",
+   "sergio-raimundo",
+   "Estoril: Sérgio Raimundo (interim, then permanent) coached Salgueiros (cup), Moreirense 1-3 and FC Porto 0-4 (A Bola 3 Nov https://www.abola.pt/noticias/estoril-sergio-raimundo-passa-de-interino-a-definitivo-2026110316350833837 ; Flashscore https://www.flashscore.pt/noticias/sergio-raimundo-apos-estreia-como-interino-parece-que-a-bola-nao-quer-entrar/rLR13zrS/ ); out after the Felgueiras cup defeat (A Bola 22 Nov https://www.abola.pt/noticias/sergio-raimundo-ja-nao-e-treinador-do-estoril-2026112219115718989 )"
   ]
  ],
  "names": {
@@ -431,7 +445,8 @@
   "carl-magnay": "Carl Magnay",
   "ian-henderson": "Ian Henderson",
   "joao-pereira-maritimo": "João Pereira",
-  "giorgos-petrakis": "Giorgos Petrakis"
+  "giorgos-petrakis": "Giorgos Petrakis",
+  "sergio-raimundo": "Sérgio Raimundo"
  },
  "standin_max_run": 2,
  "providerLag": {
