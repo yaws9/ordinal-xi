@@ -18,7 +18,8 @@ el('status').replaceChildren(...['all','live','finished','upcoming'].map((v,i)=>
 const localDay=d=>new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 const day=()=>localDay(new Date());
 const errorLabels={provider_quota_exhausted:'API günlük istek limiti doldu.',provider_rate_limited:'API kısa süreli yoğun; birkaç dakika içinde yeniden denenecek.',provider_auth_failed:'API erişim anahtarı kabul edilmedi.',provider_plan_restricted:'API planı bu veriye erişim vermiyor.',provider_timeout:'Veri sağlayıcısı zamanında yanıt vermedi.',provider_unavailable:'Veri sağlayıcısına erişilemiyor.'};
-el('date').value=day();el('date').max=localDay(new Date(Date.now()+7*86400000));
+// The chosen date lives in the address (?date=YYYY-MM-DD), so a day can be shared or bookmarked.
+{const q=new URLSearchParams(location.search).get('date');el('date').value=/^\d{4}-\d{2}-\d{2}$/.test(q||'')?q:day();}el('date').max=localDay(new Date(Date.now()+7*86400000));
 let matches=[],lastData=null,inflight=false;
 const live=new Set(['1H','HT','2H','ET','BT','P','LIVE']),finished=new Set(['FT','AET','PEN']),priority=[2,3,848,39,140,135,78,61,203,13];
 function node(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
@@ -53,7 +54,7 @@ async function refresh(){
  }catch{el('warning').textContent=t[9]}finally{inflight=false;el('refresh').disabled=false}
 }
 for(const id of ['search','league','status'])el(id).addEventListener('input',render);
-el('date').onchange=()=>{matches=[];render();refresh()};el('refresh').onclick=refresh;
+el('date').onchange=()=>{const u=new URL(location.href);if(el('date').value===day())u.searchParams.delete('date');else u.searchParams.set('date',el('date').value);history.replaceState(null,'',u);matches=[];render();refresh()};el('refresh').onclick=refresh;
 // Poll on the server's schedule (nextAttempt), not every minute; pause while the tab is hidden.
 let pollTimer;function schedule(){clearTimeout(pollTimer);const next=lastData?.nextAttempt?Math.max(60000,Math.min(15*60000,lastData.nextAttempt-Date.now()+20000)):5*60000;pollTimer=setTimeout(async()=>{await refresh();schedule()},next)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh().then(schedule)}});refresh().then(schedule);

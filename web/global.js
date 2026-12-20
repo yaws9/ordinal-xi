@@ -23,7 +23,9 @@ let atlasLocale=preferredLanguage();
 function atlasTranslate(en,tr){return atlasLocale==='tr'?tr:atlasLocale==='en'?en:atlasMessages[en]?.[columns.indexOf(atlasLocale)]??en}
 function languageControl(){
  const s=document.getElementById('lang');document.documentElement.lang=atlasLocale;document.documentElement.dir=atlasLocale==='ar'?'rtl':'ltr';
- s.replaceChildren(...Object.entries(languages).map(([code,name])=>new Option(name,code)));s.value=atlasLocale;s.setAttribute('aria-label',atlasTranslate('Language','Dil'));
+ // Phones: the two-letter code (the full name did not fit: "Türk"); the full name stays in the tooltip.
+ const narrow=matchMedia('(max-width:440px)').matches;
+ s.replaceChildren(...Object.entries(languages).map(([code,name])=>{const o=new Option(narrow?code.toUpperCase():name,code);o.title=name;return o}));s.value=atlasLocale;s.title=languages[atlasLocale]||'';s.setAttribute('aria-label',atlasTranslate('Language','Dil'));
  s.onchange=()=>{const u=new URL(location.href);u.searchParams.set('lang',s.value);try{localStorage.setItem('elo-atlas:lang',JSON.stringify(s.value))}catch{}location.replace(u)};
  // Site-wide statistics filter, next to the language menu: every page that ranks clubs or coaches
  // reads statScope(). Kept per browser; ?scope= in a link overrides it.

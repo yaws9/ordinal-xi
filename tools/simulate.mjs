@@ -10,6 +10,7 @@ import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
 import {prepare, seedOf, play as engine, zoneGroups, share} from '../web/sim-engine.mjs';
 
 const [OUT = 'sim-out', N = '20000', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
+const RULES = JSON.parse(fs.readFileSync(new URL('../web/league-rules.json', import.meta.url), 'utf8'));
 const RUNS = Number(N), K = 12, FINAL = new Set(['FT', 'AET', 'PEN', 'AWD', 'WO']), DEAD = new Set(['CANC', 'ABD']);
 const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/\b(fc|afc|cf)\b/g, '').replace(/[^a-z0-9]/g, '');
@@ -81,7 +82,22 @@ for (const league of SIM_LEAGUES) {
     for (let r = 0; r < res.runs; r++) for (let i = 0; i < n; i++) { const j = r * n + ci[i], pl = res.place[j], p = res.points[j]; counts[i][pl - 1]++; pts[i] += p; hist[i].set(p, (hist[i].get(p) || 0) + 1); }
     return {counts, pts, hist};
   };
-  const {counts, pts, hist} = tally(run({}));
+  const base = run({}), {counts, pts, hist} = tally(base);
+  // European play-offs (web/league-rules.json europePlayoff, e.g. the Eredivisie's 4th-7th): played
+  // in every simulated season, 4th v 7th and 5th v 6th, then the final, each tie decided on the
+  // current Elo without home advantage (two legs, or a neutral final); the winner takes the play-off's
+  // European place. A cup winner moving the places is not modelled.
+  const rule = RULES.leagues?.[league], po = rule?.format === 'league' && rule.europePlayoff?.length === 4 ? rule.europePlayoff : null;
+  const poWin = new Float64Array(n);
+  if (po) {
+    let st = (seedOf(league, pubFixtures) ^ 0x5bd1e995) >>> 0; const rnd = () => { st = (st + 0x6D2B79F5) >>> 0; let x = st; x = Math.imul(x ^ x >>> 15, x | 1); x ^= x + Math.imul(x ^ x >>> 7, x | 61); return ((x ^ x >>> 14) >>> 0) / 4294967296; };
+    const at = new Array(n), tie = (a, b) => rnd() < 1 / (1 + 10 ** (-(teams[a].elo - teams[b].elo) / 400)) ? a : b;
+    for (let r = 0; r < base.runs; r++) {
+      for (let i = 0; i < n; i++) at[base.place[r * n + ci[i]] - 1] = i;
+      const [p4, p5, p6, p7] = po.map(rk => at[rk - 1]);
+      poWin[tie(tie(p4, p7), tie(p5, p6))]++;
+    }
+  }
   // Final points: most likely value, median, 50% and 90% ranges.
   const spread = h => {
     const xs = [...h.entries()].sort((a, b) => a[0] - b[0]), q = f => { let c = 0; for (const [v, k] of xs) { c += k; if (c >= f * RUNS) return v; } return xs.at(-1)[0]; };
@@ -155,6 +171,7 @@ for (const league of SIM_LEAGUES) {
     checks, keyMatches, importance: importance.slice(0, 12),
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10, pointsRange: spread(hist[i]),
       positions: counts[i].map(c => Math.round(c / RUNS * 10000) / 10000),
+      ...(po ? {europePlayoffWin: Math.round(poWin[i] / RUNS * 10000) / 10000} : {}),
       zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(z.ranks.reduce((s, r) => s + counts[i][r - 1], 0) / RUNS * 10000) / 10000]))}))
       .sort((a, b) => b.expectedPoints - a.expectedPoints)};
   // Match impact: a match the previous simulation still played and this one counts as a result. Both

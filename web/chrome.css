@@ -288,3 +288,18 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 @media(max-width:740px){body.mtabs.pastYear #fixtures,body.mtabs.pastYear #recentResults,body.mtabs.pastYear #predictLink,body.mtabs.pastYear .titleRaces,body.mtabs.pastYear #daily,body.mtabs.pastYear #dailyStrip{display:none!important}}
 #rankings .oiCol{text-align:right;font-variant-numeric:tabular-nums;color:#173b32;font-weight:600}@media(max-width:740px){#rankings .oiCol{display:none}}
 #rankings td.oiTop{color:#9a7428}#rankings td.oiTop::after{content:'';display:inline-block;width:6px;height:6px;margin-left:5px;border-radius:50%;background:#c9a45c;vertical-align:middle}#rankings th.oiCol{white-space:nowrap}#rankings .oiInfo{margin-left:3px;color:#6b7a72;text-decoration:none;font-size:13px}
+/* 360-440 px phones (review 21 Dec 2026): the table fits without cutting the form column, the
+   language menu shows its code, bottom bar labels are readable. */
+@media(max-width:440px){
+ .siteHeader .siteTools #lang{max-width:54px;width:54px;padding-inline:8px}
+ .siteHeader .siteTools{gap:6px}
+ body.mtabs #rankings .rankingScroll{overflow-x:hidden}
+ body.mtabs #rankings .rankingTable{width:100%;table-layout:fixed}
+ body.mtabs #rankings .rankingTable th,body.mtabs #rankings .rankingTable td{padding-left:5px;padding-right:5px}
+ body.mtabs #rankings .rankingTable tr>:first-child{width:30px}
+ body.mtabs #rankings .rankingTable tr>:nth-child(3){width:62px}
+ body.mtabs #rankings .rankingTable tr>.formColumn{width:58px}
+ body.mtabs #rankings .rankingTable td a.name{overflow-wrap:anywhere}
+ body.mtabs #rankings .boardhead #search{min-width:0;flex:1 1 90px}
+ .tabBar a,.tabBar button{font-size:12px}
+}

@@ -104,7 +104,7 @@ function labels(){
  $('nav').lastChild.onclick=e=>{e.preventDefault();$('directory').scrollIntoView({behavior:'smooth'})};
  $('nav').append(archiveLink(term('cups'),'/cups/'),archiveLink(term('coaches'),'/coaches/'),archiveLink(term('live'),'/live/'),archiveLink(atlasTranslate('World football','Dünya futbolu'),'/world/'));
  put('chartTitle',t('Elo timeline','Elo zaman çizelgesi'));put('rankTitle',term('eloPower'));put('team',t('Team','Takım'));put('leagueTitle',t('League directory','Ligler'));put('favTitle',t('My favorites','Favorilerim'));put('more',t('Show more teams','Daha fazla takım'));put('simTitle',t('Match scenario','Maç senaryosu'));put('neutralText',t('Neutral ground','Tarafsız saha'));put('method',t('Method and archive coverage','Yöntem ve arşiv kapsamı'));put('add',t('+ Compare teams','+ Takım karşılaştır'));
- $('search').placeholder=t('Search ranking','Sıralamada ara');$('search').setAttribute('aria-label',$('search').placeholder);$('findTeam').placeholder=t('Search all archive teams','Tüm arşivde takım ara');$('findTeam').setAttribute('aria-label',$('findTeam').placeholder);
+ $('search').placeholder=matchMedia('(max-width:440px)').matches?t('Search','Ara'):t('Search ranking','Sıralamada ara');$('search').setAttribute('aria-label',$('search').placeholder);$('findTeam').placeholder=t('Search all archive teams','Tüm arşivde takım ara');$('findTeam').setAttribute('aria-label',$('findTeam').placeholder);
  renderLeagueDirectory();
  const table=$('rows').closest('table');
  const scroll=document.createElement('div');
