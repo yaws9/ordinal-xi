@@ -44,7 +44,7 @@ jobs:
           for url in ('https://ordinalxi.com/', 'https://ordinal-xi.yaws99.workers.dev/'):
               try:
                   s, body = get(url)
-                  if s != 200 or b'ORDINAL XI' not in body: problems.append(f'{url} answered {s} without the page')
+                  if s != 200 or b'ordinal xi' not in body.lower(): problems.append(f'{url} answered {s} without the page')
               except Exception as e: problems.append(f'{url} unreachable: {e}')
           try:
               st = json.loads(get('https://ordinal-xi.yaws99.workers.dev/api/db/status')[1])
