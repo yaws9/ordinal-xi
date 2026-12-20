@@ -123,7 +123,7 @@ for (const team of index.teams) {
     if (!index.names[slug]) coach.push(`team ${team} match ${i}: coach key ${slug} has no entry`);
 }
 const reviewed = read('coach-merges.json');
-const keep = new Set(['diego-flores|rodolfo-diego-flores', 'dusan-uhrin|dusan-uhrin-jr', 'paulo-bento|paulo-sergio-bento-brito']);
+const keep = new Set(['diego-flores|rodolfo-diego-flores', 'dusan-uhrin|dusan-uhrin-jr', 'paulo-bento|paulo-sergio-bento-brito', 'joao-pereira|joao-pereira-maritimo']);  // Marítimo's João Pereira is 34 (A Bola, RTP), not the 1984-born ex-Sporting coach
 try {
   const {execFileSync} = await import('node:child_process');
   const pairs = JSON.parse(execFileSync('python3', ['tools/coach_duplicates.py', '-'], {encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore']}));

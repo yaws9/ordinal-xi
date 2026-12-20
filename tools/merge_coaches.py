@@ -72,9 +72,10 @@ for src, team_name, dst in cfg['team']:
 for team_id, start, end, dst, _src in cfg.get('spans', []):
     t = D / 'teams' / f'{team_id}.json'
     mp = root / 'web' / 'matches' / 'clubs' / f'{team_id}.json'
-    if not t.exists() or not mp.exists():
+    if not mp.exists():
         continue
-    tab, games = rd(t), rd(mp)
+    # A club with no coach table yet (no archive coach at all) gets one from its sourced spans.
+    tab, games = (rd(t) if t.exists() else {}), rd(mp)
     changed = {}
     for i, m in enumerate(games):
         if start <= m[0][:10] <= end and tab.get(str(i)) != dst:
@@ -82,6 +83,8 @@ for team_id, start, end, dst, _src in cfg.get('spans', []):
     if not changed:
         continue
     wr(t, tab)
+    if team_id not in index['teams']:
+        index['teams'].append(team_id); index['teams'].sort()
     for i, src in changed.items():
         if src:
             a = person(src)

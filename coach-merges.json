@@ -1,5 +1,5 @@
 {
- "_doc": "Reviewed coach duplicates (tools/coach_duplicates.py). full: one person under two spellings, every match moves. team: a short name shared by several people; only the matches at that team move. Not merged after review: Dušan Uhrin / Dušan Uhrin Jr. (father and son), Paulo Bento / Paulo Sérgio (two coaches), Diego Flores / Rodolfo Diego Flores (unconfirmed). providerLag: teams where API-Football still lists an old or misspelt coach; skipped only while the provider shows that same name.",
+ "_doc": "Reviewed coach duplicates (tools/coach_duplicates.py). full: one person under two spellings, every match moves. team: a short name shared by several people; only the matches at that team move. Not merged after review: Dušan Uhrin / Dušan Uhrin Jr. (father and son), Paulo Bento / Paulo Sérgio (two coaches), Diego Flores / Rodolfo Diego Flores (unconfirmed), João Pereira (Sporting, Casa Pia, Alanyaspor) / João Pereira (Marítimo 2026, aged 34). providerLag: teams where API-Football still lists an old or misspelt coach; skipped only while the provider shows that same name.",
  "full": {
   "adolfo-baines": "adolfo-baines-pilart",
   "adrie-koster-a-i": "adrie-koster",
@@ -371,6 +371,13 @@
    "2026-12-11",
    "bruno-pinheiro",
    "appointed 18 Jun 2026: https://www.abola.pt/noticias/mercado-bruno-pinheiro-e-o-novo-treinador-do-academico-de-viseu-2026061821070273937 ; still coach before Arouca 11 Dec: https://www.abola.pt/noticias/bruno-pinheiro-tambem-respeitaria-o-clovis-se-tivesse-optado-pelo-remate-2026121015100968917"
+  ],
+  [
+   "164450610d19dc41",
+   "2026-12-10",
+   "2026-12-17",
+   "joao-pereira-maritimo",
+   "first match Marítimo 1-2 Rio Ave 12 Dec 2026: https://www.flashscore.pt/noticias/balde-de-agua-fria-na-estreia-de-joao-pereira-rio-ave-vence-maritimo-ao-cair-do-pano/IwIV1wJ5/ ; https://www.rtp.pt/noticias/1a-liga/tecnico-do-maritimo-conta-com-apoio-dos-adeptos-para-vencer-na-estreia_d1784883 ; presented 10 Dec, aged 34 (not the 1984-born ex-Sporting João Pereira): https://www.abola.pt/noticias/joao-pereira-apresentado-no-maritimo-nao-venho-passear-a-madeira-2026121017492397307"
   ]
  ],
  "names": {
@@ -387,7 +394,8 @@
   "yoni-buyens": "Yoni Buyens",
   "jelle-coen": "Jelle Coen",
   "carl-magnay": "Carl Magnay",
-  "ian-henderson": "Ian Henderson"
+  "ian-henderson": "Ian Henderson",
+  "joao-pereira-maritimo": "João Pereira"
  },
  "standin_max_run": 2,
  "providerLag": {
@@ -480,6 +488,12 @@
    "ours": "João Gião",
    "source": "Leandro Pires is an Estoril player; coach João Gião: https://www.dn.pt/11x11/metade-das-equipas-da-i-liga-j-mudaram-a-treinador-em-202627",
    "checked": "2026-12-19"
+  },
+  "164450610d19dc41": {
+   "provider": "Mitchell van der Gaag",
+   "ours": "João Pereira",
+   "source": "Van der Gaag left after Sporting 3-2 Marítimo 4 Dec (https://www.rtp.pt/noticias/1a-liga/mitchell-van-der-gaag-deixa-comando-tecnico-do-maritimo_d1783584); João Pereira debut 12 Dec: https://www.flashscore.pt/noticias/balde-de-agua-fria-na-estreia-de-joao-pereira-rio-ave-vence-maritimo-ao-cair-do-pano/IwIV1wJ5/",
+   "checked": "2026-12-20"
   }
  }
 }

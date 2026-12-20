@@ -2,6 +2,13 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-20
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi; Meksika'nın Nisan boşluğuna gelmedi, elle doldurulmadı). Son başarılı çağrı 20 Aralık 00:30 UTC; dakika başı sınır hatası sürüyor; 8 ve 10 Aralık yeniden denenecek. Son denetimde tek ❌: "Current coach matches the provider" (Académico Viseu, Marítimo).
+- **Düzeltme:** Académico Viseu'nun hoca tablosu hiç yoktu, bu yüzden Bruno Pinheiro dönemi uygulanmıyordu; `tools/merge_coaches.py` artık kaynaklı dönemden tablo oluşturuyor (14 maç Pinheiro'ya). Marítimo – João Pereira (34 yaşında, ilk maçı 12 Ara Marítimo 1-2 Rio Ave; flashscore, RTP, A Bola) ayrı anahtarla (`joao-pereira-maritimo`) eklendi, eski `joao-pereira` (Sporting/Casa Pia/Alanyaspor) ile birleştirilmedi; sağlayıcı hâlâ van der Gaag gösterdiği için `providerLag`.
+- **Eklenen hoca (1):** KV Mechelen – Bernd Hollerbach, ilk maçı 19 Ara SK Beveren 1-1 Mechelen (radioreflex, voetbalnieuws).
+- **Sonuç:** eklenmedi; denetim tüm lig haftalarını kapsanmış gösteriyor, canlı site buradan açılamadı.
+- **Eksik:** Elche – Coudet ilk maçı muhtemelen 3 Ocak (bugün Contreras yönetiyor). Rotherham – Bruce 19 Ara'da gönderildi, McClaren geçici; ilk maç henüz oynanmadı. Málaga – Paco López ilk maçı 20 Aralık. Mechelen 13 Aralık Union maçı hâlâ Vanderbiest'e yazılı (iki geçici hoca).
+
 ## 2026-12-19 (2. çalışma)
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi; Meksika'nın Nisan boşluğuna henüz gelmedi). Son başarılı çağrı 12:30 UTC; dakika başı sınır hatası sürüyor; 8 ve 10 Aralık yeniden denenecek. Denetimde tek ❌: "Current coach matches the provider" (12 kulüp); sezon simülasyonu artık yeşil.
 - **Sonuç:** eklenmedi; denetim tüm lig haftalarını kapsanmış gösteriyor.

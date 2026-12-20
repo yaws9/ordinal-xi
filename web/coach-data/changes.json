@@ -1,5 +1,13 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
  "names": {},
- "teams": {}
+ "teams": {
+  "a1e5b338a4fe62a3": [
+   [
+    "2026-12-19",
+    "bernd-hollerbach",
+    "https://www.radioreflex.be/2026/12/19/eerste-punt-voor-hollerbach-matig-kv-mechelen-pakt-gelijkspel-in-beveren/ ; https://www.voetbalnieuws.be/news/941544/hollerbach-debuteert-bij-kvm-met-fortuinlijk-punt-in-beveren"
+   ]
+  ]
+ }
 }
