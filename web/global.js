@@ -535,7 +535,7 @@ function buildTabBar(){
  // Rankings and favourites are tabs of the home page itself; this bar adds the other places instead of
  // repeating them (review Dec 2026: two navigations on one screen).
  icon.daily='<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2h-1z"/><path d="M7 8h7M7 11h7M7 14h5" stroke="#fff" stroke-width="1.5"/>';
- const items=[['home',t('Rankings','Sıralama'),'/'],['live',t('Live','Canlı'),'/live/'],['rank',t('Simulations','Simülasyon'),'/sim/'],['daily',t('Daily','Günlük'),'/daily/'],['search',t('Search','Ara'),null]];
+ const items=[['home',t('Home','Ana sayfa'),'/'],['live',t('Live','Canlı'),'/live/'],['rank',t('Simulations','Simülasyon'),'/sim/'],['daily',t('Daily','Günlük'),'/daily/'],['search',t('Search','Ara'),null]];
  for(const [k,label,href] of items){
   const el=chromeEl(href?'a':'button');if(href)el.href=withLang(href);else{el.type='button';el.onclick=()=>openSearch()}
   el.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">'+icon[k]+'</svg>';el.append(chromeEl('span','',label));

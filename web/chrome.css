@@ -275,7 +275,7 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  body.mtabs main>.intro{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 6px}
  body.mtabs main>.intro>div:first-child{min-width:0;flex:1}
  body.mtabs main>.intro #headline{font-size:22px;line-height:1.15;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
- body.mtabs .introLine{font-size:12.5px;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ body.mtabs .introLine{font-size:12.5px;line-height:1.35;margin:2px 0 0}   /* wraps rather than cutting the line short */
  body.mtabs main>.intro .year{flex:0 0 auto;display:block;margin:0}body.mtabs main>.intro .year>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
  body.mtabs main>.intro .year select{padding:5px 6px;font-size:14px;height:auto}
  body.mtabs[data-mtab="rankings"] #dailyStrip{display:none}

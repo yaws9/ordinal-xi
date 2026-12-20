@@ -168,11 +168,28 @@ for (const league of SIM_LEAGUES) {
     const P = new Map((prevSim?.teams || []).map(t => [t.providerId, t])), N = new Map(result.teams.map(t => [t.providerId, t]));
     const snap = t => t && {points: t.points, played: t.played, elo: Math.round(t.elo * 10) / 10, expectedPoints: t.expectedPoints, zoneOdds: t.zoneOdds, title: t.positions?.[0],
       likely: (t.positions || []).reduce((m, v, i, a) => v > a[m] ? i : m, 0) + 1};
+    // This result alone: the season played again from just before it (its points, goal difference and
+    // Elo change taken back, everything else as now), once with the result fixed and once open, on the
+    // same random numbers. Other results that came in at the same time stay as they are.
+    const appliedBy = new Map((live.clubs.applied || []).map(a => [a.homeId + '|' + a.awayId + '|' + a.date, a]));
+    const alone = f => {
+      const H0 = teams[f.h], A0 = teams[f.a], ap = appliedBy.get(H0.archiveId + '|' + A0.archiveId + '|' + String(f.date).slice(0, 10));
+      if (!ap) return null;
+      const tm = teams.map(t => ({...t})), H = tm[f.h], A = tm[f.a], o = f.gh > f.ga ? 1 : f.gh === f.ga ? 0.5 : 0;
+      H.points -= o === 1 ? 3 : o === 0.5 ? 1 : 0; A.points -= o === 0 ? 3 : o === 0.5 ? 1 : 0;
+      H.gd -= f.gh - f.ga; A.gd += f.gh - f.ga; H.played -= 1; A.played -= 1; H.elo -= ap.homeDelta; A.elo -= ap.awayDelta;
+      const fx = [[H.providerId, A.providerId], ...pubFixtures], pr = prepare(tm, fx), sd = seedOf(league, fx);
+      const r1 = engine(pr, {runs: RUNS, fixed: {0: o}, drawRate, K, seed: sd}), r0 = engine(pr, {runs: RUNS, drawRate, K, seed: sd});
+      const view = (r, pid) => { const i = pr.at.get(pid); let pts = 0; for (let k = 0; k < r.runs; k++) pts += r.points[k * r.n + i];
+        return {title: share(r, i, [1]), expectedPoints: Math.round(pts / r.runs * 10) / 10, zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(share(r, i, z.ranks) * 10000) / 10000]))}; };
+      return {[H.providerId]: {without: view(r0, H.providerId), with: view(r1, H.providerId)}, [A.providerId]: {without: view(r0, A.providerId), with: view(r1, A.providerId)}};
+    };
     const made = fresh.map(f => { const H = teams[f.h], A = teams[f.a];
       return {date: String(f.date).slice(0, 10), home: H.providerId, away: A.providerId, homeName: H.name, awayName: A.name, homeArchive: H.archiveId, awayArchive: A.archiveId,
         score: f.gh + '–' + f.ga, before: prevSim.generatedAt, after: result.generatedAt,
         together: fresh.filter(g => g !== f).map(g => teams[g.h].name + ' ' + g.gh + '–' + g.ga + ' ' + teams[g.a].name),
-        clubs: {[H.providerId]: {before: snap(P.get(H.providerId)), after: snap(N.get(H.providerId))}, [A.providerId]: {before: snap(P.get(A.providerId)), after: snap(N.get(A.providerId))}}}; });
+        clubs: {[H.providerId]: {before: snap(P.get(H.providerId)), after: snap(N.get(H.providerId))}, [A.providerId]: {before: snap(P.get(A.providerId)), after: snap(N.get(A.providerId))}},
+        alone: (() => { try { return alone(f); } catch { return null; } })()}; });
     const key = m => m.date + '|' + m.home + '|' + m.away, keep = new Set(made.map(key)), cutoff = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10);
     const recent = m => Date.parse(m.date) > Date.parse(m.after || m.date) - 4 * 864e5;   // drops the late postponed records already kept
     result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m) && String(m.after || m.date).slice(0, 10) >= cutoff)].slice(0, 300);
