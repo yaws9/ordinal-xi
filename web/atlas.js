@@ -274,7 +274,7 @@ function mobileFormPicker(){
  // Desktop: form over 5, 10 and 20 matches by default; 50 and 100 behind one button.
  const all=document.createElement('button');all.type='button';all.className='allForms';
  let wide=false;try{wide=localStorage.getItem('ordinal:allForms')==='1'}catch{}
- const lab=()=>{table.classList.toggle('allForms',wide);all.textContent=wide?t('Fewer form columns','Daha az form sütunu'):t('Form over 50 and 100 matches','50 ve 100 maçlık form')};
+ const lab=()=>{table.classList.toggle('allForms',wide);all.textContent=wide?t('− Form · 50 · 100','− Form · 50 · 100'):t('+ Form · 50 · 100','+ Form · 50 · 100')};
  all.onclick=()=>{wide=!wide;try{localStorage.setItem('ordinal:allForms',wide?'1':'0')}catch{};lab()};lab();
  document.querySelector('.boardhead').append(all);
 }

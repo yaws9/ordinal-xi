@@ -263,6 +263,6 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 .rankingTable td.formColumn.up{color:#14703f;font-weight:600}.rankingTable td.formColumn.down{color:#ad2a1f;font-weight:600}
 .allForms{display:none}
 @media(min-width:741px){
- .allForms{display:inline-block;margin-left:8px;padding:6px 10px;border:1px solid #c9d4cc;border-radius:6px;background:#fff;font:500 13px var(--sans,Arial,sans-serif);color:#173b32;cursor:pointer}
+ .allForms{display:inline-block;white-space:nowrap;margin-left:8px;padding:6px 10px;border:1px solid #c9d4cc;border-radius:6px;background:#fff;font:500 13px var(--sans,Arial,sans-serif);color:#173b32;cursor:pointer}
  .rankingTable:not(.allForms) tr>.formColumn:nth-child(7),.rankingTable:not(.allForms) tr>.formColumn:nth-child(8){display:none}
 }
