@@ -46,7 +46,7 @@ const clubs = elo.clubs, baseline = permanent.clubs.date;
 const feed = [];
 if (status.error) feed.push('feed error: ' + status.error + (status.providerError ? ' — ' + status.providerError.detail : ''));
 if (!status.lastSuccess || now - status.lastSuccess > 8 * 3600000) feed.push('no successful provider call for ' + Math.round((now - status.lastSuccess) / 3600000) + ' h');
-if (status.databaseError) feed.push('database error: ' + status.databaseError);
+if (status.databaseError) { const e = status.databaseError; feed.push('database error: ' + (typeof e === 'object' ? `${e.message || JSON.stringify(e)}${e.at ? ' (' + new Date(e.at).toISOString().slice(0, 16) + 'Z)' : ''}` : e)); }
 check('Feed reaches the provider', feed);
 
 // 2. Elo replay: recent, nothing skipped (a skip = a team name that matches no archive club).
