@@ -127,8 +127,10 @@ const month = (d, l) => new Date(d + 'T12:00:00Z').toLocaleString(l, {month: 'lo
 // A record only when it beats the old one at the shown precision (no '+0.0' records).
 for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]) * 10) > Math.round(p[3] * 10) && topFlight.has(p[0])).slice(0, 2)) {
   const e = eloNow.get(p[0]), nm = name.get(p[0]);
-  add('RECORD', [`${nm} set a new club record`, `${n1(e)} Elo, ${n1(e - p[3])} above their previous best of ${month(p[4], 'en-GB')}.`],
-    [`${nm} kulüp rekoru kırdı`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`], link(p[0]), p[0], {value: n1(e), label: 'Elo, club record'});
+  // How long the record covers: the club's weekly ratings in the archive.
+  let yrs = null; try { const h = read(`web/history/clubs/${p[0]}.json`); yrs = Math.floor(h.length / 52.18); } catch {}
+  add('RECORD', [`${nm} reach the highest rating in their history`, `${n1(e)} Elo, ${n1(e - p[3])} above the previous best from ${month(p[4], 'en-GB')}${yrs ? `, in ${yrs} years of weekly ratings` : ''}.`],
+    [`${nm} tarihinin en yüksek seviyesinde`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde${yrs ? ` (${yrs} yıllık haftalık puan)` : ''}.`], link(p[0]), p[0], {value: n1(e), label: 'Elo, club record'});
 }
 if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
   add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${pct(u.chance)} pre-match chance, the biggest surprise of the week.`],
@@ -144,18 +146,31 @@ const mow = soon.find(m => ahead(m) <= 7) || soon.find(m => ahead(m) <= 30);
 if (mow) {
   const week = ahead(mow) <= 7, day = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'long', timeZone: 'Europe/Amsterdam'}).format(new Date(mow.date)),
     gun = new Intl.DateTimeFormat('tr-TR', {day: 'numeric', month: 'long', timeZone: 'Europe/Istanbul'}).format(new Date(mow.date));
-  const zEn = z => z.startsWith('group:') ? ((z.match(/\(([^)]*)\)/) || [, 'group'])[1].toLowerCase()) : SPLIT.has(String(mow.league)) && z === 'title' ? 'first place after the regular season' : (ZONE_NAMES[z]?.[0] || 'top-place').replace(/^(?!Champions|Europa|Conference)./, c => c.toLowerCase()),
-    zTr = z => z.startsWith('group:') ? 'grup' : SPLIT.has(String(mow.league)) && z === 'title' ? 'normal sezon birinciliği' : (ZONE_NAMES[z]?.[1] || 'üst sıra'),
-    sw = (Math.abs(mow.top.swing) * 100).toFixed(1), imp = mow.index.toFixed(1);
-  add('BIG MATCH', [week ? `${mow.homeName} – ${mow.awayName} is the match of the week` : `Biggest upcoming match: ${mow.homeName} – ${mow.awayName}, ${day}`,
-      `${mow.leagueName} · importance ${imp}. Most affected: ${mow.top.name}, whose ${zEn(mow.top.zone)} chance moves ${sw} points between a home and an away win.`],
-    [week ? `Haftanın maçı: ${mow.homeName} – ${mow.awayName}` : `Yaklaşan en büyük maç: ${mow.homeName} – ${mow.awayName}, ${gun}`,
-      `${mow.leagueName} · önem ${imp}. En çok etkilenen: ${mow.top.name}; ev sahibi ve deplasman galibiyeti arasında ${zTr(mow.top.zone)} ihtimali ${sw} puan değişiyor.`],
-    '/sim/?league=' + mow.league, null, {value: imp, label: 'match importance (most affected club: ' + sw + ' points)', date: mow.date});
+  // What is at stake, in words a reader would use ("title chance", "relegation risk").
+  const split = SPLIT.has(String(mow.league)), z = mow.top.zone;
+  const STAKE = {title: split ? ['chance of finishing the regular season top', 'normal sezonu zirvede bitirme ihtimali'] : ['title chance', 'şampiyonluk ihtimali'],
+    champions: ['Champions League chance', 'Şampiyonlar Ligi ihtimali'], 'champions-q': ['chance of a Champions League qualifying place', 'Şampiyonlar Ligi ön eleme ihtimali'],
+    europa: ['Europa League chance', 'Avrupa Ligi ihtimali'], 'europa-q': ['chance of a Europa League qualifying place', 'Avrupa Ligi ön eleme ihtimali'],
+    conference: ['Conference League chance', 'Konferans Ligi ihtimali'], 'conference-q': ['chance of a Conference League qualifying place', 'Konferans Ligi ön eleme ihtimali'],
+    'europe-playoff': ['chance of a European play-off place', 'Avrupa play-off ihtimali'], 'europe-q': ['chance of a European qualifying place', 'Avrupa ön eleme ihtimali'],
+    relegation: ['relegation risk', 'küme düşme riski'], 'relegation-playoff': ['risk of the relegation play-off', 'düşme play-off riski']};
+  const stake = z.startsWith('group:') ? ['chance of the ' + ((z.match(/\(([^)]*)\)/) || [, 'group'])[1]).toLowerCase(), 'grup ihtimali'] : STAKE[z] || ['chance of a top place', 'üst sıra ihtimali'];
+  const tm = mow.top, isHome = tm.team === mow.home || tm.name === mow.homeName, isAway = tm.team === mow.away || tm.name === mow.awayName;
+  const opp = isHome ? mow.awayName : mow.homeName, p = x => (x * 100).toFixed(1) + '%', pt = x => '%' + (x * 100).toFixed(1).replace('.', ',');
+  const ifWin = isHome ? tm.ifHomeWin : tm.ifAwayWin, ifLose = isHome ? tm.ifAwayWin : tm.ifHomeWin, imp = mow.index.toFixed(1);
+  const known = (isHome || isAway) && ifWin != null && ifLose != null;
+  const when = week ? '' : ` (${day})`, ne = week ? '' : ` (${gun})`;
+  add('BIG MATCH', [known ? `${tm.name} face a defining test against ${opp}${when}` : `${mow.homeName} – ${mow.awayName} could shape ${tm.name}'s season${when}`,
+      (known ? `A win would put their ${stake[0]} at ${p(ifWin)}, a defeat at ${p(ifLose)}.` : `${tm.name}'s ${stake[0]} moves ${(Math.abs(tm.swing) * 100).toFixed(1)} points between a home and an away win.`)
+      + ` ${mow.leagueName}; importance ${imp}, the highest of ${week ? 'the week' : 'the coming month'}.`],
+    [known ? `${tm.name} için kritik sınav: ${opp}${ne}` : `${mow.homeName} – ${mow.awayName}, ${tm.name} için belirleyici olabilir${ne}`,
+      (known ? `Galibiyet ${stake[1]}ni ${pt(ifWin)} yapar, yenilgi ${pt(ifLose)}.` : `Ev sahibi ve deplasman galibiyeti arasında ${tm.name} için ${stake[1]} ${(Math.abs(tm.swing) * 100).toFixed(1).replace('.', ',')} puan değişiyor.`)
+      + ` ${mow.leagueName}; önem ${imp.replace('.', ',')}, ${week ? 'haftanın' : 'önümüzdeki ayın'} en yükseği.`],
+    '/sim/?league=' + mow.league, null, {value: imp, label: 'match importance' + (week ? '' : ', ' + day), date: mow.date});
 }
 const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
 if (swing) { const up = swing.weekChange > 0, d = f1(Math.abs(swing.weekChange) * 100);
-  add('TITLE RACE', [`${swing.leader}'s title chance ${up ? 'rises' : 'falls'} to ${pct(swing.p)}`, `${swing.name}: ${up ? '+' : '−'}${d} points in a week.`],
+  add('TITLE RACE', [`${swing.leader}'s ${swing.name} title chance ${up ? 'climbs' : 'slips'} to ${pct(swing.p)}`, `${up ? 'Up' : 'Down'} ${d} points in a week, in 20,000 simulated seasons.`],
     [`${swing.leader}: şampiyonluk ihtimali ${pct(swing.p)}`, `${swing.name}: bir haftada ${up ? '+' : '−'}${d} puan.`], '/sim/?league=' + swing.league, null, {value: pct(swing.p), label: 'title chance'}); }
 // One story per club and event (review Dec 2026: Newcastle's week appeared four times). The biggest
 // riser's Elo, its climb in Europe and the match behind it are one headline; the climb is a story of
@@ -165,17 +180,18 @@ const weekMatch = id => { let best = null;
     const home = a.homeId === id, d = home ? a.homeDelta : a.awayDelta; if (!best || Math.abs(d) > Math.abs(best.d)) best = {a, home, d}; }
   if (!best) return null; const [, , , gh, ga] = String(best.a.fingerprint || '').split('|'); if (gh == null) return null;
   const opp = name.get(best.home ? best.a.awayId : best.a.homeId); if (!opp) return null;
-  const f = best.home ? +gh : +ga, g = best.home ? +ga : +gh, res = f > g ? 'win' : f < g ? 'defeat' : 'draw', venue = best.home ? '' : ' away';
-  return {en: `a ${f}–${g}${venue} ${res} ${res === 'draw' ? 'with' : res === 'win' ? 'over' : 'to'} ${opp}`, tr: `${opp} karşısında${best.home ? '' : ' deplasmanda'} ${f}–${g} ${res === 'win' ? 'galibiyet' : res === 'draw' ? 'beraberlik' : 'yenilgi'}`}; };
+  const f = best.home ? +gh : +ga, g = best.home ? +ga : +gh, res = f > g ? 'win' : f < g ? 'defeat' : 'draw', sc = Math.max(f, g) + '–' + Math.min(f, g);
+  const en = best.home ? `a ${sc} home ${res} ${res === 'win' ? 'over' : res === 'draw' ? 'with' : 'to'} ${opp}` : `a ${sc} ${res} at ${opp}`;
+  return {en, tr: `${opp} karşısında${best.home ? ' iç sahada' : ' deplasmanda'} ${f}–${g} ${res === 'win' ? 'galibiyet' : res === 'draw' ? 'beraberlik' : 'yenilgi'}`}; };
 const told = new Set();
 if (risers[0] && risers[0].change >= 8) { const r = risers[0], c = climbs.find(x => x.id === r.id), m = weekMatch(r.id);
-  if (c) add('RISING', [`${r.name} climb to ${ordinal(c.to)} in Europe`, `+${n1(r.change)} Elo this week${m ? ', most of it from ' + m.en : ''}; ${ordinal(c.from)} a week ago.`],
+  if (c) add('RISING', [`${r.name} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago after gaining ${n1(r.change)} rating points${m ? ', most of them in ' + m.en : ''}.`],
     [`${r.name} Avrupa'da ${c.to}. sıraya yükseldi`, `Bu hafta +${t1(r.change)} Elo${m ? ', çoğu ' + m.tr + ' ile' : ''}; bir hafta önce ${c.from}. sıradaydı.`], r.href, r.id, {value: '#' + c.to, label: 'in Europe, up from #' + c.from + ' (+' + n1(r.change) + ' Elo)'});
-  else add('RISING', [`${r.name} rise ${n1(r.change)} Elo`, `The biggest gain among top clubs this week${m ? ', most of it from ' + m.en : ''}.`],
+  else add('RISING', [`${r.name} make the week's biggest gain`, `${n1(r.change)} rating points among top-flight clubs${m ? ', most of them in ' + m.en : ''}.`],
     [`${r.name} ${t1(r.change)} Elo kazandı`, `Bu hafta büyük kulüpler arasındaki en büyük yükseliş${m ? '; çoğu ' + m.tr + ' ile' : ''}.`], r.href, r.id, {value: '+' + n1(r.change), label: 'Elo in 7 days'});
   told.add(r.id); }
 if (fallers[0] && fallers[0].change <= -8) { const r = fallers[0], m = weekMatch(r.id);
-  add('DECLINING', [`${r.name} drop ${n1(-r.change)} Elo`, `The biggest fall among top clubs this week${m ? ', most of it from ' + m.en : ''}.`],
+  add('DECLINING', [`${r.name} suffer the week's biggest fall`, `${n1(-r.change)} rating points lost among top-flight clubs${m ? ', most of them in ' + m.en : ''}.`],
     [`${r.name} ${t1(-r.change)} Elo kaybetti`, `Bu hafta büyük kulüpler arasındaki en büyük düşüş${m ? '; çoğu ' + m.tr + ' ile' : ''}.`], r.href, r.id, {value: '−' + n1(-r.change), label: 'Elo in 7 days'}); told.add(r.id); }
 { const c = climbs.find(x => !told.has(x.id));
   if (c) add('RISING', [`${name.get(c.id)} climb to ${ordinal(c.to)} in Europe`, `Up from ${ordinal(c.from)} a week ago.`],
@@ -184,7 +200,7 @@ try {
 // Big clubs passing each other in Europe's ranking this week (both in the top 20 now).
 const pass = euro.filter(a => rankNow.get(a) <= 20).flatMap(a => euro.filter(b => rankNow.get(b) <= 20 && rankThen.get(a) > rankThen.get(b) && rankNow.get(a) < rankNow.get(b)).map(b => ({a, b})))
   .sort((x, y) => rankNow.get(x.a) - rankNow.get(y.a))[0];
-if (pass) add('OVERTAKE', [`${name.get(pass.a)} pass ${name.get(pass.b)}`, `Now ${ordinal(rankNow.get(pass.a))} in Europe, one place or more ahead of ${name.get(pass.b)} after a week in which they were behind.`],
+if (pass) add('OVERTAKE', [`${name.get(pass.a)} move above ${name.get(pass.b)}`, `Now ${ordinal(rankNow.get(pass.a))} in Europe; a week ago ${name.get(pass.b)} were ahead of them.`],
   [`${name.get(pass.a)}, ${name.get(pass.b)} takımını geçti`, `Artık Avrupa'da ${rankNow.get(pass.a)}. sırada; bir hafta önce ${name.get(pass.b)} gerisindeydi.`], link(pass.a), pass.a, {value: ordinal(rankNow.get(pass.a)), label: 'in Europe'});
 // A top-flight club at its lowest level in at least ten years of weekly closes.
 const lows = [];
@@ -202,7 +218,7 @@ if (low) { const wk = n => new Date(Date.UTC(1975, 11, 29) + n * 7 * DAY).toISOS
     [`${name.get(low.id)} ${yrs ? yrs + ' yılın' : 'arşivin'} en düşük seviyesinde`, `${t1(low.e)} Elo${low.since ? '; ' + month(wk(low.since), 'tr-TR') + '\'dan bu yana en düşük' : ''}.`], link(low.id), low.id, {value: n1(low.e), label: 'Elo'}); }
 } catch (e) { console.error('overtake/low stories skipped:', e.message); }
 const close = races.filter(r => r.p < 0.6).sort((a, b) => a.p - b.p)[0];
-if (close) add('TITLE RACE', [`The ${close.name} is the tightest race`, `${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)} in 20,000 simulated seasons.`],
+if (close) add('TITLE RACE', [`${close.name} has the closest title race of the ten leagues we simulate`, `${close.leader} win it in ${pct(close.p)} of 20,000 simulated seasons, ${close.second} in ${pct(close.p2)}.`],
   [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`], '/sim/?league=' + close.league, null, {value: pct(close.p), label: close.leader + ' title chance'});
 // Europe's number one is news only when it changed this week.
 const topEuro = [...euro].sort((a, b) => eloNow.get(b) - eloNow.get(a));

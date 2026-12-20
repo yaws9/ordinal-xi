@@ -89,7 +89,7 @@
 @media(max-width:740px){
  .formPick{display:block;margin-top:8px;height:36px;border-radius:8px;border:1px solid #c9d3c8;padding:0 8px;font-size:15px;max-width:100%}
  .rankingTable th.formColumn,.rankingTable td.formColumn{display:none}
- .rankingTable[data-form="0"] tr>.formColumn:nth-child(4),.rankingTable[data-form="1"] tr>.formColumn:nth-child(5),.rankingTable[data-form="2"] tr>.formColumn:nth-child(6),.rankingTable[data-form="3"] tr>.formColumn:nth-child(7),.rankingTable[data-form="4"] tr>.formColumn:nth-child(8){display:table-cell}
+ .rankingTable[data-form="0"] tr>.formColumn[data-w="0"],.rankingTable[data-form="1"] tr>.formColumn[data-w="1"],.rankingTable[data-form="2"] tr>.formColumn[data-w="2"],.rankingTable[data-form="3"] tr>.formColumn[data-w="3"],.rankingTable[data-form="4"] tr>.formColumn[data-w="4"]{display:table-cell}
  .rankingTable tr>:last-child:not(.formColumn){display:none}
  .rankingTable .rankDetail td{display:table-cell!important}
  .rankingTable .rankRow{cursor:pointer}
@@ -264,7 +264,7 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 .allForms{display:none}
 @media(min-width:741px){
  .allForms{display:inline-block;white-space:nowrap;margin-left:8px;padding:6px 10px;border:1px solid #c9d4cc;border-radius:6px;background:#fff;font:500 13px var(--sans,Arial,sans-serif);color:#173b32;cursor:pointer}
- .rankingTable:not(.allForms) tr>.formColumn:nth-child(7),.rankingTable:not(.allForms) tr>.formColumn:nth-child(8){display:none}
+ .rankingTable:not(.allForms) tr>.formColumn[data-w="3"],.rankingTable:not(.allForms) tr>.formColumn[data-w="4"]{display:none}
 }
 
 /* Phones, home (review Dec 2026, aim: first club about 320 px down on 390x844): tabs on top, one title
@@ -287,3 +287,4 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
 }
 @media(max-width:740px){body.mtabs.pastYear #fixtures,body.mtabs.pastYear #recentResults,body.mtabs.pastYear #predictLink,body.mtabs.pastYear .titleRaces,body.mtabs.pastYear #daily,body.mtabs.pastYear #dailyStrip{display:none!important}}
 #rankings .oiCol{text-align:right;font-variant-numeric:tabular-nums;color:#173b32;font-weight:600}@media(max-width:740px){#rankings .oiCol{display:none}}
+#rankings td.oiTop{color:#9a7428}#rankings td.oiTop::after{content:'';display:inline-block;width:6px;height:6px;margin-left:5px;border-radius:50%;background:#c9a45c;vertical-align:middle}#rankings th.oiCol{white-space:nowrap}#rankings .oiInfo{margin-left:3px;color:#6b7a72;text-decoration:none;font-size:13px}

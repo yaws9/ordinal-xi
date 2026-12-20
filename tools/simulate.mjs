@@ -134,7 +134,7 @@ for (const league of SIM_LEAGUES) {
     const byZone = {};
     for (const z of zoneSets) {
       let moved = 0;
-      for (let i = 0; i < n; i++) { const dlt = share(hw, ci[i], z.ranks) - share(aw, ci[i], z.ranks); moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.key, swing: Math.round(dlt * 10000) / 10000}; }
+      for (let i = 0; i < n; i++) { const a = share(hw, ci[i], z.ranks), b = share(aw, ci[i], z.ranks), dlt = a - b; moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.key, swing: Math.round(dlt * 10000) / 10000, ifHomeWin: Math.round(a * 10000) / 10000, ifAwayWin: Math.round(b * 10000) / 10000}; }
       byZone[z.key] = Math.round(moved / 2 * 1000) / 1000; if (moved / 2 > total) { total = moved / 2; zoneMax = z.key; }
     }
     importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, homeArchive: teams[left[k][0]].archiveId, awayArchive: teams[left[k][1]].archiveId,

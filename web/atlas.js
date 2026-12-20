@@ -110,9 +110,9 @@ function labels(){
  const scroll=document.createElement('div');
  scroll.className='rankingScroll';
  table.before(scroll);scroll.append(table);table.classList.add('rankingTable');mobileFormPicker();
- $('form').replaceWith(...formWindows.map(size=>{
+ $('form').replaceWith(...formWindows.map((size,w)=>{
   const header=document.createElement('th');
-  header.scope='col';header.className='formColumn';header.textContent=formLabel(size);
+  header.scope='col';header.className='formColumn';header.dataset.w=w;header.textContent=formLabel(size);
   return header;
  }));
  // Favourite stars: a JavaScript-only column, so its header is added here, not in the static page.
@@ -224,10 +224,17 @@ function starButton(id){const saved=favorites.has(id);const b=btn(saved?'★':'�
 const boardOrder={col:2,dir:-1};
 function initialLimit(){return place?36:15}
 // Desktop: the Ordinal Index beside the form columns (the site's own measure, review Dec 2026).
-let oiData=null,oiLoading=false;
+let oiData=null,oiLoading=false;const oiSince=new Map();
+const oiOf=r=>{const q=oiNow()&&oiData?.get(r[6]);return q?ordinalIndexOf(q,r[2]):null};
 const oiNow=()=>mode==='clubs'&&!matchMedia('(max-width:740px)').matches&&$('year').value===String(meta?.[mode]?.at(-1));
-function oiHead(){const tr=$('rows').closest('table').tHead.rows[0];let th=tr.querySelector('.oiCol');if(!th){th=document.createElement('th');th.className='oiCol';th.scope='col';th.textContent=t('Index','Endeks');th.title=t('Ordinal Index: today\'s Elo against the club\'s own history (0–100)','Ordinal Endeksi: bugünkü Elo, kulübün kendi geçmişine göre (0–100)');const last=tr.lastElementChild;tr.insertBefore(th,tr.querySelector('th.favColumn'))}}
-function loadOI(){if(oiData||oiLoading||!oiNow())return;oiLoading=true;json('ordinal-index.json').then(d=>{oiData=new Map(d.clubs.map(x=>{let v=x.q[0];return [x.id,x.q.map((dv,i)=>i?(v+=dv):v)]}));renderBoard()}).catch(()=>{})}
+function oiHead(){const tr=$('rows').closest('table').tHead.rows[0];let th=tr.querySelector('.oiCol');if(!th){th=document.createElement('th');th.className='oiCol';th.scope='col';th.dataset.sortCol='oi';
+  const b=document.createElement('button');b.type='button';b.className='sortHead';b.textContent=t('Index','Endeks');b.onclick=()=>{boardOrder.dir=boardOrder.col==='oi'?-boardOrder.dir:-1;boardOrder.col='oi';tr.__sync?.();limit=initialLimit();renderBoard()};
+  const i=document.createElement('a');i.className='oiInfo';i.href='/ordinal-index/';i.textContent='ⓘ';i.title=t('Ordinal Index: today\'s Elo against the club\'s own weekly ratings since its first season (0–100; 100 = higher than ever). Click for the full table.','Ordinal Endeksi: bugünkü Elo, kulübün ilk sezonundan beri haftalık puanlarına göre (0–100; 100 = hiç olmadığı kadar yüksek). Tam tablo için tıkla.');
+  th.append(b,i);tr.cells[2].after(th);tr.__sync?.()}}
+function loadOI(){if(oiData||oiLoading||!oiNow())return;oiLoading=true;json('ordinal-index.json').then(d=>{oiData=new Map(d.clubs.map(x=>{oiSince.set(x.id,x.since);let v=x.q[0];return [x.id,x.q.map((dv,i)=>i?(v+=dv):v)]}));renderBoard()}).catch(()=>{})}
+// Phones: one line per club in the ranking (review Dec 2026: Manchester City, Bayern München and
+// Paris Saint-Germain took two or three lines). The full name stays in the tooltip and on the club page.
+const PHONE_SHORT={'Manchester City':'Man City','Manchester United':'Man United','Bayern München':'Bayern','Paris Saint-Germain':'PSG','Borussia Dortmund':'Dortmund','Bayer Leverkusen':'Leverkusen','Atlético Madrid':'Atlético','Nottingham Forest':'Nott\'m Forest','Tottenham Hotspur':'Tottenham','Newcastle United':'Newcastle','Brighton & Hove Albion':'Brighton','Wolverhampton Wanderers':'Wolves','Union Saint-Gilloise':'Union SG','Eintracht Frankfurt':'Frankfurt','West Ham United':'West Ham','Olympique Lyonnais':'Lyon','Olympique de Marseille':'Marseille','Borussia Mönchengladbach':'Gladbach','VfB Stuttgart':'Stuttgart','Sporting Braga':'Braga','RB Leipzig':'Leipzig'};
 function renderBoard(){oiHead();loadOI();
  // Same short names as the site search (GS, Man Utd, Barça): an exact short name shows that club only.
  const q=fold($('search').value).trim(),alias=typeof SEARCH_ALIASES!=='undefined'&&(SEARCH_ALIASES[q]||SEARCH_ALIASES[q.replace(/ /g,'')]);
@@ -236,19 +243,20 @@ function renderBoard(){oiHead();loadOI();
  const place1=[];filtered.sort(byElo);filtered.forEach((r,i)=>place1.push(i&&eloKey(filtered[i-1][2])===eloKey(r[2])?place1[i-1]:i+1));
  const tied=new Set(place1.filter((p,i)=>place1.indexOf(p)!==i));
  const rows=filtered.map((r,i)=>[r,place1[i]]).filter(([r])=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)||shown(r[0]).includes(q));
- orderByColumn(rows,boardOrder,([r,pos],i)=>i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
+ orderByColumn(rows,boardOrder,([r,pos],i)=>i==='oi'?oiOf(r):i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
  const phoneUI=matchMedia('(max-width:740px)').matches;
  put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(phoneUI&&archive.provisional?' · '+t('live','canlı'):'')+(!phoneUI&&archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
- window.__eloDate=' · '+t('Elo ','Elo ')+new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(archive.date+'T12:00:00Z'))+(archive.provisional?', '+t('live','canlı'):'');if($('introDate'))$('introDate').textContent=window.__eloDate;
+ window.__eloDate=' · '+t('Elo ','Elo ')+new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(archive.date+'T12:00:00Z'))+(archive.provisional?', '+t('live','canlı'):'');if($('introDate'))$('introDate').textContent=window.__eloDate.slice(3)+' · ';
  for(const [r,pos] of rows.slice(0,limit)){
  const row=$('rows').insertRow(),rc=row.insertCell();rc.textContent=pos+(tied.has(pos)?'=':'');if(tied.has(pos))rc.title=t('Same Elo to one decimal: shared place, listed by name','Bir ondalığa kadar aynı Elo: ortak sıra, isme göre sıralı');
  const mv=federation==='uefa'&&!place&&$('year').value===String(meta[mode].at(-1))&&dailyCache?.rankMoves?.[r[6]];
  if(mv&&mv[0]!==mv[1]){const up=mv[0]>mv[1],s=document.createElement('small');s.className='rankMove '+(up?'up':'down');s.textContent=(up?'▲':'▼')+Math.abs(mv[0]-mv[1]);s.title=t('Place a week ago: ','Bir hafta önceki sıra: ')+mv[0];rc.append(s)}
- const cell=row.insertCell(),name=document.createElement('a');name.className='name';name.textContent=r[0];name.prepend(teamMark(mode==='nations'?r[0]:clubCountry(r[6],r[1])));name.href=profileLink(mode,r[6],$('year').value);cell.append(name);
+ const cell=row.insertCell(),name=document.createElement('a');name.className='name';name.textContent=r[0];if(phoneUI){const full=(window.displayName||(x=>x))(r[0]),sh=PHONE_SHORT[full];if(sh){name.textContent=sh;name.dataset.raw='';name.title=full}}name.prepend(teamMark(mode==='nations'?r[0]:clubCountry(r[6],r[1])));name.href=profileLink(mode,r[6],$('year').value);cell.append(name);
  if(!place&&r[1]){const small=document.createElement('small');small.textContent=leagues[r[1]]||competitionName(clubCountry(r[6],r[1]));cell.append(small)}
  row.insertCell().textContent=r[2].toFixed(1);
+ {const oc=row.insertCell(),v=oiOf(r);oc.className='oiCol';if(v!=null){oc.textContent=v.toFixed(1);if(v>=99)oc.classList.add('oiTop');const nm=window.displayName?displayName(r[0]):r[0],since=oiSince.get(r[6])||1976;
+  oc.title=v>=100?t(nm+' is stronger today than in any week on record since '+since,nm+' bugün '+since+'\'dan beri kayıtlı bütün haftalarından güçlü'):t(nm+' is stronger today than in '+v.toFixed(1)+'% of its weeks on record since '+since,nm+' bugün '+since+'\'dan beri kayıtlı haftalarının %'+v.toFixed(1).replace('.',',')+'\'inden güçlü')}}
  insertFormCells(row,forms[r[6]]);
- {const oc=row.insertCell(),q=oiNow()&&oiData?.get(r[6]);oc.className='oiCol';if(q){const v=ordinalIndexOf(q,r[2]);oc.textContent=v.toFixed(1);oc.title=t('Ordinal Index: where today\'s Elo sits among the club\'s own weekly ratings since ','Ordinal Endeksi: bugünkü Elo, kulübün kendi haftalık puanları arasında nerede (')+'1976'+t(' (100 = above all of them)',' sonrası; 100 = hepsinin üstünde)')}}
  row.insertCell().append(starButton(r[6]));
  row.classList.add('rankRow');row.onclick=e=>{if(e.target.closest('a,button')||!matchMedia('(max-width:740px)').matches)return;toggleRankDetail(row,r,forms[r[6]])};
  }
@@ -358,7 +366,7 @@ function homeIntro(){
    :!a?t('Elo ratings since 1976, updated after every result.','1976\'dan bu yana Elo puanları, her sonuçtan sonra güncellenir.'):t(n(a.clubs)+' clubs, '+n(a.clubMatches)+' matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' maç. Her sonuçtan sonra güncellenir.');
   if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations')p.textContent=t(n(a.clubs)+' clubs since '+a.firstYear,n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana');
   // Phones: the table's date line moves up here (one line less above the first club).
-  if(matchMedia('(max-width:740px)').matches&&mode!=='nations'){const sp=document.createElement('span');sp.id='introDate';p.append(sp);if(window.__eloDate)sp.textContent=window.__eloDate}
+  if(matchMedia('(max-width:740px)').matches&&mode!=='nations'){const sp=document.createElement('span');sp.id='introDate';p.prepend(sp);if(window.__eloDate)sp.textContent=window.__eloDate.slice(3)+' · '}   // the date first: a cut line loses the club count, not the date
   document.getElementById('readTable')?.remove();   // the static copy is replaced by the translated one
   if(mode!=='nations'){const det=document.createElement('details');det.id='readTable';det.className='readTable';const sm=document.createElement('summary');sm.textContent=t('How to read the table','Tablo nasıl okunur');const body=document.createElement('p');body.textContent=t('Every club started at 1500; today\'s best clubs are around 2000–2080. A 100-point gap gives the stronger side an expected score of 0.64. Form = Elo change over the last N matches (choose N in the column heading). ▲▼ = places gained or lost in Europe this week.','Her kulüp 1500\'den başladı; bugünün en iyi kulüpleri 2000–2080 civarında. 100 puan fark, güçlü tarafa 0,64 beklenen skor verir. Form = son N maçtaki Elo değişimi (N\'yi sütun başlığından seç). ▲▼ = bu hafta Avrupa sıralamasında kazanılan ya da kaybedilen sıra.');const more=document.createElement('a');more.href=withLang('/method/');more.textContent=' '+t('Method & accuracy','Yöntem ve isabet')+' →';body.append(more);det.append(sm,document.createTextNode(' '),body);const fp=document.querySelector('.filterPanel');if(matchMedia('(max-width:740px)').matches&&fp)fp.append(det);else p.after(det)}
  }).catch(()=>{});

@@ -30,6 +30,18 @@ for (const width of [360, 390, 430]) {
   }
   await context.close();
 }
+// Desktop, 1280 px: the simulation table fits its column in its default view.
+{
+  const context = await browser.newContext({viewport: {width: 1280, height: 900}}), page = await context.newPage();
+  for (const path of ['/sim/?league=88', '/sim/?league=203', '/sim/?league=197']) {
+    await page.goto(BASE + path, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {});
+    await page.waitForTimeout(2000);
+    const r = await page.evaluate(() => { const w = document.querySelector('.simwrap'); return w ? {table: w.scrollWidth, room: w.clientWidth} : null; });
+    console.log(`1280px ${path}: table ${r?.table}px in ${r?.room}px`);
+    if (!r || r.table > r.room + 1) problems.push(`1280px ${path}: table ${r?.table ?? 'missing'}px wider than its ${r?.room}px`);
+  }
+  await context.close();
+}
 await browser.close();
 console.log(problems.length ? problems.map(p => '❌ ' + p).join('\n') : '✅ every page fits the screen');
 process.exit(problems.length ? 1 : 0);

@@ -283,9 +283,12 @@ function orderByColumn(rows,state,get){
  });
 }
 function sortHeaders(head,state,defaults,update){
- function sync(){[...head.cells].forEach((th,i)=>{if(defaults[i])th.setAttribute('aria-sort',state.col===i?(state.dir===1?'ascending':'descending'):'none')})}
+ // Each sortable heading keeps its own column key, so a column added later (the home page's Index)
+ // does not shift the others.
+ function sync(){head.querySelectorAll('th[data-sort-col]').forEach(th=>{const k=th.dataset.sortCol,c=/^\d+$/.test(k)?Number(k):k;th.setAttribute('aria-sort',state.col===c?(state.dir===1?'ascending':'descending'):'none')})}
+ head.__sync=sync;
  ;[...head.cells].forEach((th,i)=>{
-  if(!defaults[i])return;
+  if(!defaults[i])return;th.dataset.sortCol=i;
   const b=document.createElement('button');b.type='button';b.className='sortHead';b.textContent=th.textContent;
   b.onclick=()=>{state.dir=state.col===i?-state.dir:defaults[i];state.col=i;sync();update()};
   th.replaceChildren(b)
@@ -332,7 +335,7 @@ function formLabel(size){return term('eloForm')+' · '+size}
 function insertFormCells(row,series){
  formWindows.forEach((size,i)=>{
   const cell=row.insertCell();
-  cell.classList.add('formColumn');
+  cell.classList.add('formColumn');cell.dataset.w=i;   // CSS picks form columns by window, not by position
   const value=series?.[i+1];
   if(value==null){
    cell.textContent='—';
