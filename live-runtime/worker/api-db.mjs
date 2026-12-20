@@ -23,7 +23,11 @@ export function scoreForecasts(rows,current=[MODEL_LIVE,MODEL_ARCHIVE]){
   calibration:calOut(cal)};
 }
 const id=v=>/^\d{1,9}$/.test(v||'')?Number(v):null;
+// A D1 failure (free-plan limit, outage) answers 503 JSON, never Cloudflare's error page.
 export async function dbRoute(request,env){
+ try{return await route(request,env)}catch(e){return json({error:'database_unavailable',message:String(e?.message||e).slice(0,160)},503,'public, max-age=60')}
+}
+async function route(request,env){
  const url=new URL(request.url);
  if(!url.pathname.startsWith('/api/db/'))return null;
  if(request.method!=='GET')return json({error:'method_not_allowed'},405,'no-store');

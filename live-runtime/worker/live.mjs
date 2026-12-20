@@ -155,8 +155,11 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    // Walk back only as far as the oldest archive gap the replay applies (gapFloor); older days add nothing.
    const cursor=state.backfill?.cursor||clubBaseline();
    const history=state.backfill?.blocked||cursor<gapFloor()?null:{type:'date',date:cursor,reason:'history'};
-   const team=state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')?null:await coachDue(db,COACH_LEAGUES,now);
-   job=team?{type:'coach',team}:history;
+   // A refused read (e.g. the free plan's daily row-read limit) must not stop the run: on 20 Dec 2026
+   // it did, and live scores and live Elo froze until D1 came back. Spare work waits for the next day.
+   let team=null,dbDown=false;
+   if(!(state.coachBlockedUntil>now||(history&&state.spareTurn==='coach')))try{team=await coachDue(db,COACH_LEAGUES,now)}catch(e){dbDown=true;state.dbError={at:now,job:'coachDue',message:String(e?.message||e).slice(0,200)};state.dbBlockedDay=day}
+   job=dbDown?null:team?{type:'coach',team}:history;
    if(job)state.spareTurn=job.type;
   }
  }
@@ -353,7 +356,9 @@ export async function liveRoute(request,env,{publicMode=true}={}){
  let fixtures=saved?.fixtures||[],updatedAt=saved?.updatedAt||null;
  if(env.DB){
   // Worldwide record from D1; frozen estimates and live merges come from the R2 day file.
-  const world=await dayFixtures(env.DB,date),extra=new Map(fixtures.map(m=>[m.id,m]));
+  // D1 unavailable (limit reached): the R2 day file alone still serves the followed competitions.
+  let world={fixtures:[]};try{world=await dayFixtures(env.DB,date)}catch{}
+  const extra=new Map(fixtures.map(m=>[m.id,m]));
   if(world.fixtures.length){
    fixtures=world.fixtures.map(m=>{const r=extra.get(m.id);return r?{...m,status:r.status,elapsed:r.elapsed,goals:r.goals,score:{...m.score,...r.score},prediction:r.prediction||null}:{...m,prediction:null}});
    const fetched=world.fetchedAt?new Date(world.fetchedAt).toISOString():null;
