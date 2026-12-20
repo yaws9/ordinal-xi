@@ -223,7 +223,12 @@ function star(id){if(favorites.has(id))favorites.delete(id);else favorites.add(i
 function starButton(id){const saved=favorites.has(id);const b=btn(saved?'★':'☆',()=>star(id),'star'+(saved?' on':''));b.setAttribute('aria-label',(saved?t('Unfavorite ','Favorilerden çıkar '):t('Favorite ','Favorilere ekle '))+names(id));b.setAttribute('aria-pressed',saved);return b}
 const boardOrder={col:2,dir:-1};
 function initialLimit(){return place?36:15}
-function renderBoard(){
+// Desktop: the Ordinal Index beside the form columns (the site's own measure, review Dec 2026).
+let oiData=null,oiLoading=false;
+const oiNow=()=>mode==='clubs'&&!matchMedia('(max-width:740px)').matches&&$('year').value===String(meta?.[mode]?.at(-1));
+function oiHead(){const tr=$('rows').closest('table').tHead.rows[0];let th=tr.querySelector('.oiCol');if(!th){th=document.createElement('th');th.className='oiCol';th.scope='col';th.textContent=t('Index','Endeks');th.title=t('Ordinal Index: today\'s Elo against the club\'s own history (0–100)','Ordinal Endeksi: bugünkü Elo, kulübün kendi geçmişine göre (0–100)');const last=tr.lastElementChild;tr.insertBefore(th,tr.querySelector('th.favColumn'))}}
+function loadOI(){if(oiData||oiLoading||!oiNow())return;oiLoading=true;json('ordinal-index.json').then(d=>{oiData=new Map(d.clubs.map(x=>{let v=x.q[0];return [x.id,x.q.map((dv,i)=>i?(v+=dv):v)]}));renderBoard()}).catch(()=>{})}
+function renderBoard(){oiHead();loadOI();
  // Same short names as the site search (GS, Man Utd, Barça): an exact short name shows that club only.
  const q=fold($('search').value).trim(),alias=typeof SEARCH_ALIASES!=='undefined'&&(SEARCH_ALIASES[q]||SEARCH_ALIASES[q.replace(/ /g,'')]);
  const shown=n=>fold((window.displayName||(x=>x))(n));
@@ -243,6 +248,7 @@ function renderBoard(){
  if(!place&&r[1]){const small=document.createElement('small');small.textContent=leagues[r[1]]||competitionName(clubCountry(r[6],r[1]));cell.append(small)}
  row.insertCell().textContent=r[2].toFixed(1);
  insertFormCells(row,forms[r[6]]);
+ {const oc=row.insertCell(),q=oiNow()&&oiData?.get(r[6]);oc.className='oiCol';if(q){const v=ordinalIndexOf(q,r[2]);oc.textContent=v.toFixed(1);oc.title=t('Ordinal Index: where today\'s Elo sits among the club\'s own weekly ratings since ','Ordinal Endeksi: bugünkü Elo, kulübün kendi haftalık puanları arasında nerede (')+'1976'+t(' (100 = above all of them)',' sonrası; 100 = hepsinin üstünde)')}}
  row.insertCell().append(starButton(r[6]));
  row.classList.add('rankRow');row.onclick=e=>{if(e.target.closest('a,button')||!matchMedia('(max-width:740px)').matches)return;toggleRankDetail(row,r,forms[r[6]])};
  }

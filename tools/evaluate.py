@@ -268,6 +268,40 @@ VARIANTS = [
 ]
 
 
+def outcome_calibration(preds):
+    """The three published probabilities checked one by one (the table above checks only the expected
+    score, which two very different forecasts can share). Since 2015, the period the live model is
+    judged on: for home win, draw and away win, predicted probability in tenths against how often it
+    happened; the favourite's win probability; Brier per Top-10 league against a reference that always
+    predicts that league's own home/draw/away shares."""
+    recent = [p for p in preds if p[0] >= '2015']
+    out = {'since': '2015', 'matches': len(recent)}
+    cal = {}
+    for k, name in enumerate(('home', 'draw', 'away')):
+        b = defaultdict(lambda: [0, 0.0, 0])
+        for day, _, e, o, *_ in recent:
+            q = probs(day, e)[k]; r = b[min(9, int(q * 10))]; r[0] += 1; r[1] += q; r[2] += (o == k)
+        cal[name] = [{'bucket': i, 'matches': v[0], 'predicted': round(v[1] / v[0], 4), 'actual': round(v[2] / v[0], 4)} for i, v in sorted(b.items()) if v[0] >= 50]
+    fav = defaultdict(lambda: [0, 0.0, 0])
+    for day, _, e, o, *_ in recent:
+        p = probs(day, e); w = 0 if p[0] >= p[2] else 2; r = fav[min(9, int(p[w] * 10))]; r[0] += 1; r[1] += p[w]; r[2] += (o == w)
+    cal['favourite'] = [{'bucket': i, 'matches': v[0], 'predicted': round(v[1] / v[0], 4), 'actual': round(v[2] / v[0], 4)} for i, v in sorted(fav.items()) if v[0] >= 50]
+    out['calibration'] = cal
+    by = defaultdict(list)
+    for day, comp, e, o, *_ in recent:
+        if comp in TOP10: by[comp].append((day, e, o))
+    leagues = []
+    for comp, rows in by.items():
+        n = [0, 0, 0]
+        for _, _, o in rows: n[o] += 1
+        ref = [x / len(rows) for x in n]
+        br = sum(sum((probs(d, e)[i] - (i == o)) ** 2 for i in range(3)) for d, e, o in rows) / len(rows)
+        rb = sum(sum((ref[i] - (i == o)) ** 2 for i in range(3)) for _, _, o in rows) / len(rows)
+        leagues.append({'comp': comp, 'matches': len(rows), 'brier': round(br, 5), 'reference': round(rb, 5), 'skill': round(1 - br / rb, 4)})
+    out['leagueBrier'] = sorted(leagues, key=lambda x: x['brier'])
+    return {'outcomes': out}
+
+
 def main(src):
     rows = load(src)
     if not BREAKS: sys.exit('evaluate.py: web/league-seasons.json missing (written by model.py)')
@@ -295,6 +329,7 @@ def main(src):
         'groups': groups, 'years': years,
         'calibration': [{'bucket': k, 'matches': v[0], 'predicted': round(v[1] / v[0], 4), 'actual': round(v[2] / v[0], 4)} for k, v in sorted(buckets.items())],
         'drawRate': {'predicted': round(pred_draw / len(prod), 4), 'actual': round(counts[1] / len(prod), 4)},
+        **outcome_calibration(prod),
         'archive': {'clubMatches': len(every), 'clubs': len(glob.glob(str(WEB / 'matches/clubs/*.json'))), 'firstYear': 1976},
     }
     keys = {(x[0], x[4], x[5]) for x in prod}

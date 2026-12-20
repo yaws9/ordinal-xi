@@ -286,3 +286,4 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  body.mtabs .moreToggle{margin:16px 0 8px}
 }
 @media(max-width:740px){body.mtabs.pastYear #fixtures,body.mtabs.pastYear #recentResults,body.mtabs.pastYear #predictLink,body.mtabs.pastYear .titleRaces,body.mtabs.pastYear #daily,body.mtabs.pastYear #dailyStrip{display:none!important}}
+#rankings .oiCol{text-align:right;font-variant-numeric:tabular-nums;color:#173b32;font-weight:600}@media(max-width:740px){#rankings .oiCol{display:none}}
