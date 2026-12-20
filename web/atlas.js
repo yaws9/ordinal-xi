@@ -117,7 +117,7 @@ function labels(){
  }));
  // Favourite stars: a JavaScript-only column, so its header is added here, not in the static page.
  if(!table.querySelector('th.favColumn')){const fh=document.createElement('th');fh.scope='col';fh.className='favColumn';fh.innerHTML='<span class="sr-only">'+t('Favourite','Favori')+'</span>';table.tHead.rows[0].append(fh)}
- document.querySelector('.chartcard').before(document.querySelector('.layout'));
+ (document.getElementById('moreToggle')||document.querySelector('.chartcard')).before(document.querySelector('.layout'));   // phones: the ranking stays above the timeline button
  homeIntro();
  if(!place&&!national){
   const shortcuts=document.createElement('nav');

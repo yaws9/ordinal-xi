@@ -3,9 +3,10 @@
 // npx playwright install chromium && node tools/mobile.mjs [BASE]
 import {chromium} from 'playwright';
 const BASE = process.argv[2] || 'https://ordinalxi.com';
-// [path, selector of the main table's first row, highest acceptable top of that row in px]
+// [path, selector of the main table's first row, highest acceptable top of that row in px]. The first
+// page of a run is a first visit and also shows the model notice once (about 45 px).
 const PAGES = [
-  ['/', '#rows tr', 380], ['/?lang=tr', '#rows tr', 380],
+  ['/', '#rows tr', 380], ['/?lang=tr', '#rows tr', 330],
   ['/sim/?league=203', 'table.sim tbody tr', 420], ['/sim/?league=88&lang=tr', 'table.sim tbody tr', 420],
   ['/dynasties/?country=turkey&lang=tr', null], ['/ordinal-index/', null], ['/daily/?lang=tr', null],
   ['/teams/galatasaray/?lang=tr', null], ['/time-machine/', null], ['/performance/', null],
