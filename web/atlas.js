@@ -271,6 +271,12 @@ function mobileFormPicker(){
  const table=$('rows').closest('table');const apply=()=>{table.dataset.form=sel.value;try{localStorage.setItem('ordinal:formPick',sel.value)}catch{}};
  sel.value=String(saved);sel.onchange=apply;apply();
  document.querySelector('.boardhead').append(sel);
+ // Desktop: form over 5, 10 and 20 matches by default; 50 and 100 behind one button.
+ const all=document.createElement('button');all.type='button';all.className='allForms';
+ let wide=false;try{wide=localStorage.getItem('ordinal:allForms')==='1'}catch{}
+ const lab=()=>{table.classList.toggle('allForms',wide);all.textContent=wide?t('Fewer form columns','Daha az form sütunu'):t('Form over 50 and 100 matches','50 ve 100 maçlık form')};
+ all.onclick=()=>{wide=!wide;try{localStorage.setItem('ordinal:allForms',wide?'1':'0')}catch{};lab()};lab();
+ document.querySelector('.boardhead').append(all);
 }
 // The Daily Ordinal: headlines and movers (tools/daily.mjs, refreshed with the simulation every 2 hours).
 // The Daily Ordinal sits at the top of the side column (after the ranking on phones). For the latest
