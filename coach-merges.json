@@ -378,6 +378,13 @@
    "2026-12-17",
    "joao-pereira-maritimo",
    "first match Marítimo 1-2 Rio Ave 12 Dec 2026: https://www.flashscore.pt/noticias/balde-de-agua-fria-na-estreia-de-joao-pereira-rio-ave-vence-maritimo-ao-cair-do-pano/IwIV1wJ5/ ; https://www.rtp.pt/noticias/1a-liga/tecnico-do-maritimo-conta-com-apoio-dos-adeptos-para-vencer-na-estreia_d1784883 ; presented 10 Dec, aged 34 (not the 1984-born ex-Sporting João Pereira): https://www.abola.pt/noticias/joao-pereira-apresentado-no-maritimo-nao-venho-passear-a-madeira-2026121017492397307"
+  ],
+  [
+   "8100a6ca058d6395",
+   "2026-09-23",
+   "2027-06-30",
+   "javier-aguirre",
+   "Valencia CF: Corberán sacked 13 Sep 2026, Óscar Sánchez caretaker; Javier Aguirre appointed 23 Sep 2026 (club statement via N+ and Tiempo, both quoting @valenciacf)"
   ]
  ],
  "names": {
@@ -499,6 +506,24 @@
    "provider": "Frederic Vanderbiest",
    "ours": "Bernd Hollerbach",
    "source": "https://www.voetbalkrant.com/nieuws/2026-12-14/eerste-woorden-zijn-veelzeggend-bernd-hollerbach-maakt-zich-geen-illusies-over-zijn-opdracht-bij-kv-mechelen ; https://www.voetbalkrant.com/nieuws/2026-12-09/analyse-kv-mechelen-ontslaat-frederik-vanderbiest-maar-lag-en-ligt-de-lat-niet-te-hoog-achter-de-kazerne",
+   "checked": "2026-12-20"
+  },
+  "cdec96e18b6e5aa9": {
+   "provider": "Dirk Kuyt",
+   "ours": "Emre Belözoğlu",
+   "source": "https://www.fanatik.com.tr/haberleri/fenerbahce-teknik-direktoru ; https://www.diken.com.tr/fenerbahcede-ikinci-emre-belozoglu-donemi/",
+   "checked": "2026-12-20"
+  },
+  "c41de94c18fc833a": {
+   "provider": "Michael Beale",
+   "ours": "Steve Colpaert",
+   "source": "https://sporza.be/nl/2026/11/11/ook-zulte-waregem-moet-op-zoek-naar-nieuwe-coach-michael-beale-houdt-de-eer-aan-zichzelf-na-0-op-18~1794416741180/ ; https://www.dhnet.be/dernieres-depeches/2026/12/02/jupiler-pro-league-steve-colpaert-reste-lentraineur-de-zulte-waregem-jusqua-la-fin-de-lannee-civile-XQJTWMOXUFD7DL7GFOEBIBZZ4Q/",
+   "checked": "2026-12-20"
+  },
+  "910a80f25c09dd58": {
+   "provider": "Juan Funes",
+   "ours": "Paco López",
+   "source": "https://www.fichajes.net/noticias/oficial-malaga-despide-funes-hay-favorito-banquillo-20261210.html ; https://www.comuniate.com/noticias/39631/oficial-funes-deja-de-ser-entrenador-del-malaga",
    "checked": "2026-12-20"
   }
  }
