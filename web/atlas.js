@@ -448,7 +448,7 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
  const mq=matchMedia('(max-width:740px)'),TABS=[['rankings','Rankings','Sıralama'],['today','Today','Bugün'],['predict','Predictions','Tahminler'],['favs','Favourites','Favoriler']];
  const tabOf=e=>e.matches('#daily,.dailySide:not(.titleRaces),#recentResults,#fixtures')?'today':e.matches('.titleRaces,#predictLink')||e.querySelector?.(':scope>#simTitle')?'predict':e.matches('#favorites,#myWeek')?'favs':'rankings';
  const main=document.querySelector('main');
- const classify=()=>{for(const e of [...main.children,...document.querySelector('.layout').children,...(document.querySelector('.layout aside')?.children||[])])if(!e.matches('.intro,.layout,aside'))e.dataset.m=tabOf(e)};
+ const classify=()=>{for(const e of [...main.children,...document.querySelector('.layout').children,...(document.querySelector('.layout aside')?.children||[])])if(!e.matches('.intro,.layout,aside,.mTabs'))e.dataset.m=tabOf(e)};
  let bar=null;
  const set=k=>{document.body.dataset.mtab=k;for(const b of bar.children)b.setAttribute('aria-pressed',String(b.dataset.k===k));const u=new URL(location.href);k==='rankings'?u.searchParams.delete('tab'):u.searchParams.set('tab',k);history.replaceState(null,'',u)};
  const setup=()=>{
