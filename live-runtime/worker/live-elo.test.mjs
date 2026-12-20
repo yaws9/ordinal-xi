@@ -72,3 +72,13 @@ test('model v4: at a new league season a club moves 10% toward its division aver
  assert.ok(Math.abs(same.expectedHome-e(300,65))<1e-9);
  assert.ok(Math.abs(next.expectedHome-e(270,65))<1e-9);
 });
+
+test('a namesake from another rated league is not taken for the archive club', async()=>{
+ const {lookupClub}=await import('./live-elo.mjs');const clubs=(await import('./ratings.mjs')).default;
+ const nn=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ı/g,'i').replace(/\b(fc|afc|cf)\b/g,'').replace(/[^a-z0-9]/g,'');
+ const index=new Map();for(const r of clubs.rows){const k=nn(r[0]);if(!index.has(k))index.set(k,[]);index.get(k).push(r);}
+ const one=(n,l)=>lookupClub(clubs.rows,index,n,l).map(r=>r[0]);
+ assert.deepEqual(one('Aris',318),[]);assert.deepEqual(one('Rapid',283),[]);assert.deepEqual(one('Fortaleza',239),[]);
+ assert.deepEqual(one('Dundee Utd',179),['Dundee United']);assert.deepEqual(one('Aris',197),['Aris']);
+ assert.equal(one('Cardiff City',40).length,1);assert.equal(one('Vaduz',207).length,1);
+});

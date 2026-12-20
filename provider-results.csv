@@ -6,7 +6,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-05-14,mexico,Cruz Azul (Mexico),Guadalajara (Mexico),Cruz Azul,Guadalajara,mexico,mexico,2,2,F,API-Football fixture -20260514501
 2026-05-17,mexico,Guadalajara (Mexico),Cruz Azul (Mexico),Guadalajara,Cruz Azul,mexico,mexico,1,2,F,API-Football fixture -20260517501
 2026-10-24,mexico,Necaxa (Mexico),Fc Juarez (Mexico),Necaxa,Fc Juarez,mexico,mexico,1,1,F,API-Football fixture 1551011
-2026-10-24,romania,FCSB (Romania),Rapid (Austria),FCSB,Rapid,romania,austria,4,1,F,API-Football fixture 1565285
 2026-10-25,mexico,Monterrey (Mexico),Guadalajara (Mexico),Monterrey,Guadalajara,mexico,mexico,0,1,F,API-Football fixture 1551014
 2026-10-26,bulgaria,CSKA Sofia (Bulgaria),Ludogorets Razgrad (Bulgaria),CSKA Sofia,Ludogorets Razgrad,bulgaria,bulgaria,2,0,F,API-Football fixture 1551127
 2026-10-26,cyprus,AEK Larnaca (Cyprus),Omonia Nicosia (Cyprus),AEK Larnaca,Omonia Nicosia,cyprus,cyprus,2,0,F,API-Football fixture 1603585
@@ -27,7 +26,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-11-02,romania,FC Universitatea Cluj (Romania),FCSB (Romania),FC Universitatea Cluj,FCSB,romania,romania,1,0,F,API-Football fixture 1565293
 2026-11-02,slovenia,Bravo (Slovenia),Koper (Slovenia),Bravo,Koper,slovenia,slovenia,1,2,F,API-Football fixture 1558035
 2026-11-07,bulgaria,Ludogorets Razgrad (Bulgaria),CSKA 1948 Sofia (Bulgaria),Ludogorets Razgrad,CSKA 1948 Sofia,bulgaria,bulgaria,2,2,F,API-Football fixture 1551134
-2026-11-07,colombia,Fortaleza (Brazil),Independiente Medellín (Colombia),Fortaleza,Independiente Medellín,brazil,colombia,0,3,F,API-Football fixture 1549858
 2026-11-07,mexico,Atletico San Luis (Mexico),Fc Juarez (Mexico),Atletico San Luis,Fc Juarez,mexico,mexico,0,1,F,API-Football fixture 1551029
 2026-11-07,mexico,Necaxa (Mexico),Club Tijuana (Mexico),Necaxa,Club Tijuana,mexico,mexico,1,0,F,API-Football fixture 1551030
 2026-11-08,bulgaria,Levski Sofia (Bulgaria),CSKA Sofia (Bulgaria),Levski Sofia,CSKA Sofia,bulgaria,bulgaria,0,3,F,API-Football fixture 1551133
@@ -55,7 +53,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-11-27,mexico,Pachuca (Mexico),Guadalajara (Mexico),Pachuca,Guadalajara,mexico,mexico,2,1,F,API-Football fixture 1651504
 2026-11-28,ecuador,Universidad Catolica (Ecuador),Independiente Valle (Ecuador),Universidad Catolica,Independiente Valle,ecuador,ecuador,1,1,F,API-Football fixture 1639811
 2026-11-28,united-states,Portland Timbers (United States),FC Dallas (United States),Portland Timbers,FC Dallas,united-states,united-states,2,2,F,API-Football fixture -20261128502
-2026-11-29,cyprus,Pafos (Cyprus),Aris (Greece),Pafos,Aris,cyprus,greece,0,1,F,API-Football fixture 1603619
 2026-11-29,mexico,Club América (Mexico),Monterrey (Mexico),Club América,Monterrey,mexico,mexico,0,2,F,API-Football fixture 1651507
 2026-11-29,slovenia,Koper (Slovenia),Celje (Slovenia),Koper,Celje,slovenia,slovenia,1,1,F,API-Football fixture 1558051
 2026-11-29,venezuela,Deportivo Tachira (Venezuela),Carabobo FC (Venezuela),Deportivo Tachira,Carabobo FC,venezuela,venezuela,2,1,F,API-Football fixture 1651538
@@ -185,7 +182,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-12-05,portugal,Nacional (Portugal),Benfica (Portugal),Nacional,Benfica,portugal,portugal,0,4,F,API-Football fixture 1575559
 2026-12-05,portugal,Santa Clara (Portugal),Porto (Portugal),Santa Clara,Porto,portugal,portugal,2,2,F,API-Football fixture 1575561
 2026-12-05,portugal,Sporting Braga (Portugal),Arouca (Portugal),Sporting Braga,Arouca,portugal,portugal,3,2,F,API-Football fixture 1575555
-2026-12-05,romania,CFR Cluj (Romania),Rapid (Austria),CFR Cluj,Rapid,romania,austria,0,1,F,API-Football fixture 1565319
 2026-12-05,saudi-arabia,Al Fayha (Saudi Arabia),Al Fateh (Saudi Arabia),Al Fayha,Al Fateh,saudi-arabia,saudi-arabia,3,1,F,API-Football fixture 1603090
 2026-12-05,saudi-arabia,Al Riyadh (Saudi Arabia),Al Hazm (Saudi Arabia),Al Riyadh,Al Hazm,saudi-arabia,saudi-arabia,2,6,F,API-Football fixture 1603094
 2026-12-05,scotland,Aberdeen (Scotland),Dundee United (Scotland),Aberdeen,Dundee United,scotland,scotland,1,2,F,API-Football fixture -20261205517
@@ -468,7 +464,6 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-12-13,belgium,Gent (Belgium),Sint-Truiden (Belgium),Gent,Sint-Truiden,belgium,belgium,2,2,F,API-Football fixture 1558702
 2026-12-13,belgium,Mechelen (Belgium),Union Saint-Gilloise (Belgium),Mechelen,Union Saint-Gilloise,belgium,belgium,0,4,F,API-Football fixture -20261213514
 2026-12-13,croatia,Hajduk Split (Croatia),Rijeka (Croatia),Hajduk Split,Rijeka,croatia,croatia,0,2,F,API-Football fixture 1548578
-2026-12-13,cyprus,Apollon (Cyprus),Aris (Greece),Apollon,Aris,cyprus,greece,1,2,F,API-Football fixture 1603636
 2026-12-13,czech-republic,Sigma Olomouc (Czech Republic),Slovácko (Czech Republic),Sigma Olomouc,Slovácko,czech-republic,czech-republic,1,2,F,API-Football fixture 1560101
 2026-12-13,czech-republic,Slavia Praha (Czech Republic),Slovan Liberec (Czech Republic),Slavia Praha,Slovan Liberec,czech-republic,czech-republic,1,2,F,API-Football fixture -20261213536
 2026-12-13,ecuador,Independiente Valle (Ecuador),Barcelona SC (Ecuador),Independiente Valle,Barcelona SC,ecuador,ecuador,1,1,F,API-Football fixture 1639815

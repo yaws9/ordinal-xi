@@ -2,6 +2,11 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-21
+- **Hoca satırları kaynakla dolduruldu:** önceki çalışmada kaldırılan 161 satırın 156'sı yeniden yazıldı (78 dönem, 75 takım, her biri iki bağımsız yayıncıyla; `coach-merges.json` spans). Dönemler bu sezonun başından (en erken 1 Temmuz) başlatıldığı için toplam 550 maç atandı. Bilinmeyen değişiklikler: Kilmarnock (McCann → geçici Doolan → 7 Ara'dan David Gray), Aberdeen Mario Frick, Hibernian Marink Reedijk, St. Mirren Craig McLeish, St. Johnstone Simo Valakari, Lincoln geçici Shaun Pearson; Botafogo Tite, Corinthians Seedorf, Fluminense Marcão, Grêmio Renato Gaúcho, Inter Eduardo Baptista, Vitória Rafael Lacerda, Remo Thiago Carpini; Al Ahly Sami Komsan, Al Nassr Postecoglou, Al Ahli Pušić, Al Ittihad Wissing, Abha Pirija ve Ben Zekri; Austria Wien Uhlig, Basel Jokanović, GC Janssen, Lausanne Magnin, Altach Zarić; Baník Skuhravý, Sigma Monroy, Liberec Fodrek, Slovácko Jelínek, Widzew Stolarski.
+- **Takım eşleme hatası (genel):** tek aday başka bir puanlı ligin kulübüyse artık eşlenmiyor (`lookupClub`, test eklendi). Kıbrıs "Aris" Aris Selanik'e, Romanya "Rapid" Rapid Wien'e, Kolombiya "Fortaleza" Brezilya Fortaleza'sına yazılıyordu; `provider-results.csv`'den 5 satır çıkarıldı. Galler, Lihtenştayn, Kanada ve Yeni Zelanda kulüpleri etkilenmiyor.
+- **Eksik:** Randers (5 Ara) ve Silkeborg (6 Ara) için iki kaynak bulunamadı (Silkeborg'da kaynaklar çelişiyor). Aris'in Kıbrıs satırları arşiv yeniden kurulumunda kalkacak. Excelsior 12 Ara: baş antrenör den Uil hasta, kenarda yardımcı Verhaar vardı; den Uil yazıldı.
+
 ## 2026-12-20 (2. çalışma)
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi, birkaç gündür ilerlemiyor; Meksika'nın Nisan boşluğu elle doldurulmadı). Dakika başı sınır hatası sürüyor; 8 ve 10 Aralık yeniden denenecek. Son denetim (12:27 UTC) tamamen yeşil.
 - **İsim düzeltmesi:** API-Football'un "Dundee Utd" adı Dundee'ye eşleniyordu; `live-elo.mjs` alias eklendi. Dundee United'ın 2, 5 ve 12 Aralık maçları (Rangers 3-0, Aberdeen 1-2, St. Mirren 0-2) Dundee'ye de yazılmıştı; `provider-results.csv`'den 3 yanlış satır çıkarıldı (sağlayıcı 1556722/1556724/1556731; Dundee'nin o günkü kendi maçları 1556718/1556726/1556734). Arşivdeki çift satırlar bir sonraki arşiv yeniden kurulumunda kalkar.
