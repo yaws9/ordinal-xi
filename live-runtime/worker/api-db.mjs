@@ -23,6 +23,38 @@ export function scoreForecasts(rows,current=[MODEL_LIVE,MODEL_ARCHIVE]){
   calibration:calOut(cal)};
 }
 const id=v=>/^\d{1,9}$/.test(v||'')?Number(v):null;
+const FINAL=new Set(['FT','AET']),INPLAY=new Set(['1H','HT','2H','ET','BT','P','LIVE','INT','SUSP']);
+// Current model from the R2 day files: one row per match with a frozen estimate.
+async function currentMatches(bucket,now){
+ const CUR=[MODEL_LIVE,MODEL_ARCHIVE],rows=[],DAY=86400000;
+ for(let t=Date.parse('2026-12-17T00:00:00Z');t<=now+DAY;t+=DAY){
+  const d=new Date(t).toISOString().slice(0,10),o=await bucket.get('football/days/'+d+'.json').catch(()=>null);if(!o)continue;
+  const snap=await o.json().catch(()=>null);
+  for(const m of snap?.fixtures||[]){const p=m.prediction;if(!p||!CUR.includes(p.model)||p.expectedHome==null)continue;
+   const e=p.expectedHome,dr=4*p.drawRate*e*(1-e),pr=[e-dr/2,dr,1-e-dr/2];
+   const st=FINAL.has(m.status)&&m.goals?.home!=null?'scored':m.status==='PEN'?'penalties':INPLAY.has(m.status)?'inPlay':m.status==='NS'||m.status==='TBD'?(Date.parse(m.date)<=now?'awaiting':'published'):'other';
+   rows.push({id:m.id,day:String(m.date).slice(0,10),date:m.date,lg:m.league?.id,league:m.league?.name,country:m.league?.country,home:m.home?.name,away:m.away?.name,model:p.model,ph:pr[0],pd:pr[1],pa:pr[2],hg:m.goals?.home,ag:m.goals?.away,st});}
+ }
+ return rows;
+}
+async function performanceReport(env){
+ const now=Date.now(),matches=await currentMatches(env.BUCKET,now);
+ const scored=matches.filter(r=>r.st==='scored'),cur=scoreForecasts(scored);
+ const states={published:0,inPlay:0,awaiting:0,scored:scored.length,penalties:0};for(const r of matches)if(states[r.st]!=null&&r.st!=='scored')states[r.st]++;
+ // Earlier models: the forecast log in D1, every 3 hours; kept in R2 so a database outage changes nothing.
+ const KEY='cache/performance-db.json';let db=await env.BUCKET.get(KEY).then(o=>o&&o.json()).catch(()=>null);
+ if(!db||Date.now()-Date.parse(db.generatedAt)>3*3600000){
+  try{const {results:all}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
+    FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id`).all();
+   db={generatedAt:new Date().toISOString(),shootouts:all.filter(r=>r.st==='PEN').length,...scoreForecasts(all.filter(r=>FINAL.has(r.st)&&r.hg!=null))};
+   await env.BUCKET.put(KEY,JSON.stringify(db),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
+  }catch{}
+ }
+ const pendingByModel={};for(const r of matches)if(r.st!=='scored'&&r.st!=='penalties'&&r.st!=='other')pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
+ const list=matches.filter(r=>r.st==='scored').map(r=>{const o=r.hg>r.ag?0:r.hg===r.ag?1:2,p=[r.ph,r.pd,r.pa];return {day:r.day,lg:r.lg,league:r.league,country:r.country,home:r.home,away:r.away,score:r.hg+'–'+r.ag,p:p.map(x=>Math.round(x*1000)/1000),hit:p.indexOf(Math.max(...p))===o,brier:Math.round(p.reduce((s,x,i)=>s+(x-(i===o))**2,0)*1000)/1000}});
+ return {generatedAt:new Date(now).toISOString(),earlierModelsAt:db?.generatedAt||null,pending:Object.values(pendingByModel).reduce((a,n)=>a+n,0),pendingByModel,states,shootouts:db?.shootouts||0,
+  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration}:{}),currentModels:cur.currentModels,current:cur.current,matches:list};
+}
 // A D1 failure (free-plan limit, outage) answers 503 JSON, never Cloudflare's error page.
 export async function dbRoute(request,env){
  try{return await route(request,env)}catch(e){return json({error:'database_unavailable',message:String(e?.message||e).slice(0,160)},503,'public, max-age=60')}
@@ -101,36 +133,20 @@ async function route(request,env){
   return json({team:arg,forecasts:results},200,'public, max-age=300');
  }
  if(kind==='performance'){
-  // One scan of the forecast log every 3 hours, kept in R2 (each visit used to run three joins,
-  // ~130,000 rows read: most of D1's free 5 million a day). The current model's matches are then
-  // brought up to date on every request from the live Elo file in R2: a match whose result the
-  // ratings already applied counts as finished and is scored, even while the database lags behind
-  // (20 Dec 2026: 38 finished v4 matches showed as 4).
-  const KEY='cache/performance.json',MAX=3*3600000,CUR=[MODEL_LIVE,MODEL_ARCHIVE];
-  const o=await env.BUCKET.get(KEY).catch(()=>null);let base=o?await o.json():null;
-  if(!base||base.v!==2||Date.now()-Date.parse(base.generatedAt)>=MAX){
-   let all=null;try{({results:all}=await env.DB.prepare(`SELECT l.fixture_id id,l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.kickoff ko,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
-     FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id`).all())}catch(e){if(!base)throw e}
-   if(all){
-    const DONE=new Set(['FT','AET','PEN','CANC','ABD','AWD','WO']);let pens=0;const pending=[];
-    for(const r of all){if(r.st==='PEN')pens++;if(!DONE.has(r.st))pending.push({id:r.id,model:r.model,ph:r.ph,pd:r.pd,pa:r.pa,day:r.day,ko:r.ko,lg:r.lg})}
-    const fin=all.filter(r=>(r.st==='FT'||r.st==='AET')&&r.hg!=null);
-    base={v:2,generatedAt:new Date().toISOString(),shootouts:pens,scored:scoreForecasts(fin),curRows:fin.filter(r=>CUR.includes(r.model)).map(({model,ph,pd,pa,day,hg,ag,lg})=>({model,ph,pd,pa,day,hg,ag,lg})),pending};
-    await env.BUCKET.put(KEY,JSON.stringify(base),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
-   }
+  // The current model is scored from R2 alone: every estimate is frozen at kickoff in the day files,
+  // next to the final score. The database only adds the earlier models (from the forecast log, every
+  // 3 hours); if it is unavailable the last good figures are used. The endpoint always answers with
+  // the last good report rather than an error (21 Dec 2026: "could not be loaded" all evening).
+  const LAST='cache/performance-last.json';
+  try{
+   const out=await performanceReport(env);
+   await env.BUCKET.put(LAST,JSON.stringify(out),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
+   return json(out,200,'public, max-age=300');
+  }catch(e){
+   const o=await env.BUCKET.get(LAST).catch(()=>null);
+   if(o)return json({...(await o.json()),stale:true,staleReason:String(e?.message||e).slice(0,120)},200,'public, max-age=120');
+   throw e;
   }
-  // Up to date now: results the live Elo already applied.
-  const live=await env.BUCKET.get('football/live-elo.json').then(x=>x&&x.json()).catch(()=>null),done=new Map();
-  for(const a of live?.clubs?.applied||[]){const f=String(a.fingerprint).split('|');done.set(a.id,{hg:+f[3],ag:+f[4]})}
-  const now=Date.now(),late=[],states={published:0,inPlay:0,finishedFromFeed:0},pendingByModel={};
-  for(const r of base.pending){const d=done.get(r.id);
-   if(d){late.push({...r,hg:d.hg,ag:d.ag});if(CUR.includes(r.model))states.finishedFromFeed++;continue}
-   pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
-   if(CUR.includes(r.model))Date.parse(r.ko)<=now?states.inPlay++:states.published++}
-  const cur=scoreForecasts([...base.curRows,...late.filter(r=>CUR.includes(r.model))]);
-  const out={generatedAt:base.generatedAt,checkedAt:new Date(now).toISOString(),pending:Object.values(pendingByModel).reduce((a,n)=>a+n,0),pendingByModel,states,shootouts:base.shootouts,
-   ...base.scored,current:cur.current};
-  return json(out,200,'public, max-age=300');
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);

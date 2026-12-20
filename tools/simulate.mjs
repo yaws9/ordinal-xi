@@ -184,12 +184,28 @@ for (const league of SIM_LEAGUES) {
         return {title: share(r, i, [1]), expectedPoints: Math.round(pts / r.runs * 10) / 10, zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(share(r, i, z.ranks) * 10000) / 10000]))}; };
       return {[H.providerId]: {without: view(r0, H.providerId), with: view(r1, H.providerId)}, [A.providerId]: {without: view(r0, A.providerId), with: view(r1, A.providerId)}};
     };
+    // Fixed at the time of the match, never recomputed later (review 21 Dec 2026: ranks shown with
+    // today's ratings of other clubs would change the past): Elo, rank in Europe and in the country
+    // and the Ordinal Index, before and after, among the ratings of this moment.
+    const G = fs.readFileSync(new URL('../web/global.js', import.meta.url), 'utf8');
+    const uefa = new Set((G.match(/uefa:'([a-z -]+)'/) || [, ''])[1].split(' '));
+    const over = Object.fromEntries([...(G.match(/clubCountryOverrides=\{([^}]*)\}/)?.[1] || '').matchAll(/'?([0-9a-f]{16})'?:'([a-z-]+)'/g)].map(m => [m[1], m[2]]));
+    const land = r => over[r[6]] || r[1], rowsNow = live.clubs.rows || [];
+    let oiq = null; try { const oi = await get('/ordinal-index.json'); oiq = new Map(oi.clubs.map(x => { let v = x.q[0]; return [x.id, x.q.map((d, i) => i ? (v += d) : v)]; })); } catch {}
+    const oIdx = (q, elo) => { const c = elo * 10; if (c > q[100]) return 100; if (c <= q[0]) return 0; let k = 0; while (k < 99 && q[k + 1] < c) k++; const sp = q[k + 1] - q[k]; return Math.min(99.9, Math.round(10 * (k + (sp > 0 ? (c - q[k]) / sp : 1))) / 10); };
+    const placeOf = (arch, elo, pick) => { const k = Math.round(elo * 10); return 1 + rowsNow.filter(r => r[6] !== arch && pick(r) && Math.round(r[2] * 10) > k).length; };
+    const atTime = (arch, delta) => { const me = rowsNow.find(r => r[6] === arch); if (!me || delta == null) return null;
+      const after = me[2], before = after - delta, ctry = land(me), q = oiq?.get(arch), inEu = r => uefa.has(land(r)), inC = r => land(r) === ctry;
+      const v = e => ({elo: Math.round(e * 10) / 10, europe: uefa.has(ctry) ? placeOf(arch, e, inEu) : null, country: placeOf(arch, e, inC), index: q ? oIdx(q, e) : null});
+      return {before: v(before), after: v(after), change: Math.round(delta * 10) / 10}; };
     const made = fresh.map(f => { const H = teams[f.h], A = teams[f.a];
       return {date: String(f.date).slice(0, 10), home: H.providerId, away: A.providerId, homeName: H.name, awayName: A.name, homeArchive: H.archiveId, awayArchive: A.archiveId,
         score: f.gh + '–' + f.ga, before: prevSim.generatedAt, after: result.generatedAt,
         together: fresh.filter(g => g !== f).map(g => teams[g.h].name + ' ' + g.gh + '–' + g.ga + ' ' + teams[g.a].name),
         clubs: {[H.providerId]: {before: snap(P.get(H.providerId)), after: snap(N.get(H.providerId))}, [A.providerId]: {before: snap(P.get(A.providerId)), after: snap(N.get(A.providerId))}},
-        alone: (() => { try { return alone(f); } catch { return null; } })()}; });
+        alone: (() => { try { return alone(f); } catch { return null; } })(),
+        fixed: (() => { try { const ap = appliedBy.get(H.archiveId + '|' + A.archiveId + '|' + String(f.date).slice(0, 10));
+          return {model: live.clubs.model || null, computedAt: result.generatedAt, [H.providerId]: atTime(H.archiveId, ap?.homeDelta), [A.providerId]: atTime(A.archiveId, ap?.awayDelta)}; } catch { return null; } })()}; });
     const key = m => m.date + '|' + m.home + '|' + m.away, keep = new Set(made.map(key)), cutoff = new Date(Date.now() - 21 * 864e5).toISOString().slice(0, 10);
     const recent = m => Date.parse(m.date) > Date.parse(m.after || m.date) - 4 * 864e5;   // drops the late postponed records already kept
     result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m) && String(m.after || m.date).slice(0, 10) >= cutoff)].slice(0, 300);
@@ -197,6 +213,9 @@ for (const league of SIM_LEAGUES) {
     let archive = [];
     try { archive = (await get('/api/db/impacts/' + league)).impacts || []; } catch {}
     const all = [...made, ...archive.filter(m => !keep.has(key(m)) && recent(m)), ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m))];
+    // Records from before the values were fixed (20-21 Dec 2026): fixed once now, and marked as such.
+    for (const m of all) if (!m.fixed) try { const ap = appliedBy.get(m.homeArchive + '|' + m.awayArchive + '|' + m.date);
+      if (ap) m.fixed = {model: live.clubs.model || null, computedAt: result.generatedAt, late: true, [m.home]: atTime(m.homeArchive, ap.homeDelta), [m.away]: atTime(m.awayArchive, ap.awayDelta)}; } catch {}
     const seen = new Set(), merged = all.filter(m => !seen.has(key(m)) && seen.add(key(m))).sort((x, y) => String(y.after || y.date).localeCompare(String(x.after || x.date)));
     fs.writeFileSync(`${OUT}/impacts-${league}.json`, JSON.stringify({league, updatedAt: result.generatedAt, impacts: merged.slice(0, 5000)}));
   }

@@ -281,6 +281,10 @@ const simBad = [];
     // "Match of the week" is a match of the next 7 days; a later one (to 30 days) is "the biggest upcoming match".
     for (const h of d.allHeadlines || d.headlines || []) if (h.kind === 'BIG MATCH' && h.figure?.date) { const days = (Date.parse(h.figure.date) - Date.parse(d.generatedAt)) / 864e5;
       if (/match of the week/i.test(h.en) ? days > 7 : days > 30) simBad.push(`The Daily Ordinal: "${h.title.en}" is ${days.toFixed(0)} days ahead`); }
+    // The edition includes every result the ratings have, unless it is younger than an hour (the next
+    // edition follows within ~30 minutes of a result).
+    if (d.resultsThrough?.ids) { const known = new Set(d.resultsThrough.ids), lv = await get('/api/elo/live'), miss = ((lv.clubs || lv).applied || []).filter(a => !known.has(a.id) && a.date >= (d.resultsThrough.last?.date || ''));
+      if (miss.length && now - Date.parse(d.generatedAt) > 60 * 60000) simBad.push(`The Daily Ordinal misses ${miss.length} result(s) the ratings already have, ${Math.round((now - Date.parse(d.generatedAt)) / 60000)} min after its edition`); }
     // The list of matches that decide the most is in order, across leagues.
     const imp = d.importance || []; if (imp.some((m, i) => i && m.index > imp[i - 1].index)) simBad.push('The Daily Ordinal: "matches that decide the most" is not in order of importance'); } catch { simBad.push('The Daily Ordinal is missing'); }
 }

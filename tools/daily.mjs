@@ -234,6 +234,10 @@ if (topEuro.length > 1 && rankThen.get(topEuro[0]) > 1) { const g = eloNow.get(t
 { const seen = new Set(), first = [], later = [];
   for (const h of H) (first.length < 5 && !(h.id && seen.has(h.id)) ? first : later).push(h), h.id && first.includes(h) && seen.add(h.id);
   H.splice(0, H.length, ...first, ...later); }
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, impacts: impacts.slice(0, 12)};
+// Which results this edition includes: the page compares it with the live Elo and says when newer
+// results are not in yet.
+const appliedAll = live.clubs.applied || [], lastA = appliedAll.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1);
+const resultsThrough = {count: appliedAll.length, ids: appliedAll.map(a => a.id), last: lastA ? {date: lastA.date, home: name.get(lastA.homeId) || '', away: name.get(lastA.awayId) || '', score: String(lastA.fingerprint).split('|').slice(3).join('–')} : null};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, impacts: impacts.slice(0, 12)};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));
