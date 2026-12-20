@@ -632,7 +632,7 @@ const DISPLAY_NAMES={'Arsenal FC':'Arsenal','FC Barcelona':'Barcelona','Juventus
  // Turkish numbers wherever a page built them the English way: 80.5% → %80,5, 79.0 → 79,0,
  // <0.1% → <%0,1. Only one- or two-decimal numbers that are not part of a date or a thousands group.
  const trNum=str=>str.replace(/(?<![\d.,])(\d+)\.(\d{1,2})(?![\d.])/g,'$1,$2').replace(/([<>]?)(\d+(?:,\d+)?)\s?%/g,(m,sign,v)=>sign+'%'+v);
- function displayText(str){re.lastIndex=0;const v=str.replace(re,(m,pre,name,off,all)=>all.startsWith(DISPLAY_NAMES[name],off+pre.length)?m:pre+DISPLAY_NAMES[name]);return atlasLocale==='tr'?trNum(v):v}
+ function displayText(str){re.lastIndex=0;const v=str.replace(re,(m,pre,name,off,all)=>DISPLAY_NAMES[name].length>name.length&&all.startsWith(DISPLAY_NAMES[name],off+pre.length)?m:pre+DISPLAY_NAMES[name]);return atlasLocale==='tr'?trNum(v):v}
  window.displayText=displayText;
  window.displayName=n=>DISPLAY_NAMES[n]||n;
  const start=()=>{const root=document.querySelector('main')||document.body;fix(root);

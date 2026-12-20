@@ -66,9 +66,10 @@ if (fs.existsSync(WEB + 'ordinal-index.json')) {
   const g = fs.readFileSync(WEB + 'global.js', 'utf8'), DN = eval('(' + g.match(/const DISPLAY_NAMES=(\{[^;]*\});/)[1] + ')');
   const keys = Object.keys(DN).filter(k => DN[k] !== k).sort((a, b) => b.length - a.length), esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const re = new RegExp('(^|[^\\p{L}\\p{N}])(' + keys.map(esc).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
-  const show = str => str.replace(re, (m, pre, name, off, all) => all.startsWith(DN[name], off + pre.length) ? m : pre + DN[name]);
+  const show = str => str.replace(re, (m, pre, name, off, all) => DN[name].length > name.length && all.startsWith(DN[name], off + pre.length) ? m : pre + DN[name]);
   const meta = JSON.parse(fs.readFileSync(WEB + 'meta.json')), names = new Set();
   for (const y of meta.clubs || []) for (const r of JSON.parse(fs.readFileSync(WEB + 'clubs-' + y + '.json')).rows) names.add(r[0]);
+  for (const k of keys) if (show(k) !== DN[k]) fail('club names', `"${k}" should show as "${DN[k]}", shows "${show(k)}"`);
   let bad = 0;
   for (const n of names) { const a = show(n), b = show(a), c = show(show(a + ' vs ' + a));
     if (a !== b || c !== a + ' vs ' + a || (/(\p{L}{3,})\s+\1(?!\p{L})/u.test(a) && !/(\p{L}{3,})\s+\1(?!\p{L})/u.test(n))) { if (bad++ < 5) fail('club names', `"${n}" shows as "${a}", then "${b}"`); } }
