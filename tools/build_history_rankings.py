@@ -129,6 +129,13 @@ def main():
                  for d, v in sorted(decades.items())}
     out = {'through': wk(last_week), 'bands': BANDS, 'dynasties': dyn, 'numberOne': number_one, 'numberOneByDecade': by_decade}
     (WEB / 'history-rankings.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
+    # Football Time Machine: the 100 best clubs of every week, one file per year.
+    tm = WEB / 'weekly-top'; tm.mkdir(exist_ok=True)
+    per_year = defaultdict(dict)
+    for w, vals in by_week.items():
+        per_year[wk(w)[:4]][wk(w)] = [[tid, round(v, 1)] for v, tid in vals[:100]]
+    for y, weeks_ in per_year.items():
+        (tm / f'{y}.json').write_text(json.dumps(dict(sorted(weeks_.items())), separators=(',', ':')))
     (WEB / 'elite-weekly.json').write_text(json.dumps({'first': min(top20), 'top20': [round(top20.get(w, 0), 1) for w in range(min(top20), last_week + 1)]}, separators=(',', ':')))
     (WEB / 'ordinal-index.json').write_text(json.dumps({'through': wk(last_week), 'bands': BANDS, 'clubs': index}, ensure_ascii=False, separators=(',', ':')))
     print(f"history rankings: {len(index)} clubs indexed, dynasties {[len(v) for v in dyn.values()]}, {len(number_one)} number ones")

@@ -77,6 +77,33 @@ for (const [lid, lname] of Object.entries(LEAGUE)) {
     weekChange: past ? t[0].positions[0] - (past.title[t[0].providerId] || 0) : null});
 }
 
+// Match impact: every finished top-flight match of the last three days, with each side's Elo change
+// and, in the simulated leagues, the change in its title chance from the simulation before the match
+// day to the latest one (other matches of that day are in the same change).
+const impacts = [];
+{
+  const simOf = {};
+  for (const lid of Object.keys(LEAGUE)) { try { simOf[lid] = JSON.parse(fs.readFileSync(`${SIM}/${lid}.json`)); } catch {} }
+  const since = new Date(now - 3 * DAY).toISOString().slice(0, 10);
+  for (const a of live.clubs.applied || []) {
+    if (a.date < since || !(topFlight.has(a.homeId) || topFlight.has(a.awayId))) continue;
+    const [, , , gh, ga] = String(a.fingerprint || '').split('|');
+    const side = (id, delta) => {
+      const out = {id, name: name.get(id) || id, delta: Math.round(delta * 10) / 10, href: link(id)};
+      const s = simOf[String(a.league)];
+      if (s && !SPLIT.has(String(a.league))) {
+        const tm = s.teams.find(t => t.archiveId === id), before = (s.history || []).filter(h => h.date < a.date).at(-1);
+        if (tm && before) out.title = [before.title[tm.providerId] || 0, tm.positions[0]];
+      }
+      return out;
+    };
+    impacts.push({id: a.id, date: a.date, league: a.league, leagueName: LEAGUE[a.league] || null, score: gh != null ? `${gh}–${ga}` : null,
+      home: side(a.homeId, a.homeDelta), away: side(a.awayId, a.awayDelta)});
+  }
+  const weight = m => Math.max(...[m.home, m.away].map(x => Math.max(Math.abs(x.delta), x.title ? 100 * Math.abs(x.title[1] - x.title[0]) : 0)));
+  impacts.sort((x, y) => weight(y) - weight(x));
+}
+
 // Today's and tomorrow's biggest matches by combined Elo, with the pre-match estimate.
 const big = [];
 for (const d of [iso(now), iso(now + DAY)]) {
@@ -151,6 +178,6 @@ if (topEuro.length > 1) { const g = eloNow.get(topEuro[0]) - eloNow.get(topEuro[
   add('MILESTONE', [`${name.get(topEuro[0])} lead Europe`, `${n1(g)} Elo ahead of ${name.get(topEuro[1])}.`],
     [`Avrupa'nın zirvesinde ${name.get(topEuro[0])}`, `${name.get(topEuro[1])} karşısında ${t1(g)} Elo önde.`], link(topEuro[0]), topEuro[0], {value: n1(eloNow.get(topEuro[0])), label: 'Elo, number one in Europe'}); }
 
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, impacts: impacts.slice(0, 12)};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));
