@@ -4,15 +4,27 @@
 name: health
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '13,43 * * * *'   # off the hour: GitHub drops many runs scheduled at :00/:30
   workflow_dispatch:
 permissions:
   issues: write
+  actions: write
 concurrency: { group: health, cancel-in-progress: true }
 jobs:
   health:
     runs-on: ubuntu-latest
     steps:
+      # GitHub runs scheduled workflows late or not at all when busy: if the season simulation is
+      # more than three hours old, start it from here (a second chance on every health run).
+      - name: Simulation fresh
+        continue-on-error: true
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          gen=$(curl -s -H 'cache-control: no-cache' https://ordinal-xi.yaws99.workers.dev/api/db/sim/203 | python3 -c "import json,sys;print(json.load(sys.stdin).get('generatedAt',''))")
+          age=$(python3 -c "import sys,datetime;g='$gen';print(int((datetime.datetime.now(datetime.timezone.utc)-datetime.datetime.fromisoformat(g.replace('Z','+00:00'))).total_seconds()/60) if g else 9999)")
+          echo "simulation age: $age min"
+          running=$(gh run list --workflow season-sim.yml --status in_progress --json databaseId --jq length)
+          if [ "$age" -gt 180 ] && [ "$running" = "0" ]; then gh workflow run season-sim.yml && echo "started season-sim"; fi
       - name: Check
         id: check
         continue-on-error: true
