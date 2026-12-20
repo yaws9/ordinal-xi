@@ -524,7 +524,7 @@ function buildFooter(){
  f.append(col1,col2,col3);
  const fmt=d=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium'}).format(new Date(d+'T12:00:00Z'));
  Promise.all([fetch('/data-version.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})),fetch('/api/db/status').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([v,s])=>{
-  const parts=[];if(v.archive)parts.push(t('Archive: ','Arşiv: ')+fmt(v.archive));
+  const parts=[];if(/^\d{4}-\d{2}-\d{2}$/.test(v.archive||''))parts.push(t('Archive: ','Arşiv: ')+fmt(v.archive));
   if(s.lastSuccess)parts.push(t('results feed: ','sonuç akışı: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(s.lastSuccess)));
   updated.textContent=parts.join(' · ');
  });

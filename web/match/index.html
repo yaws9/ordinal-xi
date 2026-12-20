@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
  const t=atlasTranslate;languageControl();document.title='Ordinal XI | Match Impact';
  const out=document.getElementById('miOut'),q=new URLSearchParams(location.search);
  const LEAGUES=[39,140,135,78,61,94,88,144,203,197];
+ const rules=await fetch('/league-rules.json').then(r=>r.json()).catch(()=>({leagues:{}})),lgName=l=>rules.leagues[l]?.name||'';
  const ZK=await import('/sim-engine.mjs');
  const getSim=l=>fetch('/api/db/sim/'+l,{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
  const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
@@ -25,14 +26,14 @@ document.addEventListener('DOMContentLoaded',async()=>{
   const sims=await Promise.all(LEAGUES.map(getSim));const all=[];
   sims.forEach((s,i)=>{for(const m of s?.impacts||[])all.push([LEAGUES[i],s,m])});
   all.sort((x,y)=>y[2].date.localeCompare(x[2].date)||moved(y[2])-moved(x[2]));
-  out.innerHTML=all.length?'<p class="miNote">'+t('Results of the ten simulated leagues since this page began (20 December 2026), newest first. "Season moved" adds up how far both clubs\' place odds shifted, in points.','Simüle edilen on ligin sonuçları (bu sayfa 20 Aralık 2026\'da başladı), en yeni önce. "Sezon değişimi", iki kulübün sıra ihtimallerinin toplam kaç puan kaydığını gösterir.')+'</p><ul class="miList">'+all.slice(0,80).map(([lg,s,m])=>'<li><a href="'+link(lg,m)+'"><span class="miScore">'+nm(m.homeName)+' '+esc(m.score)+' '+nm(m.awayName)+'</span></a><small>'+esc(competitionName(lg))+' · '+day(m.date)+' · '+t('season moved ','sezon değişimi ')+moved(m).toFixed(1)+t(' pts',' puan')+'</small></li>').join('')+'</ul>':'<p>'+t('No results recorded yet: the first appear after the next league round.','Henüz kayıtlı sonuç yok: ilkleri bir sonraki lig haftasından sonra görünecek.')+'</p>';
+  out.innerHTML=all.length?'<p class="miNote">'+t('Results of the ten simulated leagues since this page began (20 December 2026), newest first. "Season moved" adds up how far both clubs\' place odds shifted, in points.','Simüle edilen on ligin sonuçları (bu sayfa 20 Aralık 2026\'da başladı), en yeni önce. "Sezon değişimi", iki kulübün sıra ihtimallerinin toplam kaç puan kaydığını gösterir.')+'</p><ul class="miList">'+all.slice(0,80).map(([lg,s,m])=>'<li><a href="'+link(lg,m)+'"><span class="miScore">'+nm(m.homeName)+' '+esc(m.score)+' '+nm(m.awayName)+'</span></a><small>'+esc(lgName(lg))+' · '+day(m.date)+' · '+t('season moved ','sezon değişimi ')+moved(m).toFixed(1)+t(' pts',' puan')+'</small></li>').join('')+'</ul>':'<p>'+t('No results recorded yet: the first appear after the next league round.','Henüz kayıtlı sonuç yok: ilkleri bir sonraki lig haftasından sonra görünecek.')+'</p>';
   return}
  const [s,live,oi]=await Promise.all([getSim(l),fetch('/api/elo/live').then(r=>r.json()).catch(()=>null),fetch('/ordinal-index.json').then(r=>r.json()).catch(()=>null)]);
  const m=(s?.impacts||[]).find(x=>x.home===h&&x.away===a&&(!d||x.date===d));
  if(!m){out.innerHTML='<p>'+t('This result is not in the record (results are kept for 21 days).','Bu sonuç kayıtta yok (sonuçlar 21 gün tutulur).')+' <a href="/match/">'+t('All recent results','Bütün son sonuçlar')+'</a></p>';return}
  document.getElementById('heading').textContent=(window.displayName?displayName(m.homeName):m.homeName)+' '+m.score+' '+(window.displayName?displayName(m.awayName):m.awayName);
  document.title='Ordinal XI | '+document.getElementById('heading').textContent;
- document.getElementById('lede').textContent=competitionName(l)+' · '+day(m.date);
+ document.getElementById('lede').textContent=lgName(l)+' · '+day(m.date);
  const L=live?.clubs||live,ap=(L?.applied||[]).find(x=>x.fingerprint.startsWith(m.date+'|'+m.homeArchive+'|'+m.awayArchive+'|'));
  const uefa=L?confederationRows({date:L.through,rows:L.rows},'uefa'):[];
  const qOf=new Map((oi?.clubs||[]).map(x=>{let v=x.q[0];return [x.id,x.q.map((dv,i)=>i?(v+=dv):v)]}));
