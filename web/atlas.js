@@ -140,7 +140,7 @@ function labels(){
   }
   const panel=document.createElement('details');panel.className='filterPanel';
   const sum=document.createElement('summary');sum.id='filterSummary';sum.textContent=t('Filters & competitions','Filtreler ve ligler');
-  panel.append(sum,filters,shortcuts);document.querySelector('.intro').after(panel);
+  panel.append(sum,filters,shortcuts);const bh=document.body.classList.contains('mtabs')&&document.querySelector('#rankings .boardhead');if(bh){sum.textContent=t('Filters','Filtre');bh.append(panel)}else document.querySelector('.intro').after(panel);
   updateFederationHeading();
  }
 
@@ -462,16 +462,28 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
   document.body.classList.add('mtabs');
   if(!bar){bar=document.createElement('nav');bar.className='mTabs';bar.setAttribute('aria-label',atlasTranslate('Home sections','Ana sayfa bölümleri'));
    for(const [k,en,tr] of TABS){const b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=atlasTranslate(en,tr);b.onclick=()=>{set(k);scrollTo({top:0})};bar.append(b)}
-   document.querySelector('.intro').after(bar);
+   // The tabs come first, then one compact title row; the ranking follows directly (review Dec 2026:
+   // first club at 526-578 px on a 390x844 phone, aim about 320 px).
+   document.querySelector('main').prepend(bar);
    // Rankings tab: the chart, its insights and the league directory fold behind one button.
    const chart=document.querySelector('main>.chartcard');if(chart&&!document.getElementById('moreToggle')){const b2=document.createElement('button');b2.type='button';b2.id='moreToggle';b2.className='moreToggle';
     const lab=()=>b2.textContent=document.body.classList.contains('showMore')?atlasTranslate('Hide the Elo timeline and league directory','Elo zaman çizelgesini ve lig dizinini gizle'):atlasTranslate('Show the Elo timeline and league directory','Elo zaman çizelgesini ve lig dizinini göster');
-    document.getElementById('leagueTitle')?.closest('section')?.classList.add('leagueDirectory');b2.onclick=()=>{document.body.classList.toggle('showMore');lab();if(document.body.classList.contains('showMore'))window.dispatchEvent(new Event('resize'))};lab();chart.before(b2)}
+    document.getElementById('leagueTitle')?.closest('section')?.classList.add('leagueDirectory');b2.onclick=()=>{document.body.classList.toggle('showMore');lab();if(document.body.classList.contains('showMore'))window.dispatchEvent(new Event('resize'))};lab();
+    // Below the ranking, not above it: the timeline and directory are for a second look.
+    const layout=document.querySelector('main>.layout');layout.after(b2);b2.after(chart);const ins=document.getElementById('insights');if(ins)chart.after(ins)}
+   // Filters sit in the ranking's own search row (one short button) instead of a row of their own.
+   const fp=document.querySelector('main>.filterPanel'),bh=document.querySelector('#rankings .boardhead');if(fp&&bh){bh.append(fp);const sm=fp.querySelector('summary');if(sm)sm.textContent=atlasTranslate('Filters','Filtre')}
    // Predictions tab: a way into the season simulations.
    const aside=document.querySelector('.layout aside');if(aside&&!document.getElementById('predictLink')){const s=document.createElement('section');s.className='side';s.id='predictLink';s.innerHTML='<h2>'+atlasTranslate('Season simulations','Sezon simülasyonları')+'</h2><p><a href="/sim/">'+atlasTranslate('Who finishes where in ten leagues, 20,000 seasons each →','On ligde kim nerede bitirir, her biri 20.000 sezon →')+'</a></p>';aside.prepend(s)}
   }
-  classify();const k=new URLSearchParams(location.search).get('tab');set(TABS.some(x=>x[0]===k)?k:'rankings')};
- new MutationObserver(()=>{if(document.body.classList.contains('mtabs'))classify()}).observe(main,{childList:true,subtree:true});
+  classify();archiveMode();const k=new URLSearchParams(location.search).get('tab');set(TABS.some(x=>x[0]===k)?k:'rankings')};
+ // A past year is its own mode: "Today" becomes the year in review, "Predictions" the match simulator,
+ // and live scores, fixtures, title races and the current simulations are hidden (review Dec 2026).
+ const PAST={today:['Year review','Yıl özeti'],predict:['Match simulator','Maç simülatörü']};
+ function archiveMode(){const y=document.getElementById('year'),past=!!(y&&y.options.length&&y.value!==y.options[0].value);document.body.classList.toggle('pastYear',past);
+  if(bar)for(const b of bar.children){const d=TABS.find(x=>x[0]===b.dataset.k),p=past&&PAST[b.dataset.k];const want=atlasTranslate(...(p||[d[1],d[2]]));if(b.textContent!==want)b.textContent=want}}
+ document.getElementById('year')?.addEventListener('change',archiveMode);
+ new MutationObserver(()=>{if(document.body.classList.contains('mtabs')){classify();archiveMode()}}).observe(main,{childList:true,subtree:true});
  mq.addEventListener('change',setup);
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
 })();

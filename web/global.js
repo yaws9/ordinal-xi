@@ -504,6 +504,8 @@ function modelNotice(){
  const txt=chromeEl('span','',t('Model v4 released · ','Model v4 yayında · '));txt.title=t('20 Dec 2026: all ratings recalculated','20 Ara 2026: bütün puanlar yeniden hesaplandı');
  const a=chromeEl('a','',t('See changes','Değişiklikler'));a.href=withLang('/changelog/');
  const x=chromeEl('button','',  '×');x.type='button';x.setAttribute('aria-label',t('Close','Kapat'));x.onclick=()=>{bar.remove();try{localStorage.setItem('ordinal:notice',MODEL_NOTICE.id)}catch{}};
+ // On a phone the line is shown once: the first screen belongs to the ranking.
+ if(matchMedia('(max-width:740px)').matches)try{localStorage.setItem('ordinal:notice',MODEL_NOTICE.id)}catch{}
  bar.append(txt,a,x);document.querySelector('body>header')?.after(bar);
 }
 function buildFooter(){
@@ -527,11 +529,14 @@ function buildFooter(){
 function buildTabBar(){
  const t=atlasTranslate,bar=chromeEl('nav','tabBar');bar.setAttribute('aria-label',t('Quick links','Hızlı erişim'));
  const icon={home:'<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>',rank:'<path d="M4 20V10h4v10zM10 20V4h4v16zM16 20v-7h4v7z"/>',live:'<circle cx="12" cy="12" r="4"/><path d="M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2"/>',search:'<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',fav:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'};
- const items=[['home',t('Home','Ana sayfa'),'/'],['rank',t('Rankings','Sıralama'),'/#rankings'],['live',t('Live','Canlı'),'/live/'],['search',t('Search','Ara'),null],['fav',t('Favorites','Favoriler'),'/#favorites']];
+ // Rankings and favourites are tabs of the home page itself; this bar adds the other places instead of
+ // repeating them (review Dec 2026: two navigations on one screen).
+ icon.daily='<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2h-1z"/><path d="M7 8h7M7 11h7M7 14h5" stroke="#fff" stroke-width="1.5"/>';
+ const items=[['home',t('Rankings','Sıralama'),'/'],['live',t('Live','Canlı'),'/live/'],['rank',t('Simulations','Simülasyon'),'/sim/'],['daily',t('Daily','Günlük'),'/daily/'],['search',t('Search','Ara'),null]];
  for(const [k,label,href] of items){
   const el=chromeEl(href?'a':'button');if(href)el.href=withLang(href);else{el.type='button';el.onclick=()=>openSearch()}
   el.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">'+icon[k]+'</svg>';el.append(chromeEl('span','',label));
-  if(href&&(href==='/live/'?location.pathname.startsWith('/live/'):href==='/'&&location.pathname==='/'&&!location.hash))el.setAttribute('aria-current','page');
+  if(href&&(href==='/'?location.pathname==='/':location.pathname.startsWith(href)))el.setAttribute('aria-current','page');
   bar.append(el);
  }
  document.body.append(bar);document.body.classList.add('hasTabBar');

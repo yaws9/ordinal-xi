@@ -266,3 +266,23 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  .allForms{display:inline-block;white-space:nowrap;margin-left:8px;padding:6px 10px;border:1px solid #c9d4cc;border-radius:6px;background:#fff;font:500 13px var(--sans,Arial,sans-serif);color:#173b32;cursor:pointer}
  .rankingTable:not(.allForms) tr>.formColumn:nth-child(7),.rankingTable:not(.allForms) tr>.formColumn:nth-child(8){display:none}
 }
+
+/* Phones, home (review Dec 2026, aim: first club about 320 px down on 390x844): tabs on top, one title
+   row with the year beside it, filters inside the search row, the Daily line only under "Today". */
+@media(max-width:740px){
+ body.mtabs main{padding-top:0}
+ body.mtabs .mTabs{margin:0 0 4px}
+ body.mtabs main>.intro{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 6px}
+ body.mtabs main>.intro>div:first-child{min-width:0;flex:1}
+ body.mtabs main>.intro #headline{font-size:22px;line-height:1.15;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ body.mtabs .introLine{font-size:12.5px;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ body.mtabs main>.intro .year{flex:0 0 auto;display:block;margin:0}body.mtabs main>.intro .year>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ body.mtabs main>.intro .year select{padding:5px 6px;font-size:14px;height:auto}
+ body.mtabs[data-mtab="rankings"] #dailyStrip{display:none}
+ body.mtabs #rankings .boardhead{padding:8px 10px!important;gap:6px}
+ body.mtabs #rankings .boardhead .filterPanel{flex:0 0 auto;margin:0;border-radius:6px}
+ body.mtabs #rankings .boardhead .filterPanel>summary{padding:7px 9px;font-size:14px}
+ body.mtabs #rankings .boardhead .filterPanel[open]{flex:1 1 100%;order:5}
+ body.mtabs .moreToggle{margin:16px 0 8px}
+}
+@media(max-width:740px){body.mtabs.pastYear #fixtures,body.mtabs.pastYear #recentResults,body.mtabs.pastYear #predictLink,body.mtabs.pastYear .titleRaces,body.mtabs.pastYear #daily,body.mtabs.pastYear #dailyStrip{display:none!important}}
