@@ -1,3 +1,4 @@
+import {kickSimulation} from './kick.mjs';
 // Standalone Cloudflare Worker entry.
 // - Static atlas files are served by Workers Static Assets before this code runs;
 //   only /api/* reaches the Worker (see wrangler.jsonc run_worker_first).
@@ -38,6 +39,7 @@ export default {
     return new Response('Not found', {status: 404});
   },
   async scheduled(controller, env, ctx) {
+    ctx.waitUntil(kickSimulation(env, controller.scheduledTime).then(r => { if (r.kicked) console.log(JSON.stringify({event: 'kick-sim', ...r})); }).catch(() => {}));
     ctx.waitUntil(refresh(env, controller.scheduledTime).then(result => {
       // Visible in Workers Logs; idle wakes are not logged.
       if (result.cached && !result.error) return;
