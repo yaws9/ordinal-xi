@@ -14,3 +14,9 @@ document.getElementById('go').onclick = async () => {
   let k = 0; const t = setInterval(() => { if (++k > 180 || !target || target.closed) return clearInterval(t);
     try { target.postMessage({oxiBrand: files}, origin); } catch {} }, 1000);
 };
+// In a frame on one of the allowed sites: send the images to that page, repeated for a minute.
+if (window.parent !== window) (async () => {
+  const files = await Promise.all(IMAGES.map(async n => ({name: n, type: 'image/png', data: await (await fetch(n)).arrayBuffer()})));
+  let k = 0; const t = setInterval(() => { if (++k > 60) return clearInterval(t);
+    for (const h of ALLOWED) try { window.parent.postMessage({oxiBrand: files}, 'https://' + h); } catch {} }, 1000);
+})();
