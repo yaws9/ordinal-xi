@@ -347,8 +347,8 @@ body>main{min-height:calc(100svh - 80px)}
  body:not(.mtabs) main:has(>.layout #rankings)>section:has(>#simTitle),body:not(.mtabs) main:has(>.layout #rankings) aside>section:has(#leagueTitle){display:none}
 }
 /* The home intro's text (filled by atlas.js) keeps its final height while it loads. */
-main:has(>.layout #rankings)>.intro>div:has(>#headline:empty){min-height:102px}
-@media(max-width:740px){main:has(>.layout #rankings)>.intro>div:has(>#headline:empty){min-height:44px}}
+main:has(>.layout #rankings)>.intro>div:not(:has(>#introLine)){min-height:102px}
+@media(max-width:740px){main:has(>.layout #rankings)>.intro>div:not(:has(>#introLine)){min-height:44px}}
 /* The Daily boxes arrive at the top of the home column: their slot holds the visible part of the column. */
 @media(min-width:741px){.dailySlot:empty{min-height:780px}}
 /* Team pages: the back link becomes a second header row (33 px); its room is kept from the start. */
