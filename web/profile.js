@@ -146,7 +146,7 @@ async function renderSnapshot(){
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.splice(4,0,titleCell);
  const short=new Map([[cells[0],'Elo']]);for(const c of cells){if(/Europe|Avrupa/.test(c[0]))short.set(c,t('Europe','Avrupa'));if(c[0]===t('League rank','Lig sırası'))short.set(c,t('League','Lig'));if(c[0]===t('Last 10 matches','Son 10 maç'))short.set(c,t('Last 10','Son 10'))}
- const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'),sm=f.querySelector('small');if(sm&&short.has(c)){const full=sm.textContent;sm.replaceChildren(element('span','lblFull',full),element('span','lblShort',short.get(c)));sm.title=full}grid.append(f)}box.append(grid)};
+ const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'),sm=f.querySelector('small');if(sm&&short.has(c)){const full=sm.textContent;sm.replaceChildren(element('span','lblFull',full),element('span','lblShort',short.get(c)));sm.title=full}grid.append(f)}box.append(grid);box.append(sparkline())};
  draw();
  try{
   peakRows??=await get('/peaks-clubs.json');const p=(peakRows.rows||peakRows).find(r=>r[0]===id);
@@ -200,6 +200,20 @@ function profileTabs(){
  const h=location.hash.slice(1);showTab(OLD_TARGETS[h]||h||'overview',false);
 }
 // Overview: the last five results under the summary card.
+// Phones (review Dec 2026: the chart was pushed far down by text): the last 12 months of Elo as a small line
+// in the first screen, opening the rating history tab.
+function sparkline(){
+ const wrap=element('a','sparkLink','');wrap.href='#history';wrap.onclick=e=>{e.preventDefault();if(typeof showTab==='function')showTab('history',true);$('profileTabs')?.scrollIntoView({block:'start'})};
+ const last=(historyData||[]).at(-1);if(!last)return wrap;
+ const pts=historyData.filter(([w])=>w>=last[0]-52);if(pts.length<2)return wrap;
+ const v=pts.map(p=>p[1]/10),lo=Math.min(...v),hi=Math.max(...v),W=300,H=40,x=i=>(i/(pts.length-1)*W).toFixed(1),y=e=>(H-3-(hi===lo?.5:(e-lo)/(hi-lo))*(H-6)).toFixed(1);
+ const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');
+ const pl=document.createElementNS(ns,'polyline');pl.setAttribute('points',v.map((e,i)=>x(i)+','+y(e)).join(' '));svg.append(pl);
+ const d=v.at(-1)-v[0],r=eloStep(d);
+ wrap.append(element('span','sparkLabel',t('Elo, last 12 months','Elo, son 12 ay')),svg,element('span','sparkDelta '+(d>=0?'up':'down'),(r>=0?'+':'−')+Math.abs(r).toFixed(1).replace('.',atlasLocale==='tr'?',':'.')));
+ wrap.setAttribute('aria-label',t('Elo over the last 12 months: ','Son 12 ayda Elo: ')+(r>=0?'+':'−')+Math.abs(r).toFixed(1));
+ return wrap;
+}
 function renderRecentFive(){
  let box=$('recentFive');
  if(!box){box=element('section','recentFive','');box.id='recentFive';$('snapshot').after(box)}
@@ -312,11 +326,25 @@ function renderStaff(){
 const rowsAll=shownRows();
  for(const m of rowsAll){const slug=coachOf(m);if(!slug)continue;known++;
   if(!groups.has(slug))groups.set(slug,[]);groups.get(slug).push(m)}
- text('staffCoverage',term('coverage')+' · '+(coachCatalog?known+' / '+rowsAll.length:'—'));
+ text('staffCoverage',term('coverage')+' · '+(coachCatalog?known+' / '+rowsAll.length+(rowsAll.length?' ('+Math.round(known/rowsAll.length*100)+'%)':''):'—'));
+ // Two views (review Dec 2026: Şenol Güneş's spells at one club were one row): the career total per coach, or
+ // each spell apart. A spell ends when another coach's match comes in between, or after 180 days with no match
+ // of the club whose coach is known.
+ let view=$('staffView');
+ if(!view){view=element('div','staffView','');view.id='staffView';view.setAttribute('role','group');
+  for(const [k,en,tr] of [['career','Career total','Kariyer toplamı'],['spells','Spells','Dönemler']]){const b=element('button','',t(en,tr));b.type='button';b.dataset.view=k;b.onclick=()=>{staffView=k;renderStaff()};view.append(b)}
+  $('staffCoverage').after(view)}
+ for(const b of view.children)b.setAttribute('aria-pressed',String(b.dataset.view===staffView));
+ if(staffView==='spells'){groups.clear();const asc=[...rowsAll].sort((a,b)=>a[0].localeCompare(b[0]));let cur=null,lastDay=null,n=new Map();
+  for(const m of asc){const slug=coachOf(m);if(!slug)continue;
+   if(!cur||cur.slug!==slug||(Date.parse(m[0])-Date.parse(lastDay))>180*86400000){const k=(n.get(slug)||0)+1;n.set(slug,k);cur={slug,key:slug+'#'+k};groups.set(cur.key,[])}
+   groups.get(cur.key).push(m);lastDay=m[0]}
+  for(const [key] of groups){const [slug,k]=key.split('#');if(n.get(slug)<2)continue;groups.get(key).spell=+k}}
  const head=document.createElement('tr');for(const label of [term('coach'),term('observed'),...statsLabels()])head.append(element('th','',label));
  $('staffHead').replaceChildren(head);$('staffBody').replaceChildren();
  for(const [slug,games] of [...groups].sort((a,b)=>b[1].at(-1)[0].localeCompare(a[1].at(-1)[0]))){
-  const row=$('staffBody').insertRow();row.insertCell().append(coachPage(coachName(slug)||slug,slug,id));
+  const base=slug.split('#')[0],row=$('staffBody').insertRow(),c0=row.insertCell();c0.append(coachPage(coachName(base)||base,base,id));
+  if(games.spell)c0.append(element('small','spellTag',' · '+t(ordinalEn(games.spell)+' spell',games.spell+'. dönem')));
   const stats=coachStats(games,rates);for(const v of [games[0][0]+' — '+games.at(-1)[0],...statsValues(stats)])row.insertCell().textContent=v;markStats(row,stats);
  }
  sortTableBody($('staffBody'),[1,1,...statsLabels().map(()=>-1)]);
@@ -324,7 +352,8 @@ const rowsAll=shownRows();
  const body=$('staffBody'),phone=matchMedia('(max-width:740px)').matches;let more=$('staffMore');
  if(phone&&body.rows.length>5&&!staffAll){[...body.rows].slice(5).forEach(r=>r.hidden=true);if(!more){more=element('button','moreButton',t('Show all coaches','Tüm hocaları göster'));more.id='staffMore';more.onclick=()=>{staffAll=true;renderStaff()};body.closest('.scrollTable').after(more)}more.hidden=false}else if(more)more.hidden=true;
 }
-let staffAll=false;
+let staffAll=false,staffView='career';
+const ordinalEn=n=>n+(n%10===1&&n%100!==11?'st':n%10===2&&n%100!==12?'nd':n%10===3&&n%100!==13?'rd':'th');
 
 // Estimates published before kickoff (forecast log, since 20 Dec 2026): shown as they were, next to
 // the current model's recalculation. Keyed by date and opponent archive id.
