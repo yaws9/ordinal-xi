@@ -2,6 +2,13 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-21 (3. çalışma)
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi), 24 Ekim–19 Aralık arası günler tamam. Dakika başı sınır hatası sürüyor (son 12:15 UTC); 8 ve 10 Aralık yeniden denenecek.
+- **Denetim hatası "Current coach matches the provider" (7 kulüp) düzeltildi**, 69 maç kaynaklı dönemlerle yeniden atandı (`coach-merges.json` spans): Eyüpspor – Mustafa Dalcı 12 Ekim Göztepe maçından (Türkgün, Eyüpsultan Haber, AA); Gaziantep FK – Volkan Demirel 21 Kasım Gençlerbirliği maçından (Timeturk, İstiklal/AA); Iraklis – Walter Mazzarri 22 Ağustos'tan (Corriere dello Sport, sport-fm, agones); Kalamata – Panagiotis Christofileas 22 Ağustos'tan (Tharros, Fosonline); Kifisia – Sebastián Leto 30 Ağustos'tan (aek1924, SDNA, Gazzetta); Volos – Kostas Bratsos 23 Ağu–25 Eki, Juan Carlos Garrido 2 Kasım'dan (kulüp sitesi, in.gr, sport-fm).
+- **Sağlayıcı gecikmesi (`providerLag`):** Atromitos (Vokolos Kasım 2025'te ayrıldı, hoca Kerkez) ve Kifisia (Panagiotaras değil, Leto).
+- **Sonuç:** eklenmedi; denetim tüm lig haftalarını ve biten maçları kapsanmış gösteriyor.
+- **Açık:** "The Daily Ordinal misses 1 result": Worker simülasyonu yalnızca Top 10 liglerindeki sonuçla hemen, diğer sonuçlarda 150 dakikada bir başlatıyor (`kick.mjs`), denetim ise 60 dakika bekliyor. Veri hatası değil, kod değiştirilmedi. Yeni hocası resmî olmayanlar: Volos (Garrido 21 Ara'da ayrıldı, Pantelidis favori), Lecce (Liverani adı geçiyor). Iraklis'te Mazzarri'nin ayrılığı yalnızca bir başlıkta. Elche – Coudet'nin ilk maçı oynanmadı.
+
 ## 2026-12-21 (2. çalışma)
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23, son başarılı çağrı 21 Aralık. Dakika başı sınır hatası sürüyor. Günlük D1 okuma sınırı 20 Aralık'ta aşılmıştı (24 saatte 6,7 milyon satır, sınır 5 milyon), gece sıfırlandı; durum çıktısında artık veritabanı hatası yok.
 - **Meksika boşluğu kendiliğinden dolmayacaktı:** imleç yalnızca `gapFloor()` tarihine (şu an 2026-11-17) kadar geri gider ve onu geçtiği için durdu. Canlı tekrar da arşivin son Meksika maçından (11 Aralık) eski sonuçları siler; bu yüzden `manual-results.mjs` burada işe yaramaz. Apertura 2026'nın eksik 119 maçı (17 Temmuz–23 Ekim) arşiv kaynağına, `verified-current-results.csv`'ye yazıldı. **Sitede bir sonraki arşiv yeniden kurulumunda (1 Ocak) görünür.**

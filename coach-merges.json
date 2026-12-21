@@ -995,6 +995,55 @@
    "2026-12-05",
    "rasmus-bertelsen",
    "Randers: Rasmus Bertelsen, head coach since 23 Mar 2023, still in post on 2 Nov and 4 Dec 2026: https://en.wikipedia.org/wiki/Rasmus_Bertelsen ; https://campo.dk/2026/11/02/randers-boss-er-sikker-bertelsen-er-den-rette-traener/ ; https://www.tipsbladet.dk/nyhed/superliga/superligatraener-afsloerer-transferplaner"
+  ],
+  [
+   "151b27270aa67814",
+   "2026-10-12",
+   "2026-12-12",
+   "mustafa-dalci",
+   "Eyüpspor: Pulat resigned after Fenerbahçe 8-0 (20 Sep), Dalcı appointed 29 Sep, first match 12 Oct v Göztepe: https://www.turkgun.com/futbol/super-ligde-7-hafta-kapaniyor-eyupspor-goztepeyi-konuk-ediyor/406222 ; https://www.eyupsultanhaber.com/eyupspor-goztepe-karsisinda-tutunamadi-0-4/12212 ; https://www.aa.com.tr/tr/spor/goztepe-deplasmanda-eyupsporu-farkli-yendi/4086543"
+  ],
+  [
+   "aa5c2fe08729e795",
+   "2026-11-21",
+   "2026-12-14",
+   "volkan-demirel",
+   "Gaziantep FK: Demirel signed 16 Nov, first match 21 Nov at Gençlerbirliği: https://www.timeturk.com/genclerbirligi-volkan-demirelli-gaziantep-fkyi-1-0-yendi ; https://www.istiklal.com.tr/spor/volkan-demirel-gaziantep-fkde-kariyerinin-en-kotu-baslangicini-yapti-1112652h"
+  ],
+  [
+   "ca9e8e1a3e8ca699",
+   "2026-08-22",
+   "2026-12-12",
+   "walter-mazzarri",
+   "Iraklis: Mazzarri from the opener (AEK 4-0, 22 Aug) to Aris 12 Dec: https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/08/22-150724793/esordio_da_incubo_per_mazzarri_in_grecia_il_suo_iraklis_travolto_dall_aek_di_jovic ; https://www.sport-fm.gr/article/5167146 ; https://agones.gr/news/145052/matsari_meta_tin_itta_apo_ton_ari_san_na_fobithikame"
+  ],
+  [
+   "01fa6e515df838e8",
+   "2026-08-22",
+   "2026-12-12",
+   "panagiotis-christofileas",
+   "Kalamata: Christofileas from the opener (Aris 2-3, 22 Aug), OFI 18 Oct, Panaitolikos 12 Dec: https://www.tharrosnews.gr/2026/08/kalamata-aris-2-3-sigklonistiki-premiera-me-pikro-finale/ ; https://www.fosonline.gr/podosfairo/superleague/article/393890/xristofileas-theloyme-na-vazoyme-gkol-kai-na-prosferoyme-theama ; https://www.fosonline.gr/podosfairo/superleague/article/398633/xristofileas-vriskoyme-ton-tropo-na-kanoyme-kathe-paixnidi-dyskolo"
+  ],
+  [
+   "941d5883e665d823",
+   "2026-08-30",
+   "2026-12-14",
+   "sebastian-leto",
+   "Kifisia: Leto, head coach since summer 2024, AEK 30 Aug to OFI 14 Dec: https://www.aek1924.gr/2026/08/31/leto-mporoysame-na-eichame-kerdisei-vasei-eykairion/ ; https://www.sdna.gr/podosfairo/1467205_o-palios-einai-argentinos-makrobioteros-proponitis-sto-protathlima-o-leto ; https://www.gazzetta.gr/football/superleague/2595230/leto-mpikame-me-lathos-nootropia-sto-deytero-imihrono-kai-plirosame"
+  ],
+  [
+   "1dc3f5044c253147",
+   "2026-08-23",
+   "2026-10-25",
+   "kostas-bratsos",
+   "Volos: Bratsos from the opener (OFI, 23 Aug) until he left after Panathinaikos 25 Oct: https://www.sport-fm.gr/article/5143167 ; https://www.getgreece.com/sports/volos-part-ways-with-bratsos-and-hire-garrido ; https://migrantesdelbalon.com/juan-carlos-garrido-septimo-entrenador-espanol-volos/"
+  ],
+  [
+   "1dc3f5044c253147",
+   "2026-11-02",
+   "2026-12-13",
+   "juan-carlos-garrido",
+   "Volos: Garrido appointed 26 Oct, contract ended 21 Dec: https://www.volosfc.com/o-juan-carlos-garrido-neos-proponitis-toy-voloy-elabet/ ; https://www.in.gr/2026/12/13/sports/football/gkarido-kleidi-tou-agona-i-kokkini-sta-prota-lepta ; https://inpaok.com/927512/telos-apo-ton-volo-o-gkarido/"
   ]
  ],
  "names": {
@@ -1035,7 +1084,10 @@
   "mateusz-stolarski": "Mateusz Stolarski",
   "klaus-schmidt": "Klaus Schmidt",
   "miroslav-klose": "Miroslav Klose",
-  "leonidas-vokolos": "Leonidas Vokolos"
+  "leonidas-vokolos": "Leonidas Vokolos",
+  "panagiotis-christofileas": "Panagiotis Christofileas",
+  "sebastian-leto": "Sebastián Leto",
+  "kostas-bratsos": "Kostas Bratsos"
  },
  "standin_max_run": 2,
  "providerLag": {
@@ -1199,6 +1251,18 @@
    "provider": "Giovanni van Bronckhorst",
    "ours": "Sipke Hulshoff",
    "source": "Van Bronckhorst resigned 15 Dec, Hulshoff interim: https://nltimes.nl/2026/12/15/giovanni-van-bronckhorst-steps-feyenoord-coach-11-games-without-win ; https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-sipke-hulshoff-interim-trainer-opvolger-giovanni-van-bronckhorst",
+   "checked": "2026-12-21"
+  },
+  "117572160e687ba8": {
+   "provider": "L. Vokolos",
+   "ours": "Dušan Kerkez",
+   "source": "https://www.tanea.gr/2025/11/15/sports/o-ntousan-kerkez-einai-kai-episima-o-neos-proponitis-tou-atromitou/ ; https://www.tanea.gr/2026/04/24/sports/football/atromitos-ananeose-ton-ntousan-kerkez-gia-tin-epomeni-sezon/ ; coach on 16 Dec: https://www.protothema.gr/sports/article/1926457/kerkez-paixame-sta-isia-mia-megali-omada-me-megalo-batzet/",
+   "checked": "2026-12-21"
+  },
+  "941d5883e665d823": {
+   "provider": "N. Panagiotaras",
+   "ours": "Sebastián Leto",
+   "source": "Leto, head coach since summer 2024, AEK 30 Aug to OFI 14 Dec: https://www.aek1924.gr/2026/08/31/leto-mporoysame-na-eichame-kerdisei-vasei-eykairion/ ; https://www.sdna.gr/podosfairo/1467205_o-palios-einai-argentinos-makrobioteros-proponitis-sto-protathlima-o-leto ; https://www.gazzetta.gr/football/superleague/2595230/leto-mpikame-me-lathos-nootropia-sto-deytero-imihrono-kai-plirosame",
    "checked": "2026-12-21"
   }
  }
