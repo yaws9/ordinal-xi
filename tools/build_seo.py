@@ -235,7 +235,7 @@ def main(live_path=None):
         place = country_name(country) if mode == 'clubs' else 'national team'
         if e is not None:
             sentence.insert(0, f'{shown} ({place}) has an Elo rating of {e:.1f}' + (f', {league_rank[tid][1]} in {competition_name(league_rank[tid][0])}' if tid in league_rank else '') + '.')
-        snap_html = ('<p class="snapHeadline">' + esc(' '.join(sentence)) + '</p>' if sentence else '') + '<div class="snapGrid">' + ''.join(
+        snap_html = ('<p class="snapHeadline">' + esc(' '.join(sentence)) + '</p>' if sentence else '') + '<div class="snapGrid" data-static>' + ''.join(
             f'<div class="snapFact"><small>{esc(a)}</small><strong>{esc(b)}</strong><span>{esc(c)}</span></div>' for a, b, c in facts) + '</div>'
         head = '<tr>' + ''.join(f'<th>{h}</th>' for h in ['Date', 'Opponent', 'Competition', 'Venue', 'Score', 'Elo Δ']) + '</tr>'
         body = ''

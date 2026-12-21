@@ -460,6 +460,18 @@ function siteMenu(){
 const PROVIDER_LEAGUE={39:'england',40:'england-2',41:'england-3',42:'england-4',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey',94:'portugal',88:'netherlands',144:'belgium',179:'scotland',262:'mexico',71:'brazil',128:'argentina',307:'saudi-arabia',233:'egypt',345:'czech-republic',119:'denmark',106:'poland',207:'switzerland',197:'greece',218:'austria',103:'norway',113:'sweden',292:'korea-republic',253:'united-states',188:'australia',210:'croatia',271:'hungary',283:'romania',333:'ukraine',286:'serbia',239:'colombia',242:'ecuador',383:'israel',318:'cyprus',172:'bulgaria',332:'slovakia',373:'slovenia',265:'chile',281:'peru',268:'uruguay',250:'paraguay',344:'bolivia',299:'venezuela',2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
 // Elo club id -> profile slug, from /slugs.json (built at deploy).
 let clubSlugs=null;const loadClubSlugs=()=>clubSlugs||(clubSlugs=fetch('/slugs.json').then(r=>r.ok?r.json():{}).then(j=>j.clubs||{}).catch(()=>({})));
+// Turkish suffixes after a number depend on how it is read aloud (2018 'den, 1976 'dan, %96,4 'ünden):
+// the last spoken word decides, by vowel harmony and a hard final consonant.
+const TR_UNITS=['sıfır','bir','iki','üç','dört','beş','altı','yedi','sekiz','dokuz'],TR_TENS=['','on','yirmi','otuz','kırk','elli','altmış','yetmiş','seksen','doksan'];
+function trLastWord(text){const m=String(text).match(/(\d[\d.]*)(?:,(\d+))?\D*$/);if(!m)return 'bir';
+ if(m[2]!=null){const d=m[2].replace(/0+$/,'');if(!d)return 'sıfır';return d.length>=2&&d.at(-1)==='0'?TR_TENS[+d.at(-2)]:TR_UNITS[+d.at(-1)]||'sıfır'}
+ const n=m[1].replace(/\./g,'');if(/^0+$/.test(n))return 'sıfır';const r=n.split('').reverse();
+ if(+r[0])return TR_UNITS[+r[0]];if(+r[1])return TR_TENS[+r[1]];if(+r[2])return 'yüz';if(n.length<=6)return 'bin';return 'milyon'}
+const trVowel=w=>(w.match(/[aeıioöuü]/g)||['e']).at(-1);
+// ablative: 2018'den, 1976'dan, 2013'ten
+function trFrom(text){const w=trLastWord(text),v=trVowel(w),hard=/[fsştkçhp]$/.test(w);return "'"+(hard?'t':'d')+('eiöü'.includes(v)?'en':'an')}
+// possessive + ablative: %96,4'ünden, %96,0'ından, %50'sinden
+function trOfFrom(text){const w=trLastWord(text),v=trVowel(w),vow=/[aeıioöuü]$/.test(w),h={a:'ı',ı:'ı',o:'u',u:'u',e:'i',i:'i',ö:'ü',ü:'ü'}[v];return "'"+(vow?'s':'')+h+'n'+('eiöü'.includes(v)?'den':'dan')}
 // One rounding for every Elo change on the site (one decimal, the same for gains and losses; raw values
 // are never rounded twice). Review Dec 2026: +11.4 on Live, +11.5 elsewhere for the same match.
 const eloStep=x=>x==null||!isFinite(x)?x:Math.sign(x)*Math.round(Math.abs(x)*10+1e-9)/10;
@@ -610,7 +622,7 @@ function openSearch(){
   const out=chromeEl('div','searchResults');out.setAttribute('role','listbox');out.setAttribute('aria-live','polite');
   box.append(input,close);dlg.append(box,out);document.body.append(dlg);
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-  const labels={club:t('Clubs','Kulüpler'),nation:t('National teams','Millî takımlar'),coach:t('Coaches','Hocalar'),league:t('Leagues & cups','Ligler ve kupalar')};
+  const labels={club:t('Clubs','Kulüpler'),nation:t('National teams','Millî takımlar'),coach:t('Coaches','Teknik direktörler'),league:t('Leagues & cups','Ligler ve kupalar')};
   const render=async()=>{
    const items=await loadSearchData(),q=input.value;out.replaceChildren();
    if(!searchFold(q)){out.append(chromeEl('p','searchHint',t('Type a name. Short forms work: GS, FB, BJK, Man Utd, Barça, PSG. Press / anywhere to search.','Bir isim yaz. Kısaltmalar da çalışır: GS, FB, BJK, Man Utd, Barça, PSG. Her sayfada / tuşuyla arama açılır.')));return}

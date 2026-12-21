@@ -103,7 +103,7 @@ function labels(){
  $('nav').innerHTML='<a href="/" class="'+(!national?'current':'')+'">'+t('Clubs','Kulüpler')+'</a><a href="/nations/" class="'+(national?'current':'')+'">'+t('National teams','Millî takımlar')+'</a><a href="/sim/">'+t('Season simulation','Sezon simülasyonu')+'</a><a href="/peaks/">'+t('All-time highs','Tüm zamanların zirveleri')+'</a><a href="#directory">'+t('Leagues','Ligler')+'</a>';
  $('nav').lastChild.onclick=e=>{e.preventDefault();$('directory').scrollIntoView({behavior:'smooth'})};
  $('nav').append(archiveLink(term('cups'),'/cups/'),archiveLink(term('coaches'),'/coaches/'),archiveLink(term('live'),'/live/'),archiveLink(atlasTranslate('World football','Dünya futbolu'),'/world/'));
- put('chartTitle',t('Elo timeline','Elo zaman çizelgesi'));put('rankTitle',term('eloPower'));put('team',t('Team','Takım'));put('leagueTitle',t('League directory','Ligler'));put('favTitle',t('My favorites','Favorilerim'));put('more',t('Show more teams','Daha fazla takım'));put('simTitle',t('Match scenario','Maç senaryosu'));put('neutralText',t('Neutral ground','Tarafsız saha'));put('method',t('Method and archive coverage','Yöntem ve arşiv kapsamı'));put('add',t('+ Compare teams','+ Takım karşılaştır'));
+ put('chartTitle',t('Elo timeline','Elo geçmişi'));put('rankTitle',term('eloPower'));put('team',t('Team','Takım'));put('leagueTitle',t('League directory','Ligler'));put('favTitle',t('My favorites','Favorilerim'));put('more',t('Show more teams','Daha fazla takım'));put('simTitle',t('Match scenario','Maç senaryosu'));put('neutralText',t('Neutral ground','Tarafsız saha'));put('method',t('Method and archive coverage','Yöntem ve arşiv kapsamı'));put('add',t('+ Compare teams','+ Takım karşılaştır'));
  $('search').placeholder=matchMedia('(max-width:440px)').matches?t('Search','Ara'):t('Search ranking','Sıralamada ara');$('search').setAttribute('aria-label',$('search').placeholder);$('findTeam').placeholder=t('Search all archive teams','Tüm arşivde takım ara');$('findTeam').setAttribute('aria-label',$('findTeam').placeholder);
  renderLeagueDirectory();
  const table=$('rows').closest('table');
@@ -256,7 +256,7 @@ function renderBoard(){oiHead();loadOI();
  if(!place&&r[1]){const small=document.createElement('small');small.textContent=leagues[r[1]]||competitionName(clubCountry(r[6],r[1]));cell.append(small)}
  row.insertCell().textContent=r[2].toFixed(1);
  {const oc=row.insertCell(),v=oiOf(r);oc.className='oiCol';if(v!=null){oc.textContent=v.toFixed(1);if(v>=99)oc.classList.add('oiTop');const nm=window.displayName?displayName(r[0]):r[0],since=oiSince.get(r[6])||1976;
-  oc.title=v>=100?t(nm+' is stronger today than in any week on record since '+since,nm+' bugün '+since+'\'dan beri kayıtlı bütün haftalarından güçlü'):t(nm+' is stronger today than in '+v.toFixed(1)+'% of its weeks on record since '+since,nm+' bugün '+since+'\'dan beri kayıtlı haftalarının %'+v.toFixed(1).replace('.',',')+'\'inden güçlü')}}
+  oc.title=v>=100?t(nm+' is stronger today than in any week on record since '+since,nm+' bugün '+since+trFrom(since)+' beri kayıtlı bütün haftalarından güçlü'):t(nm+' is stronger today than in '+v.toFixed(1)+'% of its weeks on record since '+since,nm+' bugün '+since+trFrom(since)+' beri kayıtlı haftalarının %'+v.toFixed(1).replace('.',',')+trOfFrom(v.toFixed(1).replace('.',','))+' daha güçlü')}}
  insertFormCells(row,forms[r[6]]);
  row.insertCell().append(starButton(r[6]));
  row.classList.add('rankRow');row.onclick=e=>{if(e.target.closest('a,button')||!matchMedia('(max-width:740px)').matches)return;toggleRankDetail(row,r,forms[r[6]])};
@@ -365,8 +365,8 @@ function homeIntro(){
  fetch('/method/backtest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
   p.textContent=mode==='nations'?t('National teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi\'nden millî takımlar. Her maçtan sonra güncellenir.')
-   :!a?t('Elo ratings since 1976, updated after every result.','1976\'dan bu yana Elo puanları, her sonuçtan sonra güncellenir.'):t(n(a.clubs)+' clubs, '+n(a.clubMatches)+' matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana '+n(a.clubMatches)+' maç. Her sonuçtan sonra güncellenir.');
-  if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations')p.textContent=t(n(a.clubs)+' clubs since '+a.firstYear,n(a.clubs)+' kulüp, '+a.firstYear+'\'dan bu yana');
+   :!a?t('Elo ratings since 1976, updated after every result.','1976\'dan bu yana Elo puanları, her sonuçtan sonra güncellenir.'):t(n(a.clubs)+' clubs, '+n(a.clubMatches)+' matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulüp, '+a.firstYear+trFrom(a.firstYear)+' bu yana '+n(a.clubMatches)+' maç. Her sonuçtan sonra güncellenir.');
+  if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations')p.textContent=t(n(a.clubs)+' clubs since '+a.firstYear,n(a.clubs)+' kulüp, '+a.firstYear+trFrom(a.firstYear)+' bu yana');
   // Phones: the table's date line moves up here (one line less above the first club).
   if(matchMedia('(max-width:740px)').matches&&mode!=='nations'){const sp=document.createElement('span');sp.id='introDate';p.prepend(sp);if(window.__eloDate)sp.textContent=window.__eloDate.slice(3)+' · '}   // the date first: a cut line loses the club count, not the date
   document.getElementById('readTable')?.remove();   // the static copy is replaced by the translated one
@@ -483,7 +483,7 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
    document.querySelector('main').prepend(bar);
    // Rankings tab: the chart, its insights and the league directory fold behind one button.
    const chart=document.querySelector('main>.chartcard');if(chart&&!document.getElementById('moreToggle')){const b2=document.createElement('button');b2.type='button';b2.id='moreToggle';b2.className='moreToggle';
-    const lab=()=>b2.textContent=document.body.classList.contains('showMore')?atlasTranslate('Hide the Elo timeline and league directory','Elo zaman çizelgesini ve lig dizinini gizle'):atlasTranslate('Show the Elo timeline and league directory','Elo zaman çizelgesini ve lig dizinini göster');
+    const lab=()=>b2.textContent=document.body.classList.contains('showMore')?atlasTranslate('Hide the Elo timeline and league directory','Elo geçmişini ve lig dizinini gizle'):atlasTranslate('Show the Elo timeline and league directory','Elo geçmişini ve lig dizinini göster');
     document.getElementById('leagueTitle')?.closest('section')?.classList.add('leagueDirectory');b2.onclick=()=>{document.body.classList.toggle('showMore');lab();if(document.body.classList.contains('showMore'))window.dispatchEvent(new Event('resize'))};lab();
     // Below the ranking, not above it: the timeline and directory are for a second look.
     const layout=document.querySelector('main>.layout');layout.after(b2);b2.after(chart);const ins=document.getElementById('insights');if(ins)chart.after(ins)}

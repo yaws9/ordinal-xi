@@ -63,7 +63,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
    (q?row(t('Ordinal Index','Ordinal Endeksi'),eB!=null?ordinalIndexOf(q,eB):null,eA!=null?ordinalIndexOf(q,eA):null,x=>x.toFixed(1)):''))+
    row(t('League points','Lig puanı'),B?.points,A?.points,x=>String(x))+
    row(t('Expected final points','Beklenen sezon puanı'),B?.expectedPoints,A?.expectedPoints,x=>x.toFixed(1))+
-   row(t('Most likely place','En olası sıra'),B?.likely,A?.likely,x=>x+'.',-1);
+   row(t('Most likely finish','En olası sıra'),B?.likely,A?.likely,x=>x+'.',-1);
   for(const g of groups){const sum=o=>o?.zoneOdds?(s.zones||[]).filter(z=>g.key==='title'?false:ZK.zoneKind(z.label)===g.key).reduce((a,z)=>a+(o.zoneOdds[z.label]||0),0):null;
    const val=o=>g.key==='title'?(o?.title??null):sum(o);
    if(g.key==='champions'&&g.ranks.join()==='1')continue;   // same as the title row

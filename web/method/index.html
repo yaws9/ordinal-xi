@@ -5,7 +5,7 @@
 <script>
 document.addEventListener('DOMContentLoaded',async()=>{
  const t=atlasTranslate;languageControl();document.title='Ordinal XI | '+t('Method & accuracy','Yöntem ve isabet');
- document.getElementById('nav').innerHTML='<a href="/">'+t('Clubs','Kulüpler')+'</a><a href="/coaches/">'+t('Coaches','Hocalar')+'</a>';
+ document.getElementById('nav').innerHTML='<a href="/">'+t('Clubs','Kulüpler')+'</a><a href="/coaches/">'+t('Coaches','Teknik direktörler')+'</a>';
  document.getElementById('heading').textContent=t('Method & accuracy','Yöntem ve isabet');
  const d=await (await fetch('/method/backtest.json')).json();
  const exp=await fetch('/method/experiments.json').then(r=>r.ok?r.json():null).catch(()=>null);

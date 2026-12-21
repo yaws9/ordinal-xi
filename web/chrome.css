@@ -363,3 +363,61 @@ body>header:not(.siteHeader):has(#back){padding-bottom:33px}
 .prematch-note.late{color:#8a4b2f}
 .probTag.late{color:#8a4b2f}
 .baseT tr.me td{font-weight:600}
+/* ---------------------------------------------------------------------------------------------
+   Fewer boxes (apple-design skill and review, Dec 2026): sections are separated by space and one hairline,
+   hierarchy comes from size, weight and leading together. Surfaces stay only where people work: the
+   ranking table and the dark chart panel.
+   --------------------------------------------------------------------------------------------- */
+:root{--rule:#dfe4dc}
+.side,.board.lower{background:transparent;border:0;border-top:1px solid var(--rule);border-radius:0;padding:18px 0 4px;box-shadow:none}
+.side h2,.board.lower h2{font:600 19px/1.2 var(--serif,Georgia,serif);letter-spacing:-.005em;margin:0 0 12px;color:#173b32}
+/* Team snapshot: one strip of figures between hairlines, no cards. */
+.snapGrid{gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.snapGrid .snapFact{background:transparent;border:0;border-radius:0;padding:14px 18px 14px 0;margin-left:18px;border-left:1px solid var(--rule)}
+.snapGrid .snapFact:first-child{margin-left:0;border-left:0}
+.snapFact small{font-size:12.5px;letter-spacing:.01em}
+@media(min-width:741px){.snapGrid{grid-template-columns:1.35fr repeat(auto-fit,minmax(120px,1fr))}.snapGrid .snapFact:first-child{grid-column:auto}}
+@media(max-width:740px){
+ /* Phone: Elo, Europe, country, last 10 in one row; the rest as quiet lines below. */
+ .snapGrid{grid-template-columns:repeat(4,1fr)}
+ .snapGrid .snapFact{padding:10px 0 10px 8px;margin-left:0;min-width:0}
+ .snapGrid .snapFact:first-child{grid-column:auto;padding-left:0}
+ .snapGrid .snapFact:nth-child(-n+4) span{display:none}
+ .snapGrid .snapFact:nth-child(-n+4) small{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .snapGrid .snapFact:nth-child(-n+4) strong,.snapGrid .snapFact:first-child strong{font-size:21px;line-height:1.15;white-space:nowrap}
+ .snapGrid .snapFact:nth-child(n+5){grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 8px;padding:8px 0;border-left:0;border-top:1px solid var(--rule)}
+ .snapGrid .snapFact:nth-child(n+5) strong{font-size:17px}
+ .snapGrid .snapFact:nth-child(n+5) small{min-width:9.5em}
+ .snapGrid .snapFact:nth-child(n+5) span{flex-basis:100%;font-size:12px}
+ .recentFive .recentList{display:none}
+ .formChips{display:flex;gap:6px}
+ .formChips .chip{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0;border-radius:6px;background:#fff;border:1px solid var(--rule)}
+ .formChips .chip b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:4px;color:#fff;font:700 12px var(--sans,Arial,sans-serif)}
+ .formChips .chip small{font-size:12.5px;color:#173b32;font-variant-numeric:tabular-nums}
+ .formChips .resW b{background:#2f6b4c}.formChips .resD b{background:#8a958f}.formChips .resL b{background:#a2483a}
+}
+@media(min-width:741px){.formChips{display:none}}
+.recentList{background:transparent;border:0;border-top:1px solid var(--rule)}
+.recentList li{border-bottom:1px solid var(--rule)}
+@media(max-width:740px){.snapFact small[data-short]{font-size:0}.snapFact small[data-short]::after{content:attr(data-short);font-size:11px}}
+/* The build's static snapshot (for search engines) holds the size of the one profile.js draws. */
+.snapshot:has(.snapGrid[data-static]){height:153px;overflow:hidden}
+@media(max-width:740px){.snapshot:has(.snapGrid[data-static]){height:200px}#recentFive:empty{min-height:112px}}
+/* Between the phone menu (≤1060 px) and wide screens the header had no room: the last menu items slid under
+   the search button. Here it is compact: no tagline, search as an icon, short language and scope selects. */
+@media(min-width:741px) and (max-width:1279px){
+ .siteHeader .brandText small{display:none}
+ .siteHeader .siteTop{gap:16px}
+ .siteHeader .mainnav>ul{gap:2px}
+ .siteHeader .mainnav>ul>li>a{padding-inline:9px;font-size:14.5px}
+ .searchButton{width:38px;padding:0;justify-content:center}.searchButton span{display:none}
+ .siteHeader .siteTools #lang{width:84px}
+ .siteHeader .siteTools #statScope{max-width:7.5em}
+}
+/* Phones: the form column says only "Form"; its window is in the picker above the table (review Dec 2026:
+   "Form · 10" was cut at 360 px). */
+@media(max-width:740px){
+ #rankings th.formColumn .sortHead{font-size:0}
+ #rankings th.formColumn .sortHead::before{content:'Form';font-size:13px}
+ #rankings th.formColumn .sortHead::after{font-size:13px}
+}
