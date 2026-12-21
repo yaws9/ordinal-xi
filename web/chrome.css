@@ -457,7 +457,7 @@ tbody[data-static],.snapshot:has(.snapGrid[data-static])>*{visibility:hidden;ani
  /* its place is held until the Daily arrives, so the ranking does not move */
  /* Story of the day (review Dec 2026: the headline was cut to a few letters): its own two-line card under the
     heading, the full headline, kept within the first-row limit of tools/mobile.mjs. */
- #dailyStrip.dailyCard{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow:hidden;margin:3px 0 0;padding:5px 10px;font-size:14.5px;line-height:17px;background:#fff;border-left:3px solid #c9a45c;color:#173b32;text-decoration:none}
+ #dailyStrip.dailyCard{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow:hidden;margin:0;padding:4px 10px;font-size:14.5px;line-height:17px;background:#fff;border-left:3px solid #c9a45c;color:#173b32;text-decoration:none}
  #dailyStrip.dailyCard b{font:700 12px/17px var(--sans,Arial,sans-serif);letter-spacing:.06em;text-transform:uppercase;color:#7a5a1e;margin-right:4px}
 }
 .liveCount{font-variant-numeric:tabular-nums;color:#a2483a;font-weight:700}
@@ -483,3 +483,9 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
 .staffView button{padding:6px 12px;border:0;background:#fff;color:#173b32;font:500 13.5px var(--sans,Arial,sans-serif);cursor:pointer}
 .staffView button[aria-pressed="true"]{background:#173b32;color:#fff}
 .spellTag{color:#59665f;font-size:12px}
+@media(max-width:740px){
+ /* Ranking tab with the story card: the date line keeps only the date (one line), and the card's place is held
+    before the Daily arrives, so the first club row stays within the mobile.mjs limit and nothing moves. */
+ body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings) .introCount{display:none}
+ body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings):not(:has(#dailyStrip))>.intro{margin-bottom:55px}
+}

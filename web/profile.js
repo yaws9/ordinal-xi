@@ -68,8 +68,9 @@ async function selectYear(){
  if(feedPending){feedPending=false;feedDone(feedFailed)}
  if(!latestYear())feedDone(false);
 }
+let snapPromise=null;
 function renderSummary(){
- renderSnapshot();
+ snapPromise=renderSnapshot();
  const metrics=$('metrics');metrics.replaceChildren();
  if(points.length){
  const last=points.filter(p=>p[0]!==liveWeek).at(-1)||points.at(-1),highest=points.reduce((a,b)=>b[1]>a[1]?b:a),lowest=points.reduce((a,b)=>b[1]<a[1]?b:a);
@@ -370,7 +371,9 @@ async function loadPublishedForecasts(){
 let waitingFeed=false,feedTimer=null,feedPending=false,feedFailed=false;
 function feedWait(){waitingFeed=true;document.body.classList.add('feedWait');feedTimer=setTimeout(()=>feedDone(true),8000)}
 function feedDone(failed){
- if(!waitingFeed)return;waitingFeed=false;clearTimeout(feedTimer);document.body.classList.remove('feedWait');
+ if(!waitingFeed)return;waitingFeed=false;clearTimeout(feedTimer);
+ // the snapshot's later rows (title odds, all-time high) come from further files: reveal when they are in, 2 s at most
+ Promise.race([Promise.resolve(snapPromise).catch(()=>{}),new Promise(r=>setTimeout(r,2000))]).then(()=>document.body.classList.remove('feedWait'));
  if(failed&&!feedState?.live&&!$('feedNote')&&asOf){const n=element('p','feedNote',t('Live data unavailable: figures as of ','Canlı veri alınamadı: rakamlar şu tarihe göre: ')+new Date(asOf).toLocaleDateString(atlasLocale,{day:'numeric',month:'long',year:'numeric'})+'.');n.id='feedNote';$('snapshot').before(n)}
 }
 async function refreshTeamFeed(){
