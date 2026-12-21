@@ -71,7 +71,9 @@ async function performanceReport(env){
  const pendingByModel={};for(const r of matches)if(r.st==='published'||r.st==='inPlay'||r.st==='awaiting')pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
  const list=matches.filter(r=>r.st==='scored').map(r=>{const o=r.hg>r.ag?0:r.hg===r.ag?1:2,p=[r.ph,r.pd,r.pa];return {day:r.day,lg:r.lg,league:r.league,country:r.country,home:r.home,away:r.away,score:r.hg+'–'+r.ag,p:p.map(x=>Math.round(x*1000)/1000),hit:p.indexOf(Math.max(...p))===o,brier:Math.round(p.reduce((s,x,i)=>s+(x-(i===o))**2,0)*1000)/1000}});
  return {generatedAt:new Date(now).toISOString(),earlierModelsAt:db?.generatedAt||null,pending:Object.values(pendingByModel).reduce((a,n)=>a+n,0),pendingByModel,states,shootouts:db?.shootouts||0,
-  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration,lateByModel:db.late||{},rule:db.rule}:{}),currentModels:cur.currentModels,current:cur.current,baselines:baselines(scored),matches:list};
+  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration,lateByModel:db.late||{},rule:db.rule}:{}),currentModels:cur.currentModels,current:cur.current,baselines:baselines(scored),matches:list,
+  // Every current-model estimate with its state, so a reader can see which matches are scored, waiting or left out, and why.
+  log:matches.map(r=>({id:r.id,date:r.date,league:r.league,country:r.country,home:r.home,away:r.away,st:r.st,score:r.hg!=null?r.hg+'–'+r.ag:null,published:r.published,locked:r.locked,p:[r.ph,r.pd,r.pa].map(x=>Math.round(x*1000)/1000)}))};
 }
 // A D1 failure (free-plan limit, outage) answers 503 JSON, never Cloudflare's error page.
 export async function dbRoute(request,env){

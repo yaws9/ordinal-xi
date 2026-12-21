@@ -331,6 +331,29 @@ try {
   }
 } catch (e) { recordBad.push('Records could not be checked: ' + e.message); }
 check('Records agree with the live Elo', recordBad, 'The team page shows max(archive peak, live Elo) as the all-time high; the daily lists use the same numbers.');
+// A Daily probability is the published one (review Dec 2026: the upset story printed the expected score, 23.2%,
+// where the pages showed a 13% chance of winning, from an estimate recorded after kickoff). The figure must be
+// the winner's 1X2 share of the stored estimate, rounded as the pages round it, and that estimate verified.
+const dailyProbBad = [];
+try {
+  const d = await get('/api/db/daily');
+  for (const h of (d.headlines || []).filter(h => h.kind === 'UPSET')) {
+    const fx = h.figure?.fixture, label = h.title?.en || h.en;
+    if (!fx) { dailyProbBad.push(`${label}: no match behind the figure`); continue; }
+    const day = (h.figure.date || '').slice(0, 10);
+    let m = null;
+    for (let k = 0; k < 9 && !m; k++) { const t = new Date(Date.now() - k * 86400000).toISOString().slice(0, 10); if (day && t !== day) continue;
+      try { m = ((await get('/api/fixtures?date=' + t)).fixtures || []).find(x => x.id === fx) || null; } catch {} }
+    if (!m?.prediction) { dailyProbBad.push(`${label}: match ${fx} or its estimate not found`); continue; }
+    const p = m.prediction, e = p.expectedHome, dd = 4 * p.drawRate * e * (1 - e), pr = [e - dd / 2, dd, 1 - e - dd / 2];
+    const q = pr.map(n => Math.floor(n * 100)), rest = 100 - q.reduce((a, b) => a + b, 0);
+    pr.map((n, i) => [n * 100 - q[i], i]).sort((a, b) => b[0] - a[0]).slice(0, rest).forEach(([, i]) => q[i]++);
+    const shown = m.goals.home > m.goals.away ? q[0] : q[2];
+    if (p.verified !== true) dailyProbBad.push(`${label}: the estimate was not locked before kickoff`);
+    if (String(h.figure.value) !== shown + '%') dailyProbBad.push(`${label}: Daily says ${h.figure.value}, the match pages show ${shown}%`);
+  }
+} catch (e) { dailyProbBad.push('Daily probabilities could not be checked: ' + e.message); }
+check('Daily probabilities match the pages and were locked before kickoff', dailyProbBad, 'Chance of winning = the 1X2 share of the stored estimate, never the expected score.');
 
 // 15. One Elo per club on every page: the team page, the rankings (live snapshot), the Ordinal Index
 // (same quantiles as the team page) and the daily stories must show the same rating.

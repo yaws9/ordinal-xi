@@ -62,7 +62,11 @@ async function selectYear(){
  asOf=snap.date;const end=Math.floor((Date.parse(asOf)-epoch)/weekMs);
  matches=allMatches.filter(m=>m[0]<=asOf);points=historyData.filter(([w])=>w<=end||latestYear());
  const url=new URL(location.href);url.searchParams.set('year',$('year').value);history.replaceState(null,'',url);
- limit=matchMedia("(max-width:740px)").matches?10:25;renderGraph();renderSummary();renderStaff();renderMatches();
+ limit=matchMedia("(max-width:740px)").matches?10:25;
+ if(feedPending&&feedState?.live&&latestYear()&&!liveAppended&&historyData?.length){const w=Math.floor((Date.parse(feedState.live.through)-epoch)/weekMs);if(w>historyData.at(-1)[0]){historyData.push([w,Math.round(feedState.live.elo*10)]);liveAppended=true;liveWeek=w;points=historyData.filter(([x])=>x<=end||latestYear())}}
+ renderGraph();renderSummary();renderStaff();renderMatches();
+ if(feedPending){feedPending=false;feedDone(feedFailed)}
+ if(!latestYear())feedDone(false);
 }
 function renderSummary(){
  renderSnapshot();
@@ -300,7 +304,7 @@ let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTim
  ({mergeProfileMatches}=await import('/profile-matches.mjs'));
  try{recentFixtures=(await get('/verified-results.json')).fixtures||[]}catch{}
  labels();
- $('year').replaceChildren(...meta[mode].slice().reverse().map(y=>new Option(y,y)));if(meta[mode].includes(q.get('year')))$('year').value=q.get('year');await selectYear();refreshTeamFeed();if(mode==='clubs')loadPublishedForecasts();setInterval(()=>{if(!document.hidden)refreshTeamFeed()},5*60000)})().catch(()=>{text('teamName',t('Profile unavailable','Takım profili bulunamadı'));$('back').href='/';text('back','Ordinal XI')});
+ $('year').replaceChildren(...meta[mode].slice().reverse().map(y=>new Option(y,y)));if(meta[mode].includes(q.get('year')))$('year').value=q.get('year');if(!national&&String($('year').value)===String(meta[mode].at(-1)))feedWait();refreshTeamFeed();await selectYear();if(mode==='clubs')loadPublishedForecasts();setInterval(()=>{if(!document.hidden)refreshTeamFeed()},5*60000)})().catch(()=>{text('teamName',t('Profile unavailable','Takım profili bulunamadı'));$('back').href='/';text('back','Ordinal XI')});
 
 function renderStaff(){
  text('staffTitle',term('coaches'));text('staffNote',term('formula')+' '+term('coachImpactFormula'));
@@ -330,6 +334,16 @@ async function loadPublishedForecasts(){
   published=new Map(d.forecasts.map(f=>{const home=f.hk===id;return [f.day+'|'+(home?f.ak:f.hk),{p:home?[f.ph,f.pd,f.pa]:[f.pa,f.pd,f.ph],model:f.model,at:f.at,ok:!f.ko||Date.parse(f.at)<=f.ko}]}));
   if(published.size&&matches)renderMatches();}catch{}
 }
+// First load (review Dec 2026): the archive's figures (last match, Son 10, form chips) were drawn and then
+// replaced by the live ones a moment later. In the current year the figures that the live feed changes stay
+// hidden, with their space kept, until the feed answers; if it does not within 8 s, they show with the date
+// of the data they come from.
+let waitingFeed=false,feedTimer=null,feedPending=false,feedFailed=false;
+function feedWait(){waitingFeed=true;document.body.classList.add('feedWait');feedTimer=setTimeout(()=>feedDone(true),8000)}
+function feedDone(failed){
+ if(!waitingFeed)return;waitingFeed=false;clearTimeout(feedTimer);document.body.classList.remove('feedWait');
+ if(failed&&!feedState?.live&&!$('feedNote')&&asOf){const n=element('p','feedNote',t('Live data unavailable: figures as of ','Canlı veri alınamadı: rakamlar şu tarihe göre: ')+new Date(asOf).toLocaleDateString(atlasLocale,{day:'numeric',month:'long',year:'numeric'})+'.');n.id='feedNote';$('snapshot').before(n)}
+}
 async function refreshTeamFeed(){
  try{
   const response=await fetch('/api/fixtures/team/'+mode+'/'+id);
@@ -337,8 +351,9 @@ async function refreshTeamFeed(){
   feedState=await response.json();recentFixtures=feedState.fixtures||recentFixtures;
   const live=feedState.live;
   if(live&&!liveAppended&&historyData?.length){const w=Math.floor((Date.parse(live.through)-epoch)/weekMs);if(w>historyData.at(-1)[0]){historyData.push([w,Math.round(live.elo*10)]);liveAppended=true;liveWeek=w;}}
-  if(matches){if(live&&latestYear()){points=historyData.filter(([w])=>w<=Math.floor((Date.parse(asOf)-epoch)/weekMs)||latestYear());renderGraph();renderSummary();}renderMatches();renderStaff();}
- }catch{feedState={error:'unavailable'};if(matches)renderMatches()}
+  if(matches){if(live&&latestYear()){points=historyData.filter(([w])=>w<=Math.floor((Date.parse(asOf)-epoch)/weekMs)||latestYear());renderGraph();renderSummary();}renderMatches();renderStaff();document.getElementById('feedNote')?.remove();feedDone(false)}
+  else feedPending=true;
+ }catch{feedState={error:'unavailable'};if(matches){renderMatches();feedDone(true)}else{feedPending=true;feedFailed=true}}
 }
 
 // Three letters for an opponent on the phone chips (review Dec 2026): the first distinctive word, so Bayer

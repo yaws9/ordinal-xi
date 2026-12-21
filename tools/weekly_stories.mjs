@@ -38,8 +38,8 @@ const upsets = week.map(a => {
   const homeWon = hg > ag, e = homeWon ? a.expectedHome : 1 - a.expectedHome;
   return {a, winner: homeWon ? h : aw, loser: homeWon ? aw : h, e, score: `${gh}-${ga}`, home: h};
 }).filter(Boolean).filter(u => TOP10.has(country(u.winner)) || TOP10.has(country(u.loser))).sort((x, y) => x.e - y.e).slice(0, 5);
-out.push('## Sürprizler (kazananın maç önü şansı en düşük)');
-for (const u of upsets) out.push(`- ${u.a.date}: ${link(u.winner)} ${u.score.split('-')[u.winner === u.home ? 0 : 1]}-${u.score.split('-')[u.winner === u.home ? 1 : 0]} ${link(u.loser)} — maç önü şans ${pct(u.e)}`);
+out.push('## Sürprizler (kazananın beklenen skoru en düşük; bu galibiyet ihtimali değildir, yayında sayfadaki 1X2 değerini kullan)');
+for (const u of upsets) out.push(`- ${u.a.date}: ${link(u.winner)} ${u.score.split('-')[u.winner === u.home ? 0 : 1]}-${u.score.split('-')[u.winner === u.home ? 1 : 0]} ${link(u.loser)} — beklenen skor ${pct(u.e)}`);
 
 // 2. Week's movers in the Top 10 leagues.
 const move = new Map();

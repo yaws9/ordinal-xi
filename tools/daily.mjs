@@ -59,12 +59,23 @@ const peaks = read('web/peaks-clubs.json').rows;
 const near = peaks.filter(p => eloNow.has(p[0]) && topFlight.has(p[0])).map(p => ({id: p[0], name: name.get(p[0]) || p[1], elo: +f1(eloNow.get(p[0])), peak: p[3], week: p[4], gap: +f1(p[3] - eloNow.get(p[0])), href: link(p[0])}))
   .filter(p => p.gap <= 15).sort((a, b) => a.gap - b.gap).slice(0, 6);
 
-// Upset of the week: the lowest pre-match chance that still won.
-const upsets = (live.clubs.applied || []).filter(a => a.date > weekAgo).map(a => {
-  const [, , , gh, ga] = a.fingerprint.split('|').map(Number);
-  if (gh === ga) return null;
-  const homeWon = gh > ga, chance = homeWon ? a.expectedHome : 1 - a.expectedHome;
-  return {winner: homeWon ? a.homeId : a.awayId, loser: homeWon ? a.awayId : a.homeId, score: homeWon ? `${gh}–${ga}` : `${ga}–${gh}`, chance, date: a.date};
+// Upset of the week: the lowest pre-match chance of winning that still won (review Dec 2026: this used the
+// expected score, win + half the draw, and estimates recorded after kickoff). Now the chance is the published
+// win probability, from the same stored estimate and the same rounding as the Live, match and team pages, and
+// only estimates locked before kickoff (verified) count.
+const wdl = (e, dr) => { const d = 4 * dr * e * (1 - e); return [e - d / 2, d, 1 - e - d / 2]; };
+const pct100 = p => { const q = p.map(n => Math.floor(n * 100)), rest = 100 - q.reduce((a, b) => a + b, 0);
+  p.map((n, i) => [n * 100 - q[i], i]).sort((a, b) => b[0] - a[0]).slice(0, rest).forEach(([, i]) => q[i]++); return q; };
+const FINISHED = new Set(['FT', 'AET']);
+const days = []; for (let t = now - 7 * DAY; t <= now; t += DAY) days.push(iso(t));
+const fixtures = (await Promise.all(days.map(d => get('/api/fixtures?date=' + d).then(x => x.fixtures || []).catch(() => [])))).flat();
+const seenFx = new Set(), lateUpsets = [];
+const upsets = fixtures.filter(m => !seenFx.has(m.id) && seenFx.add(m.id) && FINISHED.has(m.status) && m.prediction && m.goals?.home != null && m.goals.home !== m.goals.away).map(m => {
+  const p = m.prediction, homeWon = m.goals.home > m.goals.away, probs = wdl(p.expectedHome, p.drawRate), shown = pct100(probs);
+  const u = {winner: homeWon ? p.homeId : p.awayId, loser: homeWon ? p.awayId : p.homeId, score: homeWon ? `${m.goals.home}–${m.goals.away}` : `${m.goals.away}–${m.goals.home}`,
+    chance: homeWon ? probs[0] : probs[2], shown: homeWon ? shown[0] : shown[2], date: m.date.slice(0, 10), fixture: m.id, verified: p.verified === true};
+  if (!u.verified) lateUpsets.push(u);
+  return u.verified ? u : null;
 }).filter(u => u && name.get(u.winner) && name.get(u.loser) && (topFlight.has(u.winner) || topFlight.has(u.loser))).sort((a, b) => a.chance - b.chance);
 
 // Title races from this run of the simulation.
@@ -150,9 +161,9 @@ for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]
     [yrs >= 2 ? `${nm}: ${yrs} yıllık kayıtların en yüksek seviyesi` : `${nm} kayıtlarımızın en yüksek seviyesinde`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
     link(p[0]), p[0], {value: n1(e), label: 'Elo, club record', spark, name: nm});
 }
-if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
-  add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${pct(u.chance)} pre-match chance, the biggest surprise of the week.`],
-    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kazanma ihtimali ${pct(u.chance)} idi.`], link(u.winner), u.winner, {value: pct(u.chance), label: 'pre-match chance of winning'}); }
+if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0], sp = u.shown + '%';
+  add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${sp} chance of winning, locked before kickoff: the biggest surprise of the week.`],
+    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; başlamadan önce kilitlenen tahminde kazanma ihtimali %${u.shown} idi.`], link(u.winner), u.winner, {value: sp, label: 'chance of winning, locked before kickoff', fixture: u.fixture, date: u.date}); }
 // Match of the week: the highest match importance index among matches of the next 7 days. In a break
 // (winter, international weeks) the next rounds can be weeks away: then the biggest match of the next
 // 30 days is "the biggest upcoming match", dated, and nothing further ahead is a story.

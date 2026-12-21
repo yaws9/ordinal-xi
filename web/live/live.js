@@ -20,7 +20,7 @@ const day=()=>localDay(new Date());
 const errorLabels={provider_quota_exhausted:'API günlük istek limiti doldu.',provider_rate_limited:'API kısa süreli yoğun; birkaç dakika içinde yeniden denenecek.',provider_auth_failed:'API erişim anahtarı kabul edilmedi.',provider_plan_restricted:'API planı bu veriye erişim vermiyor.',provider_timeout:'Veri sağlayıcısı zamanında yanıt vermedi.',provider_unavailable:'Veri sağlayıcısına erişilemiyor.'};
 // The chosen date lives in the address (?date=YYYY-MM-DD), so a day can be shared or bookmarked.
 {const q=new URLSearchParams(location.search).get('date');el('date').value=/^\d{4}-\d{2}-\d{2}$/.test(q||'')?q:day();}el('date').max=localDay(new Date(Date.now()+7*86400000));
-let matches=[],lastData=null,inflight=false;
+let matches=[],liveNow=[],lastData=null,inflight=false;
 const live=new Set(['1H','HT','2H','ET','BT','P','LIVE']),finished=new Set(['FT','AET','PEN']),priority=[2,3,848,39,140,135,78,61,203,13];
 function node(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
 // Clubs in the Elo archive open their standard profile; other teams the world page (review Dec 2026).
@@ -44,7 +44,8 @@ function forecastNote(m,p){
 function teamCell(t,cls,eloId){const s=node('span','',cls);const a=document.createElement('a');a.href=teamHref(t,eloId);a.textContent=t.name;s.append(a);return s}
 function render(){
  const status=el('status').value,league=el('league').value,q=el('search').value.trim().toLocaleLowerCase(atlasLocale);
- const rows=matches.filter(m=>(!league||String(m.league.id)===league)&&(!q||[m.home.name,m.away.name,m.league.name,m.league.country].join(' ').toLocaleLowerCase(atlasLocale).includes(q))&&(status==='all'||(status==='live'?live.has(m.status):status==='finished'?finished.has(m.status):m.status==='NS')));
+ const pool=status==='live'?[...liveNow,...matches.filter(m=>!liveNow.some(x=>x.id===m.id)&&live.has(m.status))]:matches;
+ const rows=pool.filter(m=>(!league||String(m.league.id)===league)&&(!q||[m.home.name,m.away.name,m.league.name,m.league.country].join(' ').toLocaleLowerCase(atlasLocale).includes(q))&&(status==='all'||(status==='live'?live.has(m.status):status==='finished'?finished.has(m.status):m.status==='NS')));
  rows.sort((a,b)=>{const rank=m=>priority.includes(m.league.id)?priority.indexOf(m.league.id):100;return rank(a)-rank(b)||a.league.country.localeCompare(b.league.country)||a.league.id-b.league.id||a.date.localeCompare(b.date)});
  const groups=new Map();for(const m of rows){if(!groups.has(m.league.id))groups.set(m.league.id,[]);groups.get(m.league.id).push(m)}
  el('scores').replaceChildren();
@@ -61,7 +62,14 @@ function render(){
 async function refresh(){
  if(inflight||document.hidden)return;inflight=true;el('refresh').disabled=true;
  try{const [Y,M,D]=el('date').value.split('-').map(Number),start=new Date(Y,M-1,D).getTime(),utc=[...new Set([new Date(start).toISOString().slice(0,10),new Date(start+86399999).toISOString().slice(0,10)])];
- const parts=await Promise.all(utc.map(u=>fetch('/api/fixtures?date='+u).then(r=>{if(!r.ok)throw Error();return r.json()})));
+ // The Live filter is not tied to the chosen date (review Dec 2026: after midnight a match that began the day
+ // before vanished): the UTC days that can hold a match in play right now are always read as well.
+ const nowDays=[new Date().toISOString().slice(0,10),new Date(Date.now()-86400000).toISOString().slice(0,10)].filter(u=>!utc.includes(u));
+ const [parts,extra]=await Promise.all([Promise.all(utc.map(u=>fetch('/api/fixtures?date='+u).then(r=>{if(!r.ok)throw Error();return r.json()}))),
+  Promise.all(nowDays.map(u=>fetch('/api/fixtures?date='+u).then(r=>r.ok?r.json():null).catch(()=>null)))]);
+ {const seenNow=new Set();liveNow=[...parts,...extra].flatMap(x=>x?.fixtures||[]).filter(m=>live.has(m.status)&&!seenNow.has(m.id)&&seenNow.add(m.id));
+  const o=el('status').querySelector('option[value="live"]');if(o)o.textContent=t[3]+(liveNow.length?' ('+liveNow.length+')':'');
+  for(const a of document.querySelectorAll('nav a[href^="/live/"]')){let b=a.querySelector('.liveCount');if(!b){b=document.createElement('span');b.className='liveCount';a.append(b)}b.textContent=liveNow.length?' '+liveNow.length:''}}
  const seen=new Set(),want=el('date').value,d={...parts[0],updatedAt:parts.map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null,stale:parts.some(x=>x.stale),error:parts.find(x=>x.error)?.error||null};
  d.fixtures=parts.flatMap(x=>x.fixtures||[]).filter(m=>!seen.has(m.id)&&seen.add(m.id)&&localDay(new Date(m.date))===want);lastData=d;matches=d.fixtures;
  const selected=el('league').value;const leagues=[...new Map(matches.map(m=>[m.league.id,m.league])).values()].sort((a,b)=>a.country.localeCompare(b.country)||a.name.localeCompare(b.name));

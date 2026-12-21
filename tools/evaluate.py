@@ -273,7 +273,7 @@ def outcome_calibration(preds):
     score, which two very different forecasts can share). Since 2015, the period the live model is
     judged on: for home win, draw and away win, predicted probability in tenths against how often it
     happened; the favourite's win probability; Brier per Top-10 league against a reference that always
-    predicts that league's own home/draw/away shares."""
+    predicts that league's own home/draw/away shares, from its matches before each match only."""
     recent = [p for p in preds if p[0] >= '2015']
     out = {'since': '2015', 'matches': len(recent)}
     cal = {}
@@ -287,16 +287,20 @@ def outcome_calibration(preds):
         p = probs(day, e); w = 0 if p[0] >= p[2] else 2; r = fav[min(9, int(p[w] * 10))]; r[0] += 1; r[1] += p[w]; r[2] += (o == w)
     cal['favourite'] = [{'bucket': i, 'matches': v[0], 'predicted': round(v[1] / v[0], 4), 'actual': round(v[2] / v[0], 4)} for i, v in sorted(fav.items()) if v[0] >= 50]
     out['calibration'] = cal
-    by = defaultdict(list)
-    for day, comp, e, o, *_ in recent:
-        if comp in TOP10: by[comp].append((day, e, o))
+    # Reference: the league's own home/draw/away shares from its matches BEFORE each match (review Dec 2026:
+    # the shares were taken from the whole period, so a 2016 match was judged with results up to 2026).
+    # All archived matches of the league count towards the shares, from its first season, with one
+    # added match per outcome so the first rounds are not 0 or 1.
+    by, seen = defaultdict(list), defaultdict(lambda: [1, 1, 1])
+    for day, comp, e, o, *_ in sorted(preds, key=lambda x: x[0]):
+        if comp not in TOP10: continue
+        n = seen[comp]
+        if day >= '2015': by[comp].append((day, e, o, [x / sum(n) for x in n]))
+        n[o] += 1
     leagues = []
     for comp, rows in by.items():
-        n = [0, 0, 0]
-        for _, _, o in rows: n[o] += 1
-        ref = [x / len(rows) for x in n]
-        br = sum(sum((probs(d, e)[i] - (i == o)) ** 2 for i in range(3)) for d, e, o in rows) / len(rows)
-        rb = sum(sum((ref[i] - (i == o)) ** 2 for i in range(3)) for _, _, o in rows) / len(rows)
+        br = sum(sum((probs(d, e)[i] - (i == o)) ** 2 for i in range(3)) for d, e, o, _ in rows) / len(rows)
+        rb = sum(sum((ref[i] - (i == o)) ** 2 for i in range(3)) for _, _, o, ref in rows) / len(rows)
         leagues.append({'comp': comp, 'matches': len(rows), 'brier': round(br, 5), 'reference': round(rb, 5), 'skill': round(1 - br / rb, 4)})
     out['leagueBrier'] = sorted(leagues, key=lambda x: x['brier'])
     return {'outcomes': out}
