@@ -128,7 +128,9 @@ export function settleCoachSpells(rows,currentId){
  return list.map((c,i)=>{const next=i>0?list[i-1]:null,o={...c};
   if(!o.end){if(i===0&&(currentId==null||o.id===currentId))o.current=true;
    else if(next?.start){o.end=next.start;o.endInferred=true}else o.endUnknown=true}
-  if(next?.start&&o.end&&o.end>next.start&&!(o.id===next.id))o.overlap=true;
+  // Provider end dates often run past the next coach's start (a caretaker in between): the spell ends where
+  // the next one begins, marked as estimated, and the provider's date is kept as providerEnd.
+  if(next?.start&&o.end&&o.end>next.start&&o.id!==next.id){o.providerEnd=o.end;o.end=next.start;o.endInferred=true}
   return o});
 }
 export async function team(db,id,now){

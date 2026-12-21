@@ -73,5 +73,5 @@ test('coach spells: one current coach, open spells end where the next begins', (
  assert.equal(s.find(c=>c.name==='Hami').end,'2020-01-01');
  const t=settleCoachSpells([{id:9,start:'2025-08-01',end:null},{id:8,start:'2017-09-01',end:null}],7);
  assert.equal(t.some(c=>c.current),false);assert.equal(t[0].endUnknown,true);assert.equal(t[1].end,'2025-08-01');
- assert.equal(settleCoachSpells([{id:1,start:'2020-01-01',end:'2021-06-01'},{id:2,start:'2021-01-01',end:null}],2).find(c=>c.id===1).overlap,true);
+ { const r=settleCoachSpells([{id:1,start:'2020-01-01',end:'2021-06-01'},{id:2,start:'2021-01-01',end:null}],2).find(c=>c.id===1); assert.equal(r.end,'2021-01-01'); assert.equal(r.endInferred,true); assert.equal(r.providerEnd,'2021-06-01'); }
 });

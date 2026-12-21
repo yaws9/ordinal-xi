@@ -384,7 +384,7 @@ try {
       if (!t.team?.name) linkBad.push(`team ${nm} (${id}): empty answer`);
       const cur = (t.coaches || []).filter(c => c.current);
       if (cur.length > 1) coachSpellBad.push(`${nm}: ${cur.length} current coaches (${cur.map(c => c.name).join(', ')})`);
-      for (const c of t.coaches || []) if (c.overlap) coachSpellBad.push(`${nm}: ${c.name}'s spell runs past the next coach's start`);
+      const cs = t.coaches || []; for (let i = 1; i < cs.length; i++) { const c = cs[i], nx = cs[i - 1]; if (c.end && nx.start && c.end > nx.start && c.id !== nx.id) coachSpellBad.push(`${nm}: ${c.name}'s spell (to ${c.end}) runs past ${nx.name}'s start (${nx.start})`); }
     } catch (e) { linkBad.push(`team ${nm} (${id}): ${e.message}`); }
   }
   for (const id of leagues) { try { const l = await get('/api/db/league/' + id); if (!l.league?.name) linkBad.push(`league ${id}: empty answer`); } catch (e) { linkBad.push(`league ${id}: ${e.message}`); } }
