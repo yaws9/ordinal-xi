@@ -11,9 +11,11 @@ function link(text,href,img){const a=node('a');a.href=href;if(img)a.append(img);
 const fmt=(d,o)=>new Intl.DateTimeFormat(atlasLocale,o).format(new Date(d));
 async function api(path){const r=await fetch(path);if(!r.ok)throw Object.assign(new Error(r.status),{status:r.status});return r.json()}
 function nav(){
- $('nav').append(link(tr('Clubs','Kulüpler'),'/'+lang),link(tr('National teams','Millî takımlar'),'/nations/'+lang),link(tr('World football','Dünya futbolu'),'/world/'+lang),link(tr('Live','Canlı'),'/live/'+lang));
- $('nav').children[2].classList.add('current');
- $('credit').textContent=tr('Fixtures, teams and coaches: API-Football. Collected automatically since December 2026 and extended backwards day by day.','Maç, takım ve hoca verisi: API-Football. Aralık 2026’dan beri otomatik toplanıyor ve geriye doğru her gün genişliyor.');
+ // Elements of the static header and footer may have been replaced by the shared ones (build, global.js).
+ if($('nav'))$('nav').append(link(tr('Clubs','Kulüpler'),'/'+lang),link(tr('National teams','Millî takımlar'),'/nations/'+lang),link(tr('World football','Dünya futbolu'),'/world/'+lang),link(tr('Live','Canlı'),'/live/'+lang));
+ $('nav')?.children[2]?.classList.add('current');
+ let credit=$('credit');if(!credit){credit=node('p','','world-meta');credit.id='credit';document.querySelector('main')?.append(credit)}
+ credit.textContent=tr('Fixtures, teams and coaches: API-Football. Collected automatically since December 2026 and extended backwards day by day.','Maç, takım ve hoca verisi: API-Football. Aralık 2026’dan beri otomatik toplanıyor ve geriye doğru her gün genişliyor.');
 }
 // A fixture row reused on league and team pages.
 function row(m,{showLeague=false,team=null}={}){

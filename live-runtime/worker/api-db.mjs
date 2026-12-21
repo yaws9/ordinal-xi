@@ -5,6 +5,17 @@ import {MODEL_LIVE,MODEL_ARCHIVE} from './predictions.mjs';
 const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
 // Brier (3-way), log loss and hit rate of logged forecasts, overall, per model, per month, with calibration.
 // `current` names the models scored on their own as the model in use now (v4, live and archive-date).
+// The same scored matches under simple rules (review Dec 2026: "60.9% against what?"). Plain Elo: the same two
+// ratings with a fixed home edge of 65 and the same draw rule. Archive average: the archive's home/draw/away
+// shares since 1976 for every match. Always the home side. Equal thirds.
+export const ARCHIVE_SHARES=[0.4399,0.2565,0.3036];
+export function baselines(rows){
+ const score=(name,f,pick)=>{let n=0,b=0,ll=0,h=0,llOk=true;for(const r of rows){const o=r.hg>r.ag?0:r.hg===r.ag?1:2,p=f(r);if(!p)continue;n++;
+   b+=p.reduce((s,x,i)=>s+(x-(i===o))**2,0);if(p[o]<=0)llOk=false;else ll-=Math.log(p[o]);h+=(pick?pick(p):p.indexOf(Math.max(...p)))===o?1:0}
+  return {name,matches:n,hitRate:n&&!(pick&&pick([1,0,0])==null)?+(h/n).toFixed(4):null,brier:n?+(b/n).toFixed(4):null,logLoss:n&&llOk?+(ll/n).toFixed(4):null}};
+ const elo=r=>{if(r.he==null||r.ae==null||r.dr==null)return null;const e=1/(1+10**(-(r.he-r.ae+65)/400)),d=4*r.dr*e*(1-e);return [e-d/2,d,1-e-d/2]};
+ return [score('ordinal',r=>[r.ph,r.pd,r.pa]),score('plainElo',elo),score('archiveAverage',()=>ARCHIVE_SHARES),score('alwaysHome',()=>[1,0,0]),score('thirds',()=>[1/3,1/3,1/3],()=>null)];
+}
 export function scoreForecasts(rows,current=[MODEL_LIVE,MODEL_ARCHIVE]){
  const blank=()=>({matches:0,brier:0,logLoss:0,hits:0});
  const add=(a,b,ll,hit)=>{a.matches++;a.brier+=b;a.logLoss+=ll;a.hits+=hit};
@@ -35,7 +46,7 @@ async function currentMatches(bucket,now){
    // Only an estimate that existed before kickoff is scored; a later one is listed as late (review Dec 2026).
    const ok=p.verified??(!!p.capturedAt&&Date.parse(p.capturedAt)<=Date.parse(m.date));
    const st=m.status!=='NS'&&m.status!=='TBD'&&!ok?'late':FINAL.has(m.status)&&m.goals?.home!=null?'scored':m.status==='PEN'?'penalties':INPLAY.has(m.status)?'inPlay':m.status==='NS'||m.status==='TBD'?(Date.parse(m.date)<=now?'awaiting':'published'):'other';
-   rows.push({id:m.id,day:String(m.date).slice(0,10),date:m.date,lg:m.league?.id,league:m.league?.name,country:m.league?.country,home:m.home?.name,away:m.away?.name,model:p.model,ph:pr[0],pd:pr[1],pa:pr[2],hg:m.goals?.home,ag:m.goals?.away,st,published:p.publishedAt||p.capturedAt||null,locked:p.lockedAt||null});}
+   rows.push({id:m.id,day:String(m.date).slice(0,10),date:m.date,lg:m.league?.id,league:m.league?.name,country:m.league?.country,home:m.home?.name,away:m.away?.name,model:p.model,ph:pr[0],pd:pr[1],pa:pr[2],hg:m.goals?.home,ag:m.goals?.away,he:p.homeElo,ae:p.awayElo,dr:p.drawRate,st,published:p.publishedAt||p.capturedAt||null,locked:p.lockedAt||null});}
  }
  return rows;
 }
@@ -55,7 +66,7 @@ async function performanceReport(env){
  const pendingByModel={};for(const r of matches)if(r.st!=='scored'&&r.st!=='penalties'&&r.st!=='other')pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
  const list=matches.filter(r=>r.st==='scored').map(r=>{const o=r.hg>r.ag?0:r.hg===r.ag?1:2,p=[r.ph,r.pd,r.pa];return {day:r.day,lg:r.lg,league:r.league,country:r.country,home:r.home,away:r.away,score:r.hg+'–'+r.ag,p:p.map(x=>Math.round(x*1000)/1000),hit:p.indexOf(Math.max(...p))===o,brier:Math.round(p.reduce((s,x,i)=>s+(x-(i===o))**2,0)*1000)/1000}});
  return {generatedAt:new Date(now).toISOString(),earlierModelsAt:db?.generatedAt||null,pending:Object.values(pendingByModel).reduce((a,n)=>a+n,0),pendingByModel,states,shootouts:db?.shootouts||0,
-  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration}:{}),currentModels:cur.currentModels,current:cur.current,matches:list};
+  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration}:{}),currentModels:cur.currentModels,current:cur.current,baselines:baselines(scored),matches:list};
 }
 // A D1 failure (free-plan limit, outage) answers 503 JSON, never Cloudflare's error page.
 export async function dbRoute(request,env){
