@@ -258,7 +258,8 @@ function leagueTitle(k){return ({england:'Premier League','england-2':'Champions
 function ordinalQuantiles(closes10){const v=[...closes10].sort((a,b)=>a-b),n=v.length,q=[];for(let k=0;k<=100;k++)q.push(v[Math.floor(k*(n-1)/100+0.5)]);return q}
 // 100.0 only above every weekly close (a club level with its best week shows at most 99.9).
 function ordinalIndexOf(q,elo){const c=elo*10;if(c>q[100])return 100;if(c<=q[0])return 0;let k=0;while(k<99&&q[k+1]<c)k++;const span=q[k+1]-q[k];return Math.min(99.9,Math.round(10*(k+(span>0?(c-q[k])/span:1)))/10)}
-const ORDINAL_BANDS=[[99,'Historic peak','Tarihî zirve'],[95,'Exceptional','Olağanüstü'],[80,'Strong','Güçlü'],[50,'Above average','Ortalamanın üstü'],[20,'Below average','Ortalamanın altı'],[5,'Weak','Zayıf'],[0,'Historic low','Tarihî dip']];
+// 100 = above every weekly close on record (the all-time high); review Dec 2026: 'Historic peak' at 99.4 read as a record.
+const ORDINAL_BANDS=[[100,'All-time high','Tüm zamanların zirvesi'],[99,'Near historic peak','Tarihî zirveye yakın'],[95,'Exceptional','Olağanüstü'],[85,'Very strong','Çok güçlü'],[65,'Strong','Güçlü'],[35,'Typical','Olağan'],[15,'Below average','Ortalamanın altı'],[5,'Weak','Zayıf'],[0,'Historic low range','Tarihî dip bölgesi']];
 function ordinalBand(pc){return ORDINAL_BANDS.find(b=>pc>=b[0])}
 function competitionName(name){
  if(leagueGroups[name])return leagueGroupLabel(name);
@@ -474,6 +475,8 @@ const trVowel=w=>(w.match(/[aeıioöuü]/g)||['e']).at(-1);
 function trFrom(text){const w=trLastWord(text),v=trVowel(w),hard=/[fsştkçhp]$/.test(w);return "'"+(hard?'t':'d')+('eiöü'.includes(v)?'en':'an')}
 // possessive + ablative: %96,4'ünden, %96,0'ından, %50'sinden
 function trOfFrom(text){const w=trLastWord(text),v=trVowel(w),vow=/[aeıioöuü]$/.test(w),h={a:'ı',ı:'ı',o:'u',u:'u',e:'i',i:'i',ö:'ü',ü:'ü'}[v];return "'"+(vow?'s':'')+h+'n'+('eiöü'.includes(v)?'den':'dan')}
+// %1'lik, %3'lük, %6'lık, %10'luk: the derivational suffix by the last spoken word's vowel.
+function trLik(text){const v=trVowel(trLastWord(text));return "'l"+({a:'ı',ı:'ı',o:'u',u:'u',e:'i',i:'i',ö:'ü',ü:'ü'}[v])+'k'}
 // One rounding for every Elo change on the site (one decimal, the same for gains and losses; raw values
 // are never rounded twice). Review Dec 2026: +11.4 on Live, +11.5 elsewhere for the same match.
 const eloStep=x=>x==null||!isFinite(x)?x:Math.sign(x)*Math.round(Math.abs(x)*10+1e-9)/10;

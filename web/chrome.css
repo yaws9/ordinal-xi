@@ -101,7 +101,7 @@
 .snapHeadline{font:italic 500 21px/1.35 var(--serif,Georgia,serif);color:#173b32;margin:0 0 12px}
 .snapGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .snapFact{background:#fff;border:1px solid #d5dcd3;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
-.snapFact small{color:#59665f;font-size:13px}.snapFact strong{font:600 26px/1.15 var(--serif,Georgia,serif);color:#173b32;font-variant-numeric:lining-nums tabular-nums}.snapFact span{color:#59665f;font-size:13px}
+.snapFact small{color:#59665f;font-size:13px}.snapFact strong{font:600 26px/1.15 var(--serif,Georgia,serif);color:#173b32;font-variant-numeric:lining-nums tabular-nums}.snapFact>span{color:#59665f;font-size:13px}
 .profileTabs{display:flex;gap:6px;margin:0 0 18px;overflow-x:auto;position:sticky;top:69px;z-index:30;background:var(--paper,#f6f5f0);padding:6px 0}
 .profileTabs[hidden]{display:none}
 .profileTabs a{white-space:nowrap;padding:7px 13px;border:1px solid #c9d3c8;border-radius:18px;color:#173b32;text-decoration:none;font:500 14px var(--sans,Arial,sans-serif);background:#fff}
@@ -278,7 +278,7 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  body.mtabs .introLine{font-size:12.5px;line-height:1.35;margin:2px 0 0}   /* wraps rather than cutting the line short */
  body.mtabs main>.intro .year{flex:0 0 auto;display:block;margin:0}body.mtabs main>.intro .year>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
  body.mtabs main>.intro .year select{padding:5px 6px;font-size:14px;height:auto}
- body.mtabs[data-mtab="rankings"] #dailyStrip{display:none}
+ /* the Daily line stays in the Rankings tab: something new on the first screen every day (review Dec 2026) */
  body.mtabs #rankings .boardhead{padding:8px 10px!important;gap:6px}
  body.mtabs #rankings .boardhead .filterPanel{flex:0 0 auto;margin:0;border-radius:6px}
  body.mtabs #rankings .boardhead .filterPanel>summary{padding:7px 9px;font-size:14px}
@@ -382,13 +382,13 @@ body>header:not(.siteHeader):has(#back){padding-bottom:33px}
  .snapGrid{grid-template-columns:repeat(4,1fr)}
  .snapGrid .snapFact{padding:10px 0 10px 8px;margin-left:0;min-width:0}
  .snapGrid .snapFact:first-child{grid-column:auto;padding-left:0}
- .snapGrid .snapFact:nth-child(-n+4) span{display:none}
+ .snapGrid .snapFact:nth-child(-n+4)>span{display:none}
  .snapGrid .snapFact:nth-child(-n+4) small{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .snapGrid .snapFact:nth-child(-n+4) strong,.snapGrid .snapFact:first-child strong{font-size:21px;line-height:1.15;white-space:nowrap}
  .snapGrid .snapFact:nth-child(n+5){grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:0 8px;padding:8px 0;border-left:0;border-top:1px solid var(--rule)}
  .snapGrid .snapFact:nth-child(n+5) strong{font-size:17px}
  .snapGrid .snapFact:nth-child(n+5) small{min-width:9.5em}
- .snapGrid .snapFact:nth-child(n+5) span{flex-basis:100%;font-size:12px}
+ .snapGrid .snapFact:nth-child(n+5)>span{flex-basis:100%;font-size:12px}
  .recentFive .recentList{display:none}
  .formChips{display:flex;gap:6px}
  .formChips .chip{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0;border-radius:6px;background:#fff;border:1px solid var(--rule)}
@@ -399,10 +399,11 @@ body>header:not(.siteHeader):has(#back){padding-bottom:33px}
 @media(min-width:741px){.formChips{display:none}}
 .recentList{background:transparent;border:0;border-top:1px solid var(--rule)}
 .recentList li{border-bottom:1px solid var(--rule)}
-@media(max-width:740px){.snapFact small[data-short]{font-size:0}.snapFact small[data-short]::after{content:attr(data-short);font-size:11px}}
+.snapFact small .lblShort{display:none}
+@media(max-width:740px){.snapFact small .lblFull{display:none}.snapFact small .lblShort{display:inline}}
 /* The build's static snapshot (for search engines) holds the size of the one profile.js draws. */
 .snapshot:has(.snapGrid[data-static]){height:153px;overflow:hidden}
-@media(max-width:740px){.snapshot:has(.snapGrid[data-static]){height:200px}#recentFive:empty{min-height:112px}}
+@media(max-width:740px){.snapshot:has(.snapGrid[data-static]){height:200px}#recentFive:empty{min-height:126px}}
 /* Between the phone menu (≤1060 px) and wide screens the header had no room: the last menu items slid under
    the search button. Here it is compact: no tagline, search as an icon, short language and scope selects. */
 @media(min-width:741px) and (max-width:1279px){
@@ -439,4 +440,21 @@ body.pastYear #homeStrip{display:none}
  .homeStrip{grid-template-columns:1fr}.homeStrip:empty{min-height:0}
  .hsItem+.hsItem{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
  body:not(.mtabs) main:has(>.layout #rankings)>#homeStrip{display:none}
+}
+/* Figures written at build time (for search engines and as a placeholder) are not shown: they can be hours old
+   and change when the current data arrives (review Dec 2026: Elo 1702.3 then 1693.1). They keep their space; if
+   the page script never runs they appear after 6 s. */
+@keyframes oxiReveal{to{visibility:visible}}
+tbody[data-static],.snapshot:has(.snapGrid[data-static])>*{visibility:hidden;animation:oxiReveal 0s 6s forwards}
+ .formChips .chip i{display:block;width:auto;height:auto;border-radius:0;margin:0;font:600 10.5px/1.1 var(--sans,Arial,sans-serif);letter-spacing:.04em;color:#59665f;font-style:normal}
+/* Phones: the five profile tabs fit at 360 px without cutting a label. */
+@media(max-width:740px){
+ .profileTabs{gap:4px}
+ .profileTabs button{padding:6px 9px;font-size:13.5px}
+ .profileTabs button[data-short]{font-size:0}.profileTabs button[data-short]::after{content:attr(data-short);font-size:13.5px}
+}
+@media(max-width:740px){
+ #dailyStrip{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:34px;box-sizing:border-box}
+ /* its place is held until the Daily arrives, so the ranking does not move */
+ body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings)>.intro>div:has(#introLine):not(:has(#dailyStrip))::after{content:'';display:block;height:40px}
 }

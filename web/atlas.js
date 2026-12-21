@@ -246,7 +246,7 @@ function renderBoard(){oiHead();loadOI();
  const rows=filtered.map((r,i)=>[r,place1[i]]).filter(([r])=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)||shown(r[0]).includes(q));
  orderByColumn(rows,boardOrder,([r,pos],i)=>i==='oi'?oiOf(r):i<3?[pos,r[0],r[2]][i]:forms[r[6]]?.[i-2]);
  const phoneUI=matchMedia('(max-width:740px)').matches;
- put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(phoneUI&&archive.provisional?' · '+t('live','canlı'):'')+(!phoneUI&&archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').replaceChildren();
+ put('date',archive.date+' · '+countText(rows.length,term('powerTeams'))+(phoneUI&&archive.provisional?' · '+t('live','canlı'):'')+(!phoneUI&&archive.provisional?' · '+t('live Elo: ','canlı Elo: ')+archive.provisional.matches+' '+t('matches added since the ','maç eklendi, arşiv tarihi: ')+archive.provisional.baseline+t(' archive',''):''));$('rows').removeAttribute('data-static');$('rows').replaceChildren();
  window.__eloDate=' · '+t('Elo ','Elo ')+new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short'}).format(new Date(archive.date+'T12:00:00Z'))+(archive.provisional?', '+t('live','canlı'):'');if($('introDate'))$('introDate').textContent=window.__eloDate.slice(3)+' · ';
  for(const [r,pos] of rows.slice(0,limit)){
  const row=$('rows').insertRow(),rc=row.insertCell();rc.textContent=pos+(tied.has(pos)?'=':'');if(tied.has(pos))rc.title=t('Same Elo to one decimal: shared place, listed by name','Bir ondalığa kadar aynı Elo: ortak sıra, isme göre sıralı');
@@ -316,7 +316,7 @@ async function dailyOrdinal(){
   homeStrip(d,el,tr);
   // Phones: one line under the heading that leads to the day's stories further down.
   document.getElementById('dailyStrip')?.remove();
-  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.onclick=e=>{e.preventDefault();document.getElementById('daily')?.scrollIntoView({behavior:'smooth'})};document.getElementById('introLine')?.after(strip)}
+  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.href='/daily/'+(tr?'?lang=tr':'');document.getElementById('introLine')?.after(strip)}
   if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
    for(const h of d.headlines)ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}

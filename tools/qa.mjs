@@ -26,9 +26,9 @@ for (const f of html) {
   if (s.includes('<base href="/">') && /href="#[a-zA-Z]/.test(s)) fail('in-page link', `${rel}: "#..." resolves to the home page under <base href="/">`);
   for (const m of s.matchAll(/<script>([\s\S]*?)<\/script>/g)) { try { new Function(m[1]); } catch (e) { fail('inline script', rel + ': ' + e.message); } }
   for (const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(m[1].replace(/<\\\//g, '</')); } catch { fail('structured data', rel); } }
-  const rows = s.match(/<tbody id="rows">([\s\S]*?)<\/tbody>/);
+  const rows = s.match(/<tbody id="rows"[^>]*>([\s\S]*?)<\/tbody>/);
   if (rows && rows[1]) {
-    const head = s.slice(0, s.indexOf('<tbody id="rows">')), th = (head.slice(head.lastIndexOf('<thead')).match(/<th[\s>]/g) || []).length;
+    const head = s.slice(0, s.search(/<tbody id="rows"[ >]/)), th = (head.slice(head.lastIndexOf('<thead')).match(/<th[\s>]/g) || []).length;
     for (const tr of rows[1].match(/<tr>[\s\S]*?<\/tr>/g) || []) { const td = (tr.match(/<td[\s>]/g) || []).length; if (td !== th) { fail('table cells', `${rel}: ${td} cells under ${th} headings`); break; } }
   }
   const rec = s.match(/<small>Recorded matches<\/small><strong>([\d,]+)<\/strong><span>(\d+) W · (\d+) D · (\d+) L/);
@@ -88,7 +88,7 @@ if (fs.existsSync(WEB + 'ordinal-index.json')) {
 // One ranking rule: in the pre-built home table, equal shown Elo shares a place and a lower Elo never
 // has a better place; the club pages state the same place as the home table.
 {
-  const home = fs.readFileSync(WEB + 'index.html', 'utf8'), body = home.match(/<tbody id="rows">([\s\S]*?)<\/tbody>/);
+  const home = fs.readFileSync(WEB + 'index.html', 'utf8'), body = home.match(/<tbody id="rows"[^>]*>([\s\S]*?)<\/tbody>/);
   const rows = body ? [...body[1].matchAll(/<tr><td>([^<]*)<\/td><td><a class="name" href="([^"]+)">[^<]*<\/a><\/td><td>([^<]*)<\/td>/g)].map(m => ({place: m[1], href: m[2], elo: m[3]})) : [];
   if (!rows.length) fail('ranking', 'no pre-built rows on the home page');
   rows.forEach((r, i) => { const p = rows[i - 1]; if (!p) return;

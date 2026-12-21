@@ -266,7 +266,7 @@ def main(live_path=None):
         if mode == 'clubs':   # the 'last five' box profile.js fills, in place from the start (layout shift)
             page = page.replace('<nav class="profileTabs" id="profileTabs">', '<section id="recentFive" class="recentFive"></section><nav class="profileTabs" id="profileTabs">', 1)
         page = fill(page, '<thead id="head">', head)
-        page = fill(page, '<tbody id="matches">', body)
+        page = fill(page, '<tbody id="matches">', body).replace('<tbody id="matches">', '<tbody id="matches" data-static>', 1)
         out = WEB / path.strip('/') / 'index.html'
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page)
@@ -352,7 +352,7 @@ def main(live_path=None):
     for path, (file, ids, title, desc) in pages.items():
         page = file.read_text()
         page = set_head(page, title, head_tags(title, desc, path, '/cards/home.png', ld({'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', 'name': 'Ordinal XI', 'url': SITE + '/'}, {'@type': 'Organization', '@id': SITE + '/#org', 'name': 'Ordinal XI', 'url': SITE + '/', 'logo': SITE + '/brand/ordinal-xi.png', 'email': 'contact@ordinalxi.com', 'sameAs': SOCIAL}]}) if path == '/' else ''))
-        page = fill(page, '<tbody id="rows">', rank_rows(ids))
+        page = fill(page, '<tbody id="rows">', rank_rows(ids)).replace('<tbody id="rows">', '<tbody id="rows" data-static>', 1)
         heading = 'Club rankings · UEFA' if path == '/' else competition_name(path.split('/')[2])
         page = fill(page, '<h1 id="headline">', esc(heading))
         page = page.replace('<h1 id="headline">' + esc(heading) + '</h1>', '<h1 id="headline">' + esc(heading) + '</h1><p id="introLine" class="introLine">' + esc(intro) + '</p>'

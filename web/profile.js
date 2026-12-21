@@ -130,13 +130,19 @@ async function renderSnapshot(){
    if(ln.textContent&&!ln.isConnected){box.before(ln);
     // A shareable card of the same line (canvas, brand colours), shared or downloaded as PNG.
     const kick=!prior?t('The strongest in '+(new Date().getFullYear()-+since)+' years of records','Kayıtlı '+(new Date().getFullYear()-+since)+' yılın en güçlüsü'):Math.round(Math.max(...historyData.filter(p=>p[0]!==liveWeek).map(p=>p[1])))===Math.round(elo*10)?t('Level with its best ever','Tarihinin zirvesiyle aynı seviyede'):t('Strongest since '+new Date(weekDate(prior[0])).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'}),new Date(weekDate(prior[0])).toLocaleDateString(atlasLocale,{month:'long',year:'numeric'})+trFrom(weekDate(prior[0]).slice(0,4))+' bu yana en güçlü');
-    const b=document.createElement('button');b.type='button';b.className='shareCardBtn';b.textContent=t('Share as an image','Görseli paylaş');b.onclick=()=>shareCard({name:name0,kick,elo,pc,date:(feedState?.live?.through||'')});ln.append(' ',b)}}
+    // One share control (review Dec 2026): the button by the club name shares this line's card while it exists.
+    window.__oxiShareStory=()=>shareCard({name:name0,kick,elo,pc,date:(feedState?.live?.through||'')})}}
+  // The index as a sentence: high in its own history while far down Europe's list (review Dec 2026).
+  const euPlace=position>=0&&snapshotContext?.group==='uefa'?+String(eloPlace(rankings.map(r=>r[2]),rankings[position][2]).text).replace(/\D/g,''):0;
+  if(pc>=90&&euPlace>=30){const top=Math.max(1,Math.ceil(100-pc)),rk=euPlace;
+   let ln=document.getElementById('strongestLine');if(!ln){ln=document.createElement('p');ln.id='strongestLine';ln.className='strongestLine';box.before(ln)}
+   ln.append((ln.textContent?' ':'')+t('Only #'+rk+' in Europe, yet in the strongest '+top+'% of its own history.','Avrupa\'da '+rk+'. sırada olsa da kendi tarihinin en güçlü %'+top+trLik(String(top))+' döneminde.'))}
 
   cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+trFrom(since)+' bu yana kayıtlı her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+trFrom(since)+' bu yana kayıtlı '+nW+' haftanın %'+pcs+trOfFrom(pcs)+' daha yüksek')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.splice(4,0,titleCell);
  const short=new Map([[cells[0],'Elo']]);for(const c of cells){if(/Europe|Avrupa/.test(c[0]))short.set(c,t('Europe','Avrupa'));if(c[0]===t('League rank','Lig sırası'))short.set(c,t('League','Lig'));if(c[0]===t('Last 10 matches','Son 10 maç'))short.set(c,t('Last 10','Son 10'))}
- const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'),sm=f.querySelector('small');if(sm&&short.has(c))sm.dataset.short=short.get(c);grid.append(f)}box.append(grid)};
+ const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'),sm=f.querySelector('small');if(sm&&short.has(c)){const full=sm.textContent;sm.replaceChildren(element('span','lblFull',full),element('span','lblShort',short.get(c)));sm.title=full}grid.append(f)}box.append(grid)};
  draw();
  try{
   peakRows??=await get('/peaks-clubs.json');const p=(peakRows.rows||peakRows).find(r=>r[0]===id);
@@ -182,7 +188,7 @@ function showTab(key,push){
 function profileTabs(){
  const nav=$('profileTabs');if(nav.childElementCount)return;nav.hidden=false;nav.setAttribute('role','tablist');nav.setAttribute('aria-label',t('Sections','Bölümler'));
  for(const [key,[en,tr]] of TABS){
-  const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.tab=key;b.textContent=t(en,tr);
+  const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.tab=key;b.textContent=t(en,tr);if(key==='coaches')b.dataset.short=t('Coaches','Teknik ekip');
   b.onclick=()=>{showTab(key,true);nav.scrollIntoView({block:'nearest'})};
   b.onkeydown=e=>{const i=TABS.findIndex(([k])=>k===key),n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){const k=TABS[(i+n+TABS.length)%TABS.length][0];showTab(k,true);nav.querySelector('[data-tab="'+k+'"]').focus()}};
   nav.append(b);
@@ -199,7 +205,7 @@ function renderRecentFive(){
   li.append(element('span','res res'+o,t(o,o==='W'?'G':o==='D'?'B':'M')),element('span','recDate',m[0]),element('span','recOpp',(m[3]==='A'?'@ ':'')+(m[1]||'—')),element('span','recScore',m[4]+'–'+m[5]),element('span','recDelta '+(m[6]>=0?'up':'down'),m[6]==null?'—':signed(m[6],1)));ul.append(li)}
  // Phones: the five results as one row of chips (review Dec 2026: the chart should follow at once).
  const chips=element('div','formChips','');for(const m of rows){const o=m[4]>m[5]?'W':m[4]<m[5]?'L':'D',c=element('span','chip res'+o,'');c.title=m[0]+' · '+(m[3]==='A'?'@ ':'')+(m[1]||'—');
-  c.append(element('b','',t(o,o==='W'?'G':o==='D'?'B':'M')),element('small','',m[4]+'–'+m[5]));chips.append(c)}
+  c.append(element('b','',t(o,o==='W'?'G':o==='D'?'B':'M')),element('small','',m[4]+'–'+m[5]),element('i','',oppCode((window.displayName||(n=>n))(m[1]||''))));chips.append(c)}
  const more=element('button','moreButton',t('All matches','Tüm maçlar'));more.type='button';more.onclick=()=>showTab('matches',true);
  box.append(ul,chips,more);
 }
@@ -216,7 +222,7 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
   if(!national)fields.push(m[9]?m[7]:null);
   fields.push(m[8],coachName(coachOf(m)));return fields[i];
  });
- text('count',list.length);$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell(),labels=[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')],pub=published.get(m[0]+'|'+m[10]);
+ text('count',list.length);$('matches').removeAttribute('data-static');$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell(),labels=[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')],pub=published.get(m[0]+'|'+m[10]);
   if(pub){modelCell.append(element('small','probTag'+(pub.ok?'':' late'),pub.ok?t('Locked before kickoff','Maçtan önce kilitlenen'):t('Recorded after kickoff · not scored','Başlamadan sonra kaydedildi · puanlanmaz')),oddsBar(pct100(pub.p),labels));modelCell.title=modelLabel(pub.model)+' · '+new Date(pub.at).toLocaleString(atlasLocale);
    if(m[8]!=null){const r=wdl(m[8],rates[m[0].slice(0,4)]);modelCell.append(element('small','probRecalc',t('Recalculated, current model: ','Güncel modelle yeniden hesaplama: ')+r.join(' / ')))}}
   else if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),labels));const slug=coachOf(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
@@ -335,12 +341,17 @@ async function refreshTeamFeed(){
  }catch{feedState={error:'unavailable'};if(matches)renderMatches()}
 }
 
+// Three letters for an opponent on the phone chips (review Dec 2026): the first distinctive word, so Bayer
+// Leverkusen is LEV and Gaziantep FK is GAZ, in the page language's capitals (RİZ in Turkish).
+function oppCode(name){const skip=/^(fc|afc|cf|ac|as|ss|sc|sk|fk|bk|if|ik|cd|ud|rc|rcd|sd|sv|vfb|vfl|tsg|bsc|real|club|sporting|atletico|athletic|bayer|borussia|olympique|stade|racing|union|inter|dynamo|dinamo|1\.)$/i;
+ const w=String(name).replace(/[.'’]/g,' ').split(/\s+/).filter(Boolean),k=w.find(x=>!skip.test(x)&&x.length>2)||w[0]||'';return k.slice(0,3).toLocaleUpperCase(atlasLocale==='tr'?'tr-TR':atlasLocale)}
 // Share: the phone's share sheet with the club card (drawn at deploy), else download the card.
 function shareButton(){
  if(national||document.getElementById('shareCard'))return;
  const card='/cards/clubs/'+id+'.png',b=document.createElement('button');b.id='shareCard';b.type='button';b.className='shareCard';
  b.title=t('Share this club','Bu kulübü paylaş');b.setAttribute('aria-label',b.title);b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 10.8l7.4-4.3M8.3 13.2l7.4 4.3" stroke="currentColor" stroke-width="1.8"/></svg>';
  b.onclick=async()=>{
+  if(window.__oxiShareStory)return window.__oxiShareStory();
   const url=location.origin+'/team/?type=clubs&id='+id,title=$('teamName').textContent;
   try{
    const blob=await (await fetch(card)).blob(),file=new File([blob],title.replace(/[^\p{L}\p{N}]+/gu,'-')+'-ordinal-xi.png',{type:'image/png'});
