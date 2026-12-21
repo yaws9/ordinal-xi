@@ -1,0 +1,26 @@
+# Layout shift of the live site on a slow phone and a desktop (Slow 4G, cache off), with a video per page.
+name: layout-shift
+on:
+  workflow_dispatch:
+    inputs:
+      label: { description: 'Report label', default: 'check' }
+  workflow_run:
+    workflows: [test-and-deploy]
+    types: [completed]
+jobs:
+  shift:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22.x' }
+      - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - run: sleep 330  # the front Worker caches static files for 5 minutes
+        if: github.event_name == 'workflow_run'
+      - run: set -o pipefail; node tools/layout-shift.mjs "${{ inputs.label || 'after-deploy' }}" https://ordinalxi.com --max=0.1 | tee -a $GITHUB_STEP_SUMMARY
+      - if: always()
+        run: cat out/layout-shift/*/report.md >> $GITHUB_STEP_SUMMARY || true
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: layout-shift, path: out/layout-shift, retention-days: 14 }
