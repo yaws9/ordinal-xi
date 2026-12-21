@@ -20,7 +20,7 @@ jobs:
         if: github.event_name == 'workflow_run'
       - run: set -o pipefail; node tools/layout-shift.mjs "${{ inputs.label || 'after-deploy' }}" https://ordinalxi.com --max=0.1 | tee -a $GITHUB_STEP_SUMMARY
       - if: always()
-        run: cat out/layout-shift/*/report.md >> $GITHUB_STEP_SUMMARY || true
+        run: cat out/layout-shift/*/report.md | tee -a $GITHUB_STEP_SUMMARY || true
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: layout-shift, path: out/layout-shift, retention-days: 14 }
