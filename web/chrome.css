@@ -456,5 +456,5 @@ tbody[data-static],.snapshot:has(.snapGrid[data-static])>*{visibility:hidden;ani
 @media(max-width:740px){
  #dailyStrip{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:34px;box-sizing:border-box}
  /* its place is held until the Daily arrives, so the ranking does not move */
- body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings)>.intro>div:has(#introLine):not(:has(#dailyStrip))::after{content:'';display:block;height:40px}
+ body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings):not(:has(#dailyStrip))>.intro{padding-bottom:40px}
 }
