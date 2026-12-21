@@ -138,11 +138,12 @@ function labels(){
    if(leagueGroups[code])button.className='leagueGroup';
    filters.append(button);
   }
-  const panel=document.createElement('details');panel.className='filterPanel';
-  const sum=document.createElement('summary');sum.id='filterSummary';sum.textContent=t('Filters & competitions','Filtreler ve ligler');
+  // The home page holds a static, empty panel in place (no layout shift); other pages get a new one.
+  const panel=document.querySelector('main>.filterPanel')||document.createElement('details');panel.className='filterPanel';
+  const sum=panel.querySelector('summary')||document.createElement('summary');sum.id='filterSummary';sum.textContent=t('Filters & competitions','Filtreler ve ligler');
   panel.append(sum,filters,shortcuts);const bh=document.body.classList.contains('mtabs')&&document.querySelector('#rankings .boardhead');if(bh){sum.textContent=t('Filters','Filtre');bh.append(panel)}else document.querySelector('.intro').after(panel);
   updateFederationHeading();
- }
+ } else document.querySelector('main>.filterPanel')?.remove();
 
  put('desc',t('Weekly archive replay. Club K=12, national K=32. Form sums each team’s own Elo changes over the selected number of matches. Cross-country club changes are split 90/10. Domestic home advantage is 65 with a team adjustment capped at ±30. International club venues are treated as neutral. Coverage of domestic cups is partial. Club shootouts and matches labelled as national friendlies are excluded. * marks a sample smaller than the selected window. The rankings include clubs active in the previous 365 days and nations in the previous 730. Between observations the chart carries the last recorded rating forward; lead changes use weekly closing values.','Arşiv takvim haftalarıyla hesaplanır. Kulüp K=12, millî K=32. Form, seçilen maçlarda takımın Elo değişimlerinin toplamıdır. Ülkeler arası kulüp maçlarında pay %90/%10. Yerel saha avantajı 65, takıma özel düzeltme en fazla ±30. Uluslararası kulüp maçlarında tarafsız saha varsayılır. Ulusal kupa kapsamı kısmi. Penaltılı kulüp maçları ve hazırlık olarak etiketlenen millî maçlar dışarıda. * Seçilen aralıktan daha az maç bulunduğunu gösterir. Son 365 günde oynayan kulüpler ve 730 günde oynayan millîler gösterilir. Grafik iki kayıt arasındaki boş haftalarda son kayıtlı puanı taşır. Geçişler haftalık kapanışları gösterir.')+' '+term('nationalCap'));
  put('tests',t('Validation · 2020–23 MSE by league share: ','Test · 2020–23 lig payına göre hata: ')+meta.tests.filter(x=>x[0]).map(x=>100*x[1]+'% = '+x[3].toFixed(5)).join(' / '));

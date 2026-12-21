@@ -1,5 +1,5 @@
 @import url('/fonts/fonts.css');
-:root{--forest:#173b32;--paper:#f6f5f0;--navy:#172b3a;--copper:#87513e;--muted:#59665f;--line:#d5dcd3;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Source Sans 3',Arial,sans-serif}
+:root{--forest:#173b32;--paper:#f6f5f0;--navy:#172b3a;--copper:#87513e;--muted:#59665f;--line:#d5dcd3;--serif:'Cormorant Garamond','Cormorant Garamond Fallback: Georgia','Cormorant Garamond Fallback: Noto Serif',Georgia,serif;--sans:'Source Sans 3','Source Sans 3 Fallback: Arial','Source Sans 3 Fallback: Roboto',Arial,sans-serif}
 body{background:var(--paper);color:var(--navy);font:400 17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
 header{background:var(--forest);border-bottom:1px solid #315349;color:var(--paper)}
 .top{min-height:98px;height:auto;gap:28px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}

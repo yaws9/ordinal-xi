@@ -1,3 +1,34 @@
+/* Matched fallbacks (generated with Capsize from the font files, Dec 2026): before the web font arrives the
+   system font takes the same space, so the swap changes the letters but moves nothing. */
+@font-face {
+  font-family: "Source Sans 3 Fallback: Arial";
+  src: local('Arial'), local('ArialMT');
+  ascent-override: 109.2105%;
+  descent-override: 42.6604%;
+  line-gap-override: 0%;
+  size-adjust: 93.7639%;
+}
+@font-face {
+  font-family: "Source Sans 3 Fallback: Roboto";
+  src: local('Roboto Regular'), local('Roboto-Regular');
+  ascent-override: 108.9713%;
+  descent-override: 42.5669%;
+  size-adjust: 93.9697%;
+}
+@font-face {
+  font-family: "Cormorant Garamond Fallback: Georgia";
+  src: local('Georgia');
+  ascent-override: 104.0202%;
+  descent-override: 32.3093%;
+  size-adjust: 88.8289%;
+}
+@font-face {
+  font-family: "Cormorant Garamond Fallback: Noto Serif";
+  src: local('Noto Serif Regular'), local('NotoSerif-Regular');
+  ascent-override: 112.2333%;
+  descent-override: 34.8604%;
+  size-adjust: 82.3285%;
+}
 @font-face {
   font-family: 'Cormorant Garamond';
   font-style: normal;

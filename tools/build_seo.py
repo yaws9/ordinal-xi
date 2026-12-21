@@ -480,6 +480,30 @@ STATIC_FOOTER = ('<footer><p><strong>Ordinal XI</strong> · <em>Football, measur
     '<a href="https://github.com/martj42/international_results">International results (CC0)</a> · <a href="/coach-data/SOURCES.txt">Coach data (CC BY-SA 4.0)</a> · API-Football</small></p></footer>')
 
 
+def element_end(page, start, tag='div'):
+    """Index just past the element of this tag that opens at start (nested tags of the same name counted)."""
+    depth, i = 0, start
+    for m in re.finditer(r'<(/?)' + tag + r'\b[^>]*>', page[start:]):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            return start + m.end()
+    return -1
+
+
+def ranking_first(page):
+    """Home-template pages: the ranking (.layout) above the Elo timeline, as atlas.js shows it, so that
+    reordering on load moves nothing (layout shift, Dec 2026)."""
+    c, l = page.find('<section class="chartcard">'), page.find('<div class="layout">')
+    if c < 0 or l < 0 or l < c:
+        return page
+    end = element_end(page, l)
+    if end < 0:
+        return page
+    block = page[l:end]
+    page = page[:l] + page[end:]
+    return page[:c] + block + page[c:]
+
+
 def finalize_static_html():
     brand_old = '<span class="brandText">ORDINAL XI<small>Football ratings &amp; history</small></span>'
     brand_new = '<span class="brandText"><span class="brandName">Ordinal XI</span> <small>Football, measured through time.</small></span>'
@@ -488,6 +512,15 @@ def finalize_static_html():
         page = f.read_text()
         new = page.replace(brand_old, brand_new)
         new = re.sub(r'<footer\b[^>]*>.*?</footer>', lambda m: STATIC_FOOTER, new, count=1, flags=re.S)
+        new = ranking_first(new)
+        # The shared header and footer styles load with the page, not after global.js: injected late, the
+        # unstyled menu pushed the whole page off the first screen and back (layout shift, Dec 2026).
+        if '</head>' in new and 'href="/chrome.css"' not in new and f.parent != WEB / 'social':
+            new = new.replace('</head>', '<link rel="stylesheet" href="/chrome.css"></head>', 1)
+        # The two fonts above the fold, fetched at once instead of after ordinal.css and fonts.css.
+        if '</head>' in new and 'ordinal-5.woff2' not in new and 'href="/ordinal.css"' in new:
+            new = new.replace('</head>', '<link rel="preload" as="font" type="font/woff2" href="/fonts/ordinal-5.woff2" crossorigin>'
+                              '<link rel="preload" as="font" type="font/woff2" href="/fonts/ordinal-1.woff2" crossorigin></head>', 1)
         if new != page:
             f.write_text(new); changed += 1
     print(f'static brand line and footer: {changed} pages')

@@ -18,7 +18,7 @@
 .siteHeader .mainnav .submenu a:hover,.siteHeader .mainnav .submenu a:focus-visible{background:#eef2ec;color:#173b32}
 .siteTools{display:flex;align-items:center;gap:10px;margin-inline-start:auto}
 .searchButton{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid #476356;border-radius:19px;background:#21493d;color:#f6f5f0;font:500 14px var(--sans,Arial,sans-serif);cursor:pointer}
-.searchButton:hover{background:#2a5749}
+@media(hover:hover) and (pointer:fine){.searchButton:hover{background:#2a5749}}
 .siteTools select{height:38px;border-radius:19px;border:1px solid #476356;background-color:#21493d;color:#f6f5f0;padding:0 28px 0 12px;font:500 14px var(--sans,Arial,sans-serif)}
 .siteTools select option{color:#172b3a;background:#fff}
 .menuButton{display:none;width:40px;height:38px;border:1px solid #476356;border-radius:8px;background:#21493d;padding:9px 9px;flex-direction:column;justify-content:space-between;cursor:pointer}
@@ -78,7 +78,7 @@
 .filterPanel{margin:0 0 18px;border:1px solid #d5dcd3;border-radius:10px;background:#fff}
 .filterPanel>summary{cursor:pointer;padding:11px 16px;font:600 15px var(--sans,Arial,sans-serif);color:#173b32;list-style:none;display:flex;align-items:center;gap:8px}
 .filterPanel>summary::-webkit-details-marker{display:none}
-.filterPanel>summary::before{content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+.filterPanel>summary::before{content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform 180ms var(--ease-in-out,cubic-bezier(.77,0,.175,1))}
 .filterPanel[open]>summary::before{transform:rotate(45deg)}
 .filterPanel>nav{padding:0 16px 12px;margin:0}
 .formPick{display:none}
@@ -105,7 +105,7 @@
 .profileTabs{display:flex;gap:6px;margin:0 0 18px;overflow-x:auto;position:sticky;top:69px;z-index:30;background:var(--paper,#f6f5f0);padding:6px 0}
 .profileTabs[hidden]{display:none}
 .profileTabs a{white-space:nowrap;padding:7px 13px;border:1px solid #c9d3c8;border-radius:18px;color:#173b32;text-decoration:none;font:500 14px var(--sans,Arial,sans-serif);background:#fff}
-.profileTabs a:hover{background:#eef2ec}
+@media(hover:hover) and (pointer:fine){.profileTabs a:hover{background:#eef2ec}}
 #snapshot,#ratingHistory,#records,#coachesSection,#matchesSection{scroll-margin-top:130px}
 @media(max-width:740px){
  .profileTabs{top:0}
@@ -168,7 +168,7 @@ aside .dailyBox{margin:0 0 18px}
 .side .dailyTitle,.side .dailyCard a{display:block;border:0;padding:0}
 /* Profile tabs are real tabs: each shows its own sections. */
 .profileTabs button{white-space:nowrap;padding:7px 13px;border:1px solid #c9d3c8;border-radius:3px;color:#173b32;font:500 14px var(--sans,Arial,sans-serif);background:#fff;cursor:pointer}
-.profileTabs button:hover{background:#eef2ec}.profileTabs button[aria-selected=true]{background:#173b32;color:#fff;border-color:#173b32}
+@media(hover:hover) and (pointer:fine){.profileTabs button:hover{background:#eef2ec}}.profileTabs button[aria-selected=true]{background:#173b32;color:#fff;border-color:#173b32}
 body[data-tab] #ratingHistory,body[data-tab] #metrics,body[data-tab] #records,body[data-tab] #coachesSection,body[data-tab] #impact,body[data-tab] #matchesSection,body[data-tab] #recentFive,body[data-tab] #snapshot{display:none}
 body[data-tab=overview] #snapshot,body[data-tab=overview] #recentFive,body[data-tab=overview] #ratingHistory{display:block}
 body[data-tab=history] #ratingHistory,body[data-tab=history] #metrics{display:block}
@@ -303,3 +303,49 @@ body[data-tab=history] #metrics,body[data-tab=records] #metrics{display:grid}
  body.mtabs #rankings .boardhead #search{min-width:0;flex:1 1 90px}
  .tabBar a,.tabBar button{font-size:12px}
 }
+/* How the site feels to touch (Emil Kowalski's design-engineering and Apple design skills, Dec 2026).
+   A data site stays crisp: no decorative motion, only feedback that the press was heard. */
+:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-in-out:cubic-bezier(.77,0,.175,1)}
+button,summary,.tabBar a,.profileTabs a,.competitionShortcuts a,.archiveLinks a,.footSocial a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:not(:disabled),.tabBar a,.profileTabs a,.competitionShortcuts a,.archiveLinks a,.footSocial a{transition:transform 160ms var(--ease-out)}
+button:not(:disabled):active,.tabBar a:active,.profileTabs a:active,.competitionShortcuts a:active,.archiveLinks a:active,.footSocial a:active{transform:scale(.97)}
+/* The phone tab bar is a translucent layer the page scrolls under; solid where the reader asks for it. */
+@supports ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+ .tabBar{background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){.tabBar{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(prefers-contrast:more){.tabBar{border-top-color:#59665f}}
+/* Desktop menus grow from the menu item, quickly; they close at once. */
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .siteHeader .mainnav .submenu{transform-origin:top left;transition:opacity 150ms var(--ease-out),transform 150ms var(--ease-out)}
+ @starting-style{.siteHeader .mainnav li:hover>.submenu,.siteHeader .mainnav li:focus-within>.submenu{opacity:0;transform:translateY(-4px) scale(.98)}}
+}
+/* Layout shift (fix-layout-shift skill, Dec 2026). Before global.js runs, the page's own header takes the
+   final header's size, so rebuilding it moves nothing below; the page fills at least the first screen, so
+   the footer does not jump down when the data arrives; the model notice floats instead of pushing. */
+body>header:not(.siteHeader){padding:0;background:var(--forest,#173b32);color:#f6f5f0;border-bottom:1px solid #2c5246}
+body>header:not(.siteHeader)>.top{display:flex;align-items:center;gap:22px;height:68px;min-height:0;box-sizing:border-box;padding-block:10px;flex-wrap:nowrap;overflow:hidden;max-width:1280px;margin:auto;padding-inline:clamp(16px,4vw,54px)}
+body>header:not(.siteHeader) .brand img{width:40px;height:40px}
+@media(max-width:740px){body>header:not(.siteHeader)>.top{height:62px;padding-inline:14px}}
+body>main{min-height:calc(100svh - 80px)}
+.modelNotice{position:fixed;z-index:44;left:16px;bottom:16px;width:max-content;max-width:min(560px,calc(100vw - 32px));margin:0;box-shadow:0 8px 24px rgba(18,37,30,.16);border-radius:6px;
+ transition:opacity 400ms ease,transform 400ms ease}
+@starting-style{.modelNotice{opacity:0;transform:translateY(100%)}}
+@media(max-width:740px){.modelNotice{left:12px;right:12px;width:auto;max-width:none;bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){@starting-style{.modelNotice{transform:none}}}
+/* Ranking tables keep their final height before the data arrives: the home page shows 15 clubs, a league
+   page about 18 (measured at 390 and 1440 px).
+   A table takes height as its minimum, so the links under it stay put too. */
+.layout>#rankings table:has(>#rows:empty){height:696px}
+.layout>#rankings[data-home] table:has(>#rows:empty){height:870px}
+@media(min-width:741px){.layout>#rankings table:has(>#rows:empty){height:752px}.layout>#rankings[data-home] table:has(>#rows:empty){height:872px}}
+/* Home on a phone: the tab layout atlas.js builds, already in place before it runs (Rankings tab). */
+@media(max-width:740px){
+ body:not(.mtabs) main:has(>.layout #rankings){padding-top:49px}
+ body:not(.mtabs) main:has(>.layout #rankings)>:is(.chartcard,.filterPanel,#insights),
+ body:not(.mtabs) main:has(>.layout #rankings) :is(#daily,.dailySide,#recentResults,#fixtures,.titleRaces,#favorites,#myWeek,.leagueDirectory),
+ body:not(.mtabs) main:has(>.layout #rankings)>section:has(>#simTitle),body:not(.mtabs) main:has(>.layout #rankings) aside>section:has(#leagueTitle){display:none}
+}
+/* The home intro's text (filled by atlas.js) keeps its final height while it loads. */
+main:has(>.layout #rankings)>.intro>div{min-height:102px}
+@media(max-width:740px){main:has(>.layout #rankings)>.intro>div{min-height:44px}}
