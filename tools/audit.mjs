@@ -355,6 +355,43 @@ try {
 } catch (e) { crossBad.push('Cross-page check could not run: ' + e.message); }
 check('One Elo per club on every page', crossBad, 'Team page, rankings, Ordinal Index and the daily stories read the same live rating.');
 
+// 16. Performance figures add up (review Dec 2026: late estimates were in the all-model table): one rule for
+// every table, the total is the sum of the models, the v4 list is exactly its scored matches, and 'waiting for a
+// result' holds only matches that have not ended.
+const perfBad = [];
+try {
+  const d = await get('/api/db/performance'), S = d.states || {};
+  if (d.overall && d.rule !== 'captured-before-kickoff') perfBad.push(`all-model table not built with the before-kickoff rule (rule: ${d.rule || 'none'})`);
+  if (d.overall && d.models) { const sum = Object.values(d.models).reduce((a, m) => a + (m.matches || 0), 0);
+    if (sum !== d.overall.matches) perfBad.push(`all-model total ${d.overall.matches} ≠ sum of the models ${sum}`); }
+  if ((d.current?.matches || 0) !== (d.matches || []).length) perfBad.push(`v4 headline ${d.current?.matches || 0} matches, list ${(d.matches || []).length}`);
+  if ((d.current?.matches || 0) !== (S.scored || 0)) perfBad.push(`v4 headline ${d.current?.matches || 0}, scored state ${S.scored || 0}`);
+  const open = (S.published || 0) + (S.inPlay || 0) + (S.awaiting || 0);
+  if ((d.pendingByModel?.['ordinal-xi-v4-live'] || 0) !== open) perfBad.push(`v4 waiting ${d.pendingByModel?.['ordinal-xi-v4-live'] || 0} ≠ not-ended ${open}`);
+} catch (e) { perfBad.push('Performance check could not run: ' + e.message); }
+check('Performance figures add up, late estimates excluded', perfBad, 'Only estimates recorded before kickoff are scored, in every table.');
+
+// 17 and 18. World pages for the clubs and leagues of the last three days: at most one current coach and no
+// overlapping spells; every team and league endpoint answers with content.
+const coachSpellBad = [], linkBad = [];
+try {
+  const days = [0, 1, 2].map(k => new Date(Date.now() - k * 86400000).toISOString().slice(0, 10));
+  const fx = (await Promise.all(days.map(d => get('/api/fixtures?date=' + d).catch(() => ({fixtures: []}))))).flatMap(x => x.fixtures || []);
+  const teams = [...new Map(fx.filter(m => m.prediction).flatMap(m => [[m.home.id, m.home.name], [m.away.id, m.away.name]])).entries()].slice(0, 40);
+  const leagues = [...new Set(fx.filter(m => m.prediction).map(m => m.league.id))].slice(0, 15);
+  for (const [id, nm] of teams) {
+    try { const t = await get('/api/db/team/' + id);
+      if (!t.team?.name) linkBad.push(`team ${nm} (${id}): empty answer`);
+      const cur = (t.coaches || []).filter(c => c.current);
+      if (cur.length > 1) coachSpellBad.push(`${nm}: ${cur.length} current coaches (${cur.map(c => c.name).join(', ')})`);
+      for (const c of t.coaches || []) if (c.overlap) coachSpellBad.push(`${nm}: ${c.name}'s spell runs past the next coach's start`);
+    } catch (e) { linkBad.push(`team ${nm} (${id}): ${e.message}`); }
+  }
+  for (const id of leagues) { try { const l = await get('/api/db/league/' + id); if (!l.league?.name) linkBad.push(`league ${id}: empty answer`); } catch (e) { linkBad.push(`league ${id}: ${e.message}`); } }
+} catch (e) { linkBad.push('World check could not run: ' + e.message); }
+check('One current coach, no overlapping spells (world pages)', coachSpellBad, 'Spells without an end date end where the next coach starts; only the newest can be current.');
+check('Team and league links return content', linkBad);
+
 const failed = checks.filter(c => !c.ok);
 const md = [`# Ordinal XI audit — ${new Date().toISOString().slice(0, 16)}Z`, '', `Base: ${BASE} · archive date ${baseline} · live Elo through ${clubs.through}`, '',
   ...checks.map(c => `- ${c.ok ? '✅' : '❌'} **${c.name}**${c.ok ? '' : ` — ${c.total} problem(s)`}`),

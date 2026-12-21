@@ -63,8 +63,11 @@ async function directory(){
  }
  $('filter').addEventListener('input',draw);draw();
 }
+// Leagues and clubs in the Elo archive have one standard page; the world pages are for the rest (review Dec 2026).
+const langQ=()=>(typeof atlasLocale!=='undefined'&&atlasLocale!=='en')?'?lang='+atlasLocale:'';
 async function leaguePage(){
  const id=q.get('id');let data;
+ {const lg=typeof PROVIDER_LEAGUE!=='undefined'&&PROVIDER_LEAGUE[id];if(lg&&typeof SEARCH_LEAGUES!=='undefined'&&SEARCH_LEAGUES.includes(lg)&&!q.has('world')){location.replace('/leagues/'+lg+'/'+langQ());return}}
  try{data=await api('/api/db/league/'+encodeURIComponent(id)+(q.get('season')?'?season='+encodeURIComponent(q.get('season')):''))}
  catch(e){unavailable(e.status===404?tr('League not found','Lig bulunamadı'):tr('League unavailable','Lig yüklenemedi'));return}
  const l=data.league;document.title=l.name+' · Ordinal XI';$('headline').textContent=l.name;$('scope').textContent=(l.country||'')+' · '+tr('World football','Dünya futbolu');
@@ -75,7 +78,7 @@ async function leaguePage(){
  $('tableNote').textContent=tr('Calculated from the finished matches in the database: 3 points for a win. Group or split stages are combined; official tables may differ until the season is fully collected.','Veritabanındaki biten maçlardan hesaplanır: galibiyet 3 puan. Grup veya bölünmüş aşamalar birleştirilir; sezon tamamen toplanana kadar resmî tablodan farklı olabilir.');
  const t=$('table');t.replaceChildren();
  if(data.table.length){
-  const h=node('tr');for(const c of ['#',tr('Team','Takım'),tr('P','O'),tr('W','G'),tr('D','B'),tr('L','M'),tr('GD','Av.'),tr('Pts','P'),tr('Form','Form')])h.append(node('th',c));t.append(node('thead')).append(h);const b=node('tbody');t.append(b);
+  const h=node('tr');for(const c of ['#',tr('Team','Takım'),tr('P','O'),tr('W','G'),tr('D','B'),tr('L','M'),tr('GD','Av.'),tr('Pts','P'),tr('Form','Form')])h.append(node('th',c));const th=node('thead');th.append(h);t.append(th);const b=node('tbody');t.append(b);
   data.table.forEach((r,i)=>{const tr_=node('tr');const name=node('td');name.append(link(r.team.name,teamUrl(r.team.id),logo(r.team.logo)));const form=node('td');const fs=node('span','','form');for(const x of r.form)fs.append(node('b',x==='W'?tr('W','G'):x==='D'?tr('D','B'):tr('L','M'),x));form.append(fs);
    tr_.append(node('td',i+1),name,node('td',r.played),node('td',r.won),node('td',r.drawn),node('td',r.lost),node('td',(r.diff>0?'+':'')+r.diff),node('td',r.points));tr_.lastChild.style.fontWeight='700';tr_.append(form);b.append(tr_)});
  }else $('tableBox').hidden=true;
@@ -90,12 +93,13 @@ async function teamPage(){
  const id=q.get('id');let data;
  try{data=await api('/api/db/team/'+encodeURIComponent(id))}
  catch(e){unavailable(e.status===404?tr('Team not found','Takım bulunamadı'):tr('Team unavailable','Takım yüklenemedi'));return}
+ if(data.eloId&&!q.has('world')){const slugs=await loadClubSlugs();if(slugs[data.eloId]){location.replace('/teams/'+slugs[data.eloId]+'/'+langQ());return}}
  const t=data.team;document.title=t.name+' · Ordinal XI';$('headline').textContent=t.name;$('scope').textContent=(t.country||tr('International','Uluslararası'))+' · '+tr('World football','Dünya futbolu');
  if(t.logo){$('logo').src=t.logo;$('logo').hidden=false}
  $('coachTitle').textContent=tr('Coaches','Teknik direktörler');
  const cb=$('coaches');
- for(const c of data.coaches){const d=node('div','','coach'+(c.id===data.currentCoachId&&!c.end?' current':''));const img=node('img');img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';if(c.photo)img.src=c.photo;
-  const info=node('div');info.append(node('strong',c.name),node('span',[c.nationality,(c.start?fmt(c.start,{year:'numeric',month:'short'}):'?')+' – '+(c.end?fmt(c.end,{year:'numeric',month:'short'}):tr('present','günümüz'))].filter(Boolean).join(' · ')));d.append(img,info);cb.append(d)}
+ for(const c of data.coaches){const d=node('div','','coach'+(c.current?' current':''));const img=node('img');img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';if(c.photo)img.src=c.photo;
+  const info=node('div');info.append(node('strong',c.name),node('span',[c.nationality,(c.start?fmt(c.start,{year:'numeric',month:'short'}):'?')+' – '+(c.current?tr('present','günümüz'):c.end?(c.endInferred?'~':'')+fmt(c.end,{year:'numeric',month:'short'}):tr('end date unknown','bitiş tarihi bilinmiyor'))+(c.endInferred?' '+tr('(end estimated from the next coach)','(bitiş bir sonraki hocadan tahmin)'):'')].filter(Boolean).join(' · ')));d.append(img,info);cb.append(d)}
  if(!data.coaches.length)cb.append(node('p',data.coachCheckedAt?tr('The source lists no coach for this team.','Kaynak bu takım için hoca kaydı vermiyor.'):tr('Coach records are collected for the major competitions first; this team is not covered yet.','Teknik direktör kayıtları önce büyük turnuvalar için toplanıyor; bu takım henüz kapsamda değil.'),'world-meta'));
  $('nextTitle').textContent=tr('Upcoming','Yaklaşan maçlar');$('recentTitle').textContent=tr('Results','Sonuçlar');
  for(const m of data.upcoming)$('upcoming').append(row(m,{showLeague:true,team:t.id}));

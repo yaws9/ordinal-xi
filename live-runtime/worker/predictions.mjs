@@ -57,3 +57,10 @@ export function lockAtStart(prior,m,now,compute){
  const e=compute();
  return e?{...e,publishedAt:e.capturedAt,frozen:true,lockedAt:new Date(now).toISOString(),verified:false}:null;
 }
+// The archive club behind a provider team, by the same name lookup the estimates use (world pages send clubs
+// that are in the archive to their standard profile). Archive rows ship with the worker: no storage read.
+export function archiveClubId(name,leagueIds=[]){
+ const data=ratingTable(null),index=nameIndex(data.rows);
+ for(const lg of [...leagueIds,null]){const h=lookupClub(data.rows,index,name,lg);if(h.length===1)return h[0][6]}
+ return null;
+}

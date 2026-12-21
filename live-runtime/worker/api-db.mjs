@@ -1,7 +1,7 @@
 // Read-only world database API. Every response is browser-cacheable; nothing here
 // can spend provider quota.
 import {league,team,search,dayFixtures,currentCoaches} from './db.mjs';
-import {MODEL_LIVE,MODEL_ARCHIVE} from './predictions.mjs';
+import {MODEL_LIVE,MODEL_ARCHIVE,archiveClubId} from './predictions.mjs';
 const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
 // Brier (3-way), log loss and hit rate of logged forecasts, overall, per model, per month, with calibration.
 // `current` names the models scored on their own as the model in use now (v4, live and archive-date).
@@ -55,18 +55,23 @@ async function performanceReport(env){
  const scored=matches.filter(r=>r.st==='scored'),cur=scoreForecasts(scored);
  const states={published:0,inPlay:0,awaiting:0,scored:scored.length,penalties:0,late:0};for(const r of matches)if(states[r.st]!=null&&r.st!=='scored')states[r.st]++;
  // Earlier models: the forecast log in D1, every 3 hours; kept in R2 so a database outage changes nothing.
- const KEY='cache/performance-db.json';let db=await env.BUCKET.get(KEY).then(o=>o&&o.json()).catch(()=>null);
+ const KEY='cache/performance-db-v2.json';let db=await env.BUCKET.get(KEY).then(o=>o&&o.json()).catch(()=>null);
  if(!db||Date.now()-Date.parse(db.generatedAt)>3*3600000){
-  try{const {results:all}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,f.day,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
+  try{const {results:all}=await env.DB.prepare(`SELECT l.model,l.p_home ph,l.p_draw pd,l.p_away pa,l.captured_at at,f.kickoff ko,f.day,f.status st,f.home_goals hg,f.away_goals ag,f.league_id lg
     FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id`).all();
-   db={generatedAt:new Date().toISOString(),shootouts:all.filter(r=>r.st==='PEN').length,...scoreForecasts(all.filter(r=>FINAL.has(r.st)&&r.hg!=null))};
+   // One rule for every table (review Dec 2026): only an estimate recorded before kickoff is scored. The rest of
+   // the finished matches are counted as late, per model, and kept out of every figure.
+   const done=all.filter(r=>FINAL.has(r.st)&&r.hg!=null),ok=r=>!!r.at&&!!r.ko&&Date.parse(r.at)<=r.ko;
+   const late={};for(const r of done)if(!ok(r))late[r.model]=(late[r.model]||0)+1;
+   db={generatedAt:new Date().toISOString(),rule:'captured-before-kickoff',shootouts:done.filter(r=>r.st==='PEN'&&ok(r)).length,late,...scoreForecasts(done.filter(ok))};
    await env.BUCKET.put(KEY,JSON.stringify(db),{httpMetadata:{contentType:'application/json'}}).catch(()=>{});
   }catch{}
  }
- const pendingByModel={};for(const r of matches)if(r.st!=='scored'&&r.st!=='penalties'&&r.st!=='other')pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
+ // Waiting for a result: only matches not finished yet (published, in play, finished but not in yet); late ones are not.
+ const pendingByModel={};for(const r of matches)if(r.st==='published'||r.st==='inPlay'||r.st==='awaiting')pendingByModel[r.model]=(pendingByModel[r.model]||0)+1;
  const list=matches.filter(r=>r.st==='scored').map(r=>{const o=r.hg>r.ag?0:r.hg===r.ag?1:2,p=[r.ph,r.pd,r.pa];return {day:r.day,lg:r.lg,league:r.league,country:r.country,home:r.home,away:r.away,score:r.hg+'–'+r.ag,p:p.map(x=>Math.round(x*1000)/1000),hit:p.indexOf(Math.max(...p))===o,brier:Math.round(p.reduce((s,x,i)=>s+(x-(i===o))**2,0)*1000)/1000}});
  return {generatedAt:new Date(now).toISOString(),earlierModelsAt:db?.generatedAt||null,pending:Object.values(pendingByModel).reduce((a,n)=>a+n,0),pendingByModel,states,shootouts:db?.shootouts||0,
-  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration}:{}),currentModels:cur.currentModels,current:cur.current,baselines:baselines(scored),matches:list};
+  ...(db?{overall:db.overall,models:db.models,months:db.months,calibration:db.calibration,lateByModel:db.late||{},rule:db.rule}:{}),currentModels:cur.currentModels,current:cur.current,baselines:baselines(scored),matches:list};
 }
 // A D1 failure (free-plan limit, outage) answers 503 JSON, never Cloudflare's error page.
 export async function dbRoute(request,env){
@@ -132,7 +137,8 @@ async function route(request,env){
  }
  if(kind==='team'){
   const tid=id(arg);if(!tid)return json({error:'invalid_id'},400);
-  const data=await team(env.DB,tid,Date.now());return data?json(data,200,'public, max-age=120'):json({error:'not_found'},404,'public, max-age=60');
+  const data=await team(env.DB,tid,Date.now());if(data)try{data.eloId=archiveClubId(data.team.name,[...new Set(data.recent.map(m=>m.league?.id).filter(Boolean))])}catch{}
+  return data?json(data,200,'public, max-age=120'):json({error:'not_found'},404,'public, max-age=60');
  }
  if(kind==='search'){
   const q=(url.searchParams.get('q')||'').slice(0,60);

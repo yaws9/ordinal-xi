@@ -68,7 +68,14 @@ async function refresh(){
  el('league').replaceChildren(new Option(t[6],''),...leagues.map(l=>new Option(l.country+' · '+l.name,l.id)));if(leagues.some(l=>String(l.id)===selected))el('league').value=selected;
  el('state').textContent=d.updatedAt?t[7]+': '+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.updatedAt)):t[8];
  el('warning').textContent=d.error||d.stale?t[9]+(atlasLocale==='tr'&&d.error?' '+(errorLabels[d.error]||d.error):''):'';el('state').textContent+=' · '+(atlasLocale==='tr'?'Tarih ve saatler senin saat diliminde':'Dates and times in your time zone')+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')';
- const rated=matches.filter(m=>m.prediction||m.noEstimate),cov=rated.filter(m=>m.prediction).length;if(rated.length)el('state').textContent+=' · '+(atlasLocale==='tr'?'Tahmin kapsamı: ':'Forecast coverage: ')+Math.round(100*cov/rated.length)+'% ('+cov+'/'+rated.length+(atlasLocale==='tr'?' puanlanan maç)':' rated matches)');render();
+ // Three coverage figures (review Dec 2026): estimates computed, verified as locked before kickoff among the
+ // started matches, and recorded after kickoff (shown, not scored).
+ const rated=matches.filter(m=>m.prediction||m.noEstimate),cov=rated.filter(m=>m.prediction).length;
+ if(rated.length){const started=matches.filter(m=>m.prediction&&m.status!=='NS'),
+  ver=started.filter(m=>m.prediction.verified??(!!m.prediction.capturedAt&&Date.parse(m.prediction.capturedAt)<=Date.parse(m.date))).length,tr=atlasLocale==='tr';
+  el('state').textContent+=' · '+(tr?'Tahmin: ':'Estimates: ')+cov+'/'+rated.length+(tr?' puanlı maç':' rated matches')+
+   (started.length?' · '+(tr?'maçtan önce kilitlendiği doğrulanan: ':'verified as locked before kickoff: ')+ver+'/'+started.length+(started.length-ver?' · '+(tr?'geç, puanlanmaz: ':'late, not scored: ')+(started.length-ver):''):'');}
+ render();
  }catch{el('warning').textContent=t[9]}finally{inflight=false;el('refresh').disabled=false}
 }
 for(const id of ['search','league','status'])el(id).addEventListener('input',render);

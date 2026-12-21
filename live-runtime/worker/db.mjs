@@ -119,6 +119,18 @@ export async function league(db,id,season){
  const fixtures=results.map(fixtureView);
  return {league:info,seasons:list,season:chosen,fixtures,table:table(fixtures)};
 }
+// Coach spells as the source gives them often have no end date; read as 'present' they gave a club four coaches
+// at once (review Dec 2026). Newest first: the newest spell is current only when the source names that coach as
+// the current one (or names none); an older spell without an end ends where the next one starts (endInferred);
+// a spell that runs past the start of the next one is marked overlap.
+export function settleCoachSpells(rows,currentId){
+ const list=[...rows].sort((a,b)=>String(b.start||'').localeCompare(String(a.start||'')));
+ return list.map((c,i)=>{const next=i>0?list[i-1]:null,o={...c};
+  if(!o.end){if(i===0&&(currentId==null||o.id===currentId))o.current=true;
+   else if(next?.start){o.end=next.start;o.endInferred=true}else o.endUnknown=true}
+  if(next?.start&&o.end&&o.end>next.start&&!(o.id===next.id))o.overlap=true;
+  return o});
+}
 export async function team(db,id,now){
  const info=await db.prepare('SELECT id,name,logo,country FROM teams WHERE id=?1').bind(id).first();
  if(!info)return null;
@@ -128,7 +140,7 @@ export async function team(db,id,now){
  const recent=[...hp.results,...ap.results].sort((a,b)=>b.kickoff-a.kickoff).slice(0,60).map(fixtureView);
  const upcoming=[...hn.results,...an.results].sort((a,b)=>a.kickoff-b.kickoff).slice(0,15).map(fixtureView);
  const sync=await db.prepare('SELECT checked_at,coach_id FROM coach_sync WHERE team_id=?1').bind(id).first();
- return {team:info,recent,upcoming,coaches:coaches.results,coachCheckedAt:sync?.checked_at??null,currentCoachId:sync?.coach_id??null};
+ return {team:info,recent,upcoming,coaches:settleCoachSpells(coaches.results,sync?.coach_id??null),coachCheckedAt:sync?.checked_at??null,currentCoachId:sync?.coach_id??null};
 }
 // Each team of a league (seen in the last 150 days) with the coach the provider lists as current.
 export async function currentCoaches(db,leagueId,now){

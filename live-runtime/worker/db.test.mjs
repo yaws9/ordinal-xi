@@ -63,3 +63,15 @@ test('day view keeps the site fixture shape',async()=>{
  const d=await dayFixtures(db,'2026-12-12');assert.equal(d.fixtures.length,3);
  const f=d.fixtures.find(x=>x.id===1);assert.equal(f.home.name,'Fenerbahçe');assert.equal(f.league.country,'Turkey');assert.equal(f.goals.home,3);
 });
+
+import {settleCoachSpells} from './db.mjs';
+test('coach spells: one current coach, open spells end where the next begins', () => {
+ const rows=[{id:1,name:'Hami',start:'2016-01-01',end:null},{id:2,name:'Hüseyin',start:'2020-01-01',end:null},{id:3,name:'Fatih',start:'2025-03-01',end:null},{id:4,name:'Thomas',start:'2026-10-01',end:null}];
+ const s=settleCoachSpells(rows,4);
+ assert.deepEqual(s.filter(c=>c.current).map(c=>c.name),['Thomas']);
+ assert.equal(s.find(c=>c.name==='Fatih').end,'2026-10-01');assert.equal(s.find(c=>c.name==='Fatih').endInferred,true);
+ assert.equal(s.find(c=>c.name==='Hami').end,'2020-01-01');
+ const t=settleCoachSpells([{id:9,start:'2025-08-01',end:null},{id:8,start:'2017-09-01',end:null}],7);
+ assert.equal(t.some(c=>c.current),false);assert.equal(t[0].endUnknown,true);assert.equal(t[1].end,'2025-08-01');
+ assert.equal(settleCoachSpells([{id:1,start:'2020-01-01',end:'2021-06-01'},{id:2,start:'2021-01-01',end:null}],2).find(c=>c.id===1).overlap,true);
+});
