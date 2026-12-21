@@ -142,11 +142,11 @@ for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]
   // three years goes with it, with the previous peak.
   let first = null, yrs = null, spark = null;
   try { const h = read(`web/history/clubs/${p[0]}.json`), wk = w => new Date(Date.UTC(1975, 11, 29) + w * 604800000);
-    first = wk(h[0][0]).getUTCFullYear(); yrs = new Date().getUTCFullYear() - first;
+    first = Math.max(1976, wk(h[0][0] + 1).getUTCFullYear());   // week 0 starts on 29 Dec 1975: the archive's first year is 1976 yrs = new Date().getUTCFullYear() - first;
     const tail = h.filter(x => x[0] >= h.at(-1)[0] - 156), step = Math.max(1, Math.ceil(tail.length / 60));
     spark = {from: wk(tail[0][0]).toISOString().slice(0, 10), values: tail.filter((_, i) => i % step === 0 || i === tail.length - 1).map(x => x[1] / 10).concat(+f1(e)), previous: +f1(p[3]), previousDate: p[4]}; } catch {}
   const since = first == null || first <= 1976 ? {en: 'since 1976', tr: '1976\'dan bu yana'} : {en: `in our records (since ${first})`, tr: `kayıtlarımızda (${first}${trFrom(first)} bu yana)`};
-  add('RECORD', [yrs >= 2 ? `The strongest ${nm} in ${yrs} years of records` : `The strongest ${nm} on record`, `${n1(e)} Elo, a club best ${since.en}: ${n1(e - p[3])} above the previous peak from ${month(p[4], 'en-GB')}.`],
+  add('RECORD', [yrs >= 2 ? `The strongest ${nm} in ${yrs} years of records` : `The strongest ${nm} on record`, `${n1(e)} Elo, the club's highest ${since.en}: ${n1(e - p[3])} above the previous peak from ${month(p[4], 'en-GB')}.`],
     [yrs >= 2 ? `${nm}: ${yrs} yıllık kayıtların en yüksek seviyesi` : `${nm} kayıtlarımızın en yüksek seviyesinde`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
     link(p[0]), p[0], {value: n1(e), label: 'Elo, club record', spark, name: nm});
 }
