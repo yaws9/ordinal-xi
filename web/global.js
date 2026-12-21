@@ -494,7 +494,7 @@ function buildChrome(){
  const mainPaths=new Set(siteMenu().flatMap(([,h,items])=>[h,...items.map(i=>i[1])]).map(h=>h.split('#')[0]).filter(h=>h!=='/'));
  mainPaths.add('/nations/');
  const tidy=()=>{for(const a of pageNav.querySelectorAll('a')){let p;try{p=new URL(a.getAttribute('href'),location.href).pathname}catch{continue}
-   const href=a.getAttribute('href')||'',dup=mainPaths.has(p)||(p==='/'&&!/[#?]/.test(href.replace(/[?&]lang=[a-z]+/,'').replace(/^\/\?$/,'/')))||href==='#directory';a.hidden=dup}
+   const href=a.getAttribute('href')||'',dup=a.id!=='back'&&(mainPaths.has(p)||(p==='/'&&!/[#?]/.test(href.replace(/[?&]lang=[a-z]+/,'').replace(/^\/\?$/,'/')))||href==='#directory');a.hidden=dup}   // the team page's back link is filled in later; its row stays
   pageNav.hidden=![...pageNav.children].some(c=>!c.hidden)};
  tidy();new MutationObserver(tidy).observe(pageNav,{childList:true,subtree:true});
  buildFooter();buildTabBar();modelNotice();

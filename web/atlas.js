@@ -299,7 +299,7 @@ function mobileFormPicker(){
 const DAILY_KIND={RECORD:['Record','Rekor'],UPSET:['Upset','Sürpriz'],'TITLE RACE':['Title race','Şampiyonluk'],RISING:['Rising','Yükseliş'],DECLINING:['Declining','Düşüş'],MILESTONE:['Milestone','Zirve'],OVERTAKE:['Overtake','Sıralama'],LOW:['Low point','Dip'],'BIG MATCH':['Big match','Haftanın maçı']};
 let dailyCache=null;const fixtureDays=new Map();
 async function dailyOrdinal(){
- const aside=document.querySelector('.layout aside');if(!aside||place||mode!=='clubs')return;
+ const aside=document.querySelector('.layout aside');if(!aside||place||mode!=='clubs'){document.querySelector('.dailySlot')?.remove();return}
  const token=loadToken;
  const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
  const a=(text,href)=>{const x=el('a','',text);x.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;return x};
@@ -356,7 +356,8 @@ async function dailyOrdinal(){
  }
  if(token!==loadToken)return;
  for(const old of aside.querySelectorAll('.dailyGen'))old.remove();
- aside.prepend(...blocks.filter(Boolean));
+ // Into the static slot at the top of the column, which holds the space until now (no layout shift).
+ const slot=aside.querySelector('.dailySlot'),got=blocks.filter(Boolean);if(slot)slot.replaceWith(...got);else aside.prepend(...got);
 }
 function homeIntro(){
  let p=document.getElementById('introLine');
