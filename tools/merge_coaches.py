@@ -155,6 +155,10 @@ for cup in glob.glob(str(D / 'cups' / '*.json')):
                 data[key] = dst; changed = True
     if changed: wr(cup, data)
 wr(D / 'index.json', index)
+# A team that enters the index with its first sourced span brings its old archive keys along: each needs
+# a display name (coach-merges.json names), or the audit fails with 'coach key ... has no entry'.
+unnamed = {k for t in index['teams'] if (D / 'teams' / f'{t}.json').exists() for k in rd(D / 'teams' / f'{t}.json').values()} - set(names)
+if unnamed: print('NO NAME (add to coach-merges.json names):', ', '.join(sorted(unnamed)))
 sys.path.insert(0, str(root))
 from coach_rankings import build_rankings
 build_rankings(root / 'web')

@@ -72,7 +72,8 @@
   "igor-kostiuk": "igor-kostyuk",
   "image-tbd": "mauro-lustrinelli",
   "http-www-wikidata-org-well-known-genid-8252e282a9e5384fb3452ad77e92d7ea": "kevin-mahon",
-  "john-sillett-19861987-with-george-curtis": "john-sillett"
+  "john-sillett-19861987-with-george-curtis": "john-sillett",
+  "georgios-paraschos": "giorgos-paraschos"
  },
  "team": [
   [
@@ -973,6 +974,27 @@
    "2026-12-13",
    "johannes-moesgaard",
    "Vålerenga: Johannes Moesgaard (2026-07-01..2026-12-13), verified by two publishers: https://en.wikipedia.org/wiki/2026_Eliteserien ; https://www.fotmob.com/teams/8007/overview/valerenga (Wikipedia: appointed 13 May 2026 from KFUM, still listed in its 14 Dec snapshot; FotMob snapshot from 19 Dec lists Moesgaard as current coach, with results through 13 Dec)"
+  ],
+  [
+   "3f73762ddb9ab63e",
+   "2026-11-29",
+   "2026-12-13",
+   "sebastien-tambouret",
+   "Rennes: Sébastien Tambouret, interim after Haise was removed on 27 Nov, until Regragui (14 Dec): https://www.stade-rennais-online.com/Franck-Haise-ecarte-Sebastien-Tambouret-de-nouveau-a-l-interim.html ; https://www.dailymercato.com/news/mercato-stade-rennais-tambouret-gagne-derby-brest-lepaul-regragui ; https://www.hommedumatch.fr/stade-rennais-walid-regragui-attendu-lundi-a-rennes-pour-succeder-a-franck-haise-2960082/ (Monaco named as his last match)"
+  ],
+  [
+   "e6a676dfd491936d",
+   "2026-07-01",
+   "2026-12-06",
+   "morten-dahm-kjaergaard",
+   "Silkeborg: Morten Dahm Kjærgaard, first working day 22 Jun 2026, named head coach in the club's squad news of 6 Dec: https://www.silkeborgif.com/morten-dahm-kjaergaard-bliver-ny-cheftraener-i-sif/ ; https://www.silkeborgif.com/truppen-til-aarets-sidste-kamp-2/ ; https://campo.dk/2026/06/11/officielt-silkeborg-har-ny-cheftraener-paa-plads/ ; https://www.tipsbladet.dk/nyhed/superliga/fc-midtjylland-silkeborg-if-3"
+  ],
+  [
+   "983e889a393873c7",
+   "2026-07-01",
+   "2026-12-05",
+   "rasmus-bertelsen",
+   "Randers: Rasmus Bertelsen, head coach since 23 Mar 2023, still in post on 2 Nov and 4 Dec 2026: https://en.wikipedia.org/wiki/Rasmus_Bertelsen ; https://campo.dk/2026/11/02/randers-boss-er-sikker-bertelsen-er-den-rette-traener/ ; https://www.tipsbladet.dk/nyhed/superliga/superligatraener-afsloerer-transferplaner"
   ]
  ],
  "names": {
@@ -1010,7 +1032,10 @@
   "olaf-janssen": "Olaf Janssen",
   "ales-majer": "Aleš Majer",
   "jan-jelinek": "Jan Jelínek",
-  "mateusz-stolarski": "Mateusz Stolarski"
+  "mateusz-stolarski": "Mateusz Stolarski",
+  "klaus-schmidt": "Klaus Schmidt",
+  "miroslav-klose": "Miroslav Klose",
+  "leonidas-vokolos": "Leonidas Vokolos"
  },
  "standin_max_run": 2,
  "providerLag": {
