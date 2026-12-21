@@ -1,7 +1,7 @@
 import {relevant,COACH_LEAGUES,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} from './cadence.mjs';
 import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
-import {prediction,predictable,ratingTable,unresolved} from './predictions.mjs';
+import {prediction,predictable,ratingTable,unresolved,LOCK_BEFORE,withPublished,lockNow,lockAtStart} from './predictions.mjs';
 import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
 import {nextSource,sourceKey,compactSeason} from './archive-source.mjs';
 import {nextSim,simSeasons,compactFixtures,compactStandings} from './sim-source.mjs';
@@ -53,7 +53,7 @@ let appliedCache={at:0,map:new Map()};
 async function appliedById(b,now){
  if(now-appliedCache.at<60000)return appliedCache.map;
  const d=(await read(b,'football/live-elo.json')).data,map=new Map();
- for(const a of d?.clubs?.applied||[])map.set(a.id,{home:+a.homeDelta.toFixed(2),away:+a.awayDelta.toFixed(2),model:d.clubs.model});
+ for(const a of d?.clubs?.applied||[])map.set(a.id,{home:+a.homeDelta.toFixed(4),away:+a.awayDelta.toFixed(4),model:d.clubs.model});
  appliedCache={at:now,map};return map;
 }
 // Every estimate fixed at kickoff goes once into the permanent forecast log (never updated).
@@ -76,9 +76,9 @@ function withPredictions(list,previous,frozen,now,table){
   const saved=old.get(m.id),prior0=saved?.prediction||(predictable(m)?frozen.items[m.id]:null);
   const prior=prior0?.homeProviderId===m.home.id&&prior0?.awayProviderId===m.away.id?prior0:null;
   const started=m.status!=='NS'||Date.parse(m.date)<=now;
-  let p=started?prior:prediction(m,now,table);
-  // The first sighting after kickoff freezes the estimate from the ratings it started with.
-  if(started&&(!prior||!prior.frozen)&&saved?.status==='NS'){const e=prediction(m,now,table,{atKickoff:true});if(e)p=e;}
+  // Before kickoff: recomputed from the latest ratings until locked. From kickoff: locked, never recomputed.
+  let p=started?(prior?lockAtStart(prior,m,now,()=>prior):null):(prior?.frozen?prior:withPublished(prediction(m,now,table),prior));
+  if(started&&!prior&&saved?.status==='NS')p=lockAtStart(null,m,now,()=>prediction(m,now,table,{atKickoff:true}));
   if(!p&&!started)p=prior;
   if(p&&!p.homeProviderId)p={...p,homeProviderId:m.home.id,awayProviderId:m.away.id};
   if(p&&!same(p,frozen.items[m.id])||p?.frozen&&!frozen.items[m.id]?.frozen){frozen.items[m.id]=p;frozen.changed=true;}
@@ -97,15 +97,29 @@ async function refreshPredictions(b,now,frozen,table){
   if(!snap?.fixtures?.length)continue;
   let dirty=false;
   const fixtures=snap.fixtures.map(m=>{
-   if(m.status!=='NS'||Date.parse(m.date)<=now||!predictable(m))return m;
+   if(m.status!=='NS'||Date.parse(m.date)<=now||!predictable(m)||m.prediction?.frozen)return m;
    const e=prediction(m,now,table);if(!e||same(e,m.prediction))return m;
-   dirty=true;const p={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=p;frozen.changed=true;return {...m,prediction:p};
+   dirty=true;const p={...withPublished(e,m.prediction),homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=p;frozen.changed=true;return {...m,prediction:p};
   });
   if(!dirty)continue;
   const out={...snap,fixtures};await b.put(key,JSON.stringify(out));changed=true;
   if(i===0)await b.put('football/latest.json',JSON.stringify(out));
  }
  return changed;
+}
+// Every run (5 min): lock the estimates of matches starting within LOCK_BEFORE, in the day files and the index.
+export async function lockUpcoming(b,now){
+ const idx=(await read(b,PREDICTIONS)).data||{};let locked=0;
+ for(const d of new Set([isoDay(now),isoDay(now+LOCK_BEFORE)])){
+  const key='football/days/'+d+'.json',snap=(await read(b,key)).data;if(!snap?.fixtures?.length)continue;let dirty=false;
+  const fixtures=snap.fixtures.map(m=>{const p=m.prediction,k=Date.parse(m.date);
+   if(!p||p.frozen||m.status!=='NS'||!(k>now&&k-now<=LOCK_BEFORE))return m;
+   const q=lockNow(p,now);idx[m.id]=q;dirty=true;locked++;return {...m,prediction:q};});
+  if(!dirty)continue;
+  const out={...snap,fixtures};await b.put(key,JSON.stringify(out));if(d===isoDay(now))await b.put('football/latest.json',JSON.stringify(out));
+ }
+ if(locked)await b.put(PREDICTIONS,JSON.stringify(idx));
+ return locked;
 }
 const liveTable=async b=>ratingTable((await read(b,'football/live-elo.json')).data);
 async function rebuildWeek(b,now){
@@ -116,6 +130,7 @@ async function rebuildWeek(b,now){
 export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}){
  const b=env.BUCKET,db=env.DB||null;
  if(!b||!env.API_FOOTBALL_KEY)return {error:'feed_not_configured'};
+ try{await lockUpcoming(b,now);}catch{}
  const old=await read(b,META),state={...(old.data||{})},day=isoDay(now);
  if(state.day!==day){state.day=day;state.requests=0;state.dbWrites=0;if(['provider_quota_exhausted','provider_rate_limited','provider_plan_restricted'].includes(state.error))state.error=null;}
  delete state.quotaDay;if(state.error==='provider_quota_exhausted'&&state.dailyLimitDay!==day)state.error=null;
@@ -244,7 +259,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
      for(const m of today.fixtures){const f=fresh.get(m.id);if(!f){fixtures.push(m);continue;}changed=true;
       let p=m.prediction||null;
       // Kickoff: freeze the estimate from the ratings the match started with.
-      if(m.status==='NS'&&f.status!=='NS'&&!p?.frozen&&predictable(m)){table??=await liveTable(b);const e=prediction(m,now,table,{atKickoff:true});if(e){p={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=p;frozen.changed=true;}}
+      if(f.status!=='NS'&&!p?.frozen&&predictable(m)){table??=await liveTable(b);const t=table;const e=lockAtStart(p,m,now,()=>prediction(m,now,t,{atKickoff:true}));if(e){p={...e,homeProviderId:m.home.id,awayProviderId:m.away.id};frozen.items[m.id]=p;frozen.changed=true;}}
       fixtures.push({...m,status:f.status,elapsed:f.elapsed,goals:f.goals,score:f.score,prediction:p});}
      // An expected in-play target match missing from the live list has finished,
      // been postponed or not started: refresh today's schedule on the next wake.

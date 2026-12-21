@@ -360,3 +360,5 @@ body>header:not(.siteHeader):has(#back){padding-bottom:33px}
 .chartfoot:has(>#elo:empty){min-height:55px}
 #ratingHistory .bar:has(#chartTitle:empty){min-height:54px}
 @media(max-width:740px){#ratingHistory .bar:has(#chartTitle:empty){min-height:99px}}
+.prematch-note.late{color:#8a4b2f}
+.probTag.late{color:#8a4b2f}

@@ -110,7 +110,9 @@ async function renderSnapshot(){
  const live=feedState?.live,elo=live?.elo??(row?row[2]:null);if(elo==null){box.hidden=true;return}
  const lg=Object.keys(snap.leagueMembers||{}).find(k=>snap.leagueMembers[k].includes(id)),eloOf=new Map(snap.rows.map(r=>[r[6],r[2]])),domestic=lg?[...snap.leagueMembers[lg]]:[],dRank=domestic.indexOf(id),dPlace=dRank<0?null:eloPlace(domestic.map(i=>eloOf.get(i)??-1e9),eloOf.get(id));
  const last10=shownRows().filter(m=>m[6]!=null).slice(-10).reduce((a,m)=>a+m[6],0);
- const cells=[[t('Current Elo','Güncel Elo'),elo.toFixed(1),live?t('Live · through ','Canlı · son maç: ')+live.through:snap.date]];
+ // The team's own last match and the ratings' update are two dates (review Dec 2026: the update was shown as the last match).
+ const dl=x=>x?new Date(x+'T12:00:00Z').toLocaleDateString(atlasLocale,{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'—',lastPlayed=shownRows().filter(m=>m[4]!=null).at(-1)?.[0];
+ const cells=[[t('Current Elo','Güncel Elo'),elo.toFixed(1),(lastPlayed?t('Last match · ','Son maç · ')+dl(lastPlayed)+' · ':'')+(live?t('ratings updated ','veri güncellemesi · ')+dl(live.through):t('archive ','arşiv · ')+dl(snap.date))]];
  if(dRank>=0)cells.push([t('League rank','Lig sırası'),dPlace.text,t('of ','')+countText(domestic.length,t('clubs','kulüp'))+t(' in ',' · ')+leagueLabel(lg)]);
  if(position>=0)cells.push([t('Rank in ','Sıra: ')+(confederations[snapshotContext.group]||t('confederation','konfederasyon')),eloPlace(rankings.map(r=>r[2]),rankings[position][2]).text,countText(rankings.length,term('powerTeams'))]);
  cells.push([t('Last 10 matches','Son 10 maç'),(last10>=0?'+':'')+last10.toFixed(1),t('Elo change','Elo değişimi')]);
@@ -211,7 +213,7 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
   fields.push(m[8],coachName(coachOf(m)));return fields[i];
  });
  text('count',list.length);$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell(),labels=[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')],pub=published.get(m[0]+'|'+m[10]);
-  if(pub){modelCell.append(element('small','probTag',t('Published before kickoff','Maçtan önce yayımlanan')),oddsBar(pct100(pub.p),labels));modelCell.title=modelLabel(pub.model)+' · '+new Date(pub.at).toLocaleString(atlasLocale);
+  if(pub){modelCell.append(element('small','probTag'+(pub.ok?'':' late'),pub.ok?t('Locked before kickoff','Maçtan önce kilitlenen'):t('Recorded after kickoff · not scored','Başlamadan sonra kaydedildi · puanlanmaz')),oddsBar(pct100(pub.p),labels));modelCell.title=modelLabel(pub.model)+' · '+new Date(pub.at).toLocaleString(atlasLocale);
    if(m[8]!=null){const r=wdl(m[8],rates[m[0].slice(0,4)]);modelCell.append(element('small','probRecalc',t('Recalculated, current model: ','Güncel modelle yeniden hesaplama: ')+r.join(' / ')))}}
   else if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),labels));const slug=coachOf(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
  $('more').hidden=limit>=list.length;
@@ -315,7 +317,7 @@ let staffAll=false;
 let published=new Map();
 async function loadPublishedForecasts(){
  try{const r=await fetch('/api/db/forecasts/'+id);if(!r.ok)return;const d=await r.json();
-  published=new Map(d.forecasts.map(f=>{const home=f.hk===id;return [f.day+'|'+(home?f.ak:f.hk),{p:home?[f.ph,f.pd,f.pa]:[f.pa,f.pd,f.ph],model:f.model,at:f.at}]}));
+  published=new Map(d.forecasts.map(f=>{const home=f.hk===id;return [f.day+'|'+(home?f.ak:f.hk),{p:home?[f.ph,f.pd,f.pa]:[f.pa,f.pd,f.ph],model:f.model,at:f.at,ok:!f.ko||Date.parse(f.at)<=f.ko}]}));
   if(published.size&&matches)renderMatches();}catch{}
 }
 async function refreshTeamFeed(){

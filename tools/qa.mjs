@@ -95,6 +95,29 @@ if (fs.existsSync(WEB + 'ordinal-index.json')) {
     if (p.elo === r.elo ? p.place !== r.place || !r.place.endsWith('=') : parseInt(r.place) !== i + 1 || r.place.endsWith('=') !== (rows[i + 1]?.elo === r.elo)) fail('ranking', `home row ${i + 1}: ${r.place} at Elo ${r.elo} after ${p.place} at ${p.elo}`); });
 }
 
+// Classic scripts on one page share one global scope: a name declared twice (const/let/class) stops the
+// second script with a SyntaxError and the page stays empty (/world/ pages, Dec 2026). Compile each page's
+// own scripts together, in page order, the way the browser meets them.
+{
+  const vm = await import('node:vm');
+  const seen = new Set();
+  const htmlFiles = [];
+  (function walk(d) { for (const e of fs.readdirSync(d, {withFileTypes: true})) { const f = path.join(d, e.name);
+    if (e.isDirectory()) { if (!/^(teams|coaches|nations|compare|archive|form|history|coach-data|cards)$/.test(e.name) || d !== WEB) walk(f); }
+    else if (e.name.endsWith('.html')) htmlFiles.push(f); } })(WEB);
+  for (const f of htmlFiles) {
+    const html = fs.readFileSync(f, 'utf8');
+    const srcs = [...html.matchAll(/<script\b([^>]*)>/g)].map(m => m[1]).filter(a => !/type="module"|application\/ld/.test(a))
+      .map(a => (a.match(/src="([^"]+)"/) || [])[1]).filter(s => s && !/^https?:/.test(s))
+      .map(s => s.startsWith('/') ? path.join(WEB, s) : path.join(path.dirname(f), s));
+    const key = srcs.join('|');
+    if (srcs.length < 2 || seen.has(key)) continue;
+    seen.add(key);
+    try { new vm.Script(srcs.filter(s => fs.existsSync(s)).map(s => fs.readFileSync(s, 'utf8')).join('\n;\n'), {filename: key}); }
+    catch (e) { fail('page scripts', `${path.relative(WEB, f)}: ${e.message}`); }
+  }
+}
+
 console.log(`QA: ${pages} pages, ${files.length} files checked`);
 if (problems.length) { console.log(problems.slice(0, 60).map(p => '❌ ' + p).join('\n') + (problems.length > 60 ? `\n… ${problems.length - 60} more` : '')); process.exit(1); }
 console.log('✅ all checks passed');

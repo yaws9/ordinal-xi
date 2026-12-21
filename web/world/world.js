@@ -4,8 +4,8 @@ languageControl();
 const tr=(en,t)=>atlasTranslate(en,t),$=id=>document.getElementById(id),q=new URLSearchParams(location.search);
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
 const LIVE=new Set(['1H','HT','2H','ET','BT','P','LIVE','INT','SUSP']),DONE=new Set(['FT','AET','PEN','AWD','WO']);
-const lang=atlasLocale==='en'?'':'?lang='+atlasLocale,withLang=(path,params='')=>path+(params?'?'+params:'')+(atlasLocale==='en'?'':(params?'&':'?')+'lang='+atlasLocale);
-const teamUrl=id=>withLang('/world/team/','id='+id),leagueUrl=id=>withLang('/world/league/','id='+id);
+const lang=atlasLocale==='en'?'':'?lang='+atlasLocale,worldLink=(path,params='')=>path+(params?'?'+params:'')+(atlasLocale==='en'?'':(params?'&':'?')+'lang='+atlasLocale);
+const teamUrl=id=>worldLink('/world/team/','id='+id),leagueUrl=id=>worldLink('/world/league/','id='+id);
 function logo(src){if(!src)return null;const i=node('img',null,'world-logo');i.src=src;i.alt='';i.loading='lazy';i.width=24;i.height=24;i.referrerPolicy='no-referrer';return i}
 function link(text,href,img){const a=node('a');a.href=href;if(img)a.append(img);a.append(node('span',text));return a}
 const fmt=(d,o)=>new Intl.DateTimeFormat(atlasLocale,o).format(new Date(d));
@@ -64,7 +64,7 @@ async function directory(){
 async function leaguePage(){
  const id=q.get('id');let data;
  try{data=await api('/api/db/league/'+encodeURIComponent(id)+(q.get('season')?'?season='+encodeURIComponent(q.get('season')):''))}
- catch(e){$('headline').textContent=e.status===404?tr('League not found','Lig bulunamadı'):tr('League unavailable','Lig yüklenemedi');return}
+ catch(e){unavailable(e.status===404?tr('League not found','Lig bulunamadı'):tr('League unavailable','Lig yüklenemedi'));return}
  const l=data.league;document.title=l.name+' · Ordinal XI';$('headline').textContent=l.name;$('scope').textContent=(l.country||'')+' · '+tr('World football','Dünya futbolu');
  if(l.logo){$('logo').src=l.logo;$('logo').hidden=false}
  $('seasonLabel').textContent=tr('Season','Sezon');$('season').replaceChildren(...data.seasons.map(s=>new Option(s+(String(s).length===4?'/'+String(s+1).slice(2):''),s)));$('season').value=data.season;
@@ -87,7 +87,7 @@ async function leaguePage(){
 async function teamPage(){
  const id=q.get('id');let data;
  try{data=await api('/api/db/team/'+encodeURIComponent(id))}
- catch(e){$('headline').textContent=e.status===404?tr('Team not found','Takım bulunamadı'):tr('Team unavailable','Takım yüklenemedi');return}
+ catch(e){unavailable(e.status===404?tr('Team not found','Takım bulunamadı'):tr('Team unavailable','Takım yüklenemedi'));return}
  const t=data.team;document.title=t.name+' · Ordinal XI';$('headline').textContent=t.name;$('scope').textContent=(t.country||tr('International','Uluslararası'))+' · '+tr('World football','Dünya futbolu');
  if(t.logo){$('logo').src=t.logo;$('logo').hidden=false}
  $('coachTitle').textContent=tr('Coaches','Teknik direktörler');
@@ -106,4 +106,9 @@ async function teamPage(){
 }
 nav();
 const page=location.pathname.replace(/\/+$/,'/');
-(page.endsWith('/world/league/')?leaguePage:page.endsWith('/world/team/')?teamPage:directory)().catch(()=>{$('headline').textContent=tr('Unavailable','Yüklenemedi')});
+(page.endsWith('/world/league/')?leaguePage:page.endsWith('/world/team/')?teamPage:directory)().catch(()=>unavailable(tr('Unavailable','Yüklenemedi')));
+// A page that cannot load says so, with a retry and another way in (review Dec 2026: empty pages).
+function unavailable(title){$('headline').textContent=title;const p=node('p','','worldError');
+ p.append(tr('This page could not load. ','Bu sayfa yüklenemedi. '));const r=node('button',tr('Try again','Tekrar dene'));r.type='button';r.onclick=()=>location.reload();
+ const a=node('a',tr('Search clubs and leagues','Kulüp ve lig ara'));a.href='#';a.onclick=e=>{e.preventDefault();if(typeof openSearch==='function')openSearch()};
+ p.append(r,' · ',a);document.querySelector('main').append(p)}

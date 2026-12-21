@@ -41,3 +41,19 @@ export function unresolved(m,data){
  const index=nameIndex(data.rows);
  return ['home','away'].filter(s=>lookupClub(data.rows,index,m[s].name,m.league.id).length!==1).map(s=>m[s].name);
 }
+// Locking (review Dec 2026: estimates were recomputed after kickoff and still shown as published before it).
+// An estimate is locked LOCK_BEFORE ahead of kickoff and never recomputed afterwards. Times kept per estimate:
+// ratedAt (ratings computed), capturedAt (this version computed), publishedAt (first estimate shown for the
+// match), lockedAt (locked), verified (the locked version existed before kickoff; only those are scored).
+export const LOCK_BEFORE=15*60000;
+export const withPublished=(e,prior)=>e&&({...e,publishedAt:prior?.publishedAt||prior?.capturedAt||e.capturedAt});
+export const lockNow=(p,now)=>({...p,frozen:true,lockedAt:new Date(now).toISOString(),verified:true});
+// At or after kickoff: keep a locked estimate; lock one made before kickoff as it was; otherwise record a
+// late one (compute()) that is shown as such and left out of scoring.
+export function lockAtStart(prior,m,now,compute){
+ const kickoff=Date.parse(m.date);
+ if(prior?.frozen)return prior.verified==null?{...prior,verified:!!prior.capturedAt&&Date.parse(prior.capturedAt)<=kickoff}:prior;
+ if(prior?.capturedAt&&Date.parse(prior.capturedAt)<=kickoff)return {...prior,frozen:true,lockedAt:new Date(now).toISOString(),verified:true};
+ const e=compute();
+ return e?{...e,publishedAt:e.capturedAt,frozen:true,lockedAt:new Date(now).toISOString(),verified:false}:null;
+}

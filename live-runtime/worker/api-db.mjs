@@ -32,15 +32,17 @@ async function currentMatches(bucket,now){
   const snap=await o.json().catch(()=>null);
   for(const m of snap?.fixtures||[]){const p=m.prediction;if(!p||!CUR.includes(p.model)||p.expectedHome==null)continue;
    const e=p.expectedHome,dr=4*p.drawRate*e*(1-e),pr=[e-dr/2,dr,1-e-dr/2];
-   const st=FINAL.has(m.status)&&m.goals?.home!=null?'scored':m.status==='PEN'?'penalties':INPLAY.has(m.status)?'inPlay':m.status==='NS'||m.status==='TBD'?(Date.parse(m.date)<=now?'awaiting':'published'):'other';
-   rows.push({id:m.id,day:String(m.date).slice(0,10),date:m.date,lg:m.league?.id,league:m.league?.name,country:m.league?.country,home:m.home?.name,away:m.away?.name,model:p.model,ph:pr[0],pd:pr[1],pa:pr[2],hg:m.goals?.home,ag:m.goals?.away,st});}
+   // Only an estimate that existed before kickoff is scored; a later one is listed as late (review Dec 2026).
+   const ok=p.verified??(!!p.capturedAt&&Date.parse(p.capturedAt)<=Date.parse(m.date));
+   const st=m.status!=='NS'&&m.status!=='TBD'&&!ok?'late':FINAL.has(m.status)&&m.goals?.home!=null?'scored':m.status==='PEN'?'penalties':INPLAY.has(m.status)?'inPlay':m.status==='NS'||m.status==='TBD'?(Date.parse(m.date)<=now?'awaiting':'published'):'other';
+   rows.push({id:m.id,day:String(m.date).slice(0,10),date:m.date,lg:m.league?.id,league:m.league?.name,country:m.league?.country,home:m.home?.name,away:m.away?.name,model:p.model,ph:pr[0],pd:pr[1],pa:pr[2],hg:m.goals?.home,ag:m.goals?.away,st,published:p.publishedAt||p.capturedAt||null,locked:p.lockedAt||null});}
  }
  return rows;
 }
 async function performanceReport(env){
  const now=Date.now(),matches=await currentMatches(env.BUCKET,now);
  const scored=matches.filter(r=>r.st==='scored'),cur=scoreForecasts(scored);
- const states={published:0,inPlay:0,awaiting:0,scored:scored.length,penalties:0};for(const r of matches)if(states[r.st]!=null&&r.st!=='scored')states[r.st]++;
+ const states={published:0,inPlay:0,awaiting:0,scored:scored.length,penalties:0,late:0};for(const r of matches)if(states[r.st]!=null&&r.st!=='scored')states[r.st]++;
  // Earlier models: the forecast log in D1, every 3 hours; kept in R2 so a database outage changes nothing.
  const KEY='cache/performance-db.json';let db=await env.BUCKET.get(KEY).then(o=>o&&o.json()).catch(()=>null);
  if(!db||Date.now()-Date.parse(db.generatedAt)>3*3600000){
@@ -129,7 +131,7 @@ async function route(request,env){
  if(kind==='forecasts'){
   if(!/^[0-9a-f]{16}$/.test(arg||''))return json({error:'invalid_id'},400);
   const {results}=await env.DB.prepare(`SELECT l.fixture_id id,l.model,l.p_home ph,l.p_draw pd,l.p_away pa,l.home_key hk,l.away_key ak,l.home_elo he,l.away_elo ae,l.captured_at at,
-    f.day,f.status,f.home_goals hg,f.away_goals ag FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE l.home_key=?1 OR l.away_key=?1 ORDER BY f.kickoff DESC LIMIT 400`).bind(arg).all();
+    f.day,f.kickoff ko,f.status,f.home_goals hg,f.away_goals ag FROM forecast_log l JOIN fixtures f ON f.id=l.fixture_id WHERE l.home_key=?1 OR l.away_key=?1 ORDER BY f.kickoff DESC LIMIT 400`).bind(arg).all();
   return json({team:arg,forecasts:results},200,'public, max-age=300');
  }
  if(kind==='performance'){

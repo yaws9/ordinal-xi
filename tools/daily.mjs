@@ -7,6 +7,8 @@
 //   title races from the season simulation · today's biggest matches by combined Elo.
 import fs from 'node:fs';
 import {ZONE_NAMES} from '../web/sim-engine.mjs';
+// Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
+const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
 
 const [SIM = 'sim-out', OUT = 'daily.json', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
 const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
@@ -91,7 +93,7 @@ const impacts = [];
     if (a.date < since || !(topFlight.has(a.homeId) || topFlight.has(a.awayId))) continue;
     const [, , , gh, ga] = String(a.fingerprint || '').split('|');
     const side = (id, delta) => {
-      const out = {id, name: name.get(id) || id, delta: Math.round(delta * 10) / 10, href: link(id)};
+      const out = {id, name: name.get(id) || id, delta: eloStep(delta), href: link(id)};
       const s = simOf[String(a.league)];
       if (s && !SPLIT.has(String(a.league))) {
         const tm = s.teams.find(t => t.archiveId === id), before = (s.history || []).filter(h => h.date < a.date).at(-1);

@@ -288,6 +288,10 @@ const simBad = [];
     // edition follows within ~30 minutes of a result).
     if (d.resultsThrough?.ids) { const known = new Set(d.resultsThrough.ids), lv = await get('/api/elo/live'), miss = ((lv.clubs || lv).applied || []).filter(a => !known.has(a.id) && a.date >= (d.resultsThrough.last?.date || ''));
       if (miss.length && now - Date.parse(d.generatedAt) > 60 * 60000) simBad.push(`The Daily Ordinal misses ${miss.length} result(s) the ratings already have, ${Math.round((now - Date.parse(d.generatedAt)) / 60000)} min after its edition`); }
+    // One Elo change per match on every page: the Daily's figure is the live ratings' change, rounded once.
+    { const lv = await get('/api/elo/live'), raw = new Map(((lv.clubs || lv).applied || []).map(a => [a.id, a])), r1 = x => Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
+      for (const m of d.impacts || d.matchImpacts || []) { const a = raw.get(m.id); if (!a) continue;
+        for (const [side, dl] of [['home', a.homeDelta], ['away', a.awayDelta]]) if (m[side]?.delta != null && m[side].delta !== r1(dl)) simBad.push(`Elo change differs for match ${m.id} (${side}): Daily ${m[side].delta}, ratings ${r1(dl)}`); } }
     // The list of matches that decide the most is in order, across leagues.
     const imp = d.importance || []; if (imp.some((m, i) => i && m.index > imp[i - 1].index)) simBad.push('The Daily Ordinal: "matches that decide the most" is not in order of importance'); } catch { simBad.push('The Daily Ordinal is missing'); }
 }

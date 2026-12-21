@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   return '<tr><td>'+label+'</td><td>'+show(b,B)+'</td><td>'+show(af,A)+'</td><td class="'+cls+'">'+ch+'</td></tr>'};
  const club=(pid,arch,name,delta)=>{const c=m.clubs[pid]||{},B=c.before,A=c.after;
   // The change is the one the live table applied, rounded once (the live page shows the same number).
-  const dR=delta!=null?Math.round(delta*10)/10:null,eA=A?.elo??null,eB=eA!=null&&dR!=null?Math.round((eA-dR)*10)/10:B?.elo??null;
+  const dR=delta!=null?eloStep(delta):null,eA=A?.elo??null,eB=eA!=null&&dR!=null?Math.round((eA-dR)*10)/10:B?.elo??null;
   const vals=uefa.filter(r=>r[6]!==arch).map(r=>r[2]),place=v=>v==null||!uefa.length?null:eloPlace([...vals,v],v).place;
   const q=qOf.get(arch);
   // Values fixed in the record at the time of the match (simulate.mjs); recomputed only for records
@@ -76,7 +76,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
  let pre='';try{const day=await fetch('/api/fixtures?date='+m.date).then(r=>r.json());const fx=(day.fixtures||[]).find(x=>String(x.home?.id)===String(m.home)&&String(x.away?.id)===String(m.away));const pr=fx?.prediction;
   if(pr){const w=wdl(pr.expectedHome,pr.drawRate),[gh,ga]=m.score.split('–').map(Number),o=gh>ga?0:gh===ga?1:2,pAct=w[o]/100,fav=w[0]>=w[2]?0:2;
    const lab=[t('home win','ev sahibi galibiyeti'),t('draw','beraberlik'),t('away win','deplasman galibiyeti')];
-   pre='<section class="miPre"><h2>'+t('Before kickoff','Maç öncesi')+'</h2><p>'+t('Estimate: ','Tahmin: ')+nm(m.homeName)+' '+w[0]+'% · '+t('draw','beraberlik')+' '+w[1]+'% · '+nm(m.awayName)+' '+w[2]+'%  ('+t('Elo ','Elo ')+pr.homeElo.toFixed(1)+' – '+pr.awayElo.toFixed(1)+').</p><p>'+t('Result: ','Sonuç: ')+lab[o]+', '+t('which the estimate gave ','tahminin verdiği ihtimal ')+w[o]+'%. '+
+   const ok=pr.verified??(!!pr.capturedAt&&Date.parse(pr.capturedAt)<=Date.parse(fx.date));
+   pre='<section class="miPre"><h2>'+t('Before kickoff','Maç öncesi')+'</h2><p><small>'+(ok?'✓ '+t('Locked before kickoff','Maçtan önce kilitlendi'):t('Recorded after kickoff, not scored','Başlamadan sonra kaydedildi, puanlanmaz'))+'</small></p><p>'+t('Estimate: ','Tahmin: ')+nm(m.homeName)+' '+w[0]+'% · '+t('draw','beraberlik')+' '+w[1]+'% · '+nm(m.awayName)+' '+w[2]+'%  ('+t('Elo ','Elo ')+pr.homeElo.toFixed(1)+' – '+pr.awayElo.toFixed(1)+').</p><p>'+t('Result: ','Sonuç: ')+lab[o]+', '+t('which the estimate gave ','tahminin verdiği ihtimal ')+w[o]+'%. '+
     (o===fav?t('The favourite won.','Favori kazandı.'):o===1?t('A draw.','Beraberlik.'):'<b>'+t('An upset','Sürpriz')+'</b>: '+t('the favourite had ','favorinin ihtimali ')+w[fav]+'%.')+'</p></section>'}}catch{}
  // This result alone: the season replayed from just before it, everything else as now (simulate.mjs).
  let alone='';if(m.alone){const rows=(pid,name)=>{const c=m.alone[pid];if(!c)return '';let h='<h3>'+nm(name)+'</h3><table class="mi"><thead><tr><th></th><th>'+t('Without this result','Bu sonuç olmadan')+'</th><th>'+t('With it','Bu sonuçla')+'</th><th>'+t('Change','Değişim')+'</th></tr></thead><tbody>'+row(t('Expected final points','Beklenen sezon puanı'),c.without.expectedPoints,c.with.expectedPoints,x=>x.toFixed(1));

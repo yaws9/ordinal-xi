@@ -411,7 +411,7 @@ if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){
    // Latest results: add every live final since the archive date, so a finished match shows at once.
    if(snap.latestResults){
     const name=new Map(run.rows.map(r=>[r[6],r[0]]));
-    const KEY={39:'england',40:'england-2',41:'england-3',42:'england-4',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey',94:'portugal',88:'netherlands',144:'belgium',179:'scotland',262:'mexico',71:'brazil',128:'argentina',307:'saudi-arabia',233:'egypt',345:'czech-republic',119:'denmark',106:'poland',207:'switzerland',197:'greece',218:'austria',103:'norway',113:'sweden',292:'korea-republic',253:'united-states',188:'australia',210:'croatia',271:'hungary',283:'romania',333:'ukraine',286:'serbia',239:'colombia',242:'ecuador',383:'israel',318:'cyprus',172:'bulgaria',332:'slovakia',373:'slovenia',265:'chile',281:'peru',268:'uruguay',250:'paraguay',344:'bolivia',299:'venezuela',2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
+    const KEY=PROVIDER_LEAGUE;
     const lr=snap.latestResults,seen=new Set(Object.values(lr).flat().map(x=>x[0]+'|'+x[1]+'|'+x[2]));
     for(const a of run.applied){
      const comp=KEY[a.league],h=name.get(a.homeId),w=name.get(a.awayId),[,,,gh,ga]=a.fingerprint.split('|');
@@ -456,6 +456,13 @@ function siteMenu(){
   [t('Method','Yöntem'),'/method/',[[t('Model & accuracy','Model ve isabet'),'/method/'],[t('Live model performance','Canlı model performansı'),'/performance/'],[t('Model changelog','Model değişiklik geçmişi'),'/changelog/'],[t('Data coverage','Veri kapsamı'),'/coverage/'],[t('About','Hakkında'),'/about/']]]
  ];
 }
+// Provider league id -> our competition page (/leagues/<slug>/).
+const PROVIDER_LEAGUE={39:'england',40:'england-2',41:'england-3',42:'england-4',140:'spain',135:'italy',78:'germany',61:'france',203:'turkey',94:'portugal',88:'netherlands',144:'belgium',179:'scotland',262:'mexico',71:'brazil',128:'argentina',307:'saudi-arabia',233:'egypt',345:'czech-republic',119:'denmark',106:'poland',207:'switzerland',197:'greece',218:'austria',103:'norway',113:'sweden',292:'korea-republic',253:'united-states',188:'australia',210:'croatia',271:'hungary',283:'romania',333:'ukraine',286:'serbia',239:'colombia',242:'ecuador',383:'israel',318:'cyprus',172:'bulgaria',332:'slovakia',373:'slovenia',265:'chile',281:'peru',268:'uruguay',250:'paraguay',344:'bolivia',299:'venezuela',2:'UEFA CL',3:'UEFA EL',848:'UEFA CONF L'};
+// Elo club id -> profile slug, from /slugs.json (built at deploy).
+let clubSlugs=null;const loadClubSlugs=()=>clubSlugs||(clubSlugs=fetch('/slugs.json').then(r=>r.ok?r.json():{}).then(j=>j.clubs||{}).catch(()=>({})));
+// One rounding for every Elo change on the site (one decimal, the same for gains and losses; raw values
+// are never rounded twice). Review Dec 2026: +11.4 on Live, +11.5 elsewhere for the same match.
+const eloStep=x=>x==null||!isFinite(x)?x:Math.sign(x)*Math.round(Math.abs(x)*10+1e-9)/10;
 const withLang=href=>{if(atlasLocale==='en')return href;const u=new URL(href,location.origin);u.searchParams.set('lang',atlasLocale);return u.pathname+u.search+u.hash};
 function chromeEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
 function buildChrome(){

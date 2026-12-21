@@ -8,6 +8,8 @@ import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
 import ratings from '../live-runtime/worker/ratings.mjs';
 import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
 import {prepare, seedOf, play as engine, zoneGroups, share} from '../web/sim-engine.mjs';
+// Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
+const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
 
 const [OUT = 'sim-out', N = '20000', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
 const RULES = JSON.parse(fs.readFileSync(new URL('../web/league-rules.json', import.meta.url), 'utf8'));
@@ -214,7 +216,7 @@ for (const league of SIM_LEAGUES) {
     const atTime = (arch, delta) => { const me = rowsNow.find(r => r[6] === arch); if (!me || delta == null) return null;
       const after = me[2], before = after - delta, ctry = land(me), q = oiq?.get(arch), inEu = r => uefa.has(land(r)), inC = r => land(r) === ctry;
       const v = e => ({elo: Math.round(e * 10) / 10, europe: uefa.has(ctry) ? placeOf(arch, e, inEu) : null, country: placeOf(arch, e, inC), index: q ? oIdx(q, e) : null});
-      return {before: v(before), after: v(after), change: Math.round(delta * 10) / 10}; };
+      return {before: v(before), after: v(after), change: eloStep(delta)}; };
     const made = fresh.map(f => { const H = teams[f.h], A = teams[f.a];
       return {date: String(f.date).slice(0, 10), home: H.providerId, away: A.providerId, homeName: H.name, awayName: A.name, homeArchive: H.archiveId, awayArchive: A.archiveId,
         score: f.gh + '–' + f.ga, before: prevSim.generatedAt, after: result.generatedAt,
