@@ -87,11 +87,14 @@ for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c)) {
   const m = read(`web/matches/clubs/${id}.json`).filter(x => x[2] === c);
   if (m.length) lastArchive[c] = [lastArchive[c], m.at(-1)[0]].filter(Boolean).sort().at(-1);
 }
+// Official breaks only, each with its league source: [first day, last day] without a matchday.
+const BREAKS = {france: [['2026-12-14', '2027-01-01']]};  // LFP: break after matchday 14 (12 Dec), back the weekend of 2 Jan — https://ligue1.com/fr/articles/l1_article_5284-ligue-1-mcdonald-s-le-calendrier-de-la-saison-26-27
 const weekend = [];
 for (const c of Object.values(LEAGUES)) {
   for (let t = Date.parse(lastArchive[c]) + DAY; t <= now - DAY; t += DAY) {
     const d = new Date(t); if (d.getUTCDay() !== 0) continue; // check each Sat+Sun pair on its Sunday
     const sat = iso(t - DAY), sun = iso(t);
+    if ((BREAKS[c] || []).some(([from, to]) => sat >= from && sun <= to)) continue;
     if (!(byDay[sat]?.has(c) || byDay[sun]?.has(c))) weekend.push(`${c}: no finals on ${sat}/${sun} (archive ends ${lastArchive[c]})`);
   }
 }

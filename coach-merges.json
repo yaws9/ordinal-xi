@@ -1188,6 +1188,18 @@
    "ours": "Çağdaş Atan",
    "source": "https://beinsports.com.tr/haber/trendyol-super-lig-ekibinin-yeni-teknik-direktoru-belli-oluyor-flas-gelisme ; https://www.istiklal.com.tr/spor/genclerbirliginde-yeni-teknik-direktor-belli-oldu-1112796h",
    "checked": "2026-12-20"
+  },
+  "3f73762ddb9ab63e": {
+   "provider": "F. Haise",
+   "ours": "Walid Regragui",
+   "source": "Haise removed 27 Nov, Regragui from 14 Dec: https://www.lesportarennes.fr/actu/coupe-de-france-32es-de-finale-sable-stade-rennais-resultat ; https://www.stade-rennais-online.com/Qui-est-Walid-Regragui-le-nouvel-entraineur-du-Stade-rennais.html",
+   "checked": "2026-12-21"
+  },
+  "950a3dac343fe1d9": {
+   "provider": "Giovanni van Bronckhorst",
+   "ours": "Sipke Hulshoff",
+   "source": "Van Bronckhorst resigned 15 Dec, Hulshoff interim: https://nltimes.nl/2026/12/15/giovanni-van-bronckhorst-steps-feyenoord-coach-11-games-without-win ; https://www.fcupdate.nl/voetbalnieuws/2026/12/feyenoord-sipke-hulshoff-interim-trainer-opvolger-giovanni-van-bronckhorst",
+   "checked": "2026-12-21"
   }
  }
 }
