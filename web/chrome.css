@@ -354,3 +354,9 @@ main:has(>.layout #rankings)>.intro>div:not(:has(>#introLine)){min-height:102px}
 /* Team pages: the back link becomes a second header row (33 px); its room is kept from the start. */
 body>header:not(.siteHeader):has(#back){padding-bottom:33px}
 .siteHeader .subnav:has(#back){min-height:33px;box-sizing:border-box}
+/* Team pages: the boxes profile.js fills keep their final size while they wait (measured at 390 and 1440 px). */
+#recentFive:empty{min-height:257px}
+.profileTabs:empty{min-height:48px}
+.chartfoot:has(>#elo:empty){min-height:55px}
+#ratingHistory .bar:has(#chartTitle:empty){min-height:54px}
+@media(max-width:740px){#ratingHistory .bar:has(#chartTitle:empty){min-height:99px}}

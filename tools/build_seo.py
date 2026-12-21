@@ -262,6 +262,8 @@ def main(live_path=None):
         page = fill(page, '<h1 id="teamName">', esc(shown))
         page = fill(page, '<p id="context">', esc(('Club archive / ' + country_name(country)) if mode == 'clubs' else 'National team archive'))
         page = fill(page, '<section id="snapshot" class="snapshot" aria-live="polite">', snap_html)
+        if mode == 'clubs':   # the 'last five' box profile.js fills, in place from the start (layout shift)
+            page = page.replace('<nav class="profileTabs" id="profileTabs">', '<section id="recentFive" class="recentFive"></section><nav class="profileTabs" id="profileTabs">', 1)
         page = fill(page, '<thead id="head">', head)
         page = fill(page, '<tbody id="matches">', body)
         out = WEB / path.strip('/') / 'index.html'
