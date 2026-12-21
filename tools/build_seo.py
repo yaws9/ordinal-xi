@@ -26,7 +26,7 @@ WEB = ROOT / 'web'
 SITE = 'https://ordinalxi.com'
 # Official accounts; keep in step with SOCIAL in web/global.js.
 SOCIAL = ['https://www.instagram.com/ordinal.xi/', 'https://x.com/ordinalxi',
-          'https://www.tiktok.com/@ordinal.xi', 'https://www.threads.com/@ordinal.xi']
+          'https://www.tiktok.com/@ordinal.xi', 'https://www.facebook.com/ordinalxi', 'https://www.threads.com/@ordinal.xi']
 LANGS = ['en', 'tr', 'es', 'fr', 'ar', 'pt', 'de', 'it', 'nl']
 TODAY = date.today().isoformat()
 rd = lambda p: json.loads(Path(p).read_text())
@@ -477,7 +477,7 @@ STATIC_FOOTER = ('<footer><p><strong>Ordinal XI</strong> · <em>Football, measur
     '<a href="/performance/" data-tr="Canlı model performansı">Live model performance</a> · <a href="/changelog/" data-tr="Model değişiklik geçmişi">Model changelog</a> · <a href="/coverage/" data-tr="Veri kapsamı">Data coverage</a> · '
     '<a href="/privacy/" data-tr="Gizlilik">Privacy</a> · <a href="/terms/" data-tr="Koşullar">Terms</a> · '
     '<a href="mailto:contact@ordinalxi.com">contact@ordinalxi.com</a></nav><p>'
-    + ' · '.join(f'<a href="{u}" rel="me">{n}</a>' for n, u in zip(['Instagram', 'X', 'TikTok', 'Threads'], SOCIAL)) +
+    + ' · '.join(f'<a href="{u}" rel="me">{n}</a>' for n, u in zip(['Instagram', 'X', 'TikTok', 'Facebook', 'Threads'], SOCIAL)) +
     '</p><p><small>Data: <a href="https://github.com/schochastics/football-data">schochastics/football-data (ODC-By)</a> · '
     '<a href="https://github.com/martj42/international_results">International results (CC0)</a> · <a href="/coach-data/SOURCES.txt">Coach data (CC BY-SA 4.0)</a> · API-Football</small></p></footer>')
 
