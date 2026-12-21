@@ -69,7 +69,7 @@ async function refresh(){
   Promise.all(nowDays.map(u=>fetch('/api/fixtures?date='+u).then(r=>r.ok?r.json():null).catch(()=>null)))]);
  {const seenNow=new Set();liveNow=[...parts,...extra].flatMap(x=>x?.fixtures||[]).filter(m=>live.has(m.status)&&!seenNow.has(m.id)&&seenNow.add(m.id));
   const o=el('status').querySelector('option[value="live"]');if(o)o.textContent=t[3]+(liveNow.length?' ('+liveNow.length+')':'');
-  for(const a of document.querySelectorAll('.tabBar a[href^="/live/"]')){let b=a.querySelector('.liveCount');if(!b){b=document.createElement('span');b.className='liveCount';a.append(b)}b.textContent=liveNow.length?' '+liveNow.length:''}}
+  for(const a of document.querySelectorAll('.tabBar a[href^="/live/"]')){let b=a.querySelector('.liveCount');if(!b){b=document.createElement('span');b.className='liveCount';a.append(b)}b.textContent=liveNow.length?String(liveNow.length):'';b.setAttribute('aria-label',liveNow.length+' '+(atlasLocale==='tr'?'canlı maç':'live'))}}
  const seen=new Set(),want=el('date').value,d={...parts[0],updatedAt:parts.map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null,stale:parts.some(x=>x.stale),error:parts.find(x=>x.error)?.error||null};
  d.fixtures=parts.flatMap(x=>x.fixtures||[]).filter(m=>!seen.has(m.id)&&seen.add(m.id)&&localDay(new Date(m.date))===want);lastData=d;matches=d.fixtures;
  const selected=el('league').value;const leagues=[...new Map(matches.map(m=>[m.league.id,m.league])).values()].sort((a,b)=>a.country.localeCompare(b.country)||a.name.localeCompare(b.name));

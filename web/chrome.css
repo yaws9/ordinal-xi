@@ -460,7 +460,9 @@ tbody[data-static],.snapshot:has(.snapGrid[data-static])>*{visibility:hidden;ani
  #dailyStrip.dailyCard{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow:hidden;margin:0;padding:4px 10px;font-size:14.5px;line-height:17px;background:#fff;border-left:3px solid #c9a45c;color:#173b32;text-decoration:none}
  #dailyStrip.dailyCard b{font:700 12px/17px var(--sans,Arial,sans-serif);letter-spacing:.06em;text-transform:uppercase;color:#7a5a1e;margin-right:4px}
 }
-.liveCount{font-variant-numeric:tabular-nums;color:#a2483a;font-weight:700}
+.tabBar a:has(.liveCount){position:relative}
+.liveCount:empty{display:none}
+.tabBar .liveCount{position:absolute;top:3px;left:calc(50% + 7px);min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:#a2483a;color:#fff;font:700 12px/17px var(--sans,Arial,sans-serif);font-variant-numeric:tabular-nums;text-align:center;pointer-events:none}
 /* Team page, current year: figures the live feed changes wait for it (profile.js feedWait), space kept. */
 body.feedWait #snapshot>*,body.feedWait #recentFive>*,body.feedWait #metrics>*,body.feedWait #matches{visibility:hidden}
 body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90deg,#efeee8 0,#f7f6f1 40%,#efeee8 80%) 0 0/200% 100%;animation:oxiSkel 1.2s linear infinite;border-radius:6px}
