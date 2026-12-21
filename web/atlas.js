@@ -316,7 +316,7 @@ async function dailyOrdinal(){
   homeStrip(d,el,tr);
   // Phones: one line under the heading that leads to the day's stories further down.
   document.getElementById('dailyStrip')?.remove();
-  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.href='/daily/'+(tr?'?lang=tr':'');{const il=document.getElementById('introLine'),row=il?.closest('.intro');(row&&row.parentElement?.tagName==='MAIN'?row:il)?.after(strip)}}
+  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.href='/daily/'+(tr?'?lang=tr':'');{const il=document.getElementById('introLine');if(il){for(const n of [...il.childNodes])if(n.id!=='introDate')n.remove();il.append(strip)}}}
   if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
    for(const h of d.headlines)ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
@@ -381,7 +381,9 @@ function homeIntro(){
   const a=d?.archive;const n=x=>x.toLocaleString(atlasLocale);
   p.textContent=mode==='nations'?t('National teams in World Cups, continental championships and Nations Leagues. Updated after every match.','Dünya Kupası, kıta şampiyonaları ve Uluslar Ligi\'nden millî takımlar. Her maçtan sonra güncellenir.')
    :!a?t('Elo ratings since 1976, updated after every result.','1976\'dan bu yana Elo puanları, her sonuçtan sonra güncellenir.'):t(n(a.clubs)+' clubs, '+n(a.clubMatches)+' matches since '+a.firstYear+'. Updated after every result.',n(a.clubs)+' kulüp, '+a.firstYear+trFrom(a.firstYear)+' bu yana '+n(a.clubMatches)+' maç. Her sonuçtan sonra güncellenir.');
-  if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations')p.textContent=t(n(a.clubs)+' clubs since '+a.firstYear,n(a.clubs)+' kulüp, '+a.firstYear+trFrom(a.firstYear)+' bu yana');
+  // Phones: one line, the date and the day's Daily headline (review Dec 2026); the club count stays on wider screens.
+  const ds=document.getElementById('dailyStrip');
+  if(matchMedia('(max-width:740px)').matches&&a&&mode!=='nations'){p.textContent=ds?'':t(n(a.clubs)+' clubs since '+a.firstYear,n(a.clubs)+' kulüp, '+a.firstYear+trFrom(a.firstYear)+' bu yana');if(ds)p.append(ds)}
   // Phones: the table's date line moves up here (one line less above the first club).
   if(matchMedia('(max-width:740px)').matches&&mode!=='nations'){const sp=document.createElement('span');sp.id='introDate';p.prepend(sp);if(window.__eloDate)sp.textContent=window.__eloDate.slice(3)+' · '}   // the date first: a cut line loses the club count, not the date
   document.getElementById('readTable')?.remove();   // the static copy is replaced by the translated one
