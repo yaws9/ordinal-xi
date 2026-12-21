@@ -23,7 +23,10 @@ document.addEventListener('DOMContentLoaded',async()=>{
   // Newer results than this edition (the live Elo has them): said at the top, the next edition follows.
   if(rt?.ids&&!want)fetch('/api/elo/live').then(r=>r.json()).then(L=>{const known=new Set(rt.ids),nw=((L.clubs||L).applied||[]).filter(a=>!known.has(a.id)&&a.date>=(rt.last?.date||''));
    if(nw.length){const b=document.getElementById('dStale');b.textContent=t(nw.length+' newer result(s) are in the ratings but not in this edition yet; it is being updated (usually within 30 minutes).',nw.length+' yeni sonuç puanlara işlendi ama bu sayıda henüz yok; sayı güncelleniyor (genellikle 30 dakika içinde).');b.hidden=false}}).catch(()=>{});
-  h+='<div class="dCards">'+H.map(x=>'<article class="dCard"><small>'+t(...(KIND[x.kind]||[x.kind,x.kind]))+'</small><h3>'+(x.href?'<a href="'+x.href+'">'+L(x.title)+'</a>':L(x.title))+'</h3><p>'+L(x.text)+'</p></article>').join('')+'</div>';
+  // Record headlines carry a small chart: the last three years and the previous peak (review Dec 2026).
+  const spark=sp=>{if(!sp?.values?.length)return '';const v=sp.values,W=300,Hh=64,lo=Math.min(...v,sp.previous)-8,hi=Math.max(...v,sp.previous)+4,x=i=>(i/(v.length-1||1)*W).toFixed(1),y=e=>(Hh-(e-lo)/(hi-lo)*Hh).toFixed(1);
+   return '<figure class="dSpark"><svg viewBox="0 0 '+W+' '+Hh+'" width="100%" height="'+Hh+'" role="img" aria-label="'+t('Elo over the last three years','Son üç yılda Elo')+'"><line x1="0" x2="'+W+'" y1="'+y(sp.previous)+'" y2="'+y(sp.previous)+'" class="prev"/><polyline points="'+v.map((e,i)=>x(i)+','+y(e)).join(' ')+'"/><circle cx="'+x(v.length-1)+'" cy="'+y(v.at(-1))+'" r="3.5"/></svg><figcaption>'+t('Since ','')+new Date(sp.from).toLocaleDateString(atlasLocale,{month:'short',year:'numeric'})+t('',' itibarıyla')+' · '+t('dashed: previous peak ','kesik çizgi: önceki zirve ')+num(sp.previous)+' ('+new Date(sp.previousDate).toLocaleDateString(atlasLocale,{month:'short',year:'numeric'})+')</figcaption></figure>'};
+  h+='<div class="dCards">'+H.map((x,i)=>'<article class="dCard" id="h'+i+'"><small>'+t(...(KIND[x.kind]||[x.kind,x.kind]))+'</small><h3>'+(x.href?'<a href="'+x.href+'">'+L(x.title)+'</a>':L(x.title))+'</h3><p>'+L(x.text)+'</p>'+spark(x.figure?.spark)+'<button type="button" class="dShare" data-i="'+i+'">'+t('Share','Paylaş')+'</button></article>').join('')+'</div>';
   const row=(name,href,val,cls='')=>'<li><a href="'+href+'">'+name+'</a> <span class="'+cls+'">'+val+'</span></li>';
   // Match impact: what each finished match changed (Elo, and title chance in simulated leagues).
   if(d.impacts?.length){const sideTxt=x=>'<a href="'+x.href+'">'+x.name+'</a> <span class="'+(x.delta>=0?'up':'down')+'">'+sg(x.delta)+' Elo</span>'+(x.title&&Math.abs(x.title[1]-x.title[0])>=.001?' · <small>'+t('title ','şampiyonluk ')+num(x.title[0]*100)+'% → '+num(x.title[1]*100)+'%</small>':'');
@@ -36,7 +39,10 @@ document.addEventListener('DOMContentLoaded',async()=>{
    list(t('Title races','Şampiyonluk yarışları'),(d.titleRaces||[]).sort((a,b)=>a.p-b.p).map(r=>row(r.name+' · '+r.leader,'/sim/?league='+r.league,num(r.p*100)+'%')))+
    list(t('Biggest matches · today and tomorrow','Öne çıkan maçlar · bugün ve yarın'),(d.bigMatches||[]).map(m=>'<li>'+m.home+' – '+m.away+' <small>'+m.league+'</small> <span>'+m.probs.join(' · ')+'</span></li>'))+
   '</div>';
-  paper.innerHTML=h};
+  paper.innerHTML=h;
+  // Share one headline: the system share sheet where there is one, otherwise the link is copied.
+  for(const b of paper.querySelectorAll('.dShare'))b.onclick=async()=>{const x=H[+b.dataset.i],url=location.origin+'/daily/'+(day?'?date='+day:'')+(atlasLocale==='en'?'':(day?'&':'?')+'lang='+atlasLocale)+'#h'+b.dataset.i,title=L(x.title);
+   try{if(navigator.share){await navigator.share({title,text:title+' — '+L(x.text),url});return}await navigator.clipboard.writeText(title+' '+url);b.textContent=t('Link copied','Bağlantı kopyalandı');setTimeout(()=>b.textContent=t('Share','Paylaş'),2000)}catch{}}};
  sel.onchange=show;show();
 });
 </script></body></html>

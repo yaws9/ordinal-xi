@@ -49,6 +49,9 @@ const euro = ranked.filter(id => uefa.has(country.get(id)) && eloNow.has(id));
 const rankBy = f => { const k = id => Math.round(f(id) * 10); return new Map(euro.map(id => [id, 1 + euro.filter(o => k(o) > k(id)).length])); };
 const rankNow = rankBy(id => eloNow.get(id)), rankThen = rankBy(id => eloNow.get(id) - change.get(id));
 const rankMoves = Object.fromEntries(euro.filter(id => rankNow.get(id) <= 150).map(id => [id, [rankThen.get(id), rankNow.get(id)]]));
+// The biggest climb in the European top 150 over 7 days (home page strip).
+const mover = (() => { const c = euro.filter(id => rankNow.get(id) <= 150 && rankThen.get(id) - rankNow.get(id) > 0).sort((a, b) => (rankThen.get(b) - rankNow.get(b)) - (rankThen.get(a) - rankNow.get(a)) || rankNow.get(a) - rankNow.get(b))[0];
+  return c ? {id: c, name: name.get(c), href: link(c), from: rankThen.get(c), to: rankNow.get(c), change: +f1(change.get(c))} : null; })();
 const climbs = euro.filter(id => rankNow.get(id) <= 40).map(id => ({id, from: rankThen.get(id), to: rankNow.get(id)})).filter(c => c.from - c.to >= 3).sort((a, b) => (b.from - b.to) - (a.from - a.to));
 
 // All-time highs (weekly closes in the archive) against today's live Elo.
@@ -124,16 +127,28 @@ big.sort((a, b) => b.sum - a.sum);
 // Headlines, most newsworthy first: a category, a short title and one sentence, in English and Turkish.
 const H = [];
 const add = (kind, en, tr, href, id, figure) => H.push({kind, id, figure, title: {en: en[0], tr: tr[0]}, text: {en: en[1], tr: tr[1]}, en: en[0] + '. ' + en[1], tr: tr[0] + '. ' + tr[1], href});
+// Turkish ablative after a number, by the last word read aloud (2018'den, 1976'dan, 2013'ten); as in web/global.js.
+const trFrom = n => { const d = String(n).replace(/\D/g, ''), u = ['sıfır','bir','iki','üç','dört','beş','altı','yedi','sekiz','dokuz'], t = ['','on','yirmi','otuz','kırk','elli','altmış','yetmiş','seksen','doksan'];
+  const r = d.split('').reverse(), w = +r[0] ? u[+r[0]] : +r[1] ? t[+r[1]] : +r[2] ? 'yüz' : 'bin', v = (w.match(/[aeıioöuü]/g) || ['e']).at(-1);
+  return "'" + (/[fsştkçhp]$/.test(w) ? 't' : 'd') + ('eiöü'.includes(v) ? 'en' : 'an'); };
 const n1 = v => v.toLocaleString('en-GB', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const t1 = v => v.toLocaleString('tr-TR', {minimumFractionDigits: 1, maximumFractionDigits: 1});
 const month = (d, l) => new Date(d + 'T12:00:00Z').toLocaleString(l, {month: 'long', year: 'numeric', timeZone: 'UTC'});
 // A record only when it beats the old one at the shown precision (no '+0.0' records).
 for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]) * 10) > Math.round(p[3] * 10) && topFlight.has(p[0])).slice(0, 2)) {
   const e = eloNow.get(p[0]), nm = name.get(p[0]);
-  // How long the record covers: the club's weekly ratings in the archive.
-  let yrs = null; try { const h = read(`web/history/clubs/${p[0]}.json`); yrs = Math.floor(h.length / 52.18); } catch {}
-  add('RECORD', [`${nm} reach the highest rating in their history`, `${n1(e)} Elo, ${n1(e - p[3])} above the previous best from ${month(p[4], 'en-GB')}${yrs ? `, in ${yrs} years of weekly ratings` : ''}.`],
-    [`${nm} tarihinin en yüksek seviyesinde`, `${t1(e)} Elo; ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde${yrs ? ` (${yrs} yıllık haftalık puan)` : ''}.`], link(p[0]), p[0], {value: n1(e), label: 'Elo, club record'});
+  // How long the record covers: the club's weekly ratings in the archive, from its first recorded year. The claim is
+  // "in our records" (from 1976), never "in the club's history" (review Dec 2026). A small chart of the last
+  // three years goes with it, with the previous peak.
+  let first = null, yrs = null, spark = null;
+  try { const h = read(`web/history/clubs/${p[0]}.json`), wk = w => new Date(Date.UTC(1975, 11, 29) + w * 604800000);
+    first = wk(h[0][0]).getUTCFullYear(); yrs = new Date().getUTCFullYear() - first;
+    const tail = h.filter(x => x[0] >= h.at(-1)[0] - 156), step = Math.max(1, Math.ceil(tail.length / 60));
+    spark = {from: wk(tail[0][0]).toISOString().slice(0, 10), values: tail.filter((_, i) => i % step === 0 || i === tail.length - 1).map(x => x[1] / 10).concat(+f1(e)), previous: +f1(p[3]), previousDate: p[4]}; } catch {}
+  const since = first == null || first <= 1976 ? {en: 'since 1976', tr: '1976\'dan bu yana'} : {en: `in our records (since ${first})`, tr: `kayıtlarımızda (${first}${trFrom(first)} bu yana)`};
+  add('RECORD', [yrs >= 2 ? `The strongest ${nm} in ${yrs} years of records` : `The strongest ${nm} on record`, `${n1(e)} Elo, a club best ${since.en}: ${n1(e - p[3])} above the previous peak from ${month(p[4], 'en-GB')}.`],
+    [yrs >= 2 ? `${nm}: ${yrs} yıllık kayıtların en yüksek seviyesi` : `${nm} kayıtlarımızın en yüksek seviyesinde`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
+    link(p[0]), p[0], {value: n1(e), label: 'Elo, club record', spark, name: nm});
 }
 if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0];
   add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${pct(u.chance)} pre-match chance, the biggest surprise of the week.`],
@@ -240,6 +255,6 @@ if (topEuro.length > 1 && rankThen.get(topEuro[0]) > 1) { const g = eloNow.get(t
 // results are not in yet.
 const appliedAll = live.clubs.applied || [], lastA = appliedAll.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1);
 const resultsThrough = {count: appliedAll.length, ids: appliedAll.map(a => a.id), last: lastA ? {date: lastA.date, home: name.get(lastA.homeId) || '', away: name.get(lastA.awayId) || '', score: String(lastA.fingerprint).split('|').slice(3).join('–')} : null};
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, impacts: impacts.slice(0, 12)};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));

@@ -299,7 +299,7 @@ function mobileFormPicker(){
 const DAILY_KIND={RECORD:['Record','Rekor'],UPSET:['Upset','Sürpriz'],'TITLE RACE':['Title race','Şampiyonluk'],RISING:['Rising','Yükseliş'],DECLINING:['Declining','Düşüş'],MILESTONE:['Milestone','Zirve'],OVERTAKE:['Overtake','Sıralama'],LOW:['Low point','Dip'],'BIG MATCH':['Big match','Haftanın maçı']};
 let dailyCache=null;const fixtureDays=new Map();
 async function dailyOrdinal(){
- const aside=document.querySelector('.layout aside');if(!aside||place||mode!=='clubs'){document.querySelector('.dailySlot')?.remove();return}
+ const aside=document.querySelector('.layout aside');if(!aside||place||mode!=='clubs'){document.querySelector('.dailySlot')?.remove();document.getElementById('homeStrip')?.remove();return}
  const token=loadToken;
  const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
  const a=(text,href)=>{const x=el('a','',text);x.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;return x};
@@ -311,8 +311,9 @@ async function dailyOrdinal(){
  const blocks=[];
  if(latest){
   try{dailyCache??=await fetch('/api/db/daily').then(r=>r.ok?r.json():null)}catch{}
-  const d=dailyCache;if(!d||token!==loadToken)return;
+  const d=dailyCache;if(!d)document.getElementById('homeStrip')?.remove();if(!d||token!==loadToken)return;
   if(d.rankMoves&&federation==='uefa')renderBoard();
+  homeStrip(d,el,tr);
   // Phones: one line under the heading that leads to the day's stories further down.
   document.getElementById('dailyStrip')?.remove();
   const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.append(el('b','','The Daily Ordinal'),el('span','',' · '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.onclick=e=>{e.preventDefault();document.getElementById('daily')?.scrollIntoView({behavior:'smooth'})};document.getElementById('introLine')?.after(strip)}
@@ -358,6 +359,20 @@ async function dailyOrdinal(){
  for(const old of aside.querySelectorAll('.dailyGen'))old.remove();
  // Into the static slot at the top of the column, which holds the space until now (no layout shift).
  const slot=aside.querySelector('.dailySlot'),got=blocks.filter(Boolean);if(slot)slot.replaceWith(...got);else aside.prepend(...got);
+}
+// Three reasons to come back, above the ranking (review Dec 2026): the newest club record, the biggest climb in
+// Europe this week and the match that decides the most. From the Daily; phones show it in the Today tab.
+function homeStrip(d,el,tr){
+ const box=document.getElementById('homeStrip');if(!box)return;
+ const L=o=>o?o[tr?'tr':'en']:'',rec=(d.allHeadlines||d.headlines||[]).find(h=>h.kind==='RECORD'),mv=d.mover,im=(d.importance||[])[0],near=(d.nearPeaks||[])[0];
+ const item=(kick,name,href,fig)=>{const a=el('a','hsItem');a.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;a.append(el('small','',kick),el('strong','',name),el('span','',fig));return a};
+ const items=[];
+ if(rec)items.push(item(t('Club record','Kulüp rekoru'),rec.figure?.name||'',rec.href||'/daily/',(rec.figure?.value||'')+' Elo'));
+ else if(near)items.push(item(t('Near its record','Rekoruna yakın'),near.name,near.href,'−'+Math.abs(near.gap).toLocaleString(atlasLocale,{maximumFractionDigits:1})+' Elo'));
+ if(mv)items.push(item(t('Biggest climb · 7 days','En çok yükselen · 7 gün'),mv.name,mv.href,'#'+mv.from+' → #'+mv.to+' '+t('in Europe','Avrupa\'da')));
+ if(im)items.push(item(t('Match to watch','İzlenecek maç'),im.homeName+' – '+im.awayName,'/sim/?league='+im.league,t('importance ','önem ')+im.index.toLocaleString(atlasLocale,{maximumFractionDigits:1})+' · '+new Date(im.date).toLocaleDateString(atlasLocale,{day:'numeric',month:'short'})));
+ if(!items.length){box.remove();return}
+ box.replaceChildren(...items);
 }
 function homeIntro(){
  let p=document.getElementById('introLine');
@@ -468,7 +483,7 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
 (()=>{
  if(!document.getElementById('rankings')||!document.querySelector('.layout'))return;
  const mq=matchMedia('(max-width:740px)'),TABS=[['rankings','Rankings','Sıralama'],['today','Today','Bugün'],['predict','Predictions','Tahminler'],['favs','Favourites','Favoriler']];
- const tabOf=e=>e.matches('#daily,.dailySide:not(.titleRaces),#recentResults,#fixtures')?'today':e.matches('.titleRaces,#predictLink')||e.querySelector?.(':scope>#simTitle')?'predict':e.matches('#favorites,#myWeek')?'favs':'rankings';
+ const tabOf=e=>e.matches('#daily,.dailySide:not(.titleRaces),#recentResults,#fixtures,#homeStrip')?'today':e.matches('.titleRaces,#predictLink')||e.querySelector?.(':scope>#simTitle')?'predict':e.matches('#favorites,#myWeek')?'favs':'rankings';
  const main=document.querySelector('main');
  const classify=()=>{for(const e of [...main.children,...document.querySelector('.layout').children,...(document.querySelector('.layout aside')?.children||[])])if(!e.matches('.intro,.layout,aside,.mTabs'))e.dataset.m=tabOf(e)};
  let bar=null;
