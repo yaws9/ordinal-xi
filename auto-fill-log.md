@@ -107,3 +107,11 @@ En yeni çalışma üstte; son 30 çalışma tutulur.
 - **Corrected, two sources each (43 matches):** Gençlerbirliği Aug–Oct 2026 Diyadin (was Storck), Çorum FK Aug–Sep 2026 Uçar (was Burak Yılmaz), Samsunspor Aug–10 Oct 2026 Fink (was Bjelica), Amedspor 19 Feb–26 Apr 2026 Bakkal and 2 May Küçükbayrak, interim (was Altıparmak).
 - **Filled:** Çorum FK 5 Mar 2025 (Özbalta's last) and 9 Mar–10 May 2025 (Tuncay Şanlı): 11 matches.
 - **Checked, archive right (provider wrong or late):** Juventus (Spalletti), Auxerre (Still), Werder Bremen (Thioune since Feb).
+
+## 2026-12-23 — Season 2026-27 coaches: England, Netherlands, Belgium, Greece
+- **339 matches reassigned or filled, two sources each (`coach-merges.json` spans).** No empty coach rows are left for 2026-27 in these leagues except the Bristol Rovers game of 1 Dec (interim trio, no single head coach named).
+- **Wrong before, corrected:** Peterborough (Duff, was never there: Savage), Bradford City (Duff), Sheffield Wednesday (Challinor from 8 Nov), Blackburn (Johnson, interim), Swansea (Williams, then Alexandersson), Watford (Mariappa, then Iordănescu), Blackpool (Thompson, then Binnion), Bristol Rovers (Evatt from 12 Dec), Swindon 1 Dec, Bristol City opener, PEC Zwolle (interim after 13 Oct), Go Ahead Eagles opener, Sparta Rotterdam (assistant's rows).
+- **Merged:** Lee-Roy Echteld / Leeroy Echteld.
+- **Lesson:** the same coach before and after a gap is not proof he was in charge in between: five EFL clubs had changed coach and the archive carried the old one past the change. EFL has no coach data at the provider: compare with a full list of departures (bettingodds casualties, BBC ins and outs) at each run.
+- **Not checked yet for 2026-27:** Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden, Czech Republic, Saudi Arabia, Americas.
+

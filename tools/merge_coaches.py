@@ -79,7 +79,9 @@ for team_id, start, end, dst, _src in cfg.get('spans', []):
     changed = {}
     for i, m in enumerate(games):
         if start <= m[0][:10] <= end and tab.get(str(i)) != dst:
-            changed[str(i)] = tab.get(str(i)); tab[str(i)] = dst; moved += 1
+            changed[str(i)] = tab.get(str(i)); moved += 1
+            if dst is None: tab.pop(str(i), None)  # sourced: no single head coach
+            else: tab[str(i)] = dst
     if not changed:
         continue
     wr(t, tab)
@@ -92,6 +94,7 @@ for team_id, start, end, dst, _src in cfg.get('spans', []):
                 a['teams'][team_id][2] = [x for x in a['teams'][team_id][2] if x != int(i)]
                 if not a['teams'][team_id][2]: a['teams'].pop(team_id)
                 wr(pdir / f'{src}.json', a)
+    if dst is None: continue
     b = person(dst)
     cur = b['teams'].setdefault(team_id, ['clubs', next((x[1] for x in rd(root / 'web' / 'history' / 'clubs' / 'teams.json') if x[0] == team_id), team_id), []])
     cur[2] = sorted(set(cur[2]) | {int(i) for i in changed})
