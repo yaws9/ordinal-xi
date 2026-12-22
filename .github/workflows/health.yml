@@ -64,6 +64,13 @@ jobs:
               st = json.loads(get('https://ordinal-xi.yaws99.workers.dev/api/db/status')[1])
               age = (now * 1000 - (st.get('lastSuccess') or 0)) / 60000
               if age > 90: problems.append(f'no successful provider request for {age:.0f} min (last error: {(st.get("providerError") or {}).get("code")})')
+              # Matches listed as in play while today's file has not moved (22 Dec 2026: 112 minutes, unnoticed).
+              from datetime import datetime, timezone
+              fx = json.loads(get('https://ordinal-xi.yaws99.workers.dev/api/fixtures?date=' + datetime.now(timezone.utc).strftime('%Y-%m-%d'))[1])
+              playing = [m for m in fx.get('fixtures', []) if m.get('status') in ('1H', 'HT', '2H', 'ET', 'LIVE')]
+              if playing and fx.get('updatedAt'):
+                  mins = (now - datetime.fromisoformat(fx['updatedAt'].replace('Z', '+00:00')).timestamp()) / 60
+                  if mins > 40: problems.append(f'{len(playing)} matches in play but live scores last updated {mins:.0f} min ago')
               live = json.loads(get('https://ordinal-xi.yaws99.workers.dev/api/elo/live')[1])
               gen = live.get('generatedAt') or live.get('updatedAt')
               if gen:

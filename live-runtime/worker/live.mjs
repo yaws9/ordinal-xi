@@ -241,7 +241,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    if(db)try{
     // Past days (history, gaps) keep only the competitions the ratings follow: a worldwide day costs
     // ~13k rows of D1's 100k daily writes, the followed leagues about a tenth of that.
-    const followed=job.reason==='history'||job.reason==='gap'?source.filter(m=>ELO_CLUB_LEAGUES.has(m?.league?.id)||NATIONAL_LEAGUES.has(m?.league?.id)):source;
+    const followed=job.reason==='history'||job.reason==='gap'||job.wide?source.filter(m=>ELO_CLUB_LEAGUES.has(m?.league?.id)||NATIONAL_LEAGUES.has(m?.league?.id)):source;
     const data=rows(followed,now),r=await store(db,data);
     state.dbWrites=(state.dbWrites||0)+r.written;
     const c=state.counts||{fixtures:0,teams:0,leagues:0};for(const k in r.added)c[k]=(c[k]||0)+r.added[k];state.counts=c;
@@ -265,6 +265,8 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
      // been postponed or not started: refresh today's schedule on the next wake.
      const flagged=new Set(state.flagged||[]);
      for(const m of today.fixtures)if(relevant(m)&&inPlay(m,now-10*MIN)&&!fresh.has(m.id)&&!flagged.has(m.id)){state.finishPending=true;flagged.add(m.id);}
+     // The other shown matches: one schedule refresh for all that ended, at most every 30 minutes.
+     if(now-(state.todayAt||0)>=30*MIN)for(const m of today.fixtures)if(!relevant(m)&&inPlay(m,now-10*MIN)&&!fresh.has(m.id)&&!flagged.has(m.id)&&job.wide){state.finishPending=true;flagged.add(m.id);}
      state.flagged=[...flagged];
      if(changed){const snap={...today,updatedAt:new Date(now).toISOString(),fixtures};await b.put('football/days/'+day+'.json',JSON.stringify(snap));await b.put('football/latest.json',JSON.stringify(snap));touchedWindow=true;}
     }

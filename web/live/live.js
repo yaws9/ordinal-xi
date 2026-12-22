@@ -12,7 +12,7 @@ const copy={
  it:['Diretta e ultime partite','Aggiornamento automatico ogni 5–15 minuti circa.','Tutte','Live','Concluse','In programma','Tutte le competizioni','Ultimo aggiornamento','In attesa','Fonte in ritardo. Restano visibili gli ultimi risultati salvati.','Nessuna partita per questi filtri.','Oggi','I risultati vengono salvati automaticamente. Elo viene calcolato separatamente.','Aggiorna','Cerca squadra o competizione'],
  nl:['Live en laatste wedstrijden','Automatische update ongeveer elke 5–15 minuten.','Alle','Live','Afgelopen','Komend','Alle competities','Laatste update','Wachten op update','Bron vertraagd. De laatst opgeslagen scores blijven zichtbaar.','Geen wedstrijden voor deze filters.','Vandaag','Resultaten worden automatisch opgeslagen. Elo wordt afzonderlijk berekend.','Vernieuwen','Zoek team of competitie']};
 const t=copy[atlasLocale]||copy.en;
-el('headline').textContent=t[0];el('privacy').textContent=t[1];el('explain').textContent=t[12];el('refresh').textContent=t[13];el('search').placeholder=t[14];el('search').setAttribute('aria-label',t[14]);el('date').setAttribute('aria-label',t[11]);el('date').title='UTC';el('league').setAttribute('aria-label',t[6]);el('status').setAttribute('aria-label',t[2]);
+el('headline').textContent=t[0];document.title=t[0]+' | Ordinal XI';el('privacy').textContent=t[1];el('explain').textContent=t[12];el('refresh').textContent=t[13];el('search').placeholder=t[14];el('search').setAttribute('aria-label',t[14]);el('date').setAttribute('aria-label',t[11]);el('date').title='UTC';el('league').setAttribute('aria-label',t[6]);el('status').setAttribute('aria-label',t[2]);
 el('status').replaceChildren(...['all','live','finished','upcoming'].map((v,i)=>new Option(t[i+2],v)));
 // Dates and times both in the visitor's time zone: a local day spans one or two UTC days.
 const localDay=d=>new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
@@ -88,7 +88,9 @@ function stateLine(){
  el('date').disabled=isLive;el('headline').textContent=isLive?(tr?'Şu an canlı':'Live now'):t[0];
  const upd=isLive?nowUpdated:d.updatedAt,fmt=x=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(x));
  el('state').textContent=upd?t[7]+': '+fmt(upd):t[8];
- const today=isLive||el('date').value===day(),late=today&&upd&&Date.now()-Date.parse(upd)>15*60000;
+ // Only when something is being played: with no match on, an older update time is normal.
+ const playing=liveNow.length||matches.some(m=>m.status==='NS'&&Date.parse(m.date)<Date.now()-10*60000&&Date.parse(m.date)>Date.now()-4*3600000);
+ const today=playing&&(isLive||el('date').value===day()),late=today&&upd&&Date.now()-Date.parse(upd)>20*60000;
  el('warning').textContent=d.error||d.stale?t[9]+(tr&&d.error?' '+(errorLabels[d.error]||d.error):''):late?(tr?'Son güncelleme '+Math.round((Date.now()-Date.parse(upd))/60000)+' dakika önce: skorlar gecikmeli olabilir.':'Last update '+Math.round((Date.now()-Date.parse(upd))/60000)+' minutes ago: scores may be behind.'):'';
  el('state').textContent+=' · '+(tr?'Tarih ve saatler senin saat diliminde':'Dates and times in your time zone')+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')';
  // Coverage of the matches shown: estimates computed, verified as locked before kickoff among the started

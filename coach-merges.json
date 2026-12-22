@@ -1188,9 +1188,9 @@
   [
    "4e15757626153acb",
    "2023-11-05",
-   "2025-03-01",
+   "2025-03-05",
    "serkan-ozbalta",
-   "Çorum FK: Özbalta from 5 Nov 2023 for 17 months, until the home loss to Boluspor in spring 2025: https://en.wikipedia.org/wiki/2023%E2%80%9324_%C3%87orum_F.K._season ; https://www.dha.com.tr/yerel-haberler/corum/corum-fk-teknik-direktorluk-icin-tuncay-sanli-2596855"
+   "Çorum FK: Özbalta from 5 Nov 2023 for 17 months, until the home loss to Boluspor on 5 Mar 2025: https://en.wikipedia.org/wiki/2023%E2%80%9324_%C3%87orum_F.K._season ; https://www.dha.com.tr/yerel-haberler/corum/corum-fk-teknik-direktorluk-icin-tuncay-sanli-2596855"
   ],
   [
    "4e15757626153acb",
@@ -1254,6 +1254,48 @@
    "2026-12-17",
    "stuart-maynard",
    "Northampton Town: Hogg sacked 2 Dec 2026 after the 0-1 Fleetwood defeat, Maynard appointed 8 Dec: https://en.wikipedia.org/wiki/2026%E2%80%9327_Northampton_Town_F.C._season ; https://news.bet365.com/en-gb/article/northampton-town-league-two-odds-following-stuart-maynard-appointment/2026120714024262570 ; https://karlobag.eu/en/sports/northampton-town-sack-chris-hogg-after-fleetwood-defeat-and-just-four-wins-in-a-zw6rc/"
+  ],
+  [
+   "015743e659748b35",
+   "2026-08-15",
+   "2026-10-05",
+   "metin-diyadin",
+   "Gençlerbirliği: Diyadin began 2026-27, resignation accepted 6 Oct 2026, Storck signed 9 Oct: https://trtspor.com.tr/haber/futbol/genclerin-en-istikrarlisi-irfan-can-34645224 ; https://yeniankara.com.tr/spor/genclerbirliginde-3-teknik-direktor-de-kaleyi-irfan-cana-teslim-etti-194784"
+  ],
+  [
+   "4e15757626153acb",
+   "2025-03-09",
+   "2025-05-10",
+   "tuncay-sanli",
+   "Çorum FK: Şanlı signed 7 Mar 2025 after the Boluspor loss, left at the end of 2024-25: https://www.dha.com.tr/yerel-haberler/corum/corum-fk-teknik-direktorluk-icin-tuncay-sanli-2596855 ; https://www.turkgun.com/futbol/corum-fk-teknik-direktorluk-gorevine-tahsin-tami-getirdi/301845"
+  ],
+  [
+   "4e15757626153acb",
+   "2026-08-14",
+   "2026-09-24",
+   "ugur-ucar",
+   "Çorum FK: Uçar for the first six matches of 2026-27, left 24 Sep; Burak Yılmaz from 25 Sep: https://aa.com.tr/tr/spor/arca-corum-fk-super-ligde-ciktigi-son-6-macini-kaybetti/4165764 ; https://www.diken.com.tr/corum-fk-ligde-ilk-yari-bitmeden-ikinci-teknik-direktoru-yolladi/"
+  ],
+  [
+   "a1e95489eaaa069b",
+   "2026-02-19",
+   "2026-04-26",
+   "mesut-bakkal",
+   "Amedspor: Bakkal appointed 16 Feb 2026, left on 27 Apr after the 1-1 with Bodrum: https://medyascope.tv/2026/02/16/mesut-bakkal-amedsporun-yeni-teknik-direktoru/ ; https://www.mynet.com/super-lig-icin-sahaya-cikacaklardi-amedspor-da-flas-ayrilik-500923-myspor"
+  ],
+  [
+   "a1e95489eaaa069b",
+   "2026-05-02",
+   "2026-05-02",
+   "sertac-kucukbayrak",
+   "Amedspor: Küçükbayrak (interim) for the last match at Iğdır: https://10haber.net/spor/bitime-bir-hafta-kala-amedspor-teknik-direktor-degistirdi-698910/ ; https://diyarbakiryenigun.com/spor/amedsporda-mesut-bakkal-donemi-sona-erdi-takim-sertac-kucukbayraka-emanet-190426h"
+  ],
+  [
+   "ae9156800b369f56",
+   "2026-08-17",
+   "2026-10-10",
+   "thorsten-fink",
+   "Samsunspor: Fink for the first seven matches of 2026-27 (1W 1D 5L), Bjelica signed 15 Oct: https://www.gazetearena.com/finkten-bjelicaya-samsunsporun-teknik-direktor-degisikligi-sonrasi-puan-tablosu ; https://www.haberturk.com/spor/samsunspor-da-nenad-bjelica-donemi-resmen-basladi-3920004"
   ]
  ],
  "names": {
@@ -1301,7 +1343,9 @@
   "zafer-turan": "Zafer Turan",
   "turgay-altay": "Turgay Altay",
   "ekrem-dag": "Ekrem Dağ",
-  "stuart-maynard": "Stuart Maynard"
+  "stuart-maynard": "Stuart Maynard",
+  "sertac-kucukbayrak": "Sertaç Küçükbayrak",
+  "tuncay-sanli": "Tuncay Şanlı"
  },
  "standin_max_run": 2,
  "providerLag": {

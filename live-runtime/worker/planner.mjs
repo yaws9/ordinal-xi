@@ -3,6 +3,9 @@
 //   1. today's schedule (first call of the UTC day, and after matches finish)
 //   2. live target matches: the remaining budget is spread over the remaining
 //      in-play time, never more often than every 5 minutes
+//      On a paid plan every other match shown on the live page is polled every 10 minutes while in
+//      play (22 Dec 2026: with no target match on, scores stood still for up to 3 hours while the page
+//      listed them as live; 34 of 270 requests had been used). The wakes in between do jobs 3 and 4.
 //   3. today's rediscovery every 3 hours, yesterday's late corrections once a day,
 //      the next 7 days' schedule every 48 hours
 //      missing days between the archive baseline and yesterday (Elo needs them)
@@ -11,6 +14,7 @@
 import {relevant} from './cadence.mjs';
 import {isoDay} from './db.mjs';
 export const LIMIT=88,RESERVE=3,MAX_JOBS=270,MIN=60000,H=3600000,DAY=86400000;
+export const WIDE_LIVE=10*MIN;   // paid plan: how often the other shown matches in play are polled
 export const LIVE_MIN=5*MIN,DISCOVERY=3*H,FUTURE_DAYS=7,FUTURE_STALE=48*H,MATCH=130*MIN,STALL=4*H;
 export const INPLAY=new Set(['1H','HT','2H','ET','BT','P','INT','LIVE','SUSP']);
 const PENDING=new Set(['NS','TBD']);
@@ -53,6 +57,9 @@ export function plan(state,now,fixtures,gaps=[]){
   const due=(state.liveAt||0)+interval;
   if(now>=due-30000)return out({type:'live'},now+interval);
  }
+ // Shown matches outside the target competitions, once the rest of the day's needs are covered.
+ const wide=limitOf(state)>LIMIT&&remaining>liveNeed+discoveryNeed+future.length+gaps.length+5,wideOn=wide&&!live&&fixtures.some(m=>inPlay(m,now));
+ if(wideOn&&now>=(state.liveAt||0)+WIDE_LIVE-30000)return out({type:'live',wide:true},now+LIVE_MIN);
  // Missing finished days since the archive baseline: needed for Elo, fetched once each.
  if(gaps.length&&(!live||remaining>liveNeed+discoveryNeed+gaps.length))return out({type:'date',date:gaps[0],reason:'gap'},now+LIVE_MIN);
  if(!live&&now-todayAt>=DISCOVERY)return out({type:'date',date:day,reason:'rediscovery'},now+LIVE_MIN);
@@ -60,7 +67,7 @@ export function plan(state,now,fixtures,gaps=[]){
  if(future.length&&(remaining>liveNeed+discoveryNeed||!live))return out({type:'date',date:future[0],reason:'future'},now+LIVE_MIN);
  if(spare>0&&!live)return out({type:'spare'},now+LIVE_MIN);
  // Nothing due: next live poll, next kickoff or next rediscovery, whichever is first.
- const next=target.filter(m=>PENDING.has(m.status)&&kick(m)>now).map(kick);
- const wake=live?(state.liveAt||now)+Math.max(LIVE_MIN,left/Math.max(1,remaining)):Math.min(todayAt+DISCOVERY,...next,midnight);
+ const next=(wide?fixtures:target).filter(m=>PENDING.has(m.status)&&kick(m)>now).map(kick);
+ const wake=live?(state.liveAt||now)+Math.max(LIVE_MIN,left/Math.max(1,remaining)):Math.min(wideOn?(state.liveAt||0)+WIDE_LIVE:Infinity,todayAt+DISCOVERY,...next,midnight);
  return out(null,Math.max(now+LIVE_MIN,wake));
 }

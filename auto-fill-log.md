@@ -101,3 +101,9 @@ En yeni çalışma üstte; son 30 çalışma tutulur.
 - **Filled from two sources each:** Gençlerbirliği 2023-25 (Kaloğlu, Karatepe, Eroğlu), Erzurumspor 2022-25 (Bilazer, Kutlu, Özbalta), Çorum FK 2023-26 (Tam, Özbalta, Tam, Çavuş, Eroğlu, Uçar), Amedspor 2024-26 (Yanal, Çetin, Altıparmak, Kaloğlu): 289 matches.
 - **Corrected (sourced spell wins over the archive):** Çorum FK Jan–Jun 2026 was all Tahsin Tam; it was Eroğlu to 13 Feb, then Uçar (19 matches). Amedspor 9 Jan–15 Feb 2026 was Altıparmak; it was Kaloğlu (6 matches). Amedspor from 19 Feb 2026 is left as it was (no source for who followed Kaloğlu).
 - **Left unassigned:** Gençlerbirliği Oct 2022–Mar 2023 (Aksoy, Dalcı; no dates); Erzurumspor 2021-22 and Feb 2023 (break); Çorum Mar–May 2025 (Tuncay Şanlı's start date); changeover weeks (Amedspor 3 Nov 2024, 4 Oct 2025; Çorum 2025 caretaker days).
+
+## 2026-12-22 — Coaches credited from the season opener although appointed later
+- **How found:** provider start dates of 182 Top-10-league clubs compared with the first match credited to each coach since July 2026.
+- **Corrected, two sources each (43 matches):** Gençlerbirliği Aug–Oct 2026 Diyadin (was Storck), Çorum FK Aug–Sep 2026 Uçar (was Burak Yılmaz), Samsunspor Aug–10 Oct 2026 Fink (was Bjelica), Amedspor 19 Feb–26 Apr 2026 Bakkal and 2 May Küçükbayrak, interim (was Altıparmak).
+- **Filled:** Çorum FK 5 Mar 2025 (Özbalta's last) and 9 Mar–10 May 2025 (Tuncay Şanlı): 11 matches.
+- **Checked, archive right (provider wrong or late):** Juventus (Spalletti), Auxerre (Still), Werder Bremen (Thioune since Feb).

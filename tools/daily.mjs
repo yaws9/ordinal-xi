@@ -159,7 +159,8 @@ for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]
     spark = {from: wk(tail[0][0]).toISOString().slice(0, 10), values: tail.filter((_, i) => i % step === 0 || i === tail.length - 1).map(x => x[1] / 10).concat(+f1(e)), previous: +f1(p[3]), previousDate: p[4]}; } catch {}
   const since = first == null || first <= 1976 ? {en: 'since 1976', tr: '1976\'dan bu yana'} : {en: `in our records (since ${first})`, tr: `kayıtlarımızda (${first}${trFrom(first)} bu yana)`};
   add('RECORD', [yrs >= 2 ? `The strongest ${nm} in ${yrs} years of records` : `The strongest ${nm} on record`, `${n1(e)} Elo, the club's highest ${since.en}: ${n1(e - p[3])} above the previous peak from ${month(p[4], 'en-GB')}.`],
-    [yrs >= 2 ? `${nm} ${yrs} yıllık Elo rekorunu kırdı` : `${nm} Elo rekorunu kırdı`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
+    // Not "broke its 50-year record": the previous peak is often only weeks old. The coverage is 50 years.
+    [yrs >= 2 ? `${nm}, ${yrs} yıllık kayıtların en yüksek Elo'suna ulaştı` : `${nm} kayıtlardaki en yüksek Elo'suna ulaştı`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
     link(p[0]), p[0], {value: n1(e), label: 'Elo, club record', spark, name: nm});
 }
 if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0], sp = u.shown + '%';
@@ -234,7 +235,7 @@ try {
 const pass = euro.filter(a => rankNow.get(a) <= 20).flatMap(a => euro.filter(b => rankNow.get(b) <= 20 && rankThen.get(a) > rankThen.get(b) && rankNow.get(a) < rankNow.get(b)).map(b => ({a, b})))
   .sort((x, y) => rankNow.get(x.a) - rankNow.get(y.a))[0];
 if (pass) add('OVERTAKE', [`${name.get(pass.a)} move above ${name.get(pass.b)}`, `Now ${ordinal(rankNow.get(pass.a))} in Europe; a week ago ${name.get(pass.b)} were ahead of them.`],
-  [`${name.get(pass.a)}, ${name.get(pass.b)} takımını geçti`, `Artık Avrupa'da ${rankNow.get(pass.a)}. sırada; bir hafta önce ${name.get(pass.b)} gerisindeydi.`], link(pass.a), pass.a, {value: ordinal(rankNow.get(pass.a)), label: 'in Europe'});
+  [`${name.get(pass.a)}, ${name.get(pass.b)} takımını geçti`, `Artık Avrupa'da ${rankNow.get(pass.a)}. sırada; bir hafta önce ${name.get(pass.b)} öndeydi.`], link(pass.a), pass.a, {value: ordinal(rankNow.get(pass.a)), label: 'in Europe'});
 // A top-flight club at its lowest level in at least ten years of weekly closes.
 const lows = [];
 for (const id of topFlight) {
