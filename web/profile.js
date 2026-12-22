@@ -216,7 +216,12 @@ function sparkline(){
  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('aria-hidden','true');
  const pl=document.createElementNS(ns,'polyline');pl.setAttribute('points',v.map((e,i)=>x(i)+','+y(e)).join(' '));svg.append(pl);
  const d=v.at(-1)-v[0],r=eloStep(d);
- wrap.append(element('span','sparkLabel',t('Elo, last 12 months','Elo, son 12 ay')),svg,element('span','sparkDelta '+(d>=0?'up':'down'),(r>=0?'+':'−')+Math.abs(r).toFixed(1).replace('.',atlasLocale==='tr'?',':'.')));
+ const f1=v=>v.toLocaleString(atlasLocale,{minimumFractionDigits:1,maximumFractionDigits:1}),d0=weekDate(pts[0][0]),d1=weekDate(pts.at(-1)[0]);
+ const delta=element('span','sparkDelta '+(d>=0?'up':'down'),(r>=0?'+':'−')+Math.abs(r).toFixed(1).replace('.',atlasLocale==='tr'?',':'.'));
+ // Start and end values with their weeks (review Dec 2026: only the change was shown).
+ const range=element('span','sparkRange',f1(v[0])+' → '+f1(v.at(-1)));range.title=d0+' → '+d1;
+ const side=element('span','sparkSide','');side.append(delta,range);
+ wrap.append(element('span','sparkLabel',t('Elo, last 12 months','Elo, son 12 ay')),svg,side);
  wrap.setAttribute('aria-label',t('Elo over the last 12 months: ','Son 12 ayda Elo: ')+(r>=0?'+':'−')+Math.abs(r).toFixed(1));
  return wrap;
 }
@@ -364,6 +369,10 @@ const rowsAll=shownRows();
   const base=slug.split('#')[0],row=$('staffBody').insertRow(),c0=row.insertCell();c0.append(coachPage(coachName(base)||base,base,id));
   if(games.spell)c0.append(element('small','spellTag',' · '+t(ordinalEn(games.spell)+' period',games.spell+'. dönem')));if(games.interim)c0.append(element('small','spellTag',' · '+t('interim','geçici')));if(games.standIns)c0.append(element('small','spellTag',' · '+t(games.standIns+' matches under a stand-in inside this period','bu dönem içinde '+games.standIns+' maçta yerine başkası')));
   const stats=coachStats(games,rates);for(const v of [games[0][0]+' — '+games.at(-1)[0],...statsValues(stats)])row.insertCell().textContent=v;markStats(row,stats);
+  // Phones (review Dec 2026: 35 coaches as long cards): matches, points per match, points above expected and
+  // coach impact first; the rest opens with a tap on the card.
+  {const pts=games.reduce((a,m)=>a+(m[4]>m[5]?3:m[4]===m[5]?1:0),0),c=row.insertCell();c.className='ppg';c.dataset.label=t('Points per match','Maç başına puan');c.textContent=games.length?(pts/games.length).toLocaleString(atlasLocale,{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
+   row.classList.add('staffCard');row.onclick=e=>{if(e.target.closest('a'))return;row.classList.toggle('open')}}
  }
  sortTableBody($('staffBody'),[1,1,...statsLabels().map(()=>-1)]);
  // Phones: the five most recent coaches, the rest on request.

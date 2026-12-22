@@ -14,7 +14,7 @@ const [SIM = 'sim-out', OUT = 'daily.json', BASE = 'https://ordinal-xi.yaws99.wo
 const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
 const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)));
 const DAY = 86400000, now = Date.now(), iso = t => new Date(t).toISOString().slice(0, 10), weekAgo = iso(now - 7 * DAY);
-const f1 = v => v.toFixed(1), pct = p => (p * 100).toFixed(p >= 0.995 ? 0 : 1) + '%';
+const f1 = v => v.toFixed(1), pct = p => (p * 100).toFixed(p >= 0.995 ? 0 : 1) + '%', pctTr = p => '%' + (p * 100).toFixed(p >= 0.995 ? 0 : 1).replace('.', ',');
 const ordinal = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
 
 const live = await get('/api/elo/live');
@@ -158,12 +158,12 @@ for (const p of peaks.filter(p => eloNow.has(p[0]) && Math.round(eloNow.get(p[0]
     spark = {from: wk(tail[0][0]).toISOString().slice(0, 10), values: tail.filter((_, i) => i % step === 0 || i === tail.length - 1).map(x => x[1] / 10).concat(+f1(e)), previous: +f1(p[3]), previousDate: p[4]}; } catch {}
   const since = first == null || first <= 1976 ? {en: 'since 1976', tr: '1976\'dan bu yana'} : {en: `in our records (since ${first})`, tr: `kayıtlarımızda (${first}${trFrom(first)} bu yana)`};
   add('RECORD', [yrs >= 2 ? `The strongest ${nm} in ${yrs} years of records` : `The strongest ${nm} on record`, `${n1(e)} Elo, the club's highest ${since.en}: ${n1(e - p[3])} above the previous peak from ${month(p[4], 'en-GB')}.`],
-    [yrs >= 2 ? `${nm}: ${yrs} yıllık kayıtların en yüksek seviyesi` : `${nm} kayıtlarımızın en yüksek seviyesinde`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
+    [yrs >= 2 ? `${nm} ${yrs} yıllık Elo rekorunu kırdı` : `${nm} Elo rekorunu kırdı`, `${t1(e)} Elo; kulübün ${since.tr} en yüksek puanı, ${month(p[4], 'tr-TR')} tarihli önceki zirvenin ${t1(e - p[3])} puan üzerinde.`],
     link(p[0]), p[0], {value: n1(e), label: 'Elo, club record', spark, name: nm});
 }
 if (upsets[0] && upsets[0].chance < 0.3) { const u = upsets[0], sp = u.shown + '%';
   add('UPSET', [`${name.get(u.winner)} stun ${name.get(u.loser)}`, `${u.score} with a ${sp} chance of winning, locked before kickoff: the biggest surprise of the week.`],
-    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; başlamadan önce kilitlenen tahminde kazanma ihtimali %${u.shown} idi.`], link(u.winner), u.winner, {value: sp, label: 'chance of winning, locked before kickoff', fixture: u.fixture, date: u.date}); }
+    [`Haftanın sürprizi: ${name.get(u.winner)}`, `${name.get(u.loser)} karşısında ${u.score}; maç öncesi kilitlenen tahminde kazanma ihtimali yalnızca %${u.shown}.`], link(u.winner), u.winner, {value: sp, label: 'chance of winning, locked before kickoff', fixture: u.fixture, date: u.date}); }
 // Match of the week: the highest match importance index among matches of the next 7 days. In a break
 // (winter, international weeks) the next rounds can be weeks away: then the biggest match of the next
 // 30 days is "the biggest upcoming match", dated, and nothing further ahead is a story.
@@ -200,7 +200,7 @@ if (mow) {
 const swing = races.filter(r => r.weekChange != null && Math.abs(r.weekChange) >= 0.05).sort((a, b) => Math.abs(b.weekChange) - Math.abs(a.weekChange))[0];
 if (swing) { const up = swing.weekChange > 0, d = f1(Math.abs(swing.weekChange) * 100);
   add('TITLE RACE', [`${swing.leader}'s ${swing.name} title chance ${up ? 'climbs' : 'slips'} to ${pct(swing.p)}`, `${up ? 'Up' : 'Down'} ${d} points in a week, in 20,000 simulated seasons.`],
-    [`${swing.leader}: şampiyonluk ihtimali ${pct(swing.p)}`, `${swing.name}: bir haftada ${up ? '+' : '−'}${d} puan.`], '/sim/?league=' + swing.league, null, {value: pct(swing.p), label: 'title chance'}); }
+    [`${swing.leader}: şampiyonluk ihtimali ${up ? 'yükseldi' : 'düştü'}, ${pctTr(swing.p)}`, `${swing.name}: bir haftada ${up ? '+' : '−'}${String(d).replace('.', ',')} puan.`], '/sim/?league=' + swing.league, null, {value: pct(swing.p), label: 'title chance'}); }
 // One story per club and event (review Dec 2026: Newcastle's week appeared four times). The biggest
 // riser's Elo, its climb in Europe and the match behind it are one headline; the climb is a story of
 // its own only for another club.
@@ -247,11 +247,11 @@ const low = lows.sort((a, b) => b.peak - a.peak)[0];
 if (low) { const wk = n => new Date(Date.UTC(1975, 11, 29) + n * 7 * DAY).toISOString().slice(0, 10);
   const yrs = low.since ? Math.floor((now - Date.parse(wk(low.since))) / (365.25 * DAY)) : null;
   add('LOW', [`${name.get(low.id)} at their lowest in ${yrs ? yrs + ' years' : 'the archive'}`, `${n1(low.e)} Elo${low.since ? ', the lowest since ' + month(wk(low.since), 'en-GB') : ''}.`],
-    [`${name.get(low.id)} ${yrs ? yrs + ' yılın' : 'arşivin'} en düşük seviyesinde`, `${t1(low.e)} Elo${low.since ? '; ' + month(wk(low.since), 'tr-TR') + '\'dan bu yana en düşük' : ''}.`], link(low.id), low.id, {value: n1(low.e), label: 'Elo'}); }
+    [`${name.get(low.id)} ${yrs ? yrs + ' yılın' : 'arşivin'} en düşük seviyesinde`, `${t1(low.e)} Elo${low.since ? '; ' + month(wk(low.since), 'tr-TR') + trFrom(wk(low.since).slice(0, 4)) + ' bu yana en düşük' : ''}.`], link(low.id), low.id, {value: n1(low.e), label: 'Elo'}); }
 } catch (e) { console.error('overtake/low stories skipped:', e.message); }
 const close = races.filter(r => r.p < 0.6).sort((a, b) => a.p - b.p)[0];
 if (close) add('TITLE RACE', [`${close.name} has the closest title race of the ten leagues we simulate`, `${close.leader} win it in ${pct(close.p)} of 20,000 simulated seasons, ${close.second} in ${pct(close.p2)}.`],
-  [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pct(close.p)}, ${close.second} ${pct(close.p2)}.`], '/sim/?league=' + close.league, null, {value: pct(close.p), label: close.leader + ' title chance'});
+  [`En çekişmeli yarış: ${close.name}`, `20.000 simüle sezonda ${close.leader} ${pctTr(close.p)}, ${close.second} ${pctTr(close.p2)}.`], '/sim/?league=' + close.league, null, {value: pct(close.p), label: close.leader + ' title chance'});
 // Europe's number one is news only when it changed this week.
 const topEuro = [...euro].sort((a, b) => eloNow.get(b) - eloNow.get(a));
 if (topEuro.length > 1 && rankThen.get(topEuro[0]) > 1) { const g = eloNow.get(topEuro[0]) - eloNow.get(topEuro[1]);

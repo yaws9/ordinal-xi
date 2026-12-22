@@ -686,7 +686,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  const label=table=>{
   const heads=[...(table.tHead?.rows[0]?.cells||[])].map(c=>c.textContent.trim());if(!heads.length)return;
   table.classList.add('cardify');
-  for(const tb of table.tBodies)for(const tr of tb.rows){if(tr.cells.length!==heads.length)continue;[...tr.cells].forEach((td,i)=>{if(heads[i])td.dataset.label=heads[i];else td.removeAttribute('data-label')})}
+  for(const tb of table.tBodies)for(const tr of tb.rows){const own=[...tr.cells].filter(td=>!td.classList.contains("ppg"));if(own.length!==heads.length)continue;own.forEach((td,i)=>{if(heads[i])td.dataset.label=heads[i];else td.removeAttribute("data-label")})}
  };
  const scan=()=>document.querySelectorAll('.scrollTable table').forEach(label);
  const start=()=>{scan();let q=false;new MutationObserver(()=>{if(q)return;q=true;requestAnimationFrame(()=>{q=false;scan()})}).observe(document.querySelector('main')||document.body,{childList:true,subtree:true})};
