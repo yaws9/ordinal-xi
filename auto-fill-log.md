@@ -2,6 +2,12 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-22 (2. çalışma)
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi), 20 Aralık'a kadar günler tamam; 8 ve 10 Aralık yeniden deneme listesinde. Dakika başı sınır hatası sürüyor (son 09:05 UTC). Son denetim (22 Ara 12:14 UTC) tamamen yeşil.
+- **Eklenen hoca (1):** Northampton Town – Stuart Maynard, 8 Aralık'ta atandı (Wikipedia 2026-27 sezon sayfası, bet365 haber 8 Ara); Hogg 2 Aralık'ta gönderilmişti (karlobag, azat.tv). Arşivdeki 12 Ara Barnet 0-1 maçı Hogg'dan Maynard'a taşındı (`coach-merges.json` spans), sonraki maçlar için `changes.json`.
+- **Sonuç:** eklenmedi; denetim tüm lig haftalarını ve biten maçları kapsanmış gösteriyor.
+- **Açık:** Rotherham (McClaren), Ipswich, Lecce, Volos, Elche: yeni hocanın ilk maçı henüz oynanmadı. Wikipedia EFL hoca listesi açılamadı (erişim izni yanıtsız).
+
 ## 2026-12-22
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi), 20 Aralık'a kadar tüm günler tamam; 8 ve 10 Aralık yeniden deneme listesinde. Dakika başı sınır hatası sürüyor (son 01:30 UTC, sim işi). Son denetim (21 Ara 23:47 UTC) tamamen yeşil.
 - **Eklenen hoca (1):** Plymouth Argyle – Kevin Nancekivell (geçici), ilk maçı 19 Ara Plymouth 2-2 Mansfield; Cleverley Rosenborg'a gitti (ITV 20 Ara, newsbeep/Plymouth Herald).
