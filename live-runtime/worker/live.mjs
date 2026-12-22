@@ -252,8 +252,8 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    const list=source.filter(m=>m?.fixture&&m.league&&m.teams).map(compact).filter(kept);
    if(job.type==='live'){
     state.liveAt=now;
-    // Other shown matches that left the live list have ended: refresh today's schedule, at most every 30 minutes.
-    if(job.wide&&db&&now-(state.todayAt||0)>=30*MIN){const on=new Set(source.map(m=>m?.fixture?.id));
+    // Other shown matches that left the live list have ended: refresh today's schedule, at most every 10 minutes.
+    if(job.wide&&db&&now-(state.todayAt||0)>=10*MIN){const on=new Set(source.map(m=>m?.fixture?.id));
      try{if((await dayFixtures(db,day)).fixtures.some(m=>inPlay(m,now-10*MIN)&&!on.has(m.id)))state.finishPending=true}catch{}}
     if(today){
      const fresh=new Map(list.map(m=>[m.id,m]));let changed=false;
