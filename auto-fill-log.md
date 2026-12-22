@@ -90,3 +90,8 @@ En yeni çalışma üstte; son 30 çalışma tutulur.
 ## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 1)
 - **Filled from two sources each:** Eyüpspor 2021-23 (Zafer Turan, Hamzaoğlu, Üzülmez, Zafer Turan again), Kocaelispor 2021-22 (Akçay, Altıparmak), Samsunspor 2021-23 (Altıparmak, Çapa, Bektaş), Göztepe 2022-24 (Altay, Ekrem Dağ, Koković, Stoilov): 98 matches, none previously assigned overwritten.
 - **Left unassigned (no two sources for the date):** Eyüpspor 21 Feb 2022, 13 and 26 Mar 2023 (changeover weeks); Kocaelispor May 2022 (coach after Altıparmak) and 22 Dec 2024; Samsunspor May 2022 (Çapa's exit date).
+
+## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 2)
+- **Filled from two sources each:** Gençlerbirliği 2023-25 (Kaloğlu, Karatepe, Eroğlu), Erzurumspor 2022-25 (Bilazer, Kutlu, Özbalta), Çorum FK 2023-26 (Tam, Özbalta, Tam, Çavuş, Eroğlu, Uçar), Amedspor 2024-26 (Yanal, Çetin, Altıparmak, Kaloğlu): 289 matches.
+- **Corrected (sourced spell wins over the archive):** Çorum FK Jan–Jun 2026 was all Tahsin Tam; it was Eroğlu to 13 Feb, then Uçar (19 matches). Amedspor 9 Jan–15 Feb 2026 was Altıparmak; it was Kaloğlu (6 matches). Amedspor from 19 Feb 2026 is left as it was (no source for who followed Kaloğlu).
+- **Left unassigned:** Gençlerbirliği Oct 2022–Mar 2023 (Aksoy, Dalcı; no dates); Erzurumspor 2021-22 and Feb 2023 (break); Çorum Mar–May 2025 (Tuncay Şanlı's start date); changeover weeks (Amedspor 3 Nov 2024, 4 Oct 2025; Çorum 2025 caretaker days).
