@@ -63,7 +63,7 @@ def main(old_dir, splits=None):
     # Rows the rebuild added after a team's last assigned row (newly archived finals): the coach
     # the site already showed for them while pending — a dated change from changes.json, else the
     # previous coach carried forward up to 60 days (web/profile.js coachOf).
-    from datetime import date
+    from datetime import date, timedelta
     changes = json.loads((WEB / 'coach-data' / 'changes.json').read_text()).get('teams', {})
     added = 0
     for tid, table in tables.items():
@@ -113,6 +113,11 @@ def main(old_dir, splits=None):
     pruned = 0
     for tid in list(cdata.get('teams', {})):
         keep = [c for c in cdata['teams'][tid] if c[0] > archived]
+        # A coach whose only games so far are not in the archive (a domestic cup) is in no table yet: his
+        # change stays, dated the day after the archive, or the page would go back to his predecessor.
+        due = [c for c in cdata['teams'][tid] if c[0] <= archived]
+        if due and tables.get(tid) and tables[tid][max(tables[tid], key=int)] != due[-1][1]:
+            keep = [[str(date.fromisoformat(archived) + timedelta(1)), *due[-1][1:]]] + keep
         for c in cdata['teams'][tid]:
             if c[0] <= archived:
                 pruned += 1

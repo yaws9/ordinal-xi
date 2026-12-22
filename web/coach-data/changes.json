@@ -1,5 +1,13 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
  "names": {},
- "teams": {}
+ "teams": {
+  "3f73762ddb9ab63e": [
+   [
+    "2026-12-21",
+    "walid-regragui",
+    "https://www.lesportarennes.fr/actu/coupe-de-france-32es-de-finale-sable-stade-rennais-resultat ; https://www.stade-rennais-online.com/Qui-est-Walid-Regragui-le-nouvel-entraineur-du-Stade-rennais.html"
+   ]
+  ]
+ }
 }

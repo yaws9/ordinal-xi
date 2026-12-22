@@ -30,6 +30,15 @@ https://raw.githubusercontent.com/martj42/international_results/master/results.c
 is no tool yet to append national results: if finals are missing, say so in the report with the
 count and date range instead of editing files by hand.
 
+## Coach changes in leagues without provider coaches
+API-Football gives no coach start dates for the Championship, League One, League Two and most leagues
+outside the Top 10, and the archive rebuild carries the last known coach forward (up to 60 days). So a
+change nobody recorded keeps the old coach on every later match (December 2026: ten English clubs). Each
+run, compare these leagues with a full list of departures and appointments (England:
+bettingodds.com/thesackrace/casualties and the BBC "manager ins and outs" page; elsewhere the league's
+season page) and record every change with two sources. The same coach before and after a gap is no
+proof that he was in charge in between.
+
 ## Coach identity and spells
 The audit check "One head coach at a time" lists teams where two coach keys alternate. Each run,
 resolve up to 5 of them, largest first:
