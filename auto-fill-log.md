@@ -2,6 +2,12 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-22
+- **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi), 20 Aralık'a kadar tüm günler tamam; 8 ve 10 Aralık yeniden deneme listesinde. Dakika başı sınır hatası sürüyor (son 01:30 UTC, sim işi). Son denetim (21 Ara 23:47 UTC) tamamen yeşil.
+- **Eklenen hoca (1):** Plymouth Argyle – Kevin Nancekivell (geçici), ilk maçı 19 Ara Plymouth 2-2 Mansfield; Cleverley Rosenborg'a gitti (ITV 20 Ara, newsbeep/Plymouth Herald).
+- **Sonuç:** eklenmedi; denetim tüm lig haftalarını ve biten maçları kapsanmış gösteriyor.
+- **Açık:** Rotherham (McClaren), Ipswich, Lecce, Volos, Elche: yeni hocanın ilk maçı henüz oynanmadı. Wikipedia sezon sayfaları bu çalışmada açılamadı (erişim izni), başka hoca değişikliği taranamadı.
+
 ## 2026-12-21 (3. çalışma)
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi), 24 Ekim–19 Aralık arası günler tamam. Dakika başı sınır hatası sürüyor (son 12:15 UTC); 8 ve 10 Aralık yeniden denenecek.
 - **Denetim hatası "Current coach matches the provider" (7 kulüp) düzeltildi**, 69 maç kaynaklı dönemlerle yeniden atandı (`coach-merges.json` spans): Eyüpspor – Mustafa Dalcı 12 Ekim Göztepe maçından (Türkgün, Eyüpsultan Haber, AA); Gaziantep FK – Volkan Demirel 21 Kasım Gençlerbirliği maçından (Timeturk, İstiklal/AA); Iraklis – Walter Mazzarri 22 Ağustos'tan (Corriere dello Sport, sport-fm, agones); Kalamata – Panagiotis Christofileas 22 Ağustos'tan (Tharros, Fosonline); Kifisia – Sebastián Leto 30 Ağustos'tan (aek1924, SDNA, Gazzetta); Volos – Kostas Bratsos 23 Ağu–25 Eki, Juan Carlos Garrido 2 Kasım'dan (kulüp sitesi, in.gr, sport-fm).
