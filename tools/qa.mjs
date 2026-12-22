@@ -118,6 +118,18 @@ if (fs.existsSync(WEB + 'ordinal-index.json')) {
   }
 }
 
+// Model version (review Dec 2026: a team page still said "current model (v3)" after v4 went live). The current
+// model is MODEL_NOTICE.id in global.js; any page text naming "the current model (vN)" must name that one.
+{
+  const id = (fs.readFileSync(WEB + 'global.js', 'utf8').match(/MODEL_NOTICE=\{id:'(v\d+)'/) || [])[1];
+  if (!id) fail('model version', 'MODEL_NOTICE.id not found in global.js');
+  else for (const f of files.filter(f => /\.(js|html)$/.test(f) && !f.includes('/dist/') && !f.includes('/changelog/'))) {
+    const s = fs.readFileSync(f, 'utf8');
+    for (const m of s.matchAll(/(current model|güncel model[a-zğüşıöç]*|model actual)\s*\((v\d+)\)/gi))
+      if (m[2] !== id) fail('model version', `${path.relative(WEB, f)}: "${m[0]}" but the current model is ${id}`);
+  }
+}
+
 console.log(`QA: ${pages} pages, ${files.length} files checked`);
 if (problems.length) { console.log(problems.slice(0, 60).map(p => '❌ ' + p).join('\n') + (problems.length > 60 ? `\n… ${problems.length - 60} more` : '')); process.exit(1); }
 console.log('✅ all checks passed');

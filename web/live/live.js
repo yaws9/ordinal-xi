@@ -35,7 +35,7 @@ function forecastNote(m,p){
  const pub=p.publishedAt||p.capturedAt;let text;
  if(!started)text=(p.frozen?t('Locked ','Kilitlendi ')+hm(p.lockedAt)+' · ':'')+t('published ','yayın ')+hm(pub)+' · '+t('locks 15 min before kickoff','başlamadan 15 dk önce kilitlenir');
  else if(ok)text='✓ '+t('Locked before kickoff','Maçtan önce kilitlendi')+' · '+t('published ','yayın ')+hm(pub)+' · '+t('kickoff ','başlama ')+hm(m.date);
- else text=t('Recorded after kickoff','Başlamadan sonra kaydedildi')+' ('+hm(p.capturedAt)+', '+t('kickoff ','başlama ')+hm(m.date)+') · '+t('not scored','puanlanmaz');
+ else text=t('Recorded after kickoff','Maç başladıktan sonra kaydedildi')+' ('+hm(p.capturedAt)+', '+t('kickoff ','başlama ')+hm(m.date)+') · '+t('not scored','puanlanmaz');
  const n=node('small',text+' · '+modelLabel(p.model),'prematch-note'+(started&&!ok?' late':''));
  n.title=[t('Ratings computed','Puanlar hesaplandı')+': '+(p.ratedAt?new Date(p.ratedAt).toLocaleString(atlasLocale):'—'),t('This estimate computed','Bu tahmin hesaplandı')+': '+(p.capturedAt?new Date(p.capturedAt).toLocaleString(atlasLocale):'—'),
   t('First published','İlk yayın')+': '+(pub?new Date(pub).toLocaleString(atlasLocale):'—'),t('Locked','Kilitlendi')+': '+(p.lockedAt?new Date(p.lockedAt).toLocaleString(atlasLocale):'—'),t('Scheduled kickoff','Planlanan başlama')+': '+new Date(m.date).toLocaleString(atlasLocale)].join('\n');

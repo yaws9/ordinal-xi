@@ -17,3 +17,6 @@ jobs:
       - run: sleep 330  # the front Worker caches static files for 5 minutes
         if: github.event_name == 'workflow_run'
       - run: set -o pipefail; node tools/mobile.mjs | tee -a $GITHUB_STEP_SUMMARY
+      # Date consistency: a past year reads the same however it is reached, with nothing from later.
+      - run: set -o pipefail; node tools/consistency.mjs | tee -a $GITHUB_STEP_SUMMARY
+        if: always()

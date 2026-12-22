@@ -43,7 +43,7 @@ function labels(){
  $('kind').setAttribute('aria-label',t('Match type','Maç türü'));$('result').setAttribute('aria-label',t('Result','Sonuç'));
  $('kind').replaceChildren(new Option(t('All matches','Tüm maçlar'),''),...(national?[]:[new Option(t('League contributions','Lig katkısı olan maçlar'),'cross')]),...['H','A','N'].filter(v=>national||v!=='N').map(v=>new Option(venue(v),v)));
  $('result').replaceChildren(new Option(t('All results','Tüm sonuçlar'),''),...[[1,t('Wins','Galibiyet')],[0,t('Draws','Beraberlik')],[-1,t('Losses','Mağlubiyet')]].map(([v,s])=>new Option(s,v)));
- const headings=[t('Date','Tarih'),t('Opponent','Rakip'),t('Competition','Turnuva'),t('Venue','Saha'),t('Score','Skor'),t('Team Δ','Takım Δ')];if(!national)headings.push(t('League Δ','Lig Δ'));headings.push(t('Pre-match model','Maç öncesi model')+' · '+t('Wins / draws / losses','Galibiyet / beraberlik / mağlubiyet'));text('probNote',t('Estimates recalculated with the current model (v3) from results known before each match. Order: the selected team wins, draw, the selected team loses. For matches since 20 December 2026 the estimate published before kickoff is shown as it was, with the recalculation below it.','Tahminler, her maçtan önce bilinen sonuçlarla güncel modelle (v3) yeniden hesaplandı. Sıra: seçili takım kazanır, beraberlik, seçili takım kaybeder. 20 Aralık 2026\'dan sonraki maçlarda maçtan önce yayımlanan tahmin olduğu gibi gösterilir; yeniden hesaplama altında yer alır.'));
+ const headings=[t('Date','Tarih'),t('Opponent','Rakip'),t('Competition','Turnuva'),t('Venue','Saha'),t('Score','Skor'),t('Team Δ','Takım Δ')];if(!national)headings.push(t('League Δ','Lig Δ'));headings.push(t('Pre-match model','Maç öncesi model')+' · '+t('Wins / draws / losses','Galibiyet / beraberlik / mağlubiyet'));text('probNote',t('Estimates recalculated with the current model ('+MODEL_NOTICE.id+') from results known before each match. Order: the selected team wins, draw, the selected team loses. For matches since 20 December 2026 the estimate published before kickoff is shown as it was, with the recalculation below it.','Tahminler, her maçtan önce bilinen sonuçlarla güncel modelle ('+MODEL_NOTICE.id+') yeniden hesaplandı. Sıra: seçili takım kazanır, beraberlik, seçili takım kaybeder. 20 Aralık 2026\'dan sonraki maçlarda maçtan önce yayımlanan tahmin olduğu gibi gösterilir; yeniden hesaplama altında yer alır.'));
  headings.push(term('coach'));if(national)text('caveat',term('scope'));
  const row=document.createElement('tr');row.append(...headings.map(s=>element('th','',s)));$('head').replaceChildren(row);sortHeaders(row,matchOrder,[-1,1,1,1,-1,-1,...(national?[]:[-1]),-1,1],()=>{limit=25;renderMatches()});$('impact').hidden=national;showStar();
 }
@@ -107,8 +107,13 @@ function renderSummary(){
 let peakRows=null,simCache={};
 const SIM_LEAGUE={england:39,spain:140,italy:135,germany:78,france:61,portugal:94,netherlands:88,belgium:144,turkey:203,greece:197};
 const leagueLabel=leagueTitle;
+// Each render has a token (review Dec 2026: switching to 2000 kept a line about today, written by a render that
+// started before the switch and finished after it). A render that is no longer the latest writes nothing, and
+// the lines about today exist only in the current year.
+let snapToken=0;
 async function renderSnapshot(){
- const box=$('snapshot');if(!box)return;
+ const box=$('snapshot');if(!box)return;const tok=++snapToken,stale=()=>tok!==snapToken||!latestYear();
+ document.getElementById('strongestLine')?.remove();window.__oxiShareStory=null;
  if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;delete document.body.dataset.tab;$('recentFive')?.remove();return}
  box.hidden=false;profileTabs();
  const {snap,rankings,position}=snapshotContext,row=snap.rows.find(r=>r[6]===id);
@@ -150,7 +155,7 @@ async function renderSnapshot(){
  const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'),sm=f.querySelector('small');if(sm&&short.has(c)){const full=sm.textContent;sm.replaceChildren(element('span','lblFull',full),element('span','lblShort',short.get(c)));sm.title=full}grid.append(f)}box.append(grid);box.append(sparkline())};
  draw();
  try{
-  peakRows??=await get('/peaks-clubs.json');const p=(peakRows.rows||peakRows).find(r=>r[0]===id);
+  peakRows??=await get('/peaks-clubs.json');if(stale())return;const p=(peakRows.rows||peakRows).find(r=>r[0]===id);
   // The all-time high includes the live rating: a club above its best weekly close holds a new record.
   // Clubs whose archive starts after 1976 get "highest recorded": the record may not cover their whole history.
   const firstYear=historyData?.length?weekDate(Math.max(1,historyData[0][0])).slice(0,4):'1976',partial=firstYear>'1976';
@@ -160,7 +165,7 @@ async function renderSnapshot(){
    const line=gap<0?team[1]+t(' is at its highest Elo ever.',' tarihinin en yüksek Elo seviyesinde.'):gap===0?team[1]+t(' is level with its all-time high.',' tarihinin en yüksek Elo seviyesiyle aynı yerde.'):gap<10?team[1]+t(' is only '+gap.toFixed(1)+' points below its all-time high.',' tarihinin en yüksek Elo seviyesinin yalnızca '+gap.toFixed(1)+' puan gerisinde.'):'';
    box.dataset.headline=line;}
  }catch{}
- if(lid){try{simCache[lid]??=await get('/api/db/sim/'+lid);const s=simCache[lid],me=(s.teams||[]).find(x=>x.archiveId===id);
+ if(lid){try{simCache[lid]??=await get('/api/db/sim/'+lid);if(stale())return;const s=simCache[lid],me=(s.teams||[]).find(x=>x.archiveId===id);
   if(me){const p=me.positions?.[0]||0;titleCell[1]=p>=.999?'>99.9%':p<.001?'<0.1%':(p*100).toFixed(1)+'%';titleCell[2]=t('Season simulation','Sezon simülasyonu');
    // A match of this club that should be over by now but the simulation still plays: say so beside the odds.
    if((s.fixtures||[]).some(f=>(f[0]===me.providerId||f[1]===me.providerId)&&Date.parse(f[2])+135*60000<Date.now()))titleCell[2]=t('Season simulation · last match not yet included, being recalculated','Sezon simülasyonu · son maç henüz dahil değil, yeniden hesaplanıyor');
@@ -242,8 +247,8 @@ function renderMatches(){const norm=v=>v.toLowerCase().normalize('NFD').replace(
   fields.push(m[8],coachName(coachOf(m)));return fields[i];
  });
  text('count',list.length);$('matches').removeAttribute('data-static');$('matches').replaceChildren();for(const m of list.slice(0,limit)){const row=$('matches').insertRow();const fields=[m[0],m[1],competitionName(m[2]),venue(m[3]),formatScore(m),m[6]==null?'—':signed(m[6],2)];if(!national)fields.push(m[9]?signed(m[7],2):'—');fields.forEach((f,i)=>{const c=row.insertCell();c.textContent=f;if(i===0&&m[11]?.source){const a=document.createElement('a');a.href=m[11].source;a.textContent=f;a.target='_blank';a.rel='noopener';a.title=m[11].sourceLabel;c.replaceChildren(a);}if(i===1)c.replaceChildren(opponentProfile(m,mode,opponentIds));if(i===2){const cups={'Copa Lib':'libertadores','FIFA World Cup':'world-cup','UEFA Euro':'euro','UEFA CL':'champions-league','UEFA EL':'europa-league','UEFA CONF L':'conference-league'};if(cups[m[2]])c.replaceChildren(archiveLink(f,'/cups/'+cups[m[2]]+'/?year='+m[0].slice(0,4)))}if(i>=5&&f!=='—')c.className=f.startsWith('-')?'down':'up'});const modelCell=row.insertCell(),labels=[t('Wins','Galibiyet'),t('Draw','Beraberlik'),t('Losses','Mağlubiyet')],pub=published.get(m[0]+'|'+m[10]);
-  if(pub){modelCell.append(element('small','probTag'+(pub.ok?'':' late'),pub.ok?t('Locked before kickoff','Maçtan önce kilitlenen'):t('Recorded after kickoff · not scored','Başlamadan sonra kaydedildi · puanlanmaz')),oddsBar(pct100(pub.p),labels));modelCell.title=modelLabel(pub.model)+' · '+new Date(pub.at).toLocaleString(atlasLocale);
-   if(m[8]!=null){const r=wdl(m[8],rates[m[0].slice(0,4)]);modelCell.append(element('small','probRecalc',t('Recalculated, current model: ','Güncel modelle yeniden hesaplama: ')+r.join(' / ')))}}
+  if(pub){modelCell.append(element('small','probTag'+(pub.ok?'':' late'),(pub.ok?t('Published before kickoff','Maçtan önce yayımlandı'):t('Recorded after the match began · not counted in performance','Maç başladıktan sonra kaydedildi · performans hesabına dahil edilmedi'))+' · '+modelLabel(pub.model)),oddsBar(pct100(pub.p),labels));modelCell.title=modelLabel(pub.model)+' · '+new Date(pub.at).toLocaleString(atlasLocale);
+   if(m[8]!=null){const r=wdl(m[8],rates[m[0].slice(0,4)]);modelCell.append(element('small','probRecalc',t('Recalculated with the current model ('+MODEL_NOTICE.id+'): ','Güncel modelle ('+MODEL_NOTICE.id+') yeniden hesaplandı: ')+r.join(' / ')))}}
   else if(m[8]==null)modelCell.textContent=t('Calculation pending','Hesaplama bekleniyor');else modelCell.append(oddsBar(wdl(m[8],rates[m[0].slice(0,4)]),labels));const slug=coachOf(m);row.insertCell().append(slug?coachPage(coachCatalog.names[slug],slug,id):'—')}
  $('more').hidden=limit>=list.length;
 }
@@ -333,19 +338,31 @@ const rowsAll=shownRows();
  // of the club whose coach is known.
  let view=$('staffView');
  if(!view){view=element('div','staffView','');view.id='staffView';view.setAttribute('role','group');
-  for(const [k,en,tr] of [['career','Career total','Kariyer toplamı'],['spells','Spells','Dönemler']]){const b=element('button','',t(en,tr));b.type='button';b.dataset.view=k;b.onclick=()=>{staffView=k;renderStaff()};view.append(b)}
+  for(const [k,en,tr] of [['career','Career total','Kariyer toplamı'],['spells','Recorded match periods','Kayıtlı maç dönemleri']]){const b=element('button','',t(en,tr));b.type='button';b.dataset.view=k;b.onclick=()=>{staffView=k;renderStaff()};view.append(b)}
   $('staffCoverage').after(view)}
- for(const b of view.children)b.setAttribute('aria-pressed',String(b.dataset.view===staffView));
- if(staffView==='spells'){groups.clear();const asc=[...rowsAll].sort((a,b)=>a[0].localeCompare(b[0]));let cur=null,lastDay=null,n=new Map();
-  for(const m of asc){const slug=coachOf(m);if(!slug)continue;
-   if(!cur||cur.slug!==slug||(Date.parse(m[0])-Date.parse(lastDay))>180*86400000){const k=(n.get(slug)||0)+1;n.set(slug,k);cur={slug,key:slug+'#'+k};groups.set(cur.key,[])}
-   groups.get(cur.key).push(m);lastDay=m[0]}
-  for(const [key] of groups){const [slug,k]=key.split('#');if(n.get(slug)<2)continue;groups.get(key).spell=+k}}
+ for(const b of view.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.view===staffView));
+ let vn=$('staffViewNote');if(!vn){vn=element('p','staffViewNote','');vn.id='staffViewNote';view.after(vn)}
+ vn.hidden=staffView!=='spells';vn.textContent=t('Periods drawn from the matches with a recorded coach, not official appointment dates. A stand-in for up to 5 matches within 60 days is listed as interim and does not split the head coach\'s period; a period ends after 180 days without a match.','Dönemler resmî görev tarihlerinden değil, hocası kayıtlı maçlardan çıkarılır. 60 gün içinde en fazla 5 maçlık bir vekâlet "geçici" diye ayrı gösterilir ve asıl hocanın dönemini bölmez; 180 gün maç olmazsa dönem biter.');
+ if(staffView==='spells'){groups.clear();
+  // Recorded match periods (review Dec 2026: a few matches under a stand-in split Sergen Yalçın's tenure in four).
+  // Runs of one coach's consecutive matches; a run of at most 5 matches within 60 days between two runs of the
+  // same coach is a stand-in: it is listed as interim and does not split that coach's period. A period also
+  // ends after 180 days without a match of the club whose coach is known.
+  const asc=[...rowsAll].sort((a,b)=>a[0].localeCompare(b[0])).map(m=>[m,coachOf(m)]).filter(x=>x[1]);const DAY=864e5;let runs=[];
+  for(const [m,slug] of asc){const r=runs.at(-1);if(r&&r.slug===slug&&Date.parse(m[0])-Date.parse(r.games.at(-1)[0])<=180*DAY)r.games.push(m);else runs.push({slug,games:[m]})}
+  for(let changed=true;changed;){changed=false;
+   for(let i=1;i<runs.length-1;i++){const a=runs[i-1],b=runs[i],c=runs[i+1];
+    if(a.slug===c.slug&&b.slug!==a.slug&&b.games.length<=5&&Date.parse(b.games.at(-1)[0])-Date.parse(b.games[0][0])<=60*DAY&&Date.parse(c.games[0][0])-Date.parse(a.games.at(-1)[0])<=120*DAY){
+     b.interim=true;a.games.push(...c.games);a.standIns=(a.standIns||0)+b.games.length+(c.standIns||0);runs.splice(i+1,1);changed=true;break}}}
+  const n=new Map();
+  for(const r of runs){if(r.interim){const key=r.slug+'#i'+r.games[0][0];groups.set(key,Object.assign(r.games,{interim:true}));continue}
+   const k=(n.get(r.slug)||0)+1;n.set(r.slug,k);groups.set(r.slug+'#'+k,Object.assign(r.games,{standIns:r.standIns||0}))}
+  for(const [key,g] of groups){if(g.interim)continue;const [slug,k]=key.split('#');if(n.get(slug)>=2)g.spell=+k}}
  const head=document.createElement('tr');for(const label of [term('coach'),term('observed'),...statsLabels()])head.append(element('th','',label));
  $('staffHead').replaceChildren(head);$('staffBody').replaceChildren();
  for(const [slug,games] of [...groups].sort((a,b)=>b[1].at(-1)[0].localeCompare(a[1].at(-1)[0]))){
   const base=slug.split('#')[0],row=$('staffBody').insertRow(),c0=row.insertCell();c0.append(coachPage(coachName(base)||base,base,id));
-  if(games.spell)c0.append(element('small','spellTag',' · '+t(ordinalEn(games.spell)+' spell',games.spell+'. dönem')));
+  if(games.spell)c0.append(element('small','spellTag',' · '+t(ordinalEn(games.spell)+' period',games.spell+'. dönem')));if(games.interim)c0.append(element('small','spellTag',' · '+t('interim','geçici')));if(games.standIns)c0.append(element('small','spellTag',' · '+t(games.standIns+' matches under a stand-in inside this period','bu dönem içinde '+games.standIns+' maçta yerine başkası')));
   const stats=coachStats(games,rates);for(const v of [games[0][0]+' — '+games.at(-1)[0],...statsValues(stats)])row.insertCell().textContent=v;markStats(row,stats);
  }
  sortTableBody($('staffBody'),[1,1,...statsLabels().map(()=>-1)]);

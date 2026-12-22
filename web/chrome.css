@@ -491,3 +491,4 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
  body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings) .introCount{display:none}
  body.mtabs:not(.pastYear)[data-mtab="rankings"] main:has(>.layout #rankings):not(:has(#dailyStrip))>.intro{margin-bottom:55px}
 }
+.staffViewNote{font-size:12.5px;color:#59665f;margin:0 0 10px;max-width:60em}
