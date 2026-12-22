@@ -58,7 +58,11 @@ export function plan(state,now,fixtures,gaps=[]){
   if(now>=due-30000)return out({type:'live'},now+interval);
  }
  // Shown matches outside the target competitions, once the rest of the day's needs are covered.
- const wide=limitOf(state)>LIMIT&&remaining>liveNeed+discoveryNeed+future.length+gaps.length+5,wideOn=wide&&!live&&fixtures.some(m=>inPlay(m,now));
+ const wide=limitOf(state)>LIMIT&&remaining>liveNeed+discoveryNeed+future.length+gaps.length+5,others=state.othersDay===day?state.others||[]:[],
+  wideOn=wide&&!live&&(fixtures.some(m=>inPlay(m,now))||others.some(k=>k<=now&&now<k+MATCH));
+ // others: kickoff times of the day's shown matches that are only in the database (the R2 day file, which
+ // `fixtures` is, keeps the followed leagues). Written by every fetch of today's schedule; missing = fetch it.
+ if(wide&&!live&&state.othersDay!==day)return out({type:'date',date:day,reason:'rediscovery'},now+LIVE_MIN);
  if(wideOn&&now>=(state.liveAt||0)+WIDE_LIVE-30000)return out({type:'live',wide:true},now+LIVE_MIN);
  // Missing finished days since the archive baseline: needed for Elo, fetched once each.
  if(gaps.length&&(!live||remaining>liveNeed+discoveryNeed+gaps.length))return out({type:'date',date:gaps[0],reason:'gap'},now+LIVE_MIN);
@@ -67,7 +71,7 @@ export function plan(state,now,fixtures,gaps=[]){
  if(future.length&&(remaining>liveNeed+discoveryNeed||!live))return out({type:'date',date:future[0],reason:'future'},now+LIVE_MIN);
  if(spare>0&&!live)return out({type:'spare'},now+LIVE_MIN);
  // Nothing due: next live poll, next kickoff or next rediscovery, whichever is first.
- const next=(wide?fixtures:target).filter(m=>PENDING.has(m.status)&&kick(m)>now).map(kick);
+ const next=(wide?fixtures:target).filter(m=>PENDING.has(m.status)&&kick(m)>now).map(kick).concat(wide?others.filter(k=>k>now):[]);
  const wake=live?(state.liveAt||now)+Math.max(LIVE_MIN,left/Math.max(1,remaining)):Math.min(wideOn?(state.liveAt||0)+WIDE_LIVE:Infinity,todayAt+DISCOVERY,...next,midnight);
  return out(null,Math.max(now+LIVE_MIN,wake));
 }

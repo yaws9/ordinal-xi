@@ -241,7 +241,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    if(db)try{
     // Past days (history, gaps) keep only the competitions the ratings follow: a worldwide day costs
     // ~13k rows of D1's 100k daily writes, the followed leagues about a tenth of that.
-    const followed=job.reason==='history'||job.reason==='gap'||job.wide?source.filter(m=>ELO_CLUB_LEAGUES.has(m?.league?.id)||NATIONAL_LEAGUES.has(m?.league?.id)):source;
+    const followed=job.reason==='history'||job.reason==='gap'?source.filter(m=>ELO_CLUB_LEAGUES.has(m?.league?.id)||NATIONAL_LEAGUES.has(m?.league?.id)):source;
     const data=rows(followed,now),r=await store(db,data);
     state.dbWrites=(state.dbWrites||0)+r.written;
     const c=state.counts||{fixtures:0,teams:0,leagues:0};for(const k in r.added)c[k]=(c[k]||0)+r.added[k];state.counts=c;
@@ -252,6 +252,9 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
    const list=source.filter(m=>m?.fixture&&m.league&&m.teams).map(compact).filter(kept);
    if(job.type==='live'){
     state.liveAt=now;
+    // Other shown matches that left the live list have ended: refresh today's schedule, at most every 30 minutes.
+    if(job.wide&&db&&now-(state.todayAt||0)>=30*MIN){const on=new Set(source.map(m=>m?.fixture?.id));
+     try{if((await dayFixtures(db,day)).fixtures.some(m=>inPlay(m,now-10*MIN)&&!on.has(m.id)))state.finishPending=true}catch{}}
     if(today){
      const fresh=new Map(list.map(m=>[m.id,m]));let changed=false;
      let table=null;
@@ -265,8 +268,6 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
      // been postponed or not started: refresh today's schedule on the next wake.
      const flagged=new Set(state.flagged||[]);
      for(const m of today.fixtures)if(relevant(m)&&inPlay(m,now-10*MIN)&&!fresh.has(m.id)&&!flagged.has(m.id)){state.finishPending=true;flagged.add(m.id);}
-     // The other shown matches: one schedule refresh for all that ended, at most every 30 minutes.
-     if(now-(state.todayAt||0)>=30*MIN)for(const m of today.fixtures)if(!relevant(m)&&inPlay(m,now-10*MIN)&&!fresh.has(m.id)&&!flagged.has(m.id)&&job.wide){state.finishPending=true;flagged.add(m.id);}
      state.flagged=[...flagged];
      if(changed){const snap={...today,updatedAt:new Date(now).toISOString(),fixtures};await b.put('football/days/'+day+'.json',JSON.stringify(snap));await b.put('football/latest.json',JSON.stringify(snap));touchedWindow=true;}
     }
@@ -277,7 +278,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
      const previous=(await read(b,'football/days/'+date+'.json')).data;
      const snapshot={date,updatedAt:new Date(now).toISOString(),fixtures:withPredictions(list,previous?.fixtures,frozen,now,await liveTable(b))};
      await b.put('football/days/'+date+'.json',JSON.stringify(snapshot));touchedWindow=true;
-     if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));state.todayDay=day;state.todayAt=now;state.finishPending=false;if(state.flaggedDay!==day){state.flagged=[];state.flaggedDay=day;}}
+     if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));state.todayDay=day;state.todayAt=now;state.finishPending=false;state.othersDay=day;state.others=[...new Set(source.filter(m=>m?.fixture&&m.league&&m.teams&&['NS','TBD','1H','HT','2H','ET','BT','P','LIVE'].includes(m.fixture.status?.short)&&!kept(compact(m))).map(m=>Date.parse(m.fixture.date)))].sort((a,b)=>a-b);if(state.flaggedDay!==day){state.flagged=[];state.flaggedDay=day;}}
     }
     if(job.reason==='yesterday')state.yesterdayDay=day;
     if(job.reason==='gap'||job.reason==='history')state.gapDone={...state.gapDone,[date]:true};
@@ -382,6 +383,8 @@ export async function liveRoute(request,env,{publicMode=true}={}){
    updatedAt=[updatedAt,fetched].filter(Boolean).sort().at(-1)||null;
   }
  }
+ // A live poll refreshes every match in play, in the database too: today's scores are as new as the last one.
+ if(date===isoDay(now)&&control.liveAt&&isoDay(control.liveAt)===date){const at=new Date(control.liveAt).toISOString();if(!updatedAt||at>updatedAt)updatedAt=at;}
  // Finished matches: the Elo change the live table actually applied (same model, ratings of that moment).
  try{const applied=await appliedById(env.BUCKET,now);fixtures=fixtures.map(m=>{const a=applied.get(m.id);return a?{...m,eloApplied:a}:m});}catch{}
  const stale=!updatedAt||(date===isoDay(now)&&control.nextAttempt&&now>control.nextAttempt+20*MIN);
