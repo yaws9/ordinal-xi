@@ -67,6 +67,7 @@ async function refresh(){
  const nowDays=[new Date().toISOString().slice(0,10),new Date(Date.now()-86400000).toISOString().slice(0,10)].filter(u=>!utc.includes(u));
  const [parts,extra]=await Promise.all([Promise.all(utc.map(u=>fetch('/api/fixtures?date='+u).then(r=>{if(!r.ok)throw Error();return r.json()}))),
   Promise.all(nowDays.map(u=>fetch('/api/fixtures?date='+u).then(r=>r.ok?r.json():null).catch(()=>null)))]);
+ {const nowSet=new Set([new Date().toISOString().slice(0,10),new Date(Date.now()-86400000).toISOString().slice(0,10)]);nowUpdated=[...utc.map((u,i)=>nowSet.has(u)?parts[i]:null),...extra].filter(Boolean).map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null;}
  {const seenNow=new Set();liveNow=[...parts,...extra].flatMap(x=>x?.fixtures||[]).filter(m=>live.has(m.status)&&!seenNow.has(m.id)&&seenNow.add(m.id));
   const o=el('status').querySelector('option[value="live"]');if(o)o.textContent=t[3]+(liveNow.length?' ('+liveNow.length+')':'');
   for(const a of document.querySelectorAll('.tabBar a[href^="/live/"]')){let b=a.querySelector('.liveCount');if(!b){b=document.createElement('span');b.className='liveCount';a.append(b)}b.textContent=liveNow.length?String(liveNow.length):'';b.setAttribute('aria-label',liveNow.length+' '+(atlasLocale==='tr'?'canlı maç':'live'))}}
@@ -74,19 +75,32 @@ async function refresh(){
  d.fixtures=parts.flatMap(x=>x.fixtures||[]).filter(m=>!seen.has(m.id)&&seen.add(m.id)&&localDay(new Date(m.date))===want);lastData=d;matches=d.fixtures;
  const selected=el('league').value;const leagues=[...new Map(matches.map(m=>[m.league.id,m.league])).values()].sort((a,b)=>a.country.localeCompare(b.country)||a.name.localeCompare(b.name));
  el('league').replaceChildren(new Option(t[6],''),...leagues.map(l=>new Option(l.country+' · '+l.name,l.id)));if(leagues.some(l=>String(l.id)===selected))el('league').value=selected;
- el('state').textContent=d.updatedAt?t[7]+': '+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.updatedAt)):t[8];
- el('warning').textContent=d.error||d.stale?t[9]+(atlasLocale==='tr'&&d.error?' '+(errorLabels[d.error]||d.error):''):'';el('state').textContent+=' · '+(atlasLocale==='tr'?'Tarih ve saatler senin saat diliminde':'Dates and times in your time zone')+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')';
- // Three coverage figures (review Dec 2026): estimates computed, verified as locked before kickoff among the
- // started matches, and recorded after kickoff (shown, not scored).
- const rated=matches.filter(m=>m.prediction||m.noEstimate),cov=rated.filter(m=>m.prediction).length;
- if(rated.length){const started=matches.filter(m=>m.prediction&&m.status!=='NS'),
-  ver=started.filter(m=>m.prediction.verified??(!!m.prediction.capturedAt&&Date.parse(m.prediction.capturedAt)<=Date.parse(m.date))).length,tr=atlasLocale==='tr';
-  el('state').textContent+=' · '+(tr?'Tahmin: ':'Estimates: ')+cov+'/'+rated.length+(tr?' puanlı maç':' rated matches')+
-   (started.length?' · '+(tr?'maçtan önce kilitlendiği doğrulanan: ':'verified as locked before kickoff: ')+ver+'/'+started.length+(started.length-ver?' · '+(tr?'geç, puanlanmaz: ':'late, not scored: ')+(started.length-ver):''):'');}
+ stateLine();
  render();
  }catch{el('warning').textContent=t[9]}finally{inflight=false;el('refresh').disabled=false}
 }
-for(const id of ['search','league','status'])el(id).addEventListener('input',render);
+// The status line describes what is on screen (review Dec 2026: with "Live" chosen it still showed the chosen
+// day's update time and coverage). In "Live now" the date picker is off, the time is the live feed's own
+// update, coverage counts the matches in play, and an update older than 15 minutes is flagged.
+let nowUpdated=null;
+function stateLine(){
+ const d=lastData;if(!d)return;const isLive=el('status').value==='live',tr=atlasLocale==='tr';
+ el('date').disabled=isLive;el('headline').textContent=isLive?(tr?'Şu an canlı':'Live now'):t[0];
+ const upd=isLive?nowUpdated:d.updatedAt,fmt=x=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(x));
+ el('state').textContent=upd?t[7]+': '+fmt(upd):t[8];
+ const today=isLive||el('date').value===day(),late=today&&upd&&Date.now()-Date.parse(upd)>15*60000;
+ el('warning').textContent=d.error||d.stale?t[9]+(tr&&d.error?' '+(errorLabels[d.error]||d.error):''):late?(tr?'Son güncelleme '+Math.round((Date.now()-Date.parse(upd))/60000)+' dakika önce: skorlar gecikmeli olabilir.':'Last update '+Math.round((Date.now()-Date.parse(upd))/60000)+' minutes ago: scores may be behind.'):'';
+ el('state').textContent+=' · '+(tr?'Tarih ve saatler senin saat diliminde':'Dates and times in your time zone')+' ('+Intl.DateTimeFormat().resolvedOptions().timeZone+')';
+ // Coverage of the matches shown: estimates computed, verified as locked before kickoff among the started
+ // matches, and recorded after kickoff (shown, not scored).
+ const shown=isLive?liveNow:matches,rated=shown.filter(m=>m.prediction||m.noEstimate),cov=rated.filter(m=>m.prediction).length;
+ if(rated.length){const started=shown.filter(m=>m.prediction&&m.status!=='NS'),
+  ver=started.filter(m=>m.prediction.verified??(!!m.prediction.capturedAt&&Date.parse(m.prediction.capturedAt)<=Date.parse(m.date))).length;
+  el('state').textContent+=' · '+(tr?'Tahmin: ':'Estimates: ')+cov+'/'+rated.length+(tr?' puanlı maç':' rated matches')+
+   (started.length?' · '+(tr?'maçtan önce kilitlendiği doğrulanan: ':'verified as locked before kickoff: ')+ver+'/'+started.length+(started.length-ver?' · '+(tr?'geç, puanlanmaz: ':'late, not scored: ')+(started.length-ver):''):'');}
+}
+for(const id of ['search','league'])el(id).addEventListener('input',render);
+el('status').addEventListener('input',()=>{stateLine();render()});el('status').addEventListener('change',()=>{stateLine();render()});
 el('date').onchange=()=>{const u=new URL(location.href);if(el('date').value===day())u.searchParams.delete('date');else u.searchParams.set('date',el('date').value);history.replaceState(null,'',u);matches=[];render();refresh()};el('refresh').onclick=refresh;
 // Poll on the server's schedule (nextAttempt), not every minute; pause while the tab is hidden.
 let pollTimer;function schedule(){clearTimeout(pollTimer);const next=lastData?.nextAttempt?Math.max(60000,Math.min(15*60000,lastData.nextAttempt-Date.now()+20000)):5*60000;pollTimer=setTimeout(async()=>{await refresh();schedule()},next)}
