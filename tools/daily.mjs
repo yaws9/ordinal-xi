@@ -266,6 +266,51 @@ if (topEuro.length > 1 && rankThen.get(topEuro[0]) > 1) { const g = eloNow.get(t
 // results are not in yet.
 const appliedAll = live.clubs.applied || [], lastA = appliedAll.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1);
 const resultsThrough = {count: appliedAll.length, ids: appliedAll.map(a => a.id), last: lastA ? {date: lastA.date, home: name.get(lastA.homeId) || '', away: name.get(lastA.awayId) || '', score: String(lastA.fingerprint).split('|').slice(3).join('–')} : null};
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
+// Quality gate (review Dec 2026: an upset story printed the expected score as a chance of winning, from an
+// estimate recorded after kickoff). Before anything is published every headline is checked again against
+// sources it was not built from: the team page's own feed, the archive files and the stored estimate. A
+// headline that fails is left out, and the reason is printed in the run summary and kept in rejected.
+const rejected = [];
+{
+  const numbers = x => (x.match(/\d[\d.,]*/g) || []).map(v => v.replace(/[.,](?=\d{3}\b)/g, '').replace(',', '.')).map(Number).filter(n => !Number.isNaN(n)).sort((a, b) => a - b).join(' ');
+  const teamElo = new Map();
+  const feedElo = async id => { if (!teamElo.has(id)) teamElo.set(id, await get('/api/fixtures/team/clubs/' + id).then(d => d.live?.elo ?? null).catch(() => null)); return teamElo.get(id); };
+  const keep = [];
+  for (const h of H) {
+    const why = [];
+    // the two languages carry the same figures
+    if (numbers(h.en) !== numbers(h.tr)) why.push(`figures differ between English and Turkish (${numbers(h.en)} / ${numbers(h.tr)})`);
+    if (h.id && !name.get(h.id)) why.push('club unknown');
+    if ((h.kind === 'RECORD' || h.kind === 'LOW') && h.id) {
+      const fe = await feedElo(h.id), v = +String(h.figure?.value).replace(/,/g, '');
+      if (fe == null) why.push('team page feed unavailable');
+      else if (Math.round(fe * 10) !== Math.round(v * 10)) why.push(`Elo ${v} differs from the team page (${f1(fe)})`);
+      let hist = null; try { hist = read(`web/history/clubs/${h.id}.json`); } catch {}
+      if (!hist?.length) why.push('no archive history to check against');
+      else if (h.kind === 'RECORD') {
+        const top = Math.max(...hist.map(x => x[1] / 10));
+        if (!(Math.round(v * 10) > Math.round(top * 10))) why.push(`not a record: archive peak ${f1(top)} ≥ ${v}`);
+        const first = Math.max(1976, new Date(Date.UTC(1975, 11, 29) + (hist[0][0] + 1) * 604800000).getUTCFullYear());
+        if (!h.en.includes(first <= 1976 ? 'since 1976' : `since ${first}`)) why.push(`coverage should read from ${first}`);
+      } else {
+        const floor = Math.min(...hist.slice(-520).map(x => x[1] / 10));
+        if (!(v < floor)) why.push(`not a 10-year low: ${f1(floor)} ≤ ${v}`);
+      }
+    }
+    if (h.kind === 'UPSET') {
+      const fx = fixtures.find(m => m.id === h.figure?.fixture), p = fx?.prediction;
+      if (!p) why.push('estimate not found');
+      else {
+        if (p.verified !== true) why.push('estimate not locked before kickoff');
+        const homeWon = fx.goals.home > fx.goals.away, shown = pct100(wdl(p.expectedHome, p.drawRate));
+        if (h.figure.value !== (homeWon ? shown[0] : shown[2]) + '%') why.push(`chance ${h.figure.value} differs from the match pages (${homeWon ? shown[0] : shown[2]}%)`);
+      }
+    }
+    if (why.length) rejected.push({kind: h.kind, en: h.en, why}); else keep.push(h);
+  }
+  H.length = 0; H.push(...keep);
+  if (rejected.length) console.log('Quality gate left out:\n' + rejected.map(r => `- ${r.kind}: ${r.en}\n  ${r.why.join('; ')}`).join('\n'));
+}
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));
