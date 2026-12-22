@@ -272,7 +272,7 @@ const resultsThrough = {count: appliedAll.length, ids: appliedAll.map(a => a.id)
 // headline that fails is left out, and the reason is printed in the run summary and kept in rejected.
 const rejected = [];
 {
-  const numbers = x => (x.match(/\d[\d.,]*/g) || []).map(v => v.replace(/[.,](?=\d{3}\b)/g, '').replace(',', '.')).map(Number).filter(n => !Number.isNaN(n)).sort((a, b) => a - b).join(' ');
+  const numbers = x => (x.match(/\d+(?:[.,]\d+)*/g) || []).map(v => v.replace(/[.,](?=\d{3}\b)/g, '').replace(',', '.')).map(Number).filter(n => !Number.isNaN(n)).sort((a, b) => a - b).join(' ');
   const teamElo = new Map();
   const feedElo = async id => { if (!teamElo.has(id)) teamElo.set(id, await get('/api/fixtures/team/clubs/' + id).then(d => d.live?.elo ?? null).catch(() => null)); return teamElo.get(id); };
   const keep = [];
