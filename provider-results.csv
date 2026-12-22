@@ -569,3 +569,134 @@ date,competition,home_ident,away_ident,home,away,home_country,away_country,gh,ga
 2026-12-17,poland,Wisla Plock (Poland),Lech Poznań (Poland),Wisla Plock,Lech Poznań,poland,poland,1,1,F,API-Football fixture 1553135
 2026-12-17,saudi-arabia,Al Hilal FC (Saudi Arabia),Abha (Saudi Arabia),Al Hilal FC,Abha,saudi-arabia,saudi-arabia,1,0,F,API-Football fixture 1603111
 2026-12-17,saudi-arabia,Al Riyadh (Saudi Arabia),Al Ittihad (Saudi Arabia),Al Riyadh,Al Ittihad,saudi-arabia,saudi-arabia,0,2,F,API-Football fixture 1603113
+2026-12-18,australia,Sydney (Australia),Perth Glory (Australia),Sydney,Perth Glory,australia,australia,2,1,F,API-Football fixture 1593720
+2026-12-18,belgium,Antwerp (Belgium),OH Leuven (Belgium),Antwerp,OH Leuven,belgium,belgium,1,0,F,API-Football fixture 1558707
+2026-12-18,england-2,West Bromwich Albion (England),Sheffield United (England),West Bromwich Albion,Sheffield United,england,england,2,0,F,API-Football fixture 1563345
+2026-12-18,england-3,Cambridge United (England),Stevenage (England),Cambridge United,Stevenage,england,england,1,0,F,API-Football fixture 1564467
+2026-12-18,germany,Bayern München (Germany),Werder Bremen (Germany),Bayern München,Werder Bremen,germany,germany,2,0,F,API-Football fixture 1575257
+2026-12-18,italy,Frosinone Calcio (Italy),Lazio (Italy),Frosinone Calcio,Lazio,italy,italy,2,6,F,API-Football fixture 1550241
+2026-12-18,italy,Lecce (Italy),Inter (Italy),Lecce,Inter,italy,italy,1,5,F,API-Football fixture 1550243
+2026-12-18,netherlands,SC Telstar (Netherlands),Willem II (Netherlands),SC Telstar,Willem II,netherlands,netherlands,2,0,F,API-Football fixture 1552268
+2026-12-18,saudi-arabia,Al Khaleej (Saudi Arabia),Al Diriyah (Saudi Arabia),Al Khaleej,Al Diriyah,saudi-arabia,saudi-arabia,1,5,F,API-Football fixture 1603112
+2026-12-18,saudi-arabia,Al Taawoun (Saudi Arabia),Al Faisaly (Saudi Arabia),Al Taawoun,Al Faisaly,saudi-arabia,saudi-arabia,2,0,F,API-Football fixture 1603115
+2026-12-18,turkey,Amedspor (Turkey),Göztepe (Turkey),Amedspor,Göztepe,turkey,turkey,3,0,F,API-Football fixture 1584502
+2026-12-18,turkey,Kasımpaşa (Turkey),Fenerbahçe (Turkey),Kasımpaşa,Fenerbahçe,turkey,turkey,0,0,F,API-Football fixture 1584507
+2026-12-19,australia,Brisbane Roar FC (Australia),Western Sydney Wanderers (Australia),Brisbane Roar FC,Western Sydney Wanderers,australia,australia,0,3,F,API-Football fixture 1593722
+2026-12-19,australia,Melbourne City FC (Australia),Melbourne Victory (Australia),Melbourne City FC,Melbourne Victory,australia,australia,0,0,F,API-Football fixture 1593723
+2026-12-19,australia,Wellington Phoenix (New Zealand),Auckland (Australia),Wellington Phoenix,Auckland,new-zealand,australia,1,3,F,API-Football fixture 1593721
+2026-12-19,belgium,Cercle Brugge (Belgium),SV Zulte Waregem (Belgium),Cercle Brugge,SV Zulte Waregem,belgium,belgium,3,3,F,API-Football fixture 1558709
+2026-12-19,belgium,Lommel SK (Belgium),RAAL La Louvière (Belgium),Lommel SK,RAAL La Louvière,belgium,belgium,3,3,F,API-Football fixture 1558711
+2026-12-19,belgium,Sporting Charleroi (Belgium),Genk (Belgium),Sporting Charleroi,Genk,belgium,belgium,2,3,F,API-Football fixture 1558710
+2026-12-19,belgium,Waasland Beveren (Belgium),Mechelen (Belgium),Waasland Beveren,Mechelen,belgium,belgium,1,1,F,API-Football fixture 1558708
+2026-12-19,england,AFC Bournemouth (England),Coventry City (England),AFC Bournemouth,Coventry City,england,england,1,1,F,API-Football fixture 1557518
+2026-12-19,england,Brentford (England),Newcastle United (England),Brentford,Newcastle United,england,england,1,4,F,API-Football fixture 1557519
+2026-12-19,england,Leeds United (England),Fulham (England),Leeds United,Fulham,england,england,3,0,F,API-Football fixture 1557522
+2026-12-19,england,Liverpool (England),Tottenham Hotspur (England),Liverpool,Tottenham Hotspur,england,england,2,1,F,API-Football fixture 1557523
+2026-12-19,england,Manchester City (England),Hull City (England),Manchester City,Hull City,england,england,2,1,F,API-Football fixture 1557524
+2026-12-19,england-2,Birmingham City (England),West Ham United (England),Birmingham City,West Ham United,england,england,0,2,F,API-Football fixture 1563335
+2026-12-19,england-2,Bristol City (England),Cardiff City (Wales),Bristol City,Cardiff City,england,wales,1,4,F,API-Football fixture 1563336
+2026-12-19,england-2,Burnley FC (England),Stoke City (England),Burnley FC,Stoke City,england,england,3,3,F,API-Football fixture 1563337
+2026-12-19,england-2,Derby County (England),Lincoln City (England),Derby County,Lincoln City,england,england,1,1,F,API-Football fixture 1563338
+2026-12-19,england-2,Middlesbrough FC (England),Portsmouth FC (England),Middlesbrough FC,Portsmouth FC,england,england,1,0,F,API-Football fixture 1563339
+2026-12-19,england-2,Millwall FC (England),Charlton Athletic (England),Millwall FC,Charlton Athletic,england,england,1,1,F,API-Football fixture 1563340
+2026-12-19,england-2,Norwich City (England),Wolverhampton Wanderers (England),Norwich City,Wolverhampton Wanderers,england,england,3,1,F,API-Football fixture 1563341
+2026-12-19,england-2,Southampton (England),Blackburn Rovers (England),Southampton,Blackburn Rovers,england,england,3,2,F,API-Football fixture 1563342
+2026-12-19,england-2,Swansea City (Wales),Preston North End (England),Swansea City,Preston North End,wales,england,1,1,F,API-Football fixture 1563343
+2026-12-19,england-2,Watford FC (England),Bolton Wanderers (England),Watford FC,Bolton Wanderers,england,england,3,2,F,API-Football fixture 1563344
+2026-12-19,england-2,Wrexham FC (Wales),Queens Park Rangers (England),Wrexham FC,Queens Park Rangers,wales,england,2,1,F,API-Football fixture 1563346
+2026-12-19,england-3,Afc Wimbledon (England),Oxford United (England),Afc Wimbledon,Oxford United,england,england,0,1,F,API-Football fixture 1564463
+2026-12-19,england-3,Barnsley FC (England),Huddersfield Town (England),Barnsley FC,Huddersfield Town,england,england,3,4,F,API-Football fixture 1564464
+2026-12-19,england-3,Blackpool FC (England),Burton Albion (England),Blackpool FC,Burton Albion,england,england,0,1,F,API-Football fixture 1564465
+2026-12-19,england-3,Bromley (England),Bradford City (England),Bromley,Bradford City,england,england,0,1,F,API-Football fixture 1564466
+2026-12-19,england-3,Leyton Orient (England),Notts County (England),Leyton Orient,Notts County,england,england,0,1,F,API-Football fixture 1564468
+2026-12-19,england-3,Plymouth Argyle (England),Mansfield Town (England),Plymouth Argyle,Mansfield Town,england,england,2,2,F,API-Football fixture 1564469
+2026-12-19,england-3,Reading FC (England),Leicester City (England),Reading FC,Leicester City,england,england,2,1,F,API-Football fixture 1564470
+2026-12-19,england-3,Sheffield Wednesday (England),Luton Town (England),Sheffield Wednesday,Luton Town,england,england,1,1,F,API-Football fixture 1564471
+2026-12-19,england-3,Stockport County (England),Milton Keynes Dons (England),Stockport County,Milton Keynes Dons,england,england,2,0,F,API-Football fixture 1564472
+2026-12-19,england-3,Wigan Athletic (England),Peterborough United (England),Wigan Athletic,Peterborough United,england,england,1,1,F,API-Football fixture 1564473
+2026-12-19,england-3,Wycombe Wanderers (England),Doncaster Rovers (England),Wycombe Wanderers,Doncaster Rovers,england,england,0,1,F,API-Football fixture 1564474
+2026-12-19,england-4,Accrington Stanley (England),Chesterfield (England),Accrington Stanley,Chesterfield,england,england,3,1,F,API-Football fixture 1563911
+2026-12-19,england-4,Gillingham (England),Cheltenham Town (England),Gillingham,Cheltenham Town,england,england,1,0,F,API-Football fixture 1563914
+2026-12-19,england-4,Grimsby Town (England),Barnet (England),Grimsby Town,Barnet,england,england,1,1,F,API-Football fixture 1563915
+2026-12-19,england-4,Newport County (Wales),Oldham Athletic (England),Newport County,Oldham Athletic,wales,england,0,0,F,API-Football fixture 1563916
+2026-12-19,england-4,Northampton Town (England),Exeter City (England),Northampton Town,Exeter City,england,england,2,2,F,API-Football fixture 1563917
+2026-12-19,england-4,Port Vale (England),Rotherham United (England),Port Vale,Rotherham United,england,england,3,1,F,API-Football fixture 1563918
+2026-12-19,england-4,Rochdale (England),Bristol Rovers (England),Rochdale,Bristol Rovers,england,england,1,0,F,API-Football fixture 1563919
+2026-12-19,england-4,Swindon Town (England),Tranmere Rovers (England),Swindon Town,Tranmere Rovers,england,england,1,1,F,API-Football fixture 1563920
+2026-12-19,england-4,Walsall (England),Shrewsbury Town (England),Walsall,Shrewsbury Town,england,england,1,2,F,API-Football fixture 1563921
+2026-12-19,england-4,York City (England),Crawley Town (England),York City,Crawley Town,england,england,4,1,F,API-Football fixture 1563922
+2026-12-19,germany,Augsburg (Germany),SC Paderborn 07 (Germany),Augsburg,SC Paderborn 07,germany,germany,3,2,F,API-Football fixture 1575261
+2026-12-19,germany,Bayer Leverkusen (Germany),Eintracht Frankfurt (Germany),Bayer Leverkusen,Eintracht Frankfurt,germany,germany,4,1,F,API-Football fixture 1575259
+2026-12-19,germany,Mainz 05 (Germany),1 FC Koeln (Germany),Mainz 05,1 FC Koeln,germany,germany,2,2,F,API-Football fixture 1575265
+2026-12-19,germany,RB Leipzig (Germany),Borussia Dortmund (Germany),RB Leipzig,Borussia Dortmund,germany,germany,2,0,F,API-Football fixture 1575258
+2026-12-19,germany,SV Elversberg (Germany),Hamburger SV (Germany),SV Elversberg,Hamburger SV,germany,germany,1,1,F,API-Football fixture 1575264
+2026-12-19,greece,Asteras Tripolis (Greece),PAOK (Greece),Asteras Tripolis,PAOK,greece,greece,1,2,F,API-Football fixture 1593388
+2026-12-19,greece,Kifisia (Greece),Atromitos FC (Greece),Kifisia,Atromitos FC,greece,greece,2,1,F,API-Football fixture 1593389
+2026-12-19,greece,Volos NFC (Greece),Levadiakos (Greece),Volos NFC,Levadiakos,greece,greece,2,2,F,API-Football fixture 1593393
+2026-12-19,hungary,Debrecen (Hungary),Paks (Hungary),Debrecen,Paks,hungary,hungary,2,3,F,API-Football fixture 1560303
+2026-12-19,italy,Milan (Italy),Como (Italy),Milan,Como,italy,italy,1,1,F,API-Football fixture 1550237
+2026-12-19,italy,Roma (Italy),Juventus FC (Italy),Roma,Juventus FC,italy,italy,0,3,F,API-Football fixture 1550238
+2026-12-19,italy,Sassuolo Calcio (Italy),Parma (Italy),Sassuolo Calcio,Parma,italy,italy,4,1,F,API-Football fixture 1550244
+2026-12-19,netherlands,Fortuna Sittard (Netherlands),Sparta Rotterdam (Netherlands),Fortuna Sittard,Sparta Rotterdam,netherlands,netherlands,1,2,F,API-Football fixture 1552267
+2026-12-19,netherlands,Sbv Excelsior (Netherlands),AZ (Netherlands),Sbv Excelsior,AZ,netherlands,netherlands,1,3,F,API-Football fixture 1552262
+2026-12-19,netherlands,Utrecht (Netherlands),Heerenveen (Netherlands),Utrecht,Heerenveen,netherlands,netherlands,0,0,F,API-Football fixture 1552269
+2026-12-19,portugal,Arouca (Portugal),Casa Pia (Portugal),Arouca,Casa Pia,portugal,portugal,1,1,F,API-Football fixture 1575573
+2026-12-19,portugal,FC Alverca (Portugal),Gil Vicente (Portugal),FC Alverca,Gil Vicente,portugal,portugal,0,1,F,API-Football fixture 1575572
+2026-12-19,scotland,Dundee United (Scotland),Kilmarnock (Scotland),Dundee United,Kilmarnock,scotland,scotland,1,0,F,API-Football fixture 1556737
+2026-12-19,scotland,Hibernian (Scotland),St. Johnstone (Scotland),Hibernian,St. Johnstone,scotland,scotland,2,2,F,API-Football fixture 1556738
+2026-12-19,scotland,Motherwell (Scotland),Dundee (Scotland),Motherwell,Dundee,scotland,scotland,2,0,F,API-Football fixture 1556739
+2026-12-19,scotland,St. Mirren (Scotland),Falkirk FC (Scotland),St. Mirren,Falkirk FC,scotland,scotland,2,2,F,API-Football fixture 1556741
+2026-12-19,spain,FC Barcelona (Spain),Real Sociedad (Spain),FC Barcelona,Real Sociedad,spain,spain,3,0,F,API-Football fixture 1570495
+2026-12-19,spain,Osasuna (Spain),Villarreal (Spain),Osasuna,Villarreal,spain,spain,1,3,F,API-Football fixture 1570499
+2026-12-19,spain,Sevilla (Spain),Racing Santander (Spain),Sevilla,Racing Santander,spain,spain,4,0,F,API-Football fixture 1570501
+2026-12-19,spain,Valencia (Spain),Espanyol (Spain),Valencia,Espanyol,spain,spain,0,2,F,API-Football fixture 1570502
+2026-12-19,switzerland,Grasshoppers (Switzerland),Luzern (Switzerland),Grasshoppers,Luzern,switzerland,switzerland,3,2,F,API-Football fixture 1555450
+2026-12-19,switzerland,Lausanne-Sport (Switzerland),St.Gallen (Switzerland),Lausanne-Sport,St.Gallen,switzerland,switzerland,2,2,F,API-Football fixture 1555451
+2026-12-19,turkey,Galatasaray (Turkey),Alanyaspor (Turkey),Galatasaray,Alanyaspor,turkey,turkey,1,1,F,API-Football fixture 1584505
+2026-12-19,turkey,Konyaspor (Turkey),Eyüpspor (Turkey),Konyaspor,Eyüpspor,turkey,turkey,1,0,F,API-Football fixture 1584508
+2026-12-19,turkey,İstanbul Başakşehir (Turkey),BB Erzurumspor (Turkey),İstanbul Başakşehir,BB Erzurumspor,turkey,turkey,1,1,F,API-Football fixture 1584503
+2026-12-19,united-states,Vancouver Whitecaps (Canada),New England Revolution (United States),Vancouver Whitecaps,New England Revolution,canada,united-states,1,0,F,API-Football fixture 1657004
+2026-12-20,australia,Adelaide United FC (Australia),Newcastle Jets FC (Australia),Adelaide United FC,Newcastle Jets FC,australia,australia,1,1,F,API-Football fixture 1593724
+2026-12-20,belgium,Sint-Truiden (Belgium),Kortrijk (Belgium),Sint-Truiden,Kortrijk,belgium,belgium,5,1,F,API-Football fixture 1558714
+2026-12-20,belgium,Standard Liège (Belgium),Anderlecht (Belgium),Standard Liège,Anderlecht,belgium,belgium,0,2,F,API-Football fixture 1558713
+2026-12-20,belgium,Union Saint-Gilloise (Belgium),Club Brugge (Belgium),Union Saint-Gilloise,Club Brugge,belgium,belgium,2,2,F,API-Football fixture 1558712
+2026-12-20,belgium,Westerlo (Belgium),Gent (Belgium),Westerlo,Gent,belgium,belgium,3,2,F,API-Football fixture 1558715
+2026-12-20,croatia,Dinamo Zagreb (Croatia),Hajduk Split (Croatia),Dinamo Zagreb,Hajduk Split,croatia,croatia,2,1,F,API-Football fixture 1548582
+2026-12-20,england,Arsenal FC (England),Manchester United (England),Arsenal FC,Manchester United,england,england,3,2,F,API-Football fixture 1557517
+2026-12-20,england,Brighton & Hove Albion (England),Ipswich Town (England),Brighton & Hove Albion,Ipswich Town,england,england,4,0,F,API-Football fixture 1557520
+2026-12-20,england,Nottingham Forest (England),Everton (England),Nottingham Forest,Everton,england,england,2,1,F,API-Football fixture 1557525
+2026-12-20,england,Sunderland Afc (England),Crystal Palace (England),Sunderland Afc,Crystal Palace,england,england,2,2,F,API-Football fixture 1557526
+2026-12-20,england-4,Colchester United (England),Fleetwood Town (England),Colchester United,Fleetwood Town,england,england,0,1,F,API-Football fixture 1563912
+2026-12-20,germany,FC Schalke 04 (Germany),Borussia M'gladbach (Germany),FC Schalke 04,Borussia M'gladbach,germany,germany,2,1,F,API-Football fixture 1575263
+2026-12-20,germany,Freiburg (Germany),Stuttgart (Germany),Freiburg,Stuttgart,germany,germany,2,1,F,API-Football fixture 1575260
+2026-12-20,germany,Union Berlin (Germany),Hoffenheim (Germany),Union Berlin,Hoffenheim,germany,germany,1,5,F,API-Football fixture 1575262
+2026-12-20,greece,Aris (Greece),AEK Athens (Greece),Aris,AEK Athens,greece,greece,0,0,F,API-Football fixture 1593387
+2026-12-20,greece,OFI (Greece),Kalamata (Greece),OFI,Kalamata,greece,greece,1,0,F,API-Football fixture 1593390
+2026-12-20,greece,Olympiakos Piraeus (Greece),Panaitolikos (Greece),Olympiakos Piraeus,Panaitolikos,greece,greece,4,0,F,API-Football fixture 1593391
+2026-12-20,greece,Panathinaikos (Greece),Aep Iraklis FC (Greece),Panathinaikos,Aep Iraklis FC,greece,greece,3,1,F,API-Football fixture 1593392
+2026-12-20,italy,Acf Fiorentina (Italy),Bologna (Italy),Acf Fiorentina,Bologna,italy,italy,1,3,F,API-Football fixture 1550240
+2026-12-20,italy,Atalanta (Italy),Napoli (Italy),Atalanta,Napoli,italy,italy,2,2,F,API-Football fixture 1550239
+2026-12-20,italy,Genoa (Italy),Udinese (Italy),Genoa,Udinese,italy,italy,0,2,F,API-Football fixture 1550242
+2026-12-20,italy,Torino (Italy),Cagliari (Italy),Torino,Cagliari,italy,italy,1,0,F,API-Football fixture 1550245
+2026-12-20,italy,Venezia (Italy),Monza (Italy),Venezia,Monza,italy,italy,1,2,F,API-Football fixture 1550246
+2026-12-20,netherlands,Feyenoord (Netherlands),FC Twente (Netherlands),Feyenoord,FC Twente,netherlands,netherlands,1,4,F,API-Football fixture 1552263
+2026-12-20,netherlands,Go Ahead Eagles (Netherlands),Ajax (Netherlands),Go Ahead Eagles,Ajax,netherlands,netherlands,0,0,F,API-Football fixture 1552264
+2026-12-20,netherlands,NEC Nijmegen (Netherlands),ADO Den Haag (Netherlands),NEC Nijmegen,ADO Den Haag,netherlands,netherlands,3,0,F,API-Football fixture 1552265
+2026-12-20,netherlands,PSV (Netherlands),PEC Zwolle (Netherlands),PSV,PEC Zwolle,netherlands,netherlands,1,0,F,API-Football fixture 1552266
+2026-12-20,netherlands,SC Cambuur (Netherlands),Groningen (Netherlands),SC Cambuur,Groningen,netherlands,netherlands,1,2,F,API-Football fixture 1552261
+2026-12-20,portugal,Estrela (Portugal),CS Maritimo (Portugal),Estrela,CS Maritimo,portugal,portugal,1,1,F,API-Football fixture 1575575
+2026-12-20,portugal,Nacional (Portugal),Moreirense (Portugal),Nacional,Moreirense,portugal,portugal,1,1,F,API-Football fixture 1575577
+2026-12-20,portugal,Santa Clara (Portugal),Vitória Guimarães (Portugal),Santa Clara,Vitória Guimarães,portugal,portugal,1,1,F,API-Football fixture 1575579
+2026-12-20,scotland,Aberdeen (Scotland),Celtic (Scotland),Aberdeen,Celtic,scotland,scotland,0,3,F,API-Football fixture 1556736
+2026-12-20,scotland,Rangers (Scotland),Hearts (Scotland),Rangers,Hearts,scotland,scotland,4,1,F,API-Football fixture 1556740
+2026-12-20,spain,Celta de Vigo (Spain),Atlético Madrid (Spain),Celta de Vigo,Atlético Madrid,spain,spain,0,2,F,API-Football fixture 1570496
+2026-12-20,spain,Deportivo Alavés (Spain),Elche CF (Spain),Deportivo Alavés,Elche CF,spain,spain,2,0,F,API-Football fixture 1570493
+2026-12-20,spain,Deportivo La Coruna (Spain),Real Madrid (Spain),Deportivo La Coruna,Real Madrid,spain,spain,0,3,F,API-Football fixture 1570497
+2026-12-20,spain,Getafe (Spain),Levante Ud (Spain),Getafe,Levante Ud,spain,spain,1,0,F,API-Football fixture 1570498
+2026-12-20,spain,Rayo Vallecano (Spain),Malaga CF (Spain),Rayo Vallecano,Malaga CF,spain,spain,3,2,F,API-Football fixture 1570500
+2026-12-20,switzerland,FC Thun (Switzerland),Sion (Switzerland),FC Thun,Sion,switzerland,switzerland,0,1,F,API-Football fixture 1555453
+2026-12-20,switzerland,Servette (Switzerland),Young Boys (Switzerland),Servette,Young Boys,switzerland,switzerland,1,2,F,API-Football fixture 1555452
+2026-12-20,switzerland,Vaduz (Liechtenstein),Lugano (Switzerland),Vaduz,Lugano,liechtenstein,switzerland,2,2,F,API-Football fixture 1555454
+2026-12-20,turkey,Beşiktaş (Turkey),Rizespor (Turkey),Beşiktaş,Rizespor,turkey,turkey,3,0,F,API-Football fixture 1584504
+2026-12-20,turkey,Genclerbirligi (Turkey),Çorum FK (Turkey),Genclerbirligi,Çorum FK,turkey,turkey,2,1,F,API-Football fixture 1584506
+2026-12-20,turkey,Samsunspor (Turkey),Gaziantep FK (Turkey),Samsunspor,Gaziantep FK,turkey,turkey,1,1,F,API-Football fixture 1584509

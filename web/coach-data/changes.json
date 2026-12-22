@@ -1,44 +1,5 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
- "names": {
-  "kevin-nancekivell": "Kevin Nancekivell",
-  "stuart-maynard": "Stuart Maynard"
- },
- "teams": {
-  "a1e5b338a4fe62a3": [
-   [
-    "2026-12-19",
-    "bernd-hollerbach",
-    "https://www.radioreflex.be/2026/12/19/eerste-punt-voor-hollerbach-matig-kv-mechelen-pakt-gelijkspel-in-beveren/ ; https://www.voetbalnieuws.be/news/941544/hollerbach-debuteert-bij-kvm-met-fortuinlijk-punt-in-beveren"
-   ]
-  ],
-  "910a80f25c09dd58": [
-   [
-    "2026-12-18",
-    "paco-lopez",
-    "https://www.fichajes.net/noticias/oficial-paco-lopez-nuevo-entrenador-malaga-20261215.html ; https://www.comuniate.com/noticias/39743/oficial-paco-lopez-nuevo-entrenador-del-malaga-hasta-2028"
-   ]
-  ],
-  "950a3dac343fe1d9": [
-   [
-    "2026-12-20",
-    "sipke-hulshoff",
-    "https://nltimes.nl/2026/12/20/feyenoords-struggles-continue-heavy-home-defeat-fc-twente ; https://zoetermeersdagblad.nl/sport/feyenoord-besluit-turbulent-jaar-met-forse-nederlaag-tegen-twente"
-   ]
-  ],
-  "3f73762ddb9ab63e": [
-   [
-    "2026-12-20",
-    "walid-regragui",
-    "https://www.lesportarennes.fr/actu/coupe-de-france-32es-de-finale-sable-stade-rennais-resultat ; https://www.stade-rennais-online.com/Qui-est-Walid-Regragui-le-nouvel-entraineur-du-Stade-rennais.html"
-   ]
-  ],
-  "ea9dc935c7fd323c": [
-   [
-    "2026-12-19",
-    "kevin-nancekivell",
-    "https://www.itv.com/news/westcountry/2026-12-20/plymouth-argyle-confirm-tom-cleverley-has-left-to-join-norwegian-side-rosenborg ; https://www.newsbeep.com/853634/"
-   ]
-  ]
- }
+ "names": {},
+ "teams": {}
 }

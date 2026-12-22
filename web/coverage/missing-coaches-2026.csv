@@ -1,6 +1,11 @@
 ﻿date,mode,competition,team,opponent,venue,team_id
+2026-12-19,clubs,scotland,Falkirk FC,St. Mirren,A,13c751973e4b346a
+2026-12-19,clubs,scotland,Dundee,Motherwell,A,f9eac41ce7ebf3b6
+2026-12-19,clubs,hungary,Paks,Debrecen,A,0adf233c2124652a
+2026-12-19,clubs,hungary,Debrecen,Paks,H,314f072d15201c7e
+2026-12-18,clubs,saudi-arabia,Al Faisaly,Al Taawoun,A,940ab2d0a3638245
+2026-12-18,clubs,saudi-arabia,Al Diriyah,Al Khaleej,A,e6e13ecf6f0ec477
 2026-12-16,clubs,saudi-arabia,NEOM,Al Shabab,A,a6663f27db4cb1eb
-2026-12-16,clubs,greece,Atromitos FC,AEK Athens,H,117572160e687ba8
 2026-12-16,clubs,egypt,Ghazl El Mehalla,Al Masry,A,d5e739a1db04fd87
 2026-12-16,clubs,egypt,El Geish,ENPPI,A,44f3050f8c2e148b
 2026-12-16,clubs,egypt,ENPPI,El Geish,H,fc573716921f2ff2
@@ -10,41 +15,30 @@
 2026-12-15,clubs,egypt,Ceramica Cleopatra,Wady Degla,A,d4048900a854e2e6
 2026-12-14,clubs,israel,Hapoel Tel Aviv,Beitar Jerusalem,A,9217d3c4aee93e1a
 2026-12-14,clubs,israel,Beitar Jerusalem,Hapoel Tel Aviv,H,5efa58687385df62
-2026-12-14,clubs,greece,Kifisia,OFI,H,941d5883e665d823
 2026-12-14,clubs,egypt,Zamalek,Smouha,A,a56c42f687e5eac1
 2026-12-14,clubs,egypt,Smouha,Zamalek,H,45318108fcd24fc2
 2026-12-14,clubs,egypt,Pyramids,National Bank of Egypt,H,fa3f777ea63132eb
 2026-12-14,clubs,egypt,National Bank of Egypt,Pyramids,A,9f4f3092059d0beb
 2026-12-14,clubs,egypt,Asyut Petroleum,Al Ahly,A,9e71dd65a2a9ce4c
 2026-12-14,clubs,czech-republic,Teplice,Sparta Praha,H,1eb8f618d53c89b8
-2026-12-13,clubs,greece,Volos NFC,AEK Athens,A,1dc3f5044c253147
-2026-12-13,clubs,greece,Atromitos FC,Olympiakos Piraeus,H,117572160e687ba8
 2026-12-13,clubs,ecuador,Universidad Catolica,LDU Quito,H,8f81362b65ab29ff
 2026-12-13,clubs,ecuador,LDU Quito,Universidad Catolica,A,fca463d60e88acae
 2026-12-13,clubs,ecuador,Independiente Valle,Barcelona SC,H,e2215c77d5099c74
 2026-12-13,clubs,ecuador,Barcelona SC,Independiente Valle,A,99659af057aff1bd
-2026-12-13,clubs,cyprus,Apollon,Aris,H,6e38d2d68a1f27a2
 2026-12-13,clubs,croatia,Rijeka,Hajduk Split,A,738f56ffbe1c027f
 2026-12-12,clubs,venezuela,Deportivo Tachira,Carabobo FC,A,9f96426bcaf3ce70
 2026-12-12,clubs,venezuela,Carabobo FC,Deportivo Tachira,H,2e1d9dbfb087bb5d
 2026-12-12,clubs,scotland,Falkirk FC,Aberdeen,H,13c751973e4b346a
-2026-12-12,clubs,scotland,Dundee,St. Mirren,H,f9eac41ce7ebf3b6
 2026-12-12,clubs,scotland,Dundee,Kilmarnock,A,f9eac41ce7ebf3b6
 2026-12-12,clubs,saudi-arabia,NEOM,Al Taawoun,H,a6663f27db4cb1eb
 2026-12-12,clubs,saudi-arabia,Al Hazm,Al Ettifaq,A,330159690153105e
 2026-12-12,clubs,korea-republic,Seoul,Gwangju,A,38670d9725b2b644
 2026-12-12,clubs,korea-republic,Gwangju,Seoul,H,b05c1d05a9bbb222
-2026-12-12,clubs,greece,Panaitolikos,Kalamata,A,61a18606a38f9bfa
-2026-12-12,clubs,greece,Levadiakos,Asteras Tripolis,H,916ad417f10f6dc8
-2026-12-12,clubs,greece,Kalamata,Panaitolikos,H,01fa6e515df838e8
-2026-12-12,clubs,greece,Aep Iraklis FC,Aris,H,ca9e8e1a3e8ca699
 2026-12-12,clubs,czech-republic,Pardubice,Mladá Boleslav,A,0c01d8c2bfbec77f
 2026-12-12,clubs,czech-republic,FC Zbrojovka Brno,Hradec Králové,A,d1b2ed3956972121
 2026-12-12,clubs,czech-republic,Artis Brno,Baník Ostrava,H,f137c5b1ad07cbb2
-2026-12-12,clubs,austria,Rheindorf Altach,WSG Wattens,A,4b3ab1e859e27b09
 2026-12-11,clubs,romania,FC Universitatea Cluj,CFR Cluj,H,7a4cca8929b6e4e3
 2026-12-11,clubs,romania,CFR Cluj,FC Universitatea Cluj,A,55a4215e9696128b
-2026-12-11,clubs,portugal,Academico Viseu,Arouca,H,444ca89227bd3aa7
 2026-12-11,clubs,mexico,Guadalajara,Cruz Azul,A,b566ef8bf1e1f8ed
 2026-12-11,clubs,mexico,Cruz Azul,Guadalajara,H,85f0c386f73ae6d0
 2026-12-11,clubs,austria,Hartberg,Austria Lustenau,A,8ada9eeed4eb686c
@@ -77,10 +71,7 @@
 2026-12-08,clubs,egypt,Al Ittihad,ENPPI,H,720e874a66cf74e7
 2026-12-07,clubs,mexico,Monterrey,Guadalajara,A,96e0f0b46941a4cf
 2026-12-07,clubs,mexico,Guadalajara,Monterrey,H,b566ef8bf1e1f8ed
-2026-12-07,clubs,greece,Panaitolikos,Atromitos FC,H,61a18606a38f9bfa
-2026-12-07,clubs,greece,Atromitos FC,Panaitolikos,A,117572160e687ba8
 2026-12-06,clubs,slovenia,Bravo,Celje,A,9e59639f26dab698
-2026-12-06,clubs,portugal,Academico Viseu,Famalicão,A,444ca89227bd3aa7
 2026-12-06,clubs,mexico,Toluca,Cruz Azul,A,712ee17ac186499f
 2026-12-06,clubs,mexico,Cruz Azul,Toluca,H,85f0c386f73ae6d0
 2026-12-06,clubs,korea-republic,Seoul,Gangwon,A,38670d9725b2b644
@@ -88,17 +79,6 @@
 2026-12-06,clubs,korea-republic,Incheon United,Jeonbuk Motors,A,04f470ee9e22cdfc
 2026-12-06,clubs,korea-republic,Gangwon,Seoul,H,9c4eaf0ec3f8472c
 2026-12-06,clubs,israel,Beitar Jerusalem,Hapoel Be'er Sheva,H,5efa58687385df62
-2026-12-06,clubs,greece,Volos NFC,PAOK,A,1dc3f5044c253147
-2026-12-06,clubs,greece,Levadiakos,Kalamata,A,916ad417f10f6dc8
-2026-12-06,clubs,greece,Kifisia,Asteras Tripolis,A,941d5883e665d823
-2026-12-06,clubs,greece,Kalamata,Levadiakos,H,01fa6e515df838e8
-2026-12-06,clubs,greece,Aep Iraklis FC,OFI,A,ca9e8e1a3e8ca699
-2026-12-06,clubs,england,Tottenham Hotspur,Arsenal FC,H,25a0d26910338323
-2026-12-06,clubs,england,Sunderland AFC,Newcastle United,A,1c0494cfc987fbe2
-2026-12-06,clubs,england,Newcastle United,Sunderland AFC,H,ae552df352344cd5
-2026-12-06,clubs,england,Fulham,Everton,A,7af53c867a8e37e0
-2026-12-06,clubs,england,Everton,Fulham,H,011d7be84e76ddf2
-2026-12-06,clubs,england,Arsenal FC,Tottenham Hotspur,A,7e1b32b90a42c100
 2026-12-06,clubs,czech-republic,Teplice,Viktoria Plzeň,A,1eb8f618d53c89b8
 2026-12-06,clubs,czech-republic,FC Fastav Zlin,Bohemians 1905,A,277265fdcbca658d
 2026-12-06,clubs,chile,Ohiggins,Coquimbo Unido,H,6430e911adb82288
@@ -110,29 +90,13 @@
 2026-12-05,clubs,serbia,Železničar Pančevo,Crvena zvezda,A,e579c9aa954ddf3a
 2026-12-05,clubs,scotland,Falkirk FC,Dundee,A,13c751973e4b346a
 2026-12-05,clubs,scotland,Dundee,Falkirk FC,H,f9eac41ce7ebf3b6
-2026-12-05,clubs,scotland,Dundee,Aberdeen,A,f9eac41ce7ebf3b6
 2026-12-05,clubs,saudi-arabia,Al Hazm,Al Riyadh,A,330159690153105e
-2026-12-05,clubs,romania,CFR Cluj,Rapid,H,55a4215e9696128b
 2026-12-05,clubs,korea-republic,Pohang Steelers,Gimcheon Sangmu,A,5cd91eca1ba5bc93
 2026-12-05,clubs,korea-republic,Jeju FC,Bucheon 1995,H,74ba9e6a1ef9dc7e
 2026-12-05,clubs,korea-republic,Gwangju,Anyang,A,b05c1d05a9bbb222
 2026-12-05,clubs,korea-republic,Gimcheon Sangmu,Pohang Steelers,H,66a310dfae868a4c
 2026-12-05,clubs,korea-republic,Bucheon 1995,Jeju FC,A,dabd8b0ee36ccb48
 2026-12-05,clubs,korea-republic,Anyang,Gwangju,H,f92430dc7d486fe9
-2026-12-05,clubs,england,Nottingham Forest,Brighton & Hove Albion,H,3f840e06f92c5629
-2026-12-05,clubs,england,Manchester United,Coventry City,H,bbc299fe9fafd944
-2026-12-05,clubs,england,Manchester City,Brentford,A,d83c731948c42853
-2026-12-05,clubs,england,Liverpool,Chelsea,A,c5e09ef088ca9ecf
-2026-12-05,clubs,england,Leeds United,Ipswich Town,H,03da10da0d1c7965
-2026-12-05,clubs,england,Ipswich Town,Leeds United,A,373890434162dfd7
-2026-12-05,clubs,england,Hull City,AFC Bournemouth,A,a4759438a26f783b
-2026-12-05,clubs,england,Crystal Palace,Aston Villa,A,a199ecbe76e72e92
-2026-12-05,clubs,england,Coventry City,Manchester United,A,6833846d7853fa3d
-2026-12-05,clubs,england,Chelsea,Liverpool,H,06e220eeec75bc9f
-2026-12-05,clubs,england,Brighton & Hove Albion,Nottingham Forest,A,778127b39d8c84ef
-2026-12-05,clubs,england,Brentford,Manchester City,H,4c62d5fb361d2f2d
-2026-12-05,clubs,england,Aston Villa,Crystal Palace,H,442f0a0a1ac2f06a
-2026-12-05,clubs,england,AFC Bournemouth,Hull City,H,020553bd2a8a2f7b
 2026-12-05,clubs,ecuador,LDU Quito,Independiente Valle,H,fca463d60e88acae
 2026-12-05,clubs,ecuador,Independiente Valle,LDU Quito,A,e2215c77d5099c74
 2026-12-05,clubs,czech-republic,FC Zbrojovka Brno,Slovan Liberec,A,d1b2ed3956972121
@@ -143,44 +107,21 @@
 2026-12-04,clubs,mexico,Monterrey,Guadalajara,H,96e0f0b46941a4cf
 2026-12-04,clubs,mexico,Guadalajara,Monterrey,A,b566ef8bf1e1f8ed
 2026-12-04,clubs,czech-republic,Pardubice,Slavia Praha,H,0c01d8c2bfbec77f
-2026-12-04,clubs,austria,Rheindorf Altach,Salzburg,H,4b3ab1e859e27b09
 2026-12-03,clubs,saudi-arabia,Al Diriyah,Al Hilal FC,A,e6e13ecf6f0ec477
 2026-12-03,clubs,mexico,Toluca,Cruz Azul,H,712ee17ac186499f
 2026-12-03,clubs,mexico,Cruz Azul,Toluca,A,85f0c386f73ae6d0
-2026-12-03,clubs,england,Tottenham Hotspur,Fulham,H,25a0d26910338323
-2026-12-03,clubs,england,Fulham,Tottenham Hotspur,A,7af53c867a8e37e0
 2026-12-03,clubs,croatia,Rijeka,Dinamo Zagreb,H,738f56ffbe1c027f
 2026-12-03,clubs,bulgaria,Ludogorets Razgrad,Levski Sofia,A,7bb4f5ff9050feea
 2026-12-02,clubs,scotland,Falkirk FC,Motherwell,H,13c751973e4b346a
-2026-12-02,clubs,scotland,Dundee,Rangers,A,f9eac41ce7ebf3b6
 2026-12-02,clubs,scotland,Dundee,Celtic,H,f9eac41ce7ebf3b6
-2026-12-02,clubs,england,Sunderland AFC,Liverpool,A,1c0494cfc987fbe2
-2026-12-02,clubs,england,Nottingham Forest,Hull City,A,3f840e06f92c5629
-2026-12-02,clubs,england,Newcastle United,Manchester United,H,ae552df352344cd5
-2026-12-02,clubs,england,Manchester United,Newcastle United,A,bbc299fe9fafd944
-2026-12-02,clubs,england,Manchester City,Leeds United,H,d83c731948c42853
-2026-12-02,clubs,england,Liverpool,Sunderland AFC,H,c5e09ef088ca9ecf
-2026-12-02,clubs,england,Leeds United,Manchester City,A,03da10da0d1c7965
-2026-12-02,clubs,england,Hull City,Nottingham Forest,H,a4759438a26f783b
-2026-12-02,clubs,england,Everton,Aston Villa,A,011d7be84e76ddf2
-2026-12-02,clubs,england,Crystal Palace,Chelsea,A,a199ecbe76e72e92
-2026-12-02,clubs,england,Chelsea,Crystal Palace,H,06e220eeec75bc9f
-2026-12-02,clubs,england,Brighton & Hove Albion,AFC Bournemouth,A,778127b39d8c84ef
-2026-12-02,clubs,england,Brentford,Arsenal FC,H,4c62d5fb361d2f2d
-2026-12-02,clubs,england,Aston Villa,Everton,H,442f0a0a1ac2f06a
-2026-12-02,clubs,england,Arsenal FC,Brentford,A,7e1b32b90a42c100
-2026-12-02,clubs,england,AFC Bournemouth,Brighton & Hove Albion,H,020553bd2a8a2f7b
 2026-12-02,clubs,bolivia,The Strongest,Nacional Potosi,H,55959b24af0911d8
 2026-12-02,clubs,bolivia,Nacional Potosi,The Strongest,A,0c2f2f441b603aa0
-2026-12-01,clubs,england,Ipswich Town,Coventry City,A,373890434162dfd7
-2026-12-01,clubs,england,Coventry City,Ipswich Town,H,6833846d7853fa3d
+2026-12-01,clubs,england-4,Bristol Rovers,Oldham Athletic,A,8422e3df24be829d
 2026-11-30,clubs,norway,Lillestroem SK,HamKam,H,7d658f100b84d7f3
-2026-11-30,clubs,norway,HamKam,Lillestroem SK,A,259e4541b3b36cf0
 2026-11-30,clubs,mexico,Pachuca,Guadalajara,A,809d3922e9901f1f
 2026-11-30,clubs,mexico,Guadalajara,Pachuca,H,b566ef8bf1e1f8ed
 2026-11-29,clubs,venezuela,Deportivo Tachira,Carabobo FC,H,9f96426bcaf3ce70
 2026-11-29,clubs,venezuela,Carabobo FC,Deportivo Tachira,A,2e1d9dbfb087bb5d
-2026-11-29,clubs,switzerland,Young Boys,Sion,A,f684f8becfff40e1
 2026-11-29,clubs,switzerland,Sion,Young Boys,H,dbc100d0ca161cb1
 2026-11-29,clubs,switzerland,Luzern,Lugano,H,47c29af04375abe5
 2026-11-29,clubs,sweden,Vaesteras SK,Hammarby,H,a2c55ed4b3952889
@@ -202,32 +143,16 @@
 2026-11-29,clubs,slovenia,Koper,Celje,H,27f88e3709e4d838
 2026-11-29,clubs,scotland,Hearts,Celtic,H,c86386cee80a8ac1
 2026-11-29,clubs,scotland,Celtic,Hearts,A,5ff21c31a72bcce9
-2026-11-29,clubs,portugal,Estoril,Gil Vicente,A,fa7060c18dda4e89
-2026-11-29,clubs,norway,Vålerenga,Viking,A,8fad1c65772c2b7f
 2026-11-29,clubs,norway,Viking,Vålerenga,H,806b8577467856de
 2026-11-29,clubs,norway,Tromsø,Sandefjord,A,da70186f773dc516
-2026-11-29,clubs,norway,Sarpsborg 08,Ik Start,A,efae28845ae06355
 2026-11-29,clubs,norway,Kristiansund,Brann,A,5260dc737d895765
 2026-11-29,clubs,norway,Ik Start,Sarpsborg 08,H,a84d24821abe97f0
-2026-11-29,clubs,netherlands,Heerenveen,Fortuna Sittard,A,76fe9e070ba5ef91
-2026-11-29,clubs,netherlands,AZ,PEC Zwolle,A,7662ff6cc56b76a5
 2026-11-29,clubs,mexico,Monterrey,Club América,A,96e0f0b46941a4cf
 2026-11-29,clubs,mexico,Club América,Monterrey,H,d7c0498ffc908410
 2026-11-29,clubs,korea-republic,Ulsan HD,Jeonbuk Motors,H,46bba8a70599e0d5
 2026-11-29,clubs,korea-republic,Jeonbuk Motors,Ulsan HD,A,b0f7a9d74ff455f4
 2026-11-29,clubs,korea-republic,Incheon United,Gangwon,H,04f470ee9e22cdfc
 2026-11-29,clubs,korea-republic,Gangwon,Incheon United,A,9c4eaf0ec3f8472c
-2026-11-29,clubs,greece,Panathinaikos,Atromitos FC,A,f590bb2f39f34480
-2026-11-29,clubs,greece,PAOK,AEK Athens,A,f7b8af3fa00ec36f
-2026-11-29,clubs,greece,Olympiakos Piraeus,Aris,A,91f4d40bc200edee
-2026-11-29,clubs,greece,OFI,Levadiakos,H,eccd46878191cd90
-2026-11-29,clubs,greece,Levadiakos,OFI,A,916ad417f10f6dc8
-2026-11-29,clubs,greece,Atromitos FC,Panathinaikos,H,117572160e687ba8
-2026-11-29,clubs,greece,Aris,Olympiakos Piraeus,H,4c6589d723287c72
-2026-11-29,clubs,greece,AEK Athens,PAOK,H,d3b80b14d90643e3
-2026-11-29,clubs,england-2,Swansea City,Cardiff City,H,ca479f36aa538ac9
-2026-11-29,clubs,denmark,Silkeborg,AGF,H,e6a676dfd491936d
-2026-11-29,clubs,denmark,Randers,AC Horsens,H,983e889a393873c7
 2026-11-29,clubs,denmark,Midtjylland,København,A,ac702f6b267a829b
 2026-11-29,clubs,denmark,København,Midtjylland,H,13555809ab935b53
 2026-11-29,clubs,denmark,AGF,Silkeborg,A,2fa524ac77a51a1d
@@ -237,7 +162,6 @@
 2026-11-29,clubs,czech-republic,Jablonec,Pardubice,H,b48f61003c6b650f
 2026-11-29,clubs,czech-republic,FC Zbrojovka Brno,Viktoria Plzeň,H,d1b2ed3956972121
 2026-11-29,clubs,czech-republic,FC Fastav Zlin,Sparta Praha,H,277265fdcbca658d
-2026-11-29,clubs,czech-republic,Baník Ostrava,Slavia Praha,A,db6c68c76261420d
 2026-11-29,clubs,brazil,Vasco Da Gama,Atletico Mineiro,A,fb57f68b48ff192b
 2026-11-29,clubs,brazil,Santos FC,EC Vitoria Ba,A,710b6dc59f2c667c
 2026-11-29,clubs,brazil,Mirassol Futebol Clube,Atletico Paranaense,H,5c89c98990fa50e4
@@ -258,40 +182,22 @@
 2026-11-29,clubs,argentina,Gimnasia La Plata,Boca Juniors,A,61a29b5e4284baa0
 2026-11-28,clubs,switzerland,Servette,Lausanne-Sport,H,2cc67438532141b2
 2026-11-28,clubs,switzerland,Lausanne-Sport,Servette,A,dd7462b00afea2b6
-2026-11-28,clubs,switzerland,Grasshoppers,Basel,H,52de0be8c9d9ae6d
 2026-11-28,clubs,switzerland,Basel,Grasshoppers,A,714997fe6a44e9ef
 2026-11-28,clubs,sweden,Varbergs Bois FC,Oestersunds FK,H,3d65f83092ad0469
 2026-11-28,clubs,sweden,Oestersunds FK,Varbergs Bois FC,A,4cfdb16987511a80
-2026-11-28,clubs,scotland,St. Mirren,Kilmarnock,H,679b738462240c56
 2026-11-28,clubs,scotland,St. Johnstone,Dundee United,A,887003275c4a5358
 2026-11-28,clubs,scotland,Rangers,Falkirk FC,H,33cfe3facc380ec0
 2026-11-28,clubs,scotland,Motherwell,Hibernian,H,27dcca90496ed6ad
 2026-11-28,clubs,scotland,Kilmarnock,St. Mirren,A,16715e1d86d23c13
-2026-11-28,clubs,scotland,Hibernian,Motherwell,A,a2f183d7010409e0
 2026-11-28,clubs,scotland,Falkirk FC,Rangers,A,13c751973e4b346a
 2026-11-28,clubs,scotland,Dundee United,St. Johnstone,H,58c30694f2f91f0f
 2026-11-28,clubs,scotland,Dundee,Aberdeen,A,f9eac41ce7ebf3b6
-2026-11-28,clubs,scotland,Aberdeen,Dundee,H,39532e9287d35525
 2026-11-28,clubs,saudi-arabia,Al Taawoun,Al Ahli,A,39febe0878a1ef16
-2026-11-28,clubs,saudi-arabia,Al Nassr,Al Hazm,A,cbc34d42ae874bab
-2026-11-28,clubs,saudi-arabia,Al Hilal FC,Al Ettifaq,A,052c0f54e1a5186a
 2026-11-28,clubs,saudi-arabia,Al Hazm,Al Nassr,H,330159690153105e
-2026-11-28,clubs,saudi-arabia,Al Ettifaq,Al Hilal FC,H,90995339e5304bc3
-2026-11-28,clubs,saudi-arabia,Al Ahli,Al Taawoun,H,f5bf4cf9305a12c1
-2026-11-28,clubs,portugal,Estrela,Vitória Guimarães,A,d8d26fa34250bea9
-2026-11-28,clubs,portugal,Academico Viseu,FC Alverca,H,444ca89227bd3aa7
 2026-11-28,clubs,poland,Śląsk Wrocław,GKS Katowice,H,95330177f25b148b
 2026-11-28,clubs,poland,Zagłębie Lubin,Widzew Łódź,A,66af959a924485e0
 2026-11-28,clubs,poland,Wisla Krakow,Motor Lublin,H,442617a8e5b2e92f
-2026-11-28,clubs,poland,Widzew Łódź,Zagłębie Lubin,H,03ef6d42141b49cd
-2026-11-28,clubs,poland,Motor Lublin,Wisla Krakow,A,cf55cb1cbb764ca7
 2026-11-28,clubs,poland,GKS Katowice,Śląsk Wrocław,A,f1670c104e550513
-2026-11-28,clubs,norway,Molde,Rosenborg,A,f741f37b8d106e08
-2026-11-28,clubs,norway,KFUM,Bodø / Glimt,A,9976ebde09d9cb78
-2026-11-28,clubs,netherlands,Sbv Excelsior,SC Telstar,H,a52e8d7f45e78025
-2026-11-28,clubs,netherlands,SC Telstar,Sbv Excelsior,A,8a786688e41f5f02
-2026-11-28,clubs,netherlands,SC Cambuur,Sparta Rotterdam,H,b9346dbf5c8deca9
-2026-11-28,clubs,netherlands,PSV,Go Ahead Eagles,H,4b6c2d05910d1733
 2026-11-28,clubs,korea-republic,Seoul,Daejeon Hana Citizen,H,38670d9725b2b644
 2026-11-28,clubs,korea-republic,Pohang Steelers,Gwangju,H,5cd91eca1ba5bc93
 2026-11-28,clubs,korea-republic,Jeju FC,Anyang,A,74ba9e6a1ef9dc7e
@@ -300,55 +206,28 @@
 2026-11-28,clubs,korea-republic,Daejeon Hana Citizen,Seoul,A,0cecb9ad797a1c70
 2026-11-28,clubs,korea-republic,Bucheon 1995,Gimcheon Sangmu,H,dabd8b0ee36ccb48
 2026-11-28,clubs,korea-republic,Anyang,Jeju FC,H,f92430dc7d486fe9
-2026-11-28,clubs,greece,Volos NFC,Asteras Tripolis,H,1dc3f5044c253147
-2026-11-28,clubs,greece,Panaitolikos,Aep Iraklis FC,A,61a18606a38f9bfa
-2026-11-28,clubs,greece,Kifisia,Kalamata,H,941d5883e665d823
-2026-11-28,clubs,greece,Kalamata,Kifisia,A,01fa6e515df838e8
-2026-11-28,clubs,greece,Asteras Tripolis,Volos NFC,A,cce055846967fd78
-2026-11-28,clubs,greece,Aep Iraklis FC,Panaitolikos,H,ca9e8e1a3e8ca699
-2026-11-28,clubs,england-4,Swindon Town,Chesterfield,H,7f304e5d25cea930
-2026-11-28,clubs,england-3,Blackpool FC,Stevenage,A,a2a5062c84358346
-2026-11-28,clubs,england-2,Watford FC,Derby County,A,b9476e8d21dbc84b
-2026-11-28,clubs,england-2,Lincoln City,Wolverhampton Wanderers,H,3c9525e3393a2443
-2026-11-28,clubs,england-2,Blackburn Rovers,Charlton Athletic,H,177b934add30b0cc
 2026-11-28,clubs,ecuador,Universidad Catolica,Independiente Valle,H,8f81362b65ab29ff
 2026-11-28,clubs,ecuador,Independiente Valle,Universidad Catolica,A,e2215c77d5099c74
 2026-11-28,clubs,czech-republic,Teplice,Slovan Liberec,H,1eb8f618d53c89b8
-2026-11-28,clubs,czech-republic,Slovan Liberec,Teplice,A,1fa729c9af42663e
-2026-11-28,clubs,czech-republic,Sigma Olomouc,Mladá Boleslav,A,64648ab43d848de3
-2026-11-28,clubs,czech-republic,Mladá Boleslav,Sigma Olomouc,H,59b7231e63463f4a
 2026-11-28,clubs,czech-republic,Hradec Králové,Bohemians 1905,H,7e05053c0ef70b70
 2026-11-28,clubs,czech-republic,Bohemians 1905,Hradec Králové,A,cbb4011ddf2deaac
 2026-11-28,clubs,austria,Wolfsberger AC,Austria Wien,A,489338e7e51560ed
 2026-11-28,clubs,austria,Rapid,Austria Lustenau,A,9e6d3bf81ac871b7
-2026-11-28,clubs,austria,Austria Wien,Wolfsberger AC,H,ec0a842888b6374b
-2026-11-28,clubs,austria,Austria Lustenau,Rapid,H,8aa44ad816a63e3b
 2026-11-27,clubs,saudi-arabia,NEOM,Al Ittihad,A,a6663f27db4cb1eb
-2026-11-27,clubs,saudi-arabia,Al-Qadsiah,Al Fayha,H,7f53f3d387f2f77c
-2026-11-27,clubs,saudi-arabia,Al Khaleej,Al Kholood,A,63db8cf9fa9508e6
-2026-11-27,clubs,saudi-arabia,Al Ittihad,NEOM,H,f114396fe6d9a0f5
-2026-11-27,clubs,saudi-arabia,Al Fayha,Al-Qadsiah,A,9a75ba2f405a1f39
-2026-11-27,clubs,poland,Wisla Plock,Górnik Zabrze,A,ec07453a46e3120a
 2026-11-27,clubs,poland,Piast Gliwice,Raków Częstochowa,A,6d0628338aa5a5b0
 2026-11-27,clubs,mexico,Pachuca,Guadalajara,H,809d3922e9901f1f
 2026-11-27,clubs,mexico,Guadalajara,Pachuca,A,b566ef8bf1e1f8ed
 2026-11-27,clubs,hungary,Győri ETO,Debrecen,H,61338994f78b5be6
 2026-11-27,clubs,hungary,Debrecen,Győri ETO,A,314f072d15201c7e
 2026-11-27,clubs,denmark,SønderjyskE,Brøndby,H,3a0a481a954f8282
-2026-11-27,clubs,czech-republic,Slovácko,Artis Brno,A,e1b3f30ceac8d2b1
 2026-11-27,clubs,czech-republic,Artis Brno,Slovácko,H,f137c5b1ad07cbb2
 2026-11-27,clubs,cyprus,Apollon,AEK Larnaca,A,6e38d2d68a1f27a2
 2026-11-27,clubs,cyprus,AEK Larnaca,Apollon,H,78d4433325d2bff1
 2026-11-27,clubs,brazil,Fluminense RJ,Cruzeiro EC,H,53056270aaecdfb2
 2026-11-27,clubs,brazil,Cruzeiro EC,Fluminense RJ,A,da339b286578ee91
-2026-11-27,clubs,austria,Rheindorf Altach,Grazer AK,A,4b3ab1e859e27b09
 2026-11-27,clubs,austria,Grazer AK,Rheindorf Altach,H,0b4bc600dea33039
-2026-11-26,clubs,saudi-arabia,Al Shabab,Abha,A,7e0ef9e456368efe
-2026-11-26,clubs,saudi-arabia,Al Riyadh,Al Fateh,A,49cf23ad19477c71
-2026-11-26,clubs,saudi-arabia,Al Fateh,Al Riyadh,H,116bb20e9c116df2
 2026-11-26,clubs,saudi-arabia,Al Faisaly,Al Diriyah,H,940ab2d0a3638245
 2026-11-26,clubs,saudi-arabia,Al Diriyah,Al Faisaly,A,e6e13ecf6f0ec477
-2026-11-26,clubs,saudi-arabia,Abha,Al Shabab,H,b229a4ffef98093e
 2026-11-26,clubs,mexico,Monterrey,Club América,H,96e0f0b46941a4cf
 2026-11-26,clubs,mexico,Club América,Monterrey,A,d7c0498ffc908410
 2026-11-26,clubs,ecuador,Independiente Valle,Barcelona SC,A,e2215c77d5099c74
@@ -356,8 +235,6 @@
 2026-11-26,clubs,brazil,Sao Paulo FC,Clube do Remo,H,ce52e0e87ab2eb07
 2026-11-26,clubs,brazil,Clube do Remo,Sao Paulo FC,A,e7b64f9232306e06
 2026-11-26,clubs,argentina,Independiente Rivadavia,Boca Juniors,A,aeca1f34eb873894
-2026-11-25,clubs,england-2,Watford FC,Blackburn Rovers,H,b9476e8d21dbc84b
-2026-11-25,clubs,england-2,Blackburn Rovers,Watford FC,A,177b934add30b0cc
 2026-11-25,clubs,egypt,Petrojet,Ghazl El Mehalla,A,2e10962fa35372bd
 2026-11-25,clubs,egypt,Modern,El Geish,A,df465501391bcf50
 2026-11-25,clubs,egypt,Ghazl El Mehalla,Petrojet,H,d5e739a1db04fd87
@@ -367,12 +244,7 @@
 2026-11-25,clubs,brazil,Corinthians SP,Atletico Mineiro,A,8b493642e3176f90
 2026-11-25,clubs,brazil,Atletico Mineiro,Corinthians SP,H,dffab522bb81331a
 2026-11-24,clubs,scotland,Rangers,Aberdeen,H,33cfe3facc380ec0
-2026-11-24,clubs,scotland,Hibernian,Dundee,H,a2f183d7010409e0
 2026-11-24,clubs,scotland,Dundee,Hibernian,A,f9eac41ce7ebf3b6
-2026-11-24,clubs,scotland,Aberdeen,Rangers,A,39532e9287d35525
-2026-11-24,clubs,england-3,Blackpool FC,Leicester City,H,a2a5062c84358346
-2026-11-24,clubs,england-2,Swansea City,Middlesbrough FC,A,ca479f36aa538ac9
-2026-11-24,clubs,england-2,Lincoln City,Charlton Athletic,A,3c9525e3393a2443
 2026-11-24,clubs,egypt,ZED FC,Abou Qir Fertilizers,H,676a931cd8d15693
 2026-11-24,clubs,egypt,Smouha,National Bank of Egypt,H,45318108fcd24fc2
 2026-11-24,clubs,egypt,National Bank of Egypt,Smouha,A,9f4f3092059d0beb
@@ -389,9 +261,8 @@
 2026-11-23,clubs,sweden,Kalmar Ff,Oergryte Is,A,46037b11ad671fba
 2026-11-23,clubs,sweden,IFK Göteborg,Hammarby,A,dba59b9581effe9e
 2026-11-23,clubs,sweden,Hammarby,IFK Göteborg,H,cc10107c50768c44
-2026-11-23,clubs,poland,Motor Lublin,Wieczysta Kraków,A,cf55cb1cbb764ca7
-2026-11-23,clubs,greece,Asteras Tripolis,Aris,H,cce055846967fd78
-2026-11-23,clubs,greece,Aris,Asteras Tripolis,A,4c6589d723287c72
+2026-11-23,clubs,mexico,Necaxa,Gallos Blancos,A,17d15461aa598c1d
+2026-11-23,clubs,mexico,Gallos Blancos,Necaxa,H,4f968a37fad49a67
 2026-11-23,clubs,egypt,Zamalek,El Gouna,A,a56c42f687e5eac1
 2026-11-23,clubs,egypt,Wady Degla,Al Ittihad,H,64148205c1b671e4
 2026-11-23,clubs,egypt,Pyramids,Al Ahly,A,fa3f777ea63132eb
@@ -414,15 +285,12 @@
 2026-11-22,clubs,sweden,Elfsborg,Häcken,A,0683ee75e6df58af
 2026-11-22,clubs,sweden,Djurgården,Sirius,A,42f3994b19fdb64b
 2026-11-22,clubs,sweden,Brommapojkarna,Halmstad,H,1f5a5c1e545e4bc6
-2026-11-22,clubs,poland,Wisla Plock,Legia Warszawa,H,ec07453a46e3120a
-2026-11-22,clubs,poland,Widzew Łódź,Raków Częstochowa,A,03ef6d42141b49cd
 2026-11-22,clubs,poland,GKS Katowice,Lech Poznań,H,f1670c104e550513
-2026-11-22,clubs,norway,Sarpsborg 08,Lillestroem SK,H,efae28845ae06355
 2026-11-22,clubs,norway,Lillestroem SK,Sarpsborg 08,A,7d658f100b84d7f3
 2026-11-22,clubs,norway,Kristiansund,Sandefjord,H,5260dc737d895765
-2026-11-22,clubs,norway,KFUM,Brann,H,9976ebde09d9cb78
-2026-11-22,clubs,netherlands,AZ,Sparta Rotterdam,A,7662ff6cc56b76a5
 2026-11-22,clubs,mexico,Tigres UANL,Club América,H,f9426e08b8575b9e
+2026-11-22,clubs,mexico,Pumas UNAM,Monterrey,H,53dc52f3c081cb09
+2026-11-22,clubs,mexico,Monterrey,Pumas UNAM,A,96e0f0b46941a4cf
 2026-11-22,clubs,mexico,Guadalajara,Cruz Azul,H,b566ef8bf1e1f8ed
 2026-11-22,clubs,mexico,Cruz Azul,Guadalajara,A,85f0c386f73ae6d0
 2026-11-22,clubs,mexico,Club América,Tigres UANL,A,d7c0498ffc908410
@@ -430,24 +298,9 @@
 2026-11-22,clubs,korea-republic,Gwangju,Bucheon 1995,H,b05c1d05a9bbb222
 2026-11-22,clubs,korea-republic,Gimcheon Sangmu,Jeju FC,H,66a310dfae868a4c
 2026-11-22,clubs,korea-republic,Bucheon 1995,Gwangju,A,dabd8b0ee36ccb48
-2026-11-22,clubs,greece,Volos NFC,Panaitolikos,A,1dc3f5044c253147
-2026-11-22,clubs,greece,Panathinaikos,OFI,H,f590bb2f39f34480
-2026-11-22,clubs,greece,Panaitolikos,Volos NFC,H,61a18606a38f9bfa
-2026-11-22,clubs,greece,PAOK,Kifisia,H,f7b8af3fa00ec36f
-2026-11-22,clubs,greece,Olympiakos Piraeus,Aep Iraklis FC,H,91f4d40bc200edee
-2026-11-22,clubs,greece,OFI,Panathinaikos,A,eccd46878191cd90
-2026-11-22,clubs,greece,Levadiakos,Atromitos FC,H,916ad417f10f6dc8
-2026-11-22,clubs,greece,Kifisia,PAOK,A,941d5883e665d823
-2026-11-22,clubs,greece,Atromitos FC,Levadiakos,A,117572160e687ba8
-2026-11-22,clubs,greece,Aep Iraklis FC,Olympiakos Piraeus,A,ca9e8e1a3e8ca699
-2026-11-22,clubs,england-2,Blackburn Rovers,Burnley FC,A,177b934add30b0cc
 2026-11-22,clubs,denmark,SønderjyskE,Odense Bk,H,3a0a481a954f8282
-2026-11-22,clubs,denmark,Silkeborg,AC Horsens,A,e6a676dfd491936d
-2026-11-22,clubs,denmark,Randers,Viborg,A,983e889a393873c7
 2026-11-22,clubs,denmark,Nordsjælland,København,H,3851c8b76a19326f
 2026-11-22,clubs,denmark,København,Nordsjælland,A,13555809ab935b53
-2026-11-22,clubs,czech-republic,Slovácko,Hradec Králové,H,e1b3f30ceac8d2b1
-2026-11-22,clubs,czech-republic,Slovan Liberec,Sparta Praha,A,1fa729c9af42663e
 2026-11-22,clubs,czech-republic,Pardubice,FC Zbrojovka Brno,H,0c01d8c2bfbec77f
 2026-11-22,clubs,czech-republic,Hradec Králové,Slovácko,A,7e05053c0ef70b70
 2026-11-22,clubs,czech-republic,FC Zbrojovka Brno,Pardubice,A,d1b2ed3956972121
@@ -462,12 +315,8 @@
 2026-11-22,clubs,austria,Sturm Graz,Rheindorf Altach,A,611f269792360fe8
 2026-11-22,clubs,austria,Salzburg,Austria Wien,A,27108673e530744a
 2026-11-22,clubs,austria,SV Ried,Wolfsberger AC,A,84a982ce815bd7e2
-2026-11-22,clubs,austria,Rheindorf Altach,Sturm Graz,H,4b3ab1e859e27b09
-2026-11-22,clubs,austria,Austria Wien,Salzburg,H,ec0a842888b6374b
 2026-11-22,clubs,argentina,Gimansia y Esgrima Mendoza,Rosario Central,A,71f49b0b9be48d8a
 2026-11-22,clubs,argentina,CA Lanus,River Plate,A,db4d12ce3b71a210
-2026-11-21,clubs,switzerland,Young Boys,FC Thun,H,f684f8becfff40e1
-2026-11-21,clubs,switzerland,Grasshoppers,Lugano,A,52de0be8c9d9ae6d
 2026-11-21,clubs,switzerland,FC Thun,Young Boys,A,bad56708c35f735b
 2026-11-21,clubs,sweden,Varbergs Bois FC,Oestersunds FK,A,3d65f83092ad0469
 2026-11-21,clubs,sweden,Vaesteras SK,GAIS,A,a2c55ed4b3952889
@@ -477,34 +326,28 @@
 2026-11-21,clubs,sweden,GAIS,Vaesteras SK,H,dac99f5281a8d1a7
 2026-11-21,clubs,sweden,Degerfors,AIK,A,c697310dfa17e277
 2026-11-21,clubs,sweden,AIK,Degerfors,H,1d411c62cce52ffe
-2026-11-21,clubs,scotland,St. Mirren,Celtic,A,679b738462240c56
 2026-11-21,clubs,scotland,St. Johnstone,Falkirk FC,A,887003275c4a5358
 2026-11-21,clubs,scotland,Rangers,Motherwell,A,33cfe3facc380ec0
 2026-11-21,clubs,scotland,Motherwell,Rangers,H,27dcca90496ed6ad
 2026-11-21,clubs,scotland,Kilmarnock,Aberdeen,H,16715e1d86d23c13
-2026-11-21,clubs,scotland,Hibernian,Dundee United,H,a2f183d7010409e0
 2026-11-21,clubs,scotland,Hearts,Dundee,A,c86386cee80a8ac1
 2026-11-21,clubs,scotland,Falkirk FC,St. Johnstone,H,13c751973e4b346a
 2026-11-21,clubs,scotland,Dundee United,Hibernian,A,58c30694f2f91f0f
 2026-11-21,clubs,scotland,Dundee,Hearts,H,f9eac41ce7ebf3b6
 2026-11-21,clubs,scotland,Celtic,St. Mirren,H,5ff21c31a72bcce9
-2026-11-21,clubs,scotland,Aberdeen,Kilmarnock,A,39532e9287d35525
 2026-11-21,clubs,poland,Zagłębie Lubin,Górnik Zabrze,H,66af959a924485e0
 2026-11-21,clubs,poland,Wisla Krakow,Radomiak Radom,A,442617a8e5b2e92f
-2026-11-21,clubs,norway,Vålerenga,Ik Start,H,8fad1c65772c2b7f
 2026-11-21,clubs,norway,Viking,Tromsø,A,806b8577467856de
 2026-11-21,clubs,norway,Tromsø,Viking,H,da70186f773dc516
 2026-11-21,clubs,norway,Ik Start,Vålerenga,A,a84d24821abe97f0
-2026-11-21,clubs,norway,HamKam,Fredrikstad,H,259e4541b3b36cf0
-2026-11-21,clubs,netherlands,Sbv Excelsior,Feyenoord,A,a52e8d7f45e78025
-2026-11-21,clubs,netherlands,SC Cambuur,Utrecht,A,b9346dbf5c8deca9
-2026-11-21,clubs,netherlands,PSV,NEC Nijmegen,A,4b6c2d05910d1733
-2026-11-21,clubs,netherlands,NEC Nijmegen,PSV,H,f4fbf926cabe825f
-2026-11-21,clubs,netherlands,Heerenveen,Groningen,A,76fe9e070ba5ef91
 2026-11-21,clubs,mexico,Toluca,Pachuca,A,712ee17ac186499f
+2026-11-21,clubs,mexico,Santos Laguna,Club Leon,H,bea3b3ce3ffe76ad
 2026-11-21,clubs,mexico,Puebla FC,Atletico San Luis,H,2fb695df381e6f57
 2026-11-21,clubs,mexico,Pachuca,Toluca,H,809d3922e9901f1f
+2026-11-21,clubs,mexico,Fc Juarez,Atlas,H,281e3dc04c33fde6
+2026-11-21,clubs,mexico,Club Leon,Santos Laguna,A,ab85b14bc604cddb
 2026-11-21,clubs,mexico,Atletico San Luis,Puebla FC,A,bc75baa96a3053f1
+2026-11-21,clubs,mexico,Atlas,Fc Juarez,A,ea3a4a714ba55e0e
 2026-11-21,clubs,korea-republic,Ulsan HD,Incheon United,A,46bba8a70599e0d5
 2026-11-21,clubs,korea-republic,Seoul,Jeonbuk Motors,A,38670d9725b2b644
 2026-11-21,clubs,korea-republic,Pohang Steelers,Anyang,H,5cd91eca1ba5bc93
@@ -515,21 +358,13 @@
 2026-11-21,clubs,korea-republic,Anyang,Pohang Steelers,A,f92430dc7d486fe9
 2026-11-21,clubs,hungary,Győri ETO,Ferencváros,A,61338994f78b5be6
 2026-11-21,clubs,hungary,Ferencváros,Győri ETO,H,91eb5999f9cb9483
-2026-11-21,clubs,greece,Kalamata,AEK Athens,H,01fa6e515df838e8
-2026-11-21,clubs,greece,AEK Athens,Kalamata,A,d3b80b14d90643e3
-2026-11-21,clubs,england-3,Blackpool FC,Wigan Athletic,H,a2a5062c84358346
-2026-11-21,clubs,england-2,Swansea City,West Bromwich Albion,H,ca479f36aa538ac9
-2026-11-21,clubs,england-2,Lincoln City,Wrexham FC,H,3c9525e3393a2443
 2026-11-21,clubs,ecuador,Universidad Catolica,Barcelona SC,H,8f81362b65ab29ff
 2026-11-21,clubs,ecuador,Barcelona SC,Universidad Catolica,A,99659af057aff1bd
 2026-11-21,clubs,czech-republic,Viktoria Plzeň,Bohemians 1905,A,426a5a75334bc4d8
 2026-11-21,clubs,czech-republic,Teplice,Baník Ostrava,A,1eb8f618d53c89b8
-2026-11-21,clubs,czech-republic,Sigma Olomouc,Slavia Praha,H,64648ab43d848de3
-2026-11-21,clubs,czech-republic,Mladá Boleslav,FC Fastav Zlin,H,59b7231e63463f4a
 2026-11-21,clubs,czech-republic,Jablonec,Artis Brno,A,b48f61003c6b650f
 2026-11-21,clubs,czech-republic,FC Fastav Zlin,Mladá Boleslav,A,277265fdcbca658d
 2026-11-21,clubs,czech-republic,Bohemians 1905,Viktoria Plzeň,H,cbb4011ddf2deaac
-2026-11-21,clubs,czech-republic,Baník Ostrava,Teplice,H,db6c68c76261420d
 2026-11-21,clubs,czech-republic,Artis Brno,Jablonec,H,f137c5b1ad07cbb2
 2026-11-21,clubs,brazil,EC Bahia,Coritiba FC,H,640a37ba02e889d8
 2026-11-21,clubs,brazil,Coritiba FC,EC Bahia,A,cd59b735ed981c13
@@ -538,15 +373,11 @@
 2026-11-21,clubs,austria,LASK,Hartberg,H,2e118cda4102f945
 2026-11-21,clubs,austria,Hartberg,LASK,A,8ada9eeed4eb686c
 2026-11-21,clubs,austria,Grazer AK,Rapid,H,0b4bc600dea33039
-2026-11-21,clubs,austria,Austria Lustenau,WSG Wattens,A,8aa44ad816a63e3b
 2026-11-21,clubs,argentina,Defensa Y Justicia,Barracas Central,H,8ffc4e5a927b071e
 2026-11-21,clubs,argentina,Barracas Central,Defensa Y Justicia,A,cfca7e97ce743db4
 2026-11-21,clubs,argentina,Argentinos Juniors,Independiente,H,f028641ac27245ea
-2026-11-20,clubs,saudi-arabia,Al Nassr,Al Ahli,A,cbc34d42ae874bab
-2026-11-20,clubs,saudi-arabia,Al Ahli,Al Nassr,H,f5bf4cf9305a12c1
 2026-11-20,clubs,poland,Śląsk Wrocław,Pogoń Szczecin,A,95330177f25b148b
 2026-11-20,clubs,poland,Piast Gliwice,Korona Kielce,H,6d0628338aa5a5b0
-2026-11-20,clubs,norway,Molde,Bodø / Glimt,H,f741f37b8d106e08
 2026-11-20,clubs,denmark,Lyngby,AGF,A,afd642a86a11ecce
 2026-11-20,clubs,denmark,AGF,Lyngby,H,2fa524ac77a51a1d
 2026-11-20,clubs,colombia,Santa Fe,Independiente Medellín,A,fc4817f520306663
@@ -580,6 +411,8 @@
 2026-11-14,nations,UEFA Nations League,Israel,Kosovo,A,4c197dfd67f1ed79
 2026-11-14,nations,UEFA Nations League,Denmark,Portugal,A,89da124e04dfe1ad
 2026-11-14,nations,CONCACAF Nations League,Sint Maarten,French Guiana,N,ad7c3cc73f9cd1c0
+2026-11-14,clubs,mexico,Monterrey,Gallos Blancos,A,96e0f0b46941a4cf
+2026-11-14,clubs,mexico,Gallos Blancos,Monterrey,H,4f968a37fad49a67
 2026-11-14,clubs,brazil,Vasco Da Gama,Chapecoense,A,fb57f68b48ff192b
 2026-11-14,clubs,brazil,Mirassol Futebol Clube,Atletico Mineiro,H,5c89c98990fa50e4
 2026-11-14,clubs,brazil,Chapecoense,Vasco Da Gama,H,28361d13ebaf5fef
@@ -587,8 +420,11 @@
 2026-11-13,nations,UEFA Nations League,Kazakhstan,Moldova,A,2f36b6bb1852c243
 2026-11-12,nations,UEFA Nations League,Latvia,Montenegro,A,c5f5bb3b350774d7
 2026-11-12,nations,CONCACAF Nations League,Bonaire,Cuba,A,fd71a444cd156632
-2026-11-09,clubs,norway,Vålerenga,Kristiansund,A,8fad1c65772c2b7f
 2026-11-09,clubs,norway,Kristiansund,Vålerenga,H,5260dc737d895765
+2026-11-09,clubs,mexico,Puebla FC,Gallos Blancos,A,2fb695df381e6f57
+2026-11-09,clubs,mexico,Guadalajara,Club Leon,A,b566ef8bf1e1f8ed
+2026-11-09,clubs,mexico,Gallos Blancos,Puebla FC,H,4f968a37fad49a67
+2026-11-09,clubs,mexico,Club Leon,Guadalajara,H,ab85b14bc604cddb
 2026-11-08,clubs,venezuela,Deportivo La Guaira,Carabobo FC,H,81153bfdb6b0b860
 2026-11-08,clubs,venezuela,Carabobo FC,Deportivo La Guaira,A,2e1d9dbfb087bb5d
 2026-11-08,clubs,ukraine,Shakhtar Donetsk,Dynamo Kyiv,H,339d7e950a19cf99
@@ -613,26 +449,17 @@
 2026-11-08,clubs,scotland,Celtic,Kilmarnock,H,5ff21c31a72bcce9
 2026-11-08,clubs,romania,Universitatea Craiova,CFR Cluj,A,e0bb4e87c178ad92
 2026-11-08,clubs,romania,CFR Cluj,Universitatea Craiova,H,55a4215e9696128b
-2026-11-08,clubs,portugal,Estrela,Benfica,H,d8d26fa34250bea9
-2026-11-08,clubs,portugal,Academico Viseu,Nacional,A,444ca89227bd3aa7
 2026-11-08,clubs,poland,Zagłębie Lubin,Lech Poznań,A,66af959a924485e0
 2026-11-08,clubs,poland,GKS Katowice,Jagiellonia Białystok,A,f1670c104e550513
 2026-11-08,clubs,norway,Viking,KFUM,H,806b8577467856de
 2026-11-08,clubs,norway,Tromsø,Bodø / Glimt,H,da70186f773dc516
-2026-11-08,clubs,norway,Sarpsborg 08,HamKam,A,efae28845ae06355
-2026-11-08,clubs,norway,Molde,Sandefjord,A,f741f37b8d106e08
 2026-11-08,clubs,norway,Lillestroem SK,Aalesunds FK,H,7d658f100b84d7f3
-2026-11-08,clubs,norway,KFUM,Viking,A,9976ebde09d9cb78
-2026-11-08,clubs,norway,HamKam,Sarpsborg 08,H,259e4541b3b36cf0
-2026-11-08,clubs,netherlands,SC Cambuur,PSV,H,b9346dbf5c8deca9
-2026-11-08,clubs,netherlands,PSV,SC Cambuur,A,4b6c2d05910d1733
-2026-11-08,clubs,netherlands,Heerenveen,Feyenoord,H,76fe9e070ba5ef91
-2026-11-08,clubs,netherlands,Groningen,AZ,A,e8808b6119febfdf
-2026-11-08,clubs,netherlands,AZ,Groningen,H,7662ff6cc56b76a5
 2026-11-08,clubs,mexico,Toluca,Monterrey,H,712ee17ac186499f
 2026-11-08,clubs,mexico,Tigres UANL,Cruz Azul,H,f9426e08b8575b9e
+2026-11-08,clubs,mexico,Pumas UNAM,Club América,H,53dc52f3c081cb09
 2026-11-08,clubs,mexico,Monterrey,Toluca,A,96e0f0b46941a4cf
 2026-11-08,clubs,mexico,Cruz Azul,Tigres UANL,A,85f0c386f73ae6d0
+2026-11-08,clubs,mexico,Club América,Pumas UNAM,A,d7c0498ffc908410
 2026-11-08,clubs,korea-republic,Ulsan HD,Seoul,A,46bba8a70599e0d5
 2026-11-08,clubs,korea-republic,Seoul,Ulsan HD,H,38670d9725b2b644
 2026-11-08,clubs,korea-republic,Pohang Steelers,Bucheon 1995,A,5cd91eca1ba5bc93
@@ -643,20 +470,9 @@
 2026-11-08,clubs,korea-republic,Bucheon 1995,Pohang Steelers,H,dabd8b0ee36ccb48
 2026-11-08,clubs,israel,Hapoel Tel Aviv,Hapoel Be'er Sheva,A,9217d3c4aee93e1a
 2026-11-08,clubs,israel,Hapoel Be'er Sheva,Hapoel Tel Aviv,H,8bd686daf84c6684
-2026-11-08,clubs,greece,Panathinaikos,Aep Iraklis FC,A,f590bb2f39f34480
-2026-11-08,clubs,greece,PAOK,Olympiakos Piraeus,A,f7b8af3fa00ec36f
-2026-11-08,clubs,greece,Olympiakos Piraeus,PAOK,H,91f4d40bc200edee
-2026-11-08,clubs,greece,OFI,Atromitos FC,H,eccd46878191cd90
-2026-11-08,clubs,greece,Levadiakos,AEK Athens,A,916ad417f10f6dc8
-2026-11-08,clubs,greece,Kalamata,Asteras Tripolis,A,01fa6e515df838e8
-2026-11-08,clubs,greece,Atromitos FC,OFI,A,117572160e687ba8
-2026-11-08,clubs,greece,Asteras Tripolis,Kalamata,H,cce055846967fd78
-2026-11-08,clubs,greece,Aep Iraklis FC,Panathinaikos,H,ca9e8e1a3e8ca699
-2026-11-08,clubs,greece,AEK Athens,Levadiakos,H,d3b80b14d90643e3
 2026-11-08,clubs,ecuador,LDU Quito,Barcelona SC,A,fca463d60e88acae
 2026-11-08,clubs,ecuador,Barcelona SC,LDU Quito,H,99659af057aff1bd
 2026-11-08,clubs,denmark,SønderjyskE,Midtjylland,A,3a0a481a954f8282
-2026-11-08,clubs,denmark,Randers,Nordsjælland,H,983e889a393873c7
 2026-11-08,clubs,denmark,Nordsjælland,Randers,A,3851c8b76a19326f
 2026-11-08,clubs,denmark,København,Brøndby,H,13555809ab935b53
 2026-11-08,clubs,denmark,Brøndby,København,A,0791c7761ef197dc
@@ -665,75 +481,53 @@
 2026-11-08,clubs,czech-republic,Viktoria Plzeň,Sparta Praha,H,426a5a75334bc4d8
 2026-11-08,clubs,czech-republic,Teplice,Pardubice,H,1eb8f618d53c89b8
 2026-11-08,clubs,czech-republic,Pardubice,Teplice,A,0c01d8c2bfbec77f
-2026-11-08,clubs,czech-republic,Mladá Boleslav,Jablonec,A,59b7231e63463f4a
 2026-11-08,clubs,czech-republic,Jablonec,Mladá Boleslav,H,b48f61003c6b650f
 2026-11-08,clubs,czech-republic,Artis Brno,Slavia Praha,A,f137c5b1ad07cbb2
 2026-11-08,clubs,croatia,Varaždin,Dinamo Zagreb,H,a8fd1b6bd31de04f
 2026-11-08,clubs,croatia,Dinamo Zagreb,Varaždin,A,4a4fac4b80fd2147
 2026-11-08,clubs,bulgaria,Levski Sofia,CSKA Sofia,H,9d30034c2a0948c6
 2026-11-08,clubs,bulgaria,CSKA Sofia,Levski Sofia,A,dac3a5dcc48cb13f
-2026-11-08,clubs,belgium,SV Zulte Waregem,Sint-Truiden,A,c41de94c18fc833a
-2026-11-08,clubs,belgium,Genk,Union Saint-Gilloise,A,ad7b32eab20a6be7
 2026-11-08,clubs,austria,WSG Wattens,Austria Wien,H,d48f3acaef6e3616
 2026-11-08,clubs,austria,Sturm Graz,Salzburg,H,611f269792360fe8
 2026-11-08,clubs,austria,Salzburg,Sturm Graz,A,27108673e530744a
-2026-11-08,clubs,austria,Rheindorf Altach,Hartberg,A,4b3ab1e859e27b09
 2026-11-08,clubs,austria,Hartberg,Rheindorf Altach,H,8ada9eeed4eb686c
-2026-11-08,clubs,austria,Austria Wien,WSG Wattens,A,ec0a842888b6374b
 2026-11-08,clubs,argentina,Newells Old Boys,Instituto Cordoba,A,b233742038e642d8
 2026-11-08,clubs,argentina,CA Lanus,Central Córdoba,A,db4d12ce3b71a210
-2026-11-07,clubs,switzerland,Young Boys,Luzern,A,f684f8becfff40e1
 2026-11-07,clubs,switzerland,Luzern,Young Boys,H,47c29af04375abe5
 2026-11-07,clubs,switzerland,Lausanne-Sport,Grasshoppers,A,dd7462b00afea2b6
-2026-11-07,clubs,switzerland,Grasshoppers,Lausanne-Sport,H,52de0be8c9d9ae6d
 2026-11-07,clubs,sweden,Vaesteras SK,Oergryte Is,A,a2c55ed4b3952889
 2026-11-07,clubs,sweden,Oergryte Is,Vaesteras SK,H,7363ebdfb630820d
 2026-11-07,clubs,sweden,GAIS,Degerfors,A,dac99f5281a8d1a7
 2026-11-07,clubs,sweden,Degerfors,GAIS,H,c697310dfa17e277
-2026-11-07,clubs,scotland,St. Mirren,Rangers,H,679b738462240c56
 2026-11-07,clubs,scotland,St. Johnstone,Dundee,H,887003275c4a5358
 2026-11-07,clubs,scotland,Rangers,St. Mirren,A,33cfe3facc380ec0
 2026-11-07,clubs,scotland,Motherwell,Dundee United,A,27dcca90496ed6ad
-2026-11-07,clubs,scotland,Hibernian,Aberdeen,A,a2f183d7010409e0
 2026-11-07,clubs,scotland,Dundee United,Motherwell,H,58c30694f2f91f0f
 2026-11-07,clubs,scotland,Dundee,St. Johnstone,A,f9eac41ce7ebf3b6
 2026-11-07,clubs,scotland,Aberdeen,Hibernian,H,39532e9287d35525
 2026-11-07,clubs,poland,Śląsk Wrocław,Piast Gliwice,H,95330177f25b148b
-2026-11-07,clubs,poland,Widzew Łódź,Pogoń Szczecin,H,03ef6d42141b49cd
 2026-11-07,clubs,poland,Piast Gliwice,Śląsk Wrocław,A,6d0628338aa5a5b0
 2026-11-07,clubs,norway,Ik Start,Rosenborg,A,a84d24821abe97f0
-2026-11-07,clubs,netherlands,Sbv Excelsior,Go Ahead Eagles,H,a52e8d7f45e78025
+2026-11-07,clubs,mexico,Pachuca,Atlas,A,809d3922e9901f1f
 2026-11-07,clubs,mexico,Necaxa,Club Tijuana,H,17d15461aa598c1d
 2026-11-07,clubs,mexico,Fc Juarez,Atletico San Luis,A,281e3dc04c33fde6
 2026-11-07,clubs,mexico,Club Tijuana,Necaxa,A,4c53bb5baf32c992
 2026-11-07,clubs,mexico,Atletico San Luis,Fc Juarez,H,bc75baa96a3053f1
+2026-11-07,clubs,mexico,Atlas,Pachuca,H,ea3a4a714ba55e0e
 2026-11-07,clubs,korea-republic,Jeju FC,Gwangju,H,74ba9e6a1ef9dc7e
 2026-11-07,clubs,korea-republic,Gwangju,Jeju FC,A,b05c1d05a9bbb222
 2026-11-07,clubs,korea-republic,Gimcheon Sangmu,Anyang,H,66a310dfae868a4c
 2026-11-07,clubs,korea-republic,Anyang,Gimcheon Sangmu,A,f92430dc7d486fe9
-2026-11-07,clubs,greece,Volos NFC,Kifisia,H,1dc3f5044c253147
-2026-11-07,clubs,greece,Panaitolikos,Aris,A,61a18606a38f9bfa
-2026-11-07,clubs,greece,Kifisia,Volos NFC,A,941d5883e665d823
-2026-11-07,clubs,greece,Aris,Panaitolikos,H,4c6589d723287c72
-2026-11-07,clubs,england-2,Lincoln City,Queens Park Rangers,A,3c9525e3393a2443
-2026-11-07,clubs,czech-republic,Slovácko,FC Fastav Zlin,A,e1b3f30ceac8d2b1
-2026-11-07,clubs,czech-republic,Slovan Liberec,Bohemians 1905,H,1fa729c9af42663e
 2026-11-07,clubs,czech-republic,Sigma Olomouc,Hradec Králové,A,64648ab43d848de3
 2026-11-07,clubs,czech-republic,Hradec Králové,Sigma Olomouc,H,7e05053c0ef70b70
 2026-11-07,clubs,czech-republic,FC Zbrojovka Brno,Baník Ostrava,H,d1b2ed3956972121
 2026-11-07,clubs,czech-republic,FC Fastav Zlin,Slovácko,H,277265fdcbca658d
 2026-11-07,clubs,czech-republic,Bohemians 1905,Slovan Liberec,A,cbb4011ddf2deaac
-2026-11-07,clubs,czech-republic,Baník Ostrava,FC Zbrojovka Brno,A,db6c68c76261420d
-2026-11-07,clubs,colombia,Independiente Medellín,Fortaleza,A,90b718976220bbef
-2026-11-07,clubs,colombia,Fortaleza,Independiente Medellín,H,652b7756111829ec
 2026-11-07,clubs,bulgaria,Ludogorets Razgrad,CSKA 1948 Sofia,H,7bb4f5ff9050feea
 2026-11-07,clubs,bulgaria,CSKA 1948 Sofia,Ludogorets Razgrad,A,0610e3c701b6c5cd
-2026-11-07,clubs,belgium,RAAL La Louvière,Cercle Brugge,H,2dcc2c1d71995fad
-2026-11-07,clubs,belgium,OH Leuven,Mechelen,H,364c1a8f9c9e77ec
 2026-11-07,clubs,austria,SV Ried,LASK,H,84a982ce815bd7e2
 2026-11-07,clubs,austria,LASK,SV Ried,A,2e118cda4102f945
 2026-11-07,clubs,austria,Grazer AK,Austria Lustenau,A,0b4bc600dea33039
-2026-11-07,clubs,austria,Austria Lustenau,Grazer AK,H,8aa44ad816a63e3b
 2026-11-07,clubs,argentina,Tigre,Sarmiento De Junin,H,6bf16ad846570630
 2026-11-07,clubs,argentina,Talleres Cordoba,Estudiantes,H,daa251e0846832fe
 2026-11-07,clubs,argentina,Independiente Rivadavia,Gimansia y Esgrima Mendoza,A,aeca1f34eb873894
@@ -745,15 +539,11 @@
 2026-11-07,clubs,argentina,Argentinos Juniors,Huracan,H,f028641ac27245ea
 2026-11-06,clubs,sweden,Hammarby,Elfsborg,H,cc10107c50768c44
 2026-11-06,clubs,sweden,Elfsborg,Hammarby,A,0683ee75e6df58af
-2026-11-06,clubs,poland,Wisla Plock,Motor Lublin,A,ec07453a46e3120a
 2026-11-06,clubs,poland,Wisla Krakow,Cracovia,H,442617a8e5b2e92f
-2026-11-06,clubs,poland,Motor Lublin,Wisla Plock,H,cf55cb1cbb764ca7
-2026-11-06,clubs,denmark,Silkeborg,Lyngby,H,e6a676dfd491936d
 2026-11-06,clubs,brazil,Fluminense RJ,EC Vitoria Ba,A,53056270aaecdfb2
 2026-11-06,clubs,brazil,EC Vitoria Ba,Fluminense RJ,H,8916546b20527891
 2026-11-06,clubs,brazil,EC Bahia,Cruzeiro EC,A,640a37ba02e889d8
 2026-11-06,clubs,brazil,Cruzeiro EC,EC Bahia,H,da339b286578ee91
-2026-11-06,clubs,belgium,Waasland Beveren,Standard Liège,A,4d776bdd473776ce
 2026-11-06,clubs,austria,Wolfsberger AC,Rapid,A,489338e7e51560ed
 2026-11-06,clubs,austria,Rapid,Wolfsberger AC,H,9e6d3bf81ac871b7
 2026-11-06,clubs,argentina,San Lorenzo,Platense,H,5844b712b1eff4c9
@@ -769,7 +559,6 @@
 2026-11-05,clubs,argentina,Gimnasia La Plata,Belgrano Cordoba,H,61a29b5e4284baa0
 2026-11-05,clubs,argentina,Belgrano Cordoba,Gimnasia La Plata,A,632de4c2ea48f353
 2026-11-05,clubs,argentina,Aldosivi,River Plate,H,4c1ebfb2f6964854
-2026-11-04,clubs,england-2,West Ham United,Cardiff City,A,c77255001a044529
 2026-11-04,clubs,czech-republic,Bohemians 1905,Artis Brno,A,cbb4011ddf2deaac
 2026-11-04,clubs,czech-republic,Artis Brno,Bohemians 1905,H,f137c5b1ad07cbb2
 2026-11-04,clubs,brazil,Vasco Da Gama,Atletico Paranaense,A,fb57f68b48ff192b
@@ -780,7 +569,6 @@
 2026-11-04,clubs,brazil,Atletico Paranaense,Vasco Da Gama,H,b9618e801b5c1f33
 2026-11-03,clubs,sweden,Sirius,Halmstad,H,10ee2c4030f70369
 2026-11-03,clubs,sweden,Halmstad,Sirius,A,79577687b7cdf188
-2026-11-03,clubs,england-2,Lincoln City,Watford FC,A,3c9525e3393a2443
 2026-11-03,clubs,brazil,Mirassol Futebol Clube,Chapecoense,A,5c89c98990fa50e4
 2026-11-03,clubs,brazil,Chapecoense,Mirassol Futebol Clube,H,28361d13ebaf5fef
 2026-11-03,clubs,argentina,Independiente Rivadavia,CA Banfield,H,aeca1f34eb873894
@@ -796,10 +584,8 @@
 2026-11-02,clubs,romania,FCSB,FC Universitatea Cluj,A,61f61d9c3b2878c0
 2026-11-02,clubs,romania,FC Universitatea Cluj,FCSB,H,7a4cca8929b6e4e3
 2026-11-02,clubs,poland,Zagłębie Lubin,Korona Kielce,H,66af959a924485e0
-2026-11-02,clubs,greece,Volos NFC,Atromitos FC,A,1dc3f5044c253147
-2026-11-02,clubs,greece,Kalamata,Aep Iraklis FC,H,01fa6e515df838e8
-2026-11-02,clubs,greece,Atromitos FC,Volos NFC,H,117572160e687ba8
-2026-11-02,clubs,greece,Aep Iraklis FC,Kalamata,A,ca9e8e1a3e8ca699
+2026-11-02,clubs,mexico,Cruz Azul,Club Leon,H,85f0c386f73ae6d0
+2026-11-02,clubs,mexico,Club Leon,Cruz Azul,A,ab85b14bc604cddb
 2026-11-02,clubs,denmark,SønderjyskE,København,H,3a0a481a954f8282
 2026-11-02,clubs,denmark,København,SønderjyskE,A,13555809ab935b53
 2026-11-02,clubs,brazil,Santos FC,Bragantino,A,710b6dc59f2c667c
@@ -824,18 +610,10 @@
 2026-11-01,clubs,sweden,Brommapojkarna,Vaesteras SK,A,1f5a5c1e545e4bc6
 2026-11-01,clubs,scotland,Falkirk FC,Celtic,H,13c751973e4b346a
 2026-11-01,clubs,scotland,Celtic,Falkirk FC,A,5ff21c31a72bcce9
-2026-11-01,clubs,portugal,Academico Viseu,Rio Ave,H,444ca89227bd3aa7
-2026-11-01,clubs,norway,Vålerenga,Tromsø,H,8fad1c65772c2b7f
 2026-11-01,clubs,norway,Tromsø,Vålerenga,A,da70186f773dc516
-2026-11-01,clubs,norway,Sarpsborg 08,Kristiansund,H,efae28845ae06355
-2026-11-01,clubs,norway,Molde,Brann,A,f741f37b8d106e08
 2026-11-01,clubs,norway,Lillestroem SK,Ik Start,A,7d658f100b84d7f3
 2026-11-01,clubs,norway,Kristiansund,Sarpsborg 08,A,5260dc737d895765
-2026-11-01,clubs,norway,KFUM,HamKam,H,9976ebde09d9cb78
 2026-11-01,clubs,norway,Ik Start,Lillestroem SK,H,a84d24821abe97f0
-2026-11-01,clubs,norway,HamKam,KFUM,A,259e4541b3b36cf0
-2026-11-01,clubs,netherlands,Sbv Excelsior,FC Twente,H,a52e8d7f45e78025
-2026-11-01,clubs,netherlands,FC Twente,Sbv Excelsior,A,6dedc271b0356e80
 2026-11-01,clubs,mexico,Toluca,Club América,A,712ee17ac186499f
 2026-11-01,clubs,mexico,Santos Laguna,Necaxa,H,bea3b3ce3ffe76ad
 2026-11-01,clubs,mexico,Necaxa,Santos Laguna,A,17d15461aa598c1d
@@ -852,73 +630,45 @@
 2026-11-01,clubs,korea-republic,Anyang,Bucheon 1995,H,f92430dc7d486fe9
 2026-11-01,clubs,hungary,Paks,Ferencváros,A,0adf233c2124652a
 2026-11-01,clubs,hungary,Ferencváros,Paks,H,91eb5999f9cb9483
-2026-11-01,clubs,greece,Panathinaikos,AEK Athens,H,f590bb2f39f34480
-2026-11-01,clubs,greece,Panaitolikos,OFI,H,61a18606a38f9bfa
-2026-11-01,clubs,greece,PAOK,Asteras Tripolis,H,f7b8af3fa00ec36f
-2026-11-01,clubs,greece,OFI,Panaitolikos,A,eccd46878191cd90
-2026-11-01,clubs,greece,Levadiakos,Aris,H,916ad417f10f6dc8
-2026-11-01,clubs,greece,Asteras Tripolis,PAOK,A,cce055846967fd78
-2026-11-01,clubs,greece,Aris,Levadiakos,A,4c6589d723287c72
-2026-11-01,clubs,greece,AEK Athens,Panathinaikos,A,d3b80b14d90643e3
 2026-11-01,clubs,ecuador,LDU Quito,Independiente Valle,A,fca463d60e88acae
 2026-11-01,clubs,ecuador,Independiente Valle,LDU Quito,H,e2215c77d5099c74
-2026-11-01,clubs,denmark,Silkeborg,Odense Bk,A,e6a676dfd491936d
 2026-11-01,clubs,denmark,Nordsjælland,Midtjylland,H,3851c8b76a19326f
 2026-11-01,clubs,denmark,Midtjylland,Nordsjælland,A,ac702f6b267a829b
 2026-11-01,clubs,denmark,Brøndby,AGF,H,0791c7761ef197dc
 2026-11-01,clubs,denmark,AGF,Brøndby,A,2fa524ac77a51a1d
 2026-11-01,clubs,czech-republic,Viktoria Plzeň,Baník Ostrava,A,426a5a75334bc4d8
-2026-11-01,clubs,czech-republic,Mladá Boleslav,Hradec Králové,H,59b7231e63463f4a
 2026-11-01,clubs,czech-republic,Hradec Králové,Mladá Boleslav,A,7e05053c0ef70b70
 2026-11-01,clubs,czech-republic,Bohemians 1905,Sparta Praha,H,cbb4011ddf2deaac
-2026-11-01,clubs,czech-republic,Baník Ostrava,Viktoria Plzeň,H,db6c68c76261420d
 2026-11-01,clubs,croatia,Varaždin,Rijeka,A,a8fd1b6bd31de04f
 2026-11-01,clubs,croatia,Rijeka,Varaždin,H,738f56ffbe1c027f
-2026-11-01,clubs,belgium,Sint-Truiden,OH Leuven,H,3119587a6136815d
-2026-11-01,clubs,belgium,RAAL La Louvière,Sporting Charleroi,A,2dcc2c1d71995fad
-2026-11-01,clubs,belgium,OH Leuven,Sint-Truiden,A,364c1a8f9c9e77ec
-2026-11-01,clubs,belgium,Cercle Brugge,Antwerp,H,674b78fce4219037
 2026-11-01,clubs,austria,Salzburg,Austria Lustenau,H,27108673e530744a
 2026-11-01,clubs,austria,Rapid,Austria Wien,A,9e6d3bf81ac871b7
-2026-11-01,clubs,austria,Austria Wien,Rapid,H,ec0a842888b6374b
-2026-11-01,clubs,austria,Austria Lustenau,Salzburg,A,8aa44ad816a63e3b
 2026-11-01,clubs,argentina,Newells Old Boys,Union De Santa Fe,H,b233742038e642d8
 2026-11-01,clubs,argentina,Gimansia y Esgrima Mendoza,CA Lanus,A,71f49b0b9be48d8a
 2026-11-01,clubs,argentina,CA Lanus,Gimansia y Esgrima Mendoza,H,db4d12ce3b71a210
 2026-11-01,clubs,argentina,Belgrano Cordoba,Barracas Central,H,632de4c2ea48f353
 2026-11-01,clubs,argentina,Barracas Central,Belgrano Cordoba,A,cfca7e97ce743db4
 2026-10-31,clubs,switzerland,Luzern,Sion,H,47c29af04375abe5
-2026-10-31,clubs,switzerland,Grasshoppers,Vaduz,H,52de0be8c9d9ae6d
-2026-10-31,clubs,scotland,St. Mirren,Motherwell,A,679b738462240c56
 2026-10-31,clubs,scotland,St. Johnstone,Kilmarnock,A,887003275c4a5358
 2026-10-31,clubs,scotland,Motherwell,St. Mirren,H,27dcca90496ed6ad
 2026-10-31,clubs,scotland,Kilmarnock,St. Johnstone,H,16715e1d86d23c13
 2026-10-31,clubs,saudi-arabia,Al Taawoun,Al Ettifaq,H,39febe0878a1ef16
-2026-10-31,clubs,saudi-arabia,Al Hilal FC,Al Fateh,H,052c0f54e1a5186a
-2026-10-31,clubs,saudi-arabia,Al Fayha,Al Faisaly,H,9a75ba2f405a1f39
-2026-10-31,clubs,saudi-arabia,Al Fateh,Al Hilal FC,A,116bb20e9c116df2
 2026-10-31,clubs,saudi-arabia,Al Faisaly,Al Fayha,A,940ab2d0a3638245
-2026-10-31,clubs,saudi-arabia,Al Ettifaq,Al Taawoun,A,90995339e5304bc3
-2026-10-31,clubs,portugal,Estrela,Moreirense,A,d8d26fa34250bea9
-2026-10-31,clubs,portugal,Estoril,Porto,A,fa7060c18dda4e89
-2026-10-31,clubs,poland,Wisla Plock,Piast Gliwice,H,ec07453a46e3120a
 2026-10-31,clubs,poland,Wisla Krakow,Lech Poznań,A,442617a8e5b2e92f
-2026-10-31,clubs,poland,Widzew Łódź,GKS Katowice,A,03ef6d42141b49cd
 2026-10-31,clubs,poland,Piast Gliwice,Wisla Plock,A,6d0628338aa5a5b0
 2026-10-31,clubs,poland,GKS Katowice,Widzew Łódź,H,f1670c104e550513
-2026-10-31,clubs,netherlands,SC Cambuur,Go Ahead Eagles,H,b9346dbf5c8deca9
-2026-10-31,clubs,netherlands,PSV,Willem II,H,4b6c2d05910d1733
-2026-10-31,clubs,netherlands,Heerenveen,NEC Nijmegen,H,76fe9e070ba5ef91
-2026-10-31,clubs,netherlands,AZ,Ajax,A,7662ff6cc56b76a5
 2026-10-31,clubs,mexico,Tigres UANL,Pachuca,A,f9426e08b8575b9e
+2026-10-31,clubs,mexico,Pumas UNAM,Puebla FC,A,53dc52f3c081cb09
+2026-10-31,clubs,mexico,Puebla FC,Pumas UNAM,H,2fb695df381e6f57
 2026-10-31,clubs,mexico,Pachuca,Tigres UANL,H,809d3922e9901f1f
+2026-10-31,clubs,mexico,Gallos Blancos,Fc Juarez,A,4f968a37fad49a67
+2026-10-31,clubs,mexico,Fc Juarez,Gallos Blancos,H,281e3dc04c33fde6
+2026-10-31,clubs,mexico,Atletico San Luis,Atlas,H,bc75baa96a3053f1
+2026-10-31,clubs,mexico,Atlas,Atletico San Luis,A,ea3a4a714ba55e0e
 2026-10-31,clubs,korea-republic,Jeonbuk Motors,Daejeon Hana Citizen,H,b0f7a9d74ff455f4
 2026-10-31,clubs,korea-republic,Gwangju,Gimcheon Sangmu,H,b05c1d05a9bbb222
 2026-10-31,clubs,korea-republic,Gimcheon Sangmu,Gwangju,A,66a310dfae868a4c
 2026-10-31,clubs,korea-republic,Daejeon Hana Citizen,Jeonbuk Motors,A,0cecb9ad797a1c70
-2026-10-31,clubs,greece,Olympiakos Piraeus,Kifisia,A,91f4d40bc200edee
-2026-10-31,clubs,greece,Kifisia,Olympiakos Piraeus,H,941d5883e665d823
-2026-10-31,clubs,england-2,Lincoln City,Birmingham City,H,3c9525e3393a2443
 2026-10-31,clubs,egypt,ZED FC,Ceramica Cleopatra,A,676a931cd8d15693
 2026-10-31,clubs,egypt,Smouha,Petrojet,A,45318108fcd24fc2
 2026-10-31,clubs,egypt,Petrojet,Smouha,H,2e10962fa35372bd
@@ -926,8 +676,6 @@
 2026-10-31,clubs,egypt,Ceramica Cleopatra,ZED FC,H,d4048900a854e2e6
 2026-10-31,clubs,egypt,Abou Qir Fertilizers,Ghazl El Mehalla,H,c3a6530284ef1c05
 2026-10-31,clubs,czech-republic,Teplice,Slovácko,A,1eb8f618d53c89b8
-2026-10-31,clubs,czech-republic,Slovácko,Teplice,H,e1b3f30ceac8d2b1
-2026-10-31,clubs,czech-republic,Slovan Liberec,Pardubice,A,1fa729c9af42663e
 2026-10-31,clubs,czech-republic,Sigma Olomouc,FC Zbrojovka Brno,H,64648ab43d848de3
 2026-10-31,clubs,czech-republic,Pardubice,Slovan Liberec,H,0c01d8c2bfbec77f
 2026-10-31,clubs,czech-republic,Jablonec,Slavia Praha,H,b48f61003c6b650f
@@ -938,11 +686,8 @@
 2026-10-31,clubs,cyprus,Apollon,Pafos,H,6e38d2d68a1f27a2
 2026-10-31,clubs,brazil,EC Vitoria Ba,Coritiba FC,A,8916546b20527891
 2026-10-31,clubs,brazil,Coritiba FC,EC Vitoria Ba,H,cd59b735ed981c13
-2026-10-31,clubs,belgium,Waasland Beveren,Union Saint-Gilloise,H,4d776bdd473776ce
-2026-10-31,clubs,belgium,Genk,Mechelen,A,ad7b32eab20a6be7
 2026-10-31,clubs,austria,WSG Wattens,LASK,A,d48f3acaef6e3616
 2026-10-31,clubs,austria,SV Ried,Rheindorf Altach,A,84a982ce815bd7e2
-2026-10-31,clubs,austria,Rheindorf Altach,SV Ried,H,4b3ab1e859e27b09
 2026-10-31,clubs,austria,LASK,WSG Wattens,H,2e118cda4102f945
 2026-10-31,clubs,argentina,Talleres Cordoba,Deportivo Riestra,A,daa251e0846832fe
 2026-10-31,clubs,argentina,San Lorenzo,Velez Sarsfield,A,5844b712b1eff4c9
@@ -950,12 +695,7 @@
 2026-10-31,clubs,argentina,Deportivo Riestra,Talleres Cordoba,H,ddf0406d8ac53b60
 2026-10-31,clubs,argentina,Aldosivi,Racing Club,A,4c1ebfb2f6964854
 2026-10-30,clubs,saudi-arabia,NEOM,Al Diriyah,A,a6663f27db4cb1eb
-2026-10-30,clubs,saudi-arabia,Al Shabab,Al Ahli,H,7e0ef9e456368efe
-2026-10-30,clubs,saudi-arabia,Al Ittihad,Abha,A,f114396fe6d9a0f5
 2026-10-30,clubs,saudi-arabia,Al Diriyah,NEOM,H,e6e13ecf6f0ec477
-2026-10-30,clubs,saudi-arabia,Al Ahli,Al Shabab,A,f5bf4cf9305a12c1
-2026-10-30,clubs,saudi-arabia,Abha,Al Ittihad,H,b229a4ffef98093e
-2026-10-30,clubs,poland,Motor Lublin,Cracovia,A,cf55cb1cbb764ca7
 2026-10-30,clubs,norway,Viking,Bodø / Glimt,A,806b8577467856de
 2026-10-30,clubs,egypt,El Gouna,Asyut Petroleum,A,db9537d1c3f03bbe
 2026-10-30,clubs,egypt,El Geish,Al Ittihad,A,44f3050f8c2e148b
@@ -963,12 +703,10 @@
 2026-10-30,clubs,egypt,Asyut Petroleum,El Gouna,H,9e71dd65a2a9ce4c
 2026-10-30,clubs,egypt,Al Qanah,ENPPI,H,1ee3de5382de6aef
 2026-10-30,clubs,egypt,Al Ittihad,El Geish,H,720e874a66cf74e7
-2026-10-30,clubs,denmark,Randers,Lyngby,A,983e889a393873c7
 2026-10-30,clubs,brazil,Mirassol Futebol Clube,Corinthians SP,A,5c89c98990fa50e4
 2026-10-30,clubs,brazil,Gremio Porto Alegre,Atletico Paranaense,H,61be7f7b9d5da9e8
 2026-10-30,clubs,brazil,Corinthians SP,Mirassol Futebol Clube,H,8b493642e3176f90
 2026-10-30,clubs,brazil,Atletico Paranaense,Gremio Porto Alegre,A,b9618e801b5c1f33
-2026-10-30,clubs,belgium,SV Zulte Waregem,Club Brugge,H,c41de94c18fc833a
 2026-10-30,clubs,austria,Hartberg,Grazer AK,A,8ada9eeed4eb686c
 2026-10-30,clubs,austria,Grazer AK,Hartberg,H,0b4bc600dea33039
 2026-10-30,clubs,argentina,Tigre,Huracan,A,6bf16ad846570630
@@ -980,10 +718,6 @@
 2026-10-29,clubs,sweden,Kalmar Ff,GAIS,H,46037b11ad671fba
 2026-10-29,clubs,sweden,Hammarby,Sirius,H,cc10107c50768c44
 2026-10-29,clubs,sweden,GAIS,Kalmar Ff,A,dac99f5281a8d1a7
-2026-10-29,clubs,saudi-arabia,Al-Qadsiah,Al Riyadh,A,7f53f3d387f2f77c
-2026-10-29,clubs,saudi-arabia,Al Riyadh,Al-Qadsiah,H,49cf23ad19477c71
-2026-10-29,clubs,saudi-arabia,Al Nassr,Al Kholood,H,cbc34d42ae874bab
-2026-10-29,clubs,saudi-arabia,Al Khaleej,Al Hazm,H,63db8cf9fa9508e6
 2026-10-29,clubs,saudi-arabia,Al Hazm,Al Khaleej,A,330159690153105e
 2026-10-29,clubs,peru,Sporting Cristal,Alianza Lima,H,0dbb039eba349655
 2026-10-29,clubs,peru,Alianza Lima,Sporting Cristal,A,d8ebf01860df0f69
@@ -1011,12 +745,10 @@
 2026-10-28,clubs,sweden,Djurgården,IFK Göteborg,A,42f3994b19fdb64b
 2026-10-28,clubs,sweden,Degerfors,Vaesteras SK,H,c697310dfa17e277
 2026-10-28,clubs,sweden,Brommapojkarna,Häcken,H,1f5a5c1e545e4bc6
-2026-10-28,clubs,scotland,St. Mirren,Hibernian,H,679b738462240c56
 2026-10-28,clubs,scotland,St. Johnstone,Motherwell,H,887003275c4a5358
 2026-10-28,clubs,scotland,Rangers,Hearts,A,33cfe3facc380ec0
 2026-10-28,clubs,scotland,Motherwell,St. Johnstone,A,27dcca90496ed6ad
 2026-10-28,clubs,scotland,Kilmarnock,Dundee,A,16715e1d86d23c13
-2026-10-28,clubs,scotland,Hibernian,St. Mirren,A,a2f183d7010409e0
 2026-10-28,clubs,scotland,Hearts,Rangers,H,c86386cee80a8ac1
 2026-10-28,clubs,scotland,Falkirk FC,Aberdeen,A,13c751973e4b346a
 2026-10-28,clubs,scotland,Dundee United,Celtic,A,58c30694f2f91f0f
@@ -1042,6 +774,8 @@
 2026-10-27,clubs,argentina,Argentinos Juniors,Independiente Rivadavia,H,f028641ac27245ea
 2026-10-26,clubs,mexico,Santos Laguna,Club Tijuana,A,bea3b3ce3ffe76ad
 2026-10-26,clubs,mexico,Pachuca,Club América,A,809d3922e9901f1f
+2026-10-26,clubs,mexico,Gallos Blancos,Cruz Azul,H,4f968a37fad49a67
+2026-10-26,clubs,mexico,Cruz Azul,Gallos Blancos,A,85f0c386f73ae6d0
 2026-10-26,clubs,mexico,Club Tijuana,Santos Laguna,H,4c53bb5baf32c992
 2026-10-26,clubs,mexico,Club América,Pachuca,H,d7c0498ffc908410
 2026-10-26,clubs,denmark,Odense Bk,København,A,c39dcee128c93ca8
@@ -1059,56 +793,34 @@
 2026-10-26,clubs,argentina,Barracas Central,Estudiantes RC,H,cfca7e97ce743db4
 2026-10-25,clubs,switzerland,Sion,Lausanne-Sport,H,dbc100d0ca161cb1
 2026-10-25,clubs,switzerland,Lausanne-Sport,Sion,A,dd7462b00afea2b6
-2026-10-25,clubs,switzerland,Grasshoppers,Basel,A,52de0be8c9d9ae6d
 2026-10-25,clubs,switzerland,Basel,Grasshoppers,H,714997fe6a44e9ef
 2026-10-25,clubs,sweden,Mjällby,Hammarby,H,7e08045d962fc2de
 2026-10-25,clubs,sweden,IFK Göteborg,GAIS,A,dba59b9581effe9e
 2026-10-25,clubs,sweden,Hammarby,Mjällby,A,cc10107c50768c44
 2026-10-25,clubs,sweden,GAIS,IFK Göteborg,H,dac99f5281a8d1a7
 2026-10-25,clubs,scotland,Motherwell,Hearts,H,27dcca90496ed6ad
-2026-10-25,clubs,scotland,Hibernian,Celtic,H,a2f183d7010409e0
 2026-10-25,clubs,scotland,Hearts,Motherwell,A,c86386cee80a8ac1
 2026-10-25,clubs,scotland,Celtic,Hibernian,A,5ff21c31a72bcce9
-2026-10-25,clubs,portugal,Estoril,Moreirense,H,fa7060c18dda4e89
-2026-10-25,clubs,portugal,Academico Viseu,Sporting CP,A,444ca89227bd3aa7
-2026-10-25,clubs,poland,Wisla Plock,Jagiellonia Białystok,A,ec07453a46e3120a
 2026-10-25,clubs,norway,Viking,Tromsø,H,806b8577467856de
 2026-10-25,clubs,norway,Tromsø,Viking,A,da70186f773dc516
-2026-10-25,clubs,norway,Sarpsborg 08,Aalesunds FK,H,efae28845ae06355
-2026-10-25,clubs,norway,Molde,Fredrikstad,H,f741f37b8d106e08
 2026-10-25,clubs,norway,Lillestroem SK,Brann,H,7d658f100b84d7f3
 2026-10-25,clubs,norway,Kristiansund,KFUM,H,5260dc737d895765
-2026-10-25,clubs,norway,KFUM,Kristiansund,A,9976ebde09d9cb78
 2026-10-25,clubs,norway,Ik Start,Sandefjord,H,a84d24821abe97f0
-2026-10-25,clubs,netherlands,Sbv Excelsior,Fortuna Sittard,A,a52e8d7f45e78025
-2026-10-25,clubs,netherlands,PSV,Feyenoord,H,4b6c2d05910d1733
-2026-10-25,clubs,netherlands,Fortuna Sittard,Sbv Excelsior,H,9ad4501e95ba8a15
-2026-10-25,clubs,netherlands,FC Twente,AZ,A,6dedc271b0356e80
-2026-10-25,clubs,netherlands,AZ,FC Twente,H,7662ff6cc56b76a5
+2026-10-25,clubs,mexico,Tigres UANL,Pumas UNAM,A,f9426e08b8575b9e
+2026-10-25,clubs,mexico,Pumas UNAM,Tigres UANL,H,53dc52f3c081cb09
+2026-10-25,clubs,mexico,Puebla FC,Atlas,A,2fb695df381e6f57
 2026-10-25,clubs,mexico,Monterrey,Guadalajara,H,96e0f0b46941a4cf
 2026-10-25,clubs,mexico,Guadalajara,Monterrey,A,b566ef8bf1e1f8ed
-2026-10-25,clubs,greece,Volos NFC,Panathinaikos,H,1dc3f5044c253147
-2026-10-25,clubs,greece,Panathinaikos,Volos NFC,A,f590bb2f39f34480
-2026-10-25,clubs,greece,PAOK,OFI,A,f7b8af3fa00ec36f
-2026-10-25,clubs,greece,Olympiakos Piraeus,Kalamata,H,91f4d40bc200edee
-2026-10-25,clubs,greece,OFI,PAOK,H,eccd46878191cd90
-2026-10-25,clubs,greece,Kalamata,Olympiakos Piraeus,A,01fa6e515df838e8
-2026-10-25,clubs,greece,Atromitos FC,Aris,A,117572160e687ba8
-2026-10-25,clubs,greece,Aris,Atromitos FC,H,4c6589d723287c72
+2026-10-25,clubs,mexico,Atlas,Puebla FC,H,ea3a4a714ba55e0e
 2026-10-25,clubs,denmark,Viborg,AGF,A,261c4724ee974fad
-2026-10-25,clubs,denmark,Silkeborg,Nordsjælland,H,e6a676dfd491936d
 2026-10-25,clubs,denmark,Nordsjælland,Silkeborg,A,3851c8b76a19326f
 2026-10-25,clubs,denmark,AGF,Viborg,H,2fa524ac77a51a1d
 2026-10-25,clubs,czech-republic,Viktoria Plzeň,Pardubice,H,426a5a75334bc4d8
-2026-10-25,clubs,czech-republic,Slovácko,Sparta Praha,A,e1b3f30ceac8d2b1
 2026-10-25,clubs,czech-republic,Pardubice,Viktoria Plzeň,A,0c01d8c2bfbec77f
 2026-10-25,clubs,czech-republic,Jablonec,Hradec Králové,A,b48f61003c6b650f
 2026-10-25,clubs,czech-republic,Hradec Králové,Jablonec,H,7e05053c0ef70b70
 2026-10-25,clubs,brazil,Santos FC,EC Bahia,H,710b6dc59f2c667c
 2026-10-25,clubs,brazil,EC Bahia,Santos FC,A,640a37ba02e889d8
-2026-10-25,clubs,belgium,Sint-Truiden,Club Brugge,A,3119587a6136815d
-2026-10-25,clubs,belgium,Genk,Standard Liège,H,ad7b32eab20a6be7
-2026-10-25,clubs,belgium,Cercle Brugge,Union Saint-Gilloise,A,674b78fce4219037
 2026-10-25,clubs,austria,Salzburg,LASK,A,27108673e530744a
 2026-10-25,clubs,austria,SV Ried,Sturm Graz,A,84a982ce815bd7e2
 2026-10-25,clubs,austria,LASK,Salzburg,H,2e118cda4102f945
@@ -1126,7 +838,6 @@
 2026-10-24,clubs,sweden,Degerfors,Häcken,A,c697310dfa17e277
 2026-10-24,clubs,sweden,Brommapojkarna,Kalmar Ff,A,1f5a5c1e545e4bc6
 2026-10-24,clubs,sweden,AIK,Sirius,A,1d411c62cce52ffe
-2026-10-24,clubs,scotland,St. Mirren,Dundee,H,679b738462240c56
 2026-10-24,clubs,scotland,St. Johnstone,Rangers,A,887003275c4a5358
 2026-10-24,clubs,scotland,Rangers,St. Johnstone,H,33cfe3facc380ec0
 2026-10-24,clubs,scotland,Kilmarnock,Falkirk FC,A,16715e1d86d23c13
@@ -1136,20 +847,14 @@
 2026-10-24,clubs,scotland,Aberdeen,Dundee United,A,39532e9287d35525
 2026-10-24,clubs,saudi-arabia,NEOM,Abha,H,a6663f27db4cb1eb
 2026-10-24,clubs,saudi-arabia,Al Taawoun,Al Riyadh,A,39febe0878a1ef16
-2026-10-24,clubs,saudi-arabia,Al Riyadh,Al Taawoun,H,49cf23ad19477c71
-2026-10-24,clubs,saudi-arabia,Al Ettifaq,Al Kholood,A,90995339e5304bc3
 2026-10-24,clubs,saudi-arabia,Abha,NEOM,A,b229a4ffef98093e
-2026-10-24,clubs,romania,FCSB,Rapid,H,61f61d9c3b2878c0
-2026-10-24,clubs,portugal,Estrela,Casa Pia,H,d8d26fa34250bea9
 2026-10-24,clubs,poland,Wisla Krakow,Raków Częstochowa,H,442617a8e5b2e92f
 2026-10-24,clubs,poland,Piast Gliwice,Cracovia,H,6d0628338aa5a5b0
 2026-10-24,clubs,poland,GKS Katowice,Korona Kielce,A,f1670c104e550513
-2026-10-24,clubs,norway,Vålerenga,Bodø / Glimt,A,8fad1c65772c2b7f
-2026-10-24,clubs,norway,HamKam,Rosenborg,H,259e4541b3b36cf0
-2026-10-24,clubs,netherlands,SC Cambuur,Willem II,A,b9346dbf5c8deca9
-2026-10-24,clubs,netherlands,Heerenveen,ADO Den Haag,A,76fe9e070ba5ef91
+2026-10-24,clubs,mexico,Toluca,Club Leon,A,712ee17ac186499f
 2026-10-24,clubs,mexico,Necaxa,Fc Juarez,H,17d15461aa598c1d
 2026-10-24,clubs,mexico,Fc Juarez,Necaxa,A,281e3dc04c33fde6
+2026-10-24,clubs,mexico,Club Leon,Toluca,H,ab85b14bc604cddb
 2026-10-24,clubs,korea-republic,Ulsan HD,Pohang Steelers,H,46bba8a70599e0d5
 2026-10-24,clubs,korea-republic,Seoul,Gangwon,H,38670d9725b2b644
 2026-10-24,clubs,korea-republic,Pohang Steelers,Ulsan HD,A,5cd91eca1ba5bc93
@@ -1162,16 +867,8 @@
 2026-10-24,clubs,korea-republic,Daejeon Hana Citizen,Gimcheon Sangmu,A,0cecb9ad797a1c70
 2026-10-24,clubs,korea-republic,Bucheon 1995,Gwangju,H,dabd8b0ee36ccb48
 2026-10-24,clubs,korea-republic,Anyang,Jeonbuk Motors,H,f92430dc7d486fe9
-2026-10-24,clubs,greece,Panaitolikos,AEK Athens,A,61a18606a38f9bfa
-2026-10-24,clubs,greece,Levadiakos,Asteras Tripolis,A,916ad417f10f6dc8
-2026-10-24,clubs,greece,Kifisia,Aep Iraklis FC,A,941d5883e665d823
-2026-10-24,clubs,greece,Asteras Tripolis,Levadiakos,H,cce055846967fd78
-2026-10-24,clubs,greece,Aep Iraklis FC,Kifisia,H,ca9e8e1a3e8ca699
-2026-10-24,clubs,greece,AEK Athens,Panaitolikos,H,d3b80b14d90643e3
-2026-10-24,clubs,england-2,Lincoln City,Burnley FC,H,3c9525e3393a2443
 2026-10-24,clubs,czech-republic,Teplice,Artis Brno,H,1eb8f618d53c89b8
 2026-10-24,clubs,czech-republic,Sigma Olomouc,FC Fastav Zlin,A,64648ab43d848de3
-2026-10-24,clubs,czech-republic,Mladá Boleslav,Slavia Praha,A,59b7231e63463f4a
 2026-10-24,clubs,czech-republic,FC Zbrojovka Brno,Bohemians 1905,H,d1b2ed3956972121
 2026-10-24,clubs,czech-republic,FC Fastav Zlin,Sigma Olomouc,H,277265fdcbca658d
 2026-10-24,clubs,czech-republic,Bohemians 1905,FC Zbrojovka Brno,A,cbb4011ddf2deaac
@@ -1188,16 +885,11 @@
 2026-10-24,clubs,brazil,Bragantino,Se Palmeiras,A,a4ec6a34c85e8fb8
 2026-10-24,clubs,brazil,Botafogo RJ,Internacional,A,765e98376a467b33
 2026-10-24,clubs,brazil,Atletico Paranaense,EC Vitoria Ba,A,b9618e801b5c1f33
-2026-10-24,clubs,belgium,Waasland Beveren,Westerlo,A,4d776bdd473776ce
-2026-10-24,clubs,belgium,SV Zulte Waregem,RAAL La Louvière,A,c41de94c18fc833a
-2026-10-24,clubs,belgium,RAAL La Louvière,SV Zulte Waregem,H,2dcc2c1d71995fad
-2026-10-24,clubs,belgium,OH Leuven,Lommel SK,H,364c1a8f9c9e77ec
 2026-10-24,clubs,austria,Wolfsberger AC,Hartberg,A,489338e7e51560ed
 2026-10-24,clubs,austria,WSG Wattens,Grazer AK,H,d48f3acaef6e3616
 2026-10-24,clubs,austria,Rapid,Austria Lustenau,H,9e6d3bf81ac871b7
 2026-10-24,clubs,austria,Hartberg,Wolfsberger AC,H,8ada9eeed4eb686c
 2026-10-24,clubs,austria,Grazer AK,WSG Wattens,A,0b4bc600dea33039
-2026-10-24,clubs,austria,Austria Lustenau,Rapid,A,8aa44ad816a63e3b
 2026-10-24,clubs,argentina,Tigre,Atlético Tucumán,H,6bf16ad846570630
 2026-10-24,clubs,argentina,Talleres Cordoba,Defensa Y Justicia,H,daa251e0846832fe
 2026-10-24,clubs,argentina,San Lorenzo,Newells Old Boys,H,5844b712b1eff4c9
@@ -1210,28 +902,31 @@
 2026-10-23,clubs,sweden,Malmö FF,Elfsborg,A,da07fb8120185a5c
 2026-10-23,clubs,sweden,Halmstad,Vaesteras SK,A,79577687b7cdf188
 2026-10-23,clubs,sweden,Elfsborg,Malmö FF,H,0683ee75e6df58af
-2026-10-23,clubs,saudi-arabia,Al-Qadsiah,Al Hilal FC,H,7f53f3d387f2f77c
-2026-10-23,clubs,saudi-arabia,Al Nassr,Al Faisaly,A,cbc34d42ae874bab
-2026-10-23,clubs,saudi-arabia,Al Khaleej,Al Ahli,A,63db8cf9fa9508e6
-2026-10-23,clubs,saudi-arabia,Al Ittihad,Al Diriyah,H,f114396fe6d9a0f5
-2026-10-23,clubs,saudi-arabia,Al Hilal FC,Al-Qadsiah,A,052c0f54e1a5186a
 2026-10-23,clubs,saudi-arabia,Al Faisaly,Al Nassr,H,940ab2d0a3638245
 2026-10-23,clubs,saudi-arabia,Al Diriyah,Al Ittihad,A,e6e13ecf6f0ec477
-2026-10-23,clubs,saudi-arabia,Al Ahli,Al Khaleej,H,f5bf4cf9305a12c1
 2026-10-23,clubs,poland,Zagłębie Lubin,Motor Lublin,A,66af959a924485e0
-2026-10-23,clubs,poland,Widzew Łódź,Górnik Zabrze,H,03ef6d42141b49cd
-2026-10-23,clubs,poland,Motor Lublin,Zagłębie Lubin,H,cf55cb1cbb764ca7
-2026-10-23,clubs,denmark,Randers,Brøndby,H,983e889a393873c7
 2026-10-23,clubs,brazil,Cruzeiro EC,Clube do Remo,H,da339b286578ee91
 2026-10-23,clubs,brazil,Clube do Remo,Cruzeiro EC,A,e7b64f9232306e06
-2026-10-23,clubs,austria,Rheindorf Altach,Austria Wien,H,4b3ab1e859e27b09
 2026-10-23,clubs,austria,Austria Wien,Rheindorf Altach,A,ec0a842888b6374b
 2026-10-23,clubs,argentina,Gimnasia La Plata,Sarmiento De Junin,H,61a29b5e4284baa0
 2026-10-23,clubs,argentina,Gimansia y Esgrima Mendoza,Platense,H,71f49b0b9be48d8a
-2026-10-22,clubs,saudi-arabia,Al Shabab,Al Fateh,A,7e0ef9e456368efe
 2026-10-22,clubs,saudi-arabia,Al Hazm,Al Fayha,H,330159690153105e
-2026-10-22,clubs,saudi-arabia,Al Fayha,Al Hazm,A,9a75ba2f405a1f39
-2026-10-22,clubs,saudi-arabia,Al Fateh,Al Shabab,H,116bb20e9c116df2
+2026-10-22,clubs,mexico,Toluca,Club Tijuana,H,712ee17ac186499f
+2026-10-22,clubs,mexico,Santos Laguna,Pumas UNAM,H,bea3b3ce3ffe76ad
+2026-10-22,clubs,mexico,Pumas UNAM,Santos Laguna,A,53dc52f3c081cb09
+2026-10-22,clubs,mexico,Puebla FC,Monterrey,H,2fb695df381e6f57
+2026-10-22,clubs,mexico,Pachuca,Cruz Azul,H,809d3922e9901f1f
+2026-10-22,clubs,mexico,Monterrey,Puebla FC,A,96e0f0b46941a4cf
+2026-10-22,clubs,mexico,Cruz Azul,Pachuca,A,85f0c386f73ae6d0
+2026-10-22,clubs,mexico,Club Tijuana,Toluca,A,4c53bb5baf32c992
+2026-10-22,clubs,mexico,Club América,Atlas,A,d7c0498ffc908410
+2026-10-22,clubs,mexico,Atlas,Club América,H,ea3a4a714ba55e0e
+2026-10-21,clubs,mexico,Tigres UANL,Club Leon,H,f9426e08b8575b9e
+2026-10-21,clubs,mexico,Necaxa,Guadalajara,A,17d15461aa598c1d
+2026-10-21,clubs,mexico,Guadalajara,Necaxa,H,b566ef8bf1e1f8ed
+2026-10-21,clubs,mexico,Gallos Blancos,Atletico San Luis,A,4f968a37fad49a67
+2026-10-21,clubs,mexico,Club Leon,Tigres UANL,A,ab85b14bc604cddb
+2026-10-21,clubs,mexico,Atletico San Luis,Gallos Blancos,H,bc75baa96a3053f1
 2026-10-21,clubs,egypt,Petrojet,Ceramica Cleopatra,A,2e10962fa35372bd
 2026-10-21,clubs,egypt,Ghazl El Mehalla,Al Ittihad,H,d5e739a1db04fd87
 2026-10-21,clubs,egypt,Ceramica Cleopatra,Petrojet,H,d4048900a854e2e6
@@ -1239,12 +934,7 @@
 2026-10-21,clubs,egypt,Al Ittihad,Ghazl El Mehalla,A,720e874a66cf74e7
 2026-10-21,clubs,egypt,Al Ahly,Al Qanah,H,483ca440da809784
 2026-10-20,clubs,saudi-arabia,NEOM,Al Nassr,A,a6663f27db4cb1eb
-2026-10-20,clubs,saudi-arabia,Al-Qadsiah,Al Taawoun,A,7f53f3d387f2f77c
 2026-10-20,clubs,saudi-arabia,Al Taawoun,Al-Qadsiah,H,39febe0878a1ef16
-2026-10-20,clubs,saudi-arabia,Al Riyadh,Al Diriyah,A,49cf23ad19477c71
-2026-10-20,clubs,saudi-arabia,Al Nassr,NEOM,H,cbc34d42ae874bab
-2026-10-20,clubs,saudi-arabia,Al Ittihad,Al Ettifaq,A,f114396fe6d9a0f5
-2026-10-20,clubs,saudi-arabia,Al Ettifaq,Al Ittihad,H,90995339e5304bc3
 2026-10-20,clubs,saudi-arabia,Al Diriyah,Al Riyadh,H,e6e13ecf6f0ec477
 2026-10-20,clubs,egypt,Zamalek,Asyut Petroleum,A,a56c42f687e5eac1
 2026-10-20,clubs,egypt,ZED FC,Modern,H,676a931cd8d15693
@@ -1257,13 +947,10 @@
 2026-10-20,clubs,argentina,Deportivo Riestra,Union De Santa Fe,H,ddf0406d8ac53b60
 2026-10-19,clubs,sweden,Kalmar Ff,Degerfors,A,46037b11ad671fba
 2026-10-19,clubs,sweden,Degerfors,Kalmar Ff,H,c697310dfa17e277
-2026-10-19,clubs,saudi-arabia,Al Shabab,Al Faisaly,H,7e0ef9e456368efe
-2026-10-19,clubs,saudi-arabia,Al Hilal FC,Al Hazm,H,052c0f54e1a5186a
 2026-10-19,clubs,saudi-arabia,Al Hazm,Al Hilal FC,A,330159690153105e
-2026-10-19,clubs,saudi-arabia,Al Fayha,Al Ahli,H,9a75ba2f405a1f39
 2026-10-19,clubs,saudi-arabia,Al Faisaly,Al Shabab,A,940ab2d0a3638245
-2026-10-19,clubs,saudi-arabia,Al Ahli,Al Fayha,A,f5bf4cf9305a12c1
-2026-10-19,clubs,poland,Wisla Plock,Radomiak Radom,H,ec07453a46e3120a
+2026-10-19,clubs,mexico,Pachuca,Monterrey,A,809d3922e9901f1f
+2026-10-19,clubs,mexico,Monterrey,Pachuca,H,96e0f0b46941a4cf
 2026-10-19,clubs,egypt,Smouha,El Gouna,A,45318108fcd24fc2
 2026-10-19,clubs,egypt,El Gouna,Smouha,H,db9537d1c3f03bbe
 2026-10-19,clubs,egypt,ENPPI,Al Mokawloon,H,fc573716921f2ff2
@@ -1287,19 +974,17 @@
 2026-10-18,clubs,sweden,Elfsborg,Sirius,A,0683ee75e6df58af
 2026-10-18,clubs,scotland,Hearts,Celtic,A,c86386cee80a8ac1
 2026-10-18,clubs,scotland,Celtic,Hearts,H,5ff21c31a72bcce9
-2026-10-18,clubs,saudi-arabia,Al Khaleej,Al Fateh,A,63db8cf9fa9508e6
-2026-10-18,clubs,saudi-arabia,Al Fateh,Al Khaleej,H,116bb20e9c116df2
 2026-10-18,clubs,poland,Zagłębie Lubin,Jagiellonia Białystok,H,66af959a924485e0
 2026-10-18,clubs,poland,Piast Gliwice,Górnik Zabrze,A,6d0628338aa5a5b0
-2026-10-18,clubs,norway,Vålerenga,Brann,H,8fad1c65772c2b7f
 2026-10-18,clubs,norway,Tromsø,KFUM,H,da70186f773dc516
-2026-10-18,clubs,norway,Sarpsborg 08,Rosenborg,H,efae28845ae06355
-2026-10-18,clubs,norway,Molde,Ik Start,H,f741f37b8d106e08
 2026-10-18,clubs,norway,Lillestroem SK,Sandefjord,A,7d658f100b84d7f3
-2026-10-18,clubs,norway,KFUM,Tromsø,A,9976ebde09d9cb78
 2026-10-18,clubs,norway,Ik Start,Molde,A,a84d24821abe97f0
-2026-10-18,clubs,netherlands,SC Cambuur,AZ,H,b9346dbf5c8deca9
-2026-10-18,clubs,netherlands,AZ,SC Cambuur,A,7662ff6cc56b76a5
+2026-10-18,clubs,mexico,Toluca,Atletico San Luis,H,712ee17ac186499f
+2026-10-18,clubs,mexico,Fc Juarez,Cruz Azul,A,281e3dc04c33fde6
+2026-10-18,clubs,mexico,Cruz Azul,Fc Juarez,H,85f0c386f73ae6d0
+2026-10-18,clubs,mexico,Club Leon,Club América,H,ab85b14bc604cddb
+2026-10-18,clubs,mexico,Club América,Club Leon,A,d7c0498ffc908410
+2026-10-18,clubs,mexico,Atletico San Luis,Toluca,A,bc75baa96a3053f1
 2026-10-18,clubs,korea-republic,Seoul,Gimcheon Sangmu,H,38670d9725b2b644
 2026-10-18,clubs,korea-republic,Pohang Steelers,Anyang,H,5cd91eca1ba5bc93
 2026-10-18,clubs,korea-republic,Jeonbuk Motors,Jeju FC,H,b0f7a9d74ff455f4
@@ -1310,26 +995,13 @@
 2026-10-18,clubs,korea-republic,Gangwon,Incheon United,H,9c4eaf0ec3f8472c
 2026-10-18,clubs,korea-republic,Daejeon Hana Citizen,Gwangju,H,0cecb9ad797a1c70
 2026-10-18,clubs,korea-republic,Anyang,Pohang Steelers,A,f92430dc7d486fe9
-2026-10-18,clubs,greece,Panathinaikos,Asteras Tripolis,H,f590bb2f39f34480
-2026-10-18,clubs,greece,Panaitolikos,Olympiakos Piraeus,H,61a18606a38f9bfa
-2026-10-18,clubs,greece,PAOK,Aep Iraklis FC,H,f7b8af3fa00ec36f
-2026-10-18,clubs,greece,Olympiakos Piraeus,Panaitolikos,A,91f4d40bc200edee
-2026-10-18,clubs,greece,OFI,Kalamata,A,eccd46878191cd90
-2026-10-18,clubs,greece,Kifisia,Aris,H,941d5883e665d823
-2026-10-18,clubs,greece,Kalamata,OFI,H,01fa6e515df838e8
-2026-10-18,clubs,greece,Asteras Tripolis,Panathinaikos,A,cce055846967fd78
-2026-10-18,clubs,greece,Aris,Kifisia,A,4c6589d723287c72
-2026-10-18,clubs,greece,Aep Iraklis FC,PAOK,A,ca9e8e1a3e8ca699
-2026-10-18,clubs,denmark,Silkeborg,SønderjyskE,A,e6a676dfd491936d
 2026-10-18,clubs,denmark,Nordsjælland,Lyngby,A,3851c8b76a19326f
 2026-10-18,clubs,denmark,Lyngby,Nordsjælland,H,afd642a86a11ecce
 2026-10-18,clubs,denmark,København,AGF,H,13555809ab935b53
 2026-10-18,clubs,denmark,AGF,København,A,2fa524ac77a51a1d
 2026-10-18,clubs,czech-republic,Viktoria Plzeň,Jablonec,A,426a5a75334bc4d8
-2026-10-18,clubs,czech-republic,Slovácko,FC Zbrojovka Brno,H,e1b3f30ceac8d2b1
 2026-10-18,clubs,czech-republic,Jablonec,Viktoria Plzeň,H,b48f61003c6b650f
 2026-10-18,clubs,czech-republic,FC Zbrojovka Brno,Slovácko,A,d1b2ed3956972121
-2026-10-18,clubs,czech-republic,Baník Ostrava,Sparta Praha,H,db6c68c76261420d
 2026-10-18,clubs,brazil,Santos FC,Fluminense RJ,A,710b6dc59f2c667c
 2026-10-18,clubs,brazil,Gremio Porto Alegre,Cruzeiro EC,H,61be7f7b9d5da9e8
 2026-10-18,clubs,brazil,Fluminense RJ,Santos FC,H,53056270aaecdfb2
@@ -1341,7 +1013,6 @@
 2026-10-18,clubs,austria,Wolfsberger AC,WSG Wattens,H,489338e7e51560ed
 2026-10-18,clubs,austria,WSG Wattens,Wolfsberger AC,A,d48f3acaef6e3616
 2026-10-18,clubs,austria,Salzburg,Rheindorf Altach,H,27108673e530744a
-2026-10-18,clubs,austria,Rheindorf Altach,Salzburg,A,4b3ab1e859e27b09
 2026-10-18,clubs,austria,Grazer AK,Sturm Graz,A,0b4bc600dea33039
 2026-10-18,clubs,argentina,San Lorenzo,Estudiantes,A,5844b712b1eff4c9
 2026-10-18,clubs,argentina,Racing Club,Independiente,H,ca68586b20b52170
@@ -1350,36 +1021,33 @@
 2026-10-18,clubs,argentina,Aldosivi,Estudiantes RC,A,4c1ebfb2f6964854
 2026-10-17,clubs,sweden,IFK Göteborg,AIK,A,dba59b9581effe9e
 2026-10-17,clubs,sweden,AIK,IFK Göteborg,H,1d411c62cce52ffe
-2026-10-17,clubs,scotland,St. Mirren,Aberdeen,A,679b738462240c56
 2026-10-17,clubs,scotland,St. Johnstone,Dundee United,H,887003275c4a5358
 2026-10-17,clubs,scotland,Rangers,Dundee,A,33cfe3facc380ec0
 2026-10-17,clubs,scotland,Motherwell,Kilmarnock,A,27dcca90496ed6ad
 2026-10-17,clubs,scotland,Kilmarnock,Motherwell,H,16715e1d86d23c13
-2026-10-17,clubs,scotland,Hibernian,Falkirk FC,H,a2f183d7010409e0
 2026-10-17,clubs,scotland,Falkirk FC,Hibernian,A,13c751973e4b346a
 2026-10-17,clubs,scotland,Dundee United,St. Johnstone,A,58c30694f2f91f0f
 2026-10-17,clubs,scotland,Dundee,Rangers,H,f9eac41ce7ebf3b6
 2026-10-17,clubs,scotland,Aberdeen,St. Mirren,H,39532e9287d35525
 2026-10-17,clubs,saudi-arabia,NEOM,Al Ettifaq,H,a6663f27db4cb1eb
 2026-10-17,clubs,saudi-arabia,Al Taawoun,Al Diriyah,A,39febe0878a1ef16
-2026-10-17,clubs,saudi-arabia,Al Ettifaq,NEOM,A,90995339e5304bc3
 2026-10-17,clubs,saudi-arabia,Al Diriyah,Al Taawoun,H,e6e13ecf6f0ec477
-2026-10-17,clubs,poland,Motor Lublin,Śląsk Wrocław,H,cf55cb1cbb764ca7
 2026-10-17,clubs,poland,GKS Katowice,Pogoń Szczecin,H,f1670c104e550513
 2026-10-17,clubs,norway,Viking,Fredrikstad,H,806b8577467856de
 2026-10-17,clubs,norway,Kristiansund,Aalesunds FK,H,5260dc737d895765
-2026-10-17,clubs,norway,HamKam,Bodø / Glimt,H,259e4541b3b36cf0
-2026-10-17,clubs,netherlands,PSV,ADO Den Haag,A,4b6c2d05910d1733
+2026-10-17,clubs,mexico,Tigres UANL,Guadalajara,A,f9426e08b8575b9e
+2026-10-17,clubs,mexico,Santos Laguna,Gallos Blancos,H,bea3b3ce3ffe76ad
+2026-10-17,clubs,mexico,Puebla FC,Club Tijuana,A,2fb695df381e6f57
+2026-10-17,clubs,mexico,Necaxa,Atlas,H,17d15461aa598c1d
+2026-10-17,clubs,mexico,Guadalajara,Tigres UANL,H,b566ef8bf1e1f8ed
+2026-10-17,clubs,mexico,Gallos Blancos,Santos Laguna,A,4f968a37fad49a67
+2026-10-17,clubs,mexico,Club Tijuana,Puebla FC,H,4c53bb5baf32c992
+2026-10-17,clubs,mexico,Atlas,Necaxa,A,ea3a4a714ba55e0e
 2026-10-17,clubs,korea-republic,Ulsan HD,Bucheon 1995,H,46bba8a70599e0d5
 2026-10-17,clubs,korea-republic,Bucheon 1995,Ulsan HD,A,dabd8b0ee36ccb48
-2026-10-17,clubs,greece,Volos NFC,Levadiakos,A,1dc3f5044c253147
-2026-10-17,clubs,greece,Levadiakos,Volos NFC,H,916ad417f10f6dc8
-2026-10-17,clubs,england-2,Lincoln City,Millwall FC,A,3c9525e3393a2443
 2026-10-17,clubs,czech-republic,Teplice,Mladá Boleslav,A,1eb8f618d53c89b8
-2026-10-17,clubs,czech-republic,Slovan Liberec,Sigma Olomouc,A,1fa729c9af42663e
 2026-10-17,clubs,czech-republic,Sigma Olomouc,Slovan Liberec,H,64648ab43d848de3
 2026-10-17,clubs,czech-republic,Pardubice,FC Fastav Zlin,H,0c01d8c2bfbec77f
-2026-10-17,clubs,czech-republic,Mladá Boleslav,Teplice,H,59b7231e63463f4a
 2026-10-17,clubs,czech-republic,Hradec Králové,Slavia Praha,A,7e05053c0ef70b70
 2026-10-17,clubs,czech-republic,FC Fastav Zlin,Pardubice,A,277265fdcbca658d
 2026-10-17,clubs,brazil,Coritiba FC,Atletico Mineiro,A,cd59b735ed981c13
@@ -1389,7 +1057,6 @@
 2026-10-17,clubs,austria,SV Ried,Austria Wien,H,84a982ce815bd7e2
 2026-10-17,clubs,austria,LASK,Austria Lustenau,A,2e118cda4102f945
 2026-10-17,clubs,austria,Austria Wien,SV Ried,A,ec0a842888b6374b
-2026-10-17,clubs,austria,Austria Lustenau,LASK,H,8aa44ad816a63e3b
 2026-10-17,clubs,argentina,Tigre,Independiente Rivadavia,A,6bf16ad846570630
 2026-10-17,clubs,argentina,Talleres Cordoba,Boca Juniors,A,daa251e0846832fe
 2026-10-17,clubs,argentina,Independiente Rivadavia,Tigre,H,aeca1f34eb873894
@@ -1400,30 +1067,20 @@
 2026-10-17,clubs,argentina,Argentinos Juniors,CA Banfield,A,f028641ac27245ea
 2026-10-16,clubs,sweden,Djurgården,Brommapojkarna,A,42f3994b19fdb64b
 2026-10-16,clubs,sweden,Brommapojkarna,Djurgården,H,1f5a5c1e545e4bc6
-2026-10-16,clubs,saudi-arabia,Al-Qadsiah,Abha,H,7f53f3d387f2f77c
 2026-10-16,clubs,saudi-arabia,Abha,Al-Qadsiah,A,b229a4ffef98093e
 2026-10-16,clubs,poland,Wisla Krakow,Widzew Łódź,A,442617a8e5b2e92f
 2026-10-16,clubs,poland,Wieczysta Kraków,Raków Częstochowa,H,2237a49289ce0edd
-2026-10-16,clubs,poland,Widzew Łódź,Wisla Krakow,H,03ef6d42141b49cd
 2026-10-16,clubs,poland,Raków Częstochowa,Wieczysta Kraków,A,0084410637606cf0
-2026-10-16,clubs,netherlands,Sbv Excelsior,Heerenveen,A,a52e8d7f45e78025
-2026-10-16,clubs,netherlands,Heerenveen,Sbv Excelsior,H,76fe9e070ba5ef91
-2026-10-16,clubs,denmark,Randers,AC Horsens,A,983e889a393873c7
 2026-10-16,clubs,denmark,AC Horsens,Randers,H,1e21f8a92a161b67
 2026-10-16,clubs,brazil,Mirassol Futebol Clube,Internacional,H,5c89c98990fa50e4
 2026-10-16,clubs,brazil,Internacional,Mirassol Futebol Clube,A,59032a8b88c61472
 2026-10-16,clubs,austria,Rapid,Hartberg,H,9e6d3bf81ac871b7
 2026-10-16,clubs,austria,Hartberg,Rapid,A,8ada9eeed4eb686c
 2026-10-16,clubs,argentina,Defensa Y Justicia,Instituto Cordoba,H,8ffc4e5a927b071e
-2026-10-15,clubs,saudi-arabia,Al Khaleej,Al Fayha,H,63db8cf9fa9508e6
 2026-10-15,clubs,saudi-arabia,Al Hazm,Al Fateh,H,330159690153105e
-2026-10-15,clubs,saudi-arabia,Al Fayha,Al Khaleej,A,9a75ba2f405a1f39
-2026-10-15,clubs,saudi-arabia,Al Fateh,Al Hazm,A,116bb20e9c116df2
 2026-10-15,clubs,saudi-arabia,Al Faisaly,Al Kholood,H,940ab2d0a3638245
 2026-10-15,clubs,argentina,Gimnasia La Plata,Huracan,A,61a29b5e4284baa0
 2026-10-15,clubs,Copa Lib,Flamengo,Estudiantes,A,1fd42cc7b74c5535
-2026-10-14,clubs,england-2,Lincoln City,West Ham United,H,3c9525e3393a2443
-2026-10-14,clubs,czech-republic,Mladá Boleslav,Bohemians 1905,A,59b7231e63463f4a
 2026-10-14,clubs,czech-republic,Bohemians 1905,Mladá Boleslav,H,cbb4011ddf2deaac
 2026-10-14,clubs,Copa Lib,Fluminense RJ,Se Palmeiras,H,53056270aaecdfb2
 2026-10-13,clubs,egypt,Wady Degla,Petrojet,A,64148205c1b671e4
@@ -1440,12 +1097,9 @@
 2026-10-12,clubs,sweden,Kalmar Ff,Malmö FF,A,46037b11ad671fba
 2026-10-12,clubs,sweden,Halmstad,Elfsborg,A,79577687b7cdf188
 2026-10-12,clubs,sweden,Elfsborg,Halmstad,H,0683ee75e6df58af
-2026-10-12,clubs,poland,Motor Lublin,Radomiak Radom,A,cf55cb1cbb764ca7
 2026-10-12,clubs,poland,GKS Katowice,Wieczysta Kraków,H,f1670c104e550513
-2026-10-12,clubs,norway,Vålerenga,KFUM,A,8fad1c65772c2b7f
-2026-10-12,clubs,norway,KFUM,Vålerenga,H,9976ebde09d9cb78
-2026-10-12,clubs,greece,PAOK,Kalamata,H,f7b8af3fa00ec36f
-2026-10-12,clubs,greece,Kalamata,PAOK,A,01fa6e515df838e8
+2026-10-12,clubs,mexico,Pumas UNAM,Cruz Azul,H,53dc52f3c081cb09
+2026-10-12,clubs,mexico,Cruz Azul,Pumas UNAM,A,85f0c386f73ae6d0
 2026-10-12,clubs,egypt,ZED FC,Al Mokawloon,A,676a931cd8d15693
 2026-10-12,clubs,egypt,Smouha,Ghazl El Mehalla,H,45318108fcd24fc2
 2026-10-12,clubs,egypt,Pyramids,Ceramica Cleopatra,H,fa3f777ea63132eb
@@ -1466,7 +1120,6 @@
 2026-10-11,clubs,switzerland,Vaduz,Basel,H,a12a7d5000f74c8b
 2026-10-11,clubs,switzerland,St.Gallen,Lausanne-Sport,H,7692133b15ca1157
 2026-10-11,clubs,switzerland,Lausanne-Sport,St.Gallen,A,dd7462b00afea2b6
-2026-10-11,clubs,switzerland,Grasshoppers,Young Boys,H,52de0be8c9d9ae6d
 2026-10-11,clubs,switzerland,Basel,Vaduz,A,714997fe6a44e9ef
 2026-10-11,clubs,sweden,Oergryte Is,Häcken,A,7363ebdfb630820d
 2026-10-11,clubs,sweden,Häcken,Oergryte Is,H,0755f241fee43344
@@ -1477,43 +1130,28 @@
 2026-10-11,clubs,scotland,Celtic,Motherwell,A,5ff21c31a72bcce9
 2026-10-11,clubs,scotland,Aberdeen,St. Johnstone,H,39532e9287d35525
 2026-10-11,clubs,saudi-arabia,Al Taawoun,Al Shabab,A,39febe0878a1ef16
-2026-10-11,clubs,saudi-arabia,Al Shabab,Al Taawoun,H,7e0ef9e456368efe
-2026-10-11,clubs,saudi-arabia,Al Riyadh,Al Fayha,A,49cf23ad19477c71
-2026-10-11,clubs,saudi-arabia,Al Fayha,Al Riyadh,H,9a75ba2f405a1f39
-2026-10-11,clubs,portugal,Estrela,Arouca,A,d8d26fa34250bea9
 2026-10-11,clubs,poland,Wisla Krakow,Legia Warszawa,A,442617a8e5b2e92f
-2026-10-11,clubs,poland,Widzew Łódź,Piast Gliwice,A,03ef6d42141b49cd
 2026-10-11,clubs,poland,Piast Gliwice,Widzew Łódź,H,6d0628338aa5a5b0
 2026-10-11,clubs,norway,Tromsø,Fredrikstad,A,da70186f773dc516
-2026-10-11,clubs,norway,Sarpsborg 08,Aalesunds FK,A,efae28845ae06355
-2026-10-11,clubs,norway,Molde,Lillestroem SK,A,f741f37b8d106e08
 2026-10-11,clubs,norway,Lillestroem SK,Molde,H,7d658f100b84d7f3
 2026-10-11,clubs,norway,Ik Start,HamKam,H,a84d24821abe97f0
-2026-10-11,clubs,norway,HamKam,Ik Start,A,259e4541b3b36cf0
-2026-10-11,clubs,netherlands,Sbv Excelsior,Groningen,H,a52e8d7f45e78025
-2026-10-11,clubs,netherlands,SC Cambuur,PEC Zwolle,A,b9346dbf5c8deca9
-2026-10-11,clubs,netherlands,Groningen,Sbv Excelsior,A,e8808b6119febfdf
+2026-10-11,clubs,mexico,Santos Laguna,Atletico San Luis,A,bea3b3ce3ffe76ad
+2026-10-11,clubs,mexico,Pachuca,Necaxa,H,809d3922e9901f1f
+2026-10-11,clubs,mexico,Necaxa,Pachuca,A,17d15461aa598c1d
+2026-10-11,clubs,mexico,Monterrey,Club América,A,96e0f0b46941a4cf
+2026-10-11,clubs,mexico,Guadalajara,Atlas,A,b566ef8bf1e1f8ed
+2026-10-11,clubs,mexico,Club América,Monterrey,H,d7c0498ffc908410
+2026-10-11,clubs,mexico,Atletico San Luis,Santos Laguna,H,bc75baa96a3053f1
+2026-10-11,clubs,mexico,Atlas,Guadalajara,H,ea3a4a714ba55e0e
 2026-10-11,clubs,korea-republic,Ulsan HD,Gwangju,A,46bba8a70599e0d5
 2026-10-11,clubs,korea-republic,Gwangju,Ulsan HD,H,b05c1d05a9bbb222
-2026-10-11,clubs,greece,Volos NFC,Aris,A,1dc3f5044c253147
-2026-10-11,clubs,greece,Panathinaikos,Olympiakos Piraeus,A,f590bb2f39f34480
-2026-10-11,clubs,greece,Panaitolikos,Kifisia,A,61a18606a38f9bfa
-2026-10-11,clubs,greece,Olympiakos Piraeus,Panathinaikos,H,91f4d40bc200edee
-2026-10-11,clubs,greece,Levadiakos,Aep Iraklis FC,A,916ad417f10f6dc8
-2026-10-11,clubs,greece,Kifisia,Panaitolikos,H,941d5883e665d823
-2026-10-11,clubs,greece,Aris,Volos NFC,H,4c6589d723287c72
-2026-10-11,clubs,greece,Aep Iraklis FC,Levadiakos,H,ca9e8e1a3e8ca699
 2026-10-11,clubs,egypt,Zamalek,Al Ahly,H,a56c42f687e5eac1
 2026-10-11,clubs,egypt,Al Qanah,Al Masry,H,1ee3de5382de6aef
 2026-10-11,clubs,egypt,Al Masry,Al Qanah,A,90e0c90e189dc962
 2026-10-11,clubs,egypt,Al Ahly,Zamalek,A,483ca440da809784
-2026-10-11,clubs,denmark,Silkeborg,AC Horsens,H,e6a676dfd491936d
-2026-10-11,clubs,denmark,Randers,Viborg,H,983e889a393873c7
 2026-10-11,clubs,denmark,Midtjylland,København,H,ac702f6b267a829b
 2026-10-11,clubs,denmark,København,Midtjylland,A,13555809ab935b53
 2026-10-11,clubs,czech-republic,Teplice,Sigma Olomouc,H,1eb8f618d53c89b8
-2026-10-11,clubs,czech-republic,Slovácko,Slovan Liberec,A,e1b3f30ceac8d2b1
-2026-10-11,clubs,czech-republic,Slovan Liberec,Slovácko,H,1fa729c9af42663e
 2026-10-11,clubs,czech-republic,Sigma Olomouc,Teplice,A,64648ab43d848de3
 2026-10-11,clubs,czech-republic,Pardubice,Sparta Praha,A,0c01d8c2bfbec77f
 2026-10-11,clubs,brazil,Se Palmeiras,Corinthians SP,H,38462337f4ffe83c
@@ -1528,14 +1166,10 @@
 2026-10-11,clubs,brazil,EC Bahia,Mirassol Futebol Clube,H,640a37ba02e889d8
 2026-10-11,clubs,brazil,Corinthians SP,Se Palmeiras,A,8b493642e3176f90
 2026-10-11,clubs,brazil,Atletico Mineiro,Santos FC,H,dffab522bb81331a
-2026-10-11,clubs,belgium,Sint-Truiden,Mechelen,A,3119587a6136815d
-2026-10-11,clubs,belgium,OH Leuven,Union Saint-Gilloise,A,364c1a8f9c9e77ec
 2026-10-11,clubs,austria,Wolfsberger AC,Rheindorf Altach,A,489338e7e51560ed
-2026-10-11,clubs,austria,Rheindorf Altach,Wolfsberger AC,H,4b3ab1e859e27b09
 2026-10-11,clubs,austria,Rapid,LASK,A,9e6d3bf81ac871b7
 2026-10-11,clubs,austria,LASK,Rapid,H,2e118cda4102f945
 2026-10-11,clubs,austria,Hartberg,Austria Lustenau,H,8ada9eeed4eb686c
-2026-10-11,clubs,austria,Austria Lustenau,Hartberg,A,8aa44ad816a63e3b
 2026-10-11,clubs,argentina,San Lorenzo,Deportivo Riestra,H,5844b712b1eff4c9
 2026-10-11,clubs,argentina,Racing Club,Belgrano Cordoba,H,ca68586b20b52170
 2026-10-11,clubs,argentina,Independiente Rivadavia,Rosario Central,A,aeca1f34eb873894
@@ -1550,48 +1184,34 @@
 2026-10-10,clubs,sweden,Degerfors,Mjällby,A,c697310dfa17e277
 2026-10-10,clubs,sweden,Brommapojkarna,AIK,A,1f5a5c1e545e4bc6
 2026-10-10,clubs,sweden,AIK,Brommapojkarna,H,1d411c62cce52ffe
-2026-10-10,clubs,scotland,St. Mirren,Hearts,A,679b738462240c56
 2026-10-10,clubs,scotland,Rangers,Kilmarnock,H,33cfe3facc380ec0
 2026-10-10,clubs,scotland,Kilmarnock,Rangers,A,16715e1d86d23c13
-2026-10-10,clubs,scotland,Hibernian,Dundee United,A,a2f183d7010409e0
 2026-10-10,clubs,scotland,Hearts,St. Mirren,H,c86386cee80a8ac1
 2026-10-10,clubs,scotland,Falkirk FC,Dundee,H,13c751973e4b346a
 2026-10-10,clubs,scotland,Dundee United,Hibernian,H,58c30694f2f91f0f
 2026-10-10,clubs,scotland,Dundee,Falkirk FC,A,f9eac41ce7ebf3b6
 2026-10-10,clubs,saudi-arabia,NEOM,Al Hazm,A,a6663f27db4cb1eb
-2026-10-10,clubs,saudi-arabia,Al Khaleej,Al Ettifaq,A,63db8cf9fa9508e6
-2026-10-10,clubs,saudi-arabia,Al Ittihad,Al Hilal FC,A,f114396fe6d9a0f5
-2026-10-10,clubs,saudi-arabia,Al Hilal FC,Al Ittihad,H,052c0f54e1a5186a
 2026-10-10,clubs,saudi-arabia,Al Hazm,NEOM,H,330159690153105e
-2026-10-10,clubs,saudi-arabia,Al Ettifaq,Al Khaleej,H,90995339e5304bc3
-2026-10-10,clubs,portugal,Estoril,Academico Viseu,A,fa7060c18dda4e89
-2026-10-10,clubs,portugal,Academico Viseu,Estoril,H,444ca89227bd3aa7
 2026-10-10,clubs,poland,Zagłębie Lubin,Cracovia,A,66af959a924485e0
 2026-10-10,clubs,norway,Kristiansund,Bodø / Glimt,A,5260dc737d895765
-2026-10-10,clubs,netherlands,AZ,Feyenoord,A,7662ff6cc56b76a5
+2026-10-10,clubs,mexico,Toluca,Tigres UANL,A,712ee17ac186499f
+2026-10-10,clubs,mexico,Tigres UANL,Toluca,H,f9426e08b8575b9e
+2026-10-10,clubs,mexico,Puebla FC,Club Leon,H,2fb695df381e6f57
+2026-10-10,clubs,mexico,Fc Juarez,Club Tijuana,H,281e3dc04c33fde6
+2026-10-10,clubs,mexico,Club Tijuana,Fc Juarez,A,4c53bb5baf32c992
+2026-10-10,clubs,mexico,Club Leon,Puebla FC,A,ab85b14bc604cddb
 2026-10-10,clubs,korea-republic,Seoul,Jeju FC,H,38670d9725b2b644
 2026-10-10,clubs,korea-republic,Jeju FC,Seoul,A,74ba9e6a1ef9dc7e
 2026-10-10,clubs,korea-republic,Gimcheon Sangmu,Anyang,H,66a310dfae868a4c
 2026-10-10,clubs,korea-republic,Anyang,Gimcheon Sangmu,A,f92430dc7d486fe9
-2026-10-10,clubs,greece,OFI,AEK Athens,A,eccd46878191cd90
-2026-10-10,clubs,greece,Atromitos FC,Asteras Tripolis,A,117572160e687ba8
-2026-10-10,clubs,greece,Asteras Tripolis,Atromitos FC,H,cce055846967fd78
-2026-10-10,clubs,greece,AEK Athens,OFI,H,d3b80b14d90643e3
-2026-10-10,clubs,england-2,Lincoln City,Sheffield United,A,3c9525e3393a2443
 2026-10-10,clubs,czech-republic,Viktoria Plzeň,Mladá Boleslav,H,426a5a75334bc4d8
-2026-10-10,clubs,czech-republic,Mladá Boleslav,Viktoria Plzeň,A,59b7231e63463f4a
 2026-10-10,clubs,czech-republic,Jablonec,FC Zbrojovka Brno,A,b48f61003c6b650f
 2026-10-10,clubs,czech-republic,Hradec Králové,Artis Brno,H,7e05053c0ef70b70
 2026-10-10,clubs,czech-republic,FC Zbrojovka Brno,Jablonec,H,d1b2ed3956972121
 2026-10-10,clubs,czech-republic,Bohemians 1905,Baník Ostrava,H,cbb4011ddf2deaac
-2026-10-10,clubs,czech-republic,Baník Ostrava,Bohemians 1905,A,db6c68c76261420d
 2026-10-10,clubs,czech-republic,Artis Brno,Hradec Králové,A,f137c5b1ad07cbb2
 2026-10-10,clubs,brazil,Vasco Da Gama,Clube do Remo,H,fb57f68b48ff192b
 2026-10-10,clubs,brazil,Clube do Remo,Vasco Da Gama,A,e7b64f9232306e06
-2026-10-10,clubs,belgium,SV Zulte Waregem,Gent,H,c41de94c18fc833a
-2026-10-10,clubs,belgium,RAAL La Louvière,Club Brugge,H,2dcc2c1d71995fad
-2026-10-10,clubs,belgium,Genk,Kortrijk,H,ad7b32eab20a6be7
-2026-10-10,clubs,belgium,Cercle Brugge,Anderlecht,H,674b78fce4219037
 2026-10-10,clubs,austria,WSG Wattens,SV Ried,H,d48f3acaef6e3616
 2026-10-10,clubs,austria,Sturm Graz,Austria Wien,A,611f269792360fe8
 2026-10-10,clubs,austria,Salzburg,Grazer AK,A,27108673e530744a
@@ -1605,16 +1225,9 @@
 2026-10-10,clubs,argentina,Barracas Central,Huracan,H,cfca7e97ce743db4
 2026-10-09,clubs,sweden,Vaesteras SK,IFK Göteborg,A,a2c55ed4b3952889
 2026-10-09,clubs,sweden,IFK Göteborg,Vaesteras SK,H,dba59b9581effe9e
-2026-10-09,clubs,saudi-arabia,Al-Qadsiah,Al Kholood,A,7f53f3d387f2f77c
-2026-10-09,clubs,saudi-arabia,Al Nassr,Al Diriyah,H,cbc34d42ae874bab
-2026-10-09,clubs,saudi-arabia,Al Fateh,Al Ahli,H,116bb20e9c116df2
 2026-10-09,clubs,saudi-arabia,Al Diriyah,Al Nassr,A,e6e13ecf6f0ec477
-2026-10-09,clubs,saudi-arabia,Al Ahli,Al Fateh,A,f5bf4cf9305a12c1
-2026-10-09,clubs,poland,Wisla Plock,Wieczysta Kraków,A,ec07453a46e3120a
 2026-10-09,clubs,poland,GKS Katowice,Raków Częstochowa,A,f1670c104e550513
 2026-10-09,clubs,norway,Viking,Brann,A,806b8577467856de
-2026-10-09,clubs,netherlands,PSV,Heerenveen,H,4b6c2d05910d1733
-2026-10-09,clubs,netherlands,Heerenveen,PSV,A,76fe9e070ba5ef91
 2026-10-09,clubs,korea-republic,Pohang Steelers,Incheon United,A,5cd91eca1ba5bc93
 2026-10-09,clubs,korea-republic,Jeonbuk Motors,Daejeon Hana Citizen,A,b0f7a9d74ff455f4
 2026-10-09,clubs,korea-republic,Incheon United,Pohang Steelers,H,04f470ee9e22cdfc
@@ -1628,7 +1241,6 @@
 2026-10-09,clubs,brazil,Fluminense RJ,Coritiba FC,H,53056270aaecdfb2
 2026-10-09,clubs,brazil,EC Bahia,Se Palmeiras,A,640a37ba02e889d8
 2026-10-09,clubs,brazil,Coritiba FC,Fluminense RJ,A,cd59b735ed981c13
-2026-10-09,clubs,belgium,Waasland Beveren,Lommel SK,H,4d776bdd473776ce
 2026-10-09,clubs,argentina,Gimnasia La Plata,Atlético Tucumán,H,61a29b5e4284baa0
 2026-10-09,clubs,argentina,Atlético Tucumán,Gimnasia La Plata,A,af0be6880650cc0b
 2026-10-09,clubs,argentina,Aldosivi,Sarmiento De Junin,H,4c1ebfb2f6964854
@@ -1696,16 +1308,32 @@
 2026-09-28,nations,UEFA Nations League,Latvia,Cyprus,H,c5f5bb3b350774d7
 2026-09-28,nations,CONCACAF Nations League,Bonaire,Cuba,N,fd71a444cd156632
 2026-09-28,nations,African Cup of Nations qualification,Central African Republic,Burkina Faso,N,dba86789b53e54df
+2026-09-28,clubs,mexico,Necaxa,Club América,H,17d15461aa598c1d
+2026-09-28,clubs,mexico,Fc Juarez,Club Leon,A,281e3dc04c33fde6
+2026-09-28,clubs,mexico,Club Leon,Fc Juarez,H,ab85b14bc604cddb
+2026-09-28,clubs,mexico,Club América,Necaxa,A,d7c0498ffc908410
 2026-09-27,nations,UEFA Nations League,Lithuania,Azerbaijan,H,74a788cee27d5490
 2026-09-27,nations,UEFA Nations League,Israel,Republic of Ireland,N,4c197dfd67f1ed79
 2026-09-27,nations,UEFA Nations League,Denmark,Wales,H,89da124e04dfe1ad
 2026-09-27,nations,CONCACAF Nations League,Puerto Rico,Dominica,A,fe23c52dc2441843
+2026-09-27,clubs,mexico,Tigres UANL,Puebla FC,H,f9426e08b8575b9e
+2026-09-27,clubs,mexico,Santos Laguna,Pachuca,H,bea3b3ce3ffe76ad
+2026-09-27,clubs,mexico,Pumas UNAM,Atletico San Luis,H,53dc52f3c081cb09
+2026-09-27,clubs,mexico,Puebla FC,Tigres UANL,A,2fb695df381e6f57
+2026-09-27,clubs,mexico,Pachuca,Santos Laguna,A,809d3922e9901f1f
+2026-09-27,clubs,mexico,Atletico San Luis,Pumas UNAM,A,bc75baa96a3053f1
 2026-09-27,clubs,korea-republic,Incheon United,Gangwon,A,04f470ee9e22cdfc
 2026-09-27,clubs,korea-republic,Gangwon,Incheon United,H,9c4eaf0ec3f8472c
 2026-09-26,nations,UEFA Nations League,Kazakhstan,Faroe Islands,A,2f36b6bb1852c243
 2026-09-26,nations,UEFA Nations League,Bulgaria,Luxembourg,H,5c77726358c5daf9
 2026-09-26,nations,CONCACAF Nations League,United States Virgin Islands,Saint Martin,H,65f5cb3322400cfd
 2026-09-26,nations,CONCACAF Nations League,Sint Maarten,Belize,A,ad7c3cc73f9cd1c0
+2026-09-26,clubs,mexico,Toluca,Cruz Azul,A,712ee17ac186499f
+2026-09-26,clubs,mexico,Guadalajara,Gallos Blancos,H,b566ef8bf1e1f8ed
+2026-09-26,clubs,mexico,Gallos Blancos,Guadalajara,A,4f968a37fad49a67
+2026-09-26,clubs,mexico,Cruz Azul,Toluca,H,85f0c386f73ae6d0
+2026-09-26,clubs,mexico,Club Tijuana,Atlas,H,4c53bb5baf32c992
+2026-09-26,clubs,mexico,Atlas,Club Tijuana,A,ea3a4a714ba55e0e
 2026-09-25,nations,UEFA Nations League,Latvia,Armenia,A,c5f5bb3b350774d7
 2026-09-25,nations,CONCACAF Nations League,Bonaire,Saint Kitts and Nevis,A,fd71a444cd156632
 2026-09-24,nations,UEFA Nations League,Lithuania,Liechtenstein,A,74a788cee27d5490
@@ -1718,6 +1346,12 @@
 2026-09-24,clubs,united-states,Real Salt Lake,Seattle Sounders,A,eb3e4927cdb31f57
 2026-09-23,nations,CONCACAF Nations League,Turks and Caicos Islands,Montserrat,H,611bc125b7ad66ad
 2026-09-22,clubs,argentina,CA Lanus,Estudiantes,H,db4d12ce3b71a210
+2026-09-21,clubs,mexico,Toluca,Santos Laguna,H,712ee17ac186499f
+2026-09-21,clubs,mexico,Santos Laguna,Toluca,A,bea3b3ce3ffe76ad
+2026-09-21,clubs,mexico,Pachuca,Club Tijuana,H,809d3922e9901f1f
+2026-09-21,clubs,mexico,Gallos Blancos,Club Leon,H,4f968a37fad49a67
+2026-09-21,clubs,mexico,Club Tijuana,Pachuca,A,4c53bb5baf32c992
+2026-09-21,clubs,mexico,Club Leon,Gallos Blancos,A,ab85b14bc604cddb
 2026-09-21,clubs,argentina,Velez Sarsfield,Tigre,H,e34e49dedd1bae2a
 2026-09-21,clubs,argentina,Tigre,Velez Sarsfield,A,6bf16ad846570630
 2026-09-21,clubs,argentina,Independiente Rivadavia,Barracas Central,A,aeca1f34eb873894
@@ -1743,22 +1377,16 @@
 2026-09-20,clubs,sweden,AIK,Halmstad,A,1d411c62cce52ffe
 2026-09-20,clubs,scotland,Rangers,Celtic,A,33cfe3facc380ec0
 2026-09-20,clubs,scotland,Celtic,Rangers,H,5ff21c31a72bcce9
-2026-09-20,clubs,portugal,Estrela,Academico Viseu,H,d8d26fa34250bea9
-2026-09-20,clubs,portugal,Estoril,Casa Pia,H,fa7060c18dda4e89
-2026-09-20,clubs,portugal,Academico Viseu,Estrela,A,444ca89227bd3aa7
 2026-09-20,clubs,poland,Zagłębie Lubin,Wisla Plock,H,66af959a924485e0
-2026-09-20,clubs,poland,Wisla Plock,Zagłębie Lubin,A,ec07453a46e3120a
 2026-09-20,clubs,poland,Piast Gliwice,Pogoń Szczecin,H,6d0628338aa5a5b0
-2026-09-20,clubs,norway,Vålerenga,Fredrikstad,H,8fad1c65772c2b7f
 2026-09-20,clubs,norway,Viking,Lillestroem SK,H,806b8577467856de
 2026-09-20,clubs,norway,Tromsø,HamKam,H,da70186f773dc516
 2026-09-20,clubs,norway,Lillestroem SK,Viking,A,7d658f100b84d7f3
 2026-09-20,clubs,norway,Ik Start,Sandefjord,A,a84d24821abe97f0
-2026-09-20,clubs,norway,HamKam,Tromsø,A,259e4541b3b36cf0
-2026-09-20,clubs,netherlands,SC Telstar,AZ,A,8a786688e41f5f02
-2026-09-20,clubs,netherlands,PSV,FC Twente,A,4b6c2d05910d1733
-2026-09-20,clubs,netherlands,FC Twente,PSV,H,6dedc271b0356e80
-2026-09-20,clubs,netherlands,AZ,SC Telstar,H,7662ff6cc56b76a5
+2026-09-20,clubs,mexico,Monterrey,Cruz Azul,H,96e0f0b46941a4cf
+2026-09-20,clubs,mexico,Guadalajara,Club América,A,b566ef8bf1e1f8ed
+2026-09-20,clubs,mexico,Cruz Azul,Monterrey,A,85f0c386f73ae6d0
+2026-09-20,clubs,mexico,Club América,Guadalajara,H,d7c0498ffc908410
 2026-09-20,clubs,korea-republic,Seoul,Pohang Steelers,A,38670d9725b2b644
 2026-09-20,clubs,korea-republic,Pohang Steelers,Seoul,H,5cd91eca1ba5bc93
 2026-09-20,clubs,korea-republic,Jeonbuk Motors,Gwangju,H,b0f7a9d74ff455f4
@@ -1767,18 +1395,7 @@
 2026-09-20,clubs,korea-republic,Gwangju,Jeonbuk Motors,A,b05c1d05a9bbb222
 2026-09-20,clubs,korea-republic,Gangwon,Jeju FC,H,9c4eaf0ec3f8472c
 2026-09-20,clubs,korea-republic,Daejeon Hana Citizen,Incheon United,A,0cecb9ad797a1c70
-2026-09-20,clubs,greece,Volos NFC,AEK Athens,H,1dc3f5044c253147
-2026-09-20,clubs,greece,Panathinaikos,Kalamata,A,f590bb2f39f34480
-2026-09-20,clubs,greece,Panaitolikos,PAOK,H,61a18606a38f9bfa
-2026-09-20,clubs,greece,PAOK,Panaitolikos,A,f7b8af3fa00ec36f
-2026-09-20,clubs,greece,Olympiakos Piraeus,Levadiakos,A,91f4d40bc200edee
-2026-09-20,clubs,greece,OFI,Asteras Tripolis,H,eccd46878191cd90
-2026-09-20,clubs,greece,Levadiakos,Olympiakos Piraeus,H,916ad417f10f6dc8
-2026-09-20,clubs,greece,Kalamata,Panathinaikos,H,01fa6e515df838e8
-2026-09-20,clubs,greece,Asteras Tripolis,OFI,A,cce055846967fd78
-2026-09-20,clubs,greece,AEK Athens,Volos NFC,A,d3b80b14d90643e3
 2026-09-20,clubs,denmark,Viborg,Nordsjælland,H,261c4724ee974fad
-2026-09-20,clubs,denmark,Randers,SønderjyskE,A,983e889a393873c7
 2026-09-20,clubs,denmark,Nordsjælland,Viborg,A,3851c8b76a19326f
 2026-09-20,clubs,denmark,København,Brøndby,A,13555809ab935b53
 2026-09-20,clubs,denmark,Brøndby,København,H,0791c7761ef197dc
@@ -1800,10 +1417,6 @@
 2026-09-20,clubs,brazil,Corinthians SP,Fluminense RJ,H,8b493642e3176f90
 2026-09-20,clubs,brazil,Bragantino,Flamengo,A,a4ec6a34c85e8fb8
 2026-09-20,clubs,brazil,Atletico Paranaense,EC Bahia,H,b9618e801b5c1f33
-2026-09-20,clubs,belgium,Waasland Beveren,Kortrijk,A,4d776bdd473776ce
-2026-09-20,clubs,belgium,Sint-Truiden,Westerlo,H,3119587a6136815d
-2026-09-20,clubs,belgium,Kortrijk,Waasland Beveren,H,73d50622f8c2f880
-2026-09-20,clubs,belgium,Genk,Club Brugge,A,ad7b32eab20a6be7
 2026-09-20,clubs,austria,Wolfsberger AC,SV Ried,A,489338e7e51560ed
 2026-09-20,clubs,austria,Sturm Graz,Salzburg,A,611f269792360fe8
 2026-09-20,clubs,austria,Salzburg,Sturm Graz,H,27108673e530744a
@@ -1819,7 +1432,6 @@
 2026-09-19,clubs,sweden,Malmö FF,Vaesteras SK,A,da07fb8120185a5c
 2026-09-19,clubs,sweden,IFK Göteborg,Brommapojkarna,A,dba59b9581effe9e
 2026-09-19,clubs,sweden,Brommapojkarna,IFK Göteborg,H,1f5a5c1e545e4bc6
-2026-09-19,clubs,scotland,St. Mirren,Dundee United,H,679b738462240c56
 2026-09-19,clubs,scotland,St. Johnstone,Falkirk FC,H,887003275c4a5358
 2026-09-19,clubs,scotland,Motherwell,Dundee,A,27dcca90496ed6ad
 2026-09-19,clubs,scotland,Kilmarnock,Hearts,H,16715e1d86d23c13
@@ -1829,31 +1441,21 @@
 2026-09-19,clubs,scotland,Dundee United,St. Mirren,A,58c30694f2f91f0f
 2026-09-19,clubs,scotland,Dundee,Motherwell,H,f9eac41ce7ebf3b6
 2026-09-19,clubs,scotland,Aberdeen,Hibernian,A,39532e9287d35525
-2026-09-19,clubs,poland,Motor Lublin,Górnik Zabrze,H,cf55cb1cbb764ca7
 2026-09-19,clubs,poland,GKS Katowice,Cracovia,H,f1670c104e550513
-2026-09-19,clubs,norway,Molde,Aalesunds FK,H,f741f37b8d106e08
 2026-09-19,clubs,norway,Kristiansund,Rosenborg,H,5260dc737d895765
-2026-09-19,clubs,netherlands,Sbv Excelsior,Ajax,A,a52e8d7f45e78025
-2026-09-19,clubs,netherlands,SC Cambuur,ADO Den Haag,A,b9346dbf5c8deca9
-2026-09-19,clubs,netherlands,Heerenveen,Sparta Rotterdam,A,76fe9e070ba5ef91
+2026-09-19,clubs,mexico,Tigres UANL,Fc Juarez,A,f9426e08b8575b9e
+2026-09-19,clubs,mexico,Pumas UNAM,Atlas,A,53dc52f3c081cb09
+2026-09-19,clubs,mexico,Necaxa,Atletico San Luis,A,17d15461aa598c1d
+2026-09-19,clubs,mexico,Fc Juarez,Tigres UANL,H,281e3dc04c33fde6
+2026-09-19,clubs,mexico,Atletico San Luis,Necaxa,H,bc75baa96a3053f1
+2026-09-19,clubs,mexico,Atlas,Pumas UNAM,H,ea3a4a714ba55e0e
 2026-09-19,clubs,korea-republic,Ulsan HD,Anyang,A,46bba8a70599e0d5
 2026-09-19,clubs,korea-republic,Gimcheon Sangmu,Bucheon 1995,A,66a310dfae868a4c
 2026-09-19,clubs,korea-republic,Bucheon 1995,Gimcheon Sangmu,H,dabd8b0ee36ccb48
 2026-09-19,clubs,korea-republic,Anyang,Ulsan HD,H,f92430dc7d486fe9
-2026-09-19,clubs,greece,Kifisia,Atromitos FC,A,941d5883e665d823
-2026-09-19,clubs,greece,Atromitos FC,Kifisia,H,117572160e687ba8
-2026-09-19,clubs,greece,Aris,Aep Iraklis FC,H,4c6589d723287c72
-2026-09-19,clubs,greece,Aep Iraklis FC,Aris,A,ca9e8e1a3e8ca699
-2026-09-19,clubs,england-3,Peterborough United,Doncaster Rovers,H,91b63ae62020579f
-2026-09-19,clubs,england-2,Preston North End,Queens Park Rangers,A,9fe527ea26517698
-2026-09-19,clubs,england-2,Lincoln City,Swansea City,H,3c9525e3393a2443
-2026-09-19,clubs,czech-republic,Slovácko,Baník Ostrava,H,e1b3f30ceac8d2b1
-2026-09-19,clubs,czech-republic,Slovan Liberec,Artis Brno,A,1fa729c9af42663e
 2026-09-19,clubs,czech-republic,Pardubice,Bohemians 1905,H,0c01d8c2bfbec77f
-2026-09-19,clubs,czech-republic,Mladá Boleslav,FC Zbrojovka Brno,H,59b7231e63463f4a
 2026-09-19,clubs,czech-republic,FC Zbrojovka Brno,Mladá Boleslav,A,d1b2ed3956972121
 2026-09-19,clubs,czech-republic,Bohemians 1905,Pardubice,A,cbb4011ddf2deaac
-2026-09-19,clubs,czech-republic,Baník Ostrava,Slovácko,A,db6c68c76261420d
 2026-09-19,clubs,czech-republic,Artis Brno,Slovan Liberec,H,f137c5b1ad07cbb2
 2026-09-19,clubs,brazil,Santos FC,Clube do Remo,A,710b6dc59f2c667c
 2026-09-19,clubs,brazil,Mirassol Futebol Clube,Botafogo RJ,H,5c89c98990fa50e4
@@ -1861,17 +1463,11 @@
 2026-09-19,clubs,brazil,Chapecoense,Atletico Mineiro,A,28361d13ebaf5fef
 2026-09-19,clubs,brazil,Botafogo RJ,Mirassol Futebol Clube,A,765e98376a467b33
 2026-09-19,clubs,brazil,Atletico Mineiro,Chapecoense,H,dffab522bb81331a
-2026-09-19,clubs,belgium,Cercle Brugge,Sporting Charleroi,A,674b78fce4219037
-2026-09-19,clubs,austria,Rheindorf Altach,Austria Lustenau,A,4b3ab1e859e27b09
 2026-09-19,clubs,austria,Grazer AK,Austria Wien,H,0b4bc600dea33039
 2026-09-19,clubs,austria,Austria Wien,Grazer AK,A,ec0a842888b6374b
 2026-09-19,clubs,austria,Austria Lustenau,Rheindorf Altach,H,8aa44ad816a63e3b
 2026-09-18,clubs,united-states,New York RB,New York City FC,A,59a52bdef5ab3589
 2026-09-18,clubs,poland,Wisla Krakow,Śląsk Wrocław,H,442617a8e5b2e92f
-2026-09-18,clubs,poland,Widzew Łódź,Wieczysta Kraków,H,03ef6d42141b49cd
-2026-09-18,clubs,norway,Sarpsborg 08,KFUM,H,efae28845ae06355
-2026-09-18,clubs,norway,KFUM,Sarpsborg 08,A,9976ebde09d9cb78
-2026-09-18,clubs,denmark,Silkeborg,Lyngby,A,e6a676dfd491936d
 2026-09-18,clubs,austria,WSG Wattens,Rapid,A,d48f3acaef6e3616
 2026-09-18,clubs,austria,Rapid,WSG Wattens,H,9e6d3bf81ac871b7
 2026-09-17,clubs,egypt,ZED FC,Al Qanah,H,676a931cd8d15693
@@ -1882,6 +1478,8 @@
 2026-09-17,clubs,Copa Lib,Flamengo,Independiente Valle,H,1fd42cc7b74c5535
 2026-09-16,clubs,sweden,Mjällby,AIK,A,7e08045d962fc2de
 2026-09-16,clubs,sweden,AIK,Mjällby,H,1d411c62cce52ffe
+2026-09-16,clubs,mexico,Toluca,Puebla FC,A,712ee17ac186499f
+2026-09-16,clubs,mexico,Puebla FC,Toluca,H,2fb695df381e6f57
 2026-09-16,clubs,egypt,Zamalek,Ghazl El Mehalla,A,a56c42f687e5eac1
 2026-09-16,clubs,egypt,Petrojet,El Gouna,A,2e10962fa35372bd
 2026-09-16,clubs,egypt,Ghazl El Mehalla,Zamalek,H,d5e739a1db04fd87
@@ -1895,7 +1493,8 @@
 2026-09-15,clubs,scotland,Falkirk FC,Hearts,H,13c751973e4b346a
 2026-09-15,clubs,scotland,Aberdeen,Motherwell,A,39532e9287d35525
 2026-09-15,clubs,poland,Zagłębie Lubin,Raków Częstochowa,A,66af959a924485e0
-2026-09-15,clubs,england-2,Lincoln City,Bristol City,A,3c9525e3393a2443
+2026-09-15,clubs,mexico,Club Leon,Atletico San Luis,H,ab85b14bc604cddb
+2026-09-15,clubs,mexico,Atletico San Luis,Club Leon,A,bc75baa96a3053f1
 2026-09-15,clubs,egypt,Wady Degla,Al Mokawloon,H,64148205c1b671e4
 2026-09-15,clubs,egypt,Modern,Asyut Petroleum,A,df465501391bcf50
 2026-09-15,clubs,egypt,Asyut Petroleum,Modern,H,9e71dd65a2a9ce4c
@@ -1911,9 +1510,11 @@
 2026-09-14,clubs,sweden,GAIS,Djurgården,A,dac99f5281a8d1a7
 2026-09-14,clubs,sweden,Djurgården,GAIS,H,42f3994b19fdb64b
 2026-09-14,clubs,sweden,Degerfors,Sirius,A,c697310dfa17e277
-2026-09-14,clubs,portugal,Estrela,Rio Ave,A,d8d26fa34250bea9
-2026-09-14,clubs,portugal,Estoril,Sporting Braga,A,fa7060c18dda4e89
 2026-09-14,clubs,poland,Piast Gliwice,Radomiak Radom,A,6d0628338aa5a5b0
+2026-09-14,clubs,mexico,Santos Laguna,Fc Juarez,H,bea3b3ce3ffe76ad
+2026-09-14,clubs,mexico,Pumas UNAM,Guadalajara,A,53dc52f3c081cb09
+2026-09-14,clubs,mexico,Guadalajara,Pumas UNAM,H,b566ef8bf1e1f8ed
+2026-09-14,clubs,mexico,Fc Juarez,Santos Laguna,A,281e3dc04c33fde6
 2026-09-14,clubs,egypt,Smouha,El Geish,A,45318108fcd24fc2
 2026-09-14,clubs,egypt,National Bank of Egypt,Ceramica Cleopatra,A,9f4f3092059d0beb
 2026-09-14,clubs,egypt,El Geish,Smouha,H,44f3050f8c2e148b
@@ -1936,38 +1537,20 @@
 2026-09-13,clubs,sweden,Elfsborg,Kalmar Ff,H,0683ee75e6df58af
 2026-09-13,clubs,sweden,Brommapojkarna,Hammarby,A,1f5a5c1e545e4bc6
 2026-09-13,clubs,saudi-arabia,NEOM,Al Fateh,H,a6663f27db4cb1eb
-2026-09-13,clubs,saudi-arabia,Al Riyadh,Al Kholood,H,49cf23ad19477c71
 2026-09-13,clubs,saudi-arabia,Al Fateh,NEOM,A,116bb20e9c116df2
 2026-09-13,clubs,saudi-arabia,Al Diriyah,Abha,H,e6e13ecf6f0ec477
 2026-09-13,clubs,saudi-arabia,Abha,Al Diriyah,A,b229a4ffef98093e
-2026-09-13,clubs,poland,Wisla Plock,Cracovia,H,ec07453a46e3120a
-2026-09-13,clubs,poland,Widzew Łódź,Legia Warszawa,A,03ef6d42141b49cd
 2026-09-13,clubs,norway,Viking,Kristiansund,H,806b8577467856de
-2026-09-13,clubs,norway,Sarpsborg 08,Fredrikstad,A,efae28845ae06355
-2026-09-13,clubs,norway,Molde,HamKam,A,f741f37b8d106e08
 2026-09-13,clubs,norway,Kristiansund,Viking,A,5260dc737d895765
-2026-09-13,clubs,norway,KFUM,Aalesunds FK,H,9976ebde09d9cb78
 2026-09-13,clubs,norway,Ik Start,Brann,H,a84d24821abe97f0
-2026-09-13,clubs,norway,HamKam,Molde,H,259e4541b3b36cf0
-2026-09-13,clubs,netherlands,Sbv Excelsior,Utrecht,H,a52e8d7f45e78025
-2026-09-13,clubs,netherlands,PSV,Sparta Rotterdam,H,4b6c2d05910d1733
-2026-09-13,clubs,netherlands,Heerenveen,SC Telstar,H,76fe9e070ba5ef91
+2026-09-13,clubs,mexico,Tigres UANL,Monterrey,A,f9426e08b8575b9e
+2026-09-13,clubs,mexico,Monterrey,Tigres UANL,H,96e0f0b46941a4cf
+2026-09-13,clubs,mexico,Cruz Azul,Club América,H,85f0c386f73ae6d0
+2026-09-13,clubs,mexico,Club América,Cruz Azul,A,d7c0498ffc908410
 2026-09-13,clubs,korea-republic,Gwangju,Anyang,H,b05c1d05a9bbb222
 2026-09-13,clubs,korea-republic,Gimcheon Sangmu,Gangwon,H,66a310dfae868a4c
 2026-09-13,clubs,korea-republic,Gangwon,Gimcheon Sangmu,A,9c4eaf0ec3f8472c
 2026-09-13,clubs,korea-republic,Anyang,Gwangju,A,f92430dc7d486fe9
-2026-09-13,clubs,greece,Volos NFC,Kalamata,A,1dc3f5044c253147
-2026-09-13,clubs,greece,Panathinaikos,Panaitolikos,H,f590bb2f39f34480
-2026-09-13,clubs,greece,Panaitolikos,Panathinaikos,A,61a18606a38f9bfa
-2026-09-13,clubs,greece,PAOK,Aris,H,f7b8af3fa00ec36f
-2026-09-13,clubs,greece,Levadiakos,Kifisia,A,916ad417f10f6dc8
-2026-09-13,clubs,greece,Kifisia,Levadiakos,H,941d5883e665d823
-2026-09-13,clubs,greece,Kalamata,Volos NFC,H,01fa6e515df838e8
-2026-09-13,clubs,greece,Asteras Tripolis,AEK Athens,H,cce055846967fd78
-2026-09-13,clubs,greece,Aris,PAOK,A,4c6589d723287c72
-2026-09-13,clubs,greece,AEK Athens,Asteras Tripolis,A,d3b80b14d90643e3
-2026-09-13,clubs,denmark,Silkeborg,Viborg,H,e6a676dfd491936d
-2026-09-13,clubs,denmark,Randers,Odense Bk,H,983e889a393873c7
 2026-09-13,clubs,denmark,Nordsjælland,AGF,H,3851c8b76a19326f
 2026-09-13,clubs,denmark,AGF,Nordsjælland,A,2fa524ac77a51a1d
 2026-09-13,clubs,czech-republic,Viktoria Plzeň,Sigma Olomouc,H,426a5a75334bc4d8
@@ -1976,15 +1559,12 @@
 2026-09-13,clubs,czech-republic,Pardubice,Baník Ostrava,A,0c01d8c2bfbec77f
 2026-09-13,clubs,czech-republic,Hradec Králové,FC Fastav Zlin,A,7e05053c0ef70b70
 2026-09-13,clubs,czech-republic,FC Fastav Zlin,Hradec Králové,H,277265fdcbca658d
-2026-09-13,clubs,czech-republic,Baník Ostrava,Pardubice,H,db6c68c76261420d
 2026-09-13,clubs,brazil,Santos FC,Cruzeiro EC,H,710b6dc59f2c667c
 2026-09-13,clubs,brazil,Mirassol Futebol Clube,EC Vitoria Ba,H,5c89c98990fa50e4
 2026-09-13,clubs,brazil,Flamengo,Corinthians SP,H,1fd42cc7b74c5535
 2026-09-13,clubs,brazil,EC Vitoria Ba,Mirassol Futebol Clube,A,8916546b20527891
 2026-09-13,clubs,brazil,Cruzeiro EC,Santos FC,A,da339b286578ee91
 2026-09-13,clubs,brazil,Corinthians SP,Flamengo,A,8b493642e3176f90
-2026-09-13,clubs,belgium,SV Zulte Waregem,Sporting Charleroi,H,c41de94c18fc833a
-2026-09-13,clubs,belgium,Genk,Gent,H,ad7b32eab20a6be7
 2026-09-13,clubs,austria,WSG Wattens,Hartberg,H,d48f3acaef6e3616
 2026-09-13,clubs,austria,Sturm Graz,LASK,H,611f269792360fe8
 2026-09-13,clubs,austria,LASK,Sturm Graz,A,2e118cda4102f945
@@ -2003,18 +1583,16 @@
 2026-09-12,clubs,sweden,Halmstad,IFK Göteborg,A,79577687b7cdf188
 2026-09-12,clubs,sweden,AIK,Vaesteras SK,H,1d411c62cce52ffe
 2026-09-12,clubs,saudi-arabia,Al Taawoun,Al Hilal FC,H,39febe0878a1ef16
-2026-09-12,clubs,saudi-arabia,Al Shabab,Al Fayha,H,7e0ef9e456368efe
-2026-09-12,clubs,saudi-arabia,Al Nassr,Al Khaleej,A,cbc34d42ae874bab
-2026-09-12,clubs,saudi-arabia,Al Khaleej,Al Nassr,H,63db8cf9fa9508e6
-2026-09-12,clubs,saudi-arabia,Al Hilal FC,Al Taawoun,A,052c0f54e1a5186a
-2026-09-12,clubs,saudi-arabia,Al Fayha,Al Shabab,A,9a75ba2f405a1f39
-2026-09-12,clubs,portugal,Academico Viseu,Vitória Guimarães,H,444ca89227bd3aa7
 2026-09-12,clubs,poland,Zagłębie Lubin,GKS Katowice,H,66af959a924485e0
 2026-09-12,clubs,poland,GKS Katowice,Zagłębie Lubin,A,f1670c104e550513
-2026-09-12,clubs,norway,Vålerenga,Lillestroem SK,A,8fad1c65772c2b7f
 2026-09-12,clubs,norway,Tromsø,Rosenborg,A,da70186f773dc516
 2026-09-12,clubs,norway,Lillestroem SK,Vålerenga,H,7d658f100b84d7f3
-2026-09-12,clubs,netherlands,SC Cambuur,NEC Nijmegen,H,b9346dbf5c8deca9
+2026-09-12,clubs,mexico,Toluca,Atlas,H,712ee17ac186499f
+2026-09-12,clubs,mexico,Puebla FC,Necaxa,A,2fb695df381e6f57
+2026-09-12,clubs,mexico,Necaxa,Puebla FC,H,17d15461aa598c1d
+2026-09-12,clubs,mexico,Gallos Blancos,Club Tijuana,A,4f968a37fad49a67
+2026-09-12,clubs,mexico,Club Tijuana,Gallos Blancos,H,4c53bb5baf32c992
+2026-09-12,clubs,mexico,Atlas,Toluca,A,ea3a4a714ba55e0e
 2026-09-12,clubs,korea-republic,Ulsan HD,Incheon United,H,46bba8a70599e0d5
 2026-09-12,clubs,korea-republic,Seoul,Jeonbuk Motors,A,38670d9725b2b644
 2026-09-12,clubs,korea-republic,Pohang Steelers,Daejeon Hana Citizen,A,5cd91eca1ba5bc93
@@ -2023,14 +1601,6 @@
 2026-09-12,clubs,korea-republic,Incheon United,Ulsan HD,A,04f470ee9e22cdfc
 2026-09-12,clubs,korea-republic,Daejeon Hana Citizen,Pohang Steelers,H,0cecb9ad797a1c70
 2026-09-12,clubs,korea-republic,Bucheon 1995,Jeju FC,H,dabd8b0ee36ccb48
-2026-09-12,clubs,greece,Olympiakos Piraeus,OFI,H,91f4d40bc200edee
-2026-09-12,clubs,greece,OFI,Olympiakos Piraeus,A,eccd46878191cd90
-2026-09-12,clubs,greece,Atromitos FC,Aep Iraklis FC,A,117572160e687ba8
-2026-09-12,clubs,greece,Aep Iraklis FC,Atromitos FC,H,ca9e8e1a3e8ca699
-2026-09-12,clubs,england-2,Lincoln City,Preston North End,A,3c9525e3393a2443
-2026-09-12,clubs,czech-republic,Slovácko,Bohemians 1905,A,e1b3f30ceac8d2b1
-2026-09-12,clubs,czech-republic,Slovan Liberec,Mladá Boleslav,H,1fa729c9af42663e
-2026-09-12,clubs,czech-republic,Mladá Boleslav,Slovan Liberec,A,59b7231e63463f4a
 2026-09-12,clubs,czech-republic,Jablonec,Sparta Praha,A,b48f61003c6b650f
 2026-09-12,clubs,czech-republic,FC Zbrojovka Brno,Artis Brno,H,d1b2ed3956972121
 2026-09-12,clubs,czech-republic,Bohemians 1905,Slovácko,H,cbb4011ddf2deaac
@@ -2041,10 +1611,7 @@
 2026-09-12,clubs,brazil,Bragantino,Botafogo RJ,A,a4ec6a34c85e8fb8
 2026-09-12,clubs,brazil,Botafogo RJ,Bragantino,H,765e98376a467b33
 2026-09-12,clubs,brazil,Atletico Mineiro,Fluminense RJ,H,dffab522bb81331a
-2026-09-12,clubs,belgium,Waasland Beveren,Sint-Truiden,H,4d776bdd473776ce
-2026-09-12,clubs,belgium,Sint-Truiden,Waasland Beveren,A,3119587a6136815d
 2026-09-12,clubs,austria,Wolfsberger AC,Rapid,H,489338e7e51560ed
-2026-09-12,clubs,austria,Rheindorf Altach,Grazer AK,H,4b3ab1e859e27b09
 2026-09-12,clubs,austria,Rapid,Wolfsberger AC,A,9e6d3bf81ac871b7
 2026-09-12,clubs,austria,Grazer AK,Rheindorf Altach,A,0b4bc600dea33039
 2026-09-12,clubs,argentina,Talleres Cordoba,Union De Santa Fe,H,daa251e0846832fe
@@ -2054,15 +1621,11 @@
 2026-09-12,clubs,argentina,Aldosivi,Independiente Rivadavia,A,4c1ebfb2f6964854
 2026-09-11,clubs,sweden,Mjällby,Häcken,A,7e08045d962fc2de
 2026-09-11,clubs,sweden,Häcken,Mjällby,H,0755f241fee43344
-2026-09-11,clubs,saudi-arabia,Al-Qadsiah,Al Ettifaq,H,7f53f3d387f2f77c
-2026-09-11,clubs,saudi-arabia,Al Ittihad,Al Faisaly,A,f114396fe6d9a0f5
 2026-09-11,clubs,saudi-arabia,Al Hazm,Al Ahli,A,330159690153105e
 2026-09-11,clubs,saudi-arabia,Al Faisaly,Al Ittihad,H,940ab2d0a3638245
-2026-09-11,clubs,saudi-arabia,Al Ettifaq,Al-Qadsiah,A,90995339e5304bc3
-2026-09-11,clubs,saudi-arabia,Al Ahli,Al Hazm,H,f5bf4cf9305a12c1
 2026-09-11,clubs,poland,Wisla Krakow,Jagiellonia Białystok,H,442617a8e5b2e92f
-2026-09-11,clubs,poland,Motor Lublin,Raków Częstochowa,A,cf55cb1cbb764ca7
-2026-09-11,clubs,netherlands,AZ,Willem II,H,7662ff6cc56b76a5
+2026-09-11,clubs,mexico,Pumas UNAM,Club Leon,H,53dc52f3c081cb09
+2026-09-11,clubs,mexico,Club Leon,Pumas UNAM,A,ab85b14bc604cddb
 2026-09-11,clubs,denmark,København,AC Horsens,H,13555809ab935b53
 2026-09-11,clubs,denmark,AC Horsens,København,A,1e21f8a92a161b67
 2026-09-11,clubs,austria,Salzburg,SV Ried,A,27108673e530744a
@@ -2070,17 +1633,11 @@
 2026-09-11,clubs,argentina,Newells Old Boys,Velez Sarsfield,H,b233742038e642d8
 2026-09-11,clubs,argentina,Gimansia y Esgrima Mendoza,Defensa Y Justicia,A,71f49b0b9be48d8a
 2026-09-11,clubs,argentina,Defensa Y Justicia,Gimansia y Esgrima Mendoza,H,8ffc4e5a927b071e
-2026-09-10,clubs,portugal,Estrela,Sporting Braga,H,d8d26fa34250bea9
-2026-09-10,clubs,greece,Panathinaikos,Kifisia,H,f590bb2f39f34480
-2026-09-10,clubs,greece,Kifisia,Panathinaikos,A,941d5883e665d823
 2026-09-10,clubs,Copa Lib,Independiente Valle,Flamengo,H,e2215c77d5099c74
 2026-09-10,clubs,Copa Lib,Flamengo,Independiente Valle,A,1fd42cc7b74c5535
-2026-09-09,clubs,scotland,St. Mirren,Rangers,A,679b738462240c56
 2026-09-09,clubs,scotland,St. Johnstone,Celtic,H,887003275c4a5358
 2026-09-09,clubs,scotland,Rangers,St. Mirren,H,33cfe3facc380ec0
 2026-09-09,clubs,scotland,Celtic,St. Johnstone,A,5ff21c31a72bcce9
-2026-09-09,clubs,saudi-arabia,Al Shabab,Al Kholood,A,7e0ef9e456368efe
-2026-09-09,clubs,saudi-arabia,Al Nassr,Abha,H,cbc34d42ae874bab
 2026-09-09,clubs,saudi-arabia,Al Fateh,Al Diriyah,H,116bb20e9c116df2
 2026-09-09,clubs,saudi-arabia,Al Diriyah,Al Fateh,A,e6e13ecf6f0ec477
 2026-09-09,clubs,saudi-arabia,Abha,Al Nassr,A,b229a4ffef98093e
@@ -2103,19 +1660,11 @@
 2026-09-09,clubs,czech-republic,Viktoria Plzeň,Hradec Králové,A,426a5a75334bc4d8
 2026-09-09,clubs,czech-republic,Jablonec,Baník Ostrava,H,b48f61003c6b650f
 2026-09-09,clubs,czech-republic,Hradec Králové,Viktoria Plzeň,H,7e05053c0ef70b70
-2026-09-09,clubs,czech-republic,Baník Ostrava,Jablonec,A,db6c68c76261420d
 2026-09-09,clubs,Copa Lib,LDU Quito,Se Palmeiras,A,fca463d60e88acae
 2026-09-09,clubs,Copa Lib,Corinthians SP,Estudiantes,A,8b493642e3176f90
-2026-09-08,clubs,saudi-arabia,Al-Qadsiah,Al Ahli,H,7f53f3d387f2f77c
 2026-09-08,clubs,saudi-arabia,Al Taawoun,Al Hazm,A,39febe0878a1ef16
-2026-09-08,clubs,saudi-arabia,Al Ittihad,Al Fayha,H,f114396fe6d9a0f5
 2026-09-08,clubs,saudi-arabia,Al Hazm,Al Taawoun,H,330159690153105e
-2026-09-08,clubs,saudi-arabia,Al Fayha,Al Ittihad,A,9a75ba2f405a1f39
 2026-09-08,clubs,saudi-arabia,Al Faisaly,Al Ettifaq,A,940ab2d0a3638245
-2026-09-08,clubs,saudi-arabia,Al Ettifaq,Al Faisaly,H,90995339e5304bc3
-2026-09-08,clubs,saudi-arabia,Al Ahli,Al-Qadsiah,A,f5bf4cf9305a12c1
-2026-09-08,clubs,netherlands,Sbv Excelsior,NEC Nijmegen,A,a52e8d7f45e78025
-2026-09-08,clubs,netherlands,NEC Nijmegen,Sbv Excelsior,H,f4fbf926cabe825f
 2026-09-08,clubs,korea-republic,Ulsan HD,Seoul,H,46bba8a70599e0d5
 2026-09-08,clubs,korea-republic,Seoul,Ulsan HD,A,38670d9725b2b644
 2026-09-08,clubs,korea-republic,Incheon United,Bucheon 1995,H,04f470ee9e22cdfc
@@ -2133,14 +1682,7 @@
 2026-09-07,clubs,sweden,Djurgården,Kalmar Ff,A,42f3994b19fdb64b
 2026-09-07,clubs,sweden,AIK,Malmö FF,A,1d411c62cce52ffe
 2026-09-07,clubs,saudi-arabia,NEOM,Al Hilal FC,A,a6663f27db4cb1eb
-2026-09-07,clubs,saudi-arabia,Al Riyadh,Al Khaleej,A,49cf23ad19477c71
-2026-09-07,clubs,saudi-arabia,Al Khaleej,Al Riyadh,H,63db8cf9fa9508e6
-2026-09-07,clubs,saudi-arabia,Al Hilal FC,NEOM,H,052c0f54e1a5186a
-2026-09-07,clubs,portugal,Estoril,Arouca,H,fa7060c18dda4e89
 2026-09-07,clubs,poland,Zagłębie Lubin,Wieczysta Kraków,A,66af959a924485e0
-2026-09-07,clubs,poland,Wisla Plock,Pogoń Szczecin,A,ec07453a46e3120a
-2026-09-07,clubs,greece,Asteras Tripolis,Aep Iraklis FC,H,cce055846967fd78
-2026-09-07,clubs,greece,Aep Iraklis FC,Asteras Tripolis,A,ca9e8e1a3e8ca699
 2026-09-07,clubs,egypt,Petrojet,Al Masry,H,2e10962fa35372bd
 2026-09-07,clubs,egypt,National Bank of Egypt,Ghazl El Mehalla,H,9f4f3092059d0beb
 2026-09-07,clubs,egypt,Ghazl El Mehalla,National Bank of Egypt,A,d5e739a1db04fd87
@@ -2165,38 +1707,22 @@
 2026-09-06,clubs,scotland,St. Johnstone,Hibernian,H,887003275c4a5358
 2026-09-06,clubs,scotland,Hearts,Dundee,H,c86386cee80a8ac1
 2026-09-06,clubs,scotland,Dundee,Hearts,A,f9eac41ce7ebf3b6
-2026-09-06,clubs,portugal,Academico Viseu,Gil Vicente,A,444ca89227bd3aa7
-2026-09-06,clubs,norway,Vålerenga,Sarpsborg 08,A,8fad1c65772c2b7f
 2026-09-06,clubs,norway,Tromsø,Kristiansund,A,da70186f773dc516
-2026-09-06,clubs,norway,Sarpsborg 08,Vålerenga,H,efae28845ae06355
-2026-09-06,clubs,norway,Molde,KFUM,H,f741f37b8d106e08
 2026-09-06,clubs,norway,Kristiansund,Tromsø,H,5260dc737d895765
-2026-09-06,clubs,norway,KFUM,Molde,A,9976ebde09d9cb78
-2026-09-06,clubs,netherlands,SC Cambuur,SC Telstar,A,b9346dbf5c8deca9
-2026-09-06,clubs,netherlands,Heerenveen,AZ,H,76fe9e070ba5ef91
-2026-09-06,clubs,netherlands,AZ,Heerenveen,A,7662ff6cc56b76a5
+2026-09-06,clubs,mexico,Tigres UANL,Necaxa,H,f9426e08b8575b9e
+2026-09-06,clubs,mexico,Santos Laguna,Cruz Azul,A,bea3b3ce3ffe76ad
+2026-09-06,clubs,mexico,Necaxa,Tigres UANL,A,17d15461aa598c1d
+2026-09-06,clubs,mexico,Cruz Azul,Santos Laguna,H,85f0c386f73ae6d0
 2026-09-06,clubs,korea-republic,Gwangju,Gimcheon Sangmu,A,b05c1d05a9bbb222
 2026-09-06,clubs,korea-republic,Gimcheon Sangmu,Gwangju,H,66a310dfae868a4c
 2026-09-06,clubs,korea-republic,Gangwon,Anyang,A,9c4eaf0ec3f8472c
 2026-09-06,clubs,korea-republic,Anyang,Gangwon,H,f92430dc7d486fe9
-2026-09-06,clubs,greece,Panathinaikos,PAOK,H,f590bb2f39f34480
-2026-09-06,clubs,greece,Panaitolikos,Levadiakos,A,61a18606a38f9bfa
-2026-09-06,clubs,greece,PAOK,Panathinaikos,A,f7b8af3fa00ec36f
-2026-09-06,clubs,greece,OFI,Kifisia,H,eccd46878191cd90
-2026-09-06,clubs,greece,Levadiakos,Panaitolikos,H,916ad417f10f6dc8
-2026-09-06,clubs,greece,Kifisia,OFI,A,941d5883e665d823
-2026-09-06,clubs,greece,Kalamata,Atromitos FC,A,01fa6e515df838e8
-2026-09-06,clubs,greece,Atromitos FC,Kalamata,H,117572160e687ba8
-2026-09-06,clubs,denmark,Randers,Brøndby,A,983e889a393873c7
 2026-09-06,clubs,denmark,Odense Bk,København,H,c39dcee128c93ca8
 2026-09-06,clubs,denmark,København,Odense Bk,A,13555809ab935b53
 2026-09-06,clubs,czech-republic,Teplice,FC Fastav Zlin,A,1eb8f618d53c89b8
-2026-09-06,clubs,czech-republic,Slovan Liberec,Jablonec,A,1fa729c9af42663e
-2026-09-06,clubs,czech-republic,Mladá Boleslav,Baník Ostrava,H,59b7231e63463f4a
 2026-09-06,clubs,czech-republic,Jablonec,Slovan Liberec,H,b48f61003c6b650f
 2026-09-06,clubs,czech-republic,Hradec Králové,Sparta Praha,H,7e05053c0ef70b70
 2026-09-06,clubs,czech-republic,FC Fastav Zlin,Teplice,H,277265fdcbca658d
-2026-09-06,clubs,czech-republic,Baník Ostrava,Mladá Boleslav,A,db6c68c76261420d
 2026-09-06,clubs,brazil,Vasco Da Gama,Fluminense RJ,A,fb57f68b48ff192b
 2026-09-06,clubs,brazil,Se Palmeiras,Botafogo RJ,A,38462337f4ffe83c
 2026-09-06,clubs,brazil,Mirassol Futebol Clube,Coritiba FC,A,5c89c98990fa50e4
@@ -2209,9 +1735,6 @@
 2026-09-06,clubs,brazil,Chapecoense,Corinthians SP,A,28361d13ebaf5fef
 2026-09-06,clubs,brazil,Botafogo RJ,Se Palmeiras,H,765e98376a467b33
 2026-09-06,clubs,brazil,Atletico Paranaense,Cruzeiro EC,A,b9618e801b5c1f33
-2026-09-06,clubs,belgium,Waasland Beveren,OH Leuven,H,4d776bdd473776ce
-2026-09-06,clubs,belgium,OH Leuven,Waasland Beveren,A,364c1a8f9c9e77ec
-2026-09-06,clubs,belgium,Genk,Anderlecht,A,ad7b32eab20a6be7
 2026-09-06,clubs,argentina,Newells Old Boys,Rosario Central,A,b233742038e642d8
 2026-09-06,clubs,argentina,Independiente Rivadavia,River Plate,A,aeca1f34eb873894
 2026-09-06,clubs,argentina,Defensa Y Justicia,CA Lanus,A,8ffc4e5a927b071e
@@ -2227,7 +1750,6 @@
 2026-09-05,clubs,sweden,Halmstad,Degerfors,A,79577687b7cdf188
 2026-09-05,clubs,sweden,GAIS,Häcken,H,dac99f5281a8d1a7
 2026-09-05,clubs,sweden,Degerfors,Halmstad,H,c697310dfa17e277
-2026-09-05,clubs,scotland,St. Mirren,Celtic,H,679b738462240c56
 2026-09-05,clubs,scotland,Rangers,Motherwell,H,33cfe3facc380ec0
 2026-09-05,clubs,scotland,Motherwell,Rangers,A,27dcca90496ed6ad
 2026-09-05,clubs,scotland,Kilmarnock,Aberdeen,A,16715e1d86d23c13
@@ -2236,18 +1758,15 @@
 2026-09-05,clubs,scotland,Celtic,St. Mirren,A,5ff21c31a72bcce9
 2026-09-05,clubs,scotland,Aberdeen,Kilmarnock,H,39532e9287d35525
 2026-09-05,clubs,saudi-arabia,Al Taawoun,Al Fateh,H,39febe0878a1ef16
-2026-09-05,clubs,saudi-arabia,Al Nassr,Al Ittihad,A,cbc34d42ae874bab
-2026-09-05,clubs,saudi-arabia,Al Ittihad,Al Nassr,H,f114396fe6d9a0f5
 2026-09-05,clubs,saudi-arabia,Al Hazm,Al Faisaly,A,330159690153105e
 2026-09-05,clubs,saudi-arabia,Al Fateh,Al Taawoun,A,116bb20e9c116df2
 2026-09-05,clubs,saudi-arabia,Al Faisaly,Al Hazm,H,940ab2d0a3638245
-2026-09-05,clubs,portugal,Estrela,Famalicão,H,d8d26fa34250bea9
 2026-09-05,clubs,poland,Wisla Krakow,Korona Kielce,A,442617a8e5b2e92f
-2026-09-05,clubs,poland,Motor Lublin,Legia Warszawa,H,cf55cb1cbb764ca7
 2026-09-05,clubs,norway,Lillestroem SK,Brann,A,7d658f100b84d7f3
-2026-09-05,clubs,norway,HamKam,Rosenborg,A,259e4541b3b36cf0
-2026-09-05,clubs,netherlands,Sbv Excelsior,Willem II,A,a52e8d7f45e78025
-2026-09-05,clubs,netherlands,PSV,Ajax,A,4b6c2d05910d1733
+2026-09-05,clubs,mexico,Pachuca,Fc Juarez,A,809d3922e9901f1f
+2026-09-05,clubs,mexico,Guadalajara,Atletico San Luis,A,b566ef8bf1e1f8ed
+2026-09-05,clubs,mexico,Fc Juarez,Pachuca,H,281e3dc04c33fde6
+2026-09-05,clubs,mexico,Atletico San Luis,Guadalajara,H,bc75baa96a3053f1
 2026-09-05,clubs,korea-republic,Ulsan HD,Jeju FC,A,46bba8a70599e0d5
 2026-09-05,clubs,korea-republic,Seoul,Incheon United,H,38670d9725b2b644
 2026-09-05,clubs,korea-republic,Pohang Steelers,Jeonbuk Motors,A,5cd91eca1ba5bc93
@@ -2256,14 +1775,8 @@
 2026-09-05,clubs,korea-republic,Incheon United,Seoul,A,04f470ee9e22cdfc
 2026-09-05,clubs,korea-republic,Daejeon Hana Citizen,Bucheon 1995,A,0cecb9ad797a1c70
 2026-09-05,clubs,korea-republic,Bucheon 1995,Daejeon Hana Citizen,H,dabd8b0ee36ccb48
-2026-09-05,clubs,greece,Volos NFC,Olympiakos Piraeus,H,1dc3f5044c253147
-2026-09-05,clubs,greece,Aris,AEK Athens,A,4c6589d723287c72
-2026-09-05,clubs,greece,AEK Athens,Aris,H,d3b80b14d90643e3
-2026-09-05,clubs,england-2,Lincoln City,Southampton,H,3c9525e3393a2443
-2026-09-05,clubs,denmark,Silkeborg,AGF,A,e6a676dfd491936d
 2026-09-05,clubs,denmark,AGF,Silkeborg,H,2fa524ac77a51a1d
 2026-09-05,clubs,czech-republic,Viktoria Plzeň,Artis Brno,A,426a5a75334bc4d8
-2026-09-05,clubs,czech-republic,Slovácko,Pardubice,H,e1b3f30ceac8d2b1
 2026-09-05,clubs,czech-republic,Sigma Olomouc,Bohemians 1905,H,64648ab43d848de3
 2026-09-05,clubs,czech-republic,Pardubice,Slovácko,A,0c01d8c2bfbec77f
 2026-09-05,clubs,czech-republic,FC Zbrojovka Brno,Slavia Praha,A,d1b2ed3956972121
@@ -2273,19 +1786,12 @@
 2026-09-05,clubs,brazil,EC Bahia,Bragantino,A,640a37ba02e889d8
 2026-09-05,clubs,brazil,Bragantino,EC Bahia,H,a4ec6a34c85e8fb8
 2026-09-05,clubs,brazil,Atletico Mineiro,Sao Paulo FC,A,dffab522bb81331a
-2026-09-05,clubs,belgium,Sint-Truiden,RAAL La Louvière,H,3119587a6136815d
-2026-09-05,clubs,belgium,RAAL La Louvière,Sint-Truiden,A,2dcc2c1d71995fad
 2026-09-05,clubs,argentina,Tigre,Gimnasia La Plata,A,6bf16ad846570630
 2026-09-05,clubs,argentina,Talleres Cordoba,San Lorenzo,A,daa251e0846832fe
 2026-09-05,clubs,argentina,San Lorenzo,Talleres Cordoba,H,5844b712b1eff4c9
 2026-09-05,clubs,argentina,Gimnasia La Plata,Tigre,H,61a29b5e4284baa0
 2026-09-05,clubs,argentina,Gimansia y Esgrima Mendoza,Boca Juniors,H,71f49b0b9be48d8a
 2026-09-05,clubs,argentina,CA Banfield,Aldosivi,A,a8d6ef9d09977343
-2026-09-04,clubs,saudi-arabia,Al Shabab,Al Hilal FC,H,7e0ef9e456368efe
-2026-09-04,clubs,saudi-arabia,Al Riyadh,Al Ahli,A,49cf23ad19477c71
-2026-09-04,clubs,saudi-arabia,Al Hilal FC,Al Shabab,A,052c0f54e1a5186a
-2026-09-04,clubs,saudi-arabia,Al Ettifaq,Abha,A,90995339e5304bc3
-2026-09-04,clubs,saudi-arabia,Al Ahli,Al Riyadh,H,f5bf4cf9305a12c1
 2026-09-04,clubs,saudi-arabia,Abha,Al Ettifaq,H,b229a4ffef98093e
 2026-09-04,clubs,poland,Piast Gliwice,GKS Katowice,H,6d0628338aa5a5b0
 2026-09-04,clubs,poland,GKS Katowice,Piast Gliwice,A,f1670c104e550513
@@ -2299,9 +1805,6 @@
 2026-09-03,clubs,sweden,Djurgården,Mjällby,A,42f3994b19fdb64b
 2026-09-03,clubs,scotland,Hearts,Hibernian,A,c86386cee80a8ac1
 2026-09-03,clubs,saudi-arabia,NEOM,Al Khaleej,H,a6663f27db4cb1eb
-2026-09-03,clubs,saudi-arabia,Al-Qadsiah,Al Diriyah,A,7f53f3d387f2f77c
-2026-09-03,clubs,saudi-arabia,Al Khaleej,NEOM,A,63db8cf9fa9508e6
-2026-09-03,clubs,saudi-arabia,Al Fayha,Al Kholood,H,9a75ba2f405a1f39
 2026-09-03,clubs,saudi-arabia,Al Diriyah,Al-Qadsiah,H,e6e13ecf6f0ec477
 2026-09-03,clubs,poland,Lech Poznań,Jagiellonia Białystok,H,e2e206058c8e7382
 2026-09-03,clubs,poland,Jagiellonia Białystok,Lech Poznań,A,48b39186200c4456
@@ -2313,7 +1816,6 @@
 2026-09-02,clubs,switzerland,Luzern,Vaduz,H,47c29af04375abe5
 2026-09-02,clubs,switzerland,Lausanne-Sport,FC Thun,A,dd7462b00afea2b6
 2026-09-02,clubs,switzerland,FC Thun,Lausanne-Sport,H,bad56708c35f735b
-2026-09-02,clubs,scotland,St. Mirren,Kilmarnock,A,679b738462240c56
 2026-09-02,clubs,scotland,St. Johnstone,Dundee,A,887003275c4a5358
 2026-09-02,clubs,scotland,Rangers,Falkirk FC,A,33cfe3facc380ec0
 2026-09-02,clubs,scotland,Motherwell,Dundee United,H,27dcca90496ed6ad
@@ -2337,16 +1839,12 @@
 2026-09-02,clubs,czech-republic,Bohemians 1905,Jablonec,H,cbb4011ddf2deaac
 2026-09-02,clubs,brazil,Mirassol Futebol Clube,Flamengo,A,5c89c98990fa50e4
 2026-09-02,clubs,brazil,Flamengo,Mirassol Futebol Clube,H,1fd42cc7b74c5535
-2026-09-02,clubs,belgium,Sint-Truiden,Union Saint-Gilloise,H,3119587a6136815d
 2026-09-02,clubs,austria,WSG Wattens,Austria Wien,A,d48f3acaef6e3616
 2026-09-02,clubs,austria,Salzburg,Rapid,H,27108673e530744a
 2026-09-02,clubs,austria,Rapid,Salzburg,A,9e6d3bf81ac871b7
 2026-09-02,clubs,austria,Austria Wien,WSG Wattens,H,ec0a842888b6374b
 2026-09-01,clubs,switzerland,Zürich,Young Boys,H,46473448f259731e
 2026-09-01,clubs,switzerland,Young Boys,Zürich,A,f684f8becfff40e1
-2026-09-01,clubs,saudi-arabia,Al Hilal FC,Al Ahli,H,052c0f54e1a5186a
-2026-09-01,clubs,saudi-arabia,Al Ahli,Al Hilal FC,A,f5bf4cf9305a12c1
-2026-09-01,clubs,england-2,Lincoln City,Blackburn Rovers,H,3c9525e3393a2443
 2026-09-01,clubs,egypt,ZED FC,El Geish,A,676a931cd8d15693
 2026-09-01,clubs,egypt,Wady Degla,Al Qanah,H,64148205c1b671e4
 2026-09-01,clubs,egypt,Ghazl El Mehalla,ENPPI,H,d5e739a1db04fd87
@@ -2361,9 +1859,10 @@
 2026-08-31,clubs,sweden,GAIS,Brommapojkarna,H,dac99f5281a8d1a7
 2026-08-31,clubs,sweden,Djurgården,Mjällby,H,42f3994b19fdb64b
 2026-08-31,clubs,sweden,Brommapojkarna,GAIS,A,1f5a5c1e545e4bc6
-2026-08-31,clubs,portugal,Estoril,Benfica,A,fa7060c18dda4e89
-2026-08-31,clubs,greece,Panathinaikos,Levadiakos,A,f590bb2f39f34480
-2026-08-31,clubs,greece,Levadiakos,Panathinaikos,H,916ad417f10f6dc8
+2026-08-31,clubs,mexico,Toluca,Fc Juarez,H,712ee17ac186499f
+2026-08-31,clubs,mexico,Monterrey,Atletico San Luis,H,96e0f0b46941a4cf
+2026-08-31,clubs,mexico,Fc Juarez,Toluca,A,281e3dc04c33fde6
+2026-08-31,clubs,mexico,Atletico San Luis,Monterrey,A,bc75baa96a3053f1
 2026-08-31,clubs,egypt,Zamalek,Petrojet,H,a56c42f687e5eac1
 2026-08-31,clubs,egypt,Pyramids,Al Masry,A,fa3f777ea63132eb
 2026-08-31,clubs,egypt,Petrojet,Zamalek,A,2e10962fa35372bd
@@ -2381,17 +1880,16 @@
 2026-08-30,clubs,sweden,IFK Göteborg,Oergryte Is,H,dba59b9581effe9e
 2026-08-30,clubs,sweden,Hammarby,AIK,A,cc10107c50768c44
 2026-08-30,clubs,sweden,AIK,Hammarby,H,1d411c62cce52ffe
-2026-08-30,clubs,scotland,St. Mirren,Motherwell,H,679b738462240c56
 2026-08-30,clubs,scotland,Rangers,Aberdeen,A,33cfe3facc380ec0
 2026-08-30,clubs,scotland,Motherwell,St. Mirren,A,27dcca90496ed6ad
 2026-08-30,clubs,scotland,Dundee,Hibernian,H,f9eac41ce7ebf3b6
 2026-08-30,clubs,scotland,Aberdeen,Rangers,H,39532e9287d35525
-2026-08-30,clubs,saudi-arabia,Al-Qadsiah,Al Faisaly,H,7f53f3d387f2f77c
-2026-08-30,clubs,saudi-arabia,Al Shabab,Al Hazm,A,7e0ef9e456368efe
 2026-08-30,clubs,saudi-arabia,Al Hazm,Al Shabab,H,330159690153105e
 2026-08-30,clubs,saudi-arabia,Al Faisaly,Al-Qadsiah,A,940ab2d0a3638245
-2026-08-30,clubs,portugal,Estrela,Nacional,A,d8d26fa34250bea9
-2026-08-30,clubs,netherlands,PSV,Utrecht,A,4b6c2d05910d1733
+2026-08-30,clubs,mexico,Tigres UANL,Santos Laguna,A,f9426e08b8575b9e
+2026-08-30,clubs,mexico,Santos Laguna,Tigres UANL,H,bea3b3ce3ffe76ad
+2026-08-30,clubs,mexico,Puebla FC,Club América,A,2fb695df381e6f57
+2026-08-30,clubs,mexico,Club América,Puebla FC,H,d7c0498ffc908410
 2026-08-30,clubs,korea-republic,Seoul,Gwangju,A,38670d9725b2b644
 2026-08-30,clubs,korea-republic,Pohang Steelers,Gangwon,A,5cd91eca1ba5bc93
 2026-08-30,clubs,korea-republic,Jeonbuk Motors,Incheon United,A,b0f7a9d74ff455f4
@@ -2400,22 +1898,12 @@
 2026-08-30,clubs,korea-republic,Gwangju,Seoul,H,b05c1d05a9bbb222
 2026-08-30,clubs,korea-republic,Gangwon,Pohang Steelers,H,9c4eaf0ec3f8472c
 2026-08-30,clubs,korea-republic,Daejeon Hana Citizen,Jeju FC,A,0cecb9ad797a1c70
-2026-08-30,clubs,greece,PAOK,Atromitos FC,A,f7b8af3fa00ec36f
-2026-08-30,clubs,greece,OFI,Aris,A,eccd46878191cd90
-2026-08-30,clubs,greece,Kifisia,AEK Athens,H,941d5883e665d823
-2026-08-30,clubs,greece,Atromitos FC,PAOK,H,117572160e687ba8
-2026-08-30,clubs,greece,Asteras Tripolis,Olympiakos Piraeus,H,cce055846967fd78
-2026-08-30,clubs,greece,Aris,OFI,H,4c6589d723287c72
-2026-08-30,clubs,greece,AEK Athens,Kifisia,A,d3b80b14d90643e3
-2026-08-30,clubs,denmark,Randers,AGF,H,983e889a393873c7
 2026-08-30,clubs,denmark,Nordsjælland,Brøndby,H,3851c8b76a19326f
 2026-08-30,clubs,denmark,Lyngby,Odense Bk,H,afd642a86a11ecce
 2026-08-30,clubs,denmark,Brøndby,Nordsjælland,A,0791c7761ef197dc
 2026-08-30,clubs,denmark,AGF,Randers,A,2fa524ac77a51a1d
 2026-08-30,clubs,czech-republic,Viktoria Plzeň,Slovácko,H,426a5a75334bc4d8
 2026-08-30,clubs,czech-republic,Teplice,Jablonec,H,1eb8f618d53c89b8
-2026-08-30,clubs,czech-republic,Slovácko,Viktoria Plzeň,A,e1b3f30ceac8d2b1
-2026-08-30,clubs,czech-republic,Slovan Liberec,Hradec Králové,H,1fa729c9af42663e
 2026-08-30,clubs,czech-republic,Jablonec,Teplice,A,b48f61003c6b650f
 2026-08-30,clubs,czech-republic,Hradec Králové,Slovan Liberec,A,7e05053c0ef70b70
 2026-08-30,clubs,brazil,Vasco Da Gama,Cruzeiro EC,H,fb57f68b48ff192b
@@ -2431,8 +1919,6 @@
 2026-08-30,clubs,brazil,Chapecoense,Gremio Porto Alegre,A,28361d13ebaf5fef
 2026-08-30,clubs,brazil,Botafogo RJ,Flamengo,A,765e98376a467b33
 2026-08-30,clubs,brazil,Atletico Paranaense,Fluminense RJ,H,b9618e801b5c1f33
-2026-08-30,clubs,belgium,Sint-Truiden,Antwerp,A,3119587a6136815d
-2026-08-30,clubs,belgium,SV Zulte Waregem,Westerlo,A,c41de94c18fc833a
 2026-08-30,clubs,austria,Sturm Graz,Rapid,A,611f269792360fe8
 2026-08-30,clubs,austria,Salzburg,Austria Wien,H,27108673e530744a
 2026-08-30,clubs,austria,SV Ried,Hartberg,A,84a982ce815bd7e2
@@ -2455,45 +1941,32 @@
 2026-08-29,clubs,scotland,Falkirk FC,Celtic,A,13c751973e4b346a
 2026-08-29,clubs,scotland,Dundee United,Kilmarnock,A,58c30694f2f91f0f
 2026-08-29,clubs,scotland,Celtic,Falkirk FC,H,5ff21c31a72bcce9
-2026-08-29,clubs,saudi-arabia,Al Ittihad,Al Fateh,A,f114396fe6d9a0f5
 2026-08-29,clubs,saudi-arabia,Al Fateh,Al Ittihad,H,116bb20e9c116df2
-2026-08-29,clubs,saudi-arabia,Al Ettifaq,Al Diriyah,H,90995339e5304bc3
 2026-08-29,clubs,saudi-arabia,Al Diriyah,Al Ettifaq,A,e6e13ecf6f0ec477
-2026-08-29,clubs,saudi-arabia,Al Ahli,Al Kholood,A,f5bf4cf9305a12c1
-2026-08-29,clubs,portugal,Academico Viseu,Porto,H,444ca89227bd3aa7
-2026-08-29,clubs,netherlands,Sbv Excelsior,Sparta Rotterdam,H,a52e8d7f45e78025
-2026-08-29,clubs,netherlands,AZ,Go Ahead Eagles,H,7662ff6cc56b76a5
+2026-08-29,clubs,mexico,Pumas UNAM,Club Tijuana,A,53dc52f3c081cb09
+2026-08-29,clubs,mexico,Pachuca,Guadalajara,H,809d3922e9901f1f
+2026-08-29,clubs,mexico,Necaxa,Cruz Azul,H,17d15461aa598c1d
+2026-08-29,clubs,mexico,Guadalajara,Pachuca,A,b566ef8bf1e1f8ed
+2026-08-29,clubs,mexico,Gallos Blancos,Atlas,A,4f968a37fad49a67
+2026-08-29,clubs,mexico,Cruz Azul,Necaxa,A,85f0c386f73ae6d0
+2026-08-29,clubs,mexico,Club Tijuana,Pumas UNAM,H,4c53bb5baf32c992
+2026-08-29,clubs,mexico,Atlas,Gallos Blancos,H,ea3a4a714ba55e0e
 2026-08-29,clubs,korea-republic,Ulsan HD,Gimcheon Sangmu,H,46bba8a70599e0d5
 2026-08-29,clubs,korea-republic,Gimcheon Sangmu,Ulsan HD,A,66a310dfae868a4c
 2026-08-29,clubs,korea-republic,Bucheon 1995,Anyang,H,dabd8b0ee36ccb48
 2026-08-29,clubs,korea-republic,Anyang,Bucheon 1995,A,f92430dc7d486fe9
-2026-08-29,clubs,greece,Volos NFC,Aep Iraklis FC,H,1dc3f5044c253147
-2026-08-29,clubs,greece,Panaitolikos,Kalamata,H,61a18606a38f9bfa
-2026-08-29,clubs,greece,Kalamata,Panaitolikos,A,01fa6e515df838e8
-2026-08-29,clubs,greece,Aep Iraklis FC,Volos NFC,A,ca9e8e1a3e8ca699
-2026-08-29,clubs,england-2,Lincoln City,Bolton Wanderers,A,3c9525e3393a2443
 2026-08-29,clubs,czech-republic,Sigma Olomouc,Baník Ostrava,A,64648ab43d848de3
 2026-08-29,clubs,czech-republic,Pardubice,Artis Brno,H,0c01d8c2bfbec77f
 2026-08-29,clubs,czech-republic,FC Zbrojovka Brno,FC Fastav Zlin,H,d1b2ed3956972121
 2026-08-29,clubs,czech-republic,FC Fastav Zlin,FC Zbrojovka Brno,A,277265fdcbca658d
-2026-08-29,clubs,czech-republic,Baník Ostrava,Sigma Olomouc,H,db6c68c76261420d
 2026-08-29,clubs,czech-republic,Artis Brno,Pardubice,A,f137c5b1ad07cbb2
 2026-08-29,clubs,brazil,Sao Paulo FC,Bragantino,H,ce52e0e87ab2eb07
 2026-08-29,clubs,brazil,EC Vitoria Ba,Atletico Mineiro,A,8916546b20527891
 2026-08-29,clubs,brazil,Bragantino,Sao Paulo FC,A,a4ec6a34c85e8fb8
 2026-08-29,clubs,brazil,Atletico Mineiro,EC Vitoria Ba,H,dffab522bb81331a
-2026-08-29,clubs,belgium,RAAL La Louvière,Mechelen,H,2dcc2c1d71995fad
-2026-08-29,clubs,belgium,Kortrijk,Sporting Charleroi,H,73d50622f8c2f880
-2026-08-29,clubs,belgium,Cercle Brugge,Lommel SK,H,674b78fce4219037
-2026-08-29,clubs,austria,Rheindorf Altach,LASK,A,4b3ab1e859e27b09
 2026-08-29,clubs,austria,LASK,Rheindorf Altach,H,2e118cda4102f945
 2026-08-28,clubs,saudi-arabia,NEOM,Al Riyadh,A,a6663f27db4cb1eb
 2026-08-28,clubs,saudi-arabia,Al Taawoun,Al Nassr,A,39febe0878a1ef16
-2026-08-28,clubs,saudi-arabia,Al Riyadh,NEOM,H,49cf23ad19477c71
-2026-08-28,clubs,saudi-arabia,Al Nassr,Al Taawoun,H,cbc34d42ae874bab
-2026-08-28,clubs,saudi-arabia,Al Khaleej,Al Hilal FC,H,63db8cf9fa9508e6
-2026-08-28,clubs,saudi-arabia,Al Hilal FC,Al Khaleej,A,052c0f54e1a5186a
-2026-08-28,clubs,saudi-arabia,Al Fayha,Abha,H,9a75ba2f405a1f39
 2026-08-28,clubs,saudi-arabia,Abha,Al Fayha,A,b229a4ffef98093e
 2026-08-28,clubs,egypt,ZED FC,Al Ahly,H,676a931cd8d15693
 2026-08-28,clubs,egypt,Wady Degla,ENPPI,A,64148205c1b671e4
@@ -2504,8 +1977,6 @@
 2026-08-28,clubs,egypt,Al Ittihad,Ceramica Cleopatra,H,720e874a66cf74e7
 2026-08-28,clubs,egypt,Al Ahly,ZED FC,A,483ca440da809784
 2026-08-28,clubs,denmark,AC Horsens,Viborg,H,1e21f8a92a161b67
-2026-08-28,clubs,belgium,Waasland Beveren,Genk,A,4d776bdd473776ce
-2026-08-28,clubs,belgium,Genk,Waasland Beveren,H,ad7b32eab20a6be7
 2026-08-27,clubs,egypt,Pyramids,Abou Qir Fertilizers,H,fa3f777ea63132eb
 2026-08-27,clubs,egypt,Modern,Ghazl El Mehalla,H,df465501391bcf50
 2026-08-27,clubs,egypt,Ghazl El Mehalla,Modern,A,d5e739a1db04fd87
@@ -2528,12 +1999,6 @@
 2026-08-26,clubs,egypt,El Geish,Petrojet,A,44f3050f8c2e148b
 2026-08-26,clubs,egypt,Asyut Petroleum,Smouha,A,9e71dd65a2a9ce4c
 2026-08-25,clubs,saudi-arabia,Al Taawoun,Al Fayha,H,39febe0878a1ef16
-2026-08-25,clubs,saudi-arabia,Al Shabab,Al Riyadh,H,7e0ef9e456368efe
-2026-08-25,clubs,saudi-arabia,Al Riyadh,Al Shabab,A,49cf23ad19477c71
-2026-08-25,clubs,saudi-arabia,Al Nassr,Al Ettifaq,A,cbc34d42ae874bab
-2026-08-25,clubs,saudi-arabia,Al Khaleej,Abha,A,63db8cf9fa9508e6
-2026-08-25,clubs,saudi-arabia,Al Fayha,Al Taawoun,A,9a75ba2f405a1f39
-2026-08-25,clubs,saudi-arabia,Al Ettifaq,Al Nassr,H,90995339e5304bc3
 2026-08-25,clubs,saudi-arabia,Abha,Al Khaleej,H,b229a4ffef98093e
 2026-08-25,clubs,korea-republic,Seoul,Bucheon 1995,H,38670d9725b2b644
 2026-08-25,clubs,korea-republic,Pohang Steelers,Jeju FC,A,5cd91eca1ba5bc93
@@ -2546,9 +2011,9 @@
 2026-08-24,clubs,sweden,Malmö FF,Djurgården,H,da07fb8120185a5c
 2026-08-24,clubs,sweden,Djurgården,Malmö FF,A,42f3994b19fdb64b
 2026-08-24,clubs,saudi-arabia,NEOM,Al-Qadsiah,H,a6663f27db4cb1eb
-2026-08-24,clubs,saudi-arabia,Al-Qadsiah,NEOM,A,7f53f3d387f2f77c
-2026-08-24,clubs,saudi-arabia,Al Ittihad,Al Hazm,H,f114396fe6d9a0f5
 2026-08-24,clubs,saudi-arabia,Al Hazm,Al Ittihad,A,330159690153105e
+2026-08-24,clubs,mexico,Pumas UNAM,Necaxa,H,53dc52f3c081cb09
+2026-08-24,clubs,mexico,Necaxa,Pumas UNAM,A,17d15461aa598c1d
 2026-08-24,clubs,brazil,Botafogo RJ,Atletico Paranaense,H,765e98376a467b33
 2026-08-24,clubs,brazil,Atletico Paranaense,Botafogo RJ,A,b9618e801b5c1f33
 2026-08-23,clubs,united-states,Vancouver Whitecaps,FC Dallas,H,1205ab58c97b7a45
@@ -2575,18 +2040,16 @@
 2026-08-23,clubs,sweden,Elfsborg,IFK Göteborg,A,0683ee75e6df58af
 2026-08-23,clubs,sweden,Degerfors,Brommapojkarna,A,c697310dfa17e277
 2026-08-23,clubs,sweden,Brommapojkarna,Degerfors,H,1f5a5c1e545e4bc6
-2026-08-23,clubs,netherlands,PSV,Groningen,H,4b6c2d05910d1733
-2026-08-23,clubs,netherlands,Groningen,PSV,A,e8808b6119febfdf
+2026-08-23,clubs,mexico,Santos Laguna,Puebla FC,A,bea3b3ce3ffe76ad
+2026-08-23,clubs,mexico,Puebla FC,Santos Laguna,H,2fb695df381e6f57
+2026-08-23,clubs,mexico,Pachuca,Atletico San Luis,A,809d3922e9901f1f
+2026-08-23,clubs,mexico,Cruz Azul,Atlas,H,85f0c386f73ae6d0
+2026-08-23,clubs,mexico,Atletico San Luis,Pachuca,H,bc75baa96a3053f1
+2026-08-23,clubs,mexico,Atlas,Cruz Azul,A,ea3a4a714ba55e0e
 2026-08-23,clubs,korea-republic,Incheon United,Gwangju,A,04f470ee9e22cdfc
 2026-08-23,clubs,korea-republic,Gwangju,Incheon United,H,b05c1d05a9bbb222
 2026-08-23,clubs,korea-republic,Gangwon,Daejeon Hana Citizen,A,9c4eaf0ec3f8472c
 2026-08-23,clubs,korea-republic,Daejeon Hana Citizen,Gangwon,H,0cecb9ad797a1c70
-2026-08-23,clubs,greece,Volos NFC,OFI,A,1dc3f5044c253147
-2026-08-23,clubs,greece,Panaitolikos,Asteras Tripolis,H,61a18606a38f9bfa
-2026-08-23,clubs,greece,PAOK,Levadiakos,H,f7b8af3fa00ec36f
-2026-08-23,clubs,greece,OFI,Volos NFC,H,eccd46878191cd90
-2026-08-23,clubs,greece,Levadiakos,PAOK,A,916ad417f10f6dc8
-2026-08-23,clubs,greece,Asteras Tripolis,Panaitolikos,A,cce055846967fd78
 2026-08-23,clubs,egypt,Modern,El Gouna,A,df465501391bcf50
 2026-08-23,clubs,egypt,El Gouna,Modern,H,db9537d1c3f03bbe
 2026-08-23,clubs,egypt,ENPPI,Al Ahly,A,fc573716921f2ff2
@@ -2613,7 +2076,6 @@
 2026-08-23,clubs,brazil,Coritiba FC,Corinthians SP,H,cd59b735ed981c13
 2026-08-23,clubs,brazil,Corinthians SP,Coritiba FC,A,8b493642e3176f90
 2026-08-23,clubs,brazil,Bragantino,Gremio Porto Alegre,H,a4ec6a34c85e8fb8
-2026-08-23,clubs,belgium,Cercle Brugge,Club Brugge,A,674b78fce4219037
 2026-08-23,clubs,argentina,Newells Old Boys,CA Banfield,H,b233742038e642d8
 2026-08-23,clubs,argentina,Huracan,Deportivo Riestra,H,11f9ddd4f6661339
 2026-08-23,clubs,argentina,Deportivo Riestra,Huracan,A,ddf0406d8ac53b60
@@ -2636,16 +2098,16 @@
 2026-08-22,clubs,scotland,Dundee United,Dundee,H,58c30694f2f91f0f
 2026-08-22,clubs,scotland,Dundee,Dundee United,A,f9eac41ce7ebf3b6
 2026-08-22,clubs,saudi-arabia,Al Taawoun,Al Kholood,A,39febe0878a1ef16
-2026-08-22,clubs,saudi-arabia,Al Shabab,Al Khaleej,A,7e0ef9e456368efe
-2026-08-22,clubs,saudi-arabia,Al Khaleej,Al Shabab,H,63db8cf9fa9508e6
 2026-08-22,clubs,saudi-arabia,Al Fateh,Al Ettifaq,H,116bb20e9c116df2
-2026-08-22,clubs,saudi-arabia,Al Ettifaq,Al Fateh,A,90995339e5304bc3
-2026-08-22,clubs,saudi-arabia,Al Ahli,Abha,H,f5bf4cf9305a12c1
 2026-08-22,clubs,saudi-arabia,Abha,Al Ahli,A,b229a4ffef98093e
-2026-08-22,clubs,portugal,Estoril,Rio Ave,H,fa7060c18dda4e89
-2026-08-22,clubs,portugal,Academico Viseu,CS Maritimo,A,444ca89227bd3aa7
-2026-08-22,clubs,netherlands,Fortuna Sittard,AZ,H,9ad4501e95ba8a15
-2026-08-22,clubs,netherlands,AZ,Fortuna Sittard,A,7662ff6cc56b76a5
+2026-08-22,clubs,mexico,Toluca,Gallos Blancos,A,712ee17ac186499f
+2026-08-22,clubs,mexico,Monterrey,Club Leon,A,96e0f0b46941a4cf
+2026-08-22,clubs,mexico,Guadalajara,Club Tijuana,H,b566ef8bf1e1f8ed
+2026-08-22,clubs,mexico,Gallos Blancos,Toluca,H,4f968a37fad49a67
+2026-08-22,clubs,mexico,Fc Juarez,Club América,H,281e3dc04c33fde6
+2026-08-22,clubs,mexico,Club Tijuana,Guadalajara,A,4c53bb5baf32c992
+2026-08-22,clubs,mexico,Club Leon,Monterrey,H,ab85b14bc604cddb
+2026-08-22,clubs,mexico,Club América,Fc Juarez,A,d7c0498ffc908410
 2026-08-22,clubs,korea-republic,Ulsan HD,Jeonbuk Motors,A,46bba8a70599e0d5
 2026-08-22,clubs,korea-republic,Seoul,Anyang,A,38670d9725b2b644
 2026-08-22,clubs,korea-republic,Pohang Steelers,Bucheon 1995,A,5cd91eca1ba5bc93
@@ -2654,12 +2116,6 @@
 2026-08-22,clubs,korea-republic,Gimcheon Sangmu,Jeju FC,A,66a310dfae868a4c
 2026-08-22,clubs,korea-republic,Bucheon 1995,Pohang Steelers,H,dabd8b0ee36ccb48
 2026-08-22,clubs,korea-republic,Anyang,Seoul,H,f92430dc7d486fe9
-2026-08-22,clubs,greece,Kalamata,Aris,H,01fa6e515df838e8
-2026-08-22,clubs,greece,Atromitos FC,Olympiakos Piraeus,A,117572160e687ba8
-2026-08-22,clubs,greece,Aris,Kalamata,A,4c6589d723287c72
-2026-08-22,clubs,greece,Aep Iraklis FC,AEK Athens,A,ca9e8e1a3e8ca699
-2026-08-22,clubs,greece,AEK Athens,Aep Iraklis FC,H,d3b80b14d90643e3
-2026-08-22,clubs,england-2,Lincoln City,Portsmouth FC,H,3c9525e3393a2443
 2026-08-22,clubs,egypt,Smouha,Al Masry,A,45318108fcd24fc2
 2026-08-22,clubs,egypt,Pyramids,Ghazl El Mehalla,A,fa3f777ea63132eb
 2026-08-22,clubs,egypt,Petrojet,Asyut Petroleum,A,2e10962fa35372bd
@@ -2668,9 +2124,6 @@
 2026-08-22,clubs,egypt,Asyut Petroleum,Petrojet,H,9e71dd65a2a9ce4c
 2026-08-22,clubs,egypt,Al Mokawloon,El Geish,A,1d3c13f84845dd11
 2026-08-22,clubs,egypt,Al Masry,Smouha,H,90e0c90e189dc962
-2026-08-22,clubs,czech-republic,Slovácko,Mladá Boleslav,A,e1b3f30ceac8d2b1
-2026-08-22,clubs,czech-republic,Slovan Liberec,FC Fastav Zlin,A,1fa729c9af42663e
-2026-08-22,clubs,czech-republic,Mladá Boleslav,Slovácko,H,59b7231e63463f4a
 2026-08-22,clubs,czech-republic,FC Fastav Zlin,Slovan Liberec,H,277265fdcbca658d
 2026-08-22,clubs,czech-republic,Bohemians 1905,Slavia Praha,A,cbb4011ddf2deaac
 2026-08-22,clubs,czech-republic,Artis Brno,Sparta Praha,H,f137c5b1ad07cbb2
@@ -2679,19 +2132,12 @@
 2026-08-22,clubs,brazil,Cruzeiro EC,Flamengo,H,da339b286578ee91
 2026-08-22,clubs,brazil,Clube do Remo,Fluminense RJ,A,e7b64f9232306e06
 2026-08-22,clubs,brazil,Atletico Mineiro,Internacional,A,dffab522bb81331a
-2026-08-22,clubs,belgium,Waasland Beveren,SV Zulte Waregem,A,4d776bdd473776ce
-2026-08-22,clubs,belgium,SV Zulte Waregem,Waasland Beveren,H,c41de94c18fc833a
-2026-08-22,clubs,austria,Rheindorf Altach,Hartberg,H,4b3ab1e859e27b09
 2026-08-22,clubs,austria,Hartberg,Rheindorf Altach,A,8ada9eeed4eb686c
 2026-08-22,clubs,argentina,Independiente Rivadavia,Independiente,A,aeca1f34eb873894
 2026-08-22,clubs,argentina,Independiente,Independiente Rivadavia,H,e5d90503293997e1
 2026-08-21,clubs,sweden,Sirius,Häcken,H,10ee2c4030f70369
 2026-08-21,clubs,sweden,Häcken,Sirius,A,0755f241fee43344
 2026-08-21,clubs,saudi-arabia,NEOM,Al Faisaly,A,a6663f27db4cb1eb
-2026-08-21,clubs,saudi-arabia,Al-Qadsiah,Al Ittihad,H,7f53f3d387f2f77c
-2026-08-21,clubs,saudi-arabia,Al Riyadh,Al Nassr,H,49cf23ad19477c71
-2026-08-21,clubs,saudi-arabia,Al Nassr,Al Riyadh,A,cbc34d42ae874bab
-2026-08-21,clubs,saudi-arabia,Al Ittihad,Al-Qadsiah,A,f114396fe6d9a0f5
 2026-08-21,clubs,saudi-arabia,Al Hazm,Al Diriyah,H,330159690153105e
 2026-08-21,clubs,saudi-arabia,Al Faisaly,NEOM,H,940ab2d0a3638245
 2026-08-21,clubs,saudi-arabia,Al Diriyah,Al Hazm,A,e6e13ecf6f0ec477
@@ -2702,18 +2148,24 @@
 2026-08-21,clubs,egypt,Al Ittihad,Zamalek,A,720e874a66cf74e7
 2026-08-21,clubs,egypt,Abou Qir Fertilizers,National Bank of Egypt,H,c3a6530284ef1c05
 2026-08-20,clubs,united-states,Austin,Seattle Sounders,A,d7d3e870fcc1d7eb
-2026-08-20,clubs,saudi-arabia,Al Hilal FC,Al Fayha,A,052c0f54e1a5186a
-2026-08-20,clubs,saudi-arabia,Al Fayha,Al Hilal FC,H,9a75ba2f405a1f39
 2026-08-20,clubs,Copa Lib,Rosario Central,Corinthians SP,A,f8a1477dd2291990
 2026-08-20,clubs,Copa Lib,Corinthians SP,Rosario Central,H,8b493642e3176f90
 2026-08-19,clubs,united-states,New York RB,Nashville Mls,H,59a52bdef5ab3589
 2026-08-19,clubs,Copa Lib,Flamengo,Cruzeiro EC,H,1fd42cc7b74c5535
 2026-08-19,clubs,Copa Lib,Cruzeiro EC,Flamengo,A,da339b286578ee91
+2026-08-18,clubs,mexico,Puebla FC,Pachuca,A,2fb695df381e6f57
+2026-08-18,clubs,mexico,Pachuca,Puebla FC,H,809d3922e9901f1f
+2026-08-18,clubs,mexico,Necaxa,Club Leon,H,17d15461aa598c1d
+2026-08-18,clubs,mexico,Club Leon,Necaxa,A,ab85b14bc604cddb
 2026-08-18,clubs,Copa Lib,Universidad Católica,Estudiantes,H,a3f8a879ee62f0a8
 2026-08-18,clubs,Copa Lib,Independiente Valle,Deportes Tolima,A,e2215c77d5099c74
 2026-08-18,clubs,Copa Lib,Deportes Tolima,Independiente Valle,H,bc71bbb1b3933907
 2026-08-17,clubs,sweden,Häcken,Halmstad,H,0755f241fee43344
 2026-08-17,clubs,sweden,Halmstad,Häcken,A,79577687b7cdf188
+2026-08-17,clubs,mexico,Santos Laguna,Guadalajara,H,bea3b3ce3ffe76ad
+2026-08-17,clubs,mexico,Guadalajara,Santos Laguna,A,b566ef8bf1e1f8ed
+2026-08-17,clubs,mexico,Cruz Azul,Club Tijuana,A,85f0c386f73ae6d0
+2026-08-17,clubs,mexico,Club Tijuana,Cruz Azul,H,4c53bb5baf32c992
 2026-08-17,clubs,brazil,Clube do Remo,Internacional,A,e7b64f9232306e06
 2026-08-16,clubs,united-states,St. Louis City,San Jose Earthquakes,A,849e96a090919ef1
 2026-08-16,clubs,united-states,San Jose Earthquakes,St. Louis City,H,04a19af659609ac0
@@ -2735,21 +2187,24 @@
 2026-08-16,clubs,sweden,Degerfors,IFK Göteborg,H,c697310dfa17e277
 2026-08-16,clubs,sweden,Brommapojkarna,Oergryte Is,H,1f5a5c1e545e4bc6
 2026-08-16,clubs,sweden,AIK,Djurgården,A,1d411c62cce52ffe
-2026-08-16,clubs,portugal,Estoril,Nacional,A,fa7060c18dda4e89
+2026-08-16,clubs,mexico,Tigres UANL,Atlas,A,f9426e08b8575b9e
+2026-08-16,clubs,mexico,Pumas UNAM,Gallos Blancos,H,53dc52f3c081cb09
+2026-08-16,clubs,mexico,Monterrey,Fc Juarez,H,96e0f0b46941a4cf
+2026-08-16,clubs,mexico,Gallos Blancos,Pumas UNAM,A,4f968a37fad49a67
+2026-08-16,clubs,mexico,Fc Juarez,Monterrey,A,281e3dc04c33fde6
+2026-08-16,clubs,mexico,Club América,Atletico San Luis,H,d7c0498ffc908410
+2026-08-16,clubs,mexico,Atletico San Luis,Club América,A,bc75baa96a3053f1
+2026-08-16,clubs,mexico,Atlas,Tigres UANL,H,ea3a4a714ba55e0e
 2026-08-16,clubs,korea-republic,Ulsan HD,Gangwon,H,46bba8a70599e0d5
 2026-08-16,clubs,korea-republic,Jeonbuk Motors,Bucheon 1995,A,b0f7a9d74ff455f4
 2026-08-16,clubs,korea-republic,Incheon United,Gimcheon Sangmu,H,04f470ee9e22cdfc
 2026-08-16,clubs,korea-republic,Gimcheon Sangmu,Incheon United,A,66a310dfae868a4c
 2026-08-16,clubs,korea-republic,Gangwon,Ulsan HD,A,9c4eaf0ec3f8472c
 2026-08-16,clubs,korea-republic,Bucheon 1995,Jeonbuk Motors,H,dabd8b0ee36ccb48
-2026-08-16,clubs,denmark,Silkeborg,Nordsjælland,A,e6a676dfd491936d
-2026-08-16,clubs,denmark,Randers,København,H,983e889a393873c7
 2026-08-16,clubs,denmark,Nordsjælland,Silkeborg,H,3851c8b76a19326f
 2026-08-16,clubs,denmark,Lyngby,Midtjylland,H,afd642a86a11ecce
 2026-08-16,clubs,denmark,København,Randers,A,13555809ab935b53
 2026-08-16,clubs,denmark,AC Horsens,Odense Bk,A,1e21f8a92a161b67
-2026-08-16,clubs,czech-republic,Slovan Liberec,Slavia Praha,H,1fa729c9af42663e
-2026-08-16,clubs,czech-republic,Baník Ostrava,Artis Brno,H,db6c68c76261420d
 2026-08-16,clubs,czech-republic,Artis Brno,Baník Ostrava,A,f137c5b1ad07cbb2
 2026-08-16,clubs,brazil,Sao Paulo FC,Coritiba FC,H,ce52e0e87ab2eb07
 2026-08-16,clubs,brazil,Mirassol Futebol Clube,Flamengo,H,5c89c98990fa50e4
@@ -2762,7 +2217,6 @@
 2026-08-16,clubs,brazil,Corinthians SP,Cruzeiro EC,H,8b493642e3176f90
 2026-08-16,clubs,brazil,Chapecoense,EC Bahia,H,28361d13ebaf5fef
 2026-08-16,clubs,brazil,Atletico Mineiro,Gremio Porto Alegre,H,dffab522bb81331a
-2026-08-16,clubs,belgium,Waasland Beveren,Anderlecht,H,4d776bdd473776ce
 2026-08-16,clubs,austria,WSG Wattens,Salzburg,H,d48f3acaef6e3616
 2026-08-16,clubs,austria,Salzburg,WSG Wattens,A,27108673e530744a
 2026-08-16,clubs,austria,Rapid,Grazer AK,H,9e6d3bf81ac871b7
@@ -2783,63 +2237,38 @@
 2026-08-15,clubs,sweden,Sirius,Mjällby,A,10ee2c4030f70369
 2026-08-15,clubs,sweden,Mjällby,Sirius,H,7e08045d962fc2de
 2026-08-15,clubs,saudi-arabia,Al Taawoun,Al Khaleej,H,39febe0878a1ef16
-2026-08-15,clubs,saudi-arabia,Al Nassr,Al Fateh,H,cbc34d42ae874bab
-2026-08-15,clubs,saudi-arabia,Al Khaleej,Al Taawoun,A,63db8cf9fa9508e6
-2026-08-15,clubs,saudi-arabia,Al Ittihad,Al Kholood,H,f114396fe6d9a0f5
 2026-08-15,clubs,saudi-arabia,Al Fateh,Al Nassr,A,116bb20e9c116df2
-2026-08-15,clubs,portugal,Estrela,FC Alverca,A,d8d26fa34250bea9
-2026-08-15,clubs,portugal,Academico Viseu,Santa Clara,H,444ca89227bd3aa7
 2026-08-15,clubs,poland,Śląsk Wrocław,Zagłębie Lubin,A,95330177f25b148b
 2026-08-15,clubs,poland,Zagłębie Lubin,Śląsk Wrocław,H,66af959a924485e0
 2026-08-15,clubs,poland,Wieczysta Kraków,Piast Gliwice,A,2237a49289ce0edd
 2026-08-15,clubs,poland,Widzew Łódź,Korona Kielce,H,03ef6d42141b49cd
 2026-08-15,clubs,poland,Piast Gliwice,Wieczysta Kraków,H,6d0628338aa5a5b0
 2026-08-15,clubs,poland,Korona Kielce,Widzew Łódź,A,1b15f0d4a2e00ab5
-2026-08-15,clubs,netherlands,Sbv Excelsior,PSV,H,a52e8d7f45e78025
-2026-08-15,clubs,netherlands,PSV,Sbv Excelsior,A,4b6c2d05910d1733
-2026-08-15,clubs,netherlands,AZ,Utrecht,A,7662ff6cc56b76a5
 2026-08-15,clubs,korea-republic,Seoul,Daejeon Hana Citizen,H,38670d9725b2b644
 2026-08-15,clubs,korea-republic,Pohang Steelers,Gwangju,A,5cd91eca1ba5bc93
 2026-08-15,clubs,korea-republic,Jeju FC,Anyang,H,74ba9e6a1ef9dc7e
 2026-08-15,clubs,korea-republic,Gwangju,Pohang Steelers,H,b05c1d05a9bbb222
 2026-08-15,clubs,korea-republic,Daejeon Hana Citizen,Seoul,A,0cecb9ad797a1c70
 2026-08-15,clubs,korea-republic,Anyang,Jeju FC,A,f92430dc7d486fe9
-2026-08-15,clubs,england-2,Lincoln City,Middlesbrough FC,A,3c9525e3393a2443
 2026-08-15,clubs,czech-republic,Teplice,Sparta Praha,A,1eb8f618d53c89b8
-2026-08-15,clubs,czech-republic,Slovácko,Sigma Olomouc,H,e1b3f30ceac8d2b1
 2026-08-15,clubs,czech-republic,Sigma Olomouc,Slovácko,A,64648ab43d848de3
 2026-08-15,clubs,czech-republic,Pardubice,Mladá Boleslav,H,0c01d8c2bfbec77f
-2026-08-15,clubs,czech-republic,Mladá Boleslav,Pardubice,A,59b7231e63463f4a
 2026-08-15,clubs,czech-republic,FC Fastav Zlin,Viktoria Plzeň,A,277265fdcbca658d
 2026-08-15,clubs,brazil,Se Palmeiras,Fluminense RJ,A,38462337f4ffe83c
 2026-08-15,clubs,brazil,Fluminense RJ,Se Palmeiras,H,53056270aaecdfb2
 2026-08-15,clubs,brazil,Bragantino,Atletico Paranaense,A,a4ec6a34c85e8fb8
 2026-08-15,clubs,brazil,Atletico Paranaense,Bragantino,H,b9618e801b5c1f33
-2026-08-15,clubs,belgium,SV Zulte Waregem,Union Saint-Gilloise,A,c41de94c18fc833a
-2026-08-15,clubs,belgium,OH Leuven,Club Brugge,H,364c1a8f9c9e77ec
-2026-08-15,clubs,belgium,Kortrijk,Antwerp,H,73d50622f8c2f880
-2026-08-15,clubs,belgium,Genk,Westerlo,H,ad7b32eab20a6be7
 2026-08-15,clubs,austria,Sturm Graz,Rheindorf Altach,H,611f269792360fe8
-2026-08-15,clubs,austria,Rheindorf Altach,Sturm Graz,A,4b3ab1e859e27b09
 2026-08-14,clubs,sweden,Vaesteras SK,Elfsborg,A,a2c55ed4b3952889
 2026-08-14,clubs,sweden,Elfsborg,Vaesteras SK,H,0683ee75e6df58af
 2026-08-14,clubs,saudi-arabia,NEOM,Al Fayha,H,a6663f27db4cb1eb
-2026-08-14,clubs,saudi-arabia,Al Riyadh,Al Ettifaq,A,49cf23ad19477c71
-2026-08-14,clubs,saudi-arabia,Al Hilal FC,Al Faisaly,H,052c0f54e1a5186a
-2026-08-14,clubs,saudi-arabia,Al Fayha,NEOM,A,9a75ba2f405a1f39
 2026-08-14,clubs,saudi-arabia,Al Faisaly,Al Hilal FC,A,940ab2d0a3638245
-2026-08-14,clubs,saudi-arabia,Al Ettifaq,Al Riyadh,H,90995339e5304bc3
 2026-08-14,clubs,denmark,Viborg,AGF,H,261c4724ee974fad
 2026-08-14,clubs,denmark,AGF,Viborg,A,2fa524ac77a51a1d
-2026-08-14,clubs,belgium,Sint-Truiden,Cercle Brugge,A,3119587a6136815d
-2026-08-14,clubs,belgium,Cercle Brugge,Sint-Truiden,H,674b78fce4219037
 2026-08-14,clubs,austria,SV Ried,LASK,A,84a982ce815bd7e2
 2026-08-14,clubs,austria,LASK,SV Ried,H,2e118cda4102f945
-2026-08-13,clubs,saudi-arabia,Al-Qadsiah,Al Shabab,A,7f53f3d387f2f77c
-2026-08-13,clubs,saudi-arabia,Al Shabab,Al-Qadsiah,H,7e0ef9e456368efe
 2026-08-13,clubs,saudi-arabia,Al Hazm,Abha,A,330159690153105e
 2026-08-13,clubs,saudi-arabia,Al Diriyah,Al Ahli,H,e6e13ecf6f0ec477
-2026-08-13,clubs,saudi-arabia,Al Ahli,Al Diriyah,A,f5bf4cf9305a12c1
 2026-08-13,clubs,saudi-arabia,Abha,Al Hazm,H,b229a4ffef98093e
 2026-08-13,clubs,Copa Lib,Rosario Central,Corinthians SP,H,f8a1477dd2291990
 2026-08-13,clubs,Copa Lib,Mirassol Futebol Clube,LDU Quito,H,5c89c98990fa50e4
@@ -2875,28 +2304,22 @@
 2026-08-09,clubs,scotland,Falkirk FC,Motherwell,A,13c751973e4b346a
 2026-08-09,clubs,scotland,Dundee United,Hearts,A,58c30694f2f91f0f
 2026-08-09,clubs,scotland,Celtic,Kilmarnock,A,5ff21c31a72bcce9
-2026-08-09,clubs,portugal,Academico Viseu,Benfica,A,444ca89227bd3aa7
 2026-08-09,clubs,poland,Śląsk Wrocław,Cracovia,H,95330177f25b148b
 2026-08-09,clubs,poland,Widzew Łódź,Jagiellonia Białystok,A,03ef6d42141b49cd
 2026-08-09,clubs,poland,Piast Gliwice,Lech Poznań,A,6d0628338aa5a5b0
 2026-08-09,clubs,poland,Lech Poznań,Piast Gliwice,H,e2e206058c8e7382
 2026-08-09,clubs,poland,Jagiellonia Białystok,Widzew Łódź,H,48b39186200c4456
 2026-08-09,clubs,norway,Rosenborg,Lillestroem SK,A,839e04def0cc0ebb
-2026-08-09,clubs,norway,Molde,Kristiansund,A,f741f37b8d106e08
 2026-08-09,clubs,norway,Lillestroem SK,Rosenborg,H,7d658f100b84d7f3
 2026-08-09,clubs,norway,Kristiansund,Molde,H,5260dc737d895765
-2026-08-09,clubs,norway,HamKam,Aalesunds FK,H,259e4541b3b36cf0
 2026-08-09,clubs,norway,Aalesunds FK,HamKam,A,923cc009c2d0a6b2
-2026-08-09,clubs,denmark,Randers,Lyngby,H,983e889a393873c7
 2026-08-09,clubs,denmark,Lyngby,Randers,A,afd642a86a11ecce
 2026-08-09,clubs,denmark,Brøndby,AC Horsens,A,0791c7761ef197dc
 2026-08-09,clubs,denmark,AC Horsens,Brøndby,H,1e21f8a92a161b67
-2026-08-09,clubs,czech-republic,Slovácko,Jablonec,A,e1b3f30ceac8d2b1
 2026-08-09,clubs,czech-republic,Sigma Olomouc,Artis Brno,A,64648ab43d848de3
 2026-08-09,clubs,czech-republic,Pardubice,Slavia Praha,A,0c01d8c2bfbec77f
 2026-08-09,clubs,czech-republic,Jablonec,Slovácko,H,b48f61003c6b650f
 2026-08-09,clubs,czech-republic,Hradec Králové,Baník Ostrava,H,7e05053c0ef70b70
-2026-08-09,clubs,czech-republic,Baník Ostrava,Hradec Králové,A,db6c68c76261420d
 2026-08-09,clubs,czech-republic,Artis Brno,Sigma Olomouc,H,f137c5b1ad07cbb2
 2026-08-09,clubs,brazil,Vasco Da Gama,EC Bahia,A,fb57f68b48ff192b
 2026-08-09,clubs,brazil,Mirassol Futebol Clube,Cruzeiro EC,A,5c89c98990fa50e4
@@ -2906,11 +2329,6 @@
 2026-08-09,clubs,brazil,Cruzeiro EC,Mirassol Futebol Clube,H,da339b286578ee91
 2026-08-09,clubs,brazil,Corinthians SP,Bragantino,A,8b493642e3176f90
 2026-08-09,clubs,brazil,Bragantino,Corinthians SP,H,a4ec6a34c85e8fb8
-2026-08-09,clubs,belgium,Waasland Beveren,Antwerp,A,4d776bdd473776ce
-2026-08-09,clubs,belgium,SV Zulte Waregem,Genk,H,c41de94c18fc833a
-2026-08-09,clubs,belgium,RAAL La Louvière,Anderlecht,A,2dcc2c1d71995fad
-2026-08-09,clubs,belgium,OH Leuven,Sporting Charleroi,A,364c1a8f9c9e77ec
-2026-08-09,clubs,belgium,Genk,SV Zulte Waregem,A,ad7b32eab20a6be7
 2026-08-09,clubs,austria,Wolfsberger AC,Salzburg,H,489338e7e51560ed
 2026-08-09,clubs,austria,Salzburg,Wolfsberger AC,A,27108673e530744a
 2026-08-09,clubs,austria,SV Ried,Rapid,H,84a982ce815bd7e2
@@ -2925,26 +2343,18 @@
 2026-08-08,clubs,sweden,Mjällby,Elfsborg,H,7e08045d962fc2de
 2026-08-08,clubs,sweden,Elfsborg,Mjällby,A,0683ee75e6df58af
 2026-08-08,clubs,sweden,AIK,Oergryte Is,A,1d411c62cce52ffe
-2026-08-08,clubs,scotland,St. Mirren,St. Johnstone,H,679b738462240c56
 2026-08-08,clubs,scotland,St. Johnstone,St. Mirren,A,887003275c4a5358
 2026-08-08,clubs,scotland,Dundee,Aberdeen,H,f9eac41ce7ebf3b6
 2026-08-08,clubs,scotland,Aberdeen,Dundee,A,39532e9287d35525
-2026-08-08,clubs,portugal,Estrela,Sporting CP,H,d8d26fa34250bea9
 2026-08-08,clubs,poland,Radomiak Radom,Górnik Zabrze,H,d7b7dcad53194050
 2026-08-08,clubs,poland,Pogoń Szczecin,Motor Lublin,H,64b523fa5d30373c
-2026-08-08,clubs,poland,Motor Lublin,Pogoń Szczecin,A,cf55cb1cbb764ca7
 2026-08-08,clubs,poland,Legia Warszawa,Korona Kielce,A,4146192fca609462
 2026-08-08,clubs,poland,Korona Kielce,Legia Warszawa,H,1b15f0d4a2e00ab5
 2026-08-08,clubs,poland,Górnik Zabrze,Radomiak Radom,A,21ea6c6b03f396e0
-2026-08-08,clubs,norway,Vålerenga,Bodø / Glimt,H,8fad1c65772c2b7f
 2026-08-08,clubs,norway,Viking,Sarpsborg 08,H,806b8577467856de
-2026-08-08,clubs,norway,Sarpsborg 08,Viking,A,efae28845ae06355
 2026-08-08,clubs,norway,Ik Start,Fredrikstad,H,a84d24821abe97f0
 2026-08-08,clubs,norway,Fredrikstad,Ik Start,A,d93d8127b1a8cc97
 2026-08-08,clubs,norway,Bodø / Glimt,Vålerenga,A,d994a62450ef104e
-2026-08-08,clubs,netherlands,PSV,Fortuna Sittard,H,4b6c2d05910d1733
-2026-08-08,clubs,netherlands,Fortuna Sittard,PSV,A,9ad4501e95ba8a15
-2026-08-08,clubs,netherlands,AZ,ADO Den Haag,H,7662ff6cc56b76a5
 2026-08-08,clubs,korea-republic,Ulsan HD,Pohang Steelers,A,46bba8a70599e0d5
 2026-08-08,clubs,korea-republic,Seoul,Gimcheon Sangmu,A,38670d9725b2b644
 2026-08-08,clubs,korea-republic,Pohang Steelers,Ulsan HD,H,5cd91eca1ba5bc93
@@ -2956,7 +2366,6 @@
 2026-08-08,clubs,korea-republic,Bucheon 1995,Gwangju,H,dabd8b0ee36ccb48
 2026-08-08,clubs,korea-republic,Anyang,Daejeon Hana Citizen,H,f92430dc7d486fe9
 2026-08-08,clubs,czech-republic,Teplice,Viktoria Plzeň,H,1eb8f618d53c89b8
-2026-08-08,clubs,czech-republic,Mladá Boleslav,Sparta Praha,H,59b7231e63463f4a
 2026-08-08,clubs,czech-republic,FC Fastav Zlin,Bohemians 1905,H,277265fdcbca658d
 2026-08-08,clubs,czech-republic,Bohemians 1905,FC Fastav Zlin,A,cbb4011ddf2deaac
 2026-08-08,clubs,brazil,Sao Paulo FC,Gremio Porto Alegre,A,ce52e0e87ab2eb07
@@ -2965,26 +2374,18 @@
 2026-08-08,clubs,brazil,Clube do Remo,Atletico Mineiro,H,e7b64f9232306e06
 2026-08-08,clubs,brazil,Chapecoense,Coritiba FC,A,28361d13ebaf5fef
 2026-08-08,clubs,brazil,Atletico Mineiro,Clube do Remo,A,dffab522bb81331a
-2026-08-08,clubs,belgium,Sint-Truiden,Lommel SK,H,3119587a6136815d
-2026-08-08,clubs,belgium,Cercle Brugge,Standard Liège,A,674b78fce4219037
 2026-08-08,clubs,austria,Sturm Graz,Hartberg,A,611f269792360fe8
 2026-08-08,clubs,austria,Hartberg,Sturm Graz,H,8ada9eeed4eb686c
 2026-08-08,clubs,austria,Grazer AK,Austria Lustenau,H,0b4bc600dea33039
 2026-08-08,clubs,austria,Austria Lustenau,Grazer AK,A,8aa44ad816a63e3b
-2026-08-07,clubs,portugal,Estoril,Famalicão,H,fa7060c18dda4e89
-2026-08-07,clubs,poland,Wisla Plock,Wisla Krakow,A,ec07453a46e3120a
 2026-08-07,clubs,poland,Wisla Krakow,Wisla Plock,H,442617a8e5b2e92f
 2026-08-07,clubs,norway,Sandefjord,KFUM,H,4aaa2e5104e7e079
-2026-08-07,clubs,norway,KFUM,Sandefjord,A,9976ebde09d9cb78
-2026-08-07,clubs,netherlands,Sbv Excelsior,SC Cambuur,A,a52e8d7f45e78025
-2026-08-07,clubs,netherlands,SC Cambuur,Sbv Excelsior,H,b9346dbf5c8deca9
 2026-08-07,clubs,denmark,Viborg,SønderjyskE,A,261c4724ee974fad
 2026-08-07,clubs,denmark,SønderjyskE,Viborg,H,3a0a481a954f8282
-2026-08-07,clubs,czech-republic,Slovan Liberec,FC Zbrojovka Brno,A,1fa729c9af42663e
 2026-08-07,clubs,czech-republic,FC Zbrojovka Brno,Slovan Liberec,H,d1b2ed3956972121
-2026-08-07,clubs,belgium,Kortrijk,Club Brugge,A,73d50622f8c2f880
 2026-08-07,clubs,austria,WSG Wattens,Rheindorf Altach,A,d48f3acaef6e3616
-2026-08-07,clubs,austria,Rheindorf Altach,WSG Wattens,H,4b3ab1e859e27b09
+2026-08-03,clubs,mexico,Toluca,Necaxa,H,712ee17ac186499f
+2026-08-03,clubs,mexico,Necaxa,Toluca,A,17d15461aa598c1d
 2026-08-03,clubs,argentina,Instituto Cordoba,CA Lanus,A,a7e9aba95beb0cf1
 2026-08-03,clubs,argentina,CA Lanus,Instituto Cordoba,H,db4d12ce3b71a210
 2026-08-02,clubs,united-states,St. Louis City,Real Salt Lake,H,849e96a090919ef1
@@ -3000,6 +2401,12 @@
 2026-08-02,clubs,united-states,Chicago Fire,Charlotte Mls,H,23afbe42bb7eae1a
 2026-08-02,clubs,united-states,Charlotte Mls,Chicago Fire,A,30eca4bf05974c7a
 2026-08-02,clubs,united-states,Austin,Colorado Rapids,A,d7d3e870fcc1d7eb
+2026-08-02,clubs,mexico,Santos Laguna,Club América,A,bea3b3ce3ffe76ad
+2026-08-02,clubs,mexico,Pachuca,Club Leon,A,809d3922e9901f1f
+2026-08-02,clubs,mexico,Monterrey,Atlas,A,96e0f0b46941a4cf
+2026-08-02,clubs,mexico,Club Leon,Pachuca,H,ab85b14bc604cddb
+2026-08-02,clubs,mexico,Club América,Santos Laguna,H,d7c0498ffc908410
+2026-08-02,clubs,mexico,Atlas,Monterrey,H,ea3a4a714ba55e0e
 2026-08-02,clubs,argentina,Rosario Central,River Plate,A,f8a1477dd2291990
 2026-08-02,clubs,argentina,River Plate,Rosario Central,H,36a3254f48b0caa9
 2026-08-02,clubs,argentina,Newells Old Boys,Boca Juniors,H,b233742038e642d8
@@ -3020,6 +2427,14 @@
 2026-08-01,clubs,united-states,Fc Cincinnati,San Jose Earthquakes,H,32b74b3e6158d9db
 2026-08-01,clubs,united-states,Columbus Crew,Inter Miami,A,8477ca4ef2c0b136
 2026-08-01,clubs,united-states,Atlanta United,Philadelphia Union,A,473fc0a345acd206
+2026-08-01,clubs,mexico,Tigres UANL,Gallos Blancos,A,f9426e08b8575b9e
+2026-08-01,clubs,mexico,Pumas UNAM,Fc Juarez,A,53dc52f3c081cb09
+2026-08-01,clubs,mexico,Puebla FC,Guadalajara,H,2fb695df381e6f57
+2026-08-01,clubs,mexico,Guadalajara,Puebla FC,A,b566ef8bf1e1f8ed
+2026-08-01,clubs,mexico,Gallos Blancos,Tigres UANL,H,4f968a37fad49a67
+2026-08-01,clubs,mexico,Fc Juarez,Pumas UNAM,H,281e3dc04c33fde6
+2026-08-01,clubs,mexico,Club Tijuana,Atletico San Luis,A,4c53bb5baf32c992
+2026-08-01,clubs,mexico,Atletico San Luis,Club Tijuana,H,bc75baa96a3053f1
 2026-08-01,clubs,argentina,Union De Santa Fe,Gimansia y Esgrima Mendoza,A,4f9373dd7061dee6
 2026-08-01,clubs,argentina,Tigre,Racing Club,A,6bf16ad846570630
 2026-08-01,clubs,argentina,Racing Club,Tigre,H,ca68586b20b52170
@@ -3065,6 +2480,8 @@
 2026-07-28,clubs,argentina,San Lorenzo,Gimansia y Esgrima Mendoza,H,5844b712b1eff4c9
 2026-07-28,clubs,argentina,Gimansia y Esgrima Mendoza,San Lorenzo,A,71f49b0b9be48d8a
 2026-07-28,clubs,argentina,CA Banfield,Sarmiento De Junin,H,a8d6ef9d09977343
+2026-07-27,clubs,mexico,Pachuca,Gallos Blancos,H,809d3922e9901f1f
+2026-07-27,clubs,mexico,Gallos Blancos,Pachuca,A,4f968a37fad49a67
 2026-07-26,clubs,united-states,Vancouver Whitecaps,Minnesota United FC,A,1205ab58c97b7a45
 2026-07-26,clubs,united-states,St. Louis City,Colorado Rapids,H,849e96a090919ef1
 2026-07-26,clubs,united-states,San Jose Earthquakes,Los Angeles Galaxy,H,04a19af659609ac0
@@ -3078,6 +2495,12 @@
 2026-07-26,clubs,united-states,FC Dallas,San Diego,A,dcfad1856ff6e75c
 2026-07-26,clubs,united-states,Colorado Rapids,St. Louis City,A,c415fb9485f0de54
 2026-07-26,clubs,united-states,Austin,Houston Dynamo,A,d7d3e870fcc1d7eb
+2026-07-26,clubs,mexico,Tigres UANL,Atletico San Luis,H,f9426e08b8575b9e
+2026-07-26,clubs,mexico,Santos Laguna,Atlas,H,bea3b3ce3ffe76ad
+2026-07-26,clubs,mexico,Necaxa,Monterrey,H,17d15461aa598c1d
+2026-07-26,clubs,mexico,Monterrey,Necaxa,A,96e0f0b46941a4cf
+2026-07-26,clubs,mexico,Atletico San Luis,Tigres UANL,A,bc75baa96a3053f1
+2026-07-26,clubs,mexico,Atlas,Santos Laguna,A,ea3a4a714ba55e0e
 2026-07-26,clubs,brazil,Se Palmeiras,Atletico Mineiro,H,38462337f4ffe83c
 2026-07-26,clubs,brazil,Sao Paulo FC,Flamengo,A,ce52e0e87ab2eb07
 2026-07-26,clubs,brazil,Gremio Porto Alegre,Fluminense RJ,H,61be7f7b9d5da9e8
@@ -3111,6 +2534,10 @@
 2026-07-25,clubs,united-states,Chicago Fire,New York City FC,A,23afbe42bb7eae1a
 2026-07-25,clubs,united-states,Charlotte Mls,New York RB,A,30eca4bf05974c7a
 2026-07-25,clubs,united-states,Atlanta United,New England Revolution,A,473fc0a345acd206
+2026-07-25,clubs,mexico,Guadalajara,Fc Juarez,H,b566ef8bf1e1f8ed
+2026-07-25,clubs,mexico,Fc Juarez,Guadalajara,A,281e3dc04c33fde6
+2026-07-25,clubs,mexico,Club Tijuana,Club Leon,H,4c53bb5baf32c992
+2026-07-25,clubs,mexico,Club Leon,Club Tijuana,A,ab85b14bc604cddb
 2026-07-25,clubs,brazil,Vasco Da Gama,Mirassol Futebol Clube,H,fb57f68b48ff192b
 2026-07-25,clubs,brazil,Santos FC,Chapecoense,H,710b6dc59f2c667c
 2026-07-25,clubs,brazil,Mirassol Futebol Clube,Vasco Da Gama,A,5c89c98990fa50e4
@@ -3172,17 +2599,37 @@
 2026-07-22,clubs,united-states,Fc Cincinnati,Vancouver Whitecaps,H,32b74b3e6158d9db
 2026-07-22,clubs,united-states,Columbus Crew,New York City FC,H,8477ca4ef2c0b136
 2026-07-22,clubs,united-states,Chicago Fire,Inter Miami,A,23afbe42bb7eae1a
+2026-07-22,clubs,mexico,Toluca,Pumas UNAM,H,712ee17ac186499f
+2026-07-22,clubs,mexico,Pumas UNAM,Toluca,A,53dc52f3c081cb09
+2026-07-22,clubs,mexico,Puebla FC,Cruz Azul,A,2fb695df381e6f57
+2026-07-22,clubs,mexico,Cruz Azul,Puebla FC,H,85f0c386f73ae6d0
 2026-07-22,clubs,brazil,Se Palmeiras,Coritiba FC,A,38462337f4ffe83c
 2026-07-22,clubs,brazil,Coritiba FC,Se Palmeiras,H,cd59b735ed981c13
 2026-07-21,clubs,brazil,EC Bahia,Atletico Mineiro,A,640a37ba02e889d8
 2026-07-21,clubs,brazil,Atletico Mineiro,EC Bahia,H,dffab522bb81331a
+2026-07-19,clubs,mexico,Toluca,Guadalajara,A,712ee17ac186499f
+2026-07-19,clubs,mexico,Santos Laguna,Monterrey,A,bea3b3ce3ffe76ad
+2026-07-19,clubs,mexico,Monterrey,Santos Laguna,H,96e0f0b46941a4cf
+2026-07-19,clubs,mexico,Guadalajara,Toluca,H,b566ef8bf1e1f8ed
+2026-07-19,clubs,mexico,Gallos Blancos,Club América,H,4f968a37fad49a67
+2026-07-19,clubs,mexico,Club América,Gallos Blancos,A,d7c0498ffc908410
 2026-07-18,clubs,united-states,Nashville Mls,Atlanta United,H,b11d112619481aaf
 2026-07-18,clubs,united-states,Los Angeles Galaxy,Los Angeles FC,H,fa5cd8a3c9f22b12
 2026-07-18,clubs,united-states,Los Angeles FC,Los Angeles Galaxy,A,4dd1c8cc13fc624a
 2026-07-18,clubs,united-states,Atlanta United,Nashville Mls,A,473fc0a345acd206
+2026-07-18,clubs,mexico,Pumas UNAM,Pachuca,H,53dc52f3c081cb09
+2026-07-18,clubs,mexico,Puebla FC,Fc Juarez,A,2fb695df381e6f57
+2026-07-18,clubs,mexico,Pachuca,Pumas UNAM,A,809d3922e9901f1f
+2026-07-18,clubs,mexico,Fc Juarez,Puebla FC,H,281e3dc04c33fde6
+2026-07-18,clubs,mexico,Cruz Azul,Atletico San Luis,A,85f0c386f73ae6d0
+2026-07-18,clubs,mexico,Club Leon,Atlas,H,ab85b14bc604cddb
+2026-07-18,clubs,mexico,Atletico San Luis,Cruz Azul,H,bc75baa96a3053f1
+2026-07-18,clubs,mexico,Atlas,Club Leon,A,ea3a4a714ba55e0e
 2026-07-17,clubs,united-states,St. Louis City,Sporting Kansas City,H,849e96a090919ef1
 2026-07-17,clubs,united-states,Seattle Sounders,Portland Timbers,H,e78d10767091e2c3
 2026-07-17,clubs,united-states,Portland Timbers,Seattle Sounders,A,46bd8f623134c08c
+2026-07-17,clubs,mexico,Tigres UANL,Club Tijuana,A,f9426e08b8575b9e
+2026-07-17,clubs,mexico,Club Tijuana,Tigres UANL,H,4c53bb5baf32c992
 2026-07-17,clubs,brazil,Mirassol Futebol Clube,Gremio Porto Alegre,H,5c89c98990fa50e4
 2026-07-17,clubs,brazil,Gremio Porto Alegre,Mirassol Futebol Clube,A,61be7f7b9d5da9e8
 2026-07-17,clubs,brazil,EC Bahia,Chapecoense,H,640a37ba02e889d8
