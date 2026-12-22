@@ -86,3 +86,7 @@ En yeni çalışma üstte; son 30 çalışma tutulur.
 - **Eksik, hoca:** Marítimo – João Pereira (12 Aralık): `joao-pereira` anahtarı iki ayrı hocayı karıştırıyor (Casa Pia ile Sporting/Alanyaspor), önce ayrılmalı. Gençlerbirliği – Çağdaş Atan: ilk maç tarihi doğrulanamadı. Málaga – Paco López: ilk maçı henüz oynanmadı.
 - **Arşiv tarihinden önceki değişiklikler (araç kapsamı dışında):** Rennes, Union Berlin, Watford, Alanyaspor, Gaziantep FK.
 - **Yapılmadı:** "One head coach at a time" çiftleri (34 takım) ve milli maç karşılaştırması; günlük sayfa sınırı doldu.
+
+## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 1)
+- **Filled from two sources each:** Eyüpspor 2021-23 (Zafer Turan, Hamzaoğlu, Üzülmez, Zafer Turan again), Kocaelispor 2021-22 (Akçay, Altıparmak), Samsunspor 2021-23 (Altıparmak, Çapa, Bektaş), Göztepe 2022-24 (Altay, Ekrem Dağ, Koković, Stoilov): 98 matches, none previously assigned overwritten.
+- **Left unassigned (no two sources for the date):** Eyüpspor 21 Feb 2022, 13 and 26 Mar 2023 (changeover weeks); Kocaelispor May 2022 (coach after Altıparmak) and 22 Dec 2024; Samsunspor May 2022 (Çapa's exit date).
