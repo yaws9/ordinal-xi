@@ -2,6 +2,28 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-23 — Season 2026-27 coaches: England, Netherlands, Belgium, Greece
+- **339 matches reassigned or filled, two sources each (`coach-merges.json` spans).** No empty coach rows are left for 2026-27 in these leagues except the Bristol Rovers game of 1 Dec (interim trio, no single head coach named).
+- **Wrong before, corrected:** Peterborough (Duff, was never there: Savage), Bradford City (Duff), Sheffield Wednesday (Challinor from 8 Nov), Blackburn (Johnson, interim), Swansea (Williams, then Alexandersson), Watford (Mariappa, then Iordănescu), Blackpool (Thompson, then Binnion), Bristol Rovers (Evatt from 12 Dec), Swindon 1 Dec, Bristol City opener, PEC Zwolle (interim after 13 Oct), Go Ahead Eagles opener, Sparta Rotterdam (assistant's rows).
+- **Merged:** Lee-Roy Echteld / Leeroy Echteld.
+- **Lesson:** the same coach before and after a gap is not proof he was in charge in between: five EFL clubs had changed coach and the archive carried the old one past the change. EFL has no coach data at the provider: compare with a full list of departures (bettingodds casualties, BBC ins and outs) at each run.
+- **Not checked yet for 2026-27:** Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden, Czech Republic, Saudi Arabia, Americas.
+
+## 2026-12-22 — Coaches credited from the season opener although appointed later
+- **How found:** provider start dates of 182 Top-10-league clubs compared with the first match credited to each coach since July 2026.
+- **Corrected, two sources each (43 matches):** Gençlerbirliği Aug–Oct 2026 Diyadin (was Storck), Çorum FK Aug–Sep 2026 Uçar (was Burak Yılmaz), Samsunspor Aug–10 Oct 2026 Fink (was Bjelica), Amedspor 19 Feb–26 Apr 2026 Bakkal and 2 May Küçükbayrak, interim (was Altıparmak).
+- **Filled:** Çorum FK 5 Mar 2025 (Özbalta's last) and 9 Mar–10 May 2025 (Tuncay Şanlı): 11 matches.
+- **Checked, archive right (provider wrong or late):** Juventus (Spalletti), Auxerre (Still), Werder Bremen (Thioune since Feb).
+
+## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 2)
+- **Filled from two sources each:** Gençlerbirliği 2023-25 (Kaloğlu, Karatepe, Eroğlu), Erzurumspor 2022-25 (Bilazer, Kutlu, Özbalta), Çorum FK 2023-26 (Tam, Özbalta, Tam, Çavuş, Eroğlu, Uçar), Amedspor 2024-26 (Yanal, Çetin, Altıparmak, Kaloğlu): 289 matches.
+- **Corrected (sourced spell wins over the archive):** Çorum FK Jan–Jun 2026 was all Tahsin Tam; it was Eroğlu to 13 Feb, then Uçar (19 matches). Amedspor 9 Jan–15 Feb 2026 was Altıparmak; it was Kaloğlu (6 matches). Amedspor from 19 Feb 2026 is left as it was (no source for who followed Kaloğlu).
+- **Left unassigned:** Gençlerbirliği Oct 2022–Mar 2023 (Aksoy, Dalcı; no dates); Erzurumspor 2021-22 and Feb 2023 (break); Çorum Mar–May 2025 (Tuncay Şanlı's start date); changeover weeks (Amedspor 3 Nov 2024, 4 Oct 2025; Çorum 2025 caretaker days).
+
+## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 1)
+- **Filled from two sources each:** Eyüpspor 2021-23 (Zafer Turan, Hamzaoğlu, Üzülmez, Zafer Turan again), Kocaelispor 2021-22 (Akçay, Altıparmak), Samsunspor 2021-23 (Altıparmak, Çapa, Bektaş), Göztepe 2022-24 (Altay, Ekrem Dağ, Koković, Stoilov): 98 matches, none previously assigned overwritten.
+- **Left unassigned (no two sources for the date):** Eyüpspor 21 Feb 2022, 13 and 26 Mar 2023 (changeover weeks); Kocaelispor May 2022 (coach after Altıparmak) and 22 Dec 2024; Samsunspor May 2022 (Çapa's exit date).
+
 ## 2026-12-22 (2. çalışma)
 - **Canlı veri:** plan Pro, geçmiş imleci 2026-10-23 (değişmedi), 20 Aralık'a kadar günler tamam; 8 ve 10 Aralık yeniden deneme listesinde. Dakika başı sınır hatası sürüyor (son 09:05 UTC). Son denetim (22 Ara 12:14 UTC) tamamen yeşil.
 - **Eklenen hoca (1):** Northampton Town – Stuart Maynard, 8 Aralık'ta atandı (Wikipedia 2026-27 sezon sayfası, bet365 haber 8 Ara); Hogg 2 Aralık'ta gönderilmişti (karlobag, azat.tv). Arşivdeki 12 Ara Barnet 0-1 maçı Hogg'dan Maynard'a taşındı (`coach-merges.json` spans), sonraki maçlar için `changes.json`.
@@ -92,26 +114,3 @@ En yeni çalışma üstte; son 30 çalışma tutulur.
 - **Eksik, hoca:** Marítimo – João Pereira (12 Aralık): `joao-pereira` anahtarı iki ayrı hocayı karıştırıyor (Casa Pia ile Sporting/Alanyaspor), önce ayrılmalı. Gençlerbirliği – Çağdaş Atan: ilk maç tarihi doğrulanamadı. Málaga – Paco López: ilk maçı henüz oynanmadı.
 - **Arşiv tarihinden önceki değişiklikler (araç kapsamı dışında):** Rennes, Union Berlin, Watford, Alanyaspor, Gaziantep FK.
 - **Yapılmadı:** "One head coach at a time" çiftleri (34 takım) ve milli maç karşılaştırması; günlük sayfa sınırı doldu.
-
-## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 1)
-- **Filled from two sources each:** Eyüpspor 2021-23 (Zafer Turan, Hamzaoğlu, Üzülmez, Zafer Turan again), Kocaelispor 2021-22 (Akçay, Altıparmak), Samsunspor 2021-23 (Altıparmak, Çapa, Bektaş), Göztepe 2022-24 (Altay, Ekrem Dağ, Koković, Stoilov): 98 matches, none previously assigned overwritten.
-- **Left unassigned (no two sources for the date):** Eyüpspor 21 Feb 2022, 13 and 26 Mar 2023 (changeover weeks); Kocaelispor May 2022 (coach after Altıparmak) and 22 Dec 2024; Samsunspor May 2022 (Çapa's exit date).
-
-## 2026-12-22 — Coach coverage, Süper Lig clubs' 1. Lig seasons (batch 2)
-- **Filled from two sources each:** Gençlerbirliği 2023-25 (Kaloğlu, Karatepe, Eroğlu), Erzurumspor 2022-25 (Bilazer, Kutlu, Özbalta), Çorum FK 2023-26 (Tam, Özbalta, Tam, Çavuş, Eroğlu, Uçar), Amedspor 2024-26 (Yanal, Çetin, Altıparmak, Kaloğlu): 289 matches.
-- **Corrected (sourced spell wins over the archive):** Çorum FK Jan–Jun 2026 was all Tahsin Tam; it was Eroğlu to 13 Feb, then Uçar (19 matches). Amedspor 9 Jan–15 Feb 2026 was Altıparmak; it was Kaloğlu (6 matches). Amedspor from 19 Feb 2026 is left as it was (no source for who followed Kaloğlu).
-- **Left unassigned:** Gençlerbirliği Oct 2022–Mar 2023 (Aksoy, Dalcı; no dates); Erzurumspor 2021-22 and Feb 2023 (break); Çorum Mar–May 2025 (Tuncay Şanlı's start date); changeover weeks (Amedspor 3 Nov 2024, 4 Oct 2025; Çorum 2025 caretaker days).
-
-## 2026-12-22 — Coaches credited from the season opener although appointed later
-- **How found:** provider start dates of 182 Top-10-league clubs compared with the first match credited to each coach since July 2026.
-- **Corrected, two sources each (43 matches):** Gençlerbirliği Aug–Oct 2026 Diyadin (was Storck), Çorum FK Aug–Sep 2026 Uçar (was Burak Yılmaz), Samsunspor Aug–10 Oct 2026 Fink (was Bjelica), Amedspor 19 Feb–26 Apr 2026 Bakkal and 2 May Küçükbayrak, interim (was Altıparmak).
-- **Filled:** Çorum FK 5 Mar 2025 (Özbalta's last) and 9 Mar–10 May 2025 (Tuncay Şanlı): 11 matches.
-- **Checked, archive right (provider wrong or late):** Juventus (Spalletti), Auxerre (Still), Werder Bremen (Thioune since Feb).
-
-## 2026-12-23 — Season 2026-27 coaches: England, Netherlands, Belgium, Greece
-- **339 matches reassigned or filled, two sources each (`coach-merges.json` spans).** No empty coach rows are left for 2026-27 in these leagues except the Bristol Rovers game of 1 Dec (interim trio, no single head coach named).
-- **Wrong before, corrected:** Peterborough (Duff, was never there: Savage), Bradford City (Duff), Sheffield Wednesday (Challinor from 8 Nov), Blackburn (Johnson, interim), Swansea (Williams, then Alexandersson), Watford (Mariappa, then Iordănescu), Blackpool (Thompson, then Binnion), Bristol Rovers (Evatt from 12 Dec), Swindon 1 Dec, Bristol City opener, PEC Zwolle (interim after 13 Oct), Go Ahead Eagles opener, Sparta Rotterdam (assistant's rows).
-- **Merged:** Lee-Roy Echteld / Leeroy Echteld.
-- **Lesson:** the same coach before and after a gap is not proof he was in charge in between: five EFL clubs had changed coach and the archive carried the old one past the change. EFL has no coach data at the provider: compare with a full list of departures (bettingodds casualties, BBC ins and outs) at each run.
-- **Not checked yet for 2026-27:** Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden, Czech Republic, Saudi Arabia, Americas.
-
