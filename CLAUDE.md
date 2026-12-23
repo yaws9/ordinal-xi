@@ -3,14 +3,20 @@
 Elo ratings for football clubs and national teams since 1976, live scores, season simulation.
 Static site in `web/` plus a Cloudflare Worker (`/api/*`, 5-minute cron). Public: https://ordinalxi.com.
 
-Talk to the owner in Turkish. Code, comments and commit messages are in English. The repository is
-public: no keys, tokens or personal data in files, issues or commits.
+The owner's general working rules are in his own `~/.claude/CLAUDE.md`; this file holds only what is
+specific to Ordinal XI and wins where the two differ. Cloud sessions and scheduled runs may not load
+his file. For them: write to him in short, plain Turkish, change only what was asked, verify by
+running, and close with at most 6 lines (changed, how verified, still open, needed from him).
+
+Code, comments and commit messages are in English. The repository is public: no keys, tokens or
+personal data in files, issues or commits.
 
 ## Read first
+- Work that spans sessions, what is left and when: `PLAN.md` (update it when you finish or find something)
 - Filling results and coaches, accepted sources, coach spells: `tools/DATA-AGENT.md`
 - Investigating a failed audit: `.claude/agents/data-auditor.md`
 - Videos: `media/docs/` and the other files in `.claude/agents/`
-- Past data decisions and open gaps: `auto-fill-log.md`
+- Past data decisions and their sources: `auto-fill-log.md`
 - `README.md`, `DEPLOY.md` and `AUTOMATIC_UPDATES.md` hold history; their schedules and quotas are
   partly out of date. Where they differ from code or workflows, the code is right.
 
@@ -70,14 +76,25 @@ addresses depend on it.
 - The same coach before and after a gap does not prove he was in charge in between.
 - A claim on the site (accuracy, records) needs a script that reproduces it from the repository.
 
+## Done means
+| Change | Passes when |
+|---|---|
+| Worker or tool code | `npm test`; a fixed bug has a test in `live-runtime/worker/*.test.mjs` |
+| Site page or script | quality gate above, then the page opened on a phone width (390 px) in TR and EN |
+| Match, score or Elo data | `npm test`, then `data-audit` green; a new class of data error has a check in `tools/audit.mjs` |
+| Coach data | `python3 tools/merge_coaches.py`, the club's coach list read back, then `data-audit` green |
+
 ## Publish and check
 1. Commit, `git fetch && git rebase origin/main` (a scheduled data agent also pushes), run the tests.
 2. `git push origin HEAD:main` **publishes the site**: `test-and-deploy` runs tests, build, `qa.mjs`,
-   then deploys. Show the owner first when asked. Never force-push or rewrite pushed history.
+   then deploys. So show the owner what changes and wait for his yes before every push. Standing
+   approval exists only for the scheduled data-fill task (sourced data and the fixes it needs) and the
+   repository's own workflows. Never force-push or rewrite pushed history.
 3. `data-audit`, `mobile` (with `consistency.mjs`) and `layout-shift` then run on the live site.
    Wait for all of them; a green deploy alone is not proof.
 4. Open the changed page or `/api/...` answer on the live site and compare it with what was intended.
-5. `health.yml` (every 30 min) and the audit open an issue on failure and close it on recovery.
+5. `health.yml` and the audit open an issue on failure and close it on recovery. GitHub skips most of
+   the 30-minute health runs, so an open issue can be hours old: check the feed before acting on it.
 
 After an archive rebuild the audit can fail on "Records agree with the live Elo" until `season-sim`
 has rewritten The Daily. Run `season-sim`, then `data-audit`, before looking for a bug.
