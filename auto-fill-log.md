@@ -2,6 +2,15 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-25 — Season 2026-27 coaches: Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden, Czech Republic
+- **553 empty matches filled, 11 wrong ones corrected, two sources each (`coach-merges.json` spans).** The run of 24 Dec had filled 385 of the same matches on its own; both agreed on every coach except the Djurgården job share. No empty coach rows are left for these leagues since July 2026.
+- **Wrong before, corrected:** OB (Zorniger and Lanig after 30 Jul: Thomasberg), Śląsk Wrocław (Šimundža in December: Golem since 4 Nov), Sparta Praha (Blaža in December: Deila since 27 Nov), Sønderjyske 7 Dec (Abdirahman: Simon Poulsen, interim), Rosenborg December (Alexandersson: Tettey, interim).
+- **Closed:** Hibernian 19 Sep (John Potter, interim: club statement and Irish News).
+- **Merged:** Luca Privitelli Gian / Gian-Luca Privitelli (Thun).
+- **Shared jobs, credited to one name:** Lyngby (Jespersen with Bjelland), Viking (Aarsheim with Jensen).
+- **Appointed, first match still to come:** Sønderjyske Eskesen (from January), Pardubice Hapal (16 Dec), Rosenborg Cleverley (20 Dec), Djurgården Saunders (2027). Record them with `add_coach_change.mjs` when they play.
+- **Not checked yet for 2026-27:** Saudi Arabia, Americas.
+
 ## 2026-12-24
 - **Eklenen (385 maç, hepsi boştu, dolu satır değişmedi):** 2026-27 hocaları İsveç (16 kulüp) ve İskoçya (10 kulüp), her dönem iki kaynakla (`coach-merges.json` spans, 29 dönem). Kaynaklar: Wikipedia lig sayfalarının hoca değişikliği tabloları; ikinci kaynak kulüp siteleri, allsvenskan.se, Fotbollskanalen, Fotbolltransfers, FotbollDirekt, Bollsvenskan, Flashscore, Sky Sports, Irish News, The Courier.
 - **Yeni değişiklikler:** Dundee – Pressley 15 Aralık'ta ayrıldı, 19 Aralık Motherwell maçında David Longwell (geçici; dundeefc.co.uk, wccpress). Djurgården – Honkavaara 10 Kasım'da ayrıldı, sezonu Ábel Lőrincz ile Agon Mehmeti birlikte bitirdi (Fotbollskanalen).

@@ -2,11 +2,11 @@
 
 Goal: every number on ordinalxi.com is right, sourced and current. This file lists only work that
 spans sessions. When an item is finished, delete it here; sources and details go to `auto-fill-log.md`.
-Last updated: 2026-12-24.
+Last updated: 2026-12-25.
 
 ## Next
-- **Coaches 2026-27, six leagues:** Austria, Denmark, Switzerland, Poland, Norway, Czech Republic. Done when: every match has a coach backed by two sources or is listed as open, and
-  `data-audit` is green. Then Saudi Arabia and the Americas.
+- **Coaches 2026-27, Saudi Arabia and the Americas.** Done when: every match has a coach backed by two
+  sources or is listed as open, and `data-audit` is green.
 
 ## Dated
 - **From 29 Dec 2026:** move ordinalxi.com to the site's Cloudflare account and remove the front Worker
@@ -24,6 +24,5 @@ Last updated: 2026-12-24.
 - `README.md`, `DEPLOY.md` and `live-runtime/worker/AUTOMATIC_UPDATES.md` describe old schedules and quotas.
 
 ## Open, no source yet
-- Hibernian, 19 Sep 2026: caretaker John Potter named by one source only (Sky Sports).
 - Bristol Rovers, 1 Dec 2026: an interim trio, no single head coach named.
 - KV Mechelen, 13 Dec 2026: two interim coaches, credited to Vanderbiest.
