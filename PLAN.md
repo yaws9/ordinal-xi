@@ -2,11 +2,10 @@
 
 Goal: every number on ordinalxi.com is right, sourced and current. This file lists only work that
 spans sessions. When an item is finished, delete it here; sources and details go to `auto-fill-log.md`.
-Last updated: 2026-12-23.
+Last updated: 2026-12-24.
 
 ## Next
-- **Coaches 2026-27, eight leagues:** Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden,
-  Czech Republic. Done when: every match has a coach backed by two sources or is listed as open, and
+- **Coaches 2026-27, six leagues:** Austria, Denmark, Switzerland, Poland, Norway, Czech Republic. Done when: every match has a coach backed by two sources or is listed as open, and
   `data-audit` is green. Then Saudi Arabia and the Americas.
 
 ## Dated
@@ -17,9 +16,14 @@ Last updated: 2026-12-23.
 - **After 3 Jan 2027:** decide on model v5 with `tools/evaluate.py`.
 
 ## Later
+- **League matches missing in 30 leagues:** the archive has no domestic matches between Oct 2025 and Jun 2026
+  for every followed league outside the bigger ones (Sweden, Scotland, Austria, Greece, Poland, Argentina...),
+  so their Elo skips most of a season. `web/coverage/` shows it as "may be the season break". Needs a results
+  source and the owner's decision.
 - Süper Lig coach history 1980-2010 has gaps.
 - `README.md`, `DEPLOY.md` and `live-runtime/worker/AUTOMATIC_UPDATES.md` describe old schedules and quotas.
 
 ## Open, no source yet
+- Hibernian, 19 Sep 2026: caretaker John Potter named by one source only (Sky Sports).
 - Bristol Rovers, 1 Dec 2026: an interim trio, no single head coach named.
 - KV Mechelen, 13 Dec 2026: two interim coaches, credited to Vanderbiest.

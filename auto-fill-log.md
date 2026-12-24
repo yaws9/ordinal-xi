@@ -2,6 +2,15 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-24
+- **Eklenen (385 maç, hepsi boştu, dolu satır değişmedi):** 2026-27 hocaları İsveç (16 kulüp) ve İskoçya (10 kulüp), her dönem iki kaynakla (`coach-merges.json` spans, 29 dönem). Kaynaklar: Wikipedia lig sayfalarının hoca değişikliği tabloları; ikinci kaynak kulüp siteleri, allsvenskan.se, Fotbollskanalen, Fotbolltransfers, FotbollDirekt, Bollsvenskan, Flashscore, Sky Sports, Irish News, The Courier.
+- **Yeni değişiklikler:** Dundee – Pressley 15 Aralık'ta ayrıldı, 19 Aralık Motherwell maçında David Longwell (geçici; dundeefc.co.uk, wccpress). Djurgården – Honkavaara 10 Kasım'da ayrıldı, sezonu Ábel Lőrincz ile Agon Mehmeti birlikte bitirdi (Fotbollskanalen).
+- **Kontrol edilen ligler:** İngiltere (bettingodds casualties, 23 Aralık 22:00: 20 Aralık'tan sonra yeni ayrılık yok), Belçika (voetbalprimeur, 18 Aralık: 12 değişiklik), İsveç, İskoçya. Süper Lig ve ilk beş ligin listeleri eskiydi (16 Aralık, 11 Kasım); onlar için denetimin sağlayıcı karşılaştırması yeşil.
+- **Sonuç:** eklenmedi; 23 Aralık 22:08 UTC denetimi tamamen yeşil.
+- **Açık:** Hibernian 19 Eylül (geçici hoca John Potter, tek kaynak: Sky). Rotherham (McClaren), Ipswich: yeni hocanın ilk maçı oynanmadı. Lommel – Lee Johnson 2027 başında New York City'ye gidiyor.
+- **Bulgu:** İsveç, İskoçya, Avusturya gibi liglerde arşivde Ekim 2025 – Haziran 2026 arası lig maçı yok (ayrıntı `PLAN.md`).
+- **Not:** `DATA-AGENT.md`'deki tekrar komutu arşiv kurulumundan sonra 460/203/0 veriyor: kalan 257 maç artık arşivde (hepsi aynı skorla bulundu). `live-elo.test.mjs` içindeki güncel biçimi 460/460/0, geçiyor.
+
 ## 2026-12-23 — Season 2026-27 coaches: England, Netherlands, Belgium, Greece
 - **339 matches reassigned or filled, two sources each (`coach-merges.json` spans).** No empty coach rows are left for 2026-27 in these leagues except the Bristol Rovers game of 1 Dec (interim trio, no single head coach named).
 - **Wrong before, corrected:** Peterborough (Duff, was never there: Savage), Bradford City (Duff), Sheffield Wednesday (Challinor from 8 Nov), Blackburn (Johnson, interim), Swansea (Williams, then Alexandersson), Watford (Mariappa, then Iordănescu), Blackpool (Thompson, then Binnion), Bristol Rovers (Evatt from 12 Dec), Swindon 1 Dec, Bristol City opener, PEC Zwolle (interim after 13 Oct), Go Ahead Eagles opener, Sparta Rotterdam (assistant's rows).
