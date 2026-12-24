@@ -35,6 +35,17 @@ for (const f of html) {
   if (rec && +rec[1].replace(/,/g, '') !== +rec[2] + +rec[3] + +rec[4]) fail('match record', `${rel}: ${rec[1]} ≠ ${rec[2]}+${rec[3]}+${rec[4]}`);
 }
 
+// Accuracy tables (review 25 Dec 2026: 402,261 matches in one table, 402,019 in the label of the next): both files
+// come from one evaluation, the periods add up, and no page carries a typed match count.
+{
+  const read = n => JSON.parse(fs.readFileSync(`${WEB}method/${n}.json`, 'utf8')), b = read('backtest'), e = read('experiments'), all = b.matchSet.matches;
+  if (JSON.stringify(b.matchSet) !== JSON.stringify(e.matchSet) || b.model !== e.model || b.evaluated !== e.date) fail('evaluation', 'backtest.json and experiments.json come from different runs');
+  const sum = xs => xs.reduce((x, g) => x + g.matches, 0);
+  if (sum(['tune', 'select', 'check'].map(k => b.groups[k])) !== all || sum(Object.values(b.years)) !== all || b.groups.all.matches !== all) fail('evaluation', `periods or years do not add up to ${all}`);
+  for (const v of e.variants) if (v.scores.all.matches !== all || v.scores.check.matches !== b.groups.check.matches) fail('evaluation', `${v.variant}: scored on other matches`);
+  for (const p of ['method', 'performance']) { const m = fs.readFileSync(`${WEB}${p}/index.html`, 'utf8').match(/\d{2,3}[,.]\d{3} (matches|maç)\b/g)?.filter(x => !/^400[,.]000/.test(x)); if (m?.length) fail('evaluation', `${p}: typed match count ${m[0]}`); }
+}
+
 // 5. Sitemap addresses exist.
 if (fs.existsSync(WEB + 'sitemap.xml')) {
   const locs = [...fs.readFileSync(WEB + 'sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/ordinalxi\.com([^<]*)<\/loc>/g)].map(m => m[1]);

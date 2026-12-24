@@ -99,10 +99,11 @@ for (const [lid, lname] of Object.entries(LEAGUE)) {
 // and, in the simulated leagues, the change in its title chance from the simulation before the match
 // day to the latest one (other matches of that day are in the same change).
 const impacts = [];
+const covered = {from: new Date(now - 3 * DAY).toISOString().slice(0, 10), to: live.clubs.through};   // match days (UTC) of the impact list; the page prints them
 {
   const simOf = {};
   for (const lid of Object.keys(LEAGUE)) { try { simOf[lid] = JSON.parse(fs.readFileSync(`${SIM}/${lid}.json`)); } catch {} }
-  const since = new Date(now - 3 * DAY).toISOString().slice(0, 10);
+  const since = covered.from;
   for (const a of live.clubs.applied || []) {
     if (a.date < since || !(topFlight.has(a.homeId) || topFlight.has(a.awayId))) continue;
     const [, , , gh, ga] = String(a.fingerprint || '').split('|');
@@ -313,6 +314,6 @@ const rejected = [];
   H.length = 0; H.push(...keep);
   if (rejected.length) console.log('Quality gate left out:\n' + rejected.map(r => `- ${r.kind}: ${r.en}\n  ${r.why.join('; ')}`).join('\n'));
 }
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, covered, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));

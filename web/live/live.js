@@ -18,8 +18,16 @@ el('status').replaceChildren(...['all','live','finished','upcoming'].map((v,i)=>
 const localDay=d=>new Intl.DateTimeFormat('en-CA',{year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 const day=()=>localDay(new Date());
 const errorLabels={provider_quota_exhausted:'API günlük istek limiti doldu.',provider_rate_limited:'API kısa süreli yoğun; birkaç dakika içinde yeniden denenecek.',provider_auth_failed:'API erişim anahtarı kabul edilmedi.',provider_plan_restricted:'API planı bu veriye erişim vermiyor.',provider_timeout:'Veri sağlayıcısı zamanında yanıt vermedi.',provider_unavailable:'Veri sağlayıcısına erişilemiyor.'};
-// The chosen date lives in the address (?date=YYYY-MM-DD), so a day can be shared or bookmarked.
+// Date, state and competition live in the address (?date=, ?status=, ?league=), so the list on screen can be shared,
+// reloaded or bookmarked (review 25 Dec 2026: "Live" was lost on reload). "Live" has no date: it is always now.
+let wantLeague=(new URLSearchParams(location.search).get('league')||'').replace(/\D/g,'');
+function address(){
+ const u=new URL(location.href),p=u.searchParams,put=(k,v)=>v?p.set(k,v):p.delete(k),s=el('status').value;
+ put('date',s==='live'||el('date').value===day()?'':el('date').value);put('status',s==='all'?'':s);put('league',wantLeague);history.replaceState(null,'',u);
+}
+{const s=new URLSearchParams(location.search).get('status');if(['live','finished','upcoming'].includes(s))el('status').value=s}
 {const q=new URLSearchParams(location.search).get('date');el('date').value=/^\d{4}-\d{2}-\d{2}$/.test(q||'')?q:day();}el('date').max=localDay(new Date(Date.now()+7*86400000));
+const leagueNames=new Map();
 let matches=[],liveNow=[],lastData=null,inflight=false;
 const live=new Set(['1H','HT','2H','ET','BT','P','LIVE']),finished=new Set(['FT','AET','PEN']),priority=[2,3,848,39,140,135,78,61,203,13];
 function node(tag,text,cls){const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;return e}
@@ -73,8 +81,10 @@ async function refresh(){
   for(const a of document.querySelectorAll('.tabBar a[href^="/live/"]')){let b=a.querySelector('.liveCount');if(!b){b=document.createElement('span');b.className='liveCount';a.append(b)}b.textContent=liveNow.length?String(liveNow.length):'';b.setAttribute('aria-label',liveNow.length+' '+(atlasLocale==='tr'?'canlı maç':'live'))}}
  const seen=new Set(),want=el('date').value,d={...parts[0],updatedAt:parts.map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null,stale:parts.some(x=>x.stale),error:parts.find(x=>x.error)?.error||null};
  d.fixtures=parts.flatMap(x=>x.fixtures||[]).filter(m=>!seen.has(m.id)&&seen.add(m.id)&&localDay(new Date(m.date))===want);lastData=d;matches=d.fixtures;
- const selected=el('league').value;const leagues=[...new Map(matches.map(m=>[m.league.id,m.league])).values()].sort((a,b)=>a.country.localeCompare(b.country)||a.name.localeCompare(b.name));
- el('league').replaceChildren(new Option(t[6],''),...leagues.map(l=>new Option(l.country+' · '+l.name,l.id)));if(leagues.some(l=>String(l.id)===selected))el('league').value=selected;
+ const leagues=[...new Map([...matches,...liveNow].map(m=>[m.league.id,m.league])).values()].sort((a,b)=>a.country.localeCompare(b.country)||a.name.localeCompare(b.name));
+ el('league').replaceChildren(new Option(t[6],''),...leagues.map(l=>new Option(l.country+' · '+l.name,l.id)));
+ // A competition from the address with no match in this list stays chosen (an empty list, not everyone's matches).
+ if(wantLeague&&!leagues.some(l=>String(l.id)===wantLeague))el('league').append(new Option(leagueNames.get(wantLeague)||t[6]+' #'+wantLeague,wantLeague));for(const l of leagues)leagueNames.set(String(l.id),l.country+' · '+l.name);el('league').value=wantLeague;
  stateLine();
  render();
  }catch{el('warning').textContent=t[9]}finally{inflight=false;el('refresh').disabled=false}
@@ -101,9 +111,10 @@ function stateLine(){
   el('state').textContent+=' · '+(tr?'Tahmin: ':'Estimates: ')+cov+'/'+rated.length+(tr?' puanlı maç':' rated matches')+
    (started.length?' · '+(tr?'maçtan önce kilitlendiği doğrulanan: ':'verified as locked before kickoff: ')+ver+'/'+started.length+(started.length-ver?' · '+(tr?'geç, puanlanmaz: ':'late, not scored: ')+(started.length-ver):''):'');}
 }
-for(const id of ['search','league'])el(id).addEventListener('input',render);
-el('status').addEventListener('input',()=>{stateLine();render()});el('status').addEventListener('change',()=>{stateLine();render()});
-el('date').onchange=()=>{const u=new URL(location.href);if(el('date').value===day())u.searchParams.delete('date');else u.searchParams.set('date',el('date').value);history.replaceState(null,'',u);matches=[];render();refresh()};el('refresh').onclick=refresh;
+el('search').addEventListener('input',render);
+el('league').addEventListener('input',()=>{wantLeague=el('league').value;address();render()});
+for(const ev of ['input','change'])el('status').addEventListener(ev,()=>{address();stateLine();render()});
+el('date').onchange=()=>{address();matches=[];render();refresh()};el('refresh').onclick=refresh;
 // Poll on the server's schedule (nextAttempt), not every minute; pause while the tab is hidden.
 let pollTimer;function schedule(){clearTimeout(pollTimer);const next=lastData?.nextAttempt?Math.max(60000,Math.min(15*60000,lastData.nextAttempt-Date.now()+20000)):5*60000;pollTimer=setTimeout(async()=>{await refresh();schedule()},next)}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){refresh().then(schedule)}});refresh().then(schedule);

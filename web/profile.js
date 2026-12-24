@@ -69,14 +69,23 @@ async function selectYear(){
  if(!latestYear())feedDone(false);
 }
 let snapPromise=null;
+// The team's own last match and the ratings' update are two dates. One place writes them, for the summary card
+// and the records (review Dec 2026: the update was shown as the last match, first on the card, then here).
+const longDate=x=>x?new Date(x.slice(0,10)+'T12:00:00Z').toLocaleDateString(atlasLocale,{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'—';
+function matchDates(through){
+ const last=shownRows().filter(m=>m[4]!=null).at(-1)?.[0];
+ return (last?t('Last match · ','Son maç · ')+longDate(last)+' · ':'')+(through?t('ratings updated ','veri güncellemesi · ')+longDate(through):t('archive ','arşiv · ')+longDate(asOf));
+}
+// A weekly close stands for Monday to Sunday: both ends are named, so its date is not read as a match date.
+const weekSpan=w=>new Intl.DateTimeFormat(atlasLocale,{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).formatRange(new Date(weekDate(w)),new Date(Date.parse(weekDate(w))+6*86400000));
 function renderSummary(){
  snapPromise=renderSnapshot();
  const metrics=$('metrics');metrics.replaceChildren();
  if(points.length){
  const last=points.filter(p=>p[0]!==liveWeek).at(-1)||points.at(-1),highest=points.reduce((a,b)=>b[1]>a[1]?b:a),lowest=points.reduce((a,b)=>b[1]<a[1]?b:a);
  const live=latestYear()&&feedState?.live;
- if(live)metrics.append(fact(t('Current Elo (live)','Güncel Elo (canlı)'),live.elo.toFixed(1),t('Through ','Son maç: ')+live.through,'metric'));
- for(const [label,p] of [[t(live?'Last weekly close':'Last recorded Elo',live?'Son haftalık kapanış':'Son kayıtlı Elo'),last],[t(live?'Highest weekly close':'Highest Elo',live?'En yüksek haftalık kapanış':'En yüksek Elo'),highest],[t('Lowest Elo','En düşük Elo'),lowest]])metrics.append(fact(label,(p[1]/10).toFixed(1),t('Week of ','Hafta ')+weekDate(p[0]),'metric'));
+ if(live)metrics.append(fact(t('Current Elo (live)','Güncel Elo (canlı)'),live.elo.toFixed(1),matchDates(live.through),'metric'));
+ for(const [label,p] of [[t(live?'Last weekly close':'Last recorded Elo',live?'Son haftalık kapanış':'Son kayıtlı Elo'),last],[t(live?'Highest weekly close':'Highest Elo',live?'En yüksek haftalık kapanış':'En yüksek Elo'),highest],[t('Lowest Elo','En düşük Elo'),lowest]])metrics.append(fact(label,(p[1]/10).toFixed(1),weekSpan(p[0]),'metric'));
  for(const window of formWindows){
   const recent=shownRows().filter(m=>m[6]!=null).slice(-window);
   const result=recent.length?recent.reduce((total,match)=>total+match[6],0):null;
@@ -120,9 +129,7 @@ async function renderSnapshot(){
  const live=feedState?.live,elo=live?.elo??(row?row[2]:null);if(elo==null){box.hidden=true;return}
  const lg=Object.keys(snap.leagueMembers||{}).find(k=>snap.leagueMembers[k].includes(id)),eloOf=new Map(snap.rows.map(r=>[r[6],r[2]])),domestic=lg?[...snap.leagueMembers[lg]]:[],dRank=domestic.indexOf(id),dPlace=dRank<0?null:eloPlace(domestic.map(i=>eloOf.get(i)??-1e9),eloOf.get(id));
  const last10=shownRows().filter(m=>m[6]!=null).slice(-10).reduce((a,m)=>a+m[6],0);
- // The team's own last match and the ratings' update are two dates (review Dec 2026: the update was shown as the last match).
- const dl=x=>x?new Date(x+'T12:00:00Z').toLocaleDateString(atlasLocale,{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}):'—',lastPlayed=shownRows().filter(m=>m[4]!=null).at(-1)?.[0];
- const cells=[[t('Current Elo','Güncel Elo'),elo.toFixed(1),(lastPlayed?t('Last match · ','Son maç · ')+dl(lastPlayed)+' · ':'')+(live?t('ratings updated ','veri güncellemesi · ')+dl(live.through):t('archive ','arşiv · ')+dl(snap.date))]];
+ const cells=[[t('Current Elo','Güncel Elo'),elo.toFixed(1),matchDates(live?.through)]];
  if(dRank>=0)cells.push([t('League rank','Lig sırası'),dPlace.text,t('of ','')+countText(domestic.length,t('clubs','kulüp'))+t(' in ',' · ')+leagueLabel(lg)]);
  if(position>=0)cells.splice(1,0,[snapshotContext.group==='uefa'?t('Rank in Europe','Avrupa sıralaması'):t('Rank in ','Sıralama: ')+(confederations[snapshotContext.group]||t('confederation','konfederasyon')),eloPlace(rankings.map(r=>r[2]),rankings[position][2]).text,countText(rankings.length,term('powerTeams'))]);
  cells.push([t('Last 10 matches','Son 10 maç'),(last10>=0?'+':'')+last10.toFixed(1),t('Elo change','Elo değişimi')]);
@@ -146,7 +153,7 @@ async function renderSnapshot(){
   const euPlace=position>=0&&snapshotContext?.group==='uefa'?+String(eloPlace(rankings.map(r=>r[2]),rankings[position][2]).text).replace(/\D/g,''):0;
   if(pc>=90&&euPlace>=30){const top=Math.max(1,Math.ceil(100-pc)),rk=euPlace;
    let ln=document.getElementById('strongestLine');if(!ln){ln=document.createElement('p');ln.id='strongestLine';ln.className='strongestLine';box.before(ln)}
-   ln.append((ln.textContent?' ':'')+t('Only #'+rk+' in Europe, yet in the strongest '+top+'% of its own history.','Avrupa\'da '+rk+'. sırada olsa da kendi tarihinin en güçlü %'+top+trLik(String(top))+' döneminde.'))}
+   ln.append((ln.textContent?' ':'')+t('No. '+rk+' in Europe, but in the strongest '+top+'% of its own weeks since '+since+'.',(ln.textContent?'':name0+', ')+since+trFrom(since)+' bu yana en güçlü %'+top+trLik(String(top))+' döneminde; Avrupa\'da '+rk+'. sırada.'))}
 
   cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+trFrom(since)+' bu yana kayıtlı her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+trFrom(since)+' bu yana kayıtlı '+nW+' haftanın %'+pcs+trOfFrom(pcs)+' daha yüksek')]);}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
@@ -187,6 +194,7 @@ async function clubMonogram(){
 // Real tabs on a club's current page: each tab shows its own sections and hides the rest
 // (body[data-tab], profile.css). The address keeps the tab (#matches), so a link opens it.
 const TABS=[['overview',['Overview','Genel']],['history',['Rating history','Elo geçmişi']],['matches',['Matches','Maçlar']],['coaches',['Coaches','Teknik direktörler']],['records',['Records','Rekorlar']]];
+const TAB_SHORT={history:['Chart','Grafik'],coaches:['Coaches','Hocalar']};   // phones: five tabs on one line
 const OLD_TARGETS={snapshot:'overview',ratingHistory:'history',matchesSection:'matches',coachesSection:'coaches',records:'records'};
 function showTab(key,push){
  if(!TABS.some(([k])=>k===key))key='overview';
@@ -196,14 +204,15 @@ function showTab(key,push){
  if(key==='history'&&typeof renderGraph==='function')renderGraph();
 }
 function profileTabs(){
- const nav=$('profileTabs');if(nav.childElementCount)return;nav.hidden=false;nav.setAttribute('role','tablist');nav.setAttribute('aria-label',t('Sections','Bölümler'));
+ // Back from an archive year the tabs exist already but are hidden and no tab is chosen (review 25 Dec 2026).
+ const nav=$('profileTabs'),fromHash=()=>{const h=location.hash.slice(1);showTab(OLD_TARGETS[h]||h||'overview',false)};nav.hidden=false;if(nav.childElementCount){if(!document.body.dataset.tab)fromHash();return}nav.setAttribute('role','tablist');nav.setAttribute('aria-label',t('Sections','Bölümler'));
  for(const [key,[en,tr]] of TABS){
-  const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.tab=key;b.textContent=t(en,tr);if(key==='coaches')b.dataset.short=t('Coaches','Teknik ekip');
+  const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.dataset.tab=key;b.textContent=t(en,tr);if(TAB_SHORT[key])b.dataset.short=t(...TAB_SHORT[key]);
   b.onclick=()=>{showTab(key,true);nav.scrollIntoView({block:'nearest'})};
   b.onkeydown=e=>{const i=TABS.findIndex(([k])=>k===key),n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){const k=TABS[(i+n+TABS.length)%TABS.length][0];showTab(k,true);nav.querySelector('[data-tab="'+k+'"]').focus()}};
   nav.append(b);
  }
- const h=location.hash.slice(1);showTab(OLD_TARGETS[h]||h||'overview',false);
+ fromHash();
 }
 // Overview: the last five results under the summary card.
 // Phones (review Dec 2026: the chart was pushed far down by text): the last 12 months of Elo as a small line
