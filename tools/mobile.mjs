@@ -9,7 +9,7 @@ const PAGES = [
   ['/', '#rows tr', 380], ['/?lang=tr', '#rows tr', 330],
   ['/sim/?league=203', 'table.sim tbody tr', 420], ['/sim/?league=88&lang=tr', 'table.sim tbody tr', 420],
   ['/dynasties/?country=turkey&lang=tr', null], ['/ordinal-index/', null], ['/daily/?lang=tr', null],
-  ['/teams/galatasaray/?lang=tr', null], ['/time-machine/', null], ['/performance/', null],
+  ['/teams/galatasaray/?lang=tr', null], ['/time-machine/', null], ['/performance/', null], ['/method/', null], ['/live/', null],
 ];
 const browser = await chromium.launch();
 const problems = [];

@@ -27,6 +27,10 @@ function evaluationStamp(d,matches){
  return '<p class="evalStamp"><small>'+t('Evaluation ','Değerlendirme ')+on.replace(/-/g,'')+'-'+m.matches+' · '+t('model ','model ')+d.model+' · '+t('run on ','çalıştırma ')+on+' · '+t('data ','veri ')+m.from+' → '+m.through+' · '+int(matches??m.matches)+t(' matches',' maç')+' · '+
   t('left out: shoot-outs and clubs with fewer than ','dışarıda: penaltıyla bitenler ve arşivde ')+m.minEarlierMatches+t(' earlier matches',' maçtan az geçmişi olan kulüpler')+'</small></p>';
 }
+// A table wider than a narrow phone scrolls inside its own box, not the page (review 25 Dec 2026, 320 px).
+function wrapTables(root){
+ for(const b of root.querySelectorAll('table'))if(getComputedStyle(b.parentElement).overflowX==='visible'){const w=document.createElement('div');w.style.overflowX='auto';b.before(w);w.append(b)}
+}
 function atlasTranslate(en,tr){return atlasLocale==='tr'?tr:atlasLocale==='en'?en:atlasMessages[en]?.[columns.indexOf(atlasLocale)]??en}
 function languageControl(){
  const s=document.getElementById('lang');document.documentElement.lang=atlasLocale;document.documentElement.dir=atlasLocale==='ar'?'rtl':'ltr';

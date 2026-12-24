@@ -73,6 +73,7 @@ document.addEventListener('DOMContentLoaded',async()=>{
   (d.overall.matches?'<h3>'+t('By month, all models','Aya göre, tüm modeller')+'</h3>'+head+Object.entries(d.months).reverse().map(([k,g])=>row(k,g)).join('')+'</tbody></table>':'')+
   '<p><small>'+t('Results are the final score after extra time. As in the archive test, matches decided on penalties are left out','Sonuçlar uzatmalar dahil son skordur. Arşiv testinde olduğu gibi penaltıyla biten maçlar hariç tutulur')+' ('+int(d.shootouts||0)+'). '+t('Data: ','Veri: ')+'<a href="/api/db/performance">/api/db/performance</a> · '+t('updated ','güncellendi ')+new Date(d.generatedAt).toLocaleString(atlasLocale)+'</small></p>';
  el.innerHTML=html;
+ wrapTables(el);
  // Model versions on the same past matches (review Dec 2026: is v4 better than a basic Elo?). Every version is
  // scored on the same matches; the count comes from the evaluation file.
  fetch('/method/experiments.json').then(r=>r.json()).then(x=>{
