@@ -448,11 +448,13 @@ body.pastYear #homeStrip{display:none}
 @keyframes oxiReveal{to{visibility:visible}}
 tbody[data-static],.snapshot:has(.snapGrid[data-static])>*{visibility:hidden;animation:oxiReveal 0s 6s forwards}
  .formChips .chip i{display:block;width:auto;height:auto;border-radius:0;margin:0;font:600 12px/1.15 var(--sans,Arial,sans-serif);letter-spacing:.03em;color:#4b5952;font-style:normal}
+/* Two names of a tab, one shown: a hidden one is not read out (review 25 Dec 2026: "Elo geçmişiGrafik"). */
+.tabShort{display:none}
 /* Phones: the five profile tabs fit at 360 px without cutting a label. */
 @media(max-width:740px){
  .profileTabs{gap:4px}
  .profileTabs button{padding:6px 9px;font-size:13.5px}
- .profileTabs button[data-short]{font-size:0}.profileTabs button[data-short]::after{content:attr(data-short);font-size:13.5px}
+ .profileTabs .tabLong{display:none}.profileTabs .tabShort{display:inline}
 }
 @media(max-width:740px){
  /* its place is held until the Daily arrives, so the ranking does not move */
@@ -508,7 +510,6 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
  /* Five profile tabs on one line, from 320 px (review 25 Dec 2026: the fifth fell onto a second line). */
  .profileTabs{flex-wrap:nowrap;gap:3px;overflow:visible!important;scrollbar-width:none}
  .profileTabs button{flex:1 1 auto;min-width:0;padding:7px 3px;font-size:13px;text-align:center}
- .profileTabs button[data-short]::after{font-size:13px}
  .profileTabs::-webkit-scrollbar{display:none}
 }
 /* The narrowest phones (320 px): the header stays inside the screen (review 25 Dec 2026: 11 px too wide). */
@@ -518,3 +519,8 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
  .siteHeader .brandName{font-size:17px;letter-spacing:.02em}
  .siteHeader .siteTop{gap:8px}
 }
+/* How the estimates are made: opens on request, above the matches (review 25 Dec 2026). */
+.probBox{margin:6px 0 10px;font-size:14px}.probBox summary{cursor:pointer;font-weight:600;color:#173b32;padding:4px 0}.probBox:not(:has(#probNote:not(:empty))){display:none}
+/* Nine rating cards fill three rows of three; an odd last card fills its row on phones. */
+#metrics:has(>:nth-child(9)):not(:has(>:nth-child(10))){grid-template-columns:repeat(3,1fr)}
+@media(max-width:740px){#metrics:has(>*){grid-template-columns:1fr 1fr!important}#metrics>:last-child:nth-child(odd){grid-column:1/-1}}

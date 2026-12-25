@@ -1,5 +1,6 @@
 // Read-only world database API. Every response is browser-cacheable; nothing here
 // can spend provider quota.
+import {settled} from './planner.mjs';
 import {league,team,search,dayFixtures,currentCoaches} from './db.mjs';
 import {MODEL_LIVE,MODEL_ARCHIVE,archiveClubId} from './predictions.mjs';
 const json=(data,status=200,cache='public, max-age=300')=>Response.json(data,{status,headers:{'Cache-Control':cache}});
@@ -131,7 +132,7 @@ async function route(request,env){
  if(kind==='league'){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
   const season=id(url.searchParams.get('season'));
-  const data=await league(env.DB,lid,season);return data?json(data):json({error:'not_found'},404,'public, max-age=60');
+  const data=await league(env.DB,lid,season);if(data)data.fixtures=data.fixtures.map(m=>settled(m,Date.now()));return data?json(data):json({error:'not_found'},404,'public, max-age=60');
  }
  if(kind==='coaches'){
   const lid=id(arg);if(!lid)return json({error:'invalid_id'},400);
@@ -139,7 +140,7 @@ async function route(request,env){
  }
  if(kind==='team'){
   const tid=id(arg);if(!tid)return json({error:'invalid_id'},400);
-  const data=await team(env.DB,tid,Date.now());if(data)try{data.eloId=archiveClubId(data.team.name,[...new Set(data.recent.map(m=>m.league?.id).filter(Boolean))])}catch{}
+  const data=await team(env.DB,tid,Date.now());if(data)data.recent=data.recent.map(m=>settled(m,Date.now()));if(data)try{data.eloId=archiveClubId(data.team.name,[...new Set(data.recent.map(m=>m.league?.id).filter(Boolean))])}catch{}
   return data?json(data,200,'public, max-age=120'):json({error:'not_found'},404,'public, max-age=60');
  }
  if(kind==='search'){
@@ -171,7 +172,8 @@ async function route(request,env){
  }
  if(kind==='day'){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(arg||''))return json({error:'invalid_date'},400);
-  return json(await dayFixtures(env.DB,arg),200,'public, max-age=120');
+  const data=await dayFixtures(env.DB,arg);
+  return json({...data,fixtures:data.fixtures.map(m=>settled(m,Date.now()))},200,'public, max-age=120');
  }
  return json({error:'not_found'},404);
 }

@@ -2,10 +2,10 @@ import {relevant,COACH_LEAGUES,CLUB_LEAGUES,ELO_CLUB_LEAGUES,NATIONAL_LEAGUES} f
 import {teamFeed} from './team-feed.mjs';
 import {updateElo,clubBaseline,gapFloor,ELO_INPUTS} from './live-elo.mjs';
 import {prediction,predictable,ratingTable,unresolved,LOCK_BEFORE,withPublished,lockNow,lockAtStart} from './predictions.mjs';
-import {plan,used,inPlay,limitOf,DAY,MIN} from './planner.mjs';
+import {plan,used,inPlay,limitOf,settled,DAY,MIN,STALL,INPLAY,LIMIT,OVERDUE_SCAN,OVERDUE_DAYS,YESTERDAY_OPEN} from './planner.mjs';
 import {nextSource,sourceKey,compactSeason} from './archive-source.mjs';
 import {nextSim,simSeasons,compactFixtures,compactStandings} from './sim-source.mjs';
-import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,leagueDirectory,isoDay} from './db.mjs';
+import {rows,store,recordDay,storeCoaches,coachDue,dayFixtures,overdueDays,leagueDirectory,isoDay} from './db.mjs';
 export {isoDay};
 // Provider credentials stay in the Worker environment. Visitors only read.
 export const INTERVAL=5*MIN;            // cron period; live polls are 5-20 minutes apart
@@ -154,6 +154,11 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
  // Dates the Elo replay needs (after the archive baseline, before yesterday) that were never fetched.
  if(state.gapDone)for(const [d,v] of Object.entries(state.gapDone))if(v==='denied'&&!state.gapTries?.[d])delete state.gapDone[d];
  const gaps=[];for(let t=Date.parse(clubBaseline())+DAY;t<=now-2*DAY&&gaps.length<40;t+=DAY){const d=isoDay(t);if(!state.gapDone?.[d]&&!(state.gapRetry?.[d]>now))gaps.push(d);}
+ // Every few hours: which past days hold a match the provider left in play. A day that is settled drops out.
+ if(db&&state.dbBlockedDay!==day&&!(now-(state.overdueAt||0)<OVERDUE_SCAN))try{
+  state.overdue=await overdueDays(db,isoDay(now-OVERDUE_DAYS*DAY),now-STALL);state.overdueAt=now;state.planDirty=true;
+  state.overdueTries=Object.fromEntries(Object.entries(state.overdueTries||{}).filter(([d])=>state.overdue.includes(d)));
+ }catch{/* the feed never waits for this */}
  const p=plan(state,now,today?.fixtures||[],gaps);
  let job=p.job;
  if(!job&&manual&&limitOf(state)-used(state,now)>0)job={type:'date',date:day,reason:'manual'};
@@ -209,6 +214,7 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
   }
   return {cached:true,nextAttempt:p.nextAttempt,error:state.error||null};
  }
+ if(job.reason==='overdue')state.overdueTries={...state.overdueTries,[job.date]:{n:(state.overdueTries?.[job.date]?.n||0)+1,at:now}};
  // Reserve the request durably before contacting the provider (global lock).
  delete state.planDirty;
  state.requests=used(state,now)+1;state.lastAttempt=now;state.warnings=[];
@@ -280,7 +286,11 @@ export async function refresh(env,now=Date.now(),fetcher=fetch,{manual=false}={}
      await b.put('football/days/'+date+'.json',JSON.stringify(snapshot));touchedWindow=true;
      if(date===day){await b.put('football/latest.json',JSON.stringify(snapshot));state.todayDay=day;state.todayAt=now;state.finishPending=false;state.othersDay=day;state.others=[...new Set(source.filter(m=>m?.fixture&&m.league&&m.teams&&['NS','TBD','1H','HT','2H','ET','BT','P','LIVE'].includes(m.fixture.status?.short)&&!kept(compact(m))).map(m=>Date.parse(m.fixture.date)))].sort((a,b)=>a-b);if(state.flaggedDay!==day){state.flagged=[];state.flaggedDay=day;}}
     }
-    if(job.reason==='yesterday')state.yesterdayDay=day;
+    if(job.reason==='yesterday'){
+     state.yesterdayAt=now;
+     const open=limitOf(state)>LIMIT&&now<Date.parse(day)+YESTERDAY_OPEN&&source.some(m=>INPLAY.has(m?.fixture?.status?.short));
+     if(!open)state.yesterdayDay=day;
+    }
     if(job.reason==='gap'||job.reason==='history')state.gapDone={...state.gapDone,[date]:true};
     if(job.reason==='future')state.future={...state.future,[date]:now};
     if(job.reason==='history'){state.backfill={...state.backfill,cursor:isoDay(Date.parse(date)-DAY),days:(state.backfill?.days||0)+1,last:date};}
@@ -367,7 +377,7 @@ export async function liveRoute(request,env,{publicMode=true}={}){
   let week=(await read(env.BUCKET,WEEK)).data;
   const first=isoDay(now);
   if(!week||week.days?.[0]?.date!==first){await rebuildWeek(env.BUCKET,now);week=(await read(env.BUCKET,WEEK)).data;}
-  return json({...meta,days:week.days,fixtures:week.days.flatMap(d=>d.fixtures),missingDates:week.days.filter(d=>!d.updatedAt).map(d=>d.date)},200,'public, max-age=60');
+  return json({...meta,days:week.days,fixtures:week.days.flatMap(d=>d.fixtures).map(m=>settled(m,now)),missingDates:week.days.filter(d=>!d.updatedAt).map(d=>d.date)},200,'public, max-age=60');
  }
  const date=requestedDate||isoDay(now);
  const saved=(await read(env.BUCKET,'football/days/'+date+'.json')).data;
@@ -387,6 +397,7 @@ export async function liveRoute(request,env,{publicMode=true}={}){
  if(date===isoDay(now)&&control.liveAt&&isoDay(control.liveAt)===date){const at=new Date(control.liveAt).toISOString();if(!updatedAt||at>updatedAt)updatedAt=at;}
  // Finished matches: the Elo change the live table actually applied (same model, ratings of that moment).
  try{const applied=await appliedById(env.BUCKET,now);fixtures=fixtures.map(m=>{const a=applied.get(m.id);return a?{...m,eloApplied:a}:m});}catch{}
+ fixtures=fixtures.map(m=>settled(m,now));
  const stale=!updatedAt||(date===isoDay(now)&&control.nextAttempt&&now>control.nextAttempt+20*MIN);
  return json({...meta,date,updatedAt,fixtures,stale,eloStatus:'Results feed; historical Elo rebuild is separate.'},200,cacheFor(date,now));
 }

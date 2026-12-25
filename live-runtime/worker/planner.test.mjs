@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {plan,MIN,H,WIDE_LIVE} from './planner.mjs';import {isoDay} from './db.mjs';
+import {plan,settled,MIN,H,WIDE_LIVE} from './planner.mjs';import {isoDay} from './db.mjs';
 const now=Date.parse('2026-12-22T13:00:00Z'),day=isoDay(now);
 const m=(league,status,kick,id=1)=>({id,league:{id:league},status,date:new Date(kick).toISOString()});
 const future=Object.fromEntries([1,2,3,4,5,6,7].map(i=>[isoDay(now+i*24*H),now]));
@@ -19,3 +19,16 @@ test('matches known only from the database are polled too',()=>{
  assert.notEqual(plan(state({others:[now-3*H],liveAt:now-WIDE_LIVE}),now,[]).job.type,'live');
 });
 test('without the day\'s kickoff list the schedule is fetched first',()=>assert.equal(plan(state({othersDay:null,others:undefined}),now,[]).job.type,'date'));
+// 25 Dec 2026: two matches the provider left in play (71' and 84') stayed "live" for days and were never asked again.
+test('a match in play four hours after kickoff is shown as unconfirmed, its score untouched',()=>{
+ const x={...m(322,'2H',now-5*H),goals:{home:1,away:0}};
+ assert.equal(settled(x,now).status,'UNC');assert.deepEqual(settled(x,now).goals,{home:1,away:0});
+ assert.equal(settled(m(322,'2H',now-2*H),now).status,'2H');assert.equal(settled(m(322,'FT',now-50*H),now).status,'FT');assert.equal(settled(m(322,'SUSP',now-5*H),now).status,'SUSP');
+});
+test('the day of such a match is asked for again, at most four times, six hours apart',()=>{
+ const d='2026-12-19',job=x=>plan(state({overdue:[d],...x}),now,[]).job;
+ assert.deepEqual(job({}),{type:'date',date:d,reason:'overdue'});
+ assert.equal(job({overdueTries:{[d]:{n:1,at:now-H}}}).type,'spare');
+ assert.equal(job({overdueTries:{[d]:{n:1,at:now-7*H}}}).reason,'overdue');
+ assert.equal(job({overdueTries:{[d]:{n:4,at:now-90*H}}}).type,'spare');
+});

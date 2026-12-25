@@ -19,6 +19,14 @@ export const LIVE_MIN=5*MIN,DISCOVERY=3*H,FUTURE_DAYS=7,FUTURE_STALE=48*H,MATCH=
 export const INPLAY=new Set(['1H','HT','2H','ET','BT','P','INT','LIVE','SUSP']);
 const PENDING=new Set(['NS','TBD']);
 const kick=m=>Date.parse(m.date);
+// The provider sometimes stops updating a match (review 25 Dec 2026: two matches stood "in play" at 71' and 84'
+// for days). Four hours after kickoff such a match is no longer live: readers get the status UNC ("status
+// unconfirmed") with the last score received, never a guessed result, and its day is asked for again.
+export const OVERDUE_SCAN=2*H,OVERDUE_CHECK=6*H,OVERDUE_DAYS=14,OVERDUE_TRIES=4;
+// A match that starts late in the UTC day ends after midnight: yesterday is asked again until none is in play.
+export const YESTERDAY_AGAIN=15*MIN,YESTERDAY_OPEN=5*H;
+export const overdue=(m,now)=>INPLAY.has(m.status)&&m.status!=='SUSP'&&kick(m)<=now-STALL;
+export const settled=(m,now)=>overdue(m,now)?{...m,status:'UNC'}:m;
 export const inPlay=(m,now)=>INPLAY.has(m.status)||(PENDING.has(m.status)&&kick(m)<=now&&kick(m)>now-STALL);
 // Milliseconds between now and UTC midnight during which a target match is expected in play.
 export function liveLeft(fixtures,now){
@@ -67,7 +75,10 @@ export function plan(state,now,fixtures,gaps=[]){
  // Missing finished days since the archive baseline: needed for Elo, fetched once each.
  if(gaps.length&&(!live||remaining>liveNeed+discoveryNeed+gaps.length))return out({type:'date',date:gaps[0],reason:'gap'},now+LIVE_MIN);
  if(!live&&now-todayAt>=DISCOVERY)return out({type:'date',date:day,reason:'rediscovery'},now+LIVE_MIN);
- if(state.yesterdayDay!==day&&now>=Date.parse(day)+30*MIN)return out({type:'date',date:isoDay(now-DAY),reason:'yesterday'},now+LIVE_MIN);
+ if(state.yesterdayDay!==day&&now>=Date.parse(day)+30*MIN&&now-(state.yesterdayAt||0)>=YESTERDAY_AGAIN-30000)return out({type:'date',date:isoDay(now-DAY),reason:'yesterday'},now+LIVE_MIN);
+ // state.overdue: past days that still hold a match the provider left in play (found by refresh), a few tries each.
+ const stuck=!live&&(state.overdue||[]).find(d=>d!==day&&(state.overdueTries?.[d]?.n||0)<OVERDUE_TRIES&&now-(state.overdueTries?.[d]?.at||0)>=OVERDUE_CHECK);
+ if(stuck&&remaining>discoveryNeed)return out({type:'date',date:stuck,reason:'overdue'},now+LIVE_MIN);
  if(future.length&&(remaining>liveNeed+discoveryNeed||!live))return out({type:'date',date:future[0],reason:'future'},now+LIVE_MIN);
  if(spare>0&&!live)return out({type:'spare'},now+LIVE_MIN);
  // Nothing due: next live poll, next kickoff or next rediscovery, whichever is first.

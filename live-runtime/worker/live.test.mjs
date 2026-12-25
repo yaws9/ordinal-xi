@@ -183,3 +183,22 @@ test('season simulation inputs: fixtures and table once a day per followed leagu
  assert.ok(env.BUCKET.read('sim-source/39.json').fixturesAt);assert.ok(env.BUCKET.read('sim-source/203.json').standingsAt);
  assert.ok(api.calls.filter(u=>u.includes('coachs')).length>0,'spare work resumes');
 });
+// 25 Dec 2026: a match from 23:00 UTC was fetched once at 00:30, still in play, and never again.
+test('a match that ends after UTC midnight gets its result; one the provider never ends is rechecked and shown as unconfirmed',async()=>{
+ const sched=[{id:1,date:'2026-12-20T23:00:00Z',league:322,home:1,away:2},{id:2,date:'2026-12-20T23:05:00Z',league:322,home:3,away:4}];
+ const api=provider(sched),env={BUCKET:new Bucket(),DB:new D1(),API_FOOTBALL_KEY:'k'};
+ await env.BUCKET.put('football/control.json',JSON.stringify({plan:'Pro',dailyLimit:7500}));
+ // the provider freezes match 2 at 71 minutes
+ const frozen=async(u,t)=>{const r=await (await api.fetcher(u,t)).json();r.response=(r.response||[]).filter(x=>!(u.includes('live=all')&&x.fixture?.id===2&&t>T('2026-12-21T00:20:00Z')));
+  for(const x of r.response)if(x.fixture?.id===2&&t>T('2026-12-21T00:20:00Z'))x.fixture.status={short:'2H',elapsed:71};return Response.json(r)};
+ const get=async()=>env.DB.db.prepare('SELECT id,status FROM fixtures ORDER BY id').all().map(r=>r.status);
+ const start=T('2026-12-20T22:00:00Z');
+ for(let t=start;t<T('2026-12-21T02:00:00Z');t+=5*M)await refresh(env,t,u=>frozen(u,t));
+ assert.deepEqual(await get(),['FT','2H']);
+ const before=api.calls.filter(u=>u.includes('date=2026-12-20')).length;
+ for(let t=T('2026-12-21T02:00:00Z');t<T('2026-12-23T12:00:00Z');t+=5*M)await refresh(env,t,u=>frozen(u,t));
+ const again=api.calls.filter(u=>u.includes('date=2026-12-20')).length-before;
+ assert.ok(again>=4&&again<=20,'asked again '+again+' times');
+ const res=await (await liveRoute(new Request('https://x/api/fixtures?date=2026-12-20'),env,{publicMode:true})).json();
+ assert.deepEqual(res.fixtures.map(m=>m.status),['FT','UNC']);
+});

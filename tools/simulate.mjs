@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
 import ratings from '../live-runtime/worker/ratings.mjs';
 import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
-import {prepare, seedOf, play as engine, zoneGroups, share} from '../web/sim-engine.mjs';
+import {prepare, seedOf, play as engine, zoneGroups, share, exact, titleAfter, matchStakes} from '../web/sim-engine.mjs';
 // Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
 const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
 
@@ -112,7 +112,7 @@ for (const league of SIM_LEAGUES) {
   const remainingByTeam = teams.map((t, i) => left.filter(([h, a]) => h === i || a === i).length);
   const seasonLength = teams.map((t, i) => t.played + remainingByTeam[i]);
   const uneven = new Set(seasonLength).size > 1 ? teams.map((t, i) => `${t.name} ${t.played}+${remainingByTeam[i]}`) : [];
-  const checks = {titleSum: Math.round(titleSum * 10000) / 10000, duplicates, uneven, adjusted, liveResultsUsed: finals.filter(f => f.live).length};
+  const checks = {titleSum: exact(titleSum), duplicates, uneven, adjusted, liveResultsUsed: finals.filter(f => f.live).length};
   if (Math.abs(titleSum - 1) > 0.001 || duplicates.length) { console.error(`league ${league}: checks failed`, JSON.stringify(checks)); failed.push(league); continue; }
   // Key matches: the next two rounds' matches of the title contenders, each result pinned in turn.
   const contenders = teams.map((t, i) => [i, counts[i][0] / RUNS]).filter(([, p]) => p >= 0.02).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([i]) => i);
@@ -124,12 +124,10 @@ for (const league of SIM_LEAGUES) {
     const watch = contenders.filter(i => i === h || i === a);
     if (!watch.length) return;
     const odds = [1, 0.5, 0].map(r => run({[k]: r}));
-    // Swings are rounded once, from the unrounded shares, as the importance index rounds its own: the
-    // same match then shows the same swing in both lists (it showed 17.4 and 17.5 before).
-    const r4 = x => Math.round(x * 10000) / 10000;
+    const title = titleAfter(odds, contenders.map(i => ci[i]));
     keyMatches.push({home: m.home.id, away: m.away.id, date: m.date, round: m.round,
-      title: Object.fromEntries(contenders.map(i => [teams[i].providerId, odds.map(res => r4(share(res, ci[i], [1])))])),
-      swing: Object.fromEntries(contenders.map(i => { const v = odds.map(res => share(res, ci[i], [1])); return [teams[i].providerId, r4(Math.max(...v) - Math.min(...v))]; }))});
+      title: Object.fromEntries(contenders.map((i, j) => [teams[i].providerId, title[j]])),
+      swing: Object.fromEntries(contenders.map((i, j) => [teams[i].providerId, exact(Math.max(...title[j]) - Math.min(...title[j]))]))});
   });
   // Zones from the official table: ranks sharing a description (title, Europe, relegation...).
   const zones = [];
@@ -148,13 +146,8 @@ for (const league of SIM_LEAGUES) {
   open.forEach((m, k) => {
     if (Date.parse(m.date) <= Date.now() || (rounds.length && !rounds.includes(m.round))) return;
     const hw = run({[k]: 1}), aw = run({[k]: 0});
-    let total = 0, zoneMax = null, top = null;
-    const byZone = {};
-    for (const z of zoneSets) {
-      let moved = 0;
-      for (let i = 0; i < n; i++) { const a = share(hw, ci[i], z.ranks), b = share(aw, ci[i], z.ranks), dlt = a - b; moved += Math.abs(dlt); if (!top || Math.abs(dlt) > Math.abs(top.swing)) top = {team: teams[i].providerId, name: teams[i].name, zone: z.key, swing: Math.round(dlt * 10000) / 10000, ifHomeWin: Math.round(a * 10000) / 10000, ifAwayWin: Math.round(b * 10000) / 10000}; }
-      byZone[z.key] = Math.round(moved / 2 * 1000) / 1000; if (moved / 2 > total) { total = moved / 2; zoneMax = z.key; }
-    }
+    const {total, zone: zoneMax, byZone, top: most} = matchStakes(hw, aw, zoneSets), tm = most && teams[ci.indexOf(most.i)];
+    const top = most && {team: tm.providerId, name: tm.name, zone: most.zone, swing: most.swing, ifHomeWin: most.ifHomeWin, ifAwayWin: most.ifAwayWin};
     importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, homeArchive: teams[left[k][0]].archiveId, awayArchive: teams[left[k][1]].archiveId,
       date: m.date, round: m.round, index: Math.round(total * 1000) / 10, zone: zoneMax, byZone, top: top && {...top, archiveId: teams.find(t => t.providerId === top.team)?.archiveId}});
   });
@@ -162,7 +155,7 @@ for (const league of SIM_LEAGUES) {
   // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
   let history = [], prevSim = null;
   try { const prev = await get('/api/db/sim/' + league); if (prev.season === src.season) { prevSim = prev; history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); } } catch {}
-  history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, Math.round(counts[i][0] / RUNS * 10000) / 10000]).filter(([, v]) => v > 0))});
+  history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, exact(counts[i][0] / RUNS)]).filter(([, v]) => v > 0))});
   history = history.slice(-120);
   const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length, drawRate, K, history,
     // The matches still to play, so the page can rerun the season with results a visitor picks.
@@ -172,9 +165,9 @@ for (const league of SIM_LEAGUES) {
       lastResult: (f => f && {date: f.date, home: teams[f.h].name, away: teams[f.a].name, homeArchive: teams[f.h].archiveId, awayArchive: teams[f.a].archiveId, score: f.gh + '–' + f.ga})(finals.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1))}, zones,
     checks, keyMatches, importance: importance.slice(0, 12),
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10, pointsRange: spread(hist[i]),
-      positions: counts[i].map(c => Math.round(c / RUNS * 10000) / 10000),
-      ...(po ? {europePlayoffWin: Math.round(poWin[i] / RUNS * 10000) / 10000} : {}),
-      zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(z.ranks.reduce((s, r) => s + counts[i][r - 1], 0) / RUNS * 10000) / 10000]))}))
+      positions: counts[i].map(c => exact(c / RUNS)),
+      ...(po ? {europePlayoffWin: exact(poWin[i] / RUNS)} : {}),
+      zoneOdds: Object.fromEntries(zones.map(z => [z.label, exact(z.ranks.reduce((s, r) => s + counts[i][r - 1], 0) / RUNS)]))}))
       .sort((a, b) => b.expectedPoints - a.expectedPoints)};
   // Match impact: a match the previous simulation still played and this one counts as a result. Both
   // clubs' table, expected points and place odds before and after, as published. Results that came in
@@ -200,7 +193,7 @@ for (const league of SIM_LEAGUES) {
       const fx = [[H.providerId, A.providerId], ...pubFixtures], pr = prepare(tm, fx), sd = seedOf(league, fx);
       const r1 = engine(pr, {runs: RUNS, fixed: {0: o}, drawRate, K, seed: sd}), r0 = engine(pr, {runs: RUNS, drawRate, K, seed: sd});
       const view = (r, pid) => { const i = pr.at.get(pid); let pts = 0; for (let k = 0; k < r.runs; k++) pts += r.points[k * r.n + i];
-        return {title: share(r, i, [1]), expectedPoints: Math.round(pts / r.runs * 10) / 10, zoneOdds: Object.fromEntries(zones.map(z => [z.label, Math.round(share(r, i, z.ranks) * 10000) / 10000]))}; };
+        return {title: share(r, i, [1]), expectedPoints: Math.round(pts / r.runs * 10) / 10, zoneOdds: Object.fromEntries(zones.map(z => [z.label, exact(share(r, i, z.ranks))]))}; };
       return {[H.providerId]: {without: view(r0, H.providerId), with: view(r1, H.providerId)}, [A.providerId]: {without: view(r0, A.providerId), with: view(r1, A.providerId)}};
     };
     // Fixed at the time of the match, never recomputed later (review 21 Dec 2026: ranks shown with

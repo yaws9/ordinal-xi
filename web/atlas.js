@@ -316,9 +316,10 @@ async function dailyOrdinal(){
   homeStrip(d,el,tr);
   // Phones: one line under the heading that leads to the day's stories further down.
   document.getElementById('dailyStrip')?.remove();
-  const h0=d.headlines?.[0];if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.classList.add('dailyCard');strip.append(el('b','',t('Story of the day','Günün hikâyesi')),el('span','',' '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.href='/daily/'+(tr?'?lang=tr':'');{const row=document.getElementById('introLine')?.closest('.intro');if(row)row.after(strip)}}
-  if(d.headlines?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
-   for(const h of d.headlines)ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
+  const h0=d.headlines?.[0]||d.continuing?.[0],going=!d.headlines?.length;if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.classList.add('dailyCard');strip.append(el('b','',going?t('Still going','Sürüyor'):t('Story of the day','Günün hikâyesi')),el('span','',' '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.href='/daily/'+(tr?'?lang=tr':'');{const row=document.getElementById('introLine')?.closest('.intro');if(row)row.after(strip)}}
+  if(d.headlines?.length||d.continuing?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
+   for(const h of d.headlines.length?d.headlines:d.continuing.slice(0,3))ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
+   if(!d.headlines.length)box.append(el('p','dailyText',t('No new story today; still going:','Bugün yeni bir haber yok; sürenler:')));
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
   blocks.push(side(t('Biggest risers · 7 days','En çok yükselenler · 7 gün'),(d.risers||[]).map(m=>row(m.name,m.href,sg(m.change),'up'))));
   blocks.push(side(t('Biggest fallers · 7 days','En çok düşenler · 7 gün'),(d.fallers||[]).map(m=>row(m.name,m.href,sg(m.change),'down'))));
@@ -364,7 +365,7 @@ async function dailyOrdinal(){
 // Europe this week and the match that decides the most. From the Daily; phones show it in the Today tab.
 function homeStrip(d,el,tr){
  const box=document.getElementById('homeStrip');if(!box)return;
- const L=o=>o?o[tr?'tr':'en']:'',rec=(d.allHeadlines||d.headlines||[]).find(h=>h.kind==='RECORD'),mv=d.mover,im=(d.importance||[])[0],near=(d.nearPeaks||[])[0];
+ const L=o=>o?o[tr?'tr':'en']:'',rec=[...(d.allHeadlines||d.headlines||[]),...(d.continuing||[])].find(h=>h.kind==='RECORD'),mv=d.mover,im=(d.importance||[])[0],near=(d.nearPeaks||[])[0];
  const item=(kick,name,href,fig)=>{const a=el('a','hsItem');a.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;a.append(el('small','',kick),el('strong','',name),el('span','',fig));return a};
  const items=[];
  if(rec)items.push(item(t('Club record','Kulüp rekoru'),rec.figure?.name||'',rec.href||'/daily/',(rec.figure?.value||'')+' Elo'));

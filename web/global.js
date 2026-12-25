@@ -337,9 +337,14 @@ function leagueRows(snapshot,code){
 
 const formWindows=[5,10,20,50,100];
 // "1 team" / "2 teams": English singular for counts; other languages use their own word as given.
+// One rounding rule for every page: a number is shown with one decimal, and a change is the difference of the two
+// numbers as shown, so the arithmetic on screen adds up (25.3 to 24.7 is -0.6, not -0.5).
+const show1=x=>x==null?null:Math.round(x*10)/10;
+const showPct=p=>p==null?null:Math.round(p*1000)/10;
+const diff1=(from,to)=>from==null||to==null?null:Math.round((to-from)*10)/10;   // of two numbers already rounded
 // Readable match states instead of provider codes (NS, FT, PST...).
 function statusLabel(code,elapsed){
- const t=atlasTranslate,L={NS:t('Not started','Başlamadı'),TBD:t('Time to be confirmed','Saat belli değil'),'1H':t('1st half','1. yarı'),HT:t('Half-time','Devre arası'),'2H':t('2nd half','2. yarı'),ET:t('Extra time','Uzatma'),BT:t('Break','Ara'),P:t('Penalties','Penaltılar'),LIVE:t('Live','Canlı'),FT:t('Full time','Maç sonu'),AET:t('After extra time','Uzatmalar sonunda'),PEN:t('After penalties','Penaltılar sonunda'),PST:t('Postponed','Ertelendi'),CANC:t('Cancelled','İptal'),ABD:t('Abandoned','Yarıda kaldı'),SUSP:t('Suspended','Durduruldu'),INT:t('Interrupted','Ara verildi'),AWD:t('Awarded','Hükmen'),WO:t('Walkover','Hükmen')};
+ const t=atlasTranslate,L={NS:t('Not started','Başlamadı'),TBD:t('Time to be confirmed','Saat belli değil'),'1H':t('1st half','1. yarı'),HT:t('Half-time','Devre arası'),'2H':t('2nd half','2. yarı'),ET:t('Extra time','Uzatma'),BT:t('Break','Ara'),P:t('Penalties','Penaltılar'),LIVE:t('Live','Canlı'),FT:t('Full time','Maç sonu'),AET:t('After extra time','Uzatmalar sonunda'),PEN:t('After penalties','Penaltılar sonunda'),UNC:t('Status unconfirmed','Durum doğrulanmadı'),PST:t('Postponed','Ertelendi'),CANC:t('Cancelled','İptal'),ABD:t('Abandoned','Yarıda kaldı'),SUSP:t('Suspended','Durduruldu'),INT:t('Interrupted','Ara verildi'),AWD:t('Awarded','Hükmen'),WO:t('Walkover','Hükmen')};
  const live=['1H','2H','ET','LIVE'].includes(code)&&elapsed!=null;
  return live?elapsed+'′':(L[code]||code);
 }

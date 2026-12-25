@@ -282,7 +282,7 @@ const simBad = [];
   }
   try { const d = await get('/api/db/daily'); if (now - Date.parse(d.generatedAt) > 6 * 3600000) simBad.push('The Daily Ordinal is more than 6 h old');
     // "Match of the week" is a match of the next 7 days; a later one (to 30 days) is "the biggest upcoming match".
-    for (const h of d.allHeadlines || d.headlines || []) if (h.kind === 'BIG MATCH' && h.figure?.date) { const days = (Date.parse(h.figure.date) - Date.parse(d.generatedAt)) / 864e5;
+    for (const h of [...(d.allHeadlines || d.headlines || []), ...(d.continuing || [])]) if (h.kind === 'BIG MATCH' && h.figure?.date) { const days = (Date.parse(h.figure.date) - Date.parse(d.generatedAt)) / 864e5;
       if (/match of the week/i.test(h.en) ? days > 7 : days > 30) simBad.push(`The Daily Ordinal: "${h.title.en}" is ${days.toFixed(0)} days ahead`); }
     // The edition includes every result the ratings have, unless it is younger than an hour (the next
     // edition follows within ~30 minutes of a result).
@@ -325,7 +325,7 @@ try {
     const gap = Math.round((peak - elo) * 10) / 10;
     if (Math.abs(gap - p.gap) > 0.6) recordBad.push(`${p.name}: daily says ${p.gap} below the peak, live Elo says ${gap}`);
   }
-  for (const h of d.headlines || []) if (h.kind === 'RECORD') {
+  for (const h of [...(d.headlines || []), ...(d.continuing || [])]) if (h.kind === 'RECORD') {
     const id = h.id;
     if (id && peaks.has(id) && live.get(id) <= peaks.get(id)) recordBad.push(`${h.title?.en || h.en}: live Elo ${live.get(id).toFixed(1)} is not above the peak ${peaks.get(id).toFixed(1)}`);
   }
@@ -337,7 +337,7 @@ check('Records agree with the live Elo', recordBad, 'The team page shows max(arc
 const dailyProbBad = [];
 try {
   const d = await get('/api/db/daily');
-  for (const h of (d.headlines || []).filter(h => h.kind === 'UPSET')) {
+  for (const h of [...(d.headlines || []), ...(d.continuing || [])].filter(h => h.kind === 'UPSET')) {
     const fx = h.figure?.fixture, label = h.title?.en || h.en;
     if (!fx) { dailyProbBad.push(`${label}: no match behind the figure`); continue; }
     const day = (h.figure.date || '').slice(0, 10);
@@ -370,7 +370,7 @@ try {
   }
   // The daily runs every 2 hours: a club that played since it was written moves on in between.
   const since = String(daily.generatedAt || '').slice(0, 10), playedSince = new Set(clubs.applied.filter(a => a.date.slice(0, 10) >= since).flatMap(a => [a.homeId, a.awayId]));
-  for (const h of daily.headlines || []) {
+  for (const h of [...(daily.headlines || []), ...(daily.continuing || [])]) {
     const v = parseFloat(String(h.figure?.value ?? '').replace(/,/g, ''));
     if (h.kind === 'RECORD' && h.id && live.has(h.id) && !playedSince.has(h.id) && Number.isFinite(v) && Math.abs(v - live.get(h.id)) > 0.05)
       crossBad.push(`${h.title?.en || h.id}: daily shows ${v}, live Elo ${live.get(h.id).toFixed(1)}`);

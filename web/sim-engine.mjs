@@ -88,6 +88,32 @@ export function share(res, i, ranks) {
   return c / res.runs;
 }
 
+// A share is a whole number of runs over RUNS (20,000): five decimals keep it exact. With four, a published
+// 0.6845 stood for 0.68445 and pages showed 68.5% where the visitor's scenario showed 68.4% (review 25 Dec 2026).
+export const exact = x => Math.round(x * 1e5) / 1e5;
+
+// One match pinned to a home win, draw and away win: the title chance of each club index in `clubs`.
+export const titleAfter = (results, clubs) => clubs.map(i => results.map(res => exact(share(res, i, [1]))));
+
+// What a match decides. hw/aw: the season with a home win and with an away win. total: the largest share of a
+// zone that changes hands; top: the club and zone that move most. On a tie the earlier zone wins, so where the
+// only Champions League place is 1st the zone is the title.
+export function matchStakes(hw, aw, zones) {
+  let total = 0, zone = null, top = null;
+  const byZone = {};
+  for (const z of zones) {
+    let moved = 0;
+    for (let i = 0; i < hw.n; i++) {
+      const a = share(hw, i, z.ranks), b = share(aw, i, z.ranks), swing = exact(a - b);
+      moved += Math.abs(swing);
+      if (!top || Math.abs(swing) > Math.abs(top.swing)) top = {i, zone: z.key, swing, ifHomeWin: exact(a), ifAwayWin: exact(b)};
+    }
+    byZone[z.key] = Math.round(moved / 2 * 1000) / 1000;
+    if (moved / 2 > total) { total = moved / 2; zone = z.key; }
+  }
+  return {total, zone, byZone, top};
+}
+
 // Visitor scenario in the browser: the same simulation without and with the picked results.
 if (typeof self !== 'undefined' && typeof self.postMessage === 'function' && typeof window === 'undefined') {
   self.onmessage = e => {

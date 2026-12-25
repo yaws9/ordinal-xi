@@ -13,13 +13,16 @@ Last updated: 2026-12-25.
   (`front/README.md`; the owner confirms in both accounts). Done when: the domain answers without `front/`.
 - **1 Jan 2027:** monthly archive rebuild. Done when: `data-audit` is green after `season-sim` has run,
   and no coach change was lost (compare `changes.json` before and after).
-- **After 3 Jan 2027:** decide on model v5 with `tools/evaluate.py`.
+- **After 3 Jan 2027:** decide on model v5 by the rule on `/method/#next-model` (written 25 Dec 2026). First:
+  list the candidates publicly, and let `tools/evaluate.py` report cups and top five for 2015-2023 alone.
 
 ## Later
 - **League matches missing in 30 leagues:** the archive has no domestic matches between Oct 2025 and Jun 2026
   for every followed league outside the bigger ones (Sweden, Scotland, Austria, Greece, Poland, Argentina...),
   so their Elo skips most of a season. `web/coverage/` shows it as "may be the season break". Needs a results
   source and the owner's decision.
+- `tools/simulate.mjs` drops the title-chance history without a word when reading the previous simulation
+  fails (any error counts as "none yet"); only a 404 should.
 - Süper Lig coach history 1980-2010 has gaps.
 - `README.md`, `DEPLOY.md` and `live-runtime/worker/AUTOMATIC_UPDATES.md` describe old schedules and quotas.
 

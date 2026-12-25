@@ -102,6 +102,62 @@ for (const [team, year] of CASES) {
   }
   await context.close();
 }
+// "Live" lists only what is being played now (review 25 Dec 2026: a match stuck in play on the chosen past day was
+// listed). The feed is replaced here, so the check does not depend on the day's matches.
+{
+  const context = await browser.newContext({viewport: {width: 390, height: 844}}), page = await context.newPage();
+  const day = d => new Date(Date.now() - d * 864e5).toISOString().slice(0, 10), team = id => ({id, name: 'Club ' + id});
+  await page.route('**/api/fixtures?date=*', r => { const date = new URL(r.request().url()).searchParams.get('date');
+    const m = (id, status) => ({id, date: date + 'T12:00:00Z', status, elapsed: 84, league: {id: 322, name: 'League', country: 'Country'}, home: team(id * 10), away: team(id * 10 + 1), goals: {home: 1, away: 0}, score: {}});
+    return r.fulfill({json: {updatedAt: new Date().toISOString(), fixtures: date === day(0) ? [m(1, '2H')] : date === day(5) ? [m(2, '2H'), m(3, 'UNC')] : []}}); });
+  await page.goto(`${BASE}/live/?lang=tr&date=${day(5)}`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(1500);
+  const text = await page.innerText('#scores');
+  if (!text.includes('Durum doğrulanmadı')) problems.push('live page: a match without a confirmed end is not marked "Durum doğrulanmadı"');
+  await page.selectOption('#status', 'live'); await page.waitForTimeout(500);
+  const list = await page.innerText('#scores'), label = await page.evaluate(() => document.querySelector('#status option[value=live]').textContent);
+  if (!list.includes('Club 10') || list.includes('Club 20') || list.includes('Club 30')) problems.push('live page: the live filter lists a match of a past day: ' + list.replace(/\s+/g, ' ').slice(0, 160));
+  if (!label.includes('(1)')) problems.push(`live page: the filter says "${label}" for one match in play`);
+  await context.close();
+}
+// Simulation: a visitor's scenario gives the figures the page published, and its address brings it back.
+{
+  const context = await browser.newContext({viewport: {width: 390, height: 844}}), page = await context.newPage();
+  const settle = () => page.waitForFunction(() => document.querySelector('#scenarioOut table'), null, {timeout: 90000}).catch(() => problems.push('simulation: the scenario gave no table'));
+  await page.goto(`${BASE}/sim/?league=203&lang=en`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(2000);
+  const order = await page.evaluate(() => ['#simTable', '.scenario', '.importance', '.keyMatches', '.titleFig'].map(s => document.querySelector(s)).filter(Boolean).map(e => e.getBoundingClientRect().top));
+  if (order.some((v, i) => i && v < order[i - 1])) problems.push('simulation: the order is not table, scenario, important matches, key matches, chart');
+  const key = await page.evaluate(() => { const li = document.querySelector('.keyMatches li'); if (!li) return null;
+    const v = [...li.textContent.matchAll(/→ ([<>]?[\d.]+%|—)/g)].map(m => m[1]);
+    return {match: li.querySelector('strong').textContent, line: li.innerText, v}; });
+  if (key) {
+    const row = page.locator('.pick', {hasText: key.match}).first(), club = key.line.split('\n')[1].replace(/ (title chance|chance of 1st).*/, '');
+    for (const [i, sign] of ['1', 'X', '2'].entries()) {
+      await row.locator('button', {hasText: sign}).first().click(); await page.waitForTimeout(300); await settle();
+      const got = await page.evaluate(c => [...document.querySelectorAll('.scen tbody tr')].find(r => r.cells[0].textContent === c)?.querySelector('.z0')?.textContent.split(' ')[0], club);
+      if (got !== key.v[i]) problems.push(`simulation: ${key.match}, ${sign}: published ${club} ${key.v[i]}, scenario ${got}`);
+    }
+    const url = page.url(), out = await page.innerText('#scenarioOut');
+    if (!/picks=\d+-\d+-2/.test(url)) problems.push('simulation: the picks are not in the address: ' + url);
+    if (!await page.isVisible('#copyScenario') || !await page.isVisible('#imageScenario')) problems.push('simulation: copy link or download image is missing');
+    const [file] = await Promise.all([page.waitForEvent('download', {timeout: 20000}).catch(() => null), page.click('#imageScenario').catch(() => {})]);
+    if (!file) problems.push('simulation: no image is downloaded');
+    const second = await context.newPage(); await second.goto(url, {waitUntil: 'networkidle'}).catch(() => {});
+    await second.waitForFunction(() => document.querySelector('#scenarioOut table'), null, {timeout: 90000}).catch(() => {});
+    if (await second.innerText('#scenarioOut') !== out) problems.push('simulation: the shared address does not show the same scenario');
+    const grey = await second.evaluate(() => [...document.querySelectorAll('.scen .noise')].filter(e => !e.textContent.includes('±')).length);
+    if (grey) problems.push(`simulation: ${grey} grey values without their margin`);
+    console.log(`simulation ${key.match}: ${key.v.join(' / ')}`);
+  }
+  await context.close();
+}
+// Tab names: what is shown is what a screen reader says (review 25 Dec 2026: "Elo geçmişiGrafik").
+for (const [width, want] of [[390, 'Özet|Grafik|Hocalar'], [1280, 'Özet|Elo geçmişi|Teknik direktörler']]) {
+  const context = await browser.newContext({viewport: {width, height: 844}}), page = await context.newPage();
+  await page.goto(`${BASE}/teams/besiktas/?lang=tr`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(2500);
+  const tree = await page.locator('#profileTabs').ariaSnapshot(), names = [...tree.matchAll(/tab "([^"]+)"/g)].map(m => m[1]);
+  if (names.length !== 5 || want.split('|').slice(1).some(w => !names.includes(w))) problems.push(`tabs at ${width} px are read as: ${names.join(', ')}`);
+  await context.close();
+}
 await browser.close();
-console.log(problems.length ? problems.map(p => '❌ ' + p).join('\n') : '✅ years, tabs, last match dates and live filters hold after switching and reloading');
+console.log(problems.length ? problems.map(p => '❌ ' + p).join('\n') : '✅ years, tabs, last match dates, live filters, scenarios and tab names hold');
 process.exit(problems.length ? 1 : 0);

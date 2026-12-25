@@ -100,6 +100,11 @@ export async function dayFixtures(db,day){
  const sync=await db.prepare('SELECT fetched_at FROM sync_days WHERE day=?1').bind(day).first();
  return {fixtures:results.map(fixtureView),fetchedAt:sync?.fetched_at??null};
 }
+// Days since `from` holding a match that is still in play long after its kickoff (reads the day index only).
+export async function overdueDays(db,from,before){
+ const {results}=await db.prepare("SELECT DISTINCT day FROM fixtures WHERE day>=?1 AND day<=?2 AND kickoff<=?3 AND status IN ('1H','HT','2H','ET','BT','P','INT','LIVE') ORDER BY day DESC").bind(from,isoDay(before),before).all();
+ return results.map(r=>r.day);
+}
 const FINAL=new Set(['FT','AET','PEN','AWD','WO']);
 export function table(fixtures){
  const t=new Map(),row=x=>{if(!t.has(x.id))t.set(x.id,{team:{id:x.id,name:x.name,logo:x.logo},played:0,won:0,drawn:0,lost:0,for:0,against:0,points:0,form:[]});return t.get(x.id)};

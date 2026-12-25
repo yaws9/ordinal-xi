@@ -5,6 +5,7 @@
 //   new all-time high · near an all-time high (≤ 15 Elo) · biggest weekly rise and fall ·
 //   biggest climb in the European ranking this week · upset of the week · Europe's number one ·
 //   title races from the season simulation · today's biggest matches by combined Elo.
+import {splitRepeats} from './daily-repeat.mjs';
 import fs from 'node:fs';
 import {ZONE_NAMES} from '../web/sim-engine.mjs';
 // Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
@@ -314,6 +315,11 @@ const rejected = [];
   H.length = 0; H.push(...keep);
   if (rejected.length) console.log('Quality gate left out:\n' + rejected.map(r => `- ${r.kind}: ${r.en}\n  ${r.why.join('; ')}`).join('\n'));
 }
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, covered, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
+// Stories already told in the editions of the last seven days go to "continuing" (tools/daily-repeat.mjs).
+const today = new Date().toISOString().slice(0, 10), editions = [];
+for (let i = 1; i <= 7; i++) { const date = new Date(Date.parse(today) - i * DAY).toISOString().slice(0, 10); const e = await get('/api/db/daily/' + date).catch(() => null); if (!e) break; editions.push({...e, date}); }
+const {fresh, continuing} = splitRepeats(H, editions);
+H.splice(0, H.length, ...fresh);
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, covered, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, continuing, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
 fs.writeFileSync(OUT, JSON.stringify(out));
-console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));
+console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), continuing: continuing.map(h => h.since + ' ' + h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));

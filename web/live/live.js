@@ -52,7 +52,9 @@ function forecastNote(m,p){
 function teamCell(t,cls,eloId){const s=node('span','',cls);const a=document.createElement('a');a.href=teamHref(t,eloId);a.textContent=t.name;s.append(a);return s}
 function render(){
  const status=el('status').value,league=el('league').value,q=el('search').value.trim().toLocaleLowerCase(atlasLocale);
- const pool=status==='live'?[...liveNow,...matches.filter(m=>!liveNow.some(x=>x.id===m.id)&&live.has(m.status))]:matches;
+ // "Live" is the current live list and nothing else (review 25 Dec 2026: a stuck match of the chosen past day
+ // appeared in it, though the list said none was on).
+ const pool=status==='live'?liveNow:matches;
  const rows=pool.filter(m=>(!league||String(m.league.id)===league)&&(!q||[m.home.name,m.away.name,m.league.name,m.league.country].join(' ').toLocaleLowerCase(atlasLocale).includes(q))&&(status==='all'||(status==='live'?live.has(m.status):status==='finished'?finished.has(m.status):m.status==='NS')));
  rows.sort((a,b)=>{const rank=m=>priority.includes(m.league.id)?priority.indexOf(m.league.id):100;return rank(a)-rank(b)||a.league.country.localeCompare(b.league.country)||a.league.id-b.league.id||a.date.localeCompare(b.date)});
  const groups=new Map();for(const m of rows){if(!groups.has(m.league.id))groups.set(m.league.id,[]);groups.get(m.league.id).push(m)}
@@ -67,16 +69,18 @@ function render(){
  }
  if(!rows.length)el('scores').append(node('p',t[10]));
 }
+// The UTC days that can hold a match in play now: today and yesterday.
+const nowUtc=()=>[0,1].map(d=>new Date(Date.now()-d*86400000).toISOString().slice(0,10));
 async function refresh(){
  if(inflight||document.hidden)return;inflight=true;el('refresh').disabled=true;
  try{const [Y,M,D]=el('date').value.split('-').map(Number),start=new Date(Y,M-1,D).getTime(),utc=[...new Set([new Date(start).toISOString().slice(0,10),new Date(start+86399999).toISOString().slice(0,10)])];
  // The Live filter is not tied to the chosen date (review Dec 2026: after midnight a match that began the day
  // before vanished): the UTC days that can hold a match in play right now are always read as well.
- const nowDays=[new Date().toISOString().slice(0,10),new Date(Date.now()-86400000).toISOString().slice(0,10)].filter(u=>!utc.includes(u));
+ const nowDays=nowUtc().filter(u=>!utc.includes(u));
  const [parts,extra]=await Promise.all([Promise.all(utc.map(u=>fetch('/api/fixtures?date='+u).then(r=>{if(!r.ok)throw Error();return r.json()}))),
   Promise.all(nowDays.map(u=>fetch('/api/fixtures?date='+u).then(r=>r.ok?r.json():null).catch(()=>null)))]);
- {const nowSet=new Set([new Date().toISOString().slice(0,10),new Date(Date.now()-86400000).toISOString().slice(0,10)]);nowUpdated=[...utc.map((u,i)=>nowSet.has(u)?parts[i]:null),...extra].filter(Boolean).map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null;}
- {const seenNow=new Set();liveNow=[...parts,...extra].flatMap(x=>x?.fixtures||[]).filter(m=>live.has(m.status)&&!seenNow.has(m.id)&&seenNow.add(m.id));
+ {const nowSet=new Set(nowUtc());nowUpdated=[...utc.map((u,i)=>nowSet.has(u)?parts[i]:null),...extra].filter(Boolean).map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null;}
+ {const seenNow=new Set();const nowSet=new Set(nowUtc());liveNow=[...utc.map((u,i)=>nowSet.has(u)?parts[i]:null),...extra].flatMap(x=>x?.fixtures||[]).filter(m=>live.has(m.status)&&!seenNow.has(m.id)&&seenNow.add(m.id));
   const o=el('status').querySelector('option[value="live"]');if(o)o.textContent=t[3]+(liveNow.length?' ('+liveNow.length+')':'');
   for(const a of document.querySelectorAll('.tabBar a[href^="/live/"]')){let b=a.querySelector('.liveCount');if(!b){b=document.createElement('span');b.className='liveCount';a.append(b)}b.textContent=liveNow.length?String(liveNow.length):'';b.setAttribute('aria-label',liveNow.length+' '+(atlasLocale==='tr'?'canlı maç':'live'))}}
  const seen=new Set(),want=el('date').value,d={...parts[0],updatedAt:parts.map(x=>x.updatedAt).filter(Boolean).sort().at(-1)||null,stale:parts.some(x=>x.stale),error:parts.find(x=>x.error)?.error||null};

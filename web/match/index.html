@@ -42,8 +42,8 @@ document.addEventListener('DOMContentLoaded',async()=>{
  const groups=ZK.zoneGroups(s.zones||[]);
  // The change is the difference of the two numbers as shown (one decimal), so the arithmetic on screen
  // adds up; probabilities change in percentage points (pp), and below 0.05 the change is "—".
- const row=(label,b,af,fmt,dir=1)=>{const isP=fmt===pc,r=x=>x==null?null:isP?Math.round(x*1000)/10:Math.round(x*10)/10;
-  const B=r(b),A=r(af),dv=B!=null&&A!=null?Math.round((A-B)*10)/10:null,none=dv==null||Math.abs(dv)<0.05;
+ const row=(label,b,af,fmt,dir=1)=>{const isP=fmt===pc,r=isP?showPct:show1;
+  const B=r(b),A=r(af),dv=diff1(B,A),none=dv==null||Math.abs(dv)<0.05;
   const cls=none||dir===0?'':((dv>0)===(dir>0)?'up':'dn');
   const ch=none?'—':dir===-1?(dv<0?'▲':'▼')+Math.abs(dv):(dv>0?'+':'−')+(isP?Math.abs(dv).toLocaleString(atlasLocale,{minimumFractionDigits:1,maximumFractionDigits:1})+t(' pp',' puan'):fmt(Math.abs(dv)));
   const show=(x,v)=>x==null?'—':isP?(v===0&&x>0?'<0.1%':v.toLocaleString(atlasLocale,{minimumFractionDigits:1,maximumFractionDigits:1})+'%'):fmt(x);
