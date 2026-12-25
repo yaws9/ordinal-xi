@@ -526,3 +526,29 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
 @media(max-width:740px){#metrics:has(>*){grid-template-columns:1fr 1fr!important}#metrics>:last-child:nth-child(odd){grid-column:1/-1}}
 /* Phones: a title with its lead text beside it left so little room that words broke ("Ordi-nal"): one under the other. */
 @media(max-width:740px){main>.intro:has(>h1):has(>p){display:block}main>.intro:has(>h1):has(>p) h1{overflow-wrap:normal}}
+/* Ordinal Index (review 26 Dec 2026): right after the Elo on wide screens, with a gold line as long as the index. */
+.snapGrid .snapIndex{background:linear-gradient(90deg,#c9a45c var(--index,0),#e8e2d2 0) 0 100%/100% 3px no-repeat}
+.snapGrid .snapIndex strong{color:#7a5a1e}
+@media(min-width:741px){.snapGrid{grid-template-columns:1.35fr 1.5fr repeat(auto-fit,minmax(110px,1fr))}.snapGrid .snapFact:not(:first-child):not(.snapIndex){order:2}.snapGrid .snapIndex{order:1}.snapGrid .snapIndex strong{font-size:23px;white-space:nowrap}}
+@media(max-width:740px){.snapGrid .snapFact.snapIndex strong{font-size:19px}}
+/* Home, wide screens (review 26 Dec 2026: four clubs in the first 720 px): the same parts, less air. */
+@media(min-width:741px){
+ main:has(>.layout #rankings){padding-top:6px}
+ main:has(>.layout #rankings)>.intro{margin:4px 0 6px}
+ main:has(>.layout #rankings)>.intro h1{font-size:34px!important;margin:0 0 2px!important}
+ main:has(>.layout #rankings)>.intro>div:has(>#introLine){display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:baseline}
+ main:has(>.layout #rankings)>.intro>div>h1{grid-column:1/-1}
+ main:has(>.layout #rankings) .readTable{margin:0}
+ main:has(>.layout #rankings)>.intro>div:not(:has(>#introLine)){min-height:62px}
+ main:has(>.layout #rankings) .introLine{font-size:15px;margin:0}
+ main:has(>.layout #rankings)>.filterPanel{margin:0 0 6px!important}
+ main:has(>.layout #rankings)>.filterPanel>summary{padding:5px 14px!important;font-size:14px}
+ main:has(>.layout #rankings)>.homeStrip{margin-bottom:8px}
+ main:has(>.layout #rankings)>.homeStrip:empty{min-height:55px}
+ main:has(>.layout #rankings) .hsItem{padding-top:5px;padding-bottom:5px;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:baseline}
+ main:has(>.layout #rankings) .hsItem small{grid-column:1/-1}
+ main:has(>.layout #rankings) .hsItem strong{font-size:17px}
+ main:has(>.layout #rankings) #rankings .boardhead{padding:6px 22px}
+ main:has(>.layout #rankings) #rankings thead th{padding-top:7px;padding-bottom:7px}
+ main:has(>.layout #rankings) #rows td{padding-top:4px;padding-bottom:4px}
+}

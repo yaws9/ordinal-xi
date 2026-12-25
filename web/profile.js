@@ -155,11 +155,11 @@ async function renderSnapshot(){
    let ln=document.getElementById('strongestLine');if(!ln){ln=document.createElement('p');ln.id='strongestLine';ln.className='strongestLine';box.before(ln)}
    ln.append((ln.textContent?' ':'')+t('No. '+rk+' in Europe, but in the strongest '+top+'% of its own weeks since '+since+'.',(ln.textContent?'':name0+', ')+since+trFrom(since)+' bu yana en güçlü %'+top+trLik(String(top))+' döneminde; Avrupa\'da '+rk+'. sırada.'))}
 
-  cells.push([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+trFrom(since)+' bu yana kayıtlı her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+trFrom(since)+' bu yana kayıtlı '+nW+' haftanın %'+pcs+trOfFrom(pcs)+' daha yüksek')]);}
+  cells.push(Object.assign([t('Ordinal Index','Ordinal Endeksi'),pcs+' · '+t(band[1],band[2]),pc>=100?t('Above every weekly close since '+since+' ('+nW+' weeks)',since+trFrom(since)+' bu yana kayıtlı her haftalık kapanışın üstünde ('+nW+' hafta)'):t('Stronger than '+pcs+'% of its '+nW+' weeks since '+since,since+trFrom(since)+' bu yana kayıtlı '+nW+' haftanın %'+pcs+trOfFrom(pcs)+' daha yüksek')],{index:pc}));}
  const peakCell=['—','—',''],titleCell=[t('Title chance','Şampiyonluk ihtimali'),'…',''];
  cells.push(peakCell);const lid=SIM_LEAGUE[row?.[1]];if(lid)cells.splice(4,0,titleCell);
  const short=new Map([[cells[0],'Elo']]);for(const c of cells){if(/Europe|Avrupa/.test(c[0]))short.set(c,t('Europe','Avrupa'));if(c[0]===t('League rank','Lig sırası'))short.set(c,t('League','Lig'));if(c[0]===t('Last 10 matches','Son 10 maç'))short.set(c,t('Last 10','Son 10'))}
- const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'),sm=f.querySelector('small');if(sm&&short.has(c)){const full=sm.textContent;sm.replaceChildren(element('span','lblFull',full),element('span','lblShort',short.get(c)));sm.title=full}grid.append(f)}box.append(grid);box.append(sparkline())};
+ const draw=()=>{box.replaceChildren();const grid=element('div','snapGrid','');for(const c of cells){const [l,v,d]=c,f=fact(l,v,d,'snapFact'+(c.index!=null?' snapIndex':'')),sm=f.querySelector('small');if(sm&&short.has(c)){const full=sm.textContent;sm.replaceChildren(element('span','lblFull',full),element('span','lblShort',short.get(c)));sm.title=full}if(c.index!=null)f.style.setProperty('--index',c.index+'%');grid.append(f)}box.append(grid);box.append(sparkline())};
  draw();
  try{
   peakRows??=await get('/peaks-clubs.json');if(stale())return;const p=(peakRows.rows||peakRows).find(r=>r[0]===id);

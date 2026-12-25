@@ -150,6 +150,45 @@ for (const [team, year] of CASES) {
   }
   await context.close();
 }
+// A shared scenario answers first, for the measure in its address (review 26 Dec 2026: the answer stood 2,512 px down
+// and the relegation view still spoke of the title).
+{
+  const context = await browser.newContext({viewport: {width: 360, height: 800}, isMobile: true, hasTouch: true}), page = await context.newPage();
+  await page.goto(`${BASE}/sim/?league=203&lang=en`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(2000);
+  const size = await page.evaluate(() => { const r = document.querySelector('.pickButtons button')?.getBoundingClientRect(); return r && [r.width, r.height]; });
+  if (!size || size[0] < 44 || size[1] < 44) problems.push(`simulation: the 1-X-2 buttons are ${size} px on a phone`);
+  for (const i of [0, 1]) await page.locator('.pick').nth(i).locator('button').nth(2).click();
+  await page.waitForFunction(() => document.querySelector('#scenarioOut table'), null, {timeout: 90000}).catch(() => {});
+  const bar = await page.evaluate(() => { scrollTo(0, 0); const b = document.getElementById('scenBar'); return b && b.innerText; });
+  if (!/2 matches picked/.test(bar || '')) problems.push('simulation: no result bar on a phone: ' + bar);
+  await page.selectOption('#zonePick', {label: 'Relegation'}).catch(() => problems.push('simulation: no relegation measure')); await page.waitForTimeout(500);
+  const url = page.url(); if (!url.includes('metric=relegation')) problems.push('simulation: the measure is not in the address: ' + url);
+  const open = await context.newPage(); await open.goto(url, {waitUntil: 'networkidle'}).catch(() => {});
+  await open.waitForFunction(() => document.querySelector('#scenarioOut table'), null, {timeout: 90000}).catch(() => {});
+  const r = await open.evaluate(() => { const val = s => [...document.querySelectorAll(s + ' tbody tr')].map(r => { const c = document.getElementById('zonePick').value, x = r.querySelector('.z' + c)?.textContent.trim().split(' ')[0]; return x === '—' ? 0 : x?.startsWith('<') ? .05 : x?.startsWith('>') ? 99.95 : parseFloat(x); });
+    const top = document.getElementById('scenTop'); return {topAt: top && !top.hidden ? Math.round(top.getBoundingClientRect().top + scrollY) : null, top: top?.innerText || '', says: document.querySelector('.scenSays')?.innerText || '', table: val('#simTable'), scen: val('.scen')}; });
+  if (r.topAt == null || r.topAt > 500 || !/→|move no club/.test(r.top)) problems.push(`simulation: a shared scenario does not answer on the first screen (${r.topAt}px) ${r.top.slice(0, 80)}`);
+  if (!/relegation chance/.test(r.says)) problems.push('simulation: the relegation view says: ' + r.says);
+  for (const k of ['table', 'scen']) if (!r[k].length || r[k].some((v, i) => i && v > r[k][i - 1])) problems.push(`simulation: the ${k} is not in order of the relegation chance: ${r[k].slice(0, 6)}`);
+  await context.close();
+}
+// The language of the address holds on the next page, and a match shows one title change on the Daily and on its own page.
+{
+  const context = await browser.newContext({viewport: {width: 1280, height: 720}, locale: 'en-GB'}), page = await context.newPage();
+  await page.goto(`${BASE}/daily/?lang=tr`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(1500);
+  const rows = await page.evaluate(() => [...document.querySelectorAll('table.impact tr')].map(r => ({href: r.querySelector('a[href^="/match/?"]')?.getAttribute('href'), v: [...r.innerText.matchAll(/%([\d,]+) → %([\d,]+)/g)].map(m => m[1] + '>' + m[2])})).filter(r => r.href && r.v.length).slice(0, 3));
+  await page.goto(`${BASE}/match/`, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(1500);
+  const lang = await page.evaluate(() => document.documentElement.lang); if (lang !== 'tr') problems.push(`language: after a Turkish page the next one opens in ${lang}`);
+  for (const row of rows) {
+    await page.goto(BASE + row.href, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(2500);
+    const seen = await page.evaluate(() => [...document.querySelectorAll('table.mi')].filter(t => !t.closest('details')).flatMap(t => [...t.rows].filter(r => r.cells[0].textContent === 'Şampiyonluk').map(r => r.cells[1].textContent.replace('%', '') + '>' + r.cells[2].textContent.replace('%', ''))));
+    if (row.v.some(v => !seen.includes(v))) problems.push(`match impact: the Daily shows ${row.v}, the match page ${seen} (${row.href})`);
+  }
+  console.log('match impact compared on', rows.length, 'matches');
+  await page.goto(`${BASE}/live/?status=live`, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(1000);
+  if (await page.isVisible('#date')) problems.push('live page: a date is shown beside the live list');
+  await context.close();
+}
 // Tab names: what is shown is what a screen reader says (review 25 Dec 2026: "Elo geçmişiGrafik").
 for (const [width, want] of [[390, 'Özet|Grafik|Hocalar'], [1280, 'Özet|Elo geçmişi|Teknik direktörler']]) {
   const context = await browser.newContext({viewport: {width, height: 844}}), page = await context.newPage();

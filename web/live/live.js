@@ -99,7 +99,7 @@ async function refresh(){
 let nowUpdated=null;
 function stateLine(){
  const d=lastData;if(!d)return;const isLive=el('status').value==='live',tr=atlasLocale==='tr';
- el('date').disabled=isLive;el('headline').textContent=isLive?(tr?'Şu an canlı':'Live now'):t[0];
+ el('date').disabled=isLive;el('date').hidden=isLive;el('headline').textContent=isLive?(tr?'Şu an canlı':'Live now'):t[0];
  const upd=isLive?nowUpdated:d.updatedAt,fmt=x=>new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(x));
  el('state').textContent=upd?t[7]+': '+fmt(upd):t[8];
  // Only when something is being played: with no match on, an older update time is normal.

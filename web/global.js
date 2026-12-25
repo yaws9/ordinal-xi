@@ -16,8 +16,12 @@ Object.assign(atlasMessages,{
  'Language':['Idioma','Langue','اللغة','Idioma','Sprache','Lingua','Taal']
 });
 function preferredLanguage(){
- let pref;try{pref=JSON.parse(localStorage.getItem('elo-atlas:lang'))}catch{}
- return [new URLSearchParams(location.search).get('lang'),pref,...(navigator.languages||[])].map(v=>String(v||'').split('-')[0]).find(v=>Object.hasOwn(languages,v))||'en';
+ // A language in the address holds for the rest of the visit (review 26 Dec 2026: from the Turkish Daily a match
+ // page opened in English): kept for this tab, and as the preference only where none was chosen in the menu.
+ let pref=null,visit=null;const asked=new URLSearchParams(location.search).get('lang');
+ try{if(Object.hasOwn(languages,asked))sessionStorage.setItem('elo-atlas:visit',asked);visit=sessionStorage.getItem('elo-atlas:visit')}catch{}
+ try{pref=JSON.parse(localStorage.getItem('elo-atlas:lang'));if(!pref&&Object.hasOwn(languages,asked))localStorage.setItem('elo-atlas:lang',JSON.stringify(asked))}catch{}
+ return [asked,visit,pref,...(navigator.languages||[])].map(v=>String(v||'').split('-')[0]).find(v=>Object.hasOwn(languages,v))||'en';
 }
 let atlasLocale=preferredLanguage();
 // One line under every accuracy table: which evaluation it comes from (review 25 Dec 2026: a label kept an old
@@ -368,7 +372,7 @@ function insertFormCells(row,series){
   cell.classList.add(value>=0?'up':'down');
  });
 }
-function formCount(covered,total){return covered+' / '+total+' '+term('record').toLocaleLowerCase(atlasLocale)}
+function formCount(covered,total){if(atlasLocale==='tr'&&covered===total)return 'Son '+total+' maçın tamamı';return covered+' / '+total+' '+term('record').toLocaleLowerCase(atlasLocale)}
 
 // Shared competition fixtures survive regenerated league and cup templates.
 if(/^\/(leagues|cups)\/[^/]+/.test(location.pathname)){

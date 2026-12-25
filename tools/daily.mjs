@@ -5,6 +5,7 @@
 //   new all-time high · near an all-time high (≤ 15 Elo) · biggest weekly rise and fall ·
 //   biggest climb in the European ranking this week · upset of the week · Europe's number one ·
 //   title races from the season simulation · today's biggest matches by combined Elo.
+import {shownPct} from '../web/sim-engine.mjs';
 import {splitRepeats} from './daily-repeat.mjs';
 import fs from 'node:fs';
 import {ZONE_NAMES} from '../web/sim-engine.mjs';
@@ -15,7 +16,7 @@ const [SIM = 'sim-out', OUT = 'daily.json', BASE = 'https://ordinal-xi.yaws99.wo
 const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
 const read = p => JSON.parse(fs.readFileSync(new URL('../' + p, import.meta.url)));
 const DAY = 86400000, now = Date.now(), iso = t => new Date(t).toISOString().slice(0, 10), weekAgo = iso(now - 7 * DAY);
-const f1 = v => v.toFixed(1), pct = p => (p * 100).toFixed(p >= 0.995 ? 0 : 1) + '%', pctTr = p => '%' + (p * 100).toFixed(p >= 0.995 ? 0 : 1).replace('.', ',');
+const f1 = v => v.toFixed(1), pct = p => shownPct(p).toFixed(p >= 0.995 ? 0 : 1) + '%', pctTr = p => '%' + pct(p).slice(0, -1).replace('.', ',');
 const ordinal = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
 
 const live = await get('/api/elo/live');
@@ -97,9 +98,9 @@ for (const [lid, lname] of Object.entries(LEAGUE)) {
 }
 
 // Match impact: every finished top-flight match of the last three days, with each side's Elo change
-// and, in the simulated leagues, the change in its title chance from the simulation before the match
-// day to the latest one (other matches of that day are in the same change).
-const impacts = [];
+// and, in the simulated leagues, what the match alone did to its title chance: the figure of the Match Impact
+// page. The change over the whole window, other results included, is a list of its own (periodTitles).
+const impacts = [], periodTitles = [];
 const covered = {from: new Date(now - 3 * DAY).toISOString().slice(0, 10), to: live.clubs.through};   // match days (UTC) of the impact list; the page prints them
 {
   const simOf = {};
@@ -108,21 +109,27 @@ const covered = {from: new Date(now - 3 * DAY).toISOString().slice(0, 10), to: l
   for (const a of live.clubs.applied || []) {
     if (a.date < since || !(topFlight.has(a.homeId) || topFlight.has(a.awayId))) continue;
     const [, , , gh, ga] = String(a.fingerprint || '').split('|');
-    const side = (id, delta) => {
+    const rec = simOf[String(a.league)]?.impacts?.find(m => m.homeArchive === a.homeId && m.awayArchive === a.awayId && m.date === a.date);
+    const side = (id, delta, pid) => {
       const out = {id, name: name.get(id) || id, delta: eloStep(delta), href: link(id)};
       const s = simOf[String(a.league)];
       if (s && !SPLIT.has(String(a.league))) {
-        const tm = s.teams.find(t => t.archiveId === id), before = (s.history || []).filter(h => h.date < a.date).at(-1);
-        if (tm && before) out.title = [before.title[tm.providerId] || 0, tm.positions[0]];
+        const c = rec?.alone?.[pid];
+        if (c) out.title = [c.without.title, c.with.title];
       }
       return out;
     };
     const recorded = Object.values(simOf).some(sm => (sm.impacts || []).some(m => m.homeArchive === a.homeId && m.awayArchive === a.awayId && m.date === a.date));   // link only to a Match Impact that exists
     impacts.push({id: a.id, date: a.date, league: a.league, homeArchive: recorded ? a.homeId : null, awayArchive: recorded ? a.awayId : null, leagueName: LEAGUE[a.league] || null, score: gh != null ? `${gh}–${ga}` : null,
-      home: side(a.homeId, a.homeDelta), away: side(a.awayId, a.awayDelta)});
+      home: side(a.homeId, a.homeDelta, rec?.home), away: side(a.awayId, a.awayDelta, rec?.away)});
   }
   const weight = m => Math.max(...[m.home, m.away].map(x => Math.max(Math.abs(x.delta), x.title ? 100 * Math.abs(x.title[1] - x.title[0]) : 0)));
   impacts.sort((x, y) => weight(y) - weight(x));
+  for (const [lid, s] of Object.entries(simOf)) { if (SPLIT.has(lid)) continue;
+    const start = (s.history || []).filter(h => h.date < since).at(-1); if (!start) continue;
+    for (const t of s.teams) { const title = [start.title[t.providerId] || 0, t.positions[0]], d = Math.round((shownPct(title[1]) - shownPct(title[0])) * 10) / 10;
+      if (Math.abs(d) >= 0.5) periodTitles.push({name: (t.archiveId && name.get(t.archiveId)) || t.name, href: t.archiveId ? link(t.archiveId) : '/sim/?league=' + lid, league: LEAGUE[lid], from: start.date, title, change: d}); } }
+  periodTitles.sort((x, y) => Math.abs(y.change) - Math.abs(x.change)).splice(8);
 }
 
 // Today's and tomorrow's biggest matches by combined Elo, with the pre-match estimate.
@@ -320,6 +327,6 @@ const today = new Date().toISOString().slice(0, 10), editions = [];
 for (let i = 1; i <= 7; i++) { const date = new Date(Date.parse(today) - i * DAY).toISOString().slice(0, 10); const e = await get('/api/db/daily/' + date).catch(() => null); if (!e) break; editions.push({...e, date}); }
 const {fresh, continuing} = splitRepeats(H, editions);
 H.splice(0, H.length, ...fresh);
-const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, covered, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, continuing, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12)};
+const out = {generatedAt: new Date().toISOString(), eloThrough: live.clubs.through, covered, resultsThrough, headlines: H.slice(0, 5), allHeadlines: H, continuing, rejected, risers, fallers, nearPeaks: near, bigMatches: big.slice(0, 5), titleRaces: races, importance: importance.slice(0, 8), rankMoves, mover, impacts: impacts.slice(0, 12), periodTitles};
 fs.writeFileSync(OUT, JSON.stringify(out));
 console.log(JSON.stringify({headlines: out.headlines.map(h => h.en), continuing: continuing.map(h => h.since + ' ' + h.en), risers: risers.length, nearPeaks: near.length, bigMatches: out.bigMatches.length, races: races.length}, null, 1));

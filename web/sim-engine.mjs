@@ -90,6 +90,9 @@ export function share(res, i, ranks) {
 
 // A share is a whole number of runs over RUNS (20,000): five decimals keep it exact. With four, a published
 // 0.6845 stood for 0.68445 and pages showed 68.5% where the visitor's scenario showed 68.4% (review 25 Dec 2026).
+// A probability as the pages show it: per cent with one decimal, halves up (global.js showPct is the same rule).
+// toFixed cut 56.65 to 56.6 where the tables show 56.7 (review 26 Dec 2026).
+export const shownPct = p => Math.round(p * 1000) / 10;
 export const exact = x => Math.round(x * 1e5) / 1e5;
 
 // One match pinned to a home win, draw and away win: the title chance of each club index in `clubs`.

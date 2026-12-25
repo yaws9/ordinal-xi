@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
-import {matchStakes,titleAfter,exact,share,zoneGroups} from '../../web/sim-engine.mjs';
+import {shownPct,matchStakes,titleAfter,exact,share,zoneGroups} from '../../web/sim-engine.mjs';
 const src=readFileSync(new URL('../../web/global.js',import.meta.url),'utf8');
 const rule=new Function(src.match(/const show1=[\s\S]*?const diff1=[^\n]*/)[0]+'\nreturn {show1,showPct,diff1}')();
 // A season file: club i finishes 1st in `wins[i]` of the runs, everyone else after it.
@@ -17,3 +17,5 @@ test('where the only Champions League place is first place, the match is about t
 test('a change is the difference of the two numbers shown',()=>{
  assert.equal(rule.diff1(rule.showPct(.25349),rule.showPct(.24651)),-.6);assert.equal(rule.diff1(25.3,24.7),-.6);assert.equal(rule.diff1(null,1),null);
 });
+// 26 Dec 2026: one Daily story said 56.6% where its table said 56.7%.
+test('the Daily rounds a probability as the pages do',()=>{for(let k=0;k<=20000;k++)assert.equal(shownPct(k/20000),rule.showPct(k/20000));assert.equal(shownPct(.5665),56.7)});

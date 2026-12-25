@@ -52,6 +52,17 @@ for (const width of [320, 360, 390, 430]) {
   }
   await context.close();
 }
+// Desktop, 1280 x 720: at least seven clubs on the first screen of the home page (review 26 Dec 2026: four).
+{
+  const context = await browser.newContext({viewport: {width: 1280, height: 720}}), page = await context.newPage();
+  for (const path of ['/', '/?lang=tr']) {
+    await page.goto(BASE + path, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(2000);
+    const n = await page.evaluate(() => [...document.querySelectorAll('#rows tr')].filter(r => r.getBoundingClientRect().bottom <= innerHeight).length);
+    console.log(`1280x720 ${path}: ${n} clubs on the first screen`);
+    if (n < 7) problems.push(`1280x720 ${path}: ${n} clubs on the first screen (at least 7)`);
+  }
+  await context.close();
+}
 // Desktop, 1280 px: the simulation table fits its column in its default view.
 {
   const context = await browser.newContext({viewport: {width: 1280, height: 900}}), page = await context.newPage();
