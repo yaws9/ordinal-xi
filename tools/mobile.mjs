@@ -21,10 +21,14 @@ for (const width of [320, 360, 390, 430]) {
     await page.waitForTimeout(2000);
     const r = await page.evaluate(sel => {
       const el = sel && document.querySelector(sel);
-      return {wide: document.documentElement.scrollWidth, top: el ? Math.round(el.getBoundingClientRect().top + scrollY) : null};
+      // Words of the page title cut in two (25 Dec 2026: "The Daily Ordi-nal").
+      const cut = [], h = document.querySelector('main h1'), w = h && document.createTreeWalker(h, NodeFilter.SHOW_TEXT);
+      for (let n; w && (n = w.nextNode());) for (const m of n.data.matchAll(/[\p{L}\p{N}]+/gu)) { const g = document.createRange(); g.setStart(n, m.index); g.setEnd(n, m.index + m[0].length); if (new Set([...g.getClientRects()].map(q => Math.round(q.top))).size > 1) cut.push(m[0]); }
+      return {cut, wide: document.documentElement.scrollWidth, top: el ? Math.round(el.getBoundingClientRect().top + scrollY) : null};
     }, row);
     const line = `${width}px ${path}: page ${r.wide}px` + (row ? `, first row at ${r.top ?? '—'}px` : '');
     console.log(line);
+    if (r.cut.length) problems.push(`${width}px ${path}: the title breaks inside a word: ${r.cut.join(', ')}`);
     if (r.wide > width + 1) problems.push(`${width}px ${path}: page is ${r.wide}px wide`);
     if (row && width >= 360 && (r.top == null || r.top > maxTop))   // the first-screen limits are set for 360 px and up
       problems.push(`${width}px ${path}: first row at ${r.top ?? 'missing'}px (limit ${maxTop}px)`);

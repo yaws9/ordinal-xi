@@ -21,8 +21,6 @@ Last updated: 2026-12-25.
   for every followed league outside the bigger ones (Sweden, Scotland, Austria, Greece, Poland, Argentina...),
   so their Elo skips most of a season. `web/coverage/` shows it as "may be the season break". Needs a results
   source and the owner's decision.
-- `tools/simulate.mjs` drops the title-chance history without a word when reading the previous simulation
-  fails (any error counts as "none yet"); only a 404 should.
 - Süper Lig coach history 1980-2010 has gaps.
 - `README.md`, `DEPLOY.md` and `live-runtime/worker/AUTOMATIC_UPDATES.md` describe old schedules and quotas.
 

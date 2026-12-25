@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
 import ratings from '../live-runtime/worker/ratings.mjs';
 import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
+import {previousSim} from './previous-sim.mjs';
 import {prepare, seedOf, play as engine, zoneGroups, share, exact, titleAfter, matchStakes} from '../web/sim-engine.mjs';
 // Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
 const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
@@ -14,7 +15,7 @@ const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(M
 const [OUT = 'sim-out', N = '20000', BASE = 'https://ordinal-xi.yaws99.workers.dev'] = process.argv.slice(2);
 const RULES = JSON.parse(fs.readFileSync(new URL('../web/league-rules.json', import.meta.url), 'utf8'));
 const RUNS = Number(N), K = 12, FINAL = new Set(['FT', 'AET', 'PEN', 'AWD', 'WO']), DEAD = new Set(['CANC', 'ABD']);
-const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Error(p + ' ' + r.status); return r.json(); };
+const get = async p => { const r = await fetch(BASE + p, {headers: {'cache-control': 'no-cache'}}); if (!r.ok) throw Object.assign(Error(p + ' ' + r.status), {status: r.status}); return r.json(); };
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/\b(fc|afc|cf)\b/g, '').replace(/[^a-z0-9]/g, '');
 // Small, fast, seeded generator so a day's numbers can be reproduced.
 const rng = seed => () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -154,7 +155,8 @@ for (const league of SIM_LEAGUES) {
   importance.sort((a, b) => b.index - a.index);
   // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
   let history = [], prevSim = null;
-  try { const prev = await get('/api/db/sim/' + league); if (prev.season === src.season) { prevSim = prev; history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); } } catch {}
+  let prev; try { prev = await previousSim(get, '/api/db/sim/' + league); } catch (e) { console.error(`league ${league}: previous simulation unreadable (${e.message})`); failed.push(league); continue; }
+  if (prev?.season === src.season) { prevSim = prev; history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); }
   history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, exact(counts[i][0] / RUNS)]).filter(([, v]) => v > 0))});
   history = history.slice(-120);
   const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length, drawRate, K, history,
@@ -237,4 +239,4 @@ for (const league of SIM_LEAGUES) {
     table: [...teams].sort((a, b) => a.rank - b.rank).slice(0, 3).map(t => `${t.name} ${t.points}p/${t.played} Elo ${Math.round(t.elo)}`)};
 }
 console.log(JSON.stringify(summary, null, 1));
-if (failed.length) console.error('Not published (checks failed, previous result kept): ' + failed.join(', '));
+if (failed.length) console.error('Not published (previous result kept): ' + failed.join(', '));
