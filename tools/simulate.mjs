@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
 import ratings from '../live-runtime/worker/ratings.mjs';
 import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
-import {previousSim} from './previous-sim.mjs';
+import {readPrevious} from './previous-sim.mjs';
 import {prepare, seedOf, play as engine, zoneGroups, share, exact, titleAfter, matchStakes} from '../web/sim-engine.mjs';
 // Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
 const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
@@ -155,7 +155,7 @@ for (const league of SIM_LEAGUES) {
   importance.sort((a, b) => b.index - a.index);
   // Title odds over time: one entry per day, carried from the previous run (for the weekly change).
   let history = [], prevSim = null;
-  let prev; try { prev = await previousSim(get, '/api/db/sim/' + league); } catch (e) { console.error(`league ${league}: previous simulation unreadable (${e.message})`); failed.push(league); continue; }
+  let prev; try { prev = await readPrevious(get, '/api/db/sim/' + league); } catch (e) { console.error(`league ${league}: previous simulation unreadable (${e.message})`); failed.push(league); continue; }
   if (prev?.season === src.season) { prevSim = prev; history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); }
   history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, exact(counts[i][0] / RUNS)]).filter(([, v]) => v > 0))});
   history = history.slice(-120);
@@ -225,7 +225,7 @@ for (const league of SIM_LEAGUES) {
     result.impacts = [...made, ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m) && String(m.after || m.date).slice(0, 10) >= cutoff)].slice(0, 300);
     // Kept for good in a file of its own (served at /api/db/impacts/<league>).
     let archive = [];
-    try { archive = (await get('/api/db/impacts/' + league)).impacts || []; } catch {}
+    try { archive = (await readPrevious(get, '/api/db/impacts/' + league))?.impacts || []; } catch (e) { console.error(`league ${league}: match impact archive unreadable (${e.message})`); failed.push(league); continue; }
     const all = [...made, ...archive.filter(m => !keep.has(key(m)) && recent(m)), ...(prevSim?.impacts || []).filter(m => !keep.has(key(m)) && recent(m))];
     // Records from before the values were fixed (20-21 Dec 2026): fixed once now, and marked as such.
     for (const m of all) if (!m.fixed) try { const ap = appliedBy.get(m.homeArchive + '|' + m.awayArchive + '|' + m.date);
