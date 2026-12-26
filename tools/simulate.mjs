@@ -157,7 +157,9 @@ for (const league of SIM_LEAGUES) {
   let history = [], prevSim = null;
   let prev; try { prev = await readPrevious(get, '/api/db/sim/' + league); } catch (e) { console.error(`league ${league}: previous simulation unreadable (${e.message})`); failed.push(league); continue; }
   if (prev?.season === src.season) { prevSim = prev; history = (prev.history || []).filter(h => h.date !== new Date().toISOString().slice(0, 10)); }
-  history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, exact(counts[i][0] / RUNS)]).filter(([, v]) => v > 0))});
+  history.push({date: new Date().toISOString().slice(0, 10), title: Object.fromEntries(teams.map((t, i) => [t.providerId, exact(counts[i][0] / RUNS)]).filter(([, v]) => v > 0)),
+    // Every other place of the table too, by zone label, since 26 Dec 2026 (the chart of the chosen measure).
+    zones: Object.fromEntries(zones.map(z => [z.label, Object.fromEntries(teams.map((t, i) => [t.providerId, Math.round(z.ranks.reduce((s, r) => s + counts[i][r - 1], 0) / RUNS * 1000) / 1000]).filter(([, v]) => v > 0))]))});
   history = history.slice(-120);
   const result = {league, season: src.season, generatedAt: new Date().toISOString(), runs: RUNS, remaining: left.length, drawRate, K, history,
     // The matches still to play, so the page can rerun the season with results a visitor picks.
@@ -165,7 +167,7 @@ for (const league of SIM_LEAGUES) {
     inputs: {fixturesAt: src.fixturesAt, standingsAt: src.standingsAt, eloThrough: live.clubs.through,
       // The latest result in this simulation, shown on the page ("includes results through ...").
       lastResult: (f => f && {date: f.date, home: teams[f.h].name, away: teams[f.a].name, homeArchive: teams[f.h].archiveId, awayArchive: teams[f.a].archiveId, score: f.gh + '–' + f.ga})(finals.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1))}, zones,
-    checks, keyMatches, importance: importance.slice(0, 12),
+    checks, keyMatches, importance: importance.slice(0, 24),
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10, pointsRange: spread(hist[i]),
       positions: counts[i].map(c => exact(c / RUNS)),
       ...(po ? {europePlayoffWin: exact(poWin[i] / RUNS)} : {}),

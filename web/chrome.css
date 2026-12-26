@@ -91,7 +91,8 @@
  .formPick{display:block;margin-top:8px;height:36px;border-radius:8px;border:1px solid #c9d3c8;padding:0 8px;font-size:15px;max-width:100%}
  .rankingTable th.formColumn,.rankingTable td.formColumn{display:none}
  .rankingTable[data-form="0"] tr>.formColumn[data-w="0"],.rankingTable[data-form="1"] tr>.formColumn[data-w="1"],.rankingTable[data-form="2"] tr>.formColumn[data-w="2"],.rankingTable[data-form="3"] tr>.formColumn[data-w="3"],.rankingTable[data-form="4"] tr>.formColumn[data-w="4"]{display:table-cell}
- .rankingTable tr>:last-child:not(.formColumn){display:none}
+ /* The star stays on phones (review 26 Dec 2026): a narrow last column. */
+ .rankingTable tr>.favColumn{width:40px!important;padding-left:0!important;padding-right:0!important;text-align:center}.rankingTable .favColumn .star{min-width:40px;min-height:40px;padding:0}
  .rankingTable .rankDetail td{display:table-cell!important}
  .rankingTable .rankRow{cursor:pointer}
  .rankingTable{min-width:0!important;width:100%}
@@ -552,3 +553,7 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
  main:has(>.layout #rankings) #rankings thead th{padding-top:7px;padding-bottom:7px}
  main:has(>.layout #rankings) #rows td{padding-top:4px;padding-bottom:4px}
 }
+#favFinder p{margin:.2rem 0 .6rem;color:#4b5952;font-size:15px}#favSearch{width:100%;min-height:44px;padding:8px 12px;border:1px solid #b9c6bd;border-radius:6px;background:#fff;font:inherit}
+.favAdds{display:flex;flex-wrap:wrap;gap:8px;margin:.6rem 0}.favAdds .favAdd{min-height:44px;padding:8px 14px;border:1px solid #173b32;border-radius:6px;background:#fff;color:#173b32;font-weight:600}
+.noHit{padding:16px 12px!important;white-space:normal!important}.noHit .noHitAll{min-height:40px;margin-left:8px;padding:6px 14px;border:1px solid #173b32;border-radius:6px;background:#173b32;color:#fff;font-weight:600}
+.simUsed{margin:.4rem 0 0;font-size:14px;color:#4b5952}

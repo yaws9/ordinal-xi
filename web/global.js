@@ -137,7 +137,7 @@ function leagueGroupRows(snapshot,code){
 function confederationRows(snapshot,group){
  const year=Number(snapshot.date.slice(0,4));
  const rows=new Map([...snapshot.rows,...Object.values(snapshot.cupRatings||{})].map(row=>[row[6],row]));
- return [...rows.values()].filter(row=>clubConfederation(row[6],row[1],year)===group)
+ return [...rows.values()].filter(row=>group==='world'||clubConfederation(row[6],row[1],year)===group)
   .sort(byElo);
 }
 // One ranking rule on every page: Elo as shown (one decimal) decides the place, equal shown ratings
@@ -341,6 +341,16 @@ function leagueRows(snapshot,code){
 
 const formWindows=[5,10,20,50,100];
 // "1 team" / "2 teams": English singular for counts; other languages use their own word as given.
+// Home advantage of a match between two rated sides, as the model uses it (live-elo.mjs, model.py): 65 between clubs
+// of two countries (a European tie) and for nations, the home club's own edge at home, 0 on neutral ground. Until
+// 26 Dec 2026 the home page's match tool gave clubs of two countries no advantage at all.
+const TIE_HOME=65;
+const homeAdvantage=({neutral,cross,nations,edge})=>neutral?0:cross||nations?TIE_HOME:edge??TIE_HOME;
+// The match to watch: the most important one in the next 24 hours, else in 7 days, else in 30 (review 26 Dec 2026: a
+// match three weeks away stood on the home page on a day with matches).
+const pickWatch=(list,now)=>{for(const [span,days] of [['day',1],['week',7],['month',30]]){const m=(list||[]).filter(x=>{const d=(Date.parse(x.date)-now)/864e5;return d>0&&d<=days}).sort((a,b)=>b.index-a.index)[0];if(m)return {span,m}}return null};
+// Figures in the Daily's data are written in English ("1,582.4"): in the reader's own format.
+const localFigure=v=>String(v??'').replace(/\d[\d,]*(?:\.\d+)?/g,x=>{const dec=(x.split('.')[1]||'').length;return Number(x.replace(/,/g,'')).toLocaleString(atlasLocale,{minimumFractionDigits:dec,maximumFractionDigits:dec})});
 // One rounding rule for every page: a number is shown with one decimal, and a change is the difference of the two
 // numbers as shown, so the arithmetic on screen adds up (25.3 to 24.7 is -0.6, not -0.5).
 const show1=x=>x==null?null:Math.round(x*10)/10;
@@ -465,7 +475,7 @@ const SOCIAL=[
 ];
 function socialLinks(){
  const box=chromeEl('div','footSocial');
- for(const [name,href,svg] of SOCIAL){const x=chromeEl('a');x.href=href;x.target='_blank';x.rel='me noopener';x.title='Ordinal XI on '+name;x.setAttribute('aria-label','Ordinal XI on '+name);x.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">'+svg+'</svg>';if(box.childNodes.length)box.append(document.createTextNode(' '));box.append(x)}
+ for(const [name,href,svg] of SOCIAL){const x=chromeEl('a');x.href=href;x.target='_blank';x.rel='me noopener';x.title=atlasTranslate('Ordinal XI on ','Ordinal XI hesabı: ')+name;x.setAttribute('aria-label',x.title);x.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">'+svg+'</svg>';if(box.childNodes.length)box.append(document.createTextNode(' '));box.append(x)}
  return box;
 }
 function siteMenu(){

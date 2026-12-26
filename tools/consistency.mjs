@@ -168,6 +168,10 @@ for (const [team, year] of CASES) {
   const r = await open.evaluate(() => { const val = s => [...document.querySelectorAll(s + ' tbody tr')].map(r => { const c = document.getElementById('zonePick').value, x = r.querySelector('.z' + c)?.textContent.trim().split(' ')[0]; return x === '—' ? 0 : x?.startsWith('<') ? .05 : x?.startsWith('>') ? 99.95 : parseFloat(x); });
     const top = document.getElementById('scenTop'); return {topAt: top && !top.hidden ? Math.round(top.getBoundingClientRect().top + scrollY) : null, top: top?.innerText || '', says: document.querySelector('.scenSays')?.innerText || '', table: val('#simTable'), scen: val('.scen')}; });
   if (r.topAt == null || r.topAt > 500 || !/→|move no club/.test(r.top)) problems.push(`simulation: a shared scenario does not answer on the first screen (${r.topAt}px) ${r.top.slice(0, 80)}`);
+  const hist = await open.evaluate(() => document.getElementById('histBox')?.innerText || ''); if (!/Relegation/.test(hist)) problems.push('simulation: the chart does not follow the measure: ' + hist.slice(0, 80));
+  // Nine picks: the rest opens on a tap.
+  for (let i = 0; i < 5; i++) await open.locator('.pick').nth(i).locator('button').nth(1).click(); await open.waitForTimeout(1500);
+  if (!await open.locator('.stMore summary').count()) problems.push('simulation: the further picks of a shared scenario cannot be opened');
   if (!/relegation chance/.test(r.says)) problems.push('simulation: the relegation view says: ' + r.says);
   for (const k of ['table', 'scen']) if (!r[k].length || r[k].some((v, i) => i && v > r[k][i - 1])) problems.push(`simulation: the ${k} is not in order of the relegation chance: ${r[k].slice(0, 6)}`);
   await context.close();
@@ -188,6 +192,48 @@ for (const [team, year] of CASES) {
   await page.goto(`${BASE}/live/?status=live`, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(1000);
   if (await page.isVisible('#date')) problems.push('live page: a date is shown beside the live list');
   await context.close();
+}
+// Review of 26 Dec 2026: the match tool, favourites, search and the Daily's dates, as a reader uses them.
+{
+  const context = await browser.newContext({viewport: {width: 1280, height: 900}}), page = await context.newPage();
+  const choose = (sel, name) => page.evaluate(([s, n]) => { const e = document.getElementById(s), o = [...e.options].find(o => o.text.includes(n)); if (!o) return false; e.value = o.value; e.onchange(); return true; }, [sel, name]);
+  const odds = () => page.evaluate(() => document.getElementById('scenarioOdds').innerText.match(/\d+%/g)?.map(x => parseInt(x)) || document.querySelector('#scenarioOdds [aria-label]').getAttribute('aria-label').match(/\d+%/g).map(x => parseInt(x)));
+  const ground = on => page.evaluate(v => { const e = document.getElementById('neutral'); e.checked = v; e.onchange(); }, on);
+  await page.goto(`${BASE}/?lang=en&confederation=uefa`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(2500);
+  for (const [a, b] of [['Arsenal', 'Barcelona'], ['Arsenal', 'Liverpool']]) {
+    if (!await choose('home', a) || !await choose('away', b)) { problems.push(`match tool: ${a} or ${b} is not in the list`); continue; }
+    await ground(false); const home = await odds(); await ground(true); const flat = await odds();
+    await choose('home', b); await choose('away', a); const turned = (await odds()).reverse();
+    if (home[0] <= flat[0]) problems.push(`match tool: ${a} - ${b} is ${home[0]}% at home and ${flat[0]}% on neutral ground`);
+    if (flat.some((v, i) => Math.abs(v - turned[i]) > 1)) problems.push(`match tool: neutral ground is not symmetric: ${flat} / ${turned}`);
+    console.log(`match tool ${a} - ${b}: home ${home.join('/')}, neutral ${flat.join('/')}`);
+  }
+  const pick = () => page.evaluate(() => ['home', 'away', 'result'].map(k => document.getElementById(k).selectedOptions[0].text).join('|') + document.getElementById('neutral').checked);
+  const before = await pick(); await page.reload({waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(2500);
+  if (await pick() !== before) problems.push(`match tool: ${before} became ${await pick()} after a reload`);
+  await page.goto(`${BASE}/?lang=en&confederation=top-5`, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(2500);
+  await page.fill('#search', 'besiktas'); await page.waitForTimeout(400);
+  const hit = page.locator('#rows .noHitAll'); if (!await hit.count()) problems.push('search: nothing offered for a club outside the filter'); else { await hit.click(); await page.waitForTimeout(800); if (!/Beşiktaş/.test(await page.innerText('#rows'))) problems.push('search: "show in all leagues" does not show the club'); }
+  await page.goto(`${BASE}/?lang=en&confederation=world`, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForTimeout(2000);
+  if (await page.locator('#rows .rankRow').count() < 10) problems.push('ranking: the World filter is empty');
+  await context.close();
+  const phone = await browser.newContext({viewport: {width: 360, height: 800}, isMobile: true, hasTouch: true}), p = await phone.newPage();
+  await p.goto(`${BASE}/?lang=tr&tab=favs`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await p.waitForTimeout(3000);
+  if (await p.locator('.favAdd:visible').count() < 4) problems.push('favourites: the empty panel offers no team to add'); else await p.locator('.favAdd').first().click();
+  await p.goto(`${BASE}/?lang=tr`, {waitUntil: 'networkidle'}).catch(() => {}); await p.waitForTimeout(2500);
+  const star = p.locator('#rows tr .star').nth(1);
+  if (!await star.isVisible()) problems.push('favourites: no star in the ranking on a phone'); else await star.click();
+  const kept = await p.evaluate(() => JSON.parse(localStorage.getItem('elo-atlas:clubs:stars') || '[]').length); if (kept !== 2) problems.push(`favourites: ${kept} of 2 teams kept`);
+  const english = await p.evaluate(() => [...document.querySelectorAll('[aria-label]')].map(e => e.getAttribute('aria-label')).filter(x => /^(Home club|Away club|Result|Today in|More rankings|Ordinal XI on)/.test(x))); if (english.length) problems.push('Turkish page with English labels: ' + english);
+  const strip = await p.evaluate(() => document.getElementById('homeStrip')?.innerText || ''); if (/\d,\d{3}\.\d/.test(strip)) problems.push('Turkish strip with an English number: ' + strip);
+  const caps = await p.evaluate(() => [...document.querySelectorAll('a,h2,strong')].filter(e => /^(The Daily Ordinal|Ordinal XI)$/.test(e.textContent) && getComputedStyle(e).textTransform === 'uppercase' && e.closest('[lang]').lang === 'tr').length); if (caps) problems.push('brand names written with a Turkish İ');
+  const dates = await p.evaluate(() => fetch('/api/db/daily/dates').then(r => r.json()).then(d => d.dates || d).catch(() => []));
+  for (const d of dates.filter(x => typeof x === 'string').slice(0, 4)) {
+    await p.goto(`${BASE}/daily/?lang=en&date=${d}`, {waitUntil: 'networkidle'}).catch(() => {}); await p.waitForTimeout(1200);
+    const title = await p.evaluate(() => document.querySelector('#dCover strong')?.textContent), want = new Date(d + 'T12:00:00Z').toLocaleDateString('en', {dateStyle: 'long'});
+    if (title !== want) problems.push(`Daily: the edition of ${d} is headed ${title}`);
+  }
+  await phone.close();
 }
 // Tab names: what is shown is what a screen reader says (review 25 Dec 2026: "Elo geçmişiGrafik").
 for (const [width, want] of [[390, 'Özet|Grafik|Hocalar'], [1280, 'Özet|Elo geçmişi|Teknik direktörler']]) {

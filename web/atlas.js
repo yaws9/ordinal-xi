@@ -103,7 +103,7 @@ function labels(){
  $('nav').innerHTML='<a href="/" class="'+(!national?'current':'')+'">'+t('Clubs','Kulüpler')+'</a><a href="/nations/" class="'+(national?'current':'')+'">'+t('National teams','Millî takımlar')+'</a><a href="/sim/">'+t('Season simulation','Sezon simülasyonu')+'</a><a href="/peaks/">'+t('All-time highs','Tüm zamanların zirveleri')+'</a><a href="#directory">'+t('Leagues','Ligler')+'</a>';
  $('nav').lastChild.onclick=e=>{e.preventDefault();$('directory').scrollIntoView({behavior:'smooth'})};
  $('nav').append(archiveLink(term('cups'),'/cups/'),archiveLink(term('coaches'),'/coaches/'),archiveLink(term('live'),'/live/'),archiveLink(atlasTranslate('World football','Dünya futbolu'),'/world/'));
- put('chartTitle',t('Elo timeline','Elo geçmişi'));put('rankTitle',term('eloPower'));put('team',t('Team','Takım'));put('leagueTitle',t('League directory','Ligler'));put('favTitle',t('My favorites','Favorilerim'));put('more',t('Show more teams','Daha fazla takım'));put('simTitle',t('Match scenario','Maç senaryosu'));put('neutralText',t('Neutral ground','Tarafsız saha'));put('method',t('Method and archive coverage','Yöntem ve arşiv kapsamı'));put('add',t('+ Compare teams','+ Takım karşılaştır'));
+ put('chartTitle',t('Elo timeline','Elo geçmişi'));put('rankTitle',term('eloPower'));put('team',t('Team','Takım'));$('home').setAttribute('aria-label',t('Home club','Ev sahibi'));$('away').setAttribute('aria-label',t('Away club','Deplasman'));$('result').setAttribute('aria-label',t('Result','Sonuç'));$('homeStrip')?.setAttribute('aria-label',t('Today in the ratings','Puanlarda bugün'));document.querySelector('.boardLinks')?.setAttribute('aria-label',t('More rankings','Diğer sıralamalar'));put('leagueTitle',t('League directory','Ligler'));put('favTitle',t('My favorites','Favorilerim'));put('more',t('Show more teams','Daha fazla takım'));put('simTitle',t('Match scenario','Maç senaryosu'));put('neutralText',t('Neutral ground','Tarafsız saha'));put('method',t('Method and archive coverage','Yöntem ve arşiv kapsamı'));put('add',t('+ Compare teams','+ Takım karşılaştır'));
  $('search').placeholder=matchMedia('(max-width:440px)').matches?t('Search','Ara'):t('Search ranking','Sıralamada ara');$('search').setAttribute('aria-label',$('search').placeholder);$('findTeam').placeholder=t('Search all archive teams','Tüm arşivde takım ara');$('findTeam').setAttribute('aria-label',$('findTeam').placeholder);
  renderLeagueDirectory();
  const table=$('rows').closest('table');
@@ -145,7 +145,7 @@ function labels(){
   updateFederationHeading();
  } else document.querySelector('main .filterPanel')?.remove();
 
- put('desc',t('Weekly archive replay. Club K=12, national K=32. Form sums each team’s own Elo changes over the selected number of matches. Cross-country club changes are split 90/10. Domestic home advantage is 65 with a team adjustment capped at ±30. International club venues are treated as neutral. Coverage of domestic cups is partial. Club shootouts and matches labelled as national friendlies are excluded. * marks a sample smaller than the selected window. The rankings include clubs active in the previous 365 days and nations in the previous 730. Between observations the chart carries the last recorded rating forward; lead changes use weekly closing values.','Arşiv takvim haftalarıyla hesaplanır. Kulüp K=12, millî K=32. Form, seçilen maçlarda takımın Elo değişimlerinin toplamıdır. Ülkeler arası kulüp maçlarında pay %90/%10. Yerel saha avantajı 65, takıma özel düzeltme en fazla ±30. Uluslararası kulüp maçlarında tarafsız saha varsayılır. Ulusal kupa kapsamı kısmi. Penaltılı kulüp maçları ve hazırlık olarak etiketlenen millî maçlar dışarıda. * Seçilen aralıktan daha az maç bulunduğunu gösterir. Son 365 günde oynayan kulüpler ve 730 günde oynayan millîler gösterilir. Grafik iki kayıt arasındaki boş haftalarda son kayıtlı puanı taşır. Geçişler haftalık kapanışları gösterir.')+' '+term('nationalCap'));
+ put('desc',t('Weekly archive replay. Club K=12, national K=32. Form sums each team’s own Elo changes over the selected number of matches. Cross-country club changes are split 90/10. Domestic home advantage is 65 with a team adjustment capped at ±30. Between clubs of two countries it is the standard 65; 0 on neutral ground. Coverage of domestic cups is partial. Club shootouts and matches labelled as national friendlies are excluded. * marks a sample smaller than the selected window. The rankings include clubs active in the previous 365 days and nations in the previous 730. Between observations the chart carries the last recorded rating forward; lead changes use weekly closing values.','Arşiv takvim haftalarıyla hesaplanır. Kulüp K=12, millî K=32. Form, seçilen maçlarda takımın Elo değişimlerinin toplamıdır. Ülkeler arası kulüp maçlarında pay %90/%10. Yerel saha avantajı 65, takıma özel düzeltme en fazla ±30. Farklı ülkelerin kulüpleri arasında standart 65; tarafsız sahada 0. Ulusal kupa kapsamı kısmi. Penaltılı kulüp maçları ve hazırlık olarak etiketlenen millî maçlar dışarıda. * Seçilen aralıktan daha az maç bulunduğunu gösterir. Son 365 günde oynayan kulüpler ve 730 günde oynayan millîler gösterilir. Grafik iki kayıt arasındaki boş haftalarda son kayıtlı puanı taşır. Geçişler haftalık kapanışları gösterir.')+' '+term('nationalCap'));
  put('tests',t('Validation · 2020–23 MSE by league share: ','Test · 2020–23 lig payına göre hata: ')+meta.tests.filter(x=>x[0]).map(x=>100*x[1]+'% = '+x[3].toFixed(5)).join(' / '));
 }
 function updateFederationHeading(){
@@ -174,7 +174,7 @@ function fillScenario(){
 }
 function changeFederation(code){
  if(code===federation||!archive)return;
- federation=code;
+ federation=code;url.searchParams.delete('match');{const u=new URL(location.href);u.searchParams.delete('match');history.replaceState(null,'',u)}
  updateFederationHeading();
  $('search').value='';
  $('findTeam').value='';
@@ -200,7 +200,10 @@ async function loadYear(first=false){
  }
  fillScenario();
  $('result').replaceChildren(opt(1,t('Home win','Ev kazanır')),opt(.5,t('Draw','Beraberlik')),opt(0,t('Away win','Deplasman kazanır')));
+ const shared=first&&restoreMatch();
  renderBoard();renderRecent();renderFav();picker();scenario();await graph();
+ // Opened from a link with a match: to the tool, once (not on a reload, which keeps its own place).
+ if(shared&&performance.getEntriesByType('navigation')[0]?.type!=='reload')$('simTitle').scrollIntoView();
 }
 function renderRecent(){
  let section=$('recentResults');
@@ -258,8 +261,15 @@ function renderBoard(){oiHead();loadOI();
  {const oc=row.insertCell(),v=oiOf(r);oc.className='oiCol';if(v!=null){oc.textContent=v.toFixed(1);if(v>=99)oc.classList.add('oiTop');const nm=window.displayName?displayName(r[0]):r[0],since=oiSince.get(r[6])||1976;
   oc.title=v>=100?t(nm+' is stronger today than in any week on record since '+since,nm+' bugün '+since+trFrom(since)+' beri kayıtlı bütün haftalarından güçlü'):t(nm+' is stronger today than in '+v.toFixed(1)+'% of its weeks on record since '+since,nm+' bugün '+since+trFrom(since)+' beri kayıtlı haftalarının %'+v.toFixed(1).replace('.',',')+trOfFrom(v.toFixed(1).replace('.',','))+' daha güçlü')}}
  insertFormCells(row,forms[r[6]]);
- row.insertCell().append(starButton(r[6]));
+ {const fc=row.insertCell();fc.className='favColumn';fc.append(starButton(r[6]))}
  row.classList.add('rankRow');row.onclick=e=>{if(e.target.closest('a,button')||!matchMedia('(max-width:740px)').matches)return;toggleRankDetail(row,r,forms[r[6]])};
+ }
+ if(!rows.length&&filtered.length&&q){
+  // Nothing under this filter: say so, and offer the whole ranking (review 26 Dec 2026: an empty table).
+  const c=$('rows').insertRow().insertCell();c.colSpan=$('rows').closest('table').tHead.rows[0].cells.length;c.className='noHit';
+  const wide=federationBoard&&federation!=='world'?archive.rows.filter(r=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)).length:0;
+  c.textContent=wide?t('Not in this filter. ','Bu filtrede yok. '):t('No matches','Takım bulunamadı');
+  if(wide){const text=$('search').value;c.append(btn(t('Show in all leagues','Tüm liglerde göster')+' ('+wide+')',()=>{changeFederation('world');$('search').value=text;renderBoard()},'noHitAll'))}
  }
  if(federationBoard&&!filtered.length){
   const empty=$('rows').insertRow().insertCell();
@@ -317,7 +327,7 @@ async function dailyOrdinal(){
   // Phones: one line under the heading that leads to the day's stories further down.
   document.getElementById('dailyStrip')?.remove();
   const h0=d.headlines?.[0]||d.continuing?.[0],going=!d.headlines?.length;if(h0&&matchMedia('(max-width:740px)').matches){const strip=el('a','dailyStrip');strip.id='dailyStrip';strip.href='/daily/';strip.classList.add('dailyCard');strip.append(el('b','',going?t('Still going','Sürüyor'):t('Story of the day','Günün hikâyesi')),el('span','',' '+(h0.title?h0.title[tr?'tr':'en']:(tr?h0.tr:h0.en))+' →'));strip.href='/daily/'+(tr?'?lang=tr':'');{const row=document.getElementById('introLine')?.closest('.intro');if(row)row.after(strip)}}
-  if(d.headlines?.length||d.continuing?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
+  if(d.headlines?.length||d.continuing?.length){const box=el('section','side dailyBox dailyGen');box.id='daily';{const h=el('h2','');const a=el('a','','The Daily Ordinal');a.href='/daily/';a.lang='en';h.append(a,el('small','',' · '+t('full edition and archive →','tam sayı ve arşiv →')));box.append(h)}const ul=el('ul','dailyCards');
    for(const h of d.headlines.length?d.headlines:d.continuing.slice(0,3))ul.append(h.title?card(h.kind,h.title[tr?'tr':'en'],h.text[tr?'tr':'en'],h.href||'/'):card('MILESTONE',tr?h.tr:h.en,'',h.href||'/'));
    if(!d.headlines.length)box.append(el('p','dailyText',t('No new story today; still going:','Bugün yeni bir haber yok; sürenler:')));
    box.append(ul,el('small','dailyStamp',t('Updated ','Güncelleme: ')+new Intl.DateTimeFormat(atlasLocale,{dateStyle:'medium',timeStyle:'short'}).format(new Date(d.generatedAt))));blocks.push(box)}
@@ -365,13 +375,14 @@ async function dailyOrdinal(){
 // Europe this week and the match that decides the most. From the Daily; phones show it in the Today tab.
 function homeStrip(d,el,tr){
  const box=document.getElementById('homeStrip');if(!box)return;
- const L=o=>o?o[tr?'tr':'en']:'',rec=[...(d.allHeadlines||d.headlines||[]),...(d.continuing||[])].find(h=>h.kind==='RECORD'),mv=d.mover,im=(d.importance||[])[0],near=(d.nearPeaks||[])[0];
+ const L=o=>o?o[tr?'tr':'en']:'',rec=[...(d.allHeadlines||d.headlines||[]),...(d.continuing||[])].find(h=>h.kind==='RECORD'),mv=d.mover,near=(d.nearPeaks||[])[0];
  const item=(kick,name,href,fig)=>{const a=el('a','hsItem');a.href=href+(href.includes('?')?'&':'?')+'lang='+atlasLocale;a.append(el('small','',kick),el('strong','',name),el('span','',fig));return a};
  const items=[];
- if(rec)items.push(item(t('Club record','Kulüp rekoru'),rec.figure?.name||'',rec.href||'/daily/',(rec.figure?.value||'')+' Elo'));
+ if(rec)items.push(item(t('Club record','Kulüp rekoru'),rec.figure?.name||'',rec.href||'/daily/',localFigure(rec.figure?.value)+' Elo'));
  else if(near)items.push(item(t('Near its record','Rekoruna yakın'),near.name,near.href,'−'+Math.abs(near.gap).toLocaleString(atlasLocale,{maximumFractionDigits:1})+' Elo'));
  if(mv)items.push(item(t('Biggest climb · 7 days','En çok yükselen · 7 gün'),mv.name,mv.href,'#'+mv.from+' → #'+mv.to+' '+t('in Europe','Avrupa\'da')));
- if(im)items.push(item(t('Match to watch','İzlenecek maç'),im.homeName+' – '+im.awayName,'/sim/?league='+im.league,t('importance ','önem ')+im.index.toLocaleString(atlasLocale,{maximumFractionDigits:1})+' · '+new Date(im.date).toLocaleDateString(atlasLocale,{day:'numeric',month:'short'})));
+ const w=pickWatch(d.watch||d.importance,Date.now());
+ if(w)items.push(item(w.span==='day'?t('Match of the day','Günün en önemli maçı'):w.span==='week'?t('Match of the week','Haftanın en önemli maçı'):t('Key match · next 30 days','Kritik maç · önümüzdeki 30 gün'),w.m.homeName+' – '+w.m.awayName,'/sim/?league='+w.m.league,t('importance ','önem ')+w.m.index.toLocaleString(atlasLocale,{maximumFractionDigits:1})+' · '+new Date(w.m.date).toLocaleString(atlasLocale,w.span==='day'?{weekday:'short',hour:'2-digit',minute:'2-digit'}:{day:'numeric',month:'short'})));
  if(!items.length){box.remove();return}
  box.replaceChildren(...items);
 }
@@ -392,9 +403,23 @@ function homeIntro(){
 }
 function renderFav(){
  const list=$('favList');list.replaceChildren();
- for(const id of favorites){if(!catalog.has(id)||(federationBoard&&!inFederation(id)))continue;const row=document.createElement('div');row.className='favrow';const b=btn((selected.includes(id)?'✓ ':'+ ')+names(id),()=>choose(id));b.disabled=selected.length>=6&&!selected.includes(id);row.append(b,starButton(id));list.append(row)}
- if(!list.children.length)list.textContent=t('Star a team in the ranking to save it here.','Sıralamada yıldızladığın takımlar burada görünür.');
+ for(const id of favorites){if(!catalog.has(id))continue;const row=document.createElement('div');row.className='favrow';const b=btn((selected.includes(id)?'✓ ':'+ ')+names(id),()=>choose(id));b.disabled=selected.length>=6&&!selected.includes(id);row.append(b,starButton(id));list.append(row)}
+ favFinder(!list.children.length);
  myWeek();
+}
+// Follow a team without leaving the panel (review 26 Dec 2026: the empty panel sent phone readers to a star they
+// could not see): a search over every ranked team, and with no favourite yet the strongest clubs to start from.
+function favFinder(empty){
+ let box=$('favFinder');
+ if(!box){box=document.createElement('div');box.id='favFinder';box.append(document.createElement('p'));
+  const i=document.createElement('input');i.type='search';i.id='favSearch';i.placeholder=t('Find a team and add it','Takım ara ve ekle');i.setAttribute('aria-label',i.placeholder);i.oninput=()=>favFinder(!favorites.size);
+  const l=document.createElement('div');l.className='favAdds';box.append(i,l);$('favList').before(box)}
+ box.firstChild.hidden=!empty;box.firstChild.textContent=t('Follow your team: its Elo, title chance and next match on one screen. The star ☆ in the ranking does the same.','Takımını takip et: Elo değişimi, şampiyonluk ihtimali ve sıradaki maçı tek ekranda. Sıralamadaki ☆ yıldızı da aynı işi yapar.');
+ const q=fold($('favSearch').value).trim(),alias=typeof SEARCH_ALIASES!=='undefined'&&(SEARCH_ALIASES[q]||SEARCH_ALIASES[q.replace(/ /g,'')]),all=archive.rows.filter(r=>!favorites.has(r[6]));
+ const home=atlasLocale==='tr'&&mode==='clubs'?all.filter(r=>r[1]==='turkey'):filtered.filter(r=>!favorites.has(r[6]));
+ const show=q?all.filter(r=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)).sort((x,y)=>y[2]-x[2]).slice(0,6):empty?[...home].sort((x,y)=>y[2]-x[2]).slice(0,4):[];
+ box.lastChild.replaceChildren(...show.map(r=>{const b=btn(names(r[6])+' ＋',()=>{$('favSearch').value='';star(r[6])},'favAdd');b.setAttribute('aria-label',t('Follow ','Takip et: ')+names(r[6]));return b}));
+ if(q&&!show.length)box.lastChild.textContent=t('No matches','Takım bulunamadı');
 }
 // "My week": for each favourite club, its rating, recent form, place move in Europe, title chance and
 // next match with the pre-match estimate. Only for the current year of the club ranking.
@@ -426,12 +451,21 @@ function picker(){
 }
 function scenario(){
  const a=scenarioRows[$('home').value],b=scenarioRows[$('away').value];if(!a||!b||a===b){$('scenarioOdds').replaceChildren();put('out',t('Select two different teams','İki farklı takım seç'));return}
- const cross=mode==='clubs'&&a[1]!==b[1],h=$('neutral').checked||cross?0:a[5],e=1/(1+10**(-(a[2]-b[2]+h)/400)),residual=Number($('result').value)-e;
+ const cross=mode==='clubs'&&a[1]!==b[1],h=homeAdvantage({neutral:$('neutral').checked,cross,nations:mode==='nations',edge:a[5]}),e=1/(1+10**(-(a[2]-b[2]+h)/400)),residual=Number($('result').value)-e;
  const d=mode==='nations'?Math.max(-20,Math.min(20,32*residual)):12*residual;
  const labs=[t('Home win','Ev kazanır'),t('Draw','Beraberlik'),t('Away win','Deplasman kazanır')];
  $('scenarioOdds').replaceChildren(document.createTextNode(labs.join(' / ')+'  '),oddsBar(wdl(e,rates[archive.date.slice(0,4)]),labs));
  put('out',a[0]+' '+fmt(d)+' Elo · '+b[0]+' '+fmt(-d)+' Elo'+(cross?t(' · Home league ',' · Ev sahibi ligi ')+fmt(d*.1):''));
+ let u=$('simUsed');if(!u){u=document.createElement('p');u.id='simUsed';u.className='simUsed';$('scenarioOdds').after(u)}
+ u.textContent=t('Home advantage used: ','Kullanılan saha avantajı: ')+(h?'+'+h.toLocaleString(atlasLocale,{maximumFractionDigits:1}):'0')+' Elo · '+($('neutral').checked?t('neutral ground','tarafsız saha'):cross?t('clubs of two countries: the standard of European ties','farklı ülkelerin kulüpleri: Avrupa maçlarının standardı'):mode==='nations'?t('the standard for national teams','millî takımların standardı'):t(a[0]+"'s own home edge",a[0]+' kulübünün kendi saha avantajı'));
 }
+// The match tool lives in the address (?match=<home id>-<away id>-<1|X|2>[-n]), like a season scenario.
+const MATCH_SIGN=[[1,'1'],[.5,'X'],[0,'2']];
+function shareMatch(){const a=scenarioRows[$('home').value],b=scenarioRows[$('away').value];if(!a||!b||a===b)return;
+ const v=[a[6],b[6],MATCH_SIGN.find(x=>x[0]===Number($('result').value))[1],...($('neutral').checked?['n']:[])].join('-');url.searchParams.set('match',v);
+ const now=new URL(location.href);now.searchParams.set('match',v);history.replaceState(null,'',now)}
+function restoreMatch(){const p=(params.get('match')||'').split('-'),at=id=>scenarioRows.findIndex(r=>r[6]===id),h=at(p[0]),a=at(p[1]),s=MATCH_SIGN.find(x=>x[1]===p[2]);if(h<0||a<0||!s)return false;
+ $('home').value=h;$('away').value=a;$('result').value=s[0];$('neutral').checked=p[3]==='n';return true}
 async function graph(){
  const token=++chartToken;reflect();$('tip').hidden=true;graphState=null;
  const ranges=$('ranges');ranges.replaceChildren(...[1,5,10,50].map(n=>{const b=btn(n===50?t('All','Tümü'):n+t('Y','Y'),()=>{range=n;graph()},range===n?'active':'');b.setAttribute('aria-pressed',range===n);return b}));
@@ -474,7 +508,7 @@ function hideTip(){$('tip').hidden=true;$('cursor')?.setAttribute('visibility','
 $('plot').onpointerleave=hideTip;$('plot').onblur=hideTip;$('plot').onkeydown=e=>{if(graphState&&['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();inspect(graphState.at+(e.key==='ArrowRight'?1:-1))}};
 $('year').onchange=()=>loadYear();$('search').oninput=()=>{limit=initialLimit();renderBoard()};$('more').onclick=()=>{limit+=30;renderBoard()};
 $('add').onclick=()=>{$('picker').hidden=!$('picker').hidden;if(!$('picker').hidden){picker();$('findTeam').focus()}};
-$('findTeam').oninput=picker;for(const k of ['home','away','neutral','result'])$(k).onchange=scenario;
+$('findTeam').oninput=picker;for(const k of ['home','away','neutral','result'])$(k).onchange=()=>{scenario();shareMatch()};
 let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(archive)graph()},150)});
 (async()=>{const [m,teams,cal,feed]=await Promise.all([json('meta.json'),json('history/'+mode+'/teams.json'),json('draw-'+mode+'.json'),json('fixtures.json')]);rates=cal;schedule=feed;meta=m;catalog=new Map(teams.map(r=>[r[0],r]));labels();sortHeaders($('rows').closest('table').tHead.rows[0],boardOrder,[1,1,-1,...formWindows.map(()=>-1),null],()=>{limit=initialLimit();renderBoard()});fixtures(schedule.filter(f=>f.mode===mode&&(!place||f.league===place)));
  const years=meta.leagueYears?.[place]?.length?meta.leagueYears[place]:meta[mode];

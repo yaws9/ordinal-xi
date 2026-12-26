@@ -28,3 +28,15 @@ export function splitRepeats(headlines, editions) {
   }
   return {fresh, continuing};
 }
+// Each club is told once in an edition (review 26 Dec 2026: Atlético's climb and the club they passed were two of
+// four stories). A story names its clubs in `clubs`; a later one about a club already told is left out.
+export function oneStoryPerClub(headlines) {
+  const told = new Set();
+  return headlines.filter(h => {
+    if (h.id && told.has(h.id)) return false;
+    for (const id of h.clubs || (h.id ? [h.id] : [])) told.add(id);
+    return true;
+  });
+}
+// The week's biggest gain and biggest fall are one story when one match made most of both.
+export const sameMatch = (a, b, up, down) => !!(a && b && a.key === b.key && Math.abs(a.d) > Math.abs(up) / 2 && Math.abs(b.d) > Math.abs(down) / 2);
