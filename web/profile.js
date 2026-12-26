@@ -123,7 +123,7 @@ let snapToken=0;
 async function renderSnapshot(){
  const box=$('snapshot');if(!box)return;const tok=++snapToken,stale=()=>tok!==snapToken||!latestYear();
  document.getElementById('strongestLine')?.remove();window.__oxiShareStory=null;
- if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;delete document.body.dataset.tab;$('recentFive')?.remove();return}
+ if(national||!latestYear()||!snapshotContext){box.hidden=true;$('profileTabs').hidden=true;delete document.body.dataset.tab;$('recentFive')?.remove();$('clubWeek')?.remove();return}
  box.hidden=false;profileTabs();
  const {snap,rankings,position}=snapshotContext,row=snap.rows.find(r=>r[6]===id);
  const live=feedState?.live,elo=live?.elo??(row?row[2]:null);if(elo==null){box.hidden=true;return}
@@ -177,7 +177,35 @@ async function renderSnapshot(){
    // A match of this club that should be over by now but the simulation still plays: say so beside the odds.
    if((s.fixtures||[]).some(f=>(f[0]===me.providerId||f[1]===me.providerId)&&Date.parse(f[2])+135*60000<Date.now()))titleCell[2]=t('Season simulation · last match not yet included, being recalculated','Sezon simülasyonu · son maç henüz dahil değil, yeniden hesaplanıyor');
    if(lid===197){titleCell[0]=t('1st after regular season','Normal sezon 1.');titleCell[2]=t('Title decided in play-offs (not simulated)','Şampiyon play-off\'ta belirlenir (simüle edilmez)')}}else cells.splice(cells.indexOf(titleCell),1);}catch{cells.splice(cells.indexOf(titleCell),1)}}
- draw();if(box.dataset.headline)box.prepend(element('p','snapHeadline',box.dataset.headline));renderRecentFive();
+ draw();if(box.dataset.headline)box.prepend(element('p','snapHeadline',box.dataset.headline));renderRecentFive();renderWeek(lid,stale);
+}
+// "What changed this week?" (review 26 Dec 2026): the club's own week and what its next match can change, from the
+// season simulation (tools/outlook.mjs). Only in the ten simulated leagues and the current year.
+async function renderWeek(lid,stale){
+ let box=$('clubWeek');const s=simCache[lid],me=(s?.teams||[]).find(x=>x.archiveId===id),o=me&&s.outlook?.[me.providerId];
+ if(!o){box?.remove();return}
+ const daily=await get('/api/db/daily').catch(()=>null);if(stale())return;
+ if(!box||!box.isConnected){box=element('section','clubWeek','');box.id='clubWeek';$('profileTabs').after(box)}
+ const nm=pid=>{const x=s.teams.find(v=>v.providerId===pid);return x?(window.displayName||(n=>n))(x.name):''},split=lid===197;
+ const pct=p=>p>=.9995?'>99.9%':p<.0005?'<0.1%':showPct(p).toFixed(1)+'%',sg=d=>(d>0?'+':'−')+Math.abs(d).toFixed(1);
+ const NAME={title:split?['Chance of 1st after the regular season','Normal sezonu 1. bitirme ihtimali']:['Title chance','Şampiyonluk ihtimali'],europe:['Chance of a European place','Avrupa kupalarına gitme ihtimali'],
+  'europe-direct':['Chance of a European place without the play-offs','Play-off\'suz Avrupa bileti ihtimali'],relegation:['Relegation risk','Küme düşme riski'],'top-group':['Chance of the championship group','Şampiyonluk grubuna kalma ihtimali'],'relegation-group':['Risk of the relegation group','Düşme grubuna kalma riski']};
+ const bad=o.key.startsWith('relegation'),name=t(...NAME[o.key]),tone=d=>!d?'':(d>0)!==bad?'up':'down',day=d=>new Date(d).toLocaleDateString(atlasLocale,{day:'numeric',month:'short'});
+ const item=(label,value,delta,cls)=>{const d=element('div','cwItem','');d.append(element('small','',label),element('strong','',value));if(delta)d.append(element('span',cls||'',delta));return d};
+ const facts=element('div','cwFacts',''),since=new Date(Date.now()-7*864e5).toISOString().slice(0,10),week=shownRows().filter(m=>m[0]>since&&m[6]!=null),elo=week.reduce((a,m)=>a+m[6],0),mv=daily?.rankMoves?.[id];
+ facts.append(item(t('Elo · 7 days','Elo · 7 gün'),week.length?sg(Math.round(elo*10)/10||0).replace('−0.0','0.0'):t('no match','maç yok'),week.length?t(week.length+(week.length===1?' match':' matches'),week.length+' maç'):''));
+ if(mv)facts.append(item(t('Place in Europe','Avrupa sırası'),'#'+mv[1],mv[0]===mv[1]?t('same as a week ago','bir hafta önceyle aynı'):t('a week ago #','bir hafta önce #')+mv[0],mv[0]>mv[1]?'up':mv[0]<mv[1]?'down':''));
+ {const d=o.was&&diff1(showPct(o.was.p),showPct(o.now));facts.append(item(name,pct(o.now),o.was?(d?sg(d)+t(' points since '+day(o.was.date+'T12:00:00Z'),' puan · '+day(o.was.date+'T12:00:00Z')+' gününe göre'):t('unchanged in a week','bir haftada değişmedi')):'',tone(d)))}
+ const home=o.next.home===me.providerId,opp=nm(home?o.next.away:o.next.home);
+ const nextHead=element('p','cwNext','');nextHead.append(element('strong','',t('Next match: ','Sıradaki maç: ')+opp+(home?t(' (home)',' (iç saha)'):t(' (away)',' (deplasman)'))),document.createTextNode(' · '+day(o.next.date)));
+ const outs=element('div','cwOuts','');for(const [k,en,tr] of [['win','Win','Kazanırsa'],['draw','Draw','Berabere kalırsa'],['loss','Defeat','Kaybederse']]){const d=diff1(showPct(o.now),showPct(o.next[k]));outs.append(item(t(en,tr),pct(o.next[k]),d?sg(d):'0.0',tone(d)))}
+ box.replaceChildren(element('h2','',t('What changed this week?','Bu hafta ne değişti?')),facts,nextHead,element('p','cwWhat',name+t(' after each result',', sonuca göre')),outs);
+ if(o.helps.length){const ul=element('ul','cwHelps','');for(const h of o.helps){const d=diff1(showPct(o.now),showPct(h.p)),li=element('li','','');
+   li.append(document.createTextNode(h.result==='X'?nm(h.home)+' – '+nm(h.away)+t(', a draw:',': berabere biterse'):t(nm(h.result==='1'?h.home:h.away)+' beat '+nm(h.result==='1'?h.away:h.home)+':',nm(h.home)+' – '+nm(h.away)+': '+nm(h.result==='1'?h.home:h.away)+' kazanırsa')),element('strong','',' '+pct(h.p)+' '),element('span',tone(d),d?'('+sg(d)+')':''));ul.append(li)}
+  box.append(element('p','cwWhat',t('Results elsewhere that help most','Diğer maçlarda en çok işine yarayan sonuçlar')),ul)}
+ // The same picks on the simulation page: the club wins and the helpful results come in.
+ const picks=[[o.next.home,o.next.away,home?'1':'2'],...o.helps.map(h=>[h.home,h.away,h.result])].map(p=>p.join('-')).join('_'),a=element('a','cwLink',t('Play this scenario: a win and these results →','Bu senaryoyu dene: galibiyet ve bu sonuçlar →'));
+ a.href=withLang('/sim/?league='+lid+(bad&&!split?'&metric=relegation':'')+'&picks='+picks);box.append(a);
 }
 // Club monogram in the club's own colours (no crest: crests are trademarks).
 async function clubMonogram(){

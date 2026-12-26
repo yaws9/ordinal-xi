@@ -235,6 +235,25 @@ for (const [team, year] of CASES) {
   }
   await phone.close();
 }
+// "What changed this week?" on a club's page: its figures are the simulation's, and its link plays the same scenario.
+{
+  const context = await browser.newContext({viewport: {width: 360, height: 800}, isMobile: true, hasTouch: true}), page = await context.newPage();
+  await page.goto(`${BASE}/teams/galatasaray/?lang=en`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {}); await page.waitForTimeout(3500);
+  const w = await page.evaluate(() => { const b = document.getElementById('clubWeek'); return b && {wide: document.documentElement.scrollWidth, now: b.querySelectorAll('.cwFacts strong')[b.querySelectorAll('.cwFacts strong').length - 1].textContent, title: [...document.querySelectorAll('.snapFact')].find(f => /Title chance/.test(f.textContent))?.querySelector('strong').textContent,
+    outs: [...b.querySelectorAll('.cwOuts strong')].map(x => parseFloat(x.textContent)), href: b.querySelector('.cwLink').getAttribute('href')}; });
+  if (!w) problems.push('club page: no "What changed this week?"');
+  else {
+    if (w.wide > 361) problems.push(`club page: the week section makes the page ${w.wide} px wide`);
+    if (w.title && w.now !== w.title) problems.push(`club page: the week says ${w.now}, the summary ${w.title}`);
+    if (!(w.outs[0] >= w.outs[1] && w.outs[1] >= w.outs[2])) problems.push('club page: win, draw, defeat are ' + w.outs);
+    const one = new URL(w.href, BASE); one.searchParams.set('picks', one.searchParams.get('picks').split('_')[0]); one.searchParams.set('lang', 'en');   // the club's own match only
+    await page.goto(one.href, {waitUntil: 'networkidle'}).catch(() => {}); await page.waitForFunction(() => document.querySelector('#scenarioOut table'), null, {timeout: 90000}).catch(() => {});
+    const seen = await page.evaluate(() => parseFloat([...document.querySelectorAll('.scen tbody tr')].find(r => /Galatasaray/.test(r.cells[0].textContent))?.querySelector('.z0')?.textContent));
+    if (seen !== w.outs[0]) problems.push(`club page: a win gives ${w.outs[0]}%, the simulation page ${seen}%`);
+    console.log('club week:', w.now, w.outs.join(' / '));
+  }
+  await context.close();
+}
 // Tab names: what is shown is what a screen reader says (review 25 Dec 2026: "Elo geçmişiGrafik").
 for (const [width, want] of [[390, 'Özet|Grafik|Hocalar'], [1280, 'Özet|Elo geçmişi|Teknik direktörler']]) {
   const context = await browser.newContext({viewport: {width, height: 844}}), page = await context.newPage();

@@ -8,6 +8,7 @@ import {lookupClub} from '../live-runtime/worker/live-elo.mjs';
 import ratings from '../live-runtime/worker/ratings.mjs';
 import {SIM_LEAGUES} from '../live-runtime/worker/sim-source.mjs';
 import {readPrevious} from './previous-sim.mjs';
+import {outlook} from './outlook.mjs';
 import {prepare, seedOf, play as engine, zoneGroups, share, exact, titleAfter, matchStakes} from '../web/sim-engine.mjs';
 // Same rounding as web/global.js eloStep: one decimal, symmetric for gains and losses.
 const eloStep = x => x == null || !isFinite(x) ? x : Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
@@ -118,13 +119,17 @@ for (const league of SIM_LEAGUES) {
   // Key matches: the next two rounds' matches of the title contenders, each result pinned in turn.
   const contenders = teams.map((t, i) => [i, counts[i][0] / RUNS]).filter(([, p]) => p >= 0.02).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([i]) => i);
   const rounds = [...new Set(open.filter(m => Date.parse(m.date) > Date.now()).map(m => m.round).filter(Boolean))].slice(0, 2);
+  // Every match of these rounds, and every club's next match, played with each result: once, for the key matches, the
+  // importance index and the club pages' outlook.
+  const ahead = m => Date.parse(m.date) > Date.now(), nextOf = new Set(teams.map((t, i) => left.findIndex(([h, a], k) => (h === i || a === i) && ahead(open[k]))).filter(k => k >= 0));
+  const pinned = new Map(); open.forEach((m, k) => { if (ahead(m) && (nextOf.has(k) || !rounds.length || rounds.includes(m.round))) pinned.set(k, [1, 0.5, 0].map(r => run({[k]: r}))); });
   const keyMatches = [];
   open.forEach((m, k) => {
     if (Date.parse(m.date) <= Date.now() || (rounds.length && !rounds.includes(m.round))) return;
     const [h, a] = left[k];
     const watch = contenders.filter(i => i === h || i === a);
     if (!watch.length) return;
-    const odds = [1, 0.5, 0].map(r => run({[k]: r}));
+    const odds = pinned.get(k);
     const title = titleAfter(odds, contenders.map(i => ci[i]));
     keyMatches.push({home: m.home.id, away: m.away.id, date: m.date, round: m.round,
       title: Object.fromEntries(contenders.map((i, j) => [teams[i].providerId, title[j]])),
@@ -146,7 +151,7 @@ for (const league of SIM_LEAGUES) {
   const importance = [];
   open.forEach((m, k) => {
     if (Date.parse(m.date) <= Date.now() || (rounds.length && !rounds.includes(m.round))) return;
-    const hw = run({[k]: 1}), aw = run({[k]: 0});
+    const [hw, , aw] = pinned.get(k);
     const {total, zone: zoneMax, byZone, top: most} = matchStakes(hw, aw, zoneSets), tm = most && teams[ci.indexOf(most.i)];
     const top = most && {team: tm.providerId, name: tm.name, zone: most.zone, swing: most.swing, ifHomeWin: most.ifHomeWin, ifAwayWin: most.ifAwayWin};
     importance.push({home: m.home.id, away: m.away.id, homeName: teams[left[k][0]].name, awayName: teams[left[k][1]].name, homeArchive: teams[left[k][0]].archiveId, awayArchive: teams[left[k][1]].archiveId,
@@ -167,6 +172,7 @@ for (const league of SIM_LEAGUES) {
     inputs: {fixturesAt: src.fixturesAt, standingsAt: src.standingsAt, eloThrough: live.clubs.through,
       // The latest result in this simulation, shown on the page ("includes results through ...").
       lastResult: (f => f && {date: f.date, home: teams[f.h].name, away: teams[f.a].name, homeArchive: teams[f.h].archiveId, awayArchive: teams[f.a].archiveId, score: f.gh + '–' + f.ga})(finals.slice().sort((x, y) => String(x.date).localeCompare(String(y.date))).at(-1))}, zones,
+    outlook: outlook({base, odds: pinned, clubs: teams.map((t, i) => ({i: ci[i], pid: t.providerId})), fixtures: open.map((m, k) => ({k, home: m.home.id, away: m.away.id, date: m.date})), zones, history}),
     checks, keyMatches, importance: importance.slice(0, 24),
     teams: teams.map((t, i) => ({...t, expectedPoints: Math.round(pts[i] / RUNS * 10) / 10, pointsRange: spread(hist[i]),
       positions: counts[i].map(c => exact(c / RUNS)),

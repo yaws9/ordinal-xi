@@ -171,8 +171,8 @@ aside .dailyBox{margin:0 0 18px}
 /* Profile tabs are real tabs: each shows its own sections. */
 .profileTabs button{white-space:nowrap;padding:7px 13px;border:1px solid #c9d3c8;border-radius:3px;color:#173b32;font:500 14px var(--sans,Arial,sans-serif);background:#fff;cursor:pointer}
 @media(hover:hover) and (pointer:fine){.profileTabs button:hover{background:#eef2ec}}.profileTabs button[aria-selected=true]{background:#173b32;color:#fff;border-color:#173b32}
-body[data-tab] #ratingHistory,body[data-tab] #metrics,body[data-tab] #records,body[data-tab] #coachesSection,body[data-tab] #impact,body[data-tab] #matchesSection,body[data-tab] #recentFive,body[data-tab] #snapshot{display:none}
-body[data-tab=overview] #snapshot,body[data-tab=overview] #recentFive,body[data-tab=overview] #ratingHistory{display:block}
+body[data-tab] #ratingHistory,body[data-tab] #metrics,body[data-tab] #records,body[data-tab] #coachesSection,body[data-tab] #impact,body[data-tab] #matchesSection,body[data-tab] #recentFive,body[data-tab] #clubWeek,body[data-tab] #snapshot{display:none}
+body[data-tab=overview] #snapshot,body[data-tab=overview] #recentFive,body[data-tab=overview] #clubWeek,body[data-tab=overview] #ratingHistory{display:block}
 body[data-tab=history] #ratingHistory,body[data-tab=history] #metrics{display:block}
 body[data-tab=matches] #matchesSection{display:block}
 body[data-tab=coaches] #coachesSection,body[data-tab=coaches] #impact{display:block}
@@ -557,3 +557,12 @@ body.feedWait #snapshot,body.feedWait #recentFive{background:linear-gradient(90d
 .favAdds{display:flex;flex-wrap:wrap;gap:8px;margin:.6rem 0}.favAdds .favAdd{min-height:44px;padding:8px 14px;border:1px solid #173b32;border-radius:6px;background:#fff;color:#173b32;font-weight:600}
 .noHit{padding:16px 12px!important;white-space:normal!important}.noHit .noHitAll{min-height:40px;margin-left:8px;padding:6px 14px;border:1px solid #173b32;border-radius:6px;background:#173b32;color:#fff;font-weight:600}
 .simUsed{margin:.4rem 0 0;font-size:14px;color:#4b5952}
+/* "What changed this week?" on a club's page. */
+.clubWeek{margin:0 0 22px;padding:14px 16px;background:#fff;border:1px solid #d6dfd9;border-left:4px solid #c9a45c;border-radius:4px}
+.clubWeek:empty{min-height:500px}@media(max-width:740px){.clubWeek:empty{min-height:600px}}
+.clubWeek h2{font-size:18px;margin:0 0 8px}.clubWeek p{margin:.7rem 0 .4rem}.cwWhat{font-size:14px;color:#59665f}
+.cwFacts,.cwOuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.cwItem{padding:8px 10px;background:#f4f3ec;border-radius:4px;font-variant-numeric:tabular-nums}.cwItem small{display:block;font-size:13px;line-height:1.3;color:#59665f}.cwItem strong{display:block;font:600 21px/1.3 var(--serif,Georgia,serif);color:#173b32}.cwItem span{font-size:13px;color:#59665f}
+.clubWeek .up{color:#14703f}.clubWeek .down{color:#ad2a1f}
+.cwHelps{list-style:none;margin:0;padding:0}.cwHelps li{padding:6px 0;border-bottom:1px solid #e3e6df;font-variant-numeric:tabular-nums}
+.cwLink{display:inline-block;margin-top:10px;min-height:32px;font-weight:600}

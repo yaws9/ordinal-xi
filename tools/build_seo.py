@@ -145,6 +145,8 @@ def main(live_path=None):
     ranked = sorted(snap['rows'], key=lambda r: (-key(elo.get(r[6], r[2])), r[0]))
     world_rank = places([r[6] for r in ranked], lambda i: elo.get(i, -1e9))
     league_rank, league_size = {}, {}
+    sim_countries = re.findall(r'(\w+):\d+', re.search(r'const SIM_LEAGUE=\{([^}]*)\}', open('web/profile.js', encoding='utf8').read())[1])
+    simulated = {t for c in sim_countries for t in snap['leagueMembers'].get(c, [])}
     for lg, ids in snap['leagueMembers'].items():
         ordered = sorted(ids, key=lambda i: -key(elo.get(i, -1e9)))
         league_size[lg] = len(ordered)
@@ -265,6 +267,9 @@ def main(live_path=None):
         page = fill(page, '<section id="snapshot" class="snapshot" aria-live="polite">', snap_html)
         if mode == 'clubs':   # the 'last five' box profile.js fills, in place from the start (layout shift)
             page = page.replace('<nav class="profileTabs" id="profileTabs">', '<section id="recentFive" class="recentFive"></section><nav class="profileTabs" id="profileTabs">', 1)
+            # Space for "What changed this week?" where a season simulation can fill it (no layout shift).
+            if tid in simulated:
+                page = page.replace('<nav class="profileTabs" id="profileTabs"></nav>', '<nav class="profileTabs" id="profileTabs"></nav><section id="clubWeek" class="clubWeek"></section>', 1)
         page = fill(page, '<thead id="head">', head)
         page = fill(page, '<tbody id="matches">', body).replace('<tbody id="matches">', '<tbody id="matches" data-static>', 1)
         out = WEB / path.strip('/') / 'index.html'
