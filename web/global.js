@@ -354,6 +354,9 @@ const localFigure=v=>String(v??'').replace(/\d[\d,]*(?:\.\d+)?/g,x=>{const dec=(
 // One rounding rule for every page: a number is shown with one decimal, and a change is the difference of the two
 // numbers as shown, so the arithmetic on screen adds up (25.3 to 24.7 is -0.6, not -0.5).
 const show1=x=>x==null?null:Math.round(x*10)/10;
+// Columns a row really shows: phones hide some, and a colspan that counts hidden columns takes width from the
+// visible ones in a fixed table (27 Dec 2026: "Ars-ena-l" after a tap on a club).
+const shownColumns=row=>[...row.cells].filter(c=>getComputedStyle(c).display!=='none').length||1;
 const showPct=p=>p==null?null:Math.round(p*1000)/10;
 const diff1=(from,to)=>from==null||to==null?null:Math.round((to-from)*10)/10;   // of two numbers already rounded
 // Readable match states instead of provider codes (NS, FT, PST...).

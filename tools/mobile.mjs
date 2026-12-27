@@ -33,6 +33,25 @@ for (const width of [320, 360, 390, 430]) {
     if (row && width >= 360 && (r.top == null || r.top > maxTop))   // the first-screen limits are set for 360 px and up
       problems.push(`${width}px ${path}: first row at ${r.top ?? 'missing'}px (limit ${maxTop}px)`);
   }
+  // A tap that opens a row's details, or a search without a result, leaves the columns as wide as they were
+  // (27 Dec 2026: the club names were squeezed to three letters a line).
+  for (const [path, rows] of [['/', '#rows'], ['/coaches/', '.coachTable tbody']]) {
+    await page.goto(BASE + path, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {});
+    await page.waitForTimeout(2000);
+    const w = await page.evaluate(async sel => {
+      const row = document.querySelector(sel + ' tr'); if (!row) return null;
+      const widths = r => [...r.cells].map(c => Math.round(c.getBoundingClientRect().width)).filter(Boolean);
+      const before = widths(row); row.cells[0].click(); await new Promise(r => setTimeout(r, 300));
+      const out = {before, after: widths(row), opened: /Detail/.test(row.nextElementSibling?.className || '')};
+      const q = sel === '#rows' && document.getElementById('search');
+      if (q) { const head = row.closest('table').tHead.rows[0]; q.value = 'zzzz'; q.dispatchEvent(new Event('input', {bubbles: true})); await new Promise(r => setTimeout(r, 500)); out.empty = widths(head); }
+      return out;
+    }, rows);
+    const moved = (a, b) => a.length !== b.length || a.some((v, i) => Math.abs(v - b[i]) > 3);
+    if (!w || !w.opened) problems.push(`${width}px ${path}: a tap did not open the row's details`);
+    else if (moved(w.before, w.after)) problems.push(`${width}px ${path}: columns move when a row opens (${w.before} -> ${w.after})`);
+    if (w?.empty && moved(w.before, w.empty)) problems.push(`${width}px ${path}: columns move when a search finds nothing (${w.before} -> ${w.empty})`);
+  }
   // The five profile tabs share one line, in the languages with the longest labels too.
   for (const lang of ['tr', 'en', 'de']) {
     await page.goto(`${BASE}/teams/besiktas/?lang=${lang}`, {waitUntil: 'networkidle', timeout: 60000}).catch(() => {});

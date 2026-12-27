@@ -266,14 +266,14 @@ function renderBoard(){oiHead();loadOI();
  }
  if(!rows.length&&filtered.length&&q){
   // Nothing under this filter: say so, and offer the whole ranking (review 26 Dec 2026: an empty table).
-  const c=$('rows').insertRow().insertCell();c.colSpan=$('rows').closest('table').tHead.rows[0].cells.length;c.className='noHit';
+  const c=$('rows').insertRow().insertCell();c.colSpan=shownColumns($('rows').closest('table').tHead.rows[0]);c.className='noHit';
   const wide=federationBoard&&federation!=='world'?archive.rows.filter(r=>alias?fold(r[0])===fold(alias):fold(r[0]).includes(q)).length:0;
   c.textContent=wide?t('Not in this filter. ','Bu filtrede yok. '):t('No matches','Takım bulunamadı');
   if(wide){const text=$('search').value;c.append(btn(t('Show in all leagues','Tüm liglerde göster')+' ('+wide+')',()=>{changeFederation('world');$('search').value=text;renderBoard()},'noHitAll'))}
  }
  if(federationBoard&&!filtered.length){
   const empty=$('rows').insertRow().insertCell();
-  empty.colSpan=4+formWindows.length;
+  empty.colSpan=shownColumns($('rows').closest('table').tHead.rows[0]);
   empty.textContent=t('No ranked clubs for this year','Bu yılda sıralamaya giren kulüp yok');
  }
  $('more').hidden=rows.length<=limit;
@@ -282,7 +282,7 @@ function renderBoard(){oiHead();loadOI();
 // Phone: one form column (chosen in a menu); a tap on a row opens every form window and the star.
 function toggleRankDetail(row,r,series){
  const next=row.nextElementSibling;if(next?.classList.contains('rankDetail')){next.remove();row.removeAttribute('aria-expanded');return}
- const d=document.createElement('tr');d.className='rankDetail';const c=d.insertCell();c.colSpan=row.cells.length;
+ const d=document.createElement('tr');d.className='rankDetail';const c=d.insertCell();c.colSpan=shownColumns(row);
  const grid=document.createElement('div');grid.className='rankDetailGrid';
  formWindows.forEach((size,i)=>{const v=series?.[i+1];const b=document.createElement('div');b.innerHTML='<small></small><strong></strong>';b.firstChild.textContent=formLabel(size);b.lastChild.textContent=v==null?'—':(v>0?'+':'')+v.toFixed(1);if(v!=null)b.lastChild.className=v>0?'up':v<0?'down':'';grid.append(b)});
  const fav=document.createElement('div');fav.append(starButton(r[6]));grid.append(fav);
