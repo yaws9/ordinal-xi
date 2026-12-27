@@ -1,0 +1,17 @@
+{"title":"Man United 2-0 Forest: safe now?","type":"after-match","caption":"Off the bottom. But are United safe? 👇 #MUFC #PremierLeague","voice":"bm_george",
+ "lines":[
+ {"say":"Manchester United are off the bottom."},
+ {"say":"Twentieth this morning. Seventeenth at full time.","caption":"20th this morning. 17th at full time.","sfx":[["impact",1.7]]},
+ {"say":"Before the game, we gave them a seventeen percent chance of going down.","caption":"Before the game, we gave them a 17% chance of going down."},
+ {"say":"After beating Forest two nil, it's ten.","caption":"After beating Forest 2-0, it's 10%.","sfx":[["ding",2.1]]},
+ {"say":"Next up, Sunderland on Wednesday. Win that, and it drops to six. Lose, and it's back up to twenty.","caption":"Next up, Sunderland on Wednesday. Win that, and it drops to 6%. Lose, and it's back up to 20%.","sfx":[["tick",2.6],["tick",3.2],["tick",4.6]]},
+ {"say":"So, be honest. Are United safe?","sfx":[["ding",1.2]]}],
+ "facts":[
+ {"values":["2","0","2-0"],"what":"final score, full time","source":"/api/fixtures?date=2026-12-27 id 1557534","second":"https://www.tntsports.co.uk/football/premier-league/2026-2027/manchester-united-nottingham-forest_mtc21883009/live-commentary.shtml"},
+ {"values":["20","17","18","19"],"what":"place before kick-off and at full time (14 points, ahead of Fulham and Ipswich on 13)","source":"/api/db/sim/39 teams"},
+ {"values":["11","14","13","12"],"what":"points: United 11 then 14, Fulham and Ipswich 13, Crystal Palace 12","source":"/api/db/sim/39 teams"},
+ {"values":["17%"],"what":"relegation before kick-off 16.6% (17.4% in the morning)","source":"/api/db/sim/39 impacts, before"},
+ {"values":["10%"],"what":"relegation after the match 9.89%","source":"/api/db/sim/39 outlook[33].now, 18:36 UTC"},
+ {"values":["6%","13%","20%"],"what":"relegation after a win, draw or loss against Sunderland at home on 30 Dec","source":"/api/db/sim/39 outlook[33].next"},
+ {"values":["20,000"],"what":"simulated seasons","source":"/api/db/sim/39 runs"}],
+ "allow":["27","2026"]}

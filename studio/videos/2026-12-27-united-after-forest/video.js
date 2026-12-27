@@ -1,0 +1,9 @@
+const RED='#D9261C';
+window.VIDEO={bg:'rgba(170,24,20,.55)',tag:'FULL TIME · MAN UNITED 2-0 FOREST',foot:'Our model · 27 Dec 2026, before Palace v Arsenal',scenes:[
+u=>{T('OFF THE BOTTOM',540,520,150,'#fff','center',0,912);face(540,800,190,cl((u-.3)*1.2,-.4,1));T('2',250,1180,300,K.hot,'center');T('0',830,1180,300,'#fff','center');T('MAN UNITED',250,1270,54,'#fff','center');T('FOREST',830,1270,54,K.mut,'center')},
+u=>{const p=out(cl((u-1.7)/.7)),R=[['Manchester United',14,3,0,'#D9261C'],['Fulham',13,0,1],['Ipswich',13,1,2],['Crystal Palace',12,2,3]];T('AT FULL TIME',84,470,84,K.ink);T('points',962,470,28,K.mut,'right',600);
+ for(const[n,pts,a,b,c]of R.slice(1).concat([R[0]])){const y=520+lerp(a,b,p)*160,h=!!c;RR(84,y,912,140,20,h?c:'rgba(247,243,232,.10)');T(String(17+Math.round(lerp(a,b,p))),160,y+96,72,h?'#fff':K.mut,'center');T(n,236,y+88,56,'#fff','left',800,520);T(String(h&&p<.5?11:pts),962,y+98,80,h?'#fff':K.gold,'right')}},
+u=>{dots(17,u,'#FF4B38');pop(u-.8,540,1200,()=>{T('17%',270,1310,200,'#FF4B38','center');T('GOING DOWN',500,1230,74,K.ink);T('before kick-off',500,1296,46,K.mut,'left',600)})},
+u=>{dots(17,9,'rgba(255,75,56,.28)');for(let i=0;i<10;i++){x.fillStyle='#FF4B38';x.beginPath();x.arc(138+(i%10)*89.5,440,27,0,7);x.fill()}pop(u-1.6,540,1200,()=>{T('10%',270,1310,200,K.up,'center');T('GOING DOWN',500,1230,74,K.ink);T('after the win',500,1296,46,K.mut,'left',600)})},
+u=>three([['WIN',6,6,'#1F9D5B',2.6,24,10],['DRAW',13,13,'#B98A2B',3.2,24,10],['LOSE',20,20,'#D9261C',4.6,24,10]],u,'RISK AFTER SUNDERLAND, WEDNESDAY'),
+u=>{T('ARE UNITED',540,560,170,'#fff','center');T('SAFE?',540,790,250,K.hot,'center');pop(u-1.2,540,1000,()=>{RR(110,900,400,190,95,'#1F9D5B');T('YES',310,1042,130,'#fff','center');RR(570,900,400,190,95,RED);T('NO',770,1042,130,'#fff','center')});T('Tell us below',540,1220,60,K.ink,'center',800)}]};

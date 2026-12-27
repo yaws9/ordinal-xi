@@ -1,7 +1,8 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
-| 27 Dec 17:20 | What is Ordinal XI | intro | | scheduled |
+| 27 Dec evening | Man United 2-0 Forest: safe now? | after the match | | not on X |
+| 27 Dec 17:20 | What is Ordinal XI | intro | | not on X |
 | 27 Dec 16:20 | Arsenal at Crystal Palace | preview | | |
 | 27 Dec 16:20 | Man United v Forest | preview | | |
 
