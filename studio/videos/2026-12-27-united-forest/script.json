@@ -1,0 +1,22 @@
+{"title":"Man United v Forest","type":"match-preview","caption":"Man United are bottom at Christmas. Are they really going down? Your call 👇 #MUFC #NFFC #PremierLeague",
+ "clubs":["Manchester United"],"voice":"bm_george",
+ "lines":[
+ {"say":"Manchester United are bottom of the Premier League."},
+ {"say":"The first time they've been bottom at Christmas since nineteen thirty-six.","caption":"The first time they've been bottom at Christmas since 1936.","sfx":[["impact",1.6]]},
+ {"say":"In two thousand and nine, our ratings had them as the best team in the world.","caption":"In 2009, our ratings had them as the best team in the world.","sfx":[["ding",2.4]]},
+ {"say":"This is what happened next."},
+ {"say":"So, are they really going down? We played the rest of the season twenty thousand times.","caption":"So, are they really going down? We played the rest of the season 20,000 times."},
+ {"say":"They were relegated in seventeen percent of them.","caption":"They were relegated in 17% of them.","sfx":[["impact",1]]},
+ {"say":"Beat Forest tonight, and that drops to eleven. Lose, and it jumps to twenty-six.","caption":"Beat Forest tonight, and that drops to 11%. Lose, and it jumps to 26%.","sfx":[["tick",0.3],["tick",1.9],["tick",2.7]]},
+ {"say":"We give them a forty-six percent chance to win. What's your call?","caption":"We give them a 46% chance to win. What's your call?","sfx":[["ding",3.1]]}],
+ "facts":[
+ {"values":["17","13","18","13","19","12","20","11"],"what":"places and points of the bottom four before 27 Dec","source":"/api/db/sim/39 teams rank, points"},
+ {"values":["1936"],"what":"last time United were bottom at Christmas","source":"https://creativezone.whoscored.com/matches/1983645/preview/england-premier-league-2026-2027-manchester-united-nottingham-forest","second":"https://dailysports.net/predictions/manchester-united-at-the-bottom-of-the-table-prediction-for-manchester-united-vs-nottingham-forest/"},
+ {"values":["2009","2017","1"],"what":"rating 2,016.9 in the week of 18 May 2009, first in the archive that week","source":"web/history/clubs"},
+ {"values":["2026","1861"],"what":"rating today 1,860.8","source":"web/clubs-2026.json"},
+ {"values":["20,000"],"what":"simulated seasons","source":"/api/db/sim/39 runs"},
+ {"values":["17%","83%"],"what":"relegation 17.41%","source":"/api/db/sim/39 outlook[33].now"},
+ {"values":["11%","20%","26%"],"what":"relegation after a win, draw, loss","source":"/api/db/sim/39 outlook[33].next"},
+ {"values":["46%","28%","26%"],"what":"win, draw, loss shown on the site","source":"ordinalxi.com/live/?league=39"},
+ {"values":["16:30"],"what":"kick-off GMT","source":"/api/fixtures?date=2026-12-27"}],
+ "allow":["2010","2015","2020","2025","27"]}
