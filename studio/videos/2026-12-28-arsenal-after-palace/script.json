@@ -1,0 +1,18 @@
+{"title":"Palace 1-1 Arsenal: is the race back on?","type":"after-match","caption":"Just a blip, or is the title race back on? 👇 #Arsenal #AFC #PremierLeague","voice":"bm_george","music":[49,58.27,65.41,55],
+ "lines":[
+ {"say":"Arsenal slipped up at Crystal Palace. One all.","caption":"Arsenal slipped up at Crystal Palace. 1-1."},
+ {"say":"This morning, they won the title in eighty-five percent of our simulated seasons.","caption":"This morning, they won the title in 85% of our simulated seasons."},
+ {"say":"Tonight, it's eighty-two.","caption":"Tonight, it's 82%.","sfx":[["impact",0.9]]},
+ {"say":"And Manchester City? Up from eleven to fourteen.","caption":"And Manchester City? Up from 11% to 14%.","sfx":[["ding",1.9]]},
+ {"say":"Arsenal are four points clear. But the game in hand is gone.","caption":"Arsenal are 4 points clear. But the game in hand is gone.","sfx":[["tick",0.9],["impact",2.6]]},
+ {"say":"Next, Fulham away on Wednesday. Win, and it's eighty-five again. Lose, and it's seventy-one.","caption":"Next, Fulham away on Wednesday. Win, and it's 85% again. Lose, and it's 71%.","sfx":[["tick",2.2],["tick",2.9],["tick",4.0]]},
+ {"say":"So, just a blip? Or is the race back on?","sfx":[["ding",1.4]]}],
+ "facts":[
+ {"values":["1","1-1"],"what":"final score, full time","source":"/api/fixtures?date=2026-12-27 id 1557529","second":"https://www.skysports.com/football/live-blog/13626778/crystal-palace-vs-arsenal-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"},
+ {"values":["85%"],"what":"title chance on 27 Dec, 11:36 UTC: 85.21%; and after a win at Fulham: 85.23%","source":"/api/db/sim/39 positions[0]; outlook[42].next.win"},
+ {"values":["82%"],"what":"title chance after the match 81.65%","source":"/api/db/sim/39 outlook[42].now, 21:15 UTC"},
+ {"values":["11%","14%"],"what":"Man City title chance 11.25% then 14.16%","source":"/api/db/sim/39 positions[0]"},
+ {"values":["20,000"],"what":"simulated seasons","source":"/api/db/sim/39 runs"},
+ {"values":["38","34","33","2","3","17","4","+4"],"what":"points: Arsenal 38, Man City 34, Brighton 33, all after 17 games","source":"/api/db/sim/39 teams"},
+ {"values":["77%","71%"],"what":"title chance after a draw 77.3% or a loss 70.7% at Fulham on 30 Dec","source":"/api/db/sim/39 outlook[42].next"}],
+ "allow":["27","2026"]}
