@@ -2,6 +2,15 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-28
+- **Eklenen (380 boş maç, dolu satır değişmedi):** 2026-27 hocaları Suudi Arabistan (7 kulüp, 94 maç) ve Meksika (17 kulüp, 286 maç); her dönem iki kaynakla (`coach-merges.json` spans, 31 dönem; bağlantılar orada). Kaynaklar: Wikipedia lig sayfaları; ikinci kaynak Goal, ysscores, spl.com.sa, Slaati, ClaroSports, Crónica, Excélsior, Infobae, ESPN Deportes, Nación Fútbol, SDP Noticias.
+- **Yeni değişiklikler (26 Aralık):** Ipswich – O'Neil 20 Aralık'ta ayrıldı, Sone Aluko (geçici; Vanguard, Soccernet NG). Rotherham – Bruce ayrıldı, Steve McClaren (geçici; Northern Echo/Yahoo, The League Paper).
+- **Kontrol edilen ligler:** İngiltere (bettingodds casualties, 27 Aralık 08:00), Belçika (voetbalprimeur, 18 Aralık; arşivle aynı), Serie A (Sky Italia, 26 Aralık), Hollanda (VoetbalNieuws, 16 Aralık), Suudi Arabistan, Meksika. Okunamadı: La Liga, Bundesliga, Ligue 1, Portekiz, Yunanistan listeleri. Süper Lig sayfası eskiydi (3 Kasım).
+- **İlk maçı kayıtlı değil, oynayınca `add_coach_change.mjs` ile yazılacak:** Lecce Calabro (26 Aralık), NEC Titz (10 Ocak), Toluca Diego Alonso ve Tigres Tiago Nunes (Clausura 2027). Dundee ve Ipswich kalıcı hoca arıyor.
+- **Açık:** Atlas 18 ve 26 Temmuz (geçici Omar Flores, tek kaynak); Toluca 3 ve 6 Aralık (Mohamed'in yönettiğini söyleyen maç sonrası kaynak yok).
+- **Bulgu:** arşivde Meksika Apertura 2026 çeyrek finalinden Toluca–Atlas ve León–Cruz Azul eşleşmeleri (4 maç, Kasım sonu) yok.
+- **Denetim:** önceki koşunun tek hatası (27 Aralık 21:35 UTC) sağlayıcının dakikalık istek sınırıydı; veri hatası değil.
+
 ## 2026-12-25 — Season 2026-27 coaches: Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden, Czech Republic
 - **553 empty matches filled, 11 wrong ones corrected, two sources each (`coach-merges.json` spans).** The run of 24 Dec had filled 385 of the same matches on its own; both agreed on every coach except the Djurgården job share. No empty coach rows are left for these leagues since July 2026.
 - **Wrong before, corrected:** OB (Zorniger and Lanig after 30 Jul: Thomasberg), Śląsk Wrocław (Šimundža in December: Golem since 4 Nov), Sparta Praha (Blaža in December: Deila since 27 Nov), Sønderjyske 7 Dec (Abdirahman: Simon Poulsen, interim), Rosenborg December (Alexandersson: Tettey, interim).

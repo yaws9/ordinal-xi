@@ -1,12 +1,28 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
- "names": {},
+ "names": {
+  "sone-aluko": "Sone Aluko"
+ },
  "teams": {
   "3f73762ddb9ab63e": [
    [
     "2026-12-21",
     "walid-regragui",
     "https://www.lesportarennes.fr/actu/coupe-de-france-32es-de-finale-sable-stade-rennais-resultat ; https://www.stade-rennais-online.com/Qui-est-Walid-Regragui-le-nouvel-entraineur-du-Stade-rennais.html"
+   ]
+  ],
+  "373890434162dfd7": [
+   [
+    "2026-12-26",
+    "sone-aluko",
+    "https://www.vanguardngr.com/2026/12/epl-sone-aluko-makes-history-as-ipswich-end-losing-run-against-brentford/ ; https://soccernet.ng/2026/12/sone-aluko-ipswich-brentford-clean-sheet-interim.html"
+   ]
+  ],
+  "a7708354cef4982d": [
+   [
+    "2026-12-26",
+    "steve-mcclaren",
+    "https://uk.sports.yahoo.com/news/steve-mcclaren-takes-head-coach-115400516.html ; https://www.theleaguepaper.com/latest-news/football-league-division-two/473218/mcclaren-so-optimistic-for-millers"
    ]
   ]
  }

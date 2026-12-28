@@ -2,10 +2,11 @@
 
 Goal: every number on ordinalxi.com is right, sourced and current. This file lists only work that
 spans sessions. When an item is finished, delete it here; sources and details go to `auto-fill-log.md`.
-Last updated: 2026-12-26.
+Last updated: 2026-12-28.
 
 ## Next
-- **Coaches 2026-27, Saudi Arabia and the Americas.** Done when: every match has a coach backed by two
+- **Coaches 2026-27, USA and Canada, Brazil, Argentina, Egypt** (Saudi Arabia and Mexico done 28 Dec). For MLS only
+  Wikipedia was found so far: a second source is needed. Done when: every match has a coach backed by two
   sources or is listed as open, and `data-audit` is green.
 
 ## Dated
@@ -29,3 +30,6 @@ Last updated: 2026-12-26.
 ## Open, no source yet
 - Bristol Rovers, 1 Dec 2026: an interim trio, no single head coach named.
 - KV Mechelen, 13 Dec 2026: two interim coaches, credited to Vanderbiest.
+- Atlas, 18 and 26 Jul 2026 (Omar Flores, interim, Wikipedia only); Toluca, 3 and 6 Dec 2026 (no report naming the coach).
+- Mexico, Apertura 2026 quarter-finals: Toluca v Atlas and Leon v Cruz Azul (4 games, late Nov) are not in the archive;
+  they are older than the league's last archived match, so the live feed does not add them. Needs two sources and a rebuild.
