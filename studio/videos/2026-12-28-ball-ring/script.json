@@ -1,0 +1,2 @@
+{"title":"Last club in the ring","type":"ball ring","caption":"Pick your club before the ring opens 👇 #PremierLeague #football","music":[55,43.65,49,41.2],
+"facts":[{"values":["8","7","6","5","4","3","2","1"],"what":"clubs left in a random ball draw","source":"prep.py, seed in data.json"}],"allow":["28","2026"]}

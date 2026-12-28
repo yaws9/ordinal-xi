@@ -23,7 +23,14 @@ def curves(names):
     for r in sorted(json.load(open(WEB/'peaks-clubs.json'))['rows'],key=lambda r:-r[3]): ids.setdefault(r[1],r[0])
     return {n:[[w,e/10] for w,e,*_ in json.load(open(WEB/f'history/clubs/{ids[n]}.json'))] for n in names}
 
+def silent(s):
+    """No narrator: every line gives its own length ("dur") and the pictures carry the text."""
+    t=0;L=[]
+    for l in s['lines']: L.append([round(t,3),l['dur'],'']);t+=l['dur']
+    sf.write(OUT/'voice.wav',np.zeros(int(t*24000),np.float32),24000); json.dump({'lines':L,'dur':round(t,2)},open(OUT/'timing.json','w')); return L,t
+
 def voice(s):
+    if all('dur' in l for l in s['lines']): return silent(s)
     k=model(); t=.25; a=[np.zeros(int(.25*24000),np.float32)]; L=[]
     for l in s['lines']:
         x,r=k.create(l['say'],voice=s.get('voice','bm_george'),speed=1.08,lang='en-gb')
@@ -39,11 +46,13 @@ def check(s,L):
         if not f.get('source') or not f.get('what'): err.append(f'fact without source: {f}')
         ok|={v for v in f['values']}
     ts=[f'{a+max(d*.93,d-.1):.2f}' for a,d,_ in L]
+    ts=sorted({*s.get('stills',[]),*ts},key=float) if s.get('stills') else ts
     r=subprocess.run(['node','film.mjs','still',*ts],cwd=H,capture_output=True,text=True)
     if r.returncode: sys.exit('drawing failed:\n'+r.stderr)
-    for (t,txt),l in zip(json.loads(r.stdout).items(),L):
-        for w in txt+[l[2]]:
+    for t,txt in json.loads(r.stdout).items():
+        for w in txt+[l[2] for l in L]:
             for n in NUM.findall(w):
+                if s.get('anyRating') and re.fullmatch(r'(?:1[5-9]|20)\d\d',n): continue  # moving ratings and years, straight from data.json
                 if n not in ok: err.append(f'{t}s: "{n}" in "{w}" is not in facts')
     n=len(ts); c=['ffmpeg','-y','-loglevel','error']
     for t in ts: c+=['-i',str(OUT/f'still_{t}.jpg')]
@@ -68,20 +77,23 @@ def bed(dur,roots,rng=np.random.default_rng(11)):
 def mix(s,L,out):
     def fxw(n):
         d,r=sf.read(H/f'sfx/{n}.wav',always_2d=True);d=d.mean(1);return d if r==SR else resample_poly(d,SR,r)
-    v,r=sf.read(OUT/'voice.wav');v=resample_poly(v,SR,r);N=len(v);v=v/np.abs(v).max()*.8
+    v,r=sf.read(OUT/'voice.wav');v=resample_poly(v,SR,r);N=len(v);v=v/max(np.abs(v).max(),1e-6)*.8
     env=np.convolve(np.abs(v)[::480],np.ones(25)/25,'same');duck=1-.45*np.clip(np.interp(np.arange(N),np.arange(len(env))*480,env)/.06,0,1)
     fx=np.zeros(N)
     def add(k,t,g):
         p=int(max(0,t)*SR);w=fxw(k)[:max(0,N-p)];fx[p:p+len(w)]+=w*g*.38
     for i,(a,l) in enumerate(zip(L,s['lines'])):
-        if i:add('whoosh',a[0]-.22,.45)
+        if i and a[2]:add('whoosh',a[0]-.22,.45)
         for k,t in l.get('sfx',[]):add(k,a[0]-.14+t,.7)
+    for k,t,g in s.get('cues',[]):add(k,t,g)
+    for t,f,g in s.get('notes',[]):
+        q=np.arange(int(.5*SR))/SR;w=(np.sin(2*np.pi*f*q)+.35*np.sin(2*np.pi*f*2.76*q)*np.exp(-q*18))*np.exp(-q*9)*np.minimum(1,q/.002);p=int(t*SR);w=w[:max(0,N-p)];fx[p:p+len(w)]+=w*g
     x=v+bed(N/SR,s.get('music',[55,43.65,49,41.2]))*.3*duck+fx;x[-SR//2:]*=np.linspace(1,0,SR//2)
     sf.write(OUT/'mix.wav',np.column_stack([x,x]).astype(np.float32),SR,subtype='FLOAT')
     subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(OUT/'v.mp4'),'-i',str(OUT/'mix.wav'),'-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(out)],check=True)
 
 if __name__=='__main__':
-    slug=sys.argv[1]; d=H/'videos'/slug; s=json.load(open(d/'script.json')); shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
+    slug=sys.argv[1]; d=H/'videos'/slug; s=json.load(open(d/'script.json')); s={**s,**(json.load(open(d/'data.json')) if (d/'data.json').exists() else {})}; shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
     shutil.copy(d/'video.js',OUT/'video.js'); json.dump({**curves(s.get('clubs',[])),**s.get('data',{})},open(OUT/'data.json','w'))
     L,dur=voice(s); err=check(s,L)
     if err: sys.exit('NUMBER CHECK FAILED\n'+'\n'.join(err))

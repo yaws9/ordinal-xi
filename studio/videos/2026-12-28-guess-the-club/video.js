@@ -1,0 +1,11 @@
+const Q=[['Leicester City','EASY','#1F9D5B',['England','Champions exactly once'],'LEICESTER CITY','#1553C7'],['Nottingham Forest','MEDIUM','#C98A1C',['England','Champions of Europe twice'],'NOTTINGHAM FOREST','#D3202F'],['Valencia','HARD','#C8282A',['Spain','Lost two Champions League finals in a row'],'VALENCIA','#E2701A']];
+window.VIDEO={bg:'rgba(110,50,190,.5)',foot:'Our club rating since 1976 · data to 14 Dec 2026',raw(t){const k=Math.min(3,Math.floor(t/8.4)),u=t-k*8.4;
+ if(k===3){T('YOUR SCORE?',540,470,190,'#fff','center',0,912);['0/3  JUST HERE FOR THE GOALS','1/3  MATCH DAY FAN','2/3  PROPER FOOTBALL BRAIN','3/3  STOP. GO OUTSIDE.'].forEach((s,i)=>{const a=eo(u-.25-i*.3,.35),Y=600+i*180;x.save();x.globalAlpha*=a;x.translate((1-a)*140,0);RR(84,Y,912,156,28,i===3?K.hot:'rgba(247,243,232,.12)');T(s.slice(0,3),130,Y+112,104,i===3?'#0b1a14':K.hot);T(s.slice(5),326,Y+102,66,i===3?'#0b1a14':'#fff','left',0,640);x.restore()});return}
+ const[n,lv,lc,cl2,name,cc]=Q[k],h=D[n],rev=u>=7,w0=Math.max(0,h[0][0]),w1=h[h.length-1][0],vs=h.map(z=>z[1]),lo=Math.min(...vs)-25,hi=Math.max(...vs)+25,bx=[84,640,912,560];
+ T('GUESS THE CLUB',84,290,132,'#fff','left',0,912);RR(84,330,300,84,42,lc);T(lv,234,392,56,'#fff','center');T(`ROUND ${k+1} OF 3`,996,392,56,K.mut,'right');
+ cl2.forEach((s,i)=>{const a=k===0&&i===0?1:eo(u-(i?2.4:.2),.35);x.save();x.globalAlpha*=a;x.translate(0,(1-a)*30);T(s,84,496+i*70,52,i?K.hot:'#fff','left',800);x.restore()});
+ for(let y=1980;y<=2020;y+=10){const X=bx[0]+(wk(y+'-01-01')-w0)/(w1-w0)*bx[2];if(X<100)continue;x.fillStyle=K.line;x.fillRect(X,640,2,560);T(String(y),X,1246,32,K.mut,'center',600)}
+ const p=k===0?.22+.78*cl(u/3.8):cl(u/3.8),w=lerp(w0,w1,p),[X,Y]=curve(h,w0,w1,w,bx,lo,hi,rev?'#fff':K.hot,12);x.fillStyle='#fff';x.beginPath();x.arc(X,Y,18,0,7);x.fill();
+ if(!rev&&u>=4){const z=u-4,m=3-Math.floor(z);x.lineWidth=18;x.strokeStyle=K.line;x.beginPath();x.arc(540,1390,96,0,7);x.stroke();x.strokeStyle=K.hot;x.beginPath();x.arc(540,1390,96,-1.571,-1.571+6.283*(1-(z%1)));x.stroke();T(String(m),540,1434,124,'#fff','center')}else if(!rev)T('Which club is this line?',540,1410,58,'#fff','center',800);
+ if(rev)pop(u-7,540,1390,()=>{RR(84,1300,912,190,36,cc);T(name,540,1434,120,'#fff','center',0,850)});
+ if(k&&u<.13){x.fillStyle=`rgba(247,243,232,${.6*(1-u/.13)})`;x.fillRect(0,0,1080,1920)}}};

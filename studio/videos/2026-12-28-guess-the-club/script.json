@@ -1,0 +1,8 @@
+{"title":"Guess the club, three rounds","type":"guess the club","caption":"3 lines. 3 clubs. What did you score? 👇 #football #footballquiz","music":[55,65.41,49,58.27],
+"clubs":["Leicester City","Nottingham Forest","Valencia"],
+"lines":[{"dur":8.4},{"dur":8.4},{"dur":8.4},{"dur":4.2}],
+"stills":["0.10","2.50","5.00","7.50","11.50","15.80","19.00","24.40","28.00"],
+"cues":[["tick",4,1],["tick",5,1],["tick",6,1],["ding",7,1.2],["whoosh",8.2,0.6],["tick",12.4,1],["tick",13.4,1],["tick",14.4,1],["ding",15.4,1.2],["whoosh",16.6,0.6],["tick",20.8,1],["tick",21.8,1],["tick",22.8,1],["ding",23.8,1.2],["impact",25.3,0.9]],
+"facts":[{"values":["2016","2015","2020","2005","1980","2000","2010","1990"],"what":"year marks; Leicester champions 2016","source":"https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League"},
+{"values":["2"],"what":"Nottingham Forest, champions of Europe 1979 and 1980","source":"https://www.uefa.com/uefachampionsleague/news/01a9-0ea7b22b7698-fc9e1d7730f9-1000--defeat-dooms-fallen-forest","second":"https://footballhistory.org/club/nottingham-forest.html"},
+{"values":["2000"],"what":"Valencia lost the Champions League finals of 2000 and 2001","source":"web/cups/champions-league/results.json","second":"https://en.wikipedia.org/wiki/Valencia_CF"}],"allow":["3","1","2","14","2026","1976","0"]}

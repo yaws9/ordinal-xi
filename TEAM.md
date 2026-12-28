@@ -28,4 +28,6 @@ Fail the video if any answer is no. Recompute, do not trust the script.
 - Any right broken: crest, photo, footage, music, a real person's voice, or an insult about a real person?
 
 ## Types
-1 level ladder · 2 guess the club · 3 fan mood · 4 ranking race · 5 map · 6 fallen giants · 7 rivalry · 8 great fall · 9 match preview · 10 after the match
+1 level ladder · 2 guess the club · 3 fan mood · 4 ranking race · 5 map · 6 fallen giants · 7 rivalry · 8 great fall · 9 match preview · 10 after the match · 11 ball ring (random draw, comments pick the clubs)
+
+Vary them: never the same type twice in a row, and at most one in three with the narrator and big numbers.
