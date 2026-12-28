@@ -1,0 +1,11 @@
+window.VIDEO={bg:'rgba(24,86,200,.5)',tag:'PREMIER LEAGUE · GOAL DIFFERENCE',foot:'Our model, 20,000 simulated seasons · 28 Dec 2026',scenes:[
+u=>{T('BEST GOAL DIFFERENCE',540,500,112,'#fff','center',0,912);T('in the Premier League',540,570,46,K.mut,'center',600);const no=(s,y,a)=>{pop(u-a,540,y-40,()=>{T(s,540,y,150,'rgba(247,243,232,.5)','center');RR(540-250,y-62,500*eo(u-a-.25,.3),12,6,K.down)})};no('ARSENAL',790,2.7);no('MAN CITY',980,3.6);if(u<4.9)T('?',540,1270,u<2.7?560:230,K.hot,'center');pop(u-4.9,540,1180,()=>T('BRIGHTON',540,1270,250,K.hot,'center',0,912))},
+u=>{T('GOAL DIFFERENCE',540,480,92,K.ink,'center');[['BRIGHTON',25,'#2F7BFF',.3],['ARSENAL',14,'#D3202F',1.7],['MAN CITY',12,'#79B8EA',2.2]].forEach((r,i)=>{const p=eo(u-r[3],.6),X=100+i*306,H=600*r[1]/25*p;RR(X,1290-H,268,H,22,r[2]);if(p>.3)T('+'+Math.round(r[1]*p),X+134,1290-H-24,i?100:140,i?'#fff':K.hot,'center');T(r[0],X+134,1360,50,K.ink,'center')})},
+u=>bl(u,0,wk('1998-03-16'),2.4,1),
+u=>bl(u,wk('1998-03-16'),wk('2026-11-02'),1.5,0),
+u=>{dots(2,u-.9,'#2F7BFF');pop(u-1.3,540,1200,()=>{T('2%',290,1310,220,K.hot,'center');T('CHAMPIONS',500,1230,74,K.ink);T('our simulated seasons',500,1296,40,K.mut,'left',600)})},
+u=>{dots(81,u-.6,'#2F7BFF');pop(u-1.2,540,1200,()=>{T('81%',270,1310,200,K.hot,'center');T('TOP FIVE',500,1230,74,K.ink);T('our simulated seasons',500,1296,40,K.mut,'left',600)})},
+u=>three([['WIN',88,88,'#1F9D5B',1.8,100,81],['DRAW',80,80,'#B98A2B',2.5,100,81],['LOSE',72,72,'#D3202F',3.5,100,81]],u,'TOP-FIVE CHANCE AFTER TOTTENHAM, TUESDAY'),
+u=>{T('BRIGHTON FINISH',540,560,130,'#fff','center',0,912);pop(u-.4,540,860,()=>{RR(270,650,540,440,40,K.hot);T('?',540,1030,430,'#0b1a14','center')});T('Give us a number',540,1210,64,K.ink,'center',800)}]};
+function bl(u,w0,w1,d,first){const r=clubLine('Brighton & Hove Albion',Math.max(0,u-.2),w0,w1,d,{from:0,to:wk('2026-12-14'),lo:1100,hi:2100,color:'#4C8DFF'});T(String(r.year),84,500,130,K.gold);T(Math.round(r.elo).toLocaleString('en-US'),996,500,130,'#fff','right');T('Ordinal XI rating',996,545,30,K.mut,'right',600);for(const y of[1980,1990,2000,2010,2020])T(String(y),r.fx(wk(y+'-01-01')),1320,30,K.mut,'center',600);
+if(u>d+.2)first?pop(u-d-.2,r.X,1180,()=>T('ROCK BOTTOM',r.X+40,r.Y+26,84,K.down)):pop(u-d-.2,600,r.Y,()=>T('HIGHEST SINCE 1976',r.X-50,r.Y-14,84,K.hot,'right'))}

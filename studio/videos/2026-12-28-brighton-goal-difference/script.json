@@ -1,0 +1,173 @@
+{
+ "title": "The best goal difference in the league is Brighton's",
+ "type": "level ladder",
+ "caption": "Best goal difference in the league. Still not first. Where do Brighton finish? 👇 #BHAFC #PremierLeague",
+ "voice": "bm_george",
+ "music": [
+  55,
+  65.41,
+  49,
+  58.27
+ ],
+ "clubs": [
+  "Brighton & Hove Albion"
+ ],
+ "lines": [
+  {
+   "say": "The best goal difference in the Premier League? Not Arsenal. Not City. Brighton.",
+   "sfx": [
+    [
+     "impact",
+     4.3
+    ]
+   ]
+  },
+  {
+   "say": "Plus twenty-five. Arsenal have plus fourteen.",
+   "caption": "Plus 25. Arsenal have plus 14.",
+   "sfx": [
+    [
+     "ding",
+     0.4
+    ],
+    [
+     "tick",
+     1.9
+    ]
+   ]
+  },
+  {
+   "say": "In nineteen ninety-eight, Brighton hit their lowest point in our ratings.",
+   "caption": "In 1998, Brighton hit their lowest point in our ratings.",
+   "sfx": [
+    [
+     "impact",
+     2.7
+    ]
+   ]
+  },
+  {
+   "say": "This November, they hit their highest.",
+   "sfx": [
+    [
+     "ding",
+     1.7
+    ]
+   ]
+  },
+  {
+   "say": "So, champions? Only two percent of our simulated seasons.",
+   "caption": "So, champions? Only 2% of our simulated seasons.",
+   "sfx": [
+    [
+     "tick",
+     1.2
+    ]
+   ]
+  },
+  {
+   "say": "But the top five? Eighty-one percent.",
+   "caption": "But the top five? 81%.",
+   "sfx": [
+    [
+     "ding",
+     1.2
+    ]
+   ]
+  },
+  {
+   "say": "Tottenham away on Tuesday. Win, and it's eighty-eight. Lose, and it's seventy-two.",
+   "caption": "Tottenham away on Tuesday. Win, and it's 88%. Lose, and it's 72%.",
+   "sfx": [
+    [
+     "tick",
+     1.9
+    ],
+    [
+     "tick",
+     2.6
+    ],
+    [
+     "tick",
+     3.6
+    ]
+   ]
+  },
+  {
+   "say": "So, where do Brighton finish? Give us a number.",
+   "sfx": [
+    [
+     "ding",
+     1.6
+    ]
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "values": [
+    "25",
+    "14",
+    "12"
+   ],
+   "what": "goal difference after 17 games each: Brighton +25, Arsenal +14, Man City +12, Brentford +12; the best in the league",
+   "source": "/api/db/sim/39 teams[].gd",
+   "second": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season"
+  },
+  {
+   "values": [
+    "1998",
+    "1,149"
+   ],
+   "what": "lowest weekly rating since 1976: 1148.5 in the week of 16 March 1998",
+   "source": "web/history/clubs/778127b39d8c84ef.json"
+  },
+  {
+   "values": [
+    "2026",
+    "1,946"
+   ],
+   "what": "highest weekly rating since 1976: 1946.1 in the week of 2 November 2026; live rating now 1935, no higher since",
+   "source": "web/peaks-clubs.json; /api/db/sim/39 teams[].elo"
+  },
+  {
+   "values": [
+    "2%"
+   ],
+   "what": "title chance 2.3%",
+   "source": "/api/db/sim/39 positions[0], 28 Dec 07:00 UTC"
+  },
+  {
+   "values": [
+    "81%"
+   ],
+   "what": "chance of a top-five finish (Champions League or Europa League place by league position) 80.7%",
+   "source": "/api/db/sim/39 outlook[51].now"
+  },
+  {
+   "values": [
+    "88%",
+    "80%",
+    "72%"
+   ],
+   "what": "the same chance after a win 88.1%, a draw 79.7% or a loss 72.46% at Tottenham, Tue 29 Dec 19:30 GMT",
+   "source": "/api/db/sim/39 outlook[51].next"
+  },
+  {
+   "values": [
+    "20,000"
+   ],
+   "what": "simulated seasons",
+   "source": "/api/db/sim/39 runs"
+  }
+ ],
+ "allow": [
+  "28",
+  "1976",
+  "1980",
+  "1990",
+  "2000",
+  "2010",
+  "2020"
+ ]
+}
