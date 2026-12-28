@@ -9,6 +9,22 @@ REL='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 WEB=Path(os.environ.get('ARCHIVE',H.parent))/'web'
 NUM=re.compile(r'\d+(?:[.,:]\d+)*%?')
 
+ST='sherpa-onnx-supertonic-tts-int8-2026-03-06'
+def speaker(name):
+    """'st:5' = Supertonic speaker 5 (MIT licence, the default); any other name is a Kokoro voice. Returns say(text, speed) -> samples, rate."""
+    if not name.startswith('st:'):
+        k=model(); return lambda x,v:k.create(x,voice=name,speed=v,lang='en-gb' if name[0]=='b' else 'en-us')
+    import sherpa_onnx as S,tarfile
+    d=H/'models'; d.mkdir(exist_ok=True)
+    if not(d/ST).exists():
+        f,_=urllib.request.urlretrieve(f'https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{ST}.tar.bz2')
+        with tarfile.open(f) as z: z.extractall(d,filter='data')
+    n=lambda f:str(d/ST/f)
+    t=S.OfflineTts(S.OfflineTtsConfig(model=S.OfflineTtsModelConfig(supertonic=S.OfflineTtsSupertonicModelConfig(*[n(f+'.int8.onnx') for f in('duration_predictor','text_encoder','vector_estimator','vocoder')],n('tts.json'),n('unicode_indexer.bin'),n('voice.bin')),num_threads=2)))
+    def say(x,v):
+        g=S.GenerationConfig();g.sid=int(name[3:]);g.speed=v;g.num_steps=16;g.extra={'lang':'en'};a=t.generate(x,g);return np.array(a.samples,np.float32),a.sample_rate
+    return say
+
 def model():
     d=H/'models'; d.mkdir(exist_ok=True)
     for f in('kokoro-v1.0.onnx','voices-v1.0.bin'):
@@ -31,13 +47,14 @@ def silent(s):
 
 def voice(s):
     if all('dur' in l for l in s['lines']): return silent(s)
-    k=model(); t=.25; a=[np.zeros(int(.25*24000),np.float32)]; L=[]
+    say=speaker(s.get('voice','st:5')); t=.25; a=[]; L=[]
     for l in s['lines']:
-        x,r=k.create(l['say'],voice=s.get('voice','bm_george'),speed=1.08,lang='en-gb')
-        q=np.where(np.abs(x)>.01)[0]; x=x[max(0,q[0]-400):q[-1]+1200].astype(np.float32)
+        x,r=say(l['say'],l.get('speed',s.get("speed",1.06)))
+        if not a: a=[np.zeros(int(.25*r),np.float32)]
+        q=np.where(np.abs(x)>.01)[0]; x=x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32)
         L.append([round(t,3),round(len(x)/r,3),l.get('caption',l['say'])]); a+=[x,np.zeros(int(.28*r),np.float32)]; t+=len(x)/r+.28
-    a.append(np.zeros(int(1.1*24000),np.float32)); x=np.concatenate(a); sf.write(OUT/'voice.wav',x,24000)
-    json.dump({'lines':L,'dur':round(len(x)/24000,2)},open(OUT/'timing.json','w')); return L,len(x)/24000
+    a.append(np.zeros(int(1.1*r),np.float32)); x=np.concatenate(a); sf.write(OUT/'voice.wav',x,r)
+    json.dump({'lines':L,'dur':round(len(x)/r,2)},open(OUT/'timing.json','w')); return L,len(x)/r
 
 def check(s,L):
     """Every number on screen or in a caption must be a listed fact with a source."""

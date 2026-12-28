@@ -22,3 +22,4 @@
 - Views above were read on 28 Dec 19:00 from the profile pages in the browser (Instagram `/reels/`, TikTok profile). The two previews had 118 and 65 on Instagram, 149 (United) and 62 (Arsenal) on TikTok.
 - Owner, 28 Dec: the videos are too alike. Never two videos of the same type in a row; at most one in three uses the narrator with big numbers. New types without a narrator: `lines` with `dur`, `VIDEO.raw` (see the three 28 Dec folders).
 - Check a club's curve for gaps before a line video (Deportivo has no data 2018-2026). Captions must not give the answer away.
+- Owner, 28 Dec: the old narrator (Kokoro `bm_george`) sounded bad, and the voice must be free. New default: Supertonic speaker 5 (`st:5`, MIT licence), speed 1.06-1.1. Above 1.2 it swallows short sentences. Pocket TTS misread words. Waiting for his yes on the sound.
