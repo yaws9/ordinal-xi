@@ -11,7 +11,7 @@ def missing():
     for p in sorted(H.glob('videos/*/script.json')):
         s=json.loads(p.read_text())
         if s.get('voice')!='aiden': continue
-        for t in [x[1] for x in s.get('narr',[])]+[l['say'] for l in s['lines'] if l.get('say')]:
+        for t in [x[1] for x in s.get('narr',[])]+[l['say'] for l in s.get('lines',[]) if l.get('say')]:
             f=p.parent/'voice'/f'{key(t)}.flac'
             if not f.exists(): yield f,t
 def words(t): return re.findall(r'[a-z]+|\d+',t.lower().replace("'",''))
