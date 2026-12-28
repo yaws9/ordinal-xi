@@ -12,6 +12,8 @@ NUM=re.compile(r'\d+(?:[.,:]\d+)*%?')
 ST='sherpa-onnx-supertonic-tts-int8-2026-03-06'
 def speaker(name):
     """'st:5' = Supertonic speaker 5 (MIT licence, the default); any other name is a Kokoro voice. Returns say(text, speed) -> samples, rate."""
+    if name.startswith('files:'):  # recorded lines, in order: files:voice-lab/samples/city -> city-0.flac, city-1.flac ...
+        n=iter(range(999)); return lambda x,v:sf.read(H/f'{name[6:]}-{next(n)}.flac',dtype='float32')
     if not name.startswith('st:'):
         k=model(); return lambda x,v:k.create(x,voice=name,speed=v,lang='en-gb' if name[0]=='b' else 'en-us')
     import sherpa_onnx as S,tarfile
