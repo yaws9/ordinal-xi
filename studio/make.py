@@ -40,10 +40,18 @@ def curves(names):
     return {n:[[w,e/10] for w,e,*_ in json.load(open(WEB/f'history/clubs/{ids[n]}.json'))] for n in names}
 
 def silent(s):
-    """No narrator: every line gives its own length ("dur") and the pictures carry the text."""
+    """Fixed scene lengths: every line gives its own length ("dur") and the pictures carry the text."""
     t=0;L=[]
     for l in s['lines']: L.append([round(t,3),l['dur'],'']);t+=l['dur']
-    sf.write(OUT/'voice.wav',np.zeros(int(t*24000),np.float32),24000); json.dump({'lines':L,'dur':round(t,2)},open(OUT/'timing.json','w')); return L,t
+    v=np.zeros(int(t*24000),np.float32); r=24000; e=0
+    if s.get('narr'):  # spoken lines at fixed times over pictures that keep their own rhythm
+        say=speaker(s.get('voice','st:5')); v=None
+        for at,txt in s['narr']:
+            x,r=say(txt,s.get('speed',1.06)); q=np.where(np.abs(x)>.01)[0]; x=x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32)
+            if v is None: v=np.zeros(int(t*r),np.float32)
+            if at<e or at+len(x)/r>t: sys.exit(f'"{txt}" at {at}s does not fit: the line before ends at {e:.2f}s, it lasts {len(x)/r:.2f}s, the video ends at {t:.2f}s')
+            i=int(at*r); v[i:i+len(x)]+=x; e=at+len(x)/r; print(f'  {at:5.2f}-{e:5.2f} {txt}')
+    sf.write(OUT/'voice.wav',v,r); json.dump({'lines':L,'dur':round(t,2)},open(OUT/'timing.json','w')); return L,t
 
 def voice(s):
     if all('dur' in l for l in s['lines']): return silent(s)

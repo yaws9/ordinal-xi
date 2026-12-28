@@ -1,2 +1,77 @@
-{"title":"Who ruled world football? 50 years of No.1 clubs","type":"ranking race","caption":"50 years. Who was really the best the longest? 👇 #football #Liverpool #MUFC","music":[55,65.41,49,58.27],
-"facts":[{"values":["827","610","369","183","178"],"what":"weeks as the highest rated club since Dec 1976","source":"prep.py from web/history/clubs"},{"values":["50","25"],"what":"years covered and seconds of film","source":"prep.py"},{"values":["1"],"what":"No.1","source":"rank"}],"allow":["14"],"anyRating":true}
+{
+ "title": "Who ruled world football? 50 years of No.1 clubs",
+ "type": "ranking race",
+ "caption": "50 years. Who was really the best the longest? 👇 #football #Liverpool #MUFC",
+ "music": [
+  55,
+  65.41,
+  49,
+  58.27
+ ],
+ "facts": [
+  {
+   "values": [
+    "827",
+    "610",
+    "369",
+    "183",
+    "178"
+   ],
+   "what": "weeks as the highest rated club since Dec 1976",
+   "source": "prep.py from web/history/clubs"
+  },
+  {
+   "values": [
+    "50",
+    "25"
+   ],
+   "what": "years covered and seconds of film",
+   "source": "prep.py"
+  },
+  {
+   "values": [
+    "1"
+   ],
+   "what": "No.1",
+   "source": "rank"
+  }
+ ],
+ "allow": [
+  "14"
+ ],
+ "anyRating": true,
+ "narr": [
+  [
+   0.1,
+   "Fifty years. Who ruled world football?"
+  ],
+  [
+   3.4,
+   "The seventies and eighties? Mostly Liverpool."
+  ],
+  [
+   10,
+   "Then Manchester United take over."
+  ],
+  [
+   15.4,
+   "Chelsea and United trade the crown."
+  ],
+  [
+   18.2,
+   "Then comes Barcelona."
+  ],
+  [
+   21,
+   "After that, the crown keeps moving."
+  ],
+  [
+   24.2,
+   "Last stop, Arsenal."
+  ],
+  [
+   26.5,
+   "But most weeks at number one? Liverpool."
+  ]
+ ]
+}

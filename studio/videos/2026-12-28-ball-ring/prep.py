@@ -50,7 +50,7 @@ for seed in range(1,3000):
     if 20<ts[-1]<27 and ts[0]<6.5 and max(g[:-1])<5 and 2.5<g[-1]<7 and min(g)>.5: break
 else: raise SystemExit('no seed')
 end=ts[-1]+.0
-json.dump({'lines':[{'dur':round(end+4.6,2)}],'stills':['0.10',f'{OPEN+2:.2f}',f'{ts[3]+.4:.2f}',f'{ts[-2]+1:.2f}',f'{end+.5:.2f}',f'{end+3:.2f}'],'notes':notes,
+json.dump({'lines':[{'dur':round(end+5.7,2)}],'stills':['0.10',f'{OPEN+2:.2f}',f'{ts[3]+.4:.2f}',f'{ts[-2]+1:.2f}',f'{end+.5:.2f}',f'{end+3:.2f}'],'notes':notes,
  'cues':[['impact',t,.9] for t in ts]+[['tick',OPEN-.05,1],['ding',end+.35,1.3]],
  'data':{'frames':F,'outs':outs,'win':win,'end':end,'rad':RAD,'clubs':C,'elo':[round(e) for e in E],'open':OPEN,'start':START,'w':W,'hw':HW,'seed':seed}},open(H/'data.json','w'))
 print('seed',seed,'winner',C[win],'end',end,[(t,C[i][1]) for t,i in outs],list(zip([c[1] for c in C],[round(e) for e in E])))
