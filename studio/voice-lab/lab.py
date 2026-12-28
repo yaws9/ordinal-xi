@@ -1,8 +1,8 @@
-"""Compare free narrators on one text. python lab.py qwen|chatterbox|score  -> out/*.flac, out/scores.json"""
+"""Compare free narrators on one text. python lab.py qwen|chatterbox|score  -> samples/*.flac, samples/scores.json"""
 import sys,json,time
 from pathlib import Path
 import soundfile as sf
-H=Path(__file__).parent;O=H/'out';O.mkdir(exist_ok=True)
+H=Path(__file__).parent;O=H/'samples';O.mkdir(exist_ok=True)
 T=["Arsenal slipped up at Crystal Palace. One all.","This morning, they won the title in eighty-five percent of our simulated seasons. Tonight, it's eighty-two.","It's Leicester City. And Nottingham Forest!","So, just a blip? Or is the title race back on?"]
 def qwen():
     import torch;from qwen_tts import Qwen3TTSModel as Q
@@ -10,15 +10,17 @@ def qwen():
     kw=dict(device_map='cpu',dtype=torch.float32)
     m=Q.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice',**kw)
     for sp in('Ryan','Aiden'):
-        t=time.time();w,r=m.generate_custom_voice(text=' '.join(T),language='English',speaker=sp,instruct=I);sf.write(O/f'qwen-{sp.lower()}.flac',w[0],r);print(sp,len(w[0])/r,time.time()-t,flush=True)
+        torch.manual_seed(7);t=time.time();w,r=m.generate_custom_voice(text=' '.join(T),language='English',speaker=sp,instruct=I);sf.write(O/f'qwen-{sp.lower()}.flac',w[0],r);print(sp,len(w[0])/r,time.time()-t,flush=True)
+    for i,(_,x) in enumerate(json.load(open(H.parent/'videos/2026-12-29-man-city-fan/script.json'))['narr']):
+        torch.manual_seed(7);w,r=m.generate_custom_voice(text=x,language='English',speaker='Aiden',instruct=I);sf.write(O/f'city-{i}.flac',w[0],r);print('city',i,len(w[0])/r,flush=True)
     del m
     m=Q.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign',**kw)
-    for k,d in{'british':"Male British football presenter in his thirties, warm confident baritone, modern London accent, energetic and conversational, quick pace, studio quality recording.",'deep':"Male American sports documentary narrator, deep resonant voice, dramatic but natural, punchy delivery, brisk pace, studio quality recording."}.items():
-        t=time.time();w,r=m.generate_voice_design(text=' '.join(T),language='English',instruct=d);sf.write(O/f'design-{k}.flac',w[0],r);print(k,len(w[0])/r,time.time()-t,flush=True)
+    for k,d in{'deep':"Male American sports documentary narrator, deep resonant voice, dramatic but natural, punchy delivery, brisk pace, studio quality recording."}.items():
+        torch.manual_seed(7);t=time.time();w,r=m.generate_voice_design(text=' '.join(T),language='English',instruct=d);sf.write(O/f'design-{k}.flac',w[0],r);print(k,len(w[0])/r,time.time()-t,flush=True)
 def chatterbox():
     import torch,numpy as np;from chatterbox.tts import ChatterboxTTS
     m=ChatterboxTTS.from_pretrained(device='cpu')
-    for n,e,c in(('calm',.5,.5),('lively',.7,.35)):
+    for n,e,c in(('calm',.5,.5),):
         torch.manual_seed(7);t=time.time();w=[]
         for x in T: w+=[m.generate(x,exaggeration=e,cfg_weight=c).squeeze(0).numpy(),np.zeros(int(.2*m.sr),np.float32)]
         w=np.concatenate(w);sf.write(O/f'chatterbox-{n}.flac',w,m.sr);print(n,len(w)/m.sr,time.time()-t,flush=True)
