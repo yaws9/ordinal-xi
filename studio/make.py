@@ -22,7 +22,7 @@ def speaker(name):
     n=lambda f:str(d/ST/f)
     t=S.OfflineTts(S.OfflineTtsConfig(model=S.OfflineTtsModelConfig(supertonic=S.OfflineTtsSupertonicModelConfig(*[n(f+'.int8.onnx') for f in('duration_predictor','text_encoder','vector_estimator','vocoder')],n('tts.json'),n('unicode_indexer.bin'),n('voice.bin')),num_threads=2)))
     def say(x,v):
-        g=S.GenerationConfig();g.sid=int(name[3:]);g.speed=v;g.num_steps=16;g.extra={'lang':'en'};a=t.generate(x,g);return np.array(a.samples,np.float32),a.sample_rate
+        g=S.GenerationConfig();g.sid=int(name[3:]);g.speed=v;g.num_steps=24;g.extra={'lang':'en'};a=t.generate(x,g);return np.array(a.samples,np.float32),a.sample_rate
     return say
 
 def model():
@@ -39,6 +39,10 @@ def curves(names):
     for r in sorted(json.load(open(WEB/'peaks-clubs.json'))['rows'],key=lambda r:-r[3]): ids.setdefault(r[1],r[0])
     return {n:[[w,e/10] for w,e,*_ in json.load(open(WEB/f'history/clubs/{ids[n]}.json'))] for n in names}
 
+def level(x):
+    """Every line at the same loudness: the mean of its spoken parts at 0.1, so no name drops away."""
+    e=np.sqrt(np.convolve(x*x,np.ones(1200)/1200,'same')); return (x*.1/max(1e-6,np.sqrt((x[e>.02*max(1e-6,e.max())*10]**2).mean()))).astype(np.float32)
+
 def silent(s):
     """Fixed scene lengths: every line gives its own length ("dur") and the pictures carry the text."""
     t=0;L=[]
@@ -47,7 +51,7 @@ def silent(s):
     if s.get('narr'):  # spoken lines at fixed times over pictures that keep their own rhythm
         say=speaker(s.get('voice','st:5')); v=None
         for at,txt in s['narr']:
-            x,r=say(txt,s.get('speed',1.06)); q=np.where(np.abs(x)>.01)[0]; x=x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32)
+            x,r=say(txt,s.get('speed',1.06)); q=np.where(np.abs(x)>.01)[0]; x=level(x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32))
             if v is None: v=np.zeros(int(t*r),np.float32)
             if at<e or at+len(x)/r>t: sys.exit(f'"{txt}" at {at}s does not fit: the line before ends at {e:.2f}s, it lasts {len(x)/r:.2f}s, the video ends at {t:.2f}s')
             i=int(at*r); v[i:i+len(x)]+=x; e=at+len(x)/r; print(f'  {at:5.2f}-{e:5.2f} {txt}')
@@ -59,7 +63,7 @@ def voice(s):
     for l in s['lines']:
         x,r=say(l['say'],l.get('speed',s.get("speed",1.06)))
         if not a: a=[np.zeros(int(.25*r),np.float32)]
-        q=np.where(np.abs(x)>.01)[0]; x=x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32)
+        q=np.where(np.abs(x)>.01)[0]; x=level(x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32))
         L.append([round(t,3),round(len(x)/r,3),l.get('caption',l['say'])]); a+=[x,np.zeros(int(.28*r),np.float32)]; t+=len(x)/r+.28
     a.append(np.zeros(int(1.1*r),np.float32)); x=np.concatenate(a); sf.write(OUT/'voice.wav',x,r)
     json.dump({'lines':L,'dur':round(len(x)/r,2)},open(OUT/'timing.json','w')); return L,len(x)/r
@@ -102,8 +106,11 @@ def bed(dur,roots,rng=np.random.default_rng(11)):
 def mix(s,L,out):
     def fxw(n):
         d,r=sf.read(H/f'sfx/{n}.wav',always_2d=True);d=d.mean(1);return d if r==SR else resample_poly(d,SR,r)
-    v,r=sf.read(OUT/'voice.wav');v=resample_poly(v,SR,r);N=len(v);v=v/max(np.abs(v).max(),1e-6)*.8
-    env=np.convolve(np.abs(v)[::480],np.ones(25)/25,'same');duck=1-.45*np.clip(np.interp(np.arange(N),np.arange(len(env))*480,env)/.06,0,1)
+    # voice: rumble and boxiness out, presence in, hiss tamed, even level, a touch of room
+    ff=lambda i,o,f:subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i',str(OUT/i),'-af',f,'-c:a','pcm_f32le',str(OUT/o)],check=True)
+    ff('voice.wav','voice2.wav',f'aresample={SR},highpass=f=85,equalizer=f=320:t=q:w=1.1:g=-2.5,equalizer=f=3400:t=q:w=1:g=2.5,highshelf=f=9000:g=2,deesser=i=0.35,acompressor=threshold=0.09:ratio=3:attack=6:release=120:makeup=1.6,aecho=1:0.9:23|37:0.05|0.035')
+    v,_=sf.read(OUT/'voice2.wav');v=v if v.ndim==1 else v.mean(1);N=len(v);v=v/max(np.abs(v).max(),1e-6)*.85
+    env=np.convolve(np.abs(v)[::480],np.ones(25)/25,'same');talk=np.clip(np.interp(np.arange(N),np.arange(len(env))*480,env)/.04,0,1);duck=1-.72*talk
     fx=np.zeros(N)
     def add(k,t,g):
         p=int(max(0,t)*SR);w=fxw(k)[:max(0,N-p)];fx[p:p+len(w)]+=w*g*.38
@@ -113,9 +120,12 @@ def mix(s,L,out):
     for k,t,g in s.get('cues',[]):add(k,t,g)
     for t,f,g in s.get('notes',[]):
         q=np.arange(int(.5*SR))/SR;w=(np.sin(2*np.pi*f*q)+.35*np.sin(2*np.pi*f*2.76*q)*np.exp(-q*18))*np.exp(-q*9)*np.minimum(1,q/.002);p=int(t*SR);w=w[:max(0,N-p)];fx[p:p+len(w)]+=w*g
-    x=v+bed(N/SR,s.get('music',[55,43.65,49,41.2]))*.3*duck+fx;x[-SR//2:]*=np.linspace(1,0,SR//2)
+    x=v+bed(N/SR,s.get('music',[55,43.65,49,41.2]))*.3*duck+fx*(1-.5*talk);x[-SR//2:]*=np.linspace(1,0,SR//2)
     sf.write(OUT/'mix.wav',np.column_stack([x,x]).astype(np.float32),SR,subtype='FLOAT')
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(OUT/'v.mp4'),'-i',str(OUT/'mix.wav'),'-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=9,aresample=48000','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',str(out)],check=True)
+    # one fixed gain to -14 LUFS and a limiter; the automatic mode moved the level up and down
+    m=subprocess.run(['ffmpeg','-nostdin','-i',str(OUT/'mix.wav'),'-af','loudnorm=I=-14:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
+    g=-14-float(json.loads(m[m.rindex('{'):])['input_i'])
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(OUT/'v.mp4'),'-i',str(OUT/'mix.wav'),'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={g:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false,aresample=48000','-c:a','aac','-b:a','256k','-shortest','-movflags','+faststart',str(out)],check=True)
 
 if __name__=='__main__':
     slug=sys.argv[1]; d=H/'videos'/slug; s=json.load(open(d/'script.json')); s={**s,**(json.load(open(d/'data.json')) if (d/'data.json').exists() else {})}; shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
