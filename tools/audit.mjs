@@ -87,8 +87,15 @@ for (const [id, , c] of teams) if (Object.values(LEAGUES).includes(c)) {
   const m = read(`web/matches/clubs/${id}.json`).filter(x => x[2] === c);
   if (m.length) lastArchive[c] = [lastArchive[c], m.at(-1)[0]].filter(Boolean).sort().at(-1);
 }
-// Official breaks only, each with its league source: [first day, last day] without a matchday.
-const BREAKS = {france: [['2026-12-14', '2027-01-01']]};  // LFP: break after matchday 14 (12 Dec), back the weekend of 2 Jan — https://ligue1.com/fr/articles/l1_article_5284-ligue-1-mcdonald-s-le-calendrier-de-la-saison-26-27
+// Published breaks only, each with its source: [first day, last day] without a matchday.
+const BREAKS = {
+  france: [['2026-12-14', '2027-01-01']],  // LFP: break after matchday 14 (12 Dec), back the weekend of 2 Jan — https://ligue1.com/fr/articles/l1_article_5284-ligue-1-mcdonald-s-le-calendrier-de-la-saison-26-27
+  // Read in the press, 28 Dec 2026 (the leagues' own pages did not load):
+  germany: [['2026-12-21', '2027-01-07']], // back 8 Jan — https://ca.sports.yahoo.com/news/kick-off-winter-break-relegation-110400414.html
+  italy: [['2026-12-21', '2027-01-01']],   // back 2 Jan — https://www.cornertv.it/serie-a-pausa-natalizia-quando-riparte/
+  spain: [['2026-12-22', '2027-01-01']],   // back 2 Jan — https://www.footgoal.co/blog-posts-es/calendario-laliga-2026-27-las-38-jornadas-fechas-paron-navideno-clasicos-copa-del-rey-supercopa
+  turkey: [['2026-12-22', '2027-01-14']],  // back 15 Jan — https://www.haberts.com/tff-2026-2027-sezon-takvimini-acikladi
+};
 const weekend = [];
 for (const c of Object.values(LEAGUES)) {
   for (let t = Date.parse(lastArchive[c]) + DAY; t <= now - DAY; t += DAY) {

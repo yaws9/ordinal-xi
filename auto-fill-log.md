@@ -10,6 +10,7 @@ En yeni çalışma üstte; son 30 çalışma tutulur.
 - **Açık:** Atlas 18 ve 26 Temmuz (geçici Omar Flores, tek kaynak); Toluca 3 ve 6 Aralık (Mohamed'in yönettiğini söyleyen maç sonrası kaynak yok).
 - **Bulgu:** arşivde Meksika Apertura 2026 çeyrek finalinden Toluca–Atlas ve León–Cruz Azul eşleşmeleri (4 maç, Kasım sonu) yok.
 - **Denetim:** önceki koşunun tek hatası (27 Aralık 21:35 UTC) sağlayıcının dakikalık istek sınırıydı; veri hatası değil.
+- **Yayın sonrası denetimde çıkan iki uyarı giderildi:** Almanya, İtalya, İspanya ve Türkiye'nin kış arası tarihleri `tools/audit.mjs` içine eklendi (ligler ara verdi, eksik maç yok); Ipswich için sağlayıcı hâlâ O'Neil gösteriyor (`providerLag`).
 
 ## 2026-12-25 — Season 2026-27 coaches: Scotland, Austria, Denmark, Switzerland, Poland, Norway, Sweden, Czech Republic
 - **553 empty matches filled, 11 wrong ones corrected, two sources each (`coach-merges.json` spans).** The run of 24 Dec had filled 385 of the same matches on its own; both agreed on every coach except the Djurgården job share. No empty coach rows are left for these leagues since July 2026.
