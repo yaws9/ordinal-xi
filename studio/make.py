@@ -12,8 +12,13 @@ NUM=re.compile(r'\d+(?:[.,:]\d+)*%?')
 ST='sherpa-onnx-supertonic-tts-int8-2026-03-06'
 def speaker(name):
     """'st:5' = Supertonic speaker 5 (MIT licence, the default); any other name is a Kokoro voice. Returns say(text, speed) -> samples, rate."""
-    if name.startswith('files:'):  # recorded lines, in order: files:voice-lab/samples/city -> city-0.flac, city-1.flac ...
-        n=iter(range(999)); return lambda x,v:sf.read(H/f'{name[6:]}-{next(n)}.flac',dtype='float32')
+    if name=='aiden':  # recorded on a runner by narrate.py; the default for every video
+        from narrate import key
+        def rec(x,v):
+            f=D/'voice'/f'{key(x)}.flac'
+            if not f.exists(): sys.exit(f'not recorded yet: "{x}". Push script.json, wait for the narrate workflow, pull.')
+            return sf.read(f,dtype='float32')
+        return rec
     if not name.startswith('st:'):
         k=model(); return lambda x,v:k.create(x,voice=name,speed=v,lang='en-gb' if name[0]=='b' else 'en-us')
     import sherpa_onnx as S,tarfile
@@ -51,7 +56,7 @@ def silent(s):
     for l in s['lines']: L.append([round(t,3),l['dur'],'']);t+=l['dur']
     v=np.zeros(int(t*24000),np.float32); r=24000; e=0
     if s.get('narr'):  # spoken lines at fixed times over pictures that keep their own rhythm
-        say=speaker(s.get('voice','st:5')); v=None
+        say=speaker(s['voice']); v=None
         for at,txt in s['narr']:
             x,r=say(txt,s.get('speed',1.06)); q=np.where(np.abs(x)>.01)[0]; x=level(x[max(0,q[0]-r//60):q[-1]+r//20].astype(np.float32))
             if v is None: v=np.zeros(int(t*r),np.float32)
@@ -61,7 +66,7 @@ def silent(s):
 
 def voice(s):
     if all('dur' in l for l in s['lines']): return silent(s)
-    say=speaker(s.get('voice','st:5')); t=.25; a=[]; L=[]
+    say=speaker(s['voice']); t=.25; a=[]; L=[]
     for l in s['lines']:
         x,r=say(l['say'],l.get('speed',s.get("speed",1.06)))
         if not a: a=[np.zeros(int(.25*r),np.float32)]
@@ -130,7 +135,7 @@ def mix(s,L,out):
     subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(OUT/'v.mp4'),'-i',str(OUT/'mix.wav'),'-map','0:v','-map','1:a','-c:v','copy','-af',f'volume={g:.2f}dB,alimiter=limit=0.84:attack=3:release=60:level=false,aresample=48000','-c:a','aac','-b:a','256k','-shortest','-movflags','+faststart',str(out)],check=True)
 
 if __name__=='__main__':
-    slug=sys.argv[1]; d=H/'videos'/slug; s=json.load(open(d/'script.json')); s={**s,**(json.load(open(d/'data.json')) if (d/'data.json').exists() else {})}; shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
+    slug=sys.argv[1]; D=d=H/'videos'/slug; s=json.load(open(d/'script.json')); s={**s,**(json.load(open(d/'data.json')) if (d/'data.json').exists() else {})}; shutil.rmtree(OUT,ignore_errors=True); OUT.mkdir()
     shutil.copy(d/'video.js',OUT/'video.js'); json.dump({**curves(s.get('clubs',[])),**s.get('data',{})},open(OUT/'data.json','w'))
     L,dur=voice(s); err=check(s,L)
     if err: sys.exit('NUMBER CHECK FAILED\n'+'\n'.join(err))

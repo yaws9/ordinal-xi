@@ -1,0 +1,25 @@
+# Media branch only: records the narrator lines that a pushed script.json still misses. See studio/narrate.py.
+name: narrate
+on:
+  push:
+    branches: [social-videos]
+    paths: ['studio/videos/*/script.json']
+permissions:
+  contents: write   # commits the recordings to this branch
+concurrency: narrate
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: social-videos, sparse-checkout: studio }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: |
+          python studio/narrate.py list | tee /tmp/n; grep -q '^0 ' /tmp/n && exit 0
+          sudo apt-get update -q >/dev/null; sudo apt-get install -yq sox ffmpeg >/dev/null
+          pip install -q --extra-index-url https://download.pytorch.org/whl/cpu torch torchaudio qwen-tts faster-whisper librosa soundfile
+          python studio/narrate.py make
+          git config user.name "Ordinal XI media"; git config user.email "noreply@anthropic.com"
+          git add studio/videos && git commit -qm "Narrator lines" && git pull -q --rebase origin social-videos && git push -q origin HEAD:social-videos
