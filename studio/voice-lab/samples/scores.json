@@ -1,0 +1,77 @@
+{
+ "bm_george": {
+  "mos": 4.35,
+  "sec": 12.5,
+  "text": "Arsenal slipped up at Crystal Palace. Won all. This morning, they won the title in 85% of our simulated seasons. Tonight, it's 82. So, just a blip. Or is the race back on?"
+ },
+ "s5": {
+  "mos": 4.43,
+  "sec": 13.7,
+  "text": "Arsenal slipped up at Crystal Palace, won all. This morning they won the title in 85% of our simulated seasons. Tonight it's 82. So just a blip? Or is the race back on?"
+ },
+ "chatterbox-calm": {
+  "mos": 4.14,
+  "sec": 15.0,
+  "text": "Arsenal slipped up at Crystal Palace, won all. This morning, they won the title in 85% of our simulated seasons. Tonight, it's 82. It's Leicester City, and Nottingham Forest. So, just a blip? Or is the title race back on?"
+ },
+ "city-0": {
+  "mos": 4.43,
+  "sec": 3.2,
+  "text": "Being a Man City fan based on real numbers"
+ },
+ "city-1": {
+  "mos": 4.33,
+  "sec": 2.2,
+  "text": "77. Life is good."
+ },
+ "city-2": {
+  "mos": 4.5,
+  "sec": 2.8,
+  "text": "98, the third tier, rock bottom."
+ },
+ "city-3": {
+  "mos": 4.45,
+  "sec": 2.2,
+  "text": "A year later, up on penalties."
+ },
+ "city-4": {
+  "mos": 4.45,
+  "sec": 2.9,
+  "text": "2008, hang on, are we rich?"
+ },
+ "city-5": {
+  "mos": 4.49,
+  "sec": 2.9,
+  "text": "2012 Premier League champions"
+ },
+ "city-6": {
+  "mos": 4.4,
+  "sec": 2.1,
+  "text": "2023. They win the treble!"
+ },
+ "city-7": {
+  "mos": 4.48,
+  "sec": 3.0,
+  "text": "And now, second, four points off the top."
+ },
+ "city-8": {
+  "mos": 4.43,
+  "sec": 1.8,
+  "text": "City fans, how are you feeling?"
+ },
+ "design-deep": {
+  "mos": 4.42,
+  "sec": 13.3,
+  "text": "Arsenal slipped up at Crystal Palace, won all. This morning, they won the title in 85% of our simulated seasons. Tonight, it's 82, it's Leicester City and Nottingham Forest. So, just a blip, or is the title race back on?"
+ },
+ "qwen-aiden": {
+  "mos": 4.45,
+  "sec": 16.8,
+  "text": "Arsenal slipped up at Crystal Palace. Do you want all? This morning they won the title in 85% of our simulated seasons. Tonight it's 82, it's Leicester City, and Nottingham Forest. So, just a blip? Or is the title race back on?"
+ },
+ "qwen-ryan": {
+  "mos": 4.26,
+  "sec": 18.9,
+  "text": "Arsenal slipped up at Crystal Palace won all. This morning they won the title in 85% of our simulated seasons. Tonight it's 82, it's Leicester City and Nottingham Forest. So just a blip? Or is the title race back on?"
+ }
+}
