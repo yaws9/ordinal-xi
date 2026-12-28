@@ -4,7 +4,7 @@
 | waiting for yes | Last club in the ring | ball ring | | random draw; no narrator |
 | waiting for yes | Guess the club, three rounds | guess the club | | no narrator |
 | waiting for yes | Who ruled world football? | ranking race | | no narrator; data to 14 Dec |
-| waiting for yes (planned 28 Dec 19:00) | Best goal difference in the league: Brighton | level ladder | | expires at Tottenham v Brighton, 29 Dec 19:30 GMT |
+| 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | | X left to the owner |
 | 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 117 / 216 / / | not on X |
 | 27 Dec 21:45 | Man United 2-0 Forest: safe now? | after the match | 26 / 81 / / | not on X |
 | 27 Dec 17:20 | What is Ordinal XI | intro | 119 / 83 / / | not on X |
@@ -17,6 +17,7 @@
 - Two clubs are called Liverpool in the archive; `make.py` takes the one with the higher peak.
 - The live feed can stop minutes before full time when the data provider limits us; it recovers at the next try (`nextAttempt` in the feed). Plan about 30 minutes from the final whistle to the video.
 - 28 Dec: post numbers could not be read in the daily run; the views column stays empty until they can. `live.sh` fails as a whole when one path gives 404 (a sim that does not exist): ask only for known ones.
+- A yes that arrives at the planned minute is refused as "in the past": clear the time in the draft, then publish.
 - Next subjects: Man City's gap to Arsenal after round 18 (29-30 Dec), Hull City in the top half, the relegation fight around Palace, Coventry and Ipswich.
 - Views above were read on 28 Dec 19:00 from the profile pages in the browser (Instagram `/reels/`, TikTok profile). The two previews had 118 and 65 on Instagram, 149 (United) and 62 (Arsenal) on TikTok.
 - Owner, 28 Dec: the videos are too alike. Never two videos of the same type in a row; at most one in three uses the narrator with big numbers. New types without a narrator: `lines` with `dur`, `VIDEO.raw` (see the three 28 Dec folders).
