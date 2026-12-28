@@ -10,10 +10,10 @@ One coordinator session a day does the run. Videos are in English.
 - Never change `main` from here: a push there publishes the site.
 
 ## Daily run (in this order)
-1. **News desk.** Read `LOG.md`. Get the day's fixtures and simulations with `studio/live.sh`. Look for one subject a fan talks about today: big matches, table shocks, records, yesterday's upsets, derbies. At most 5 searches. Choose ONE video (two on a day with two really big matches). Do not repeat a club within 3 days unless it is news.
-2. **Studio.** `studio/videos/<date>-<slug>/script.json` + `video.js`; copy the newest video as the start. 15 to 35 seconds. The first frame already shows the hook. One idea per line, at most 8 lines, the last line asks the viewer something. Then `python3 make.py SLUG --check`, look at `out/sheet.jpg`, fix, and render once.
+1. **News desk.** Read `LOG.md`. Get the day's fixtures and simulations with `studio/live.sh`. Look for one subject a fan talks about today: big matches, table shocks, records, yesterday's upsets, derbies. At most 5 searches. Choose TWO or THREE videos of different types (one tied to a match, the others timeless), only as many as pass Control. A weak video is worse than none. Do not repeat a club within 3 days unless it is news.
+2. **Studio.** `studio/videos/<date>-<slug>/script.json` + `video.js`; copy the newest video as the start. 15 to 35 seconds. The first frame already shows the hook. One idea per line, at most 8 lines, the last line asks the viewer something. Every video has the narrator (`st:5`): `lines` with `say`, or for a film with its own rhythm `lines` with `dur` plus `narr` [[second, text]]. Names it misreads are written by sound (Lester). Then `python3 make.py SLUG --check`, look at `out/sheet.jpg`, fix, and render once.
 3. **Control.** A separate agent that has not seen the work. Give it only the video folder, the sheet, the caption and the section "Control" below. It answers pass or fail with reasons. Fix a fail and check again; after two fails drop the subject and say so.
-4. **Publishing.** Push the mp4 to this branch, import its raw URL, make the draft, send the owner the video, caption and time, and ask. Instagram, TikTok and Facebook only; he uploads to X himself, so give him the X caption with the video. After his yes: publish, wait, open the links and check them. At least an hour between two posts on one account; previews before kick-off.
+4. **Publishing.** Push the mp4 to this branch, import its raw URL, make the draft, send the owner the video, caption and time, and ask. Instagram, TikTok and Facebook only; he uploads to X himself, so give him the X caption with the video. After his yes: publish, wait, open the links and check them. Posting times: about 13:00, 17:00 and 20:30 Istanbul, at least 3 hours apart, at most 3 a day on Instagram and TikTok and 2 a day on Facebook (count what is already scheduled in `LOG.md`). Same caption or same picture never twice. Previews before kick-off. If views per post fall two weeks in a row, go back to one a day and say so.
 5. **Measurement.** Read views, likes, comments and shares of the last 7 days' posts into `LOG.md`. No conclusions from fewer than 5 posts of a type.
 6. Commit and push this branch.
 
@@ -30,4 +30,4 @@ Fail the video if any answer is no. Recompute, do not trust the script.
 ## Types
 1 level ladder · 2 guess the club · 3 fan mood · 4 ranking race · 5 map · 6 fallen giants · 7 rivalry · 8 great fall · 9 match preview · 10 after the match · 11 ball ring (random draw, comments pick the clubs)
 
-Vary them: never the same type twice in a row, and at most one in three with the narrator and big numbers.
+Vary them: never the same type twice in a row, and at most one in three in the old look (face, big numbers, captions).

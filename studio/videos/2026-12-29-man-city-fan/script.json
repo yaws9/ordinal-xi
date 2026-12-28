@@ -1,0 +1,168 @@
+{
+ "title": "Being a Man City fan",
+ "type": "fan mood",
+ "caption": "From the third tier to a treble. How are you feeling now, City fans? 👇 #MCFC #PremierLeague",
+ "music": [
+  55,
+  65.41,
+  49,
+  58.27
+ ],
+ "clubs": [
+  "Manchester City"
+ ],
+ "lines": [
+  {
+   "dur": 30.4
+  }
+ ],
+ "stills": [
+  "0.10",
+  "5.00",
+  "8.60",
+  "11.80",
+  "14.80",
+  "18.40",
+  "21.80",
+  "25.50",
+  "28.50"
+ ],
+ "narr": [
+  [
+   0.1,
+   "Being a Man City fan, based on real numbers."
+  ],
+  [
+   3.7,
+   "Seventy-seven. Life is good."
+  ],
+  [
+   6.7,
+   "Ninety-eight. The third tier. Rock bottom."
+  ],
+  [
+   10.6,
+   "A year later, up. On penalties."
+  ],
+  [
+   13.6,
+   "Two thousand and eight. Hang on, are we rich?"
+  ],
+  [
+   17.1,
+   "Twenty twelve. Premier League champions!"
+  ],
+  [
+   20.9,
+   "Twenty twenty-three. The treble!"
+  ],
+  [
+   23.8,
+   "And now? Second. Four points off the top."
+  ],
+  [
+   27.2,
+   "So, City fans, how are you feeling?"
+  ]
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.4,
+   0.6
+  ],
+  [
+   "whoosh",
+   6.3,
+   0.6
+  ],
+  [
+   "impact",
+   7.2,
+   1
+  ],
+  [
+   "whoosh",
+   10.2,
+   0.6
+  ],
+  [
+   "ding",
+   11.2,
+   1
+  ],
+  [
+   "whoosh",
+   13.2,
+   0.6
+  ],
+  [
+   "ding",
+   14.2,
+   1
+  ],
+  [
+   "whoosh",
+   16.7,
+   0.6
+  ],
+  [
+   "impact",
+   17.6,
+   1
+  ],
+  [
+   "whoosh",
+   20.5,
+   0.6
+  ],
+  [
+   "ding",
+   21.2,
+   1.2
+  ],
+  [
+   "whoosh",
+   23.4,
+   0.6
+  ],
+  [
+   "tick",
+   24.2,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1977",
+    "1998",
+    "1999",
+    "2008",
+    "2012",
+    "2023",
+    "2026"
+   ],
+   "what": "third tier 1998; play-off win over Gillingham on penalties 1999; takeover 2008; title with a stoppage-time winner 2012; treble 2023",
+   "source": "https://www.mancity.com/history",
+   "second": "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+  },
+  {
+   "values": [
+    "4"
+   ],
+   "what": "Arsenal 38 points, City 34, both after 17 games",
+   "source": "/api/db/sim/39 teams[].points, 28 Dec"
+  }
+ ],
+ "allow": [
+  "1976",
+  "1980",
+  "1990",
+  "2000",
+  "2010",
+  "2020",
+  "28"
+ ],
+ "anyRating": true
+}

@@ -1,9 +1,10 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
-| waiting for yes | Last club in the ring | ball ring | | random draw; no narrator |
-| waiting for yes | Guess the club, three rounds | guess the club | | no narrator |
-| waiting for yes | Who ruled world football? | ranking race | | no narrator; data to 14 Dec |
+| 28 Dec 21:27 | Last club in the ring | ball ring | | random draw |
+| scheduled 29 Dec 13:00 | Guess the club, three rounds | guess the club | | |
+| waiting for yes (planned 29 Dec 17:30) | Being a Man City fan | fan mood | | expires at Tottenham v Brighton, 29 Dec 19:30 GMT |
+| scheduled 30 Dec 13:00 | Who ruled world football? | ranking race | | data to 14 Dec |
 | 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | | X left to the owner |
 | 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 117 / 216 / / | not on X |
 | 27 Dec 21:45 | Man United 2-0 Forest: safe now? | after the match | 26 / 81 / / | not on X |
@@ -20,6 +21,6 @@
 - A yes that arrives at the planned minute is refused as "in the past": clear the time in the draft, then publish.
 - Next subjects: Man City's gap to Arsenal after round 18 (29-30 Dec), Hull City in the top half, the relegation fight around Palace, Coventry and Ipswich.
 - Views above were read on 28 Dec 19:00 from the profile pages in the browser (Instagram `/reels/`, TikTok profile). The two previews had 118 and 65 on Instagram, 149 (United) and 62 (Arsenal) on TikTok.
-- Owner, 28 Dec: the videos are too alike. Never two videos of the same type in a row; at most one in three uses the narrator with big numbers. New types without a narrator: `lines` with `dur`, `VIDEO.raw` (see the three 28 Dec folders).
+- Owner, 28 Dec: the videos are too alike. Never two videos of the same type in a row. New look: `lines` with `dur`, `VIDEO.raw`, `narr` for the voice (see the three 28 Dec folders).
 - Check a club's curve for gaps before a line video (Deportivo has no data 2018-2026). Captions must not give the answer away.
-- Owner, 28 Dec: the old narrator (Kokoro `bm_george`) sounded bad, and the voice must be free. New default: Supertonic speaker 5 (`st:5`, MIT licence), speed 1.06-1.1. Above 1.2 it swallows short sentences. Pocket TTS misread words. Waiting for his yes on the sound.
+- Owner, 28 Dec: the old narrator (Kokoro `bm_george`) sounded bad, and the voice must be free. New default: Supertonic speaker 5 (`st:5`, MIT licence), speed 1.06-1.1. Above 1.2 it swallows short sentences. Pocket TTS misread words. He likes it; every video gets it. He also wants more videos a day, short of looking like spam.
