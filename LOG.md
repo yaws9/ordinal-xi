@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | 28 Dec 21:27 | Last club in the ring | ball ring | | random draw |
 | scheduled 29 Dec 13:00 | Guess the club, three rounds | guess the club | | |
-| scheduled 29 Dec 17:30 | Being a Man City fan | fan mood | | expires at Tottenham v Brighton, 29 Dec 19:30 GMT |
+| 29 Dec 01:35 | Being a Man City fan | fan mood | | new narrator |
 | scheduled 30 Dec 13:00 | Who ruled world football? | ranking race | | data to 14 Dec |
 | 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | | X left to the owner |
 | 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 117 / 216 / / | not on X |
@@ -24,4 +24,4 @@
 - Owner, 28 Dec: the videos are too alike. Never two videos of the same type in a row. New look: `lines` with `dur`, `VIDEO.raw`, `narr` for the voice (see the three 28 Dec folders).
 - Check a club's curve for gaps before a line video (Deportivo has no data 2018-2026). Captions must not give the answer away.
 - Owner, 28 Dec: the old narrator (Kokoro `bm_george`) sounded bad, and the voice must be free. New default: Supertonic speaker 5 (`st:5`, MIT licence), speed 1.06-1.1. Above 1.2 it swallows short sentences. Pocket TTS misread words. He likes it; every video gets it. He also wants more videos a day, short of looking like spam.
-- Owner, 28 Dec 22:58: the new narrator is still not good enough. The mix was fixed (even lines, music further down under speech, one fixed gain); a more natural voice is an open decision.
+- Owner, 28 Dec 22:58: the new narrator is still not good enough. The mix was fixed (even lines, music further down under speech, one fixed gain); he then chose Qwen3-TTS "Aiden" (Apache 2.0) from samples, see `studio/narrate.py`. The automatic naturalness score could not tell liked from disliked voices, so his ear decides. It misreads now and then in long passages: record line by line and read back.
