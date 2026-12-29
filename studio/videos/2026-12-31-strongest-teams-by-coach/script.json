@@ -12,7 +12,7 @@
   ],
   [
    5.8,
-   "Zidane."
+   "Zee-dahn."
   ],
   [
    8.2,
@@ -36,11 +36,11 @@
   ],
   [
    20.2,
-   "And Guardiola, on top."
+   "And Gwar-dee-ola, on top."
   ],
   [
    23.6,
-   "No Ferguson? He is twelfth."
+   "No Ferguson? He comes twelfth."
   ],
   [
    26.6,
@@ -50,18 +50,94 @@
  "voice": "aiden",
  "lines": [
   {
-   "dur": 29
+   "dur": 29.6
   }
  ],
- "try": [
-  "Mooreen-yo.",
-  "Joe-zay Mooreen-yo.",
-  "Zee-dahn.",
-  "Val-vair-day. Really.",
-  "An-cheh-lotty.",
-  "Yoorgen Klopp.",
-  "Loo-ees En-ree-kay!",
-  "And Gwar-dee-ola, on top.",
-  "No Ferguson? He comes twelfth."
+ "caption": "Which coach had the strongest team since 1976? Who is missing? 👇 #football #ChampionsLeague",
+ "stills": [
+  "0.10",
+  "4.60",
+  "7.00",
+  "9.40",
+  "14.20",
+  "16.60",
+  "21.80",
+  "24.00",
+  "28.80"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.2,
+   0.45
+  ],
+  [
+   "whoosh",
+   5.6,
+   0.45
+  ],
+  [
+   "whoosh",
+   8.0,
+   0.45
+  ],
+  [
+   "whoosh",
+   10.399999999999999,
+   0.45
+  ],
+  [
+   "whoosh",
+   12.8,
+   0.45
+  ],
+  [
+   "whoosh",
+   15.2,
+   0.45
+  ],
+  [
+   "whoosh",
+   17.599999999999998,
+   0.45
+  ],
+  [
+   "whoosh",
+   20.0,
+   0.45
+  ],
+  [
+   "impact",
+   20.3,
+   1
+  ],
+  [
+   "whoosh",
+   22.4,
+   0.6
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "100",
+    "20"
+   ],
+   "what": "strongest weekly rating of a coach’s club during his spell, minus the average of that year’s 20 best clubs",
+   "source": "web/coach-data/ranking-clubs.json, best; prep-newyear.py"
+  }
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "28"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
  ]
 }

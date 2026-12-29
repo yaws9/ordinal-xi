@@ -34,12 +34,94 @@
  "voice": "aiden",
  "lines": [
   {
-   "dur": 29
+   "dur": 28.6
   }
  ],
- "try": [
-  "Three. Real Madrid lose at home!",
-  "And number one. Owgs-boorg, in Munich.",
-  "Which shock did we miss?"
+ "caption": "The 5 biggest shocks of 2026. Which one did you see coming? 👇 #football #ChampionsLeague",
+ "stills": [
+  "0.60",
+  "4.90",
+  "6.00",
+  "10.60",
+  "14.00",
+  "19.50",
+  "22.80",
+  "24.50",
+  "27.80"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.3,
+   0.6
+  ],
+  [
+   "whoosh",
+   7.7,
+   0.6
+  ],
+  [
+   "whoosh",
+   12.100000000000001,
+   0.6
+  ],
+  [
+   "whoosh",
+   16.5,
+   0.6
+  ],
+  [
+   "whoosh",
+   20.900000000000002,
+   0.6
+  ],
+  [
+   "impact",
+   5.3,
+   1
+  ],
+  [
+   "impact",
+   9.7,
+   1
+  ],
+  [
+   "impact",
+   14.100000000000001,
+   1
+  ],
+  [
+   "impact",
+   18.5,
+   1
+  ],
+  [
+   "impact",
+   22.900000000000002,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "5",
+    "20"
+   ],
+   "what": "lowest chance before kick-off that still won, top 5 leagues and Champions League, 2026 to 20 Dec",
+   "source": "web/matches/clubs field 8; prep-newyear.py"
+  }
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "28"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
  ]
 }

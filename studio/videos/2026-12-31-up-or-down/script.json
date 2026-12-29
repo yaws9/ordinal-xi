@@ -78,8 +78,90 @@
  "voice": "aiden",
  "lines": [
   {
-   "dur": 29
+   "dur": 30.2
   }
  ],
- "try": []
+ "caption": "2026: did your club go up or down? 👇 #PremierLeague #LaLiga #football",
+ "stills": [
+  "0.10",
+  "4.00",
+  "5.60",
+  "8.60",
+  "11.20",
+  "17.00",
+  "20.00",
+  "25.90",
+  "29.40"
+ ],
+ "cues": [
+  [
+   "tick",
+   4.75,
+   1
+  ],
+  [
+   "tick",
+   7.65,
+   1
+  ],
+  [
+   "tick",
+   10.55,
+   1
+  ],
+  [
+   "tick",
+   13.45,
+   1
+  ],
+  [
+   "tick",
+   16.35,
+   1
+  ],
+  [
+   "tick",
+   19.25,
+   1
+  ],
+  [
+   "tick",
+   22.15,
+   1
+  ],
+  [
+   "tick",
+   25.05,
+   1
+  ],
+  [
+   "impact",
+   25.2,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1",
+    "29",
+    "2026"
+   ],
+   "what": "rating on 1 Jan 2026 against the live rating on 29 Dec 2026",
+   "source": "web/history/clubs, /api/db/sim teams[].elo; prep-newyear.py"
+  }
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "28"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ]
 }

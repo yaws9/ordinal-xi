@@ -1,9 +1,10 @@
 // Midnight: 3, 2, 1, fireworks, then one champion per league with the odds of our model.
-const T0=7.9,P=2.8,R=D.rows,ez=e=>{e=cl(e);return e*e*(3-2*e)},FC=['#FFE14D','#FF5A4E','#5BC0FF','#3DDC84','#FF9BE0','#FFFFFF'];
+for(const[k,g]of[['R',()=>D.rows],['N',()=>D.rows.length]])Object.defineProperty(window,k,{get:g}); // data arrives after this file
+const T0=7.9,P=2.8,ez=e=>{e=cl(e);return e*e*(3-2*e)},FC=['#FFE14D','#FF5A4E','#5BC0FF','#3DDC84','#FF9BE0','#FFFFFF'];
 function burst(X,Y,a,R0,c,n=26){if(a<0||a>1.6)return;const r=R0*out(a/1.1),o=1-cl((a-.5)/1.1);for(let i=0;i<n;i++){const g=i/n*6.283,q=r*(.72+.28*((i*7)%5)/4),px=X+Math.cos(g)*q,py=Y+Math.sin(g)*q+90*a*a;x.globalAlpha=o;x.strokeStyle=c;x.lineWidth=7;x.lineCap='round';x.beginPath();x.moveTo(X+Math.cos(g)*q*.8,Y+Math.sin(g)*q*.8+80*a*a);x.lineTo(px,py);x.stroke()}x.globalAlpha=1}
 function show(t,lo,hi,big){for(let i=Math.max(0,Math.floor(t/.42)-4);i<=t/.42;i++)burst(120+(i*389)%840,lo+(i*263)%(hi-lo),t-i*.42,big*(.7+.3*((i*3)%4)/3),FC[i%6])}
 const city=()=>{for(let i=0;i<15;i++){const h=70+(i*97)%190;x.fillStyle='#040B09';x.fillRect(i*74-10,1400-h,70,h+20);for(let j=0;j<h/34-1;j++)if((i*5+j*3)%4){x.fillStyle='rgba(255,225,120,.55)';x.fillRect(i*74+8+(j%2)*26,1400-h+16+j*30,13,13)}}};
-window.VIDEO={bg:'rgba(50,50,170,.5)',foot:'Title chances from our model, '+D.asof+' · not advice',raw(t){
+window.VIDEO={bg:'rgba(50,50,170,.5)',get foot(){return 'Title chances from our model, '+D.asof+' · not advice'},raw(t){
  if(t<3){const k=Math.floor(t),u=t-k;city();T('NEW YEAR IN',540,340,140,'#fff','center');const z=lerp(1.25,1,out(u/.3));x.strokeStyle='rgba(247,243,232,.2)';x.lineWidth=26;x.beginPath();x.arc(540,860,350,0,7);x.stroke();x.strokeStyle=K.hot;x.beginPath();x.arc(540,860,350,-1.571,-1.571+6.283*(1-u));x.stroke();x.save();x.translate(540,860);x.scale(z,z);T(String(3-k),0,190,520,'#fff','center');x.restore();return}
  if(t<T0){show(t-3,480,980,330);city();T('HAPPY NEW YEAR!',540,330,170,'#fff','center',0,912);pop(t-3,540,820,()=>T('2027',540,980,430,K.hot,'center',0,960));if(t>4.7)pop(t-4.7,540,1200,()=>{RR(90,1090,900,150,75,'#07130F');T('WHO WINS THE LEAGUE?',540,1204,104,'#fff','center',0,820)});return}
  const k=Math.floor((t-T0)/P),u=t-T0-k*P;

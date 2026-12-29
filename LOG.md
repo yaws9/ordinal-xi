@@ -1,9 +1,14 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
-| scheduled 31 Dec 13:00 | England v Spain, every European Cup match | country v country | | yes given |
-| scheduled 31 Dec 00:30 | What year were you born? | born in | | yes given; not on Facebook before 31 Dec |
-| scheduled 30 Dec 20:30 | Winner stays on: greatest teams | winner stays on | | yes given; Facebook 1 Jan |
+| scheduled 1 Jan 17:00 | England v Spain, every European Cup match | country v country | | moved from 31 Dec; Facebook 3 Jan 17:00 |
+| scheduled 1 Jan 00:30 | Happy New Year: who wins the league in 2027? | new year forecast | | Facebook too; REFRESH the numbers on 31 Dec |
+| scheduled 31 Dec 20:30 | The 2026 club awards | awards | | Facebook too |
+| scheduled 31 Dec 17:00 | 2026: up or down? | up or down | | not on Facebook; REFRESH the numbers on 31 Dec |
+| scheduled 31 Dec 13:00 | The five biggest shocks of 2026 | calendar | | Facebook too; check the matches of 26-30 Dec |
+| scheduled 31 Dec 00:30 | Which coach had the strongest team? | skyline | | Facebook 2 Jan 17:00 |
+| scheduled 1 Jan 13:00 | What year were you born? | born in | | moved from 31 Dec; Facebook 3 Jan 13:00 |
+| scheduled 30 Dec 20:30 | Winner stays on: greatest teams | winner stays on | | yes given; Facebook 2 Jan 13:00 |
 | scheduled 30 Dec 17:00 | Who rules Istanbul? | one city | | yes given; Facebook 1 Jan |
 | dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
 | dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
@@ -41,3 +46,6 @@
 - Six ideas in the rivalry direction were sketched for the owner on 29 Dec (one city three clubs, tug of war, winner stays on, born in, when did Manchester change colour, league v league); he chose one city, winner stays on, born in and league v league (now real European Cup results: our rating has England ahead nearly always, a dull and doubtful story). Free slots start 31 Dec 17:00.
 - 29 Dec: Istanbul video rebuilt at the owner's request: the ruler of a time is the club with the highest rating then (not the share of years); ends on the current leader. Use this rule for the next cities.
 - Owner, 29 Dec 22:17: share everything in order, every day the maximum number of videos, all different. The team now schedules without asking for each video (limits in `TEAM.md`).
+- Owner, 29 Dec 22:36: Thursday 31 Dec is all New Year videos, and he wants videos about the best coaches. The five films are made; free slots start 1 Jan 20:30. More coach films are wanted (coach v coach, who improved his club most). The archive misses years of some coaches (Mourinho: Porto, Chelsea to early 2007, half of Inter), so never compare totals or win rates without checking their matches per club; the strongest team holds up.
+- Refresh on 31 Dec before 12:30, after the matches of 30 Dec: `live.sh` with the six league sims, `ASOF='30 Dec 2026' python3 videos/prep-newyear.py`, check that every narrated up or down and every favourite still holds, render, replace the video in the scheduled post. The coordinator session of 29 Dec does this itself; the daily run leaves it alone.
+- More spellings (IPA): Zee-dahn (Zidane), Gwar-dee-ola (Guardiola), Al Hee-lahl (Al Hilal). Fine as written: Mourinho, Ancelotti, Valverde, Klopp, Luis Enrique, Augsburg, Bodo Glimt.

@@ -24,11 +24,11 @@
   ],
   [
    13.6,
-   "Germany. Bayern, just about."
+   "Germany. Bayern, probably."
   ],
   [
    16.4,
-   "Italy. Inter, maybe."
+   "Italy? Inter, maybe."
   ],
   [
    19.2,
@@ -36,7 +36,7 @@
   ],
   [
    22.0,
-   "Turkey. Galatasah-rye."
+   "Turkey. Galatasah-rye!"
   ],
   [
    25.0,
@@ -46,12 +46,99 @@
  "voice": "aiden",
  "lines": [
   {
-   "dur": 29
+   "dur": 28.4
   }
  ],
- "try": [
-  "Germany. Bayern, probably.",
-  "Italy? Inter, maybe.",
-  "Turkey. Galatasah-rye!"
+ "caption": "Happy New Year! Who wins the league in 2027? Save this and check in May 👇 #HappyNewYear #football",
+ "stills": [
+  "0.50",
+  "2.50",
+  "4.00",
+  "7.00",
+  "9.50",
+  "12.30",
+  "15.10",
+  "20.80",
+  "27.40"
+ ],
+ "cues": [
+  [
+   "tick",
+   0,
+   1.2
+  ],
+  [
+   "tick",
+   1,
+   1.2
+  ],
+  [
+   "tick",
+   2,
+   1.2
+  ],
+  [
+   "impact",
+   3,
+   1.2
+  ],
+  [
+   "whoosh",
+   7.8,
+   0.5
+  ],
+  [
+   "whoosh",
+   10.6,
+   0.5
+  ],
+  [
+   "whoosh",
+   13.399999999999999,
+   0.5
+  ],
+  [
+   "whoosh",
+   16.2,
+   0.5
+  ],
+  [
+   "whoosh",
+   19.0,
+   0.5
+  ],
+  [
+   "whoosh",
+   21.8,
+   0.5
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "2027",
+    "1",
+    "2",
+    "3",
+    "29",
+    "30",
+    "31"
+   ],
+   "what": "title chances from the season simulation",
+   "source": "/api/db/sim/<league> teams[].positions[0]; prep-newyear.py"
+  }
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "28"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
  ]
 }
