@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
 | dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
-| scheduled 30 Dec 17:00 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
+| scheduled 30 Dec 00:30 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
 | 29 Dec 20:29 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
 | 28 Dec 21:27 | Last club in the ring | ball ring | 171 / 214 / / | random draw |
 | 29 Dec 13:03 | Guess the club, three rounds | guess the club | 425 / 138 / / | |
@@ -29,7 +29,9 @@
 - Check a club's curve for gaps before a line video (Deportivo has no data 2018-2026). Captions must not give the answer away.
 - Owner, 28 Dec: the old narrator (Kokoro `bm_george`) sounded bad, and the voice must be free. New default: Supertonic speaker 5 (`st:5`, MIT licence), speed 1.06-1.1. Above 1.2 it swallows short sentences. Pocket TTS misread words. He likes it; every video gets it. He also wants more videos a day, short of looking like spam.
 - Owner, 28 Dec 22:58: the new narrator is still not good enough. The mix was fixed (even lines, music further down under speech, one fixed gain); he then chose Qwen3-TTS "Aiden" (Apache 2.0) from samples, see `studio/narrate.py`. The automatic naturalness score could not tell liked from disliked voices, so his ear decides. It misreads now and then in long passages: record line by line and read back.
-- 29 Dec: new looks: a tower of league places with a camera that follows one club (Hull), and split screens whose border moves year by year (rivalries). Rangers have no rating for 139 weeks (lower divisions): leave such weeks out and say so. Write "Fenerbahcheh" for the narrator. Free slot: 31 Dec 00:30, Instagram and TikTok.
+- 29 Dec: new looks: a tower of league places with a camera that follows one club (Hull), and split screens whose border moves year by year (rivalries). Rangers have no rating for 139 weeks (lower divisions): leave such weeks out and say so. Write "Fenerbahcheh" for the narrator. 
 - 29 Dec: views were not read: the analytics tools are not free to use and this run had no browser on the profile pages. The views column stays open.
 - Views read on 29 Dec 20:25 from the profile pages in the browser. Best so far: fan mood (538 on Instagram within 19 hours) and the quiz (425 within 7 hours); the old look had 30 to 126. The owner wants as many videos a day as possible without looking like spam, in different styles: four slots a day.
 - Owner, 29 Dec 21:08: of the new videos he likes only the rivalry one. No second rounds of the fan mood or the ball ring; look for new ideas in the direction of the rivalry film (two colours, one moving border, quick answers). Foreign names must be pronounced right: list spellings under `try` in script.json and read the IPA lines in the narrate log.
+- Spellings that the narrator says right (checked in IPA): Eye-ax (Ajax), Fay-en-ord (Feyenoord), Seltic (Celtic), Galatasah-rye (Galatasaray), Fenerbahche / Fenerbahcheh (Fenerbahçe). "Dortmund" comes out unclear.
+- Six ideas in the rivalry direction were sketched for the owner on 29 Dec (one city three clubs, tug of war, winner stays on, born in, when did Manchester change colour, league v league); wait for his choice.

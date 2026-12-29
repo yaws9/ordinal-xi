@@ -49,11 +49,11 @@
   ],
   [
    14.1,
-   "Galata-sa-rye or Fenerbahche?"
+   "Galatasah-rye or Fenerbahche?"
   ],
   [
    16.95,
-   "It's Fenerbahche!"
+   "It's Fenerbahcheh!"
   ],
   [
    18.9,
@@ -216,11 +216,5 @@
   "1976",
   "2026"
  ],
- "anyRating": true,
- "try": [
-  "Galatasah-rye or Fenerbahche?",
-  "Galatasarye or Fenerbahche?",
-  "Gala-tah-sah-rye, or Fenerbahche?",
-  "Ga-la-ta-sa-rye or Fenerbahche?"
- ]
+ "anyRating": true
 }
