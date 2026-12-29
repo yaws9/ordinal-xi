@@ -1,0 +1,70 @@
+{
+ "title": "Last club in the ring: giants of Europe",
+ "type": "ball ring",
+ "voice": "aiden",
+ "caption": "8 giants of Europe. 1 ring. Who are you backing? 👇 #ChampionsLeague #football",
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "facts": [
+  {
+   "values": [
+    "8",
+    "7",
+    "6",
+    "5",
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "what": "clubs left in a random ball draw",
+   "source": "prep.py, seed in data.json"
+  }
+ ],
+ "allow": [
+  "14",
+  "2026"
+ ],
+ "narr": [
+  [
+   0.1,
+   "Eight giants of Europe. One ring. Last one in wins."
+  ],
+  [
+   4.85,
+   "Galatasaray, out."
+  ],
+  [
+   6.3,
+   "Liverpool, gone!"
+  ],
+  [
+   8.85,
+   "Inter."
+  ],
+  [
+   10.1,
+   "Juventus. And Bayern!"
+  ],
+  [
+   14.4,
+   "Real Madrid are out!"
+  ],
+  [
+   16.7,
+   "Barcelona against Dortmund."
+  ],
+  [
+   20.9,
+   "Dortmund out. Barcelona win it!"
+  ],
+  [
+   24.2,
+   "Which eight next?"
+  ]
+ ]
+}

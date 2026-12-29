@@ -1,18 +1,20 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
-| waiting for a yes, 30 Dec 17:00 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
-| waiting for a yes, 29 Dec 20:30 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
-| 28 Dec 21:27 | Last club in the ring | ball ring | | random draw |
-| scheduled 29 Dec 13:00 | Guess the club, three rounds | guess the club | | |
-| 29 Dec 01:35 | Being a Man City fan | fan mood | | new narrator |
+| planned 30 Dec 20:30 | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
+| planned 31 Dec 00:30 | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
+| scheduled 30 Dec 17:00 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
+| 29 Dec 20:29 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
+| 28 Dec 21:27 | Last club in the ring | ball ring | 171 / 214 / / | random draw |
+| 29 Dec 13:03 | Guess the club, three rounds | guess the club | 425 / 138 / / | |
+| 29 Dec 01:35 | Being a Man City fan | fan mood | 538 / 352 / / | new narrator |
 | scheduled 30 Dec 13:00 | Who ruled world football? | ranking race | | data to 14 Dec |
-| 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | | X left to the owner |
-| 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 117 / 216 / / | not on X |
-| 27 Dec 21:45 | Man United 2-0 Forest: safe now? | after the match | 26 / 81 / / | not on X |
-| 27 Dec 17:20 | What is Ordinal XI | intro | 119 / 83 / / | not on X |
-| 27 Dec 16:20 | Arsenal at Crystal Palace | preview | | |
-| 27 Dec 16:20 | Man United v Forest | preview | | |
+| 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | 126 / 353 / / | X left to the owner |
+| 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 122 / 383 / / | not on X |
+| 27 Dec 21:45 | Man United 2-0 Forest: safe now? | after the match | 30 / 87 / / | not on X |
+| 27 Dec 17:20 | What is Ordinal XI | intro | 124 / 83 / / | not on X |
+| 27 Dec 16:20 | Arsenal at Crystal Palace | preview | 67 / 64 / / | |
+| 27 Dec 16:20 | Man United v Forest | preview | 123 / 472 / / | |
 
 ## Lessons
 - "Which level are you" ladders and self-mocking fan humour did far better in the reference posts than a plain bar race.
@@ -29,3 +31,4 @@
 - Owner, 28 Dec 22:58: the new narrator is still not good enough. The mix was fixed (even lines, music further down under speech, one fixed gain); he then chose Qwen3-TTS "Aiden" (Apache 2.0) from samples, see `studio/narrate.py`. The automatic naturalness score could not tell liked from disliked voices, so his ear decides. It misreads now and then in long passages: record line by line and read back.
 - 29 Dec: new looks: a tower of league places with a camera that follows one club (Hull), and split screens whose border moves year by year (rivalries). Rangers have no rating for 139 weeks (lower divisions): leave such weeks out and say so. Write "Fenerbahcheh" for the narrator. Free slot: 30 Dec 20:30, Instagram and TikTok.
 - 29 Dec: views were not read: the analytics tools are not free to use and this run had no browser on the profile pages. The views column stays open.
+- Views read on 29 Dec 20:25 from the profile pages in the browser. Best so far: fan mood (538 on Instagram within 19 hours) and the quiz (425 within 7 hours); the old look had 30 to 126. The owner wants as many videos a day as possible without looking like spam, in different styles: four slots a day.
