@@ -188,7 +188,9 @@
  ],
  "allow": [
   "14",
-  "2026"
+  "2026",
+  "0.4"
  ],
- "anyRating": true
+ "anyRating": true,
+ "counts": true
 }

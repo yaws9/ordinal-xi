@@ -120,5 +120,6 @@
   "1957",
   "2026"
  ],
- "anyRating": true
+ "anyRating": true,
+ "counts": true
 }

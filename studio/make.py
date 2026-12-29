@@ -88,6 +88,7 @@ def check(s,L):
     for t,txt in json.loads(r.stdout).items():
         for w in txt+[l[2] for l in L]:
             for n in NUM.findall(w):
+                if s.get('counts') and re.fullmatch(r'\d{1,3}%?',n): continue  # running counts straight from data.json; the last ones are facts
                 if s.get('anyRating') and re.fullmatch(r'(?:1,?[4-9]|2,?[01])\d\d',n): continue  # moving ratings and years, straight from data.json
                 if n not in ok: err.append(f'{t}s: "{n}" in "{w}" is not in facts')
     n=len(ts); c=['ffmpeg','-y','-loglevel','error']

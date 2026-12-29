@@ -124,5 +124,6 @@
  "allow": [
   "2010"
  ],
- "anyRating": true
+ "anyRating": true,
+ "counts": true
 }

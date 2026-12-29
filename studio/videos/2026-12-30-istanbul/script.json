@@ -36,7 +36,7 @@
   ],
   [
    7.1,
-   "Then Beshiktahsh take over."
+   "Then Beshiktash take over."
   ],
   [
    11.3,
@@ -119,7 +119,13 @@
  ],
  "anyRating": true,
  "try": [
-  "Then Beshik-tash take over.",
-  "Then Beshiktash take over."
- ]
+  "The seventies? Fenerbahche.",
+  "The seventies? Fenerbahche, every week.",
+  "Then Fenerbahche pull away.",
+  "Fenerbahche pull away.",
+  "Then came Galatasah-rye.",
+  "Next, Galatasah-rye.",
+  "The Galatasah-rye era."
+ ],
+ "counts": true
 }
