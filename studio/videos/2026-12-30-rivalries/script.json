@@ -1,0 +1,114 @@
+{
+ "title": "Five rivalries, fifty years: who has been on top longer?",
+ "type": "rivalry",
+ "voice": "aiden",
+ "caption": "5 rivalries. 50 years. Which one do you disagree with? 👇 #ElClasico #football",
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
+ ],
+ "lines": [
+  {
+   "dur": 31.0
+  }
+ ],
+ "stills": [
+  "0.10",
+  "2.50",
+  "5.00",
+  "7.60",
+  "10.50",
+  "12.40",
+  "17.20",
+  "21.80",
+  "26.60",
+  "30.00"
+ ],
+ "narr": [
+  [
+   0.1,
+   "Five rivalries. Fifty years. Who's been on top longer?"
+  ],
+  [
+   3.7,
+   "Ajax or Feyenoord?"
+  ],
+  [
+   6.7,
+   "Ajax. By a mile."
+  ],
+  [
+   8.5,
+   "Celtic or Rangers?"
+  ],
+  [
+   11.5,
+   "Celtic."
+  ],
+  [
+   13.3,
+   "Galatasaray or Fenerbahce?"
+  ],
+  [
+   16.3,
+   "Fenerbahce!"
+  ],
+  [
+   18.1,
+   "Milan or Inter?"
+  ],
+  [
+   21.1,
+   "Inter."
+  ],
+  [
+   22.9,
+   "And the big one. Real Madrid or Barcelona?"
+  ],
+  [
+   26.2,
+   "Barcelona. Just."
+  ],
+  [
+   28.0,
+   "Which one do you disagree with?"
+  ]
+ ],
+ "cues": [],
+ "facts": [
+  {
+   "values": [
+    "86%",
+    "14%",
+    "58%",
+    "42%",
+    "44%",
+    "56%",
+    "47%",
+    "53%"
+   ],
+   "what": "share of weeks with the higher club rating, Dec 1976 to 14 Dec 2026; weeks without a current rating of both clubs are left out (139 weeks for Celtic and Rangers)",
+   "source": "prep.py from web/history/clubs"
+  },
+  {
+   "values": [
+    "5",
+    "50"
+   ],
+   "what": "rivalries; years from Dec 1976 to Dec 2026",
+   "source": "prep.py"
+  }
+ ],
+ "allow": [
+  "14",
+  "1",
+  "2",
+  "3",
+  "4",
+  "1976",
+  "2026"
+ ],
+ "anyRating": true
+}

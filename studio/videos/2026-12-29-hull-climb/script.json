@@ -1,0 +1,161 @@
+{
+ "title": "Hull City: from nearly the third tier to 9th",
+ "type": "match preview",
+ "voice": "aiden",
+ "caption": "From nearly the third tier to 9th. Do you believe in Hull City? 👇 #HullCity #PremierLeague",
+ "music": [
+  49,
+  58.27,
+  65.41,
+  55
+ ],
+ "lines": [
+  {
+   "dur": 30.0
+  }
+ ],
+ "stills": [
+  "0.10",
+  "3.00",
+  "6.50",
+  "10.50",
+  "12.60",
+  "15.50",
+  "18.40",
+  "22.50",
+  "26.00",
+  "29.00"
+ ],
+ "narr": [
+  [
+   0.1,
+   "Hull City are ninth in the Premier League. How?"
+  ],
+  [
+   3.9,
+   "May twenty twenty-five. They only stay up on goal difference."
+  ],
+  [
+   8.6,
+   "A year later, a ninety-fifth minute winner sends them up."
+  ],
+  [
+   13.2,
+   "Now they're ninth. And still unbeaten at home."
+  ],
+  [
+   17.2,
+   "Tonight, Leeds come to town."
+  ],
+  [
+   19.6,
+   "Our model gives Hull a twenty-four percent chance to win."
+  ],
+  [
+   24.0,
+   "But win, and they go above Leeds."
+  ],
+  [
+   27.2,
+   "So, do you believe in Hull?"
+  ]
+ ],
+ "cues": [
+  [
+   "impact",
+   0.3,
+   0.8
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "9",
+    "9TH",
+    "25",
+    "27",
+    "6",
+    "17"
+   ],
+   "what": "Hull 9th with 25 points, Leeds 6th with 27, all clubs after 17 games",
+   "source": "/api/db/sim/39 teams, 29 Dec 05:41 UTC",
+   "second": "https://thefootballfaithful.com/hull-city-vs-leeds-united/"
+  },
+  {
+   "values": [
+    "2025",
+    "21"
+   ],
+   "what": "2024-25: 21st in the Championship on 49 points like Luton in 22nd, safe on goal difference (-10 against -24); last match 3 May 2025",
+   "source": "web/matches/clubs, england-2 table computed",
+   "second": "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league"
+  },
+  {
+   "values": [
+    "2026",
+    "95",
+    "95TH"
+   ],
+   "what": "2025-26: 6th, then play-off final 23 May 2026, Hull 1-0 Middlesbrough, winner in the 95th minute",
+   "source": "https://www.premierleague.com/en/news/4664386/all-you-need-to-know-as-hull-city-are-promoted-to-premier-league",
+   "second": "https://www.thescore.com/epl/news/3544777/hull-promoted-to-epl-after-mc-burnies-95-th-minute-winner-in-playoff-final"
+  },
+  {
+   "values": [
+    "3",
+    "6"
+   ],
+   "what": "unbeaten in nine home league games this season: 3 wins, 6 draws",
+   "source": "https://www.eplsite.net/match/hull-vs-leeds-2026-12-29",
+   "second": "https://thefootballfaithful.com/hull-city-vs-leeds-united/"
+  },
+  {
+   "values": [
+    "24%",
+    "46%"
+   ],
+   "what": "Hull v Leeds, 29 Dec 19:30 UK: expected score 0.3894, draw rate 0.2922, so Hull win 24.3%, draw 29.2%, Leeds win 46.5%",
+   "source": "/api/fixtures?date=2026-12-29 id prediction"
+  },
+  {
+   "values": [
+    "28",
+    "6TH"
+   ],
+   "what": "a win makes 28 points, above Leeds (27) and at least 6th tonight (Aston Villa 28 points, goal difference +8, do not play)",
+   "source": "/api/db/sim/39 teams, fixtures"
+  }
+ ],
+ "allow": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "26",
+  "30",
+  "33",
+  "34",
+  "38",
+  "29"
+ ]
+}
