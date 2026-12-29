@@ -143,3 +143,6 @@ if __name__=='__main__':
     print(f'number check passed: {len(s["facts"])} facts, {len(L)} scenes, {dur:.1f} s; look at out/sheet.jpg')
     if '--check' not in sys.argv:
         subprocess.run(['node','film.mjs','film',f'{dur:.2f}'],cwd=H,check=True); o=H.parent/'mp4'/f'{slug}.mp4'; o.parent.mkdir(exist_ok=True); mix(s,L,o); print('made',o)
+        if s.get('narr') or any(l.get('say') for l in s['lines']):  # listen to what the viewer will hear
+            from listen import listen
+            if listen(slug,o): sys.exit('VOICE CHECK FAILED: do not publish before the BAD lines are fixed')
