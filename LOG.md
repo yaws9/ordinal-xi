@@ -1,8 +1,8 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
-| scheduled 30 Dec 20:30 | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
-| scheduled 30 Dec 00:30 | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
+| dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
+| dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
 | scheduled 30 Dec 17:00 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
 | 29 Dec 20:29 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
 | 28 Dec 21:27 | Last club in the ring | ball ring | 171 / 214 / / | random draw |
@@ -32,3 +32,4 @@
 - 29 Dec: new looks: a tower of league places with a camera that follows one club (Hull), and split screens whose border moves year by year (rivalries). Rangers have no rating for 139 weeks (lower divisions): leave such weeks out and say so. Write "Fenerbahcheh" for the narrator. Free slot: 31 Dec 00:30, Instagram and TikTok.
 - 29 Dec: views were not read: the analytics tools are not free to use and this run had no browser on the profile pages. The views column stays open.
 - Views read on 29 Dec 20:25 from the profile pages in the browser. Best so far: fan mood (538 on Instagram within 19 hours) and the quiz (425 within 7 hours); the old look had 30 to 126. The owner wants as many videos a day as possible without looking like spam, in different styles: four slots a day.
+- Owner, 29 Dec 21:08: of the new videos he likes only the rivalry one. No second rounds of the fan mood or the ball ring; look for new ideas in the direction of the rivalry film (two colours, one moving border, quick answers). Foreign names must be pronounced right: list spellings under `try` in script.json and read the IPA lines in the narrate log.

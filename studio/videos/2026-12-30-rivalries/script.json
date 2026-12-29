@@ -216,5 +216,19 @@
   "1976",
   "2026"
  ],
- "anyRating": true
+ "anyRating": true,
+ "try": [
+  "Ahyax or Fayenoord?",
+  "Eye-ax or Fay-en-ord?",
+  "Ajax or Feyenoord?",
+  "Ahyax. By a mile.",
+  "Eye-ax. By a mile.",
+  "Galatasaray or Fenerbahcheh?",
+  "Galatasaray or Fenerbahche?",
+  "Galata-sa-rye or Fener-bah-cheh?",
+  "Fenerbahche!",
+  "It's Fenerbahche!",
+  "Seltic or Rangers?",
+  "Seltic."
+ ]
 }
