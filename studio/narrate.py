@@ -42,7 +42,7 @@ def make():
             if q>.9 or re.search(r'\d',h) and q>.5: break
         f.parent.mkdir(exist_ok=True);sf.write(f,best[1],best[2]);print(f'{best[0]:.2f} {len(best[1])/best[2]:.1f}s {t} => {best[3]}',flush=True)
     del m
-    if T: sounds(T)
+    if T: sounds([(f,t) for f,t in T if f.exists()])
 if __name__=='__main__':
     if sys.argv[1]=='list': print(len(list(missing())),'lines to record')
     else: make()

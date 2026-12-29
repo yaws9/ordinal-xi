@@ -1,0 +1,128 @@
+{
+ "title": "What year were you born?",
+ "type": "born in",
+ "voice": "aiden",
+ "caption": "Pause on your year. Which club did you get? 👇 #football #footballhistory",
+ "music": [
+  55,
+  65.41,
+  49,
+  58.27
+ ],
+ "lines": [
+  {
+   "dur": 29.2
+  }
+ ],
+ "stills": [
+  "0.10",
+  "3.60",
+  "8.00",
+  "9.10",
+  "12.00",
+  "16.00",
+  "19.40",
+  "22.50",
+  "25.00",
+  "28.50"
+ ],
+ "narr": [
+  [
+   0.1,
+   "What year were you born? This was the best club in the world."
+  ],
+  [
+   4.4,
+   "Liverpool. Ten years in a row."
+  ],
+  [
+   8.95,
+   "Eighty-seven? Everton. Really."
+  ],
+  [
+   11.4,
+   "Arsenal."
+  ],
+  [
+   13.3,
+   "Then Manchester United, eleven years."
+  ],
+  [
+   18.5,
+   "Arsenal. Then Chelsea."
+  ],
+  [
+   21.6,
+   "And Barcelona."
+  ],
+  [
+   23.9,
+   "So, which club did you get?"
+  ],
+  [
+   26.6,
+   "Tell us your year."
+  ]
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.2,
+   0.6
+  ],
+  [
+   "ding",
+   8.9,
+   1
+  ],
+  [
+   "ding",
+   11.1,
+   0.8
+  ],
+  [
+   "ding",
+   12.2,
+   0.8
+  ],
+  [
+   "ding",
+   18.2,
+   0.8
+  ],
+  [
+   "ding",
+   18.8,
+   0.8
+  ],
+  [
+   "ding",
+   20.5,
+   0.8
+  ],
+  [
+   "ding",
+   21.6,
+   0.8
+  ],
+  [
+   "impact",
+   23.3,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1977",
+    "2012"
+   ],
+   "what": "best club of each calendar year: most weeks as our highest rated club in the world",
+   "source": "prep.py"
+  }
+ ],
+ "allow": [
+  "2010"
+ ],
+ "anyRating": true
+}

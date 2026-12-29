@@ -1,0 +1,194 @@
+{
+ "title": "Winner stays on: the greatest teams since 1976",
+ "type": "winner stays on",
+ "voice": "aiden",
+ "caption": "The greatest team since 1976? Winner stays on. Who should have won? 👇 #ChampionsLeague #football",
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "lines": [
+  {
+   "dur": 28.6
+  }
+ ],
+ "stills": [
+  "0.10",
+  "5.60",
+  "8.65",
+  "11.70",
+  "14.75",
+  "17.80",
+  "20.85",
+  "23.90",
+  "27.00"
+ ],
+ "narr": [
+  [
+   0.1,
+   "The greatest teams since seventy-six. Winner stays on."
+  ],
+  [
+   3.65,
+   "Can Bayern beat them?"
+  ],
+  [
+   4.95,
+   "No."
+  ],
+  [
+   6.7,
+   "Manchester United?"
+  ],
+  [
+   8.0,
+   "Not even close."
+  ],
+  [
+   9.75,
+   "Real Madrid?"
+  ],
+  [
+   11.05,
+   "Yes! Just."
+  ],
+  [
+   12.8,
+   "Juventus?"
+  ],
+  [
+   14.1,
+   "No chance."
+  ],
+  [
+   15.85,
+   "Liverpool?"
+  ],
+  [
+   17.15,
+   "Yes, they do!"
+  ],
+  [
+   18.9,
+   "Arsenal?"
+  ],
+  [
+   20.2,
+   "By less than one point!"
+  ],
+  [
+   21.95,
+   "And Manchester City?"
+  ],
+  [
+   23.25,
+   "Nobody beats them."
+  ],
+  [
+   26.0,
+   "Who beats this City?"
+  ]
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.1,
+   0.6
+  ],
+  [
+   "tick",
+   4.8,
+   1
+  ],
+  [
+   "whoosh",
+   6.15,
+   0.6
+  ],
+  [
+   "tick",
+   7.85,
+   1
+  ],
+  [
+   "whoosh",
+   9.2,
+   0.6
+  ],
+  [
+   "impact",
+   10.9,
+   1
+  ],
+  [
+   "whoosh",
+   12.25,
+   0.6
+  ],
+  [
+   "tick",
+   13.95,
+   1
+  ],
+  [
+   "whoosh",
+   15.3,
+   0.6
+  ],
+  [
+   "impact",
+   17.0,
+   1
+  ],
+  [
+   "whoosh",
+   18.35,
+   0.6
+  ],
+  [
+   "impact",
+   20.05,
+   1
+  ],
+  [
+   "whoosh",
+   21.4,
+   0.6
+  ],
+  [
+   "impact",
+   23.1,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "7",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "what": "rounds; ratings since Dec 1976",
+   "source": "prep.py"
+  },
+  {
+   "values": [
+    "1"
+   ],
+   "what": "Arsenal 2,108.6 (Mar 2026) against Liverpool 2,108.2 (Feb 2020)",
+   "source": "prep.py, peaks-clubs.json"
+  }
+ ],
+ "allow": [
+  "14",
+  "2026"
+ ],
+ "anyRating": true
+}

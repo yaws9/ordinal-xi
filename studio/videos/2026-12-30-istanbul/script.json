@@ -1,0 +1,125 @@
+{
+ "title": "Who rules Istanbul?",
+ "type": "one city",
+ "voice": "aiden",
+ "caption": "One city. Three clubs. 50 years. Who really rules Istanbul? 👇 #Galatasaray #Fenerbahce #Besiktas",
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
+ ],
+ "lines": [
+  {
+   "dur": 31.4
+  }
+ ],
+ "stills": [
+  "0.10",
+  "4.50",
+  "9.00",
+  "12.60",
+  "14.90",
+  "18.50",
+  "23.80",
+  "27.00",
+  "30.50"
+ ],
+ "narr": [
+  [
+   0.1,
+   "One city. Three clubs. Who rules Istanbul?"
+  ],
+  [
+   3.6,
+   "The seventies? All Fenerbahcheh."
+  ],
+  [
+   7.1,
+   "Then Beshiktahsh take over."
+  ],
+  [
+   11.3,
+   "Then the Galatasah-rye years."
+  ],
+  [
+   13.9,
+   "Two thousand three. A three-way tie!"
+  ],
+  [
+   17.3,
+   "Then Fenerbahcheh pull away."
+  ],
+  [
+   23.3,
+   "Galatasah-rye lead today."
+  ],
+  [
+   25.9,
+   "But over fifty years? Fenerbahcheh."
+  ],
+  [
+   29.2,
+   "Which city next?"
+  ]
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.1,
+   0.6
+  ],
+  [
+   "ding",
+   14.1,
+   1
+  ],
+  [
+   "whoosh",
+   16.2,
+   0.6
+  ],
+  [
+   "impact",
+   25.4,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "44%",
+    "28%",
+    "27%"
+   ],
+   "what": "share of weeks since Dec 1976 as the highest rated of the three",
+   "source": "prep.py"
+  },
+  {
+   "values": [
+    "33%",
+    "34%"
+   ],
+   "what": "May 2003: 33, 34 and 33 per cent",
+   "source": "prep.py"
+  },
+  {
+   "values": [
+    "3",
+    "50"
+   ],
+   "what": "clubs, years",
+   "source": "prep.py"
+  }
+ ],
+ "allow": [
+  "14",
+  "2026",
+  "1976"
+ ],
+ "anyRating": true,
+ "try": [
+  "Then Beshik-tash take over.",
+  "Then Beshiktash take over."
+ ]
+}

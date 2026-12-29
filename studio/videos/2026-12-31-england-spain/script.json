@@ -1,0 +1,124 @@
+{
+ "title": "England v Spain: every European Cup match",
+ "type": "country v country",
+ "voice": "aiden",
+ "caption": "Every European Cup match between England and Spain. Who wins it next? 👇 #ChampionsLeague #PremierLeague #LaLiga",
+ "music": [
+  43.65,
+  55,
+  41.2,
+  49
+ ],
+ "lines": [
+  {
+   "dur": 28.8
+  }
+ ],
+ "stills": [
+  "0.10",
+  "5.20",
+  "8.00",
+  "13.80",
+  "17.50",
+  "20.20",
+  "23.60",
+  "27.00"
+ ],
+ "narr": [
+  [
+   0.1,
+   "England or Spain? Every European Cup match."
+  ],
+  [
+   3.8,
+   "Nineteen ninety-nine. Eight wins each."
+  ],
+  [
+   7.4,
+   "Then Spain run away."
+  ],
+  [
+   12.2,
+   "Twenty nineteen. Nineteen wins clear."
+  ],
+  [
+   15.9,
+   "But England come back."
+  ],
+  [
+   19.2,
+   "Twenty twenty-five. England in front!"
+  ],
+  [
+   22.6,
+   "And now? Spain again. By three."
+  ],
+  [
+   26.2,
+   "Who wins it next?"
+  ]
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.2,
+   0.6
+  ],
+  [
+   "whoosh",
+   7.2,
+   0.5
+  ],
+  [
+   "impact",
+   14.5,
+   1
+  ],
+  [
+   "whoosh",
+   15.6,
+   0.5
+  ],
+  [
+   "ding",
+   20,
+   1.2
+  ],
+  [
+   "impact",
+   23.4,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "86",
+    "64",
+    "89",
+    "3",
+    "239"
+   ],
+   "what": "wins and draws, European Cup and Champions League to 9 Dec 2026, after extra time",
+   "source": "web/cups/champions-league/results.json, prep.py",
+   "second": "https://the18.com/node/37571 for the first 133 matches from 1992-93 (39 English wins in both)"
+  },
+  {
+   "values": [
+    "8",
+    "1999",
+    "2019",
+    "19",
+    "2025"
+   ],
+   "what": "8-8 at the end of 1999; 48-67 at the end of 2019; 82-81 at the end of 2025",
+   "source": "prep.py"
+  }
+ ],
+ "allow": [
+  "9",
+  "1957",
+  "2026"
+ ],
+ "anyRating": true
+}

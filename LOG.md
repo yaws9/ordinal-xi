@@ -1,6 +1,10 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| planned 31 Dec 13:00 | England v Spain, every European Cup match | country v country | | yes given |
+| planned 31 Dec 00:30 | What year were you born? | born in | | yes given; not on Facebook before 31 Dec |
+| planned 30 Dec 20:30 | Winner stays on: greatest teams | winner stays on | | yes given; Facebook 1 Jan |
+| planned 30 Dec 17:00 | Who rules Istanbul? | one city | | yes given; Facebook 1 Jan |
 | dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
 | dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
 | scheduled 30 Dec 00:30 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
@@ -34,4 +38,4 @@
 - Views read on 29 Dec 20:25 from the profile pages in the browser. Best so far: fan mood (538 on Instagram within 19 hours) and the quiz (425 within 7 hours); the old look had 30 to 126. The owner wants as many videos a day as possible without looking like spam, in different styles: four slots a day.
 - Owner, 29 Dec 21:08: of the new videos he likes only the rivalry one. No second rounds of the fan mood or the ball ring; look for new ideas in the direction of the rivalry film (two colours, one moving border, quick answers). Foreign names must be pronounced right: list spellings under `try` in script.json and read the IPA lines in the narrate log.
 - Spellings that the narrator says right (checked in IPA): Eye-ax (Ajax), Fay-en-ord (Feyenoord), Seltic (Celtic), Galatasah-rye (Galatasaray), Fenerbahche / Fenerbahcheh (Fenerbahçe). "Dortmund" comes out unclear.
-- Six ideas in the rivalry direction were sketched for the owner on 29 Dec (one city three clubs, tug of war, winner stays on, born in, when did Manchester change colour, league v league); wait for his choice.
+- Six ideas in the rivalry direction were sketched for the owner on 29 Dec (one city three clubs, tug of war, winner stays on, born in, when did Manchester change colour, league v league); he chose one city, winner stays on, born in and league v league (now real European Cup results: our rating has England ahead nearly always, a dull and doubtful story). Free slots start 31 Dec 17:00.
