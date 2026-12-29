@@ -11,20 +11,88 @@
  ],
  "lines": [
   {
-   "dur": 31.4
+   "dur": 29.8
   }
  ],
  "stills": [
   "0.10",
   "4.50",
-  "9.00",
-  "12.60",
-  "14.90",
-  "18.50",
-  "23.80",
-  "27.00",
-  "30.50"
+  "7.60",
+  "10.40",
+  "12.80",
+  "15.40",
+  "20.00",
+  "22.80",
+  "24.90",
+  "28.50"
  ],
+ "cues": [
+  [
+   "whoosh",
+   3,
+   0.6
+  ],
+  [
+   "ding",
+   8.0,
+   1
+  ],
+  [
+   "ding",
+   11.35,
+   1
+  ],
+  [
+   "ding",
+   14.2,
+   1
+  ],
+  [
+   "ding",
+   19.2,
+   1
+  ],
+  [
+   "ding",
+   21.2,
+   0.8
+  ],
+  [
+   "ding",
+   22.3,
+   0.8
+  ],
+  [
+   "impact",
+   23.8,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1,816",
+    "1,785",
+    "1,718"
+   ],
+   "what": "live ratings on 29 Dec 2026: Galatasaray, Fenerbahçe, Beşiktaş",
+   "source": "/api/db/sim/203 teams[].elo",
+   "second": "web/history/clubs, 14 Dec"
+  },
+  {
+   "values": [
+    "1976",
+    "2026"
+   ],
+   "what": "reigns: highest half-year average rating of the three",
+   "source": "prep.py"
+  }
+ ],
+ "allow": [
+  "29"
+ ],
+ "anyRating": true,
+ "counts": true,
  "narr": [
   [
    0.1,
@@ -35,95 +103,28 @@
    "It's Fenerbahcheh!"
   ],
   [
-   7.1,
+   8.1,
    "Then Beshiktash take over."
   ],
   [
-   11.3,
+   11.4,
    "Then came Galatasah-rye."
   ],
   [
-   13.9,
-   "Two thousand three. A three-way tie!"
+   14.3,
+   "Then Fenerbahche, for years."
   ],
   [
-   17.3,
-   "Fenerbahche pull away."
+   19.2,
+   "Beshiktash again."
   ],
   [
-   25.9,
-   "But over fifty years? Fenerbahcheh."
+   23.7,
+   "Right now, it's Galatasah-rye."
   ],
   [
-   29.2,
+   26.9,
    "Which city next?"
   ]
- ],
- "cues": [
-  [
-   "whoosh",
-   3.1,
-   0.6
-  ],
-  [
-   "ding",
-   14.1,
-   1
-  ],
-  [
-   "whoosh",
-   16.2,
-   0.6
-  ],
-  [
-   "impact",
-   25.4,
-   1
-  ]
- ],
- "facts": [
-  {
-   "values": [
-    "44%",
-    "28%",
-    "27%"
-   ],
-   "what": "share of weeks since Dec 1976 as the highest rated of the three",
-   "source": "prep.py"
-  },
-  {
-   "values": [
-    "33%",
-    "34%"
-   ],
-   "what": "May 2003: 33, 34 and 33 per cent",
-   "source": "prep.py"
-  },
-  {
-   "values": [
-    "3",
-    "50"
-   ],
-   "what": "clubs, years",
-   "source": "prep.py"
-  }
- ],
- "allow": [
-  "14",
-  "2026",
-  "1976"
- ],
- "anyRating": true,
- "counts": true,
- "try": [
-  "Fenerbahche, again.",
-  "Then Fenerbahche, for years.",
-  "Beshiktash are back.",
-  "Beshiktash again.",
-  "And right now? Galatasah-rye.",
-  "And today? Galatasah-rye!",
-  "Right now, it's Galatasah-rye.",
-  "Today, it's Galatasah-rye.",
-  "Who rules your city?"
  ]
 }
