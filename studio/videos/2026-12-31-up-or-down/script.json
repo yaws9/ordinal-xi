@@ -1,0 +1,85 @@
+{
+ "title": "2026: up or down?",
+ "type": "up or down",
+ "narr": [
+  [
+   0.1,
+   "Did your club go up or down this year?"
+  ],
+  [
+   3.4,
+   "Liverpool?"
+  ],
+  [
+   4.9,
+   "Down."
+  ],
+  [
+   6.3,
+   "Barcelona?"
+  ],
+  [
+   7.8,
+   "Up!"
+  ],
+  [
+   9.2,
+   "Manchester United?"
+  ],
+  [
+   10.7,
+   "Down."
+  ],
+  [
+   12.1,
+   "Real Madrid?"
+  ],
+  [
+   13.6,
+   "Up!"
+  ],
+  [
+   15.0,
+   "Chelsea?"
+  ],
+  [
+   16.5,
+   "Way down."
+  ],
+  [
+   17.9,
+   "Leeds?"
+  ],
+  [
+   19.4,
+   "Up!"
+  ],
+  [
+   20.8,
+   "Napoli?"
+  ],
+  [
+   22.3,
+   "Down."
+  ],
+  [
+   23.7,
+   "And Hull City?"
+  ],
+  [
+   25.2,
+   "Up, more than anyone!"
+  ],
+  [
+   28.0,
+   "And your club?"
+  ]
+ ],
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 29
+  }
+ ],
+ "try": []
+}

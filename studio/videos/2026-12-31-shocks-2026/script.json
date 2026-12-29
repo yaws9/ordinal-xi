@@ -1,0 +1,45 @@
+{
+ "title": "The five biggest shocks of 2026",
+ "type": "calendar",
+ "narr": [
+  [
+   0.1,
+   "The five biggest shocks of twenty twenty-six."
+  ],
+  [
+   3.6,
+   "Five. Sporting lose at home."
+  ],
+  [
+   8.0,
+   "Four. Eight goals in Munich."
+  ],
+  [
+   12.4,
+   "Three. Real Madrid, at home!"
+  ],
+  [
+   16.8,
+   "Two. Real Madrid, again!"
+  ],
+  [
+   21.2,
+   "And number one. Augsburg, in Munich."
+  ],
+  [
+   25.6,
+   "Which one did you see coming?"
+  ]
+ ],
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 29
+  }
+ ],
+ "try": [
+  "Three. Real Madrid lose at home!",
+  "And number one. Owgs-boorg, in Munich.",
+  "Which shock did we miss?"
+ ]
+}

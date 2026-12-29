@@ -1,0 +1,67 @@
+{
+ "title": "Which coach had the strongest team since 1976?",
+ "type": "skyline",
+ "narr": [
+  [
+   0.1,
+   "Which coach had the strongest team of all?"
+  ],
+  [
+   3.4,
+   "Ancelotti."
+  ],
+  [
+   5.8,
+   "Zidane."
+  ],
+  [
+   8.2,
+   "Valverde. Really."
+  ],
+  [
+   10.6,
+   "Kenny Dalglish."
+  ],
+  [
+   13.0,
+   "Jurgen Klopp."
+  ],
+  [
+   15.4,
+   "Mourinho."
+  ],
+  [
+   17.8,
+   "Luis Enrique!"
+  ],
+  [
+   20.2,
+   "And Guardiola, on top."
+  ],
+  [
+   23.6,
+   "No Ferguson? He is twelfth."
+  ],
+  [
+   26.6,
+   "Who is missing?"
+  ]
+ ],
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 29
+  }
+ ],
+ "try": [
+  "Mooreen-yo.",
+  "Joe-zay Mooreen-yo.",
+  "Zee-dahn.",
+  "Val-vair-day. Really.",
+  "An-cheh-lotty.",
+  "Yoorgen Klopp.",
+  "Loo-ees En-ree-kay!",
+  "And Gwar-dee-ola, on top.",
+  "No Ferguson? He comes twelfth."
+ ]
+}

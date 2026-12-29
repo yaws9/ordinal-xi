@@ -1,0 +1,57 @@
+{
+ "title": "Happy New Year: who wins the league in 2027?",
+ "type": "new year forecast",
+ "narr": [
+  [
+   0.1,
+   "Three. Two. One."
+  ],
+  [
+   3.0,
+   "Happy New Year!"
+  ],
+  [
+   4.7,
+   "Who will be champions in twenty twenty-seven?"
+  ],
+  [
+   8.0,
+   "England. Arsenal."
+  ],
+  [
+   10.8,
+   "Spain. Barcelona."
+  ],
+  [
+   13.6,
+   "Germany. Bayern, just about."
+  ],
+  [
+   16.4,
+   "Italy. Inter, maybe."
+  ],
+  [
+   19.2,
+   "France. Paris, surely."
+  ],
+  [
+   22.0,
+   "Turkey. Galatasah-rye."
+  ],
+  [
+   25.0,
+   "Save this. We check in May."
+  ]
+ ],
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 29
+  }
+ ],
+ "try": [
+  "Germany. Bayern, probably.",
+  "Italy? Inter, maybe.",
+  "Turkey. Galatasah-rye!"
+ ]
+}

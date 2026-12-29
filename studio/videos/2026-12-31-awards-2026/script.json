@@ -1,0 +1,45 @@
+{
+ "title": "The 2026 club awards",
+ "type": "awards",
+ "narr": [
+  [
+   0.1,
+   "The twenty twenty-six club awards!"
+  ],
+  [
+   3.3,
+   "Number one, every single week. Arsenal."
+  ],
+  [
+   7.9,
+   "The goal machine. Barcelona."
+  ],
+  [
+   12.3,
+   "Hardest to beat. Al Hilal."
+  ],
+  [
+   16.7,
+   "The giant killers. Bodo Glimt!"
+  ],
+  [
+   21.1,
+   "The year to forget. Burnley."
+  ],
+  [
+   25.4,
+   "And club of the year? You choose."
+  ]
+ ],
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 29
+  }
+ ],
+ "try": [
+  "Hardest to beat. Al Hee-lahl.",
+  "The giant killers. Boo-duh Glimt!",
+  "The giant killers. Boo-der Glimt!"
+ ]
+}
