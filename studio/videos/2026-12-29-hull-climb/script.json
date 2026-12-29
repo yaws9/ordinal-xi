@@ -167,9 +167,10 @@
   {
    "values": [
     "24%",
-    "46%"
+    "46%",
+    "29%"
    ],
-   "what": "Hull v Leeds, 29 Dec 19:30 UK: expected score 0.3894, draw rate 0.2922, so Hull win 24.3%, draw 29.2%, Leeds win 46.5%",
+   "what": "Hull v Leeds, 29 Dec 19:30 UK: expected score 0.3894, draw rate 0.2922, so Hull win 24.3%, draw 29.2%, Leeds win 46.4%",
    "source": "/api/fixtures?date=2026-12-29 id prediction"
   },
   {

@@ -1,6 +1,8 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| waiting for a yes, 30 Dec 17:00 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
+| waiting for a yes, 29 Dec 20:30 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
 | 28 Dec 21:27 | Last club in the ring | ball ring | | random draw |
 | scheduled 29 Dec 13:00 | Guess the club, three rounds | guess the club | | |
 | 29 Dec 01:35 | Being a Man City fan | fan mood | | new narrator |
@@ -25,3 +27,4 @@
 - Check a club's curve for gaps before a line video (Deportivo has no data 2018-2026). Captions must not give the answer away.
 - Owner, 28 Dec: the old narrator (Kokoro `bm_george`) sounded bad, and the voice must be free. New default: Supertonic speaker 5 (`st:5`, MIT licence), speed 1.06-1.1. Above 1.2 it swallows short sentences. Pocket TTS misread words. He likes it; every video gets it. He also wants more videos a day, short of looking like spam.
 - Owner, 28 Dec 22:58: the new narrator is still not good enough. The mix was fixed (even lines, music further down under speech, one fixed gain); he then chose Qwen3-TTS "Aiden" (Apache 2.0) from samples, see `studio/narrate.py`. The automatic naturalness score could not tell liked from disliked voices, so his ear decides. It misreads now and then in long passages: record line by line and read back.
+- 29 Dec: new looks: a tower of league places with a camera that follows one club (Hull), and split screens whose border moves year by year (rivalries). Rangers have no rating for 139 weeks (lower divisions): leave such weeks out and say so. Write "Fenerbahcheh" for the narrator. Free slot: 30 Dec 20:30, Instagram and TikTok.
