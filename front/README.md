@@ -8,9 +8,19 @@ meta URLs rewritten to ordinalxi.com). Source: front/index.mjs (deployed from th
 
 Cost: every request counts on the front account's Workers plan (Free: 100k/day).
 
-To remove it (from 29 Dec 2026, Cloudflare allows moving a registration after 10 days):
-1. In the yaws99 account add ordinalxi.com as a website (Free plan).
-2. In the front account: Registrar → ordinalxi.com → Configuration → Move domain → target account id.
-3. Accept in the yaws99 account, then add to wrangler.jsonc:
-   "routes": [{ "pattern": "ordinalxi.com", "custom_domain": true }, { "pattern": "www.ordinalxi.com", "custom_domain": true }]
-   (the CI token also needs Zone:Read and Workers Routes:Edit for the zone), and delete ordinalxi-front.
+To remove it (Cloudflare allows moving a registration when it is more than 10 days old: from 30 Dec 2026).
+The move deletes every setting of the old zone, so note them first. Quiet hour, no video or match running.
+1. Front account: write down all DNS records, the Email Routing rules (contact@), and the site
+   verification TXT records. Check that DNSSEC is off and the registrant email is verified.
+2. yaws99 account: add ordinalxi.com as a website (Free plan). Enter the same records, except those that
+   point at `ordinalxi-front`.
+3. Front account: Domain Registration > Manage Domains > ordinalxi.com > Configuration > Move domain, with
+   the account id of yaws99. Accept in the yaws99 account (within 5 days).
+4. When the new zone is active: Workers > ordinal-xi > Settings > Domains & Routes > Add custom domain
+   `ordinalxi.com`. Doing it in the dashboard keeps the CI token without zone rights. Run one deploy and
+   check that the domain stays attached.
+5. Same zone: a proxied `www` record plus a Redirect Rule www > https://ordinalxi.com (301, keep path and
+   query); "Always Use HTTPS" on; Email Routing for contact@ again, its destination address confirmed.
+6. Check: home, a club page, /api/, www, http, a share card (og:image on ordinalxi.com), a test mail to
+   contact@, Search Console. Run data-audit and mobile. Only then delete `ordinalxi-front` and `front/`.
+Going back before step 6: nothing to undo in the code; the site still answers on its workers.dev address.
