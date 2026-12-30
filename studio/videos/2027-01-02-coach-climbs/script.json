@@ -46,9 +46,115 @@
    "Who did we leave out?"
   ]
  ],
- "facts": [],
+ "facts": [
+  {
+   "values": [
+    "191",
+    "218",
+    "241",
+    "253",
+    "259",
+    "317"
+   ],
+   "what": "rating of the club after the coach’s last match minus the rating the week before his first one: Klopp, Kendall (first spell), Frank, Gasperini, Keegan, Howe (second spell)",
+   "source": "web/history/clubs, web/coach-data/teams, prep.py"
+  },
+  {
+   "values": [],
+   "what": "Bournemouth played in the third tier when Howe came back in Oct 2012, in the Premier League 2015-2020",
+   "source": "web/matches/clubs field 2"
+  }
+ ],
  "try": [
   "Gasperini, Atalanta. Wow.",
   "Gaspe-reeni, Atalanta."
+ ],
+ "stills": [
+  "0.10",
+  "2.50",
+  "5.20",
+  "6.60",
+  "9.40",
+  "12.20",
+  "15.00",
+  "17.80",
+  "20.00",
+  "24.60",
+  "27.00"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.9999999999999996,
+   0.5
+  ],
+  [
+   "ding",
+   6.05,
+   0.9
+  ],
+  [
+   "whoosh",
+   6.800000000000001,
+   0.5
+  ],
+  [
+   "ding",
+   8.85,
+   0.9
+  ],
+  [
+   "whoosh",
+   9.6,
+   0.5
+  ],
+  [
+   "ding",
+   11.649999999999999,
+   0.9
+  ],
+  [
+   "whoosh",
+   12.4,
+   0.5
+  ],
+  [
+   "ding",
+   14.45,
+   0.9
+  ],
+  [
+   "whoosh",
+   15.200000000000001,
+   0.5
+  ],
+  [
+   "ding",
+   17.25,
+   0.9
+  ],
+  [
+   "whoosh",
+   18.0,
+   0.5
+  ],
+  [
+   "impact",
+   22.7,
+   1
+  ]
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "14"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
  ]
 }

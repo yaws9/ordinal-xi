@@ -19,4 +19,4 @@ assert max(l for l,_,_ in m)<10
 now=[r.get(END,0) for r in R];s=sorted(now,reverse=True);assert now[0]==s[0]
 print([(C[l],iso(51+a),b-a+1) for l,a,b in m]);print('now lead of Arsenal over the next London club',round(s[0]-s[1],1))
 live={t['archiveId']:t['elo'] for t in json.load(open(H.parents[2]/'live/api_db_sim_39.json'))['teams']};print('live',[(c,round(live[ID[c][0]],1)) for c in C if ID[c][0] in live])
-json.dump({'data':{'steps':[[51+i,*[round(v,1) for v in A[i][:10]]] for i in [*range(0,len(A),4),len(A)-1]],'reigns':[[l,51+a,51+b] for l,a,b in m]}},open(H/'data.json','w'))
+json.dump({'data':{'steps':[[51+i,*[round(v,1) for v in A[i][:10]]] for i in sorted({*range(0,len(A),4),len(A)-1})],'reigns':[[l,51+a,51+b] for l,a,b in m]}},open(H/'data.json','w'))

@@ -58,8 +58,208 @@
    "How many did you get?"
   ]
  ],
- "facts": [],
+ "facts": [
+  {
+   "values": [
+    "8",
+    "2",
+    "2011"
+   ],
+   "what": "Man United 8-2 Arsenal, 28 Aug 2011",
+   "source": "web/matches/clubs"
+  },
+  {
+   "values": [
+    "2020"
+   ],
+   "what": "Barcelona 2-8 Bayern Munich, 14 Aug 2020, Champions League",
+   "source": "web/matches/clubs"
+  },
+  {
+   "values": [
+    "0",
+    "9",
+    "2019"
+   ],
+   "what": "Southampton 0-9 Leicester, 25 Oct 2019",
+   "source": "web/matches/clubs"
+  },
+  {
+   "values": [
+    "6",
+    "2009"
+   ],
+   "what": "Real Madrid 2-6 Barcelona, 2 May 2009",
+   "source": "web/matches/clubs"
+  },
+  {
+   "values": [
+    "12",
+    "1978"
+   ],
+   "what": "Gladbach 12-0 Dortmund, 29 Apr 1978",
+   "source": "web/matches/clubs"
+  }
+ ],
  "try": [
   "Gladbach against Dortmund."
+ ],
+ "stills": [
+  "0.10",
+  "4.20",
+  "6.20",
+  "8.20",
+  "12.00",
+  "13.40",
+  "19.00",
+  "24.80",
+  "28.50",
+  "30.40",
+  "32.60"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.3,
+   0.5
+  ],
+  [
+   "tick",
+   5.2,
+   0.8
+  ],
+  [
+   "tick",
+   5.8,
+   0.8
+  ],
+  [
+   "tick",
+   6.4,
+   0.8
+  ],
+  [
+   "ding",
+   7.0,
+   1
+  ],
+  [
+   "whoosh",
+   8.700000000000001,
+   0.5
+  ],
+  [
+   "tick",
+   10.6,
+   0.8
+  ],
+  [
+   "tick",
+   11.200000000000001,
+   0.8
+  ],
+  [
+   "tick",
+   11.8,
+   0.8
+  ],
+  [
+   "ding",
+   12.4,
+   1
+  ],
+  [
+   "whoosh",
+   14.3,
+   0.5
+  ],
+  [
+   "tick",
+   16.2,
+   0.8
+  ],
+  [
+   "tick",
+   16.8,
+   0.8
+  ],
+  [
+   "tick",
+   17.4,
+   0.8
+  ],
+  [
+   "ding",
+   18.0,
+   1
+  ],
+  [
+   "whoosh",
+   20.099999999999998,
+   0.5
+  ],
+  [
+   "tick",
+   22.0,
+   0.8
+  ],
+  [
+   "tick",
+   22.6,
+   0.8
+  ],
+  [
+   "tick",
+   23.2,
+   0.8
+  ],
+  [
+   "ding",
+   23.8,
+   1
+  ],
+  [
+   "whoosh",
+   25.5,
+   0.5
+  ],
+  [
+   "tick",
+   27.599999999999998,
+   0.8
+  ],
+  [
+   "tick",
+   28.2,
+   0.8
+  ],
+  [
+   "tick",
+   28.799999999999997,
+   0.8
+  ],
+  [
+   "impact",
+   29.4,
+   1
+  ],
+  [
+   "whoosh",
+   30.9,
+   0.5
+  ]
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "14"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
  ]
 }

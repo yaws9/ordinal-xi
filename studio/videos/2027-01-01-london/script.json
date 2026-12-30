@@ -54,8 +54,110 @@
    "Who rules it next?"
   ]
  ],
- "facts": [],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "2026"
+   ],
+   "what": "club with the highest half-year average rating of 12 London clubs; reigns under 10 weeks belong to the one before; Arsenal 5 Oct 1987 to Jan 2005 is 901 weeks, 17 years",
+   "source": "web/history/clubs, prep.py"
+  },
+  {
+   "values": [],
+   "what": "Arsenal lead the next London club by 171 points in the live ratings of 30 Dec 2026, 172 on 14 Dec",
+   "source": "/api/db/sim/39"
+  }
+ ],
  "try": [
   "Tottenham."
+ ],
+ "stills": [
+  "0.10",
+  "4.60",
+  "7.60",
+  "9.60",
+  "11.40",
+  "14.80",
+  "18.00",
+  "20.20",
+  "22.60",
+  "26.20",
+  "28.90"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   3.4,
+   0.6
+  ],
+  [
+   "impact",
+   3.9,
+   0.8
+  ],
+  [
+   "whoosh",
+   6.3,
+   0.5
+  ],
+  [
+   "whoosh",
+   8.4,
+   0.5
+  ],
+  [
+   "impact",
+   10.65,
+   1
+  ],
+  [
+   "whoosh",
+   13.0,
+   0.5
+  ],
+  [
+   "whoosh",
+   16.7,
+   0.6
+  ],
+  [
+   "tick",
+   19.0,
+   1
+  ],
+  [
+   "tick",
+   19.7,
+   1
+  ],
+  [
+   "tick",
+   20.4,
+   1
+  ],
+  [
+   "whoosh",
+   21.6,
+   0.5
+  ],
+  [
+   "impact",
+   24.6,
+   1
+  ]
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "14"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
  ]
 }

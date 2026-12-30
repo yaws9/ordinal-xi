@@ -42,8 +42,184 @@
    "Who wins it?"
   ]
  ],
- "facts": [],
+ "facts": [
+  {
+   "values": [
+    "22",
+    "20",
+    "9",
+    "4"
+   ],
+   "what": "league and Champions League matches with Guardiola in charge, Oct 2016 to Feb 2026: 9 City wins, 4 draws, 9 Tottenham wins; City above 50% expected score before 20 of them",
+   "source": "web/matches/clubs fields 3-8, web/coach-data/teams, prep.py"
+  },
+  {
+   "values": [
+    "3"
+   ],
+   "what": "Man City v Tottenham, Sun 3 Jan 2027, 16:30 UTC, Etihad Stadium, round 19",
+   "source": "/api/fixtures?date=2027-01-03"
+  }
+ ],
  "try": [
   "Tottenham Hotspur."
+ ],
+ "stills": [
+  "0.10",
+  "4.60",
+  "6.40",
+  "9.20",
+  "9.90",
+  "13.80",
+  "16.00",
+  "18.30",
+  "20.20",
+  "23.00",
+  "26.80"
+ ],
+ "cues": [
+  [
+   "impact",
+   3.6,
+   1
+  ],
+  [
+   "whoosh",
+   5.0,
+   0.5
+  ],
+  [
+   "tick",
+   9.5,
+   0.9
+  ],
+  [
+   "tick",
+   9.94,
+   0.9
+  ],
+  [
+   "tick",
+   10.38,
+   0.9
+  ],
+  [
+   "tick",
+   10.82,
+   0.9
+  ],
+  [
+   "tick",
+   11.26,
+   0.9
+  ],
+  [
+   "tick",
+   11.7,
+   0.9
+  ],
+  [
+   "tick",
+   12.14,
+   0.9
+  ],
+  [
+   "tick",
+   12.58,
+   0.9
+  ],
+  [
+   "tick",
+   13.02,
+   0.9
+  ],
+  [
+   "tick",
+   14.1,
+   0.9
+  ],
+  [
+   "tick",
+   14.44,
+   0.9
+  ],
+  [
+   "tick",
+   14.77,
+   0.9
+  ],
+  [
+   "tick",
+   15.11,
+   0.9
+  ],
+  [
+   "tick",
+   15.44,
+   0.9
+  ],
+  [
+   "tick",
+   15.78,
+   0.9
+  ],
+  [
+   "tick",
+   16.11,
+   0.9
+  ],
+  [
+   "tick",
+   16.45,
+   0.9
+  ],
+  [
+   "tick",
+   16.78,
+   0.9
+  ],
+  [
+   "tick",
+   17.11,
+   0.9
+  ],
+  [
+   "tick",
+   17.45,
+   0.9
+  ],
+  [
+   "tick",
+   17.79,
+   0.9
+  ],
+  [
+   "tick",
+   18.12,
+   0.9
+  ],
+  [
+   "impact",
+   18.55,
+   1
+  ],
+  [
+   "whoosh",
+   20.9,
+   0.5
+  ]
+ ],
+ "allow": [
+  "2026",
+  "2027",
+  "14"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
  ]
 }
