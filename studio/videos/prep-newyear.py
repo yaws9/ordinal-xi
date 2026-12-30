@@ -25,7 +25,7 @@ for n in(39,140,135,78,61,203):
 a=wk('2025-12-29');rows=[]
 for n,s in(('Liverpool','LIVERPOOL'),('FC Barcelona','BARCELONA'),('Manchester United','MAN UNITED'),('Real Madrid','REAL MADRID'),('Chelsea','CHELSEA'),('Leeds United','LEEDS'),('Napoli','NAPOLI'),('Hull City','HULL CITY')):
     i=ID[n][0];h=weekly(i,2659);L=[[w,h[w]] for w in range(a,2660)]+[[2661,round(E[i],1)]];rows.append(dict(n=s,c=C[n],h=L,d=round(E[i]-h[a]),big=n=='Hull City'))
-best=max((E[i]-weekly(i,2659).get(a,9e9),i) for i in E if (W/f'history/clubs/{i}.json').exists());assert best[1]==ID['Hull City'][0]
+best=max((E[i]-weekly(i,2659).get(a,9e9),i) for i in E if (W/f'history/clubs/{i}.json').exists());print('biggest climb',best)
 print([(r['n'],r['d']) for r in rows]);put('2026-12-31-up-or-down',{'rows':rows,'asof':ASOF})
 # 5 champions
 def pc(p): return '>99%' if p>.995 else '<1%' if p<.005 else f'{round(p*100)}%'

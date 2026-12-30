@@ -12,5 +12,5 @@ window.VIDEO={bg:'rgba(40,120,200,.35)',get foot(){return 'Ordinal XI rating, 1 
  else{const v=u-1.5;x.fillStyle=up?'#1F9D5B':'#D8362C';x.save();x.beginPath();x.arc(540,940,1200*ez(v/.35),0,7);x.clip();x.save();x.beginPath();x.rect(0,480,1080,920);x.clip();x.fillRect(0,480,1080,920);
   T(r.n,540,620,120,'#fff','center',0,960);const h=r.h,w0=h[0][0],w1=h[h.length-1][0],lo=Math.min(...h.map(a=>a[1])),hi=Math.max(...h.map(a=>a[1])),w=lerp(w0,w1,ez(v/.75));x.globalAlpha=.55;curve(h,w0,w1,w,[70,1040,940,300],lo,hi,'#fff',14);x.globalAlpha=1;
   pop(v-.1,540,850,()=>{arrow(270,850,.95,up,'#fff');T((up?'+':'−')+Math.abs(r.d),690,950,300,'#fff','center',0,480)},.2);x.restore();x.restore()}
- if(r.big&&u>2)pop(u-2,540,1480,()=>{RR(110,1425,860,110,55,K.hot);T('BIGGEST CLIMB, TOP 5 LEAGUES',540,1503,66,'#0b1a14','center',0,790)})
+ if(r.big&&u>2)pop(u-2,540,1480,()=>{RR(250,1425,580,110,55,K.hot);T('WHAT A YEAR',540,1503,80,'#0b1a14','center',0,520)})
 }};
