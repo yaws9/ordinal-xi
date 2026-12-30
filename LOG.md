@@ -13,15 +13,15 @@
 | scheduled 31 Dec 00:30 | Which coach had the strongest team? | skyline | | Facebook 2 Jan 17:00 |
 | scheduled 1 Jan 13:00 | What year were you born? | born in | | moved from 31 Dec; Facebook 3 Jan 13:00 |
 | scheduled 30 Dec 20:30 | Winner stays on: greatest teams | winner stays on | | yes given; Facebook 2 Jan 13:00 |
-| scheduled 30 Dec 17:00 | Who rules Istanbul? | one city | | yes given; Facebook 1 Jan |
+| scheduled 30 Dec 17:00 | Who rules Istanbul? | one city | 835 / / / | yes given; Facebook 1 Jan |
 | dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
 | dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
-| 30 Dec 00:31 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
-| 29 Dec 20:29 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
+| 30 Dec 00:31 | Five rivalries, fifty years | rivalry | 1306 / / / | data to 14 Dec |
+| 29 Dec 20:29 | Hull City: from nearly the third tier to 9th | match preview | 145 / / / | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
 | 28 Dec 21:27 | Last club in the ring | ball ring | 171 / 214 / / | random draw |
-| 29 Dec 13:03 | Guess the club, three rounds | guess the club | 425 / 138 / / | |
-| 29 Dec 01:35 | Being a Man City fan | fan mood | 538 / 352 / / | new narrator |
-| scheduled 30 Dec 13:00 | Who ruled world football? | ranking race | | data to 14 Dec |
+| 29 Dec 13:03 | Guess the club, three rounds | guess the club | 952 / 138 / / | |
+| 29 Dec 01:35 | Being a Man City fan | fan mood | 541 / 352 / / | new narrator |
+| scheduled 30 Dec 13:00 | Who ruled world football? | ranking race | 132 / / / | data to 14 Dec |
 | 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | 126 / 353 / / | X left to the owner |
 | 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 122 / 383 / / | not on X |
 | 27 Dec 21:45 | Man United 2-0 Forest: safe now? | after the match | 30 / 87 / / | not on X |
@@ -61,3 +61,4 @@
 - Test a threshold (favourite = above 50%) on unrounded values.
 - Ideas kept: the football capital of Europe (best two clubs per city), champions of England who never met.
 - Owner, 30 Dec 16:33: why do the videos stop at 14 December? The archive is monthly and the films printed the first day of its last week. Fixed in `hist.py` and `make.py` (58 clubs compared with the site: no difference). "Winner stays on" and "Who rules London?" were rebuilt to 30 Dec. London needs one more refresh on 1 Jan before 20:30.
+- Instagram views read on 30 Dec 18:45 (free: the Insights page of the project account in the browser; it has no watch time). Two or three known rivals in one frame, a quiz and fan mood reach 541 to 1,306; Istanbul had 835 after 1 h 40 min. A plain ranking race, previews and a single club's story stay at 125 to 180. All views come from non-followers; 35 interactions and no shares in total, so the films are seen but not passed on.
