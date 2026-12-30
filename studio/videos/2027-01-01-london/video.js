@@ -6,7 +6,7 @@ PO=[[-.1084,51.5549],[-.191,51.4817],[-.0665,51.6035],[.0394,51.5319],[-.2321,51
 TH=[[-.36,51.47],[-.327,51.452],[-.303,51.462],[-.287,51.482],[-.262,51.472],[-.25,51.486],[-.231,51.489],[-.222,51.471],[-.205,51.464],[-.186,51.463],[-.172,51.482],[-.13,51.485],[-.122,51.502],[-.108,51.509],[-.085,51.507],[-.062,51.502],[-.04,51.508],[-.027,51.497],[-.012,51.484],[-.001,51.496],[.004,51.507],[.014,51.495],[.04,51.496],[.066,51.494],[.11,51.512]],
 MX=l=>(l+.34)/.425*1080,MY=b=>1400-(b-51.376)*3700,nr=v=>Math.round(v).toLocaleString('en-US'),ez=e=>{e=cl(e);return e*e*(3-2*e)};
 // film time -> week: short reigns get more time than long ones
-const KEY=[[3.4,51],[6.3,86],[8.4,374],[10.15,518],[10.65,531],[12.6,567],[13.0,614],[16.7,1515],[18.9,1897],[21.6,2190],[23.2,2266],[24.1,2444],[25.8,D.steps[D.steps.length-1][0]]],
+const KEY=[[3.4,51],[6.3,86],[8.4,374],[10.15,518],[10.65,531],[12.6,567],[13.0,614],[16.7,1515],[18.9,1897],[21.6,2190],[23.2,2266],[24.1,2444],Object.defineProperty([25.8,0],1,{get:()=>D.steps[D.steps.length-1][0]})],
 WK=t=>{let i=0;while(i<KEY.length-2&&KEY[i+1][0]<=t)i++;const[a,b]=KEY[i],[c,d]=KEY[i+1];return lerp(b,d,cl((t-a)/(c-a)))},TW=w=>{let i=0;while(i<KEY.length-2&&KEY[i+1][1]<=w)i++;const[a,b]=KEY[i],[c,d]=KEY[i+1];return lerp(a,c,cl((w-b)/(d-b)))};
 function crown(X,Y,s,c){x.fillStyle=c;x.beginPath();x.moveTo(X-s,Y+s*.7);x.lineTo(X-s*1.1,Y-s*.5);x.lineTo(X-s*.5,Y+s*.05);x.lineTo(X,Y-s*.8);x.lineTo(X+s*.5,Y+s*.05);x.lineTo(X+s*1.1,Y-s*.5);x.lineTo(X+s,Y+s*.7);x.closePath();x.fill()}
 window.VIDEO={bg:'rgba(90,60,200,.35)',get foot(){return 'Highest Ordinal XI rating at the time · half-year average · to '+D.asof},raw(t){

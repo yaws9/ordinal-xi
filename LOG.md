@@ -60,3 +60,4 @@
 - Unbeaten runs are not safe either: the archive's runs for FCSB and Bayern differ from the known ones. Do not use before it is explained.
 - Test a threshold (favourite = above 50%) on unrounded values.
 - Ideas kept: the football capital of Europe (best two clubs per city), champions of England who never met.
+- Owner, 30 Dec 16:33: why do the videos stop at 14 December? The archive is monthly and the films printed the first day of its last week. Fixed in `hist.py` and `make.py` (58 clubs compared with the site: no difference). "Winner stays on" and "Who rules London?" were rebuilt to 30 Dec. London needs one more refresh on 1 Jan before 20:30.
