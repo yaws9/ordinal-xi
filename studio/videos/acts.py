@@ -48,15 +48,80 @@ F={
  ('2005-01-10',"Mourinho's Chelsea.",3.4,['CHELSEA','José Mourinho']),
  ('2007-10-08','Ferguson again.',3.2,['MANCHESTER UNITED','Alex Ferguson']),
  ('2010-02-08',"Pep Guardiola's Barcelona.",4,['BARCELONA','Pep Guardiola']),
- ('2014-04-14','Then Madrid and Barcelona take turns.',5.4,['REAL MADRID','Carlo Ancelotti']),
- ('2019-09-09',"Klopp's Liverpool.",3,['LIVERPOOL','Jürgen Klopp']),
+ ('2014-05-12','Then Madrid and Barcelona take turns.',5.4,['REAL MADRID','Carlo Ancelotti']),
+ ('2019-10-07',"Klopp's Liverpool.",3,['LIVERPOOL','Jürgen Klopp']),
  ('2021-03-08','Guardiola again, now with Manchester City.',4.4,['MANCHESTER CITY','Pep Guardiola']),
  ('2024-12-23',"Arne Slot's Liverpool.",3,['LIVERPOOL','Arne Slot']),
  ('2025-10-06','And right now? Arsenal.',4,['ARSENAL','Mikel Arteta']),
  (None,'Which one was the best of all?',3.4,None)],t=["Arsenn Venger's Invincibles.","Pep Gwar-dee-ola's Barcelona."])}
 VOICE={}
+SHORT={'Manchester United':'MANCHESTER UNITED','Manchester City':'MANCHESTER CITY','Arsenal FC':'ARSENAL','FC Barcelona':'BARCELONA'}
 def key(s): return re.sub(r'\s+',' ',s)
 if __name__=='__main__' and sys.argv[1]=='words':
     for k,f in F.items():
         (H/k).mkdir(exist_ok=True);p=H/k/'script.json';d=json.load(open(p)) if p.exists() else {}
         d.update(title=f['title'],type='coach duel' if f['kind']=='duel' else 'top ten race',voice='aiden',caption=f['caption'],lines=[{'dur':60}],narr=[[i*6+.1,a[1]] for i,a in enumerate(f['acts'])],**{'try':f['t']});json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
+if __name__=='__main__' and sys.argv[1]=='data':
+    import subprocess;from hist import *;from narrate import key as vk;only=sys.argv[2:]
+    for k,f in F.items():
+        if only and k not in only: continue
+        s=json.load(open(H/k/'script.json'));say=lambda x:VOICE.get(x,x);t=.1;T=[]
+        for a in f['acts']:
+            fl=H/k/'voice'/f'{vk(say(a[1]))}.flac';d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(fl)],capture_output=True,text=True).stdout) if fl.exists() else len(a[1])*.068+.5
+            T.append(round(t,2));t+=max(a[2],d+.45)
+        end=round(t+.5,1);K=[];C=[]
+        for (w,_,_,c),x in zip(f['acts'],T):
+            if w: K+=[[x,NOW if w=='now' else wk(w)]]+([] if w=='now' else [[round(x+.6,2),wk(w)]])
+            if c: C.append([x,*c])
+        D=dict(key=K,cards=C,end=T[-1],now=next((x for a,x in zip(f['acts'],T) if a[0]=='now'),None),asof=ASOF)
+        if f['kind']=='duel':
+            A,B=weekly(ID[f['a']][0],NOW),weekly(ID[f['b']][0],NOW);W0=list(range(51,NOW+1));g=[A[w]-B[w] for w in W0];sm=[sum(g[max(0,i-13):i+14])/len(g[max(0,i-13):i+14]) for i in range(len(g))];sm[-1]=g[-1]
+            r=[]
+            for i,v in enumerate(sm):
+                if r and r[-1][0]==(v<=0): r[-1][2]=i
+                else: r.append([v<=0,i,i])
+            m=[]
+            for q,i,j in r:
+                if m and (j-i<25 or m[-1][0]==q): m[-1][2]=j
+                else: m.append([q,i,j])
+            D.update(steps=[[W0[i],round(sm[i],1),round(A[W0[i]],1),round(B[W0[i]],1)] for i in sorted({*range(0,len(W0),3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[round(A[NOW]),round(B[NOW])])
+            # every "go past" act is moved to the exact week in which the lead changes; none within 8 weeks = a wrong story
+            ch=[W0[i] for _,i,_ in m];n=0
+            for a,x in zip(f['acts'],T):
+                if a[3] and 'go past' in ' '.join(a[3]).lower():
+                    c=min(ch,key=lambda c:abs(c-wk(a[0])));assert abs(c-wk(a[0]))<=8,(k,a[0],[iso(z) for z in ch])
+                    for z in K:
+                        if z[1]==wk(a[0]): z[1]=c
+        else:
+            # half-year steps: at each step the rows glide to their places and then rest, so that names can be read
+            K.append([round(T[-1]-.6,2),NOW]);D['key']=K
+            U=set(re.search(r"uefa:'(albania[^']+)'",open(W/'global.js').read())[1].split());R={r[0]:weekly(r[0],NOW) for r in ROWS if r[2] in U and r[3]>=1800};nm={r[0]:r[1] for r in ROWS};N=[];S=[]
+            fix=sorted({z[1] for z in K});G=[]
+            for u,v in zip(fix,fix[1:]): n=max(1,round((v-u)/26));G+=[round(u+(v-u)*q/n) for q in range(n)]
+            G.append(NOW);cn=json.load(open(W/'coach-data/index.json'))['names'].__getitem__
+            sp={}
+            def coach(cid,w):
+                if nm[cid]=='Chelsea' and '2004-07'<=iso(w)<'2007-09-20': return 'José Mourinho'      # no coach in the archive for these matches
+                if nm[cid]=='Ajax' and '1991-10'<=iso(w)<'1997-06': return 'Louis van Gaal'  # the same
+                if cid not in sp:
+                    mt=json.load(open(W/f'matches/clubs/{cid}.json'));sp[cid]=[(mt[int(i)][0],c) for i,c in sorted(json.load(open(W/f'coach-data/teams/{cid}.json')).items(),key=lambda z:int(z[0]))]
+                z=[c for d,c in sp[cid] if iso(w-14)<=d<=iso(w+3)];return cn(z[-1]) if z else ''
+            for w in G:
+                v=[]
+                for i,d in R.items():
+                    if w in d: q=[d[x] for x in range(max(51,w-6),min(NOW,w+6)+1) if x in d];v.append((d[w] if w==NOW else sum(q)/len(q),i))
+                v=sorted(v,reverse=True)[:12]
+                for a in f['acts']:
+                    if a[3] and a[0]!='now' and wk(a[0])==w: assert SHORT.get(nm[v[0][1]],nm[v[0][1]].upper())==a[3][0],(a[0],nm[v[0][1]])
+                for _,i in v:
+                    if i not in N: N.append(i)
+                S.append([w,[[N.index(i),round(x,1)] for x,i in v],coach(v[0][1],w)])
+            D.update(names=[nm[i] for i in N],steps=S);last=None
+            for w,v,c in S:
+                if (v[0][0],c)!=last: print('  ',iso(w)[:7],D['names'][v[0][0]],'|',c)
+                last=(v[0][0],c)
+        json.dump({'data':D},open(H/k/'data.json','w'),ensure_ascii=False)
+        s['lines']=[{'dur':end}];s['narr']=[[x,say(a[1])] for a,x in zip(f['acts'],T)];s.pop('try',None);s['stills']=[f'{x:.2f}' for x in sorted({round(y+1.6,2) for y in T}|{.3})]
+        s['cues']=[['impact' if 'past' in ' '.join(c[1:]).lower() or f['kind']=='race' else 'whoosh',c[0],.8] for c in C];s['music']=[49,58.27,55,43.65];s['counts']=s['anyRating']=True;s['allow']=[ASOF.split()[0],'1976','2026','2013','2015']
+        s['facts']=[dict(values=[str(y) for y in range(1976,2028)]+[f'{v:,}' for v in D.get('rate',[])]+['10','50'],what='weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead',source='hist.py, web/coach-data; videos/acts.py')]
+        json.dump(s,open(H/k/'script.json','w'),ensure_ascii=False,indent=1);print(k,end,'s',T)

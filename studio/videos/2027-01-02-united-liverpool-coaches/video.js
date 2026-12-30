@@ -1,0 +1,2 @@
+// Fifty years of two rivals and the coaches who changed the lead.
+window.VIDEO={bg:'rgba(70,60,190,.42)',get foot(){return 'Ordinal XI rating · on top = half-year average · to '+D.asof},raw:t=>duelFilm(t,{sides:[{n:'UNITED',c:'#DA291C',t:'#FFE500',l:'#FF5A4A'},{n:'LIVERPOOL',c:'#F1EFE6',t:'#C8102E',l:'#F1EFE6'}],scale:560,lo:1650,hi:2130,h1:'UNITED OR LIVERPOOL?',h2:'50 YEARS, 2 COACHES',e1:'WHICH COACH',e2:'TURNS IT AROUND?',pill:'NAME HIM 👇'.replace(' 👇','')})};

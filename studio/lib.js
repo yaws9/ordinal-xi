@@ -37,3 +37,34 @@ window.draw=t=>{const V=window.VIDEO,L=TM.lines;let i=0;L.forEach((l,k)=>{if(t>=
  T(V.tag,84,300,42,K.gold);RR(84,322,912*cl(t/TM.dur),6,3,K.hot);words(L[i],t);T('ORDINALXI.COM',84,1592,34,K.gold);T(V.foot,84,1634,26,K.mut,'left',600)};
 window.shot=t=>{draw(t);return cv.toDataURL('image/jpeg',.92)};
 window.ready=(async()=>{D=await(await fetch('out/data.json')).json();TM=await(await fetch('out/timing.json')).json();await Promise.all(['80px Anton','600 30px InterX','800 30px InterX'].map(q=>document.fonts.load(q,'Aşğ1')))})();
+
+// ---- Long films told in acts (videos/acts.py lays out the time). D.key=[[second,week],...], D.cards=[[second,big,small],...]
+const ez3=e=>{e=cl(e);return e*e*(3-2*e)},aNr=v=>Math.round(v).toLocaleString('en-US');
+function weekAt(t){const Q=D.key;if(t<=Q[0][0])return Q[0][1];let i=0;while(i<Q.length-2&&Q[i+1][0]<=t)i++;return lerp(Q[i][1],Q[i+1][1],cl((t-Q[i][0])/(Q[i+1][0]-Q[i][0])))}
+function stepAt(S,w){let a=0,b=S.length-2;while(a<b){const m=(a+b+1)>>1;S[m][0]<=w?a=m:b=m-1}return[S[a],S[a+1],cl((w-S[a][0])/(S[a+1][0]-S[a][0]))]}
+function actCard(t,Y,hold=2.9){const c=D.cards.filter(c=>t>=c[0]).pop();if(!c||t>c[0]+hold)return;const u=t-c[0],o=1-cl((u-hold+.3)/.3);x.save();x.globalAlpha*=o;pop(u,540,Y+110,()=>{RR(84,Y,912,220,34,'#07130F');x.strokeStyle=K.hot;x.lineWidth=6;x.beginPath();x.roundRect(84,Y,912,220,34);x.stroke();T(c[1],540,Y+(/Ç/.test(c[1])?104:118),/Ç/.test(c[1])?100:118,K.hot,'center',0,850);T(c[2],540,Y+(/Ç/.test(c[1])?190:182),46,'#fff','center',600,850)},.25);x.restore()}
+// Two rivals: the border follows the rating gap, below it both rating curves and the reigns so far.
+function duelFilm(t,o){const[A,B]=o.sides,w=weekAt(t),run=t>=D.key[0][0],[p,q,e]=stepAt(D.steps,w),g=lerp(p[1],q[1],e),fin=t>=D.end,G=D.reigns.filter(r=>r[1]<=w+1),L=G.length?G[G.length-1][0]:0;
+ const s=run?.5+Math.max(-.33,Math.min(.33,g/o.scale))*ez3((t-D.key[0][0])/.5):.5+.05*Math.sin(t*4),X=1080*s,Y=470,H=560;
+ x.fillStyle=A.c;x.fillRect(0,Y,X,H);x.fillStyle=B.c;x.fillRect(X,Y,1080-X,H);x.fillStyle='#07130F';x.fillRect(X-6,Y,12,H);
+ for(const[S,cx,wd]of[[A,X/2,X],[B,(X+1080)/2,1080-X]]){if(wd<330&&!(D.now&&t>=D.now)){x.save();x.translate(cx+28,Y+150);x.rotate(-Math.PI/2);T(S.n,0,0,Math.min(100,wd*.5),S.t,'center',0,264);x.restore()}else T(S.n,cx,Y+190,150,S.t,'center',0,wd-60)}
+ if(D.now&&t>=D.now)[[A,X/2,X,D.rate[0]],[B,(X+1080)/2,1080-X,D.rate[1]]].forEach(([S,cx,wd,v])=>pop(t-D.now-.2,cx,Y+350,()=>{T(aNr(v),cx,Y+400,200,S.t,'center',0,wd-70);T('rating today',cx,Y+470,42,S.t,'center',600)}));
+ // curves
+ const x0=84,ww=912,y0=1070,hh=250,lo=o.lo,hi=o.hi,PX=v=>x0+ww*(v-51)/(D.steps[D.steps.length-1][0]-51),PY=v=>y0+hh-hh*(v-lo)/(hi-lo);RR(60,1050,960,350,24,'rgba(247,243,232,.06)');
+ if(run)for(const[i,S]of[[2,A],[3,B]]){x.strokeStyle=S.l;x.lineWidth=6;x.lineJoin='round';x.beginPath();let n=0;for(const r of D.steps){if(r[0]>w)break;n++?x.lineTo(PX(r[0]),PY(r[i])):x.moveTo(PX(r[0]),PY(r[i]))}const v=lerp(p[i],q[i],e);x.lineTo(PX(w),PY(v));x.stroke();x.fillStyle='#fff';x.beginPath();x.arc(PX(w),PY(v),11,0,7);x.fill();x.fillStyle=S.l;x.beginPath();x.arc(PX(w),PY(v),7,0,7);x.fill()}
+ x.fillStyle=K.line;x.fillRect(84,1350,912,30);for(const[l,a,b]of G){x.fillStyle=[A,B][l].l;x.fillRect(PX(a),1350,Math.max(3,PX(Math.min(b+1,w))-PX(a)),30)}
+ if(!run){T(o.h1,540,290,130,'#fff','center',0,912);T(o.h2,540,430,130,K.hot,'center',0,912)}
+ else if(fin){T(o.e1,540,290,120,'#fff','center',0,912);T(o.e2,540,430,130,K.hot,'center',0,912)}
+ else{T(t>=(D.now??1e9)?'ON TOP TODAY':'ON TOP',84,260,56,'#fff');T([A,B][L].n,84,410,130,K.gold,'left',0,470);T(String(day(w).getUTCFullYear()),996,410,200,K.hot,'right')}
+ actCard(t,775);T('1976',84,1440,38,K.mut);T('2026',996,1440,38,K.mut,'right');T('both ratings, and who was on top',540,1440,34,K.ink,'center',600);
+ if(fin)pop(t-D.end-.3,540,1500,()=>{RR(190,1462,700,86,43,K.hot);T(o.pill,540,1528,66,'#0b1a14','center',0,640)})}
+// Top ten in half-year steps: the rows glide to their new places, then rest. A step = [week, [[club, rating] x12], coach of the first]
+function raceFilm(t,o){const run=t>=D.key[0][0],w=weekAt(t),S=D.steps,fin=t>=D.end;let i=0;while(i<S.length-1&&S[i+1][0]<=w+.01)i++;
+ const tw=k=>{const Q=D.key;for(let j=0;j<Q.length-1;j++)if(Q[j+1][1]>k||j===Q.length-2){const[a,b]=Q[j],[c,d]=Q[j+1];return d===b?a:lerp(a,c,cl((k-b)/(d-b)))}},t0=tw(S[i][0]),t1=i<S.length-1?tw(S[i+1][0]):t0+1,e=i?ez3((t-t0)/Math.min(.34,Math.max(.12,(t1-t0)*.55))):1,A=S[Math.max(0,i-1)][1],B=S[i][1],pa={},pb={};
+ A.forEach(([c,v],r)=>pa[c]=[r,v]);B.forEach(([c,v],r)=>pb[c]=[r,v]);const rows=[...new Set([...Object.keys(pa),...Object.keys(pb)])].map(c=>{const a=pa[c]||[12.5,pb[c][1]],b=pb[c]||[12.5,pa[c][1]];return[c,lerp(a[1],b[1],e),lerp(a[0],b[0],e),b[0]<a[0]]}).sort((a,b)=>(a[3]-b[3])||b[2]-a[2]),mx=lerp(A[0][1],B[0][1],e),lo=mx-(o.span||330),y0=470,rh=92;
+ for(let r=0;r<10;r++)T(String(r+1),42,y0+r*rh+66,46,K.mut,'center');
+ x.save();x.beginPath();x.rect(0,y0-6,1080,rh*10+4);x.clip();for(const[c,z,r]of rows){if(r>10.2)continue;const n=D.names[c],[bg,k]=o.col[n]||['#3A4B57','#fff'],Y=y0+r*rh,W=Math.max(400,912*Math.min(1,(z-lo)/(mx-lo)));x.save();if(!run)x.globalAlpha=.3;RR(84,Y+5,run?W:912*(1-r*.05),rh-10,16,'#07130F');RR(84,Y+5,run?W:912*(1-r*.05),rh-10,16,bg);if(run){T(o.short[n]||nm(n).toUpperCase(),112,Y+68,60,k,'left',0,W-210);T(aNr(z),84+W-24,Y+66,52,k,'right')}else T('?',112,Y+68,60,k);x.restore()}x.restore();
+ if(!run){T(o.h1,540,290,130,'#fff','center',0,912);T(o.h2,540,430,130,K.hot,'center',0,912)}
+ else if(fin){T(o.e1,540,290,120,'#fff','center',0,912);T(o.e2,540,430,130,K.hot,'center',0,912)}
+ else{const n=D.names[B[0][0]];let j=i;while(j>0&&S[j-1][1][0][0]===B[0][0])j--;const u=t-tw(S[j][0]);T(String(day(w).getUTCFullYear()),996,420,220,K.hot,'right');T('NUMBER ONE',84,250,52,'#fff');pop(j?u+.02:1,300,350,()=>T(o.short[n]||nm(n).toUpperCase(),84,355,108,K.gold,'left',0,440),.25);T(S[i][2],84,420,48,'#fff','left',600,440)}
+ if(fin)pop(t-D.end-.3,540,1470,()=>{RR(150,1420,780,110,55,K.hot);T(o.pill,540,1500,78,'#0b1a14','center',0,720)})}

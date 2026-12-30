@@ -1,0 +1,2 @@
+// Fifty years of two rivals and the coaches who changed the lead.
+window.VIDEO={bg:'rgba(70,60,190,.42)',get foot(){return 'Ordinal XI rating · on top = half-year average · to '+D.asof},raw:t=>duelFilm(t,{sides:[{n:'GALATASARAY',c:'#FDB912',t:'#A90432',l:'#FDB912'},{n:'FENERBAHÇE',c:'#0B1F5C',t:'#FFED00',l:'#5B83FF'}],scale:430,lo:1450,hi:1880,h1:'GALATASARAY OR FENER?',h2:'COACH BY COACH',e1:'WHICH COACH',e2:'WAS THE BIGGEST?',pill:'TELL US BELOW'})};

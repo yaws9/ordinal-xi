@@ -5,7 +5,7 @@
  "caption": "The top 10 of Europe, year by year since 1976. Which team was the best of all? 👇 #ChampionsLeague #footballhistory",
  "lines": [
   {
-   "dur": 60
+   "dur": 69.0
   }
  ],
  "narr": [
@@ -14,72 +14,242 @@
    "Every club in Europe. Fifty years. Who was the best?"
   ],
   [
-   6.1,
+   4.7,
    "Liverpool start on top. And they stay there for ten years!"
   ],
   [
-   12.1,
+   11.2,
    "Then Everton. Yes, Everton!"
   ],
   [
-   18.1,
+   14.6,
    "Liverpool again, with Kenny Dalglish."
   ],
   [
-   24.1,
+   18.6,
    "George Graham's Arsenal."
   ],
   [
-   30.1,
+   21.8,
    "Fabio Capello's Milan."
   ],
   [
-   36.1,
+   25.0,
    "And then Alex Ferguson. Ten years at the top."
   ],
   [
-   42.1,
+   31.5,
    "Arsene Wenger's Invincibles."
   ],
   [
-   48.1,
+   34.7,
    "Mourinho's Chelsea."
   ],
   [
-   54.1,
+   38.1,
    "Ferguson again."
   ],
   [
-   60.1,
+   41.3,
    "Pep Guardiola's Barcelona."
   ],
   [
-   66.1,
+   45.3,
    "Then Madrid and Barcelona take turns."
   ],
   [
-   72.1,
+   50.7,
    "Klopp's Liverpool."
   ],
   [
-   78.1,
+   53.7,
    "Guardiola again, now with Manchester City."
   ],
   [
-   84.1,
+   58.1,
    "Arne Slot's Liverpool."
   ],
   [
-   90.1,
+   61.1,
    "And right now? Arsenal."
   ],
   [
-   96.1,
+   65.1,
    "Which one was the best of all?"
   ]
  ],
- "try": [
-  "Arsenn Venger's Invincibles.",
-  "Pep Gwar-dee-ola's Barcelona."
+ "stills": [
+  "0.30",
+  "1.70",
+  "6.30",
+  "12.80",
+  "16.20",
+  "20.20",
+  "23.40",
+  "26.60",
+  "33.10",
+  "36.30",
+  "39.70",
+  "42.90",
+  "46.90",
+  "52.30",
+  "55.30",
+  "59.70",
+  "62.70",
+  "66.70"
+ ],
+ "cues": [
+  [
+   "impact",
+   4.7,
+   0.8
+  ],
+  [
+   "impact",
+   11.2,
+   0.8
+  ],
+  [
+   "impact",
+   14.6,
+   0.8
+  ],
+  [
+   "impact",
+   18.6,
+   0.8
+  ],
+  [
+   "impact",
+   21.8,
+   0.8
+  ],
+  [
+   "impact",
+   25.0,
+   0.8
+  ],
+  [
+   "impact",
+   31.5,
+   0.8
+  ],
+  [
+   "impact",
+   34.7,
+   0.8
+  ],
+  [
+   "impact",
+   38.1,
+   0.8
+  ],
+  [
+   "impact",
+   41.3,
+   0.8
+  ],
+  [
+   "impact",
+   45.3,
+   0.8
+  ],
+  [
+   "impact",
+   50.7,
+   0.8
+  ],
+  [
+   "impact",
+   53.7,
+   0.8
+  ],
+  [
+   "impact",
+   58.1,
+   0.8
+  ],
+  [
+   "impact",
+   61.1,
+   0.8
+  ]
+ ],
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "counts": true,
+ "anyRating": true,
+ "allow": [
+  "30",
+  "1976",
+  "2026",
+  "2013",
+  "2015"
+ ],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "10",
+    "50"
+   ],
+   "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
+   "source": "hist.py, web/coach-data; videos/acts.py"
+  }
  ]
 }
