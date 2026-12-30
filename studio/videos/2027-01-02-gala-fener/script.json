@@ -1,0 +1,29 @@
+{
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 14
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Galatasah-rye or Fenerbahche?"
+  ],
+  [
+   7.4,
+   "It's Fenerbahcheh!"
+  ],
+  [
+   9.5,
+   "But right now? Galatasah-rye."
+  ],
+  [
+   12.0,
+   "Send this to your rival."
+  ]
+ ],
+ "try": [
+  "Now send this to your rival."
+ ]
+}

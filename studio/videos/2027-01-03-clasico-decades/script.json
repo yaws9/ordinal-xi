@@ -1,0 +1,25 @@
+{
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 14
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Real Madrid or Barcelona? Decade by decade."
+  ],
+  [
+   9.6,
+   "Four two, Barcelona!"
+  ],
+  [
+   12.0,
+   "Send this to a Madrid fan."
+  ]
+ ],
+ "try": [
+  "Barcelona win it, four two!"
+ ]
+}

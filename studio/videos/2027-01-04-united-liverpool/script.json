@@ -1,0 +1,26 @@
+{
+ "voice": "aiden",
+ "lines": [
+  {
+   "dur": 14
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Manchester United or Liverpool?"
+  ],
+  [
+   8.5,
+   "Fifty years. Twenty-seven weeks apart!"
+  ],
+  [
+   12.0,
+   "Send this to your rival."
+  ]
+ ],
+ "try": [
+  "Fifty years. Twenty-five weeks apart!",
+  "Fifty years, and almost nothing in it!"
+ ]
+}
