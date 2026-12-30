@@ -44,7 +44,8 @@ def curves(names):
     if not names: return {}
     ids={}
     for r in sorted(json.load(open(WEB/'peaks-clubs.json'))['rows'],key=lambda r:-r[3]): ids.setdefault(r[1],r[0])
-    return {n:[[w,e/10] for w,e,*_ in json.load(open(WEB/f'history/clubs/{ids[n]}.json'))] for n in names}
+    from hist import raw   # archive plus every match since, from the live feed
+    return {n:[[w,round(v,1)] for w,v in sorted(raw(ids[n]).items())] for n in names}
 
 def level(x):
     """Every line at the same loudness: the mean of its spoken parts at 0.1, so no name drops away."""
