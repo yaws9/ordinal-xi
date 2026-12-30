@@ -1,10 +1,14 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| scheduled 2 Jan 17:00 | Guardiola's City had a problem: Tottenham | every match, two goals | | not on Facebook; match on 3 Jan 19:30; check that City v Spurs is not moved |
+| scheduled 2 Jan 13:00 | Six coaches, six rebuilds | mountain climb | | Facebook 5 Jan 13:00 |
+| scheduled 2 Jan 00:30 | Can you finish the score? | score quiz | | Facebook 4 Jan 17:00 |
+| scheduled 1 Jan 20:30 | Who rules London? | one city, on a map | | Facebook 4 Jan 13:00 |
 | scheduled 1 Jan 17:00 | England v Spain, every European Cup match | country v country | | moved from 31 Dec; Facebook 3 Jan 17:00 |
 | scheduled 1 Jan 00:30 | Happy New Year: who wins the league in 2027? | new year forecast | | Facebook too; REFRESH the numbers on 31 Dec |
 | scheduled 31 Dec 20:30 | The 2026 club awards | awards | | Facebook too |
-| scheduled 31 Dec 17:00 | 2026: up or down? | up or down | | not on Facebook; REFRESH the numbers on 31 Dec |
+| scheduled 31 Dec 17:00 | 2026: up or down? | up or down | | not on Facebook; replaced on 30 Dec (Como passed Hull as biggest climber); numbers to 29 Dec, true as dated, refresh optional |
 | scheduled 31 Dec 13:00 | The five biggest shocks of 2026 | calendar | | Facebook too; check the matches of 26-30 Dec |
 | scheduled 31 Dec 00:30 | Which coach had the strongest team? | skyline | | Facebook 2 Jan 17:00 |
 | scheduled 1 Jan 13:00 | What year were you born? | born in | | moved from 31 Dec; Facebook 3 Jan 13:00 |
@@ -12,7 +16,7 @@
 | scheduled 30 Dec 17:00 | Who rules Istanbul? | one city | | yes given; Facebook 1 Jan |
 | dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
 | dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
-| scheduled 30 Dec 00:30 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
+| 30 Dec 00:31 | Five rivalries, fifty years | rivalry | | data to 14 Dec |
 | 29 Dec 20:29 | Hull City: from nearly the third tier to 9th | match preview | | Instagram and TikTok only (Facebook is full); kick-off 22:30 |
 | 28 Dec 21:27 | Last club in the ring | ball ring | 171 / 214 / / | random draw |
 | 29 Dec 13:03 | Guess the club, three rounds | guess the club | 425 / 138 / / | |
@@ -50,3 +54,9 @@
 - Refresh on 31 Dec before 12:30, after the matches of 30 Dec: `live.sh` with the six league sims, `ASOF='30 Dec 2026' python3 videos/prep-newyear.py`, check that every narrated up or down and every favourite still holds, render, replace the video in the scheduled post. The coordinator session of 29 Dec does this itself; the daily run leaves it alone.
 - Owner, 29 Dec 23:57: check after every video whether the voice came out right. `make.py` now does this on the finished mp4; the ten narrated films already scheduled all pass.
 - More spellings (IPA): Zee-dahn (Zidane), Gwar-dee-ola (Guardiola), Al Hee-lahl (Al Hilal). Fine as written: Mourinho, Ancelotti, Valverde, Klopp, Luis Enrique, Augsburg, Bodo Glimt.
+- 30 Dec: free slots start 2 Jan 20:30 (Instagram, TikTok) and 5 Jan 17:00 (Facebook). Views were not read (no browser on the profile pages).
+- 30 Dec: after Hull 0-5 Leeds, Hull (+97) are no longer the biggest climbers of 2026: Como (+100) are. The narrator now says "Up! And way up." and the banner says WHAT A YEAR. A weekly value is the rating at the END of its week, so that film runs from 4 Jan, not 1 Jan: keep "4 Jan" in the source line when it is refreshed.
+- "Which coach improved his club most of all?" cannot be claimed: many English climbs since 1976 have no coach in the archive (Watford, Wimbledon, Wigan, Swindon). Compare named coaches only and ask who is missing.
+- Unbeaten runs are not safe either: the archive's runs for FCSB and Bayern differ from the known ones. Do not use before it is explained.
+- Test a threshold (favourite = above 50%) on unrounded values.
+- Ideas kept: the football capital of Europe (best two clubs per city), champions of England who never met.
