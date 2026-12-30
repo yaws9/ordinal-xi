@@ -54,7 +54,7 @@ F={
  ('2024-12-23',"Arne Slot's Liverpool.",3,['LIVERPOOL','Arne Slot']),
  ('2025-10-06','And right now? Arsenal.',4,['ARSENAL','Mikel Arteta']),
  (None,'Which one was the best of all?',3.4,None)],t=["Arsenn Venger's Invincibles.","Pep Gwar-dee-ola's Barcelona."])}
-VOICE={'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Arne Slott, with Liverpool.',
+VOICE={'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Then Arne Slot brings Liverpool back.',
  'Zinedine Zidane.':'Zinedine Zee-dahn.','Then Johan Cruyff. Barcelona go past.':'Then Johan Croyf. Barcelona go past.',"Then Okan Buruk goes past Mourinho's Fenerbahche.":'Then Okan Booroock goes past Mourinho.'}
 SHORT={'Manchester United':'MANCHESTER UNITED','Manchester City':'MANCHESTER CITY','Arsenal FC':'ARSENAL','FC Barcelona':'BARCELONA'}
 def key(s): return re.sub(r'\s+',' ',s)

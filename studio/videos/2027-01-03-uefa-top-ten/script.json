@@ -5,7 +5,7 @@
  "caption": "The top 10 of Europe, year by year since 1976. Which team was the best of all? 👇 #ChampionsLeague #footballhistory",
  "lines": [
   {
-   "dur": 69.0
+   "dur": 69.7
   }
  ],
  "narr": [
@@ -22,59 +22,59 @@
    "Then Everton. Yes, Everton!"
   ],
   [
-   14.6,
+   15.25,
    "Liverpool again, with Kenny Dalglish."
   ],
   [
-   18.6,
+   19.25,
    "George Graham's Arsenal."
   ],
   [
-   21.8,
+   22.45,
    "Fabio Capello's Milan."
   ],
   [
-   25.0,
+   25.65,
    "And then Alex Ferguson. Ten years at the top."
   ],
   [
-   31.5,
+   32.15,
    "Arsene Wenger's Invincibles."
   ],
   [
-   34.7,
+   35.35,
    "Mourinho's Chelsea."
   ],
   [
-   38.1,
+   38.75,
    "Ferguson again."
   ],
   [
-   41.3,
+   41.95,
    "Pep Guardiola's Barcelona."
   ],
   [
-   45.3,
+   45.95,
    "Then Madrid and Barcelona take turns."
   ],
   [
-   50.7,
+   51.35,
    "Klopp's Liverpool."
   ],
   [
-   53.7,
-   "Guardiola again, now with Manchester City."
+   54.35,
+   "Then Pep Guardiola returns, with Manchester City."
   ],
   [
-   58.1,
-   "Arne Slot's Liverpool."
+   58.75,
+   "Then Arne Slot brings Liverpool back."
   ],
   [
-   61.1,
+   61.75,
    "And right now? Arsenal."
   ],
   [
-   65.1,
+   65.75,
    "Which one was the best of all?"
   ]
  ],
@@ -83,20 +83,20 @@
   "1.70",
   "6.30",
   "12.80",
-  "16.20",
-  "20.20",
-  "23.40",
-  "26.60",
-  "33.10",
-  "36.30",
-  "39.70",
-  "42.90",
-  "46.90",
-  "52.30",
-  "55.30",
-  "59.70",
-  "62.70",
-  "66.70"
+  "16.85",
+  "20.85",
+  "24.05",
+  "27.25",
+  "33.75",
+  "36.95",
+  "40.35",
+  "43.55",
+  "47.55",
+  "52.95",
+  "55.95",
+  "60.35",
+  "63.35",
+  "67.35"
  ],
  "cues": [
   [
@@ -111,67 +111,67 @@
   ],
   [
    "impact",
-   14.6,
+   15.25,
    0.8
   ],
   [
    "impact",
-   18.6,
+   19.25,
    0.8
   ],
   [
    "impact",
-   21.8,
+   22.45,
    0.8
   ],
   [
    "impact",
-   25.0,
+   25.65,
    0.8
   ],
   [
    "impact",
-   31.5,
+   32.15,
    0.8
   ],
   [
    "impact",
-   34.7,
+   35.35,
    0.8
   ],
   [
    "impact",
-   38.1,
+   38.75,
    0.8
   ],
   [
    "impact",
-   41.3,
+   41.95,
    0.8
   ],
   [
    "impact",
-   45.3,
+   45.95,
    0.8
   ],
   [
    "impact",
-   50.7,
+   51.35,
    0.8
   ],
   [
    "impact",
-   53.7,
+   54.35,
    0.8
   ],
   [
    "impact",
-   58.1,
+   58.75,
    0.8
   ],
   [
    "impact",
-   61.1,
+   61.75,
    0.8
   ]
  ],
@@ -251,10 +251,5 @@
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
   }
- ],
- "try": [
-  "Then Pep Guardiola returns, with Manchester City.",
-  "Arne Slott, with Liverpool.",
-  "Then Arne Slot brings Liverpool back."
  ]
 }

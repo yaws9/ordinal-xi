@@ -5,7 +5,7 @@
  "caption": "50 years of Man United v Liverpool. Only two coaches changed it. Who ends it next time? 👇 #MUFC #LFC",
  "lines": [
   {
-   "dur": 42.2
+   "dur": 40.9
   }
  ],
  "narr": [
@@ -14,79 +14,79 @@
    "Manchester United or Liverpool? In fifty years, only two coaches changed the answer."
   ],
   [
-   6.76,
+   6.15,
    "Liverpool start on top, with Bob Paisley."
   ],
   [
-   10.76,
+   10.15,
    "Nineteen eighty-six. Alex Ferguson arrives, and United are far behind."
   ],
   [
-   16.47,
+   15.24,
    "It takes him more than five years. Then United go past."
   ],
   [
-   21.47,
+   20.24,
    "They stay there for the rest of his career. Then he retires."
   ],
   [
-   26.5,
+   25.24,
    "Jurgen Klopp comes to Liverpool."
   ],
   [
-   29.9,
+   28.64,
    "Two years later, Liverpool are back on top."
   ],
   [
-   33.9,
+   32.64,
    "And today? Liverpool, by a hundred points."
   ],
   [
-   38.3,
+   37.04,
    "Which coach turns it around next?"
   ]
  ],
  "stills": [
   "0.30",
   "1.70",
-  "8.36",
-  "12.36",
-  "18.07",
-  "23.07",
-  "28.10",
-  "31.50",
-  "35.50",
-  "39.90"
+  "7.75",
+  "11.75",
+  "16.84",
+  "21.84",
+  "26.84",
+  "30.24",
+  "34.24",
+  "38.64"
  ],
  "cues": [
   [
    "whoosh",
-   6.76,
+   6.15,
    0.8
   ],
   [
    "whoosh",
-   10.76,
+   10.15,
    0.8
   ],
   [
    "impact",
-   16.47,
+   15.24,
    0.8
   ],
   [
    "whoosh",
-   21.47,
+   20.24,
    0.8
   ],
   [
    "whoosh",
-   26.5,
+   25.24,
    0.8
   ],
   [
    "impact",
-   29.9,
+   28.64,
    0.8
   ]
  ],

@@ -11,122 +11,122 @@
  "narr": [
   [
    0.1,
-   "Real Madrid or Barcelona? Fifty years, coach by coach."
+   "Barcelona or Real Madrid? Fifty years, coach by coach."
   ],
   [
-   4.72,
+   4.7,
    "Barcelona start on top."
   ],
   [
-   7.72,
+   7.7,
    "But the late eighties belong to Madrid."
   ],
   [
-   12.12,
-   "Then Johan Cruyff. Barcelona go past."
+   12.1,
+   "Then Johan Croyf. Barcelona go past."
   ],
   [
-   16.32,
+   16.3,
    "Vicente del Bosque brings Madrid back."
   ],
   [
-   20.32,
+   20.3,
    "Frank Rijkaard turns it again."
   ],
   [
-   23.92,
+   23.9,
    "Then Pep Guardiola. Barcelona lead for five years."
   ],
   [
-   28.72,
-   "Zinedine Zidane."
+   28.7,
+   "Zinedine Zee-dahn."
   ],
   [
-   31.52,
+   31.5,
    "Ernesto Valverde."
   ],
   [
-   34.32,
+   34.3,
    "Then Madrid, for almost five years."
   ],
   [
-   38.32,
+   38.3,
    "Until Hansi Flick."
   ],
   [
-   41.32,
+   41.3,
    "And today? Barcelona, by a hair."
   ],
   [
-   44.92,
+   44.9,
    "Which coach changed it most?"
   ]
  ],
  "stills": [
   "0.30",
   "1.70",
-  "6.32",
-  "9.32",
-  "13.72",
-  "17.92",
-  "21.92",
-  "25.52",
-  "30.32",
-  "33.12",
-  "35.92",
-  "39.92",
-  "42.92",
-  "46.52"
+  "6.30",
+  "9.30",
+  "13.70",
+  "17.90",
+  "21.90",
+  "25.50",
+  "30.30",
+  "33.10",
+  "35.90",
+  "39.90",
+  "42.90",
+  "46.50"
  ],
  "cues": [
   [
    "whoosh",
-   4.72,
+   4.7,
    0.8
   ],
   [
    "impact",
-   7.72,
+   7.7,
    0.8
   ],
   [
    "impact",
-   12.12,
+   12.1,
    0.8
   ],
   [
    "impact",
-   16.32,
+   16.3,
    0.8
   ],
   [
    "impact",
-   20.32,
+   20.3,
    0.8
   ],
   [
    "impact",
-   23.92,
+   23.9,
    0.8
   ],
   [
    "impact",
-   28.72,
+   28.7,
    0.8
   ],
   [
    "impact",
-   31.52,
+   31.5,
    0.8
   ],
   [
    "impact",
-   34.32,
+   34.3,
    0.8
   ],
   [
    "impact",
-   38.32,
+   38.3,
    0.8
   ]
  ],
@@ -208,9 +208,5 @@
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
   }
- ],
- "try": [
-  "Barcelona or Real Madrid? Fifty years, coach by coach.",
-  "And who changed it? Real Madrid, Barcelona, and fifty years of coaches."
  ]
 }

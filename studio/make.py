@@ -100,7 +100,7 @@ def check(s,L):
     return err
 
 def bed(dur,roots,rng=np.random.default_rng(11)):
-    N=int(dur*SR);m=np.zeros(N+SR*6);b=60/104;t=np.arange(int(.32*SR))/SR
+    N=round(dur*SR);m=np.zeros(N+SR*6);b=60/104;t=np.arange(int(.32*SR))/SR
     kick=np.sin(2*np.pi*(48*t+9*(1-np.exp(-t*28))))*np.exp(-t*11);th=np.arange(int(.05*SR))/SR;hat=np.diff(rng.standard_normal(len(th)+1))*np.exp(-th*95);i=0
     while i*b/2<dur:
         p=int(i*b/2*SR);r=roots[(i//16)%len(roots)]
