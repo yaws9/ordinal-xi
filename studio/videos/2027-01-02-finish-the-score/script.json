@@ -1,0 +1,65 @@
+{
+ "title": "Can you finish the score?",
+ "type": "score quiz",
+ "voice": "aiden",
+ "caption": "5 famous scores, 1 number missing. How many did you get? 👇 #football #footballquiz",
+ "lines": [
+  {
+   "dur": 33.0
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Five famous scores. Can you finish them?"
+  ],
+  [
+   3.4,
+   "Manchester United eight, Arsenal?"
+  ],
+  [
+   7.0,
+   "It was two."
+  ],
+  [
+   8.8,
+   "Barcelona two, Bayern Munich?"
+  ],
+  [
+   12.4,
+   "Bayern scored eight."
+  ],
+  [
+   14.4,
+   "Southampton nil, Leicester?"
+  ],
+  [
+   18.0,
+   "Nine! Away from home."
+  ],
+  [
+   20.2,
+   "Real Madrid two, Barcelona?"
+  ],
+  [
+   23.8,
+   "Barcelona got six."
+  ],
+  [
+   25.6,
+   "And the hard one. Gladbach against Dortmund."
+  ],
+  [
+   29.4,
+   "Twelve nil!"
+  ],
+  [
+   31.0,
+   "How many did you get?"
+  ]
+ ],
+ "facts": [],
+ "try": [
+  "Gladbach against Dortmund."
+ ]
+}

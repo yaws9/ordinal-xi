@@ -1,0 +1,61 @@
+{
+ "title": "Who rules London?",
+ "type": "one city, on a map",
+ "voice": "aiden",
+ "caption": "One city. So many clubs. Who rules London? 👇 #Arsenal #Chelsea #Spurs",
+ "lines": [
+  {
+   "dur": 29.6
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "One city. So many clubs. Who rules London?"
+  ],
+  [
+   3.7,
+   "First up? Queens Park Rangers!"
+  ],
+  [
+   6.5,
+   "Then Arsenal."
+  ],
+  [
+   8.6,
+   "Then Tottenham."
+  ],
+  [
+   10.6,
+   "Wait. West Ham?"
+  ],
+  [
+   12.9,
+   "Arsenal again. For seventeen years."
+  ],
+  [
+   16.7,
+   "Then Chelsea take over."
+  ],
+  [
+   19.3,
+   "Back and forth they go."
+  ],
+  [
+   21.7,
+   "Twenty eighteen. Tottenham!"
+  ],
+  [
+   24.3,
+   "And right now? Arsenal."
+  ],
+  [
+   27.0,
+   "Who rules it next?"
+  ]
+ ],
+ "facts": [],
+ "try": [
+  "Tottenham."
+ ]
+}
