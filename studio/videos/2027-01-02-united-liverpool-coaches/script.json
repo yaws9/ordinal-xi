@@ -1,0 +1,52 @@
+{
+ "title": "United or Liverpool: the two coaches who changed it",
+ "type": "coach duel",
+ "voice": "aiden",
+ "caption": "50 years of Man United v Liverpool. Only two coaches changed it. Who ends it next time? 👇 #MUFC #LFC",
+ "lines": [
+  {
+   "dur": 60
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Manchester United or Liverpool? In fifty years, only two coaches changed the answer."
+  ],
+  [
+   6.1,
+   "Liverpool start on top, with Bob Paisley."
+  ],
+  [
+   12.1,
+   "Nineteen eighty-six. Alex Ferguson arrives, and United are far behind."
+  ],
+  [
+   18.1,
+   "It takes him more than five years. Then United go past."
+  ],
+  [
+   24.1,
+   "They stay there for the rest of his career. Then he retires."
+  ],
+  [
+   30.1,
+   "Jurgen Klopp comes to Liverpool."
+  ],
+  [
+   36.1,
+   "Two years later, Liverpool are back on top."
+  ],
+  [
+   42.1,
+   "And today? Liverpool, by a hundred points."
+  ],
+  [
+   48.1,
+   "Which coach turns it around next?"
+  ]
+ ],
+ "try": [
+  "Yoorgen Klopp comes to Liverpool."
+ ]
+}

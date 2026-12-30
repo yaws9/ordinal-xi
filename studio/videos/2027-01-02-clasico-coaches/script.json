@@ -1,0 +1,72 @@
+{
+ "title": "Real Madrid or Barcelona, coach by coach",
+ "type": "coach duel",
+ "voice": "aiden",
+ "caption": "Real Madrid or Barcelona, coach by coach. Who changed it most? 👇 #ElClasico #LaLiga",
+ "lines": [
+  {
+   "dur": 60
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Real Madrid or Barcelona? Fifty years, coach by coach."
+  ],
+  [
+   6.1,
+   "Barcelona start on top."
+  ],
+  [
+   12.1,
+   "But the late eighties belong to Madrid."
+  ],
+  [
+   18.1,
+   "Then Johan Cruyff. Barcelona go past."
+  ],
+  [
+   24.1,
+   "Vicente del Bosque brings Madrid back."
+  ],
+  [
+   30.1,
+   "Frank Rijkaard turns it again."
+  ],
+  [
+   36.1,
+   "Then Pep Guardiola. Barcelona lead for five years."
+  ],
+  [
+   42.1,
+   "Zinedine Zidane."
+  ],
+  [
+   48.1,
+   "Ernesto Valverde."
+  ],
+  [
+   54.1,
+   "Then Madrid, for almost five years."
+  ],
+  [
+   60.1,
+   "Until Hansi Flick."
+  ],
+  [
+   66.1,
+   "And today? Barcelona, by a hair."
+  ],
+  [
+   72.1,
+   "Which coach changed it most?"
+  ]
+ ],
+ "try": [
+  "Then Johan Croyf. Barcelona go past.",
+  "Frank Rye-kard turns it again.",
+  "Zinedine Zee-dahn.",
+  "Then Pep Gwar-dee-ola. Barcelona lead for five years.",
+  "And today? Barcelona, just."
+ ]
+}
