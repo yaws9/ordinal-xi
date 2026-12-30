@@ -23,7 +23,89 @@
    "Send this to your rival."
   ]
  ],
- "try": [
-  "Now send this to your rival."
+ "title": "Galatasaray or Fenerbahçe: who has been on top longer?",
+ "type": "short duel",
+ "caption": "50 years of Galatasaray v Fenerbahçe. Send this to your rival 👇 #Galatasaray #Fenerbahce",
+ "stills": [
+  "0.30",
+  "3.00",
+  "4.50",
+  "6.50",
+  "8.60",
+  "10.80",
+  "13.00"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   1.8,
+   0.6
+  ],
+  [
+   "tick",
+   2.6,
+   0.7
+  ],
+  [
+   "tick",
+   3.4000000000000004,
+   0.7
+  ],
+  [
+   "tick",
+   4.2,
+   0.7
+  ],
+  [
+   "tick",
+   5.0,
+   0.7
+  ],
+  [
+   "tick",
+   5.800000000000001,
+   0.7
+  ],
+  [
+   "impact",
+   7.3,
+   1
+  ],
+  [
+   "whoosh",
+   9.3,
+   0.6
+  ],
+  [
+   "ding",
+   10,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "44",
+    "56",
+    "50",
+    "1,816",
+    "1,785"
+   ],
+   "what": "share of weeks with the higher rating, 2,611 weeks from Dec 1976; ratings today",
+   "source": "hist.py: web/history/clubs plus /api/elo/live"
+  }
+ ],
+ "anyRating": true,
+ "counts": true,
+ "allow": [
+  "30",
+  "1976",
+  "2026"
+ ],
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
  ]
 }

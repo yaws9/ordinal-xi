@@ -12,15 +12,108 @@
   ],
   [
    8.5,
-   "Fifty years. Twenty-seven weeks apart!"
+   "Fifty years, and almost nothing in it!"
   ],
   [
    12.0,
    "Send this to your rival."
   ]
  ],
- "try": [
-  "Fifty years. Twenty-five weeks apart!",
-  "Fifty years, and almost nothing in it!"
+ "title": "United or Liverpool: 50 years, almost level",
+ "type": "short duel",
+ "caption": "50 years of Man United v Liverpool. Send this to your rival 👇 #MUFC #LFC",
+ "stills": [
+  "0.30",
+  "3.20",
+  "5.00",
+  "6.80",
+  "8.10",
+  "10.00",
+  "13.00"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   2,
+   0.6
+  ],
+  [
+   "tick",
+   2.6,
+   0.7
+  ],
+  [
+   "tick",
+   3.3,
+   0.7
+  ],
+  [
+   "tick",
+   4.0,
+   0.7
+  ],
+  [
+   "tick",
+   4.699999999999999,
+   0.7
+  ],
+  [
+   "tick",
+   5.4,
+   0.7
+  ],
+  [
+   "tick",
+   6.1,
+   0.7
+  ],
+  [
+   "tick",
+   6.799999999999999,
+   0.7
+  ],
+  [
+   "tick",
+   7.5,
+   0.7
+  ],
+  [
+   "impact",
+   8.4,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1,292",
+    "1,319",
+    "27",
+    "50"
+   ],
+   "what": "weeks with the higher rating since Dec 1976",
+   "source": "hist.py: web/history/clubs plus /api/elo/live"
+  },
+  {
+   "values": [
+    "1,176",
+    "1,276"
+   ],
+   "what": "the two counters while they run, in the frames that are checked",
+   "source": "prep-duels.py, steps"
+  }
+ ],
+ "anyRating": true,
+ "counts": true,
+ "allow": [
+  "30",
+  "1976",
+  "2026"
+ ],
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
  ]
 }

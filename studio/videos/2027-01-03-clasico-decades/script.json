@@ -12,14 +12,85 @@
   ],
   [
    9.6,
-   "Four two, Barcelona!"
+   "Barcelona win it, four two!"
   ],
   [
    12.0,
    "Send this to a Madrid fan."
   ]
  ],
- "try": [
-  "Barcelona win it, four two!"
+ "title": "Real Madrid or Barcelona, decade by decade",
+ "type": "short duel",
+ "caption": "Real Madrid or Barcelona, decade by decade. Send this to a Madrid fan 👇 #ElClasico #LaLiga",
+ "stills": [
+  "0.30",
+  "3.40",
+  "5.60",
+  "7.80",
+  "9.30",
+  "10.50",
+  "13.00"
+ ],
+ "cues": [
+  [
+   "ding",
+   3.15,
+   0.8
+  ],
+  [
+   "ding",
+   4.25,
+   0.8
+  ],
+  [
+   "ding",
+   5.35,
+   0.8
+  ],
+  [
+   "ding",
+   6.45,
+   0.8
+  ],
+  [
+   "ding",
+   7.550000000000001,
+   0.8
+  ],
+  [
+   "ding",
+   8.65,
+   0.8
+  ],
+  [
+   "impact",
+   9.5,
+   1
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "4",
+    "2",
+    "54",
+    "46"
+   ],
+   "what": "club with the higher rating in more weeks of each decade (1970s from Dec 1976)",
+   "source": "hist.py: web/history/clubs plus /api/elo/live"
+  }
+ ],
+ "anyRating": true,
+ "counts": true,
+ "allow": [
+  "30",
+  "1976",
+  "2026"
+ ],
+ "music": [
+  55,
+  43.65,
+  49,
+  41.2
  ]
 }
