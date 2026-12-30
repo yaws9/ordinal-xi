@@ -2,7 +2,7 @@
  "title": "Guardiola's City had a problem: Tottenham",
  "type": "every match, two goals",
  "voice": "aiden",
- "caption": "22 matches. City were favourites in 20. Who wins on Sunday? 👇 #MCFC #THFC",
+ "caption": "22 league and Champions League matches. Our model had City as favourites in 21. Who wins on Sunday? 👇 #MCFC #THFC",
  "lines": [
   {
    "dur": 27.4
@@ -19,14 +19,14 @@
   ],
   [
    5.2,
-   "Twenty-two matches. City were favourites in twenty."
+   "Twenty-two matches. City were favourites in twenty-one."
   ],
   [
-   9.6,
+   10.7,
    "Twenty nineteen. City lead, five wins to two."
   ],
   [
-   14.2,
+   14.7,
    "But Spurs keep coming back."
   ],
   [
@@ -46,11 +46,11 @@
   {
    "values": [
     "22",
-    "20",
+    "21",
     "9",
     "4"
    ],
-   "what": "league and Champions League matches with Guardiola in charge, Oct 2016 to Feb 2026: 9 City wins, 4 draws, 9 Tottenham wins; City above 50% expected score before 20 of them",
+   "what": "league and Champions League matches with Guardiola in charge, Oct 2016 to Feb 2026: 9 City wins, 4 draws, 9 Tottenham wins; City above 50% expected score before 21 of them",
    "source": "web/matches/clubs fields 3-8, web/coach-data/teams, prep.py"
   },
   {
@@ -70,7 +70,7 @@
   "6.40",
   "9.20",
   "9.90",
-  "13.80",
+  "12.60",
   "16.00",
   "18.30",
   "20.20",
@@ -95,42 +95,42 @@
   ],
   [
    "tick",
-   9.94,
+   9.8,
    0.9
   ],
   [
    "tick",
-   10.38,
+   10.1,
    0.9
   ],
   [
    "tick",
-   10.82,
+   10.4,
    0.9
   ],
   [
    "tick",
-   11.26,
+   10.7,
    0.9
   ],
   [
    "tick",
-   11.7,
+   11.0,
    0.9
   ],
   [
    "tick",
-   12.14,
+   11.3,
    0.9
   ],
   [
    "tick",
-   12.58,
+   11.6,
    0.9
   ],
   [
    "tick",
-   13.02,
+   11.9,
    0.9
   ],
   [

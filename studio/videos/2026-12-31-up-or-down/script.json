@@ -147,7 +147,7 @@
     "29",
     "2026"
    ],
-   "what": "rating on 1 Jan 2026 against the live rating on 30 Dec 2026 (matches to 29 Dec)",
+   "what": "rating on 4 Jan 2026 (end of the week of 29 Dec 2025) against the live rating on 30 Dec 2026 (matches to 29 Dec)",
    "source": "web/history/clubs, /api/db/sim teams[].elo; prep-newyear.py"
   }
  ],

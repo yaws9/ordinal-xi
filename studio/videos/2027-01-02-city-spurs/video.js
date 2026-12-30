@@ -1,6 +1,6 @@
 // Every match is a ball: it flies into the goal of the side that won and stays there. Draws stay on the halfway line.
 const SK='#6CABDD',NV='#132257',ez=e=>{e=cl(e);return e*e*(3-2*e)};
-const TM_=k=>k<9?9.5+k*.44:14.1+(k-9)*.335; // film time of match k
+const TM_=k=>k<9?9.5+k*.3:14.1+(k-9)*.335; // film time of match k
 function pitch(){for(let i=0;i<8;i++){x.fillStyle=i%2?'#1E7A43':'#23874B';x.fillRect(0,470+i*115,1080,116)}x.strokeStyle='rgba(255,255,255,.55)';x.lineWidth=6;x.beginPath();x.moveTo(0,930);x.lineTo(1080,930);x.stroke();x.beginPath();x.arc(540,930,130,0,7);x.stroke()}
 function net(y,c,q){RR(100,y,880,250,16,c);x.strokeStyle=q;x.globalAlpha=.22;x.lineWidth=2;for(let a=130;a<980;a+=40){x.beginPath();x.moveTo(a,y);x.lineTo(a,y+250);x.stroke()}for(let b=y+30;b<y+250;b+=40){x.beginPath();x.moveTo(100,b);x.lineTo(980,b);x.stroke()}x.globalAlpha=1;x.lineWidth=12;x.strokeStyle='#fff';x.strokeRect(100,y,880,250)}
 function ball(X,Y,r,a=0){x.save();x.translate(X,Y);x.rotate(a);x.fillStyle='rgba(0,0,0,.25)';x.beginPath();x.arc(4,7,r,0,7);x.fill();x.fillStyle='#fff';x.beginPath();x.arc(0,0,r,0,7);x.fill();x.lineWidth=3;x.strokeStyle='#111';x.stroke();x.fillStyle='#111';x.beginPath();for(let i=0;i<5;i++){const q=i*1.2566-1.57;x.lineTo(Math.cos(q)*r*.42,Math.sin(q)*r*.42)}x.fill();for(let i=0;i<5;i++){const q=i*1.2566-1.57;x.beginPath();x.moveTo(Math.cos(q)*r*.42,Math.sin(q)*r*.42);x.lineTo(Math.cos(q)*r,Math.sin(q)*r);x.stroke()}x.restore()}
@@ -9,7 +9,7 @@ window.VIDEO={bg:'rgba(60,130,220,.4)',foot:'League and Champions League, 2016 t
  if(t<5.1){const g=t>=3.6;x.fillStyle=SK;x.fillRect(0,470,1080,920);x.fillStyle='rgba(255,255,255,.10)';for(let i=0;i<6;i++)x.fillRect(i*200,470,100,920);T('GUARDIOLA’S MAN CITY',540,290,124,'#fff','center',0,912);T('HAD A PROBLEM',540,420,130,K.hot,'center',0,912);
   if(!g){const b=1+.04*Math.sin(t*6);ball(540,930,270*b,t*.8);RR(340,830,400,220,30,NV);T('WHO?',540,1002,160,'#fff','center')}
   else pop(t-3.6,540,930,()=>{RR(60,700,960,460,40,'#F4F6FB');T('TOTTENHAM',540,1010,250,NV,'center',0,880)},.3);return}
- if(t<9.4){const u=t-5.1,n=M.filter(m=>m[5]>.5).length;T(M.length+' MATCHES',540,290,140,'#fff','center');T('CITY WERE FAVOURITES IN '+n,540,420,104,K.hot,'center',0,912);
+ if(t<9.4){const u=t-5.1,n=M.filter(m=>m[5]>.5).length;T(M.length+' MATCHES',540,270,130,'#fff','center');T('CITY WERE FAVOURITES IN '+n,540,390,104,K.hot,'center',0,912);T('Premier League and Champions League, 2016 to 2026',540,450,36,K.ink,'center',600);
   M.forEach((m,i)=>{const X=165+(i%5)*187.5,Y=570+Math.floor(i/5)*180,a=cl((u-.1-i*.05)/.2),fv=m[5]>.5,b=cl((u-1.7-i*.06)/.2);if(!a)return;x.save();x.globalAlpha=a;x.fillStyle=b>0&&fv?SK:b>0?'#F4F6FB':'rgba(247,243,232,.2)';x.beginPath();x.arc(X,Y,74,0,7);x.fill();T(m[0],X,Y+16,46,b>0?(fv?'#fff':NV):'#fff','center');x.restore()});
   if(u>1.7){RR(84,1450,40,40,20,SK);T('City favourites',140,1484,40,K.ink,'left',600);RR(560,1450,40,40,20,'#F4F6FB');T('Not favourites',616,1484,40,K.ink,'left',600)}return}
  let c=0,s=0,d=0,cur=-1;pitch();net(470,'#EDF1F8',NV);net(1140,SK,'#fff');

@@ -18,7 +18,7 @@ for r in ROWS:
 U=sorted(U)[:5];print(U);NM={'Bayern München':'BAYERN MUNICH','Sporting CP':'SPORTING CP','Deportivo Alavés':'ALAVÉS','Slavia Praha':'SLAVIA PRAGUE'};u=lambda s:NM.get(s,s.upper());MO='JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split()
 assert all(z[4]=='H' for z in U)
 put('2026-12-31-shocks-2026',{'rows':[dict(h=u(z[2]),a=u(z[3]),s=f'{z[5]}-{z[6]}',r=f'{z[6]}-{z[5]}',p=round(z[0]*100),m=MO[int(z[1][5:7])-1],d=str(int(z[1][8:]))) for z in U[::-1]]})
-# 3 up or down: 1 Jan (week of 29 Dec 2025) against the live rating
+# 3 up or down: 4 Jan (a weekly value is the rating at the END of its week, here the week of 29 Dec 2025) against the live rating
 E={};
 for n in(39,140,135,78,61,203):
     for t in live(n)['teams']: E[t['archiveId']]=t['elo']

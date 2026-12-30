@@ -1,5 +1,5 @@
 // Each coach climbs his own mountain: the ridge is the real rating curve of his club, all at one scale.
-const T0=4.1,P=2.8,ST=[4.1,6.9,9.7,12.5,15.3,18.1],EN=25.0,GY=1390,S=2.28,ez=e=>{e=cl(e);return e*e*(3-2*e)};
+const T0=4.1,P=2.8,ST=[4.1,6.9,9.7,12.5,15.3,18.1],EN=25.0,GY=1390,S=1.94,ez=e=>{e=cl(e);return e*e*(3-2*e)};
 function flag(X,Y,c,q,s=1){x.fillStyle='#F7F3E8';x.fillRect(X-4*s,Y-150*s,8*s,150*s);x.fillStyle=c;x.beginPath();x.moveTo(X+4*s,Y-150*s);x.lineTo(X+112*s,Y-118*s);x.lineTo(X+4*s,Y-84*s);x.fill();x.strokeStyle=q;x.lineWidth=4*s;x.stroke()}
 function sky(){const g=x.createLinearGradient(0,440,0,GY);g.addColorStop(0,'#16305E');g.addColorStop(1,'#E58A5B');x.fillStyle=g;x.fillRect(0,440,1080,GY-440);x.fillStyle='rgba(20,34,64,.45)';x.beginPath();x.moveTo(0,GY);[[0,1120],[140,980],[260,1090],[420,900],[590,1060],[760,940],[900,1070],[1080,960],[1080,GY]].forEach(p=>x.lineTo(...p));x.fill()}
 function ridge(h,p,c,X0,X1){const n=h.length-1,m=p*n,X=i=>lerp(X0,X1,i/n),Y=v=>GY-60-v*S,i=Math.floor(m),v=lerp(h[i][1],h[Math.min(n,i+1)][1],m-i),pt=[];for(let q=0;q<=i;q+=2)pt.push([X(q),Y(h[q][1])]);pt.push([X(m),Y(v)]);
