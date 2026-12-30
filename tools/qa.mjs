@@ -50,6 +50,10 @@ for (const f of html) {
 if (fs.existsSync(WEB + 'sitemap.xml')) {
   const locs = [...fs.readFileSync(WEB + 'sitemap.xml', 'utf8').matchAll(/<loc>https:\/\/ordinalxi\.com([^<]*)<\/loc>/g)].map(m => m[1]);
   if (!locs.length) fail('sitemap', 'no addresses');
+  // Crawlers stay out of the endless query-string views (28-29 Dec 2026: they used up the daily request limit).
+  const robots = fs.readFileSync(WEB + 'robots.txt', 'utf8').split('User-agent: *')[1] || '', closed = [...robots.matchAll(/^Disallow: (.+)$/gm)].map(m => m[1]);
+  for (const v of ['/coaches/?', '/team/?', '/world/league/?', '/world/team/?']) if (!closed.includes(v)) fail('robots', `${v} is open to crawlers`);
+  for (const p of locs) if (closed.some(d => p.startsWith(d))) fail('robots', `${p} is in the sitemap but closed to crawlers`);
   for (const p of locs) if (!fs.existsSync(path.join(WEB, p, 'index.html'))) fail('sitemap', p + ' has no page');
 }
 

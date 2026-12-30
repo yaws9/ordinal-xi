@@ -408,7 +408,12 @@ def main(live_path=None):
         urls.append(f'<url><loc>{SITE}{path}</loc><lastmod>{mod}</lastmod>{alts}</url>')
     (WEB / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(urls) + '\n</urlset>\n')
     finalize_static_html()
-    (WEB / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /social/\n\nSitemap: {SITE}/sitemap.xml\n')
+    # Address-with-a-question-mark views repeat /coaches/<slug>/ and /teams/<slug>/ in thousands of variants;
+    # crawlers opening them used up the 100,000 requests a day of the front Worker (28-29 Dec 2026: HTTP 429).
+    views = ''.join(f'Disallow: {p}?\n' for p in ('/coaches/', '/team/', '/world/league/', '/world/team/'))
+    # Link previews read the shared address itself (the share button of a club page gives a /team/?... one).
+    previews = ''.join(f'User-agent: {b}\n' for b in ('Twitterbot', 'facebookexternalhit', 'LinkedInBot', 'WhatsApp', 'TelegramBot', 'Slackbot', 'Discordbot'))
+    (WEB / 'robots.txt').write_text(f'{previews}Allow: /\n\nUser-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /social/\n{views}\nSitemap: {SITE}/sitemap.xml\n')
     print(f'pages: {sum(1 for p, _ in sitemap if p.startswith("/teams/"))} clubs, {sum(1 for p, _ in sitemap if p.startswith("/nations/") and p != "/nations/")} nations, {made} coaches, {cmp_pages} comparisons; sitemap {len(urls)} urls')
 
 
