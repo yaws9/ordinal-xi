@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22.x' }
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
-      - run: sleep 330  # the front Worker caches static files for 5 minutes
+      - run: sleep 330  # give caches time to drop the old files
         if: github.event_name == 'workflow_run'
       - run: set -o pipefail; node tools/layout-shift.mjs "${{ inputs.label || 'after-deploy' }}" https://ordinalxi.com --max=0.1 | tee -a $GITHUB_STEP_SUMMARY
       - if: always()

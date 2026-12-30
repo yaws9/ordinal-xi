@@ -2,7 +2,7 @@
 
 Goal: every number on ordinalxi.com is right, sourced and current. This file lists only work that
 spans sessions. When an item is finished, delete it here; sources and details go to `auto-fill-log.md`.
-Last updated: 2026-12-28.
+Last updated: 2026-12-30.
 
 ## Next
 - **Coaches 2026-27, USA and Canada, Brazil, Argentina, Egypt** (Saudi Arabia and Mexico done 28 Dec). For MLS only
@@ -10,8 +10,6 @@ Last updated: 2026-12-28.
   sources or is listed as open, and `data-audit` is green.
 
 ## Dated
-- **From 29 Dec 2026:** move ordinalxi.com to the site's Cloudflare account and remove the front Worker
-  (`front/README.md`; the owner confirms in both accounts). Done when: the domain answers without `front/`.
 - **1 Jan 2027:** monthly archive rebuild. Done when: `data-audit` is green after `season-sim` has run,
   and no coach change was lost (compare `changes.json` before and after).
 - **After 3 Jan 2027:** decide on model v5 by the rule on `/method/#next-model` (written 25 Dec 2026). First:

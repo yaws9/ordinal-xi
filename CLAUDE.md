@@ -34,7 +34,7 @@ personal data in files, issues or commits.
    `tools/daily.mjs`, and writes to R2. No commit, no deploy.
 6. **Back to 1.** The rebuild exports live finals to `provider-results.csv`, so they become permanent.
 
-`front/` is a separate forwarding Worker on another account. CI does not deploy it.
+The domain ordinalxi.com is a custom domain of the Worker (dashboard: Domains & Routes), not in the config.
 
 ## Commands
 ```bash
@@ -112,5 +112,6 @@ has rewritten The Daily. Run `season-sim`, then `data-audit`, before looking for
   must keep working when D1 refuses.
 - **API-Football's per-minute limit** is hit even at low use. One `provider_rate_limited` is not an outage.
 - **Match row field 9 is the inter-league flag**, not penalties. Shoot-outs never count for Elo.
-- **Static files are cached for 5 minutes** by the front Worker; check with a query string or wait.
+- **Requests are limited to 100,000 a day** (Workers Free). Crawlers on `?id=` addresses once used them up
+  (28-29 Dec 2026: HTTP 429); a WAF rule and `robots.txt` hold them back. Check both before blaming code.
 - **Cloud sessions** may not reach the live site: use a browser or the `fetch-data` workflow.
