@@ -1,11 +1,14 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| scheduled 3 Jan 17:00 | United or Liverpool: 50 years, 27 weeks apart | short duel, 14 s, counters | | not on Facebook; numbers to 30 Dec |
+| scheduled 2 Jan 20:30 | Real Madrid or Barcelona, decade by decade | short duel, 14 s, flip cards | | not on Facebook |
+| scheduled 1 Jan 17:00 | Galatasaray or Fenerbahçe | short duel, 14 s, tug of war | | not on Facebook |
 | scheduled 2 Jan 17:00 | Guardiola's City had a problem: Tottenham | every match, two goals | | not on Facebook; match on 3 Jan 19:30; check that City v Spurs is not moved |
 | scheduled 2 Jan 13:00 | Six coaches, six rebuilds | mountain climb | | Facebook 5 Jan 13:00 |
 | scheduled 2 Jan 00:30 | Can you finish the score? | score quiz | | Facebook 4 Jan 17:00 |
 | scheduled 1 Jan 20:30 | Who rules London? | one city, on a map | | Facebook 4 Jan 13:00 |
-| scheduled 1 Jan 17:00 | England v Spain, every European Cup match | country v country | | moved from 31 Dec; Facebook 3 Jan 17:00 |
+| scheduled 3 Jan 13:00 | England v Spain, every European Cup match | country v country | | moved to make room for the short duels; Facebook 3 Jan 17:00 |
 | scheduled 1 Jan 00:30 | Happy New Year: who wins the league in 2027? | new year forecast | | Facebook too; REFRESH the numbers on 31 Dec |
 | scheduled 31 Dec 20:30 | The 2026 club awards | awards | | Facebook too |
 | scheduled 31 Dec 17:00 | 2026: up or down? | up or down | | not on Facebook; replaced on 30 Dec (Como passed Hull as biggest climber); numbers to 29 Dec, true as dated, refresh optional |
@@ -62,3 +65,4 @@
 - Ideas kept: the football capital of Europe (best two clubs per city), champions of England who never met.
 - Owner, 30 Dec 16:33: why do the videos stop at 14 December? The archive is monthly and the films printed the first day of its last week. Fixed in `hist.py` and `make.py` (58 clubs compared with the site: no difference). "Winner stays on" and "Who rules London?" were rebuilt to 30 Dec. London needs one more refresh on 1 Jan before 20:30.
 - Instagram views read on 30 Dec 18:45 (free: the Insights page of the project account in the browser; it has no watch time). Two or three known rivals in one frame, a quiz and fan mood reach 541 to 1,306; Istanbul had 835 after 1 h 40 min. A plain ranking race, previews and a single club's story stay at 125 to 180. All views come from non-followers; 35 interactions and no shares in total, so the films are seen but not passed on.
+- 30 Dec 20:45: the three short duels are data-driven (`videos/prep-duels.py`); more pairs need only a new entry. Free slots now: 3 Jan 00:30, 3 Jan 20:30 and later (Instagram, TikTok); Facebook from 5 Jan 17:00.
