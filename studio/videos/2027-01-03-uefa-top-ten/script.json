@@ -251,5 +251,10 @@
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
   }
+ ],
+ "try": [
+  "Then Pep Guardiola returns, with Manchester City.",
+  "Arne Slott, with Liverpool.",
+  "Then Arne Slot brings Liverpool back."
  ]
 }

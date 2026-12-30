@@ -208,5 +208,9 @@
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
   }
+ ],
+ "try": [
+  "Barcelona or Real Madrid? Fifty years, coach by coach.",
+  "And who changed it? Real Madrid, Barcelona, and fifty years of coaches."
  ]
 }
