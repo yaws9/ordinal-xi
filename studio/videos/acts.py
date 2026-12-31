@@ -77,7 +77,8 @@ F={
  ('2016-11-21','Twenty sixteen. Peter Bosz takes Eye-ax to the top.',4.6,['PETER BOSZ','Ajax on top, 2016',0]),
  ('2023-07-17','Twenty twenty-three. Peter Bosz again. But now with P S V!',5.2,['PETER BOSZ AGAIN','now with PSV, 2023',1]),
  ('now','And today? Still P S V.',3.4,None),(None,'And Fay-en-ord? Never more than a few months on top.',4.4,None),(None,'Send this to a Fay-en-ord fan.',3.2,None)],t=['Twenty sixteen. Peter Boss takes Eye-ax to the top.','Eric Gay-rets puts P S V back on top.','Louis van Hahl. Eye-ax win it too, in ninety-five.'])}
-VOICE={'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Then Arne Slot brings Liverpool back.',
+VOICE={'Twenty sixteen. Peter Bosz takes Eye-ax to the top.':'Twenty sixteen. Peter Boss takes Eye-ax to the top.','Twenty twenty-three. Peter Bosz again. But now with P S V!':'Twenty twenty-three. Peter Boss again. But now with P S V!','Eric Gerets puts P S V back on top.':'Eric Gay-rets puts P S V back on top.',
+ 'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Then Arne Slot brings Liverpool back.',
  'Zinedine Zidane.':'Zinedine Zee-dahn.','Then Johan Cruyff. Barcelona go past.':'Then Johan Croyf. Barcelona go past.',"Then Okan Buruk goes past Mourinho's Fenerbahche.":'Then Okan Booroock goes past Mourinho.'}
 SHORT={'Manchester United':'MANCHESTER UNITED','Manchester City':'MANCHESTER CITY','Arsenal FC':'ARSENAL','FC Barcelona':'BARCELONA'}
 def key(s): return re.sub(r'\s+',' ',s)

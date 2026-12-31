@@ -5,7 +5,7 @@
  "caption": "Ajax, PSV or Feyenoord? One coach took two of them to the top. Send this to a Feyenoord fan 👇 #Ajax #PSV #Feyenoord",
  "lines": [
   {
-   "dur": 60
+   "dur": 52.6
   }
  ],
  "narr": [
@@ -14,47 +14,47 @@
    "Eye-ax, P S V or Fay-en-ord? Three rivals, one crown."
   ],
   [
-   6.1,
+   4.9,
    "Fay-en-ord start on top. It does not last."
   ],
   [
-   12.1,
+   8.9,
    "Eye-ax take the crown, for most of eight years."
   ],
   [
-   18.1,
+   13.1,
    "Then P S V. In eighty-eight, they even win the European Cup."
   ],
   [
-   24.1,
+   18.3,
    "Louis van Gaal. Eye-ax win it too, in ninety-five."
   ],
   [
-   30.1,
-   "Eric Gerets puts P S V back on top."
+   23.1,
+   "Eric Gay-rets puts P S V back on top."
   ],
   [
-   36.1,
+   27.1,
    "Twenty ten. Eye-ax again, with Martin Yoll."
   ],
   [
-   42.1,
-   "Twenty sixteen. Peter Bosz takes Eye-ax to the top."
+   31.3,
+   "Twenty sixteen. Peter Boss takes Eye-ax to the top."
   ],
   [
-   48.1,
-   "Twenty twenty-three. Peter Bosz again. But now with P S V!"
+   35.9,
+   "Twenty twenty-three. Peter Boss again. But now with P S V!"
   ],
   [
-   54.1,
+   41.1,
    "And today? Still P S V."
   ],
   [
-   60.1,
+   44.5,
    "And Fay-en-ord? Never more than a few months on top."
   ],
   [
-   66.1,
+   48.9,
    "Send this to a Fay-en-ord fan."
   ]
  ],
@@ -71,7 +71,7 @@
   "37.50",
   "42.70",
   "46.10",
-  "50.59"
+  "50.50"
  ],
  "cues": [
   [
@@ -196,10 +196,5 @@
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
   }
- ],
- "try": [
-  "Twenty sixteen. Peter Boss takes Eye-ax to the top.",
-  "Eric Gay-rets puts P S V back on top.",
-  "Louis van Hahl. Eye-ax win it too, in ninety-five."
  ]
 }

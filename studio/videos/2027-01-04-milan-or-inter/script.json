@@ -5,7 +5,7 @@
  "caption": "One city. One stadium. 50 years. Who rules Milan? Send this to a Milan fan 👇 #ACMilan #Inter",
  "lines": [
   {
-   "dur": 60
+   "dur": 49.9
   }
  ],
  "narr": [
@@ -14,99 +14,99 @@
    "Milan or Inter? One city, one stadium, fifty years."
   ],
   [
-   6.1,
+   5.03,
    "Inter start on top."
   ],
   [
-   12.1,
+   8.03,
    "Nineteen eighty-eight. Arrigo Sacchi takes Milan past them."
   ],
   [
-   18.1,
+   12.83,
    "Giovanni Trapattoni answers for Inter. For eight months."
   ],
   [
-   24.1,
+   17.63,
    "Then Sacchi again. This time, Milan lead for more than seven years!"
   ],
   [
-   30.1,
+   23.03,
    "After that, it goes back and forth."
   ],
   [
-   36.1,
+   26.83,
    "Two thousand and seven. Roberto Mancini. Inter lead for four years."
   ],
   [
-   42.1,
+   32.8,
    "Massimiliano Allegri brings Milan back."
   ],
   [
-   48.1,
+   36.8,
    "But in twenty seventeen, Inter go past again. And they never give it back."
   ],
   [
-   54.1,
+   42.4,
    "And today? Still Inter."
   ],
   [
-   60.1,
+   46.0,
    "Send this to a Milan fan."
   ]
  ],
  "stills": [
   "0.30",
   "1.70",
-  "6.50",
-  "9.50",
-  "14.46",
-  "19.26",
-  "24.77",
-  "28.57",
-  "34.07",
-  "38.07",
-  "44.06",
-  "47.66"
+  "6.63",
+  "9.63",
+  "14.43",
+  "19.23",
+  "24.63",
+  "28.43",
+  "34.40",
+  "38.40",
+  "44.00",
+  "47.60"
  ],
  "cues": [
   [
    "whoosh",
-   4.9,
+   5.03,
    0.8
   ],
   [
    "impact",
-   7.9,
+   8.03,
    0.8
   ],
   [
    "impact",
-   12.86,
+   12.83,
    0.8
   ],
   [
    "impact",
-   17.66,
+   17.63,
    0.8
   ],
   [
    "whoosh",
-   23.17,
+   23.03,
    0.8
   ],
   [
    "impact",
-   26.97,
+   26.83,
    0.8
   ],
   [
    "impact",
-   32.47,
+   32.8,
    0.8
   ],
   [
    "impact",
-   36.47,
+   36.8,
    0.8
   ]
  ],
@@ -190,9 +190,5 @@
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
   }
- ],
- "try": [
-  "Arrigo Sahkee takes Milan past them.",
-  "Massimiliano Allegree brings Milan back."
  ]
 }
