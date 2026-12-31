@@ -1,6 +1,9 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| scheduled 4 Jan 17:00 | Milan or Inter: who rules Milan? | one city, stadium seats | | not on Facebook yet; REFRESH on 4 Jan before noon (Milan play 2 Jan, Inter 3 Jan) |
+| scheduled 4 Jan 13:00 | Ajax, PSV or Feyenoord: Peter Bosz did it twice | three rivals, towers and a crown | | not on Facebook yet; no Dutch match before it |
+| scheduled 3 Jan 00:30 | Which club was stronger? | scale quiz | | Facebook 7 Jan 17:00; timeless |
 | scheduled 3 Jan 17:00 | United or Liverpool: 50 years, 27 weeks apart | short duel, 14 s, counters | | not on Facebook; numbers to 30 Dec |
 | scheduled 2 Jan 20:30 | Real Madrid or Barcelona, decade by decade | short duel, 14 s, flip cards | | not on Facebook |
 | scheduled 1 Jan 17:00 | Galatasaray or Fenerbahçe | short duel, 14 s, tug of war | | not on Facebook |
@@ -13,10 +16,10 @@
 | scheduled 31 Dec 20:30 | The 2026 club awards | awards | | Facebook too |
 | scheduled 31 Dec 17:00 | 2026: up or down? | up or down | | not on Facebook; replaced on 30 Dec (Como passed Hull as biggest climber); numbers to 29 Dec, true as dated, refresh optional |
 | scheduled 31 Dec 13:00 | The five biggest shocks of 2026 | calendar | | Facebook too; check the matches of 26-30 Dec |
-| scheduled 31 Dec 00:30 | Which coach had the strongest team? | skyline | | Facebook 2 Jan 17:00 |
+| 31 Dec 00:30 | Which coach had the strongest team? | skyline | | Facebook 2 Jan 17:00 |
 | scheduled 1 Jan 13:00 | What year were you born? | born in | | moved from 31 Dec; Facebook 3 Jan 13:00 |
-| scheduled 30 Dec 20:30 | Winner stays on: greatest teams | winner stays on | | yes given; Facebook 2 Jan 13:00 |
-| scheduled 30 Dec 17:00 | Who rules Istanbul? | one city | 835 / / / | yes given; Facebook 1 Jan |
+| 30 Dec 20:30 | Winner stays on: greatest teams | winner stays on | | yes given; Facebook 2 Jan 13:00 |
+| 30 Dec 17:00 | Who rules Istanbul? | one city | 835 / / / | yes given; Facebook 1 Jan |
 | dropped by the owner | Being a Man United fan | fan mood | | Instagram and TikTok; before Sunderland, 22:30 |
 | dropped by the owner | Last club in the ring: giants of Europe | ball ring | | Instagram and TikTok |
 | 30 Dec 00:31 | Five rivalries, fifty years | rivalry | 1306 / / / | data to 14 Dec |
@@ -24,7 +27,7 @@
 | 28 Dec 21:27 | Last club in the ring | ball ring | 171 / 214 / / | random draw |
 | 29 Dec 13:03 | Guess the club, three rounds | guess the club | 952 / 138 / / | |
 | 29 Dec 01:35 | Being a Man City fan | fan mood | 541 / 352 / / | new narrator |
-| scheduled 30 Dec 13:00 | Who ruled world football? | ranking race | 132 / / / | data to 14 Dec |
+| 30 Dec 13:00 | Who ruled world football? | ranking race | 132 / / / | data to 14 Dec |
 | 28 Dec 19:05 | Best goal difference in the league: Brighton | level ladder | 126 / 353 / / | X left to the owner |
 | 28 Dec 00:35 | Palace 1-1 Arsenal: is the race back on? | after the match | 122 / 383 / / | not on X |
 | 27 Dec 21:45 | Man United 2-0 Forest: safe now? | after the match | 30 / 87 / / | not on X |
@@ -72,3 +75,9 @@
 - Facebook for these four is not scheduled yet: put the refreshed files there, two a day, from 5 Jan 17:00.
 - Narrator: "Real Madrid" as the first words of a film comes out as "Braille"; start with the other club. "Then Pep Guardiola returns" is right, "Guardiola again" is not.
 - 31 Dec 09:30: the four New Year films were refreshed to 30 Dec and replaced in their posts (same times). Burnley 4 wins in 43, Arsenal 87% for the title; "Way down" moved from Chelsea (-49) to Napoli (-66). No top-five-league or Champions League result of 21-30 Dec belongs in the five shocks.
+- 31 Dec 11:45, daily run: every post of the last day went out (Instagram, TikTok, Facebook). The next 24 hours were full, so three films were made for the next free slots; a fourth was left out, no subject was strong enough under the trial rules. Free now: 4 Jan 20:30, then from 5 Jan 00:30 (Instagram, TikTok); Facebook 5 Jan 17:00, 6 Jan 13:00 and 17:00, 7 Jan 13:00 are kept for the four coach films, then the Dutch and Milan films from 8 Jan.
+- London was rebuilt with the evening matches of 30 Dec and replaced in its post; no London club plays before 1 Jan 20:30. A film made on the evening of a matchday says `ASOF` = that day but misses the late matches: United or Liverpool and the top ten were also made at 21:27 on 30 Dec, so refresh both on 3 Jan. Clasico: no Spanish match before 2 Jan 20:30.
+- `acts.py` has two new options: `exact=True` for a duel (short spells of the lead are shown) and kind `trio` (three clubs). `words` now takes slugs too, so that it does not rewrite the finished films.
+- Control failed the Dutch film once: "never more than a few months" ignored that the archive starts in Dec 1975 while the films start in Dec 1976 (Feyenoord led for about 14 months). For "never" and "longest", count from the first week of the archive. "One coach took two of them" also read as unique; Leo Beenhakker did it too.
+- Spellings (IPA): Lee-on (Lyon; "Lyon" alone comes out as "lion"), Boss (Bosz), Gay-rets (Gerets), Yoll (Jol). Fine as written: Sacchi, Trapattoni, Mancini, Allegri, van Gaal. A one-word answer needs about 0.3 s after the impact sound, or the effect hides it.
+- Views were not read on 31 Dec (the analytics tools cost credits and this run had no browser on the profile pages).
