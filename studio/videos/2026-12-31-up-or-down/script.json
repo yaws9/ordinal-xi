@@ -44,7 +44,7 @@
   ],
   [
    16.5,
-   "Way down."
+   "Down."
   ],
   [
    17.9,
@@ -60,7 +60,7 @@
   ],
   [
    22.3,
-   "Down."
+   "Way down."
   ],
   [
    23.7,
@@ -147,14 +147,15 @@
     "29",
     "2026"
    ],
-   "what": "rating on 4 Jan 2026 (end of the week of 29 Dec 2025) against the live rating on 30 Dec 2026 (matches to 29 Dec)",
+   "what": "rating on 4 Jan 2026 (end of the week of 29 Dec 2025) against the live rating on 30 Dec 2026 (matches to 30 Dec)",
    "source": "web/history/clubs, /api/db/sim teams[].elo; prep-newyear.py"
   }
  ],
  "allow": [
   "2026",
   "2027",
-  "28"
+  "28",
+  "30"
  ],
  "anyRating": true,
  "counts": true,

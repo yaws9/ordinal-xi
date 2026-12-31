@@ -71,3 +71,4 @@
 - REFRESH on the posting day, before noon: `live.sh`, `python3 videos/acts.py data`, `make.py`, replace the media in the scheduled post. Read the "And today?" line of each film first: Barcelona lead Madrid by only 26 points and Arsenal lead Barcelona by 21, so one round can make the line false. If the leader changed, record a new line; do not post the old one.
 - Facebook for these four is not scheduled yet: put the refreshed files there, two a day, from 5 Jan 17:00.
 - Narrator: "Real Madrid" as the first words of a film comes out as "Braille"; start with the other club. "Then Pep Guardiola returns" is right, "Guardiola again" is not.
+- 31 Dec 09:30: the four New Year films were refreshed to 30 Dec and replaced in their posts (same times). Burnley 4 wins in 43, Arsenal 87% for the title; "Way down" moved from Chelsea (-49) to Napoli (-66). No top-five-league or Champions League result of 21-30 Dec belongs in the five shocks.

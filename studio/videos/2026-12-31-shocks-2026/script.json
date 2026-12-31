@@ -105,9 +105,9 @@
   {
    "values": [
     "5",
-    "20"
+    "30"
    ],
-   "what": "lowest chance before kick-off that still won, top 5 leagues and Champions League, 2026 to 20 Dec",
+   "what": "lowest chance before kick-off that still won, top 5 leagues and Champions League, 2026 to 30 Dec",
    "source": "web/matches/clubs field 8; prep-newyear.py"
   }
  ],
