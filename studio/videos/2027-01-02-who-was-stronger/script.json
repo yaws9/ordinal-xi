@@ -1,4 +1,8 @@
 {
+ "try": [
+  "Leeon! And by far.",
+  "PSG or Lee-on?"
+ ],
  "title": "Which club was stronger?",
  "type": "scale quiz",
  "voice": "aiden",
@@ -19,7 +23,7 @@
   ],
   [
    8.0,
-   "Lyon! And by far."
+   "It was Lee-on. And by far."
   ],
   [
    10.0,
