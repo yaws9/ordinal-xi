@@ -1,8 +1,4 @@
 {
- "try": [
-  "Leeon! And by far.",
-  "PSG or Lee-on?"
- ],
  "title": "Which club was stronger?",
  "type": "scale quiz",
  "voice": "aiden",
@@ -19,10 +15,10 @@
   ],
   [
    4.4,
-   "PSG or Lyon?"
+   "PSG or Lee-on?"
   ],
   [
-   8.0,
+   8.3,
    "It was Lee-on. And by far."
   ],
   [
@@ -30,7 +26,7 @@
    "Blackburn or Arsenal?"
   ],
   [
-   13.6,
+   13.9,
    "It was Blackburn."
   ],
   [
@@ -38,7 +34,7 @@
    "Bayern or Hamburg?"
   ],
   [
-   19.2,
+   19.5,
    "Hamburg!"
   ],
   [
@@ -46,7 +42,7 @@
    "Bolton or Tottenham?"
   ],
   [
-   24.8,
+   25.1,
    "Bolton. Yes, Bolton!"
   ],
   [
@@ -54,7 +50,7 @@
    "And the hard one. Leicester or Chelsea?"
   ],
   [
-   31.4,
+   31.7,
    "Chelsea! Even then."
   ],
   [

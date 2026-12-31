@@ -195,6 +195,20 @@
    ],
    "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
    "source": "hist.py, web/coach-data; videos/acts.py"
+  },
+  {
+   "values": [
+    "1988"
+   ],
+   "what": "PSV won the 1988 European Cup final against Benfica on penalties (the match is not in our archive)",
+   "source": "https://en.wikipedia.org/wiki/1988_European_Cup_final ; https://www.vi.nl/nieuws/miraculeuze-europa-cuptriomf-van-psv-in-tien-beelden"
+  },
+  {
+   "values": [
+    "1995"
+   ],
+   "what": "Ajax 1-0 Milan, 24 May 1995, coach Louis van Gaal",
+   "source": "web/matches/clubs, web/coach-data"
   }
  ]
 }

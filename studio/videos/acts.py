@@ -55,7 +55,7 @@ F={
  ('2025-10-06','And right now? Arsenal.',4,['ARSENAL','Mikel Arteta']),
  (None,'Which one was the best of all?',3.4,None)],t=["Arsenn Venger's Invincibles.","Pep Gwar-dee-ola's Barcelona."]),
 # kind 'duel' with exact=True, or 'trio' (three clubs): the picture follows the half-year averages themselves, short spells included
-'2027-01-04-milan-or-inter':dict(kind='duel',exact=True,a='Milan',b='Inter',type='one city, a stadium',title='Milan or Inter: who rules Milan?',caption='One city. One stadium. 50 years. Who rules Milan? Send this to a Milan fan 👇 #ACMilan #Inter',acts=[
+'2027-01-04-milan-or-inter':dict(kind='duel',exact=True,facts=[dict(values=[],what='Milan and Inter share the San Siro; their joint new stadium is planned for later',source='https://www.acmilan.com/en/news/articles/news_club_2/2026-10-29/ac-milan-and-fc-internazionale-milano-unveil-generali-stadium-a-new-home-for-the-fans-a-new-landmark-for-milano ; https://www.inter.it/en/news/inter-ac-milan-complete-the-acquisition-of-the-san-siro-great-urban')],a='Milan',b='Inter',type='one city, a stadium',title='Milan or Inter: who rules Milan?',caption='One city. One stadium. 50 years. Who rules Milan? Send this to a Milan fan 👇 #ACMilan #Inter',acts=[
  (None,'Milan or Inter? One city, one stadium, fifty years.',4.8,None),
  ('1976-12-20','Inter start on top.',3,['INTER','on top at the start']),
  ('1988-01-04','Nineteen eighty-eight. Arrigo Sacchi takes Milan past them.',4.8,['ARRIGO SACCHI','Milan go past, January 1988']),
@@ -66,7 +66,7 @@ F={
  ('2011-07-04','Massimiliano Allegri brings Milan back.',4,['MASSIMILIANO ALLEGRI','Milan go past, 2011']),
  ('2017-02-20','But in twenty seventeen, Inter go past again. And they never give it back.',5.6,['INTER','go past, 2017, and stay there']),
  ('now','And today? Still Inter.',3.6,None),(None,'Send this to a Milan fan.',3.4,None)],t=['Arrigo Sahkee takes Milan past them.','Massimiliano Allegree brings Milan back.']),
-'2027-01-04-ajax-psv-feyenoord':dict(kind='trio',clubs=['Ajax','PSV','Feyenoord'],type='three rivals, one crown',title='Ajax, PSV or Feyenoord: one coach did it twice',caption='Ajax, PSV or Feyenoord? One coach took two of them to the top. Send this to a Feyenoord fan 👇 #Ajax #PSV #Feyenoord',acts=[
+'2027-01-04-ajax-psv-feyenoord':dict(kind='trio',facts=[dict(values=['1988'],what='PSV won the 1988 European Cup final against Benfica on penalties (the match is not in our archive)',source='https://en.wikipedia.org/wiki/1988_European_Cup_final ; https://www.vi.nl/nieuws/miraculeuze-europa-cuptriomf-van-psv-in-tien-beelden'),dict(values=['1995'],what='Ajax 1-0 Milan, 24 May 1995, coach Louis van Gaal',source='web/matches/clubs, web/coach-data')],clubs=['Ajax','PSV','Feyenoord'],type='three rivals, one crown',title='Ajax, PSV or Feyenoord: one coach did it twice',caption='Ajax, PSV or Feyenoord? One coach took two of them to the top. Send this to a Feyenoord fan 👇 #Ajax #PSV #Feyenoord',acts=[
  (None,'Eye-ax, P S V or Fay-en-ord? Three rivals, one crown.',4.8,None),
  ('1976-12-20','Fay-en-ord start on top. It does not last.',4,['FEYENOORD','on top at the start',2]),
  ('1977-03-07','Eye-ax take the crown, for most of eight years.',4.2,['AJAX','take the crown, 1977',0]),
@@ -160,5 +160,5 @@ if __name__=='__main__' and sys.argv[1]=='data':
         json.dump({'data':D},open(H/k/'data.json','w'),ensure_ascii=False)
         s['lines']=[{'dur':end}];s['narr']=[[x,say(a[1])] for a,x in zip(f['acts'],T)];s.pop('try',None);s['stills']=[f'{x:.2f}' for x in sorted({round(y+1.6,2) for y in T}|{.3})]
         s['cues']=[['impact' if 'past' in ' '.join(c[1:]).lower() or f['kind']!='duel' else 'whoosh',c[0],.8] for c in C];s['music']=[49,58.27,55,43.65];s['counts']=s['anyRating']=True;s['allow']=[ASOF.split()[0],'1976','2026','2013','2015','1995','1988']
-        s['facts']=[dict(values=[str(y) for y in range(1976,2028)]+[f'{v:,}' for v in D.get('rate',[])]+['10','50'],what='weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead',source='hist.py, web/coach-data; videos/acts.py')]
+        s['facts']=[dict(values=[str(y) for y in range(1976,2028)]+[f'{v:,}' for v in D.get('rate',[])]+['10','50'],what='weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead',source='hist.py, web/coach-data; videos/acts.py')]+f.get('facts',[])
         json.dump(s,open(H/k/'script.json','w'),ensure_ascii=False,indent=1);print(k,end,'s',T)
