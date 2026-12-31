@@ -2,6 +2,16 @@
 
 En yeni çalışma üstte; son 30 çalışma tutulur.
 
+## 2026-12-31
+- **Hoca dönemleri (Mısır 2026-27, 20 kulüp, 209 boş maç; `coach-merges.json` spans, bağlantılar orada):** sezon başı listeleri Vetogate ve Kolelkoora (30 Temmuz), ayrılıklar Cairo24, Egypt Telegraph, Cairo Mubasher, Youm7 (28-30 Aralık); yeni hocalar Al-Ahram, Masrawy, Maspero, Yallakora, Dar Al-Hilal. Petrojet – Ahmed Abdel Raouf ayrıca `changes.json`'da.
+- **Düzeltilen (5 maç):** Norwich – Philippe Clement tedavi izninde; Ryan Garry (geçici) 5-19 Aralık (premierleaguenewsnow, Genius2Play, kulüp sitesi). Çorum FK – Menderes Özarslan (geçici) 20 Aralık (DHA, Kamu3); `providerLag` eklendi.
+- **Yeni değişiklik:** Norwich – Jon Dahl Tomasson, ilk maçı 29 Aralık Charlton 1-0 (Sky Sports, My Football Writer).
+- **Eksik 4 sonuç bulundu, `verified-current-results.csv`'de, sitede 1 Ocak arşiv yenilemesinden sonra görünür:** Mısır 11. hafta: ZED 5-2 Petrojet (14 Aralık), Al Qanah 0-2 Al Ittihad ve El Gouna 1-1 Abou Qir (15 Aralık), Al Mokawloon 1-3 Modern (16 Aralık). Kaynak Youm7 (aynı haftanın arşivdeki 6 maçıyla 0 fark), ayrıca dongqiudi, kooratlive, Cairo Mubasher, egy2day. El Gouna skoru yalnız Youm7'de.
+- **Kontrol edilen ligler:** İngiltere (Wikipedia Premier League, Championship, League Two, 26-27 Aralık; bettingodds, BBC listesi ve League One sayfası okunamadı), Belçika (voetbalprimeur, 30 Aralık), Serie A (Sky Italia, 26 Aralık), Bundesliga (Wikipedia, 20 Aralık), La Liga (bet365, 15 Aralık), Hollanda (VoetbalNieuws, 30 Aralık), Süper Lig (Wikipedia, 21 Aralık), Portekiz (DN, 8 Aralık), İskoçya (yalnız Dundee), Mısır. Ligue 1 sayfası Eylül'den kalma, Yunanistan okunmadı.
+- **İlk maçı bekleyenler:** Club Brugge Schreuder, Çorum FK Stanković, Bristol City Ramsey, Oxford United (Appleton bekleniyor), Lecce Calabro, NEC Titz, Toluca Alonso, Tigres Nunes. Kasımpaşa hocasız (Schreuder 30 Aralık'ta ayrıldı).
+- **Açık:** Abou Qir 19 Ekim (o günkü hoca belli değil); Oxford 29 Aralık (yardımcılar yönetti, tek kaynak); National Bank ve El Gouna'nın yeni hocası. Brezilya: ayrılık listeleri bulundu (Band, 2 Kasım; 365scores, 9 Kasım; Revista Oeste, 10 Kasım), yeni hocaların adları ve ilk maçları yok, yazılmadı.
+- **Denetim:** çalışma öncesi (30 Aralık 22:55 UTC) tamamen yeşil.
+
 ## 2026-12-28
 - **Eklenen (380 boş maç, dolu satır değişmedi):** 2026-27 hocaları Suudi Arabistan (7 kulüp, 94 maç) ve Meksika (17 kulüp, 286 maç); her dönem iki kaynakla (`coach-merges.json` spans, 31 dönem; bağlantılar orada). Kaynaklar: Wikipedia lig sayfaları; ikinci kaynak Goal, ysscores, spl.com.sa, Slaati, ClaroSports, Crónica, Excélsior, Infobae, ESPN Deportes, Nación Fútbol, SDP Noticias.
 - **Yeni değişiklikler (26 Aralık):** Ipswich – O'Neil 20 Aralık'ta ayrıldı, Sone Aluko (geçici; Vanguard, Soccernet NG). Rotherham – Bruce ayrıldı, Steve McClaren (geçici; Northern Echo/Yahoo, The League Paper).

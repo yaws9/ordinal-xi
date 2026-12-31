@@ -1,7 +1,8 @@
 {
  "note": "Coach changes after the archive date. teams[teamId] = [[fromDate, coachKey, source], ...] sorted by date. A key not yet in index.json needs its name in names.",
  "names": {
-  "sone-aluko": "Sone Aluko"
+  "sone-aluko": "Sone Aluko",
+  "ahmed-abdel-raouf": "Ahmed Abdel Raouf"
  },
  "teams": {
   "3f73762ddb9ab63e": [
@@ -23,6 +24,20 @@
     "2026-12-26",
     "steve-mcclaren",
     "https://uk.sports.yahoo.com/news/steve-mcclaren-takes-head-coach-115400516.html ; https://www.theleaguepaper.com/latest-news/football-league-division-two/473218/mcclaren-so-optimistic-for-millers"
+   ]
+  ],
+  "a1caf3f1280705de": [
+   [
+    "2026-12-29",
+    "jon-dahl-tomasson",
+    "https://www.skysports.com/football/news/13621971/norwich-1-0-charlton-anthony-musaba-scores-in-narrow-canaries-win ; https://norwichcity.myfootballwriter.com/2026/12/30/norwich-city-1-0-charlton-athletic-jon-dahl-tomasson-marks-debut-with-a-win/"
+   ]
+  ],
+  "2e10962fa35372bd": [
+   [
+    "2026-12-21",
+    "ahmed-abdel-raouf",
+    "https://www.maspero.eg/sport/2026/12/11/1013269/ ; https://www.youm7.com/story/2026/12/14/ (article 7655243)"
    ]
   ]
  }
