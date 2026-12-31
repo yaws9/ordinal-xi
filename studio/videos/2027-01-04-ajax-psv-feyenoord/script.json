@@ -1,0 +1,205 @@
+{
+ "title": "Ajax, PSV or Feyenoord: one coach did it twice",
+ "type": "three rivals, one crown",
+ "voice": "aiden",
+ "caption": "Ajax, PSV or Feyenoord? One coach took two of them to the top. Send this to a Feyenoord fan 👇 #Ajax #PSV #Feyenoord",
+ "lines": [
+  {
+   "dur": 60
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Eye-ax, P S V or Fay-en-ord? Three rivals, one crown."
+  ],
+  [
+   6.1,
+   "Fay-en-ord start on top. It does not last."
+  ],
+  [
+   12.1,
+   "Eye-ax take the crown, for most of eight years."
+  ],
+  [
+   18.1,
+   "Then P S V. In eighty-eight, they even win the European Cup."
+  ],
+  [
+   24.1,
+   "Louis van Gaal. Eye-ax win it too, in ninety-five."
+  ],
+  [
+   30.1,
+   "Eric Gerets puts P S V back on top."
+  ],
+  [
+   36.1,
+   "Twenty ten. Eye-ax again, with Martin Yoll."
+  ],
+  [
+   42.1,
+   "Twenty sixteen. Peter Bosz takes Eye-ax to the top."
+  ],
+  [
+   48.1,
+   "Twenty twenty-three. Peter Bosz again. But now with P S V!"
+  ],
+  [
+   54.1,
+   "And today? Still P S V."
+  ],
+  [
+   60.1,
+   "And Fay-en-ord? Never more than a few months on top."
+  ],
+  [
+   66.1,
+   "Send this to a Fay-en-ord fan."
+  ]
+ ],
+ "stills": [
+  "0.30",
+  "1.70",
+  "6.50",
+  "10.50",
+  "14.70",
+  "19.90",
+  "24.70",
+  "28.70",
+  "32.90",
+  "37.50",
+  "42.70",
+  "46.10",
+  "50.59"
+ ],
+ "cues": [
+  [
+   "impact",
+   4.9,
+   0.8
+  ],
+  [
+   "impact",
+   8.9,
+   0.8
+  ],
+  [
+   "impact",
+   13.1,
+   0.8
+  ],
+  [
+   "impact",
+   18.3,
+   0.8
+  ],
+  [
+   "impact",
+   23.1,
+   0.8
+  ],
+  [
+   "impact",
+   27.1,
+   0.8
+  ],
+  [
+   "impact",
+   31.3,
+   0.8
+  ],
+  [
+   "impact",
+   35.9,
+   0.8
+  ]
+ ],
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "counts": true,
+ "anyRating": true,
+ "allow": [
+  "30",
+  "1976",
+  "2026",
+  "2013",
+  "2015",
+  "1995",
+  "1988"
+ ],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "1,740",
+    "1,835",
+    "1,678",
+    "10",
+    "50"
+   ],
+   "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
+   "source": "hist.py, web/coach-data; videos/acts.py"
+  }
+ ],
+ "try": [
+  "Twenty sixteen. Peter Boss takes Eye-ax to the top.",
+  "Eric Gay-rets puts P S V back on top.",
+  "Louis van Hahl. Eye-ax win it too, in ninety-five."
+ ]
+}

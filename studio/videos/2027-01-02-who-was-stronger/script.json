@@ -1,0 +1,266 @@
+{
+ "title": "Which club was stronger?",
+ "type": "scale quiz",
+ "voice": "aiden",
+ "caption": "Which club was stronger back then? 5 pairs, 3 seconds each. Send it to a friend who knows it all 👇 #football #footballquiz",
+ "lines": [
+  {
+   "dur": 38.0
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Which club was stronger? You have three seconds."
+  ],
+  [
+   4.4,
+   "PSG or Lyon?"
+  ],
+  [
+   8.0,
+   "Lyon! And by far."
+  ],
+  [
+   10.0,
+   "Blackburn or Arsenal?"
+  ],
+  [
+   13.6,
+   "It was Blackburn."
+  ],
+  [
+   15.6,
+   "Bayern or Hamburg?"
+  ],
+  [
+   19.2,
+   "Hamburg!"
+  ],
+  [
+   21.2,
+   "Bolton or Tottenham?"
+  ],
+  [
+   24.8,
+   "Bolton. Yes, Bolton!"
+  ],
+  [
+   26.8,
+   "And the hard one. Leicester or Chelsea?"
+  ],
+  [
+   31.4,
+   "Chelsea! Even then."
+  ],
+  [
+   34.2,
+   "How many did you get? Send it to a friend."
+  ]
+ ],
+ "facts": [
+  {
+   "values": [
+    "1,695",
+    "1,858",
+    "2005"
+   ],
+   "what": "weekly rating of PSG and LYON, 2005-05-16",
+   "source": "web/history/clubs; prep.py"
+  },
+  {
+   "values": [
+    "1,837",
+    "1,758",
+    "1995"
+   ],
+   "what": "weekly rating of BLACKBURN and ARSENAL, 1995-01-02",
+   "source": "web/history/clubs; prep.py"
+  },
+  {
+   "values": [
+    "1,742",
+    "1,787",
+    "1983"
+   ],
+   "what": "weekly rating of BAYERN and HAMBURG, 1983-05-16",
+   "source": "web/history/clubs; prep.py"
+  },
+  {
+   "values": [
+    "1,750",
+    "1,722",
+    "2005"
+   ],
+   "what": "weekly rating of BOLTON and TOTTENHAM, 2005-05-16",
+   "source": "web/history/clubs; prep.py"
+  },
+  {
+   "values": [
+    "1,850",
+    "1,870",
+    "2016"
+   ],
+   "what": "weekly rating of LEICESTER and CHELSEA, 2016-05-16",
+   "source": "web/history/clubs; prep.py"
+  }
+ ],
+ "stills": [
+  "0.10",
+  "2.50",
+  "5.90",
+  "9.60",
+  "11.50",
+  "15.20",
+  "17.10",
+  "20.80",
+  "22.70",
+  "26.40",
+  "28.30",
+  "33.00",
+  "36.70"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   4.300000000000001,
+   0.5
+  ],
+  [
+   "tick",
+   6.2,
+   0.8
+  ],
+  [
+   "tick",
+   6.8,
+   0.8
+  ],
+  [
+   "tick",
+   7.4,
+   0.8
+  ],
+  [
+   "impact",
+   8.0,
+   1
+  ],
+  [
+   "whoosh",
+   9.9,
+   0.5
+  ],
+  [
+   "tick",
+   11.8,
+   0.8
+  ],
+  [
+   "tick",
+   12.4,
+   0.8
+  ],
+  [
+   "tick",
+   13.0,
+   0.8
+  ],
+  [
+   "impact",
+   13.6,
+   1
+  ],
+  [
+   "whoosh",
+   15.5,
+   0.5
+  ],
+  [
+   "tick",
+   17.4,
+   0.8
+  ],
+  [
+   "tick",
+   18.0,
+   0.8
+  ],
+  [
+   "tick",
+   18.599999999999998,
+   0.8
+  ],
+  [
+   "impact",
+   19.2,
+   1
+  ],
+  [
+   "whoosh",
+   21.099999999999998,
+   0.5
+  ],
+  [
+   "tick",
+   23.0,
+   0.8
+  ],
+  [
+   "tick",
+   23.6,
+   0.8
+  ],
+  [
+   "tick",
+   24.2,
+   0.8
+  ],
+  [
+   "impact",
+   24.8,
+   1
+  ],
+  [
+   "whoosh",
+   26.7,
+   0.5
+  ],
+  [
+   "tick",
+   29.599999999999998,
+   0.8
+  ],
+  [
+   "tick",
+   30.2,
+   0.8
+  ],
+  [
+   "tick",
+   30.799999999999997,
+   0.8
+  ],
+  [
+   "impact",
+   31.4,
+   1
+  ],
+  [
+   "whoosh",
+   34.1,
+   0.5
+  ]
+ ],
+ "allow": [
+  "5"
+ ],
+ "anyRating": true,
+ "counts": true,
+ "music": [
+  55,
+  49,
+  43.65,
+  41.2
+ ]
+}

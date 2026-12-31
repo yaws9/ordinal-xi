@@ -53,15 +53,39 @@ F={
  ('2021-03-08','Guardiola again, now with Manchester City.',4.4,['MANCHESTER CITY','Pep Guardiola']),
  ('2024-12-23',"Arne Slot's Liverpool.",3,['LIVERPOOL','Arne Slot']),
  ('2025-10-06','And right now? Arsenal.',4,['ARSENAL','Mikel Arteta']),
- (None,'Which one was the best of all?',3.4,None)],t=["Arsenn Venger's Invincibles.","Pep Gwar-dee-ola's Barcelona."])}
+ (None,'Which one was the best of all?',3.4,None)],t=["Arsenn Venger's Invincibles.","Pep Gwar-dee-ola's Barcelona."]),
+# kind 'duel' with exact=True, or 'trio' (three clubs): the picture follows the half-year averages themselves, short spells included
+'2027-01-04-milan-or-inter':dict(kind='duel',exact=True,a='Milan',b='Inter',type='one city, a stadium',title='Milan or Inter: who rules Milan?',caption='One city. One stadium. 50 years. Who rules Milan? Send this to a Milan fan 👇 #ACMilan #Inter',acts=[
+ (None,'Milan or Inter? One city, one stadium, fifty years.',4.8,None),
+ ('1976-12-20','Inter start on top.',3,['INTER','on top at the start']),
+ ('1988-01-04','Nineteen eighty-eight. Arrigo Sacchi takes Milan past them.',4.8,['ARRIGO SACCHI','Milan go past, January 1988']),
+ ('1988-12-26','Giovanni Trapattoni answers for Inter. For eight months.',4.8,['GIOVANNI TRAPATTONI','Inter go past, December 1988']),
+ ('1989-08-28','Then Sacchi again. This time, Milan lead for more than seven years!',5.4,['SACCHI AGAIN','Milan go past, 1989']),
+ ('1997-04-07','After that, it goes back and forth.',3.8,['BACK AND FORTH','1997 to 2006']),
+ ('2007-01-01','Two thousand and seven. Roberto Mancini. Inter lead for four years.',5,['ROBERTO MANCINI','Inter go past, 2007']),
+ ('2011-07-04','Massimiliano Allegri brings Milan back.',4,['MASSIMILIANO ALLEGRI','Milan go past, 2011']),
+ ('2017-02-20','But in twenty seventeen, Inter go past again. And they never give it back.',5.6,['INTER','go past, 2017, and stay there']),
+ ('now','And today? Still Inter.',3.6,None),(None,'Send this to a Milan fan.',3.4,None)],t=['Arrigo Sahkee takes Milan past them.','Massimiliano Allegree brings Milan back.']),
+'2027-01-04-ajax-psv-feyenoord':dict(kind='trio',clubs=['Ajax','PSV','Feyenoord'],type='three rivals, one crown',title='Ajax, PSV or Feyenoord: one coach did it twice',caption='Ajax, PSV or Feyenoord? One coach took two of them to the top. Send this to a Feyenoord fan 👇 #Ajax #PSV #Feyenoord',acts=[
+ (None,'Eye-ax, P S V or Fay-en-ord? Three rivals, one crown.',4.8,None),
+ ('1976-12-20','Fay-en-ord start on top. It does not last.',4,['FEYENOORD','on top at the start',2]),
+ ('1977-03-07','Eye-ax take the crown, for most of eight years.',4.2,['AJAX','take the crown, 1977',0]),
+ ('1985-08-19','Then P S V. In eighty-eight, they even win the European Cup.',5.2,['PSV','European champions in 1988',1]),
+ ('1992-01-27','Louis van Gaal. Eye-ax win it too, in ninety-five.',4.8,['LOUIS VAN GAAL','Ajax, European champions in 1995',0]),
+ ('1999-10-25','Eric Gerets puts P S V back on top.',4,['ERIC GERETS','PSV back on top, 1999',1]),
+ ('2010-03-29','Twenty ten. Eye-ax again, with Martin Yoll.',4.2,['MARTIN JOL','Ajax back on top, 2010',0]),
+ ('2016-11-21','Twenty sixteen. Peter Bosz takes Eye-ax to the top.',4.6,['PETER BOSZ','Ajax on top, 2016',0]),
+ ('2023-07-17','Twenty twenty-three. Peter Bosz again. But now with P S V!',5.2,['PETER BOSZ AGAIN','now with PSV, 2023',1]),
+ ('now','And today? Still P S V.',3.4,None),(None,'And Fay-en-ord? Never more than a few months on top.',4.4,None),(None,'Send this to a Fay-en-ord fan.',3.2,None)],t=['Twenty sixteen. Peter Boss takes Eye-ax to the top.','Eric Gay-rets puts P S V back on top.','Louis van Hahl. Eye-ax win it too, in ninety-five.'])}
 VOICE={'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Then Arne Slot brings Liverpool back.',
  'Zinedine Zidane.':'Zinedine Zee-dahn.','Then Johan Cruyff. Barcelona go past.':'Then Johan Croyf. Barcelona go past.',"Then Okan Buruk goes past Mourinho's Fenerbahche.":'Then Okan Booroock goes past Mourinho.'}
 SHORT={'Manchester United':'MANCHESTER UNITED','Manchester City':'MANCHESTER CITY','Arsenal FC':'ARSENAL','FC Barcelona':'BARCELONA'}
 def key(s): return re.sub(r'\s+',' ',s)
 if __name__=='__main__' and sys.argv[1]=='words':
     for k,f in F.items():
+        if sys.argv[2:] and k not in sys.argv[2:]: continue
         (H/k).mkdir(exist_ok=True);p=H/k/'script.json';d=json.load(open(p)) if p.exists() else {}
-        d.update(title=f['title'],type='coach duel' if f['kind']=='duel' else 'top ten race',voice='aiden',caption=f['caption'],lines=[{'dur':60}],narr=[[i*6+.1,a[1]] for i,a in enumerate(f['acts'])],**{'try':f['t']});json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
+        d.update(title=f['title'],type=f.get('type') or ('coach duel' if f['kind']=='duel' else 'top ten race'),voice='aiden',caption=f['caption'],lines=[{'dur':60}],narr=[[i*6+.1,a[1]] for i,a in enumerate(f['acts'])],**{'try':f['t']});json.dump(d,open(p,'w'),ensure_ascii=False,indent=1)
 if __name__=='__main__' and sys.argv[1]=='data':
     import subprocess;from hist import *;from narrate import key as vk;only=sys.argv[2:]
     for k,f in F.items():
@@ -83,9 +107,9 @@ if __name__=='__main__' and sys.argv[1]=='data':
                 else: r.append([v<=0,i,i])
             m=[]
             for q,i,j in r:
-                if m and (j-i<25 or m[-1][0]==q): m[-1][2]=j
+                if m and ((j-i<25 and not f.get('exact')) or m[-1][0]==q): m[-1][2]=j
                 else: m.append([q,i,j])
-            D.update(steps=[[W0[i],round(sm[i],1),round(A[W0[i]],1),round(B[W0[i]],1)] for i in sorted({*range(0,len(W0),3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[round(A[NOW]),round(B[NOW])])
+            D.update(steps=[[W0[i],round(sm[i],1),round(A[W0[i]],1),round(B[W0[i]],1)] for i in sorted({*range(0,len(W0),1 if f.get('exact') else 3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[round(A[NOW]),round(B[NOW])])
             # every "go past" act is moved to the exact week in which the lead changes; none within 8 weeks = a wrong story
             ch=[W0[i] for _,i,_ in m];n=0
             for a,x in zip(f['acts'],T):
@@ -93,6 +117,17 @@ if __name__=='__main__' and sys.argv[1]=='data':
                     c=min(ch,key=lambda c:abs(c-wk(a[0])));assert abs(c-wk(a[0]))<=8,(k,a[0],[iso(z) for z in ch])
                     for z in K:
                         if z[1]==wk(a[0]): z[1]=c
+        elif f['kind']=='trio':
+            R=[weekly(ID[n][0],NOW) for n in f['clubs']];W0=list(range(51,NOW+1));Z=[]
+            for i,w in enumerate(W0): q=W0[max(0,i-13):i+14];Z.append([w]+[round(r[NOW] if w==NOW else sum(r[y] for y in q)/len(q),2) for r in R])
+            top=[max(range(3),key=lambda j:z[j+1]) for z in Z];m=[]
+            for w,q in zip(W0,top):
+                if m and m[-1][0]==q: m[-1][2]=w
+                else: m.append([q,w,w])
+            for a in f['acts']:
+                if a[3]: assert any(q==a[3][2] and u==wk(a[0]) for q,u,_ in m),(k,a[0],a[3][0])
+            C=[c[:3] for c in C];D.update(cards=C,steps=Z,reigns=m,rate=[round(r[NOW]) for r in R])
+            for q in range(3): z=[v-u+1 for c,u,v in m if c==q];print('  ',f['clubs'][q],'on top',len(z),'times,',sum(z),'weeks, longest',max(z))
         else:
             # half-year steps: at each step the rows glide to their places and then rest, so that names can be read
             K.append([round(T[-1]-.6,2),NOW]);D['key']=K
@@ -123,6 +158,6 @@ if __name__=='__main__' and sys.argv[1]=='data':
                 last=(v[0][0],c)
         json.dump({'data':D},open(H/k/'data.json','w'),ensure_ascii=False)
         s['lines']=[{'dur':end}];s['narr']=[[x,say(a[1])] for a,x in zip(f['acts'],T)];s.pop('try',None);s['stills']=[f'{x:.2f}' for x in sorted({round(y+1.6,2) for y in T}|{.3})]
-        s['cues']=[['impact' if 'past' in ' '.join(c[1:]).lower() or f['kind']=='race' else 'whoosh',c[0],.8] for c in C];s['music']=[49,58.27,55,43.65];s['counts']=s['anyRating']=True;s['allow']=[ASOF.split()[0],'1976','2026','2013','2015']
+        s['cues']=[['impact' if 'past' in ' '.join(c[1:]).lower() or f['kind']!='duel' else 'whoosh',c[0],.8] for c in C];s['music']=[49,58.27,55,43.65];s['counts']=s['anyRating']=True;s['allow']=[ASOF.split()[0],'1976','2026','2013','2015','1995','1988']
         s['facts']=[dict(values=[str(y) for y in range(1976,2028)]+[f'{v:,}' for v in D.get('rate',[])]+['10','50'],what='weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead',source='hist.py, web/coach-data; videos/acts.py')]
         json.dump(s,open(H/k/'script.json','w'),ensure_ascii=False,indent=1);print(k,end,'s',T)
