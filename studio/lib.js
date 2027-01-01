@@ -68,3 +68,5 @@ function raceFilm(t,o){const run=t>=D.key[0][0],w=weekAt(t),S=D.steps,fin=t>=D.e
  else if(fin){T(o.e1,540,290,120,'#fff','center',0,912);T(o.e2,540,430,130,K.hot,'center',0,912)}
  else{const n=D.names[B[0][0]];let j=i;while(j>0&&S[j-1][1][0][0]===B[0][0])j--;const u=t-tw(S[j][0]);T(String(day(w).getUTCFullYear()),996,420,220,K.hot,'right');T('NUMBER ONE',84,250,52,'#fff');pop(j?u+.02:1,300,350,()=>T(o.short[n]||nm(n).toUpperCase(),84,355,108,K.gold,'left',0,440),.25);T(S[i][2],84,420,48,'#fff','left',600,440)}
  if(fin)pop(t-D.end-.3,540,1470,()=>{RR(150,1420,780,110,55,K.hot);T(o.pill,540,1500,78,'#0b1a14','center',0,720)})}
+// The slimmer card: 150 px high, for films whose picture needs the room
+function slimCard(t,Y,hold=3.2){const c=D.cards.filter(c=>t>=c[0]).pop();if(!c||t>c[0]+hold)return;const u=t-c[0],o=1-cl((u-hold+.3)/.3);x.save();x.globalAlpha*=o;pop(u,540,Y+80,()=>{RR(84,Y,912,150,28,'#07130F');x.strokeStyle=K.hot;x.lineWidth=5;x.beginPath();x.roundRect(84,Y,912,150,28);x.stroke();T(c[1],540,Y+88,80,K.hot,'center',0,850);T(c[2],540,Y+132,35,'#fff','center',600,850)},.25);x.restore()}

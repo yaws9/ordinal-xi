@@ -5,7 +5,7 @@
  "caption": "50 years of Celtic v Rangers, knitted into one scarf. What colour is the next row? 👇 #OldFirm #Celtic #Rangers",
  "lines": [
   {
-   "dur": 60
+   "dur": 50.0
   }
  ],
  "narr": [
@@ -14,49 +14,195 @@
    "Seltic or Rangers? Fifty years, knitted into one scarf."
   ],
   [
-   6.1,
+   5.1,
    "The colour is the club on top."
   ],
   [
-   12.1,
+   8.3,
    "Seltic own the eighties."
   ],
   [
-   18.1,
+   12.1,
    "Then it all turns blue. Rangers win nine titles in a row!"
   ],
   [
-   24.1,
+   17.7,
    "Two thousand and one. Martin O'Neill brings the green back."
   ],
   [
-   30.1,
+   22.7,
    "Then it goes back and forth."
   ],
   [
-   36.1,
+   26.3,
    "Twenty twelve. Rangers have to start again, in the fourth tier."
   ],
   [
-   42.1,
+   31.53,
    "Twenty twenty. Steven Gerrard. Rangers are back on top!"
   ],
   [
-   48.1,
+   36.53,
    "Ange Postecoglou turns it green again."
   ],
   [
-   54.1,
+   40.73,
    "And today? Seltic."
   ],
   [
-   60.1,
+   44.33,
    "What colour is the next row? Send this to a friend in Glasgow."
   ]
  ],
- "try": [
-  "And today? Rangers!",
-  "And today? Seltic, by a hair.",
-  "Ange Posta-cog-loo turns it green again."
+ "stills": [
+  "0.30",
+  "1.70",
+  "6.70",
+  "9.90",
+  "13.70",
+  "19.30",
+  "24.30",
+  "27.90",
+  "33.13",
+  "38.13",
+  "42.33",
+  "45.93"
+ ],
+ "cues": [
+  [
+   "impact",
+   8.3,
+   0.8
+  ],
+  [
+   "impact",
+   12.1,
+   0.8
+  ],
+  [
+   "impact",
+   17.7,
+   0.8
+  ],
+  [
+   "whoosh",
+   22.7,
+   0.8
+  ],
+  [
+   "whoosh",
+   26.3,
+   0.8
+  ],
+  [
+   "impact",
+   31.53,
+   0.8
+  ],
+  [
+   "impact",
+   36.53,
+   0.8
+  ]
+ ],
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "counts": true,
+ "anyRating": true,
+ "allow": [
+  "1",
+  "1976",
+  "2026",
+  "2013",
+  "2015",
+  "1995",
+  "1988"
+ ],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "1,688",
+    "1,656",
+    "10",
+    "50"
+   ],
+   "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
+   "source": "hist.py, web/coach-data; videos/acts.py"
+  },
+  {
+   "values": [
+    "2012"
+   ],
+   "what": "Rangers started again in the fourth tier in July 2012",
+   "source": "https://www.fourfourtwo.com/news/rangers-newco-voted-fourth-tier ; https://news.stv.tv/feature/how-rangers-climbed-back-to-the-summit-of-scottish-football"
+  },
+  {
+   "values": [],
+   "what": "Rangers champions nine times in a row, 1988-89 to 1996-97",
+   "source": "league tables counted from web/matches/clubs ; https://footballhistory.org/club/rangers.html"
+  },
+  {
+   "values": [
+    "2001"
+   ],
+   "what": "Martin O'Neill, Celtic manager from June 2000 to 2005",
+   "source": "https://thecelticstar.com/?p=168899 ; https://www.irishnews.com/sport/soccer/martin-oneill-celtic-return-from-gaelic-football-beginnings-to-european-glory-and-hoops-success-UDHXXPUS2NHRPAJDN3ZKCLKMZY/"
+  }
  ]
 }
