@@ -5,7 +5,7 @@
  "caption": "Boca or River? Since 1976 the lead has changed more than 30 times. Who turns it next? 👇 #Boca #RiverPlate #Superclasico",
  "lines": [
   {
-   "dur": 56.0
+   "dur": 52.5
   }
  ],
  "narr": [
@@ -14,99 +14,94 @@
    "Boca or River? In fifty years, the lead has changed more than thirty times."
   ],
   [
-   6.15,
+   6.63,
    "Watch the ball. It rolls towards the weaker side."
   ],
   [
-   10.43,
+   10.83,
    "Nineteen eighty-one. Boca win the title, with Diego Maradona."
   ],
   [
-   15.63,
+   16.03,
    "Then River take over, for seven years."
   ],
   [
-   19.83,
+   20.23,
    "The nineties start back and forth."
   ],
   [
-   23.83,
+   24.23,
    "Carlos Bianchi arrives. Boca lead for three years."
   ],
   [
-   28.83,
+   29.23,
    "Twenty eleven. River go down, for the first time ever."
   ],
   [
-   33.83,
+   34.23,
    "Twenty eighteen. River beat Boca in the final of the Libertadores."
   ],
   [
-   39.27,
-   "But on our rating, Boca are still ahead."
-  ],
-  [
-   43.07,
+   39.63,
    "Twenty twenty-one. River go past, and stay there."
   ],
   [
-   47.67,
+   44.23,
    "And today? Still River."
   ],
   [
-   51.27,
+   47.83,
    "Who turns it next? Send this to a Boca fan."
   ]
  ],
  "stills": [
   "0.30",
   "1.70",
-  "7.75",
-  "12.03",
-  "17.23",
-  "21.43",
-  "25.43",
-  "30.43",
-  "35.43",
-  "40.87",
-  "44.67",
-  "49.27",
-  "52.87"
+  "8.23",
+  "12.43",
+  "17.63",
+  "21.83",
+  "25.83",
+  "30.83",
+  "35.83",
+  "41.23",
+  "45.83",
+  "49.43"
  ],
  "cues": [
   [
-   "impact",
-   10.43,
+   "whoosh",
+   10.83,
    0.8
   ],
   [
    "impact",
-   15.63,
+   16.03,
    0.8
   ],
   [
    "whoosh",
-   19.83,
+   20.23,
    0.8
   ],
   [
    "impact",
-   23.83,
+   24.23,
    0.8
   ],
   [
    "whoosh",
-   28.83,
+   29.23,
    0.8
   ],
   [
    "whoosh",
-   33.83,
+   34.23,
    0.8
   ],
   [
    "impact",
-   43.07,
+   39.63,
    0.8
   ]
  ],

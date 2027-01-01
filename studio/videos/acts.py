@@ -87,24 +87,23 @@ F={
  ('2001-02-12',"Two thousand and one. Martin O'Neill brings the green back.",5,['MARTIN O’NEILL','Celtic go past, 2001']),
  ('2007-10-22','Then it goes back and forth.',3.6,['BACK AND FORTH','2007 to 2011']),
  ('2012-07-16','Twenty twelve. Rangers have to start again, in the fourth tier.',5.2,['RANGERS','start again in the fourth tier, 2012']),
- ('2020-10-12','Twenty twenty. Steven Gerrard. Rangers are back on top!',5,['STEVEN GERRARD','Rangers go past, 2020']),
- ('2022-11-14','Ange Postecoglou turns it green again.',4.2,['ANGE POSTECOGLOU','Celtic go past, 2022']),
+ ('2020-10-12','Twenty twenty. Steven Gerrard. Rangers are back on top!',5,['STEVEN GERRARD','Rangers go past, 2020'],2),
+ ('2022-11-14','Ange Postecoglou turns it green again.',4.2,['ANGE POSTECOGLOU','Celtic go past, 2022'],2.6),
  ('now','And today? Seltic.',3.6,None),(None,'What colour is the next row? Send this to a friend in Glasgow.',5,None)],t=['And today? Rangers!','And today? Seltic, by a hair.','Ange Posta-cog-loo turns it green again.']),
 '2027-01-05-boca-or-river':dict(kind='duel',exact=True,type='rivalry, a ball on a pitch',a='Boca Juniors',b='River Plate',title='Boca or River: the lead changed more than thirty times',caption='Boca or River? Since 1976 the lead has changed more than 30 times. Who turns it next? 👇 #Boca #RiverPlate #Superclasico',
  facts=[dict(values=['30'],what='changes of the lead since Dec 1976 in the half-year average (31)',source='videos/acts.py'),dict(values=['1981'],what='Diego Maradona played for Boca when they won the 1981 Metropolitano',source='https://espndeportes.espn.com/futbol/argentina/nota/_/id/7806773/diego-maradona-murio-muerte-1981-campeon-boca-nivel-local ; https://www.airedesantafe.com.ar/deportes/diego-maradona-y-su-unico-titulo-boca-juniors-su-consagracion-el-metropolitano-81-n167478/amp (title)'),dict(values=['1998'],what='Carlos Bianchi took over Boca in mid-1998',source='https://espndeportes.espn.com/futbol/argentina/nota/_/id/12259909/boca-juniors-efermeride-llegada-carlos-bianchi-virrey ; https://www.elgrafico.com.ar/articulo/hemeroteca/69660/boca-campeon-apertura-1998-el-comienzo-de-la-era-dorada'),dict(values=['2011'],what='River relegated on 26 June 2011, for the first time',source='https://www.aljazeera.com/amp/sports/2011/6/26/river-plate-relegated-for-first-time ; https://www.rte.ie/sport/soccer/2011/0626/281566-riverplate/'),dict(values=['3','1','2018'],what='River 3-1 Boca after extra time, second leg of the Libertadores final, Madrid, 9 Dec 2018',source='web/matches/clubs ; https://inside.fifa.com/news/3010072')],acts=[
  (None,'Boca or River? In fifty years, the lead has changed more than thirty times.',5.6,None),
  ('1976-12-20','Watch the ball. It rolls towards the weaker side.',4.2,None),
- ('1981-11-30','Nineteen eighty-one. Boca win the title, with Diego Maradona.',5.2,['DIEGO MARADONA','champion with Boca, 1981']),
+ ('1981-11-30','Nineteen eighty-one. Boca win the title, with Diego Maradona.',5.2,['DIEGO MARADONA','Metropolitano champion with Boca, 1981'],2),
  ('1984-05-14','Then River take over, for seven years.',4.2,['RIVER PLATE','go past in 1984, for seven years']),
  ('1991-05-13','The nineties start back and forth.',4,['BACK AND FORTH','eight changes, 1991 to 1993']),
- ('1998-10-05','Carlos Bianchi arrives. Boca lead for three years.',5,['CARLOS BIANCHI','Boca go past, 1998']),
- ('2011-06-27','Twenty eleven. River go down, for the first time ever.',5,['RIVER PLATE','relegated, June 2011']),
+ ('1998-10-05','Carlos Bianchi arrives. Boca lead for three years.',5,['CARLOS BIANCHI','Boca go past, 1998'],1.6),
+ ('2011-06-27','Twenty eleven. River go down, for the first time ever.',5,['RIVER PLATE','relegated, June 2011'],2.4),
  ('2018-12-10','Twenty eighteen. River beat Boca in the final of the Libertadores.',5.4,['RIVER 3-1 BOCA','Libertadores final in Madrid, 2018']),
- ('2019-01-07','But on our rating, Boca are still ahead.',3.8,None),
  ('2021-07-26','Twenty twenty-one. River go past, and stay there.',4.6,['RIVER PLATE','go past, 2021']),
  ('now','And today? Still River.',3.6,None),(None,'Who turns it next? Send this to a Boca fan.',4.2,None)],t=['Then Carlos Bee-an-kee. Boca lead for three years.','Twenty eighteen. River beat Boca in the Libertadores final.']),
 }
-VOICE={'Twenty sixteen. Peter Bosz takes Eye-ax to the top.':'Twenty sixteen. Peter Boss takes Eye-ax to the top.','Twenty twenty-three. Peter Bosz again. But now with P S V!':'Twenty twenty-three. Peter Boss again. But now with P S V!','Eric Gerets puts P S V back on top.':'Eric Gay-rets puts P S V back on top.',
+VOICE={'Ange Postecoglou turns it green again.':'Ange Posta-cog-loo turns it green again.','Twenty sixteen. Peter Bosz takes Eye-ax to the top.':'Twenty sixteen. Peter Boss takes Eye-ax to the top.','Twenty twenty-three. Peter Bosz again. But now with P S V!':'Twenty twenty-three. Peter Boss again. But now with P S V!','Eric Gerets puts P S V back on top.':'Eric Gay-rets puts P S V back on top.',
  'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Then Arne Slot brings Liverpool back.',
  'Zinedine Zidane.':'Zinedine Zee-dahn.','Then Johan Cruyff. Barcelona go past.':'Then Johan Croyf. Barcelona go past.',"Then Okan Buruk goes past Mourinho's Fenerbahche.":'Then Okan Booroock goes past Mourinho.'}
 SHORT={'Manchester United':'MANCHESTER UNITED','Manchester City':'MANCHESTER CITY','Arsenal FC':'ARSENAL','FC Barcelona':'BARCELONA'}
@@ -123,8 +122,8 @@ if __name__=='__main__' and sys.argv[1]=='data':
             fl=H/k/'voice'/f'{vk(say(a[1]))}.flac';d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',str(fl)],capture_output=True,text=True).stdout) if fl.exists() else len(a[1])*.068+.5
             T.append(round(t,2));t+=max(a[2],d+.45)
         end=round(t+.5,1);K=[];C=[]
-        for (w,_,_,c),x in zip(f['acts'],T):
-            if w: K+=[[x,NOW if w=='now' else wk(w)]]+([] if w=='now' else [[round(x+.6,2),wk(w)]])
+        for (w,_,_,c,*o),x in zip(f['acts'],T):   # a fifth value = seconds the film rests on this week (.6 by default)
+            if w: K+=[[x,NOW if w=='now' else wk(w)]]+([] if w=='now' else [[round(x+(o[0] if o else .6),2),wk(w)]])
             if c: C.append([x,*c])
         D=dict(key=K,cards=C,end=T[-1],now=next((x for a,x in zip(f['acts'],T) if a[0]=='now'),None),asof=ASOF)
         if f['kind']=='duel':

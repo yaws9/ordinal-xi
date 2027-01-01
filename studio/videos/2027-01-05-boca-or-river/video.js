@@ -12,10 +12,10 @@ window.VIDEO={bg:'rgba(30,70,190,.34)',get foot(){return 'Ordinal XI rating gap 
   T(C[s].n,540,y+PH/4+74,210,s?(hot||!run?'#111':'#fff'):(hot||!run?'#0B2A70':'#fff'),'center',0,800,run&&!hot?.55:1)});
  x.strokeStyle='rgba(255,255,255,.85)';x.lineWidth=6;x.strokeRect(PX,PY,PW,PH);x.beginPath();x.moveTo(PX,MID);x.lineTo(PX+PW,MID);x.stroke();
  if(!(now&&t>D.now+.4)){for(let k=16;k>0;k--){const s=Math.max(0,t-k*.035);x.fillStyle=`rgba(255,225,77,${.05+.5*(1-k/16)})`;x.beginPath();x.arc(wob(s),at(s),44*(1-k/20),0,7);x.fill()}}ball(wob(t),at(t),54,t*5);
- if(now)[[1,PY],[0,MID]].forEach(([s,y])=>pop(t-D.now-.3-s*.1,s?250:830,y+PH/4,()=>{const X=s?130:710;RR(X,y+(s?36:PH/2-176),240,140,24,'#07130F');T(aNr(D.rate[s]),X+120,y+(s?118:PH/2-94),88,'#fff','center');T('rating today',X+120,y+(s?158:PH/2-54),30,K.mut,'center',600)}));
+ if(now)[[1,PY],[0,MID]].forEach(([s,y])=>pop(t-D.now-.3-s*.1,874,y+PH/4,()=>{RR(776,y+PH/4-72,196,150,24,'#07130F');T(aNr(D.rate[s]),874,y+PH/4+14,80,'#fff','center',0,176);T('rating today',874,y+PH/4+54,28,K.mut,'center',600)}));
  if(!run){T('BOCA OR RIVER?',540,290,150,'#fff','center',0,912);T('50 YEARS. 30+ LEAD CHANGES',540,430,120,K.hot,'center',0,912)}
  else if(fin){T('WHO TURNS IT NEXT?',540,280,130,'#fff','center',0,912);T('KNOW A BOCA FAN?',540,415,130,K.hot,'center',0,912)}
- else{T(now?'ON TOP TODAY':'ON TOP',84,250,56,'#fff');T(C[L].n,84,400,150,K.gold,'left',0,430);T(String(now?2026:day(w).getUTCFullYear()),996,400,200,K.hot,'right')}
+ else{T(now?'ON TOP TODAY':'ON TOP',84,250,56,'#fff');T(C[L].n,84,400,150,K.gold,'left',0,430);T(String(now?D.asof.slice(-4):day(w).getUTCFullYear()),996,400,200,K.hot,'right')}
  if(run&&!fin){const cd=D.cards.some(c=>t>=c[0]&&t<c[0]+3.2);if(!cd)T('LEAD CHANGES',540,1440,56,K.ink,'right');const last=ch?D.key&&G[G.length-1][1]:0,f=ch&&w-last<12?1.18:1;if(!cd){x.save();x.translate(640,1420);x.scale(f,f);RR(-72,-62,144,112,22,K.hot);T(String(ch),0,36,100,'#0b1a14','center');x.restore()}const S=D.steps[D.steps.length-1][0],X=v=>84+912*(v-51)/(S-51);x.fillStyle=K.line;x.fillRect(84,1346,912,16);for(const[l,a,b]of G){x.fillStyle=l?C[1].s:C[0].s;x.fillRect(X(a),1346,Math.max(2,X(Math.min(b+1,w))-X(a)),16)}}
  if(fin)pop(t-D.end-.3,540,1440,()=>{RR(190,1380,700,112,56,K.hot);T('SEND THEM THIS',540,1464,84,'#0b1a14','center',0,620)});
  if(!now)slimCard(t,1385)}};

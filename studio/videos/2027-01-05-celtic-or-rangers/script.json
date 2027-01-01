@@ -5,7 +5,7 @@
  "caption": "50 years of Celtic v Rangers, knitted into one scarf. What colour is the next row? 👇 #OldFirm #Celtic #Rangers",
  "lines": [
   {
-   "dur": 50.0
+   "dur": 49.8
   }
  ],
  "narr": [
@@ -38,19 +38,19 @@
    "Twenty twelve. Rangers have to start again, in the fourth tier."
   ],
   [
-   31.53,
+   31.5,
    "Twenty twenty. Steven Gerrard. Rangers are back on top!"
   ],
   [
-   36.53,
-   "Ange Postecoglou turns it green again."
+   36.5,
+   "Ange Posta-cog-loo turns it green again."
   ],
   [
-   40.73,
+   40.7,
    "And today? Seltic."
   ],
   [
-   44.33,
+   44.3,
    "What colour is the next row? Send this to a friend in Glasgow."
   ]
  ],
@@ -63,10 +63,10 @@
   "19.30",
   "24.30",
   "27.90",
-  "33.13",
-  "38.13",
-  "42.33",
-  "45.93"
+  "33.10",
+  "38.10",
+  "42.30",
+  "45.90"
  ],
  "cues": [
   [
@@ -96,12 +96,12 @@
   ],
   [
    "impact",
-   31.53,
+   31.5,
    0.8
   ],
   [
    "impact",
-   36.53,
+   36.5,
    0.8
   ]
  ],
