@@ -1,6 +1,9 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| scheduled 5 Jan 17:00 | Boca or River: 30+ lead changes | rivalry, a ball on a pitch | | not on Facebook yet; no match of either club before it |
+| scheduled 5 Jan 00:30 | Celtic or Rangers, one scarf | rivalry, a knitted scarf | | not on Facebook yet; REFRESH on 4 Jan (derby 3 Jan 15:00) |
+| scheduled 4 Jan 20:30 | What year is it? | year quiz | | not on Facebook yet; timeless |
 | scheduled 4 Jan 17:00 | Milan or Inter: who rules Milan? | one city, stadium seats | | not on Facebook yet; REFRESH on 4 Jan before noon (Milan play 2 Jan, Inter 3 Jan) |
 | scheduled 4 Jan 13:00 | Ajax, PSV or Feyenoord: Peter Bosz did it twice | three rivals, towers and a crown | | not on Facebook yet; no Dutch match before it |
 | scheduled 3 Jan 00:30 | Which club was stronger? | scale quiz | | Facebook 7 Jan 17:00; timeless |
@@ -81,3 +84,11 @@
 - Control failed the Dutch film once: "never more than a few months" ignored that the archive starts in Dec 1975 while the films start in Dec 1976 (Feyenoord led for about 14 months). For "never" and "longest", count from the first week of the archive. "One coach took two of them" also read as unique; Leo Beenhakker did it too.
 - Spellings (IPA): Lee-on (Lyon; "Lyon" alone comes out as "lion"), Boss (Bosz), Gay-rets (Gerets), Yoll (Jol). Fine as written: Sacchi, Trapattoni, Mancini, Allegri, van Gaal. A one-word answer needs about 0.3 s after the impact sound, or the effect hides it.
 - Views were not read on 31 Dec (the analytics tools cost credits and this run had no browser on the profile pages).
+- 1 Jan 11:55, daily run: every post of the last day went out. The next 24 hours and all slots to 4 Jan 17:00 were full, so three films were made for the next free ones. Galatasaray or Fenerbahçe is now also on Facebook, 5 Jan 17:00 (Facebook slots then free: 6 Jan 13:00 and 17:00, 7 Jan 13:00 for the other coach films). Free now (Instagram, TikTok): 5 Jan 13:00, 5 Jan 20:30, then from 6 Jan.
+- REFRESH of the scarf on 4 Jan: `live.sh /api/elo/live`, check that Rangers v Celtic of 3 Jan is in `applied`, `acts.py data 2027-01-05-celtic-or-rangers`, `make.py`, look at the last frames, replace the media in the post before 00:30. Today Celtic 1,688, Rangers 1,656. If Rangers lead, put the recorded line "And today? Rangers!" in `acts.py`; "And today? Seltic, by a hair." is recorded too.
+- Best subject for 5 Jan 13:00: Leeds United have been above Manchester United since 23 Nov 2026, for the first time since August 1992 (1,890 v 1,873 on 1 Jan). Both play before it (Leeds v Everton 1 Jan 23:00, Brighton v United 2 Jan 15:30), so make it on 3 or 4 Jan and only if it is still true. That is why the slot was left empty.
+- Control failed Boca or River once: "on our rating Boca are still ahead" (after the 2018 final) was true for the half-year average only, River led the weekly rating. A spoken sentence about "our rating" must hold for the weekly value too.
+- `acts.py`: a fifth value in an act = seconds the film rests on that week (short reigns flashed past their own card); weeks without a rating are allowed (Rangers 2013-16). `slimCard` is in `lib.js`.
+- The archive has no coaches for Scotland before 2005 nor for Argentina before 2026: names there need two web sources. Other rivalries with many changes of the lead: Beşiktaş v Trabzonspor (17), Roma v Lazio (17), Benfica, Porto, Sporting (21). No story: Juventus v Torino (never changes).
+- Spelling (IPA): Posta-cog-loo (Postecoglou). Fine as written: Bianchi, Maradona, Libertadores, O'Neill, Gerrard.
+- Views were not read on 1 Jan (the analytics tools are not used, no browser in this run).
