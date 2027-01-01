@@ -92,3 +92,4 @@
 - The archive has no coaches for Scotland before 2005 nor for Argentina before 2026: names there need two web sources. Other rivalries with many changes of the lead: Beşiktaş v Trabzonspor (17), Roma v Lazio (17), Benfica, Porto, Sporting (21). No story: Juventus v Torino (never changes).
 - Spelling (IPA): Posta-cog-loo (Postecoglou). Fine as written: Bianchi, Maradona, Libertadores, O'Neill, Gerrard.
 - Views were not read on 1 Jan (the analytics tools are not used, no browser in this run).
+- 1 Jan 11:45: all films scheduled from 1 Jan 13:00 to 3 Jan 13:00 were rendered again with the lower cover and the follow line, and replaced in their posts. Gala v Fener and London hold the data of 1 Jan (no change since 30 Dec). Instagram profile: new name, bio and category label. Views on 1 Jan 11:25: five rivalries 1,300, Istanbul 1,100, guess the club 953, City fan 541, strongest teams by coach 345, champions 2027 203-247 after 11 hours.
