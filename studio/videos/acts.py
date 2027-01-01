@@ -76,7 +76,34 @@ F={
  ('2010-03-29','Twenty ten. Eye-ax again, with Martin Yoll.',4.2,['MARTIN JOL','Ajax back on top, 2010',0]),
  ('2016-11-21','Twenty sixteen. Peter Bosz takes Eye-ax to the top.',4.6,['PETER BOSZ','Ajax on top, 2016',0]),
  ('2023-07-17','Twenty twenty-three. Peter Bosz again. But now with P S V!',5.2,['PETER BOSZ AGAIN','now with PSV, 2023',1]),
- ('now','And today? Still P S V.',3.4,None),(None,'And Fay-en-ord? Since nineteen seventy-seven, never more than a few months on top.',4.4,None),(None,'Send this to a Fay-en-ord fan.',3.2,None)],t=['Twenty sixteen. Peter Boss takes Eye-ax to the top.','Eric Gay-rets puts P S V back on top.','Louis van Hahl. Eye-ax win it too, in ninety-five.'])}
+ ('now','And today? Still P S V.',3.4,None),(None,'And Fay-en-ord? Since nineteen seventy-seven, never more than a few months on top.',4.4,None),(None,'Send this to a Fay-en-ord fan.',3.2,None)],t=['Twenty sixteen. Peter Boss takes Eye-ax to the top.','Eric Gay-rets puts P S V back on top.','Louis van Hahl. Eye-ax win it too, in ninety-five.']),
+'2027-01-05-celtic-or-rangers':dict(kind='duel',exact=True,type='rivalry, one knitted scarf',a='Celtic',b='Rangers',title='Celtic or Rangers: fifty years in one scarf',caption='50 years of Celtic v Rangers, knitted into one scarf. What colour is the next row? 👇 #OldFirm #Celtic #Rangers',
+ # the derby of 3 Jan is before the post: after it run `data` again and, if Rangers lead, use "And today? Rangers!" (recorded) with the other end card
+ facts=[dict(values=['2012'],what='Rangers started again in the fourth tier in July 2012',source='https://www.fourfourtwo.com/news/rangers-newco-voted-fourth-tier ; https://news.stv.tv/feature/how-rangers-climbed-back-to-the-summit-of-scottish-football'),dict(values=[],what='Rangers champions nine times in a row, 1988-89 to 1996-97',source='league tables counted from web/matches/clubs ; https://footballhistory.org/club/rangers.html'),dict(values=['2001'],what="Martin O'Neill, Celtic manager from June 2000 to 2005",source='https://thecelticstar.com/?p=168899 ; https://www.irishnews.com/sport/soccer/martin-oneill-celtic-return-from-gaelic-football-beginnings-to-european-glory-and-hoops-success-UDHXXPUS2NHRPAJDN3ZKCLKMZY/')],acts=[
+ (None,'Seltic or Rangers? Fifty years, knitted into one scarf.',5,None),
+ ('1976-12-20','The colour is the club on top.',3.2,None),
+ ('1979-09-03','Seltic own the eighties.',3.8,['CELTIC','go past in 1979, for nine years']),
+ ('1988-10-24','Then it all turns blue. Rangers win nine titles in a row!',5.6,['RANGERS','go past in 1988, for nine years']),
+ ('2001-02-12',"Two thousand and one. Martin O'Neill brings the green back.",5,['MARTIN O’NEILL','Celtic go past, 2001']),
+ ('2007-10-22','Then it goes back and forth.',3.6,['BACK AND FORTH','2007 to 2011']),
+ ('2012-07-16','Twenty twelve. Rangers have to start again, in the fourth tier.',5.2,['RANGERS','start again in the fourth tier, 2012']),
+ ('2020-10-12','Twenty twenty. Steven Gerrard. Rangers are back on top!',5,['STEVEN GERRARD','Rangers go past, 2020']),
+ ('2022-11-14','Ange Postecoglou turns it green again.',4.2,['ANGE POSTECOGLOU','Celtic go past, 2022']),
+ ('now','And today? Seltic.',3.6,None),(None,'What colour is the next row? Send this to a friend in Glasgow.',5,None)],t=['And today? Rangers!','And today? Seltic, by a hair.','Ange Posta-cog-loo turns it green again.']),
+'2027-01-05-boca-or-river':dict(kind='duel',exact=True,type='rivalry, a ball on a pitch',a='Boca Juniors',b='River Plate',title='Boca or River: the lead changed more than thirty times',caption='Boca or River? Since 1976 the lead has changed more than 30 times. Who turns it next? 👇 #Boca #RiverPlate #Superclasico',
+ facts=[dict(values=['30'],what='changes of the lead since Dec 1976 in the half-year average (31)',source='videos/acts.py'),dict(values=['1981'],what='Diego Maradona played for Boca when they won the 1981 Metropolitano',source='https://espndeportes.espn.com/futbol/argentina/nota/_/id/7806773/diego-maradona-murio-muerte-1981-campeon-boca-nivel-local ; https://www.airedesantafe.com.ar/deportes/diego-maradona-y-su-unico-titulo-boca-juniors-su-consagracion-el-metropolitano-81-n167478/amp (title)'),dict(values=['1998'],what='Carlos Bianchi took over Boca in mid-1998',source='https://espndeportes.espn.com/futbol/argentina/nota/_/id/12259909/boca-juniors-efermeride-llegada-carlos-bianchi-virrey ; https://www.elgrafico.com.ar/articulo/hemeroteca/69660/boca-campeon-apertura-1998-el-comienzo-de-la-era-dorada'),dict(values=['2011'],what='River relegated on 26 June 2011, for the first time',source='https://www.aljazeera.com/amp/sports/2011/6/26/river-plate-relegated-for-first-time ; https://www.rte.ie/sport/soccer/2011/0626/281566-riverplate/'),dict(values=['3','1','2018'],what='River 3-1 Boca after extra time, second leg of the Libertadores final, Madrid, 9 Dec 2018',source='web/matches/clubs ; https://inside.fifa.com/news/3010072')],acts=[
+ (None,'Boca or River? In fifty years, the lead has changed more than thirty times.',5.6,None),
+ ('1976-12-20','Watch the ball. It rolls towards the weaker side.',4.2,None),
+ ('1981-07-20','Nineteen eighty-one. Boca win the title, with Diego Maradona.',5.2,['DIEGO MARADONA','Boca go past, July 1981']),
+ ('1984-05-14','Then River take over, for seven years.',4.2,['RIVER PLATE','go past in 1984, for seven years']),
+ ('1991-05-13','The nineties start back and forth.',4,['BACK AND FORTH','eight changes, 1991 to 1993']),
+ ('1998-10-05','Carlos Bianchi arrives. Boca lead for three years.',5,['CARLOS BIANCHI','Boca go past, 1998']),
+ ('2011-06-27','Twenty eleven. River go down, for the first time ever.',5,['RIVER PLATE','relegated, June 2011']),
+ ('2018-12-10','Twenty eighteen. River beat Boca in the final of the Libertadores.',5.4,['RIVER 3-1 BOCA','Libertadores final in Madrid, 2018']),
+ ('2019-01-07','But on our rating, Boca are still ahead.',3.8,None),
+ ('2021-07-26','Twenty twenty-one. River go past, and stay there.',4.6,['RIVER PLATE','go past, 2021']),
+ ('now','And today? Still River.',3.6,None),(None,'Who turns it next? Send this to a Boca fan.',4.2,None)],t=['Then Carlos Bee-an-kee. Boca lead for three years.','Twenty eighteen. River beat Boca in the Libertadores final.']),
+}
 VOICE={'Twenty sixteen. Peter Bosz takes Eye-ax to the top.':'Twenty sixteen. Peter Boss takes Eye-ax to the top.','Twenty twenty-three. Peter Bosz again. But now with P S V!':'Twenty twenty-three. Peter Boss again. But now with P S V!','Eric Gerets puts P S V back on top.':'Eric Gay-rets puts P S V back on top.',
  'Real Madrid or Barcelona? Fifty years, coach by coach.':'Barcelona or Real Madrid? Fifty years, coach by coach.','Guardiola again, now with Manchester City.':'Then Pep Guardiola returns, with Manchester City.',"Arne Slot's Liverpool.":'Then Arne Slot brings Liverpool back.',
  'Zinedine Zidane.':'Zinedine Zee-dahn.','Then Johan Cruyff. Barcelona go past.':'Then Johan Croyf. Barcelona go past.',"Then Okan Buruk goes past Mourinho's Fenerbahche.":'Then Okan Booroock goes past Mourinho.'}
@@ -101,7 +128,8 @@ if __name__=='__main__' and sys.argv[1]=='data':
             if c: C.append([x,*c])
         D=dict(key=K,cards=C,end=T[-1],now=next((x for a,x in zip(f['acts'],T) if a[0]=='now'),None),asof=ASOF)
         if f['kind']=='duel':
-            A,B=weekly(ID[f['a']][0],NOW),weekly(ID[f['b']][0],NOW);W0=list(range(51,NOW+1));g=[A[w]-B[w] for w in W0];sm=[sum(g[max(0,i-13):i+14])/len(g[max(0,i-13):i+14]) for i in range(len(g))];sm[-1]=g[-1]
+            A,B=weekly(ID[f['a']][0],NOW),weekly(ID[f['b']][0],NOW);W0=list(range(51,NOW+1));g=[A[w]-B[w] if w in A and w in B else None for w in W0]  # None: a club without a rating (Rangers in the lower divisions); the other one is on top
+            av=lambda q:sum(q)/len(q);sm=[av([v for v in g[max(0,i-13):i+14] if v is not None]) if g[i] is not None else (400 if W0[i] in A else -400) for i in range(len(g))];sm[-1]=g[-1]
             r=[]
             for i,v in enumerate(sm):
                 if r and r[-1][0]==(v<=0): r[-1][2]=i
@@ -110,7 +138,7 @@ if __name__=='__main__' and sys.argv[1]=='data':
             for q,i,j in r:
                 if m and ((j-i<25 and not f.get('exact')) or m[-1][0]==q): m[-1][2]=j
                 else: m.append([q,i,j])
-            D.update(steps=[[W0[i],round(sm[i],1),round(A[W0[i]],1),round(B[W0[i]],1)] for i in sorted({*range(0,len(W0),1 if f.get('exact') else 3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[round(A[NOW]),round(B[NOW])])
+            D.update(steps=[[W0[i],round(sm[i],1),*(round(z[W0[i]],1) if W0[i] in z else None for z in(A,B))] for i in sorted({*range(0,len(W0),1 if f.get('exact') else 3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[round(A[NOW]),round(B[NOW])])
             # every "go past" act is moved to the exact week in which the lead changes; none within 8 weeks = a wrong story
             ch=[W0[i] for _,i,_ in m];n=0
             for a,x in zip(f['acts'],T):

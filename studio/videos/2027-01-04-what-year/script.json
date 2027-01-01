@@ -1,0 +1,68 @@
+{
+ "title": "What year is it?",
+ "type": "year quiz",
+ "voice": "aiden",
+ "caption": "5 top fives. 5 years. Can you name them all? Send it to a friend who thinks they can 👇 #football #footballquiz",
+ "lines": [
+  {
+   "dur": 60
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "What year is it? You see the five best clubs in the world."
+  ],
+  [
+   5.1,
+   "Two years off still counts."
+  ],
+  [
+   10.1,
+   "Four of them are English."
+  ],
+  [
+   15.1,
+   "Two thousand and nine."
+  ],
+  [
+   20.1,
+   "Madrid twice. But Barcelona on top."
+  ],
+  [
+   25.1,
+   "Twenty sixteen."
+  ],
+  [
+   30.1,
+   "Manchester United first. And Blackburn second!"
+  ],
+  [
+   35.1,
+   "Nineteen ninety-five."
+  ],
+  [
+   40.1,
+   "Arsenal on top. And Valencia third."
+  ],
+  [
+   45.1,
+   "Two thousand and four."
+  ],
+  [
+   50.1,
+   "And the hard one. Liverpool, Aston Villa, Ipswich."
+  ],
+  [
+   55.1,
+   "Nineteen eighty-one!"
+  ],
+  [
+   60.1,
+   "How many did you get? Send it to a friend."
+  ]
+ ],
+ "try": [
+  "Two thousand nine."
+ ]
+}
