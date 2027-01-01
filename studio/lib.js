@@ -33,8 +33,8 @@ function words(L,t){const[s,d,txt]=L,w=txt.split(' '),len=w.map(q=>q.replace(/[^
 
 // One club's rating line. D holds the curves that make.py puts in data.json: D['Club name']=[[week,elo],...]
 function clubLine(name,u,w0,w1,d,o={}){const h=D[name],bx=o.box||[84,560,880,700],A=o.from??w0,B=o.to??w1,lo=o.lo??1400,hi=o.hi??2100,w=lerp(w0,w1,cl(u/d)),[X,Y,fx,fy]=curve(h,A,B,w,bx,lo,hi,o.color||'#FF4B38',12);x.fillStyle='#fff';x.beginPath();x.arc(X,Y,20,0,7);x.fill();return{X,Y,fx,fy,week:w,elo:at(h,w),year:day(w).getUTCFullYear()}}
-// The profile grid shows only y 240-1680 of the first frame: the opening starts 80 px lower and then glides to its place.
-const cover=t=>{const e=cl((t-1.1)/.4);return 80*(1-e*e*(3-2*e))};
+// The profile grid shows only y 240-1680 of the first frame: the opening starts 96 px lower and then glides to its place.
+const cover=t=>{const e=cl((t-1.1)/.4);return 96*(1-e*e*(3-2*e))};
 // The address; for the last 2.6 seconds a reason to follow (30 Dec-1 Jan: 4,371 viewers, 19 profile visits, 4 followers).
 function brand(t){const u=t-(TM.dur-2.6);if(u<0||window.VIDEO.noFollow)return T('ORDINALXI.COM',84,1592,34,K.gold);pop(u,384,1582,()=>{RR(84,1558,600,50,25,K.gold);T('FOLLOW: YOUR CLUB COULD BE NEXT',384,1597,38,'#0b1a14','center',0,560)})}
 window.draw=t=>{const V=window.VIDEO,L=TM.lines;let i=0;L.forEach((l,k)=>{if(t>=l[0]-.14)i=k});back(V.bg);if(V.raw){x.save();x.translate(0,cover(t));V.raw(t);x.restore();brand(t);T(V.foot,84,1634,26,K.mut,'left',600);return}const u=t-(L[i][0]-.14)+(i?0:.75);x.save();const z=1+Math.min(u,6)*.004;x.translate(540,860);x.scale(z,z);x.translate(-540,-860);V.scenes[i](u);x.restore();if(i&&u<.13){x.fillStyle=`rgba(247,243,232,${.5*(1-u/.13)})`;x.fillRect(0,0,1080,1920)}
