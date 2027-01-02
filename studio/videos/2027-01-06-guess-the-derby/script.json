@@ -1,0 +1,59 @@
+{
+ "title": "Guess the derby from two lines",
+ "type": "derby quiz",
+ "voice": "aiden",
+ "caption": "2 colours, 1 derby. Can you name all 4? Send this to your biggest rival 👇 #football #footballquiz #derby",
+ "lines": [
+  {
+   "dur": 60
+  }
+ ],
+ "narr": [
+  [
+   0.1,
+   "Two colours, one derby. Can you name it?"
+  ],
+  [
+   6.1,
+   "Round one. One city in England. Red against blue."
+  ],
+  [
+   12.1,
+   "Liverpool and Everton!"
+  ],
+  [
+   18.1,
+   "Round two. One city in Italy. Dark red against sky blue."
+  ],
+  [
+   24.1,
+   "Roma and Lazio!"
+  ],
+  [
+   30.1,
+   "Round three. One city in Spain. Red against green."
+  ],
+  [
+   36.1,
+   "Sevilla and Betis!"
+  ],
+  [
+   42.1,
+   "And the hard one. Two cities in England, twelve miles apart."
+  ],
+  [
+   48.1,
+   "Newcastle and Sunderland!"
+  ],
+  [
+   54.1,
+   "How many did you get? Send this to your biggest rival."
+  ]
+ ],
+ "facts": [],
+ "try": [
+  "Roma and Lahtsyo!",
+  "Seveeya and Betis!",
+  "Sevilla and Bettiss!"
+ ]
+}
