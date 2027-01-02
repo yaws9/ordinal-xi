@@ -1,6 +1,9 @@
 # Log (newest first)
 | Posted (Istanbul) | Video | Type | Views IG / TT / FB / X | Note |
 |---|---|---|---|---|
+| scheduled 6 Jan 13:00 | Bayern or Dortmund: one coach won it with both | rivalry, two cars on a motorway | | not on Facebook yet; data to 2 Jan, no match of either club in the fixtures to 5 Jan |
+| scheduled 6 Jan 00:30 | Guess the derby | derby quiz, two lines and two scarves | | not on Facebook yet; REFRESH in the run of 5 Jan |
+| scheduled 5 Jan 20:30 | Beşiktaş or Trabzonspor: 17 lead changes | rivalry, a ship on a map | | not on Facebook yet; Trabzonspor play the Super Cup at the same minute, so never move it later without a refresh |
 | scheduled 5 Jan 17:00 | Boca or River: 30+ lead changes | rivalry, a ball on a pitch | | not on Facebook yet; no match of either club before it |
 | scheduled 5 Jan 00:30 | Celtic or Rangers, one scarf | rivalry, a knitted scarf | | not on Facebook yet; REFRESH on 4 Jan (derby 3 Jan 15:00) |
 | scheduled 4 Jan 20:30 | What year is it? | year quiz | | not on Facebook yet; timeless |
@@ -93,3 +96,10 @@
 - Spelling (IPA): Posta-cog-loo (Postecoglou). Fine as written: Bianchi, Maradona, Libertadores, O'Neill, Gerrard.
 - Views were not read on 1 Jan (the analytics tools are not used, no browser in this run).
 - 1 Jan 12:00: all films scheduled to 5 Jan were rendered again with the lower cover and the follow line, and replaced in their posts, except four that get a data refresh first and still hold the old file: Clasico (2 Jan), United or Liverpool and top ten (3 Jan), Celtic or Rangers (4 Jan). Gala v Fener and London hold the data of 1 Jan (no change since 30 Dec). Instagram profile: new name, bio and category label. Views on 1 Jan 11:25: five rivalries 1,300, Istanbul 1,100, guess the club 953, City fan 541, strongest teams by coach 345, champions 2027 203-247 after 11 hours.
+- 2 Jan 11:45, daily run: every post of the last day went out. The next 24 hours and all slots to 5 Jan 17:00 were full, except 5 Jan 13:00 (kept for Leeds above Manchester United, to be made on 3 or 4 Jan), so three films were made for the next free ones. Clasico was rebuilt to 2 Jan with the new cover and replaced in its post; City v Spurs still holds (kick-off 3 Jan 19:30). Free now (Instagram, TikTok): 5 Jan 13:00, 6 Jan 17:00 and later.
+- REFRESH on 3 Jan before noon: United or Liverpool and the top ten (`acts.py data`, `make.py`, replace the media).
+- REFRESH of the derby quiz on 5 Jan: `live.sh /api/elo/live`, `python3 videos/2027-01-06-guess-the-derby/prep.py`, `make.py`. Matches of 5 Jan end after it, so the date must be 4 Jan: make it in the morning run.
+- Fixed in `lib.js`: on the last week the big year came from the Monday of the week (28 Dec: "2026" beside "to 2 Jan 2027"). It is now the year of `ASOF` (`yearOn`). Ratings round half up, as on the site. The Facebook copy of Galatasaray or Fenerbahçe (5 Jan 17:00) still holds the old file: replace it.
+- One coach on both sides (Bosz, Güneş, Hitzfeld) is now told three times: leave that idea alone for a while.
+- Spellings (IPA): Shenol Goonesh (Şenol Güneş), Ott-mar Hits-feld (Hitzfeld). Fine as written: Beshiktash, Trabzonspor, Dortmund, Bayern, Betis, Lazio, Sevilla.
+- Views were not read on 2 Jan (the analytics tools cost credits, no browser in this run).
