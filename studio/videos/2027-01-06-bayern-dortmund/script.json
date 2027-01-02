@@ -5,7 +5,7 @@
  "caption": "Bayern or Dortmund? One coach won the Champions League with both. Send this to a Dortmund fan 👇 #Bayern #BVB #DerKlassiker",
  "lines": [
   {
-   "dur": 60
+   "dur": 55.8
   }
  ],
  "narr": [
@@ -14,48 +14,231 @@
    "Bayern or Dortmund? One coach won the Champions League with both."
   ],
   [
-   6.1,
+   5.5,
    "Bayern start on top, and stay there for fifteen years."
   ],
   [
-   12.1,
+   10.3,
    "Nineteen ninety-two. Ottmar Hitzfeld takes Dortmund past them."
   ],
   [
-   18.1,
+   15.47,
    "Back and forth. Then Dortmund win the title, twice in a row."
   ],
   [
-   24.1,
+   20.5,
    "Ninety-seven. Dortmund win the Champions League. In Munich!"
   ],
   [
-   30.1,
+   25.5,
    "A year later, Hitzfeld is the coach of Bayern."
   ],
   [
-   36.1,
+   29.7,
    "And in two thousand and one, he wins it with them, too."
   ],
   [
-   42.1,
+   34.5,
    "Jurgen Klopp wins two titles for Dortmund. But Bayern stay ahead."
   ],
   [
-   48.1,
+   39.9,
    "Twenty thirteen. The Champions League final. Bayern beat Dortmund."
   ],
   [
-   54.1,
+   45.33,
    "And today? Bayern. Every week since nineteen ninety-seven."
   ],
   [
-   60.1,
+   50.23,
    "When do Dortmund go past again? Send this to a Dortmund fan."
   ]
  ],
- "try": [
-  "Bayern or Dort-moond? One coach won the Champions League with both.",
-  "Nineteen ninety-two. Ott-mar Hits-feld takes Dortmund past them."
+ "stills": [
+  "0.30",
+  "1.70",
+  "7.10",
+  "11.90",
+  "17.07",
+  "22.10",
+  "27.10",
+  "31.30",
+  "36.10",
+  "41.50",
+  "46.93",
+  "51.83"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   5.5,
+   0.8
+  ],
+  [
+   "impact",
+   10.3,
+   0.8
+  ],
+  [
+   "whoosh",
+   15.47,
+   0.8
+  ],
+  [
+   "whoosh",
+   20.5,
+   0.8
+  ],
+  [
+   "whoosh",
+   25.5,
+   0.8
+  ],
+  [
+   "whoosh",
+   29.7,
+   0.8
+  ],
+  [
+   "whoosh",
+   34.5,
+   0.8
+  ],
+  [
+   "whoosh",
+   39.9,
+   0.8
+  ]
+ ],
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "counts": true,
+ "anyRating": true,
+ "allow": [
+  "2",
+  "1976",
+  "2026",
+  "2013",
+  "2015",
+  "1995",
+  "1988"
+ ],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "2,009",
+    "1,918",
+    "10",
+    "50"
+   ],
+   "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
+   "source": "hist.py, web/coach-data; videos/acts.py"
+  },
+  {
+   "values": [
+    "1992",
+    "1998"
+   ],
+   "what": "Ottmar Hitzfeld: Dortmund coach 1 July 1991 to 30 June 1997, Bayern coach from 1 July 1998",
+   "source": "https://en.wikipedia.org/wiki/Ottmar_Hitzfeld ; https://www.bundesliga.com/en/bundesliga/news/ottmar-hitzfeld-legendary-coach-bayern-munich-borussia-dortmund-switzerland-25107"
+  },
+  {
+   "values": [
+    "1995",
+    "1996",
+    "2011",
+    "2012"
+   ],
+   "what": "Dortmund champions",
+   "source": "tables from web/matches/clubs ; the two pages above (1995, 1996)"
+  },
+  {
+   "values": [
+    "3",
+    "1",
+    "1997"
+   ],
+   "what": "Dortmund 3-1 Juventus, 28 May 1997, Olympiastadion, Munich",
+   "source": "web/matches/clubs ; https://www.bvb.de/eng/News/Overview/28-May-1997-Borussia-win-the-UEFA-Champions-League"
+  },
+  {
+   "values": [
+    "2001"
+   ],
+   "what": "Bayern won the 2001 final against Valencia on penalties, coach Hitzfeld",
+   "source": "the two Hitzfeld pages above"
+  },
+  {
+   "values": [
+    "2",
+    "1",
+    "2013"
+   ],
+   "what": "Bayern 2-1 Dortmund, Champions League final, 25 May 2013",
+   "source": "web/matches/clubs"
+  },
+  {
+   "values": [
+    "1997"
+   ],
+   "what": "Bayern ahead at the end of every week since April 1997 (weekly rating, not only the average)",
+   "source": "hist.weekly"
+  }
  ]
 }

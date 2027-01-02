@@ -5,7 +5,7 @@
  "caption": "Beşiktaş or Trabzonspor? The lead has changed 17 times since 1976. Send this to a friend in Trabzon 👇 #Besiktas #Trabzonspor #SuperLig",
  "lines": [
   {
-   "dur": 60
+   "dur": 54.3
   }
  ],
  "narr": [
@@ -14,50 +14,228 @@
    "Beshiktash or Trabzonspor? The lead has changed seventeen times."
   ],
   [
-   6.1,
+   5.4,
    "Trabzonspor start on top. Six titles in nine seasons!"
   ],
   [
-   12.1,
+   10.2,
    "Nineteen eighty-five. Beshiktash go past, for ten years."
   ],
   [
-   18.1,
+   15.0,
    "Gordon Milne wins three titles in a row."
   ],
   [
-   24.1,
+   19.0,
    "Then Shenol Gunesh. Trabzonspor go past."
   ],
   [
-   30.1,
+   23.4,
    "Two thousand and three. Beshiktash are champions, in their centenary season."
   ],
   [
-   36.1,
+   29.52,
    "Twenty eleven. Gunesh is back, and Trabzonspor go past again."
   ],
   [
-   42.1,
+   34.62,
    "Then he joins Beshiktash. And wins two titles in a row!"
   ],
   [
-   48.1,
+   39.62,
    "Twenty twenty-two. Trabzonspor are champions, after thirty-eight years!"
   ],
   [
-   54.1,
+   45.4,
    "And today? Beshiktash, just."
   ],
   [
-   60.1,
+   49.2,
    "Who turns it next? Send this to a friend in Trabzon."
   ]
  ],
- "try": [
-  "Then Shenol Goonesh. Trabzonspor go past.",
-  "Twenty eleven. Goonesh is back, and Trabzonspor go past again.",
-  "Beshiktash or Trab-zon-spor? The lead has changed seventeen times.",
-  "And today? Trabzonspor, just."
+ "stills": [
+  "0.30",
+  "1.70",
+  "7.00",
+  "11.80",
+  "16.60",
+  "20.60",
+  "25.00",
+  "31.12",
+  "36.22",
+  "41.22",
+  "47.00",
+  "50.80"
+ ],
+ "cues": [
+  [
+   "whoosh",
+   5.4,
+   0.8
+  ],
+  [
+   "impact",
+   10.2,
+   0.8
+  ],
+  [
+   "whoosh",
+   15.0,
+   0.8
+  ],
+  [
+   "impact",
+   19.0,
+   0.8
+  ],
+  [
+   "whoosh",
+   23.4,
+   0.8
+  ],
+  [
+   "impact",
+   29.52,
+   0.8
+  ],
+  [
+   "whoosh",
+   34.62,
+   0.8
+  ],
+  [
+   "whoosh",
+   39.62,
+   0.8
+  ]
+ ],
+ "music": [
+  49,
+  58.27,
+  55,
+  43.65
+ ],
+ "counts": true,
+ "anyRating": true,
+ "allow": [
+  "2",
+  "1976",
+  "2026",
+  "2013",
+  "2015",
+  "1995",
+  "1988"
+ ],
+ "facts": [
+  {
+   "values": [
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2027",
+    "1,718",
+    "1,693",
+    "10",
+    "50"
+   ],
+   "what": "weekly ratings, smoothed over half a year (duels) or a quarter (top ten); coach in charge at each change of the lead",
+   "source": "hist.py, web/coach-data; videos/acts.py"
+  },
+  {
+   "values": [
+    "17"
+   ],
+   "what": "changes of the lead since Dec 1976 in the half-year average",
+   "source": "videos/acts.py"
+  },
+  {
+   "values": [
+    "1984"
+   ],
+   "what": "Trabzonspor: first title 1975-76, sixth title 1983-84, so six titles in nine seasons",
+   "source": "https://en.wikipedia.org/wiki/History_of_Trabzonspor ; https://www.dailysabah.com/sports/football/trabzonspor-wins-turkish-super-lig-title-after-38-year-hiatus"
+  },
+  {
+   "values": [
+    "1990",
+    "1992"
+   ],
+   "what": "Gordon Milne, three Beşiktaş titles in a row",
+   "source": "https://uefa.com/uefachampionsleague/news/025a-0eaae383a37b-27097f5c9891-1000--besiktas-back-to-winning-ways ; https://thesefootballtimes.co/2016/03/27/besiktas-istanbuls-third-club-but-constantinoples-first/ ; tables from web/matches/clubs"
+  },
+  {
+   "values": [
+    "2003"
+   ],
+   "what": "Beşiktaş champions in their centenary season with Mircea Lucescu",
+   "source": "the same two pages"
+  },
+  {
+   "values": [
+    "1995",
+    "2011",
+    "2016",
+    "2017"
+   ],
+   "what": "Şenol Güneş: Trabzonspor coach 1993-97 and 2009-13, Beşiktaş coach 2015-19, champions 2016 and 2017",
+   "source": "https://en.wikipedia.org/wiki/Şenol_Güneş ; web/coach-data ; tables from web/matches/clubs"
+  },
+  {
+   "values": [
+    "2022",
+    "38"
+   ],
+   "what": "Trabzonspor champions on 30 April 2022 with Abdullah Avcı, 38 years after 1984",
+   "source": "https://www.dailysabah.com/sports/football/trabzonspor-wins-turkish-super-lig-title-after-38-year-hiatus ; https://en.wikipedia.org/wiki/History_of_Trabzonspor"
+  }
  ]
 }
