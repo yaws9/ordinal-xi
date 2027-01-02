@@ -16,8 +16,8 @@ function car(X,Y,c,t,lead){x.save();x.translate(X+2.5*Math.sin(t*5+X),Y);const W
 function gantry(){const Y=488;x.fillStyle='#AEB6BC';x.fillRect(176,Y+28,16,120);x.fillRect(888,Y+28,16,120);x.fillRect(176,Y+22,728,14)}
 window.VIDEO={bg:'rgba(20,70,160,.34)',get foot(){return 'Ordinal XI rating gap · half-year average · to '+D.asof},raw(t){
  const r0=D.key[0][0],run=t>=r0,w=weekAt(t),[p,q,e]=stepAt(D.steps,w),fin=t>=D.end,now=D.now&&t>=D.now,G=D.reigns.filter(r=>r[1]<=w+.5),L=G.length?G[G.length-1][0]:0;
- const gp=s=>{const v=weekAt(s),[a,b,k]=stepAt(D.steps,v),g=lerp(a[1],b[1],k),z=Math.sign(g)*(18+232*Math.min(1,Math.abs(g)/205));const o=90*Math.sin(s*2.1);return s<r0?o:lerp(90*Math.sin(r0*2.1),z,ez3((s-r0)/.7))};
- let g=0;for(let i=0;i<5;i++)g+=gp(t-i*.07)/5;const mid=905;
+ const gp=s=>{const v=weekAt(s),[a,b,k]=stepAt(D.steps,v),g=lerp(a[1],b[1],k),z=Math.sign(g)*(18+180*Math.min(1,Math.abs(g)/205));const o=90*Math.sin(s*2.1);return s<r0?o:lerp(90*Math.sin(r0*2.1),z,ez3((s-r0)/.7))};
+ let g=0;for(let i=0;i<5;i++)g+=gp(t-i*.07)/5;const mid=880;
  road(t,620);
  const ya=mid-g,yb=mid+g;
  if(run&&!now&&Math.abs(g)>30){x.strokeStyle='rgba(255,255,255,.55)';x.lineWidth=5;x.setLineDash([14,12]);for(const y of[ya,yb]){x.beginPath();x.moveTo(206,y-150);x.lineTo(874,y-150);x.stroke()}x.setLineDash([])}

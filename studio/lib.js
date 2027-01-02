@@ -44,6 +44,8 @@ window.ready=(async()=>{D=await(await fetch('out/data.json')).json();TM=await(aw
 
 // ---- Long films told in acts (videos/acts.py lays out the time). D.key=[[second,week],...], D.cards=[[second,big,small],...]
 const ez3=e=>{e=cl(e);return e*e*(3-2*e)},aNr=v=>Math.round(v).toLocaleString('en-US');
+// the last week shows the year of the data, not of the Monday on which that week began (28 Dec 2026)
+const yearOn=w=>D.asof&&w>D.steps[D.steps.length-1][0]-.5?+D.asof.slice(-4):day(w).getUTCFullYear();
 function weekAt(t){const Q=D.key;if(t<=Q[0][0])return Q[0][1];let i=0;while(i<Q.length-2&&Q[i+1][0]<=t)i++;return lerp(Q[i][1],Q[i+1][1],cl((t-Q[i][0])/(Q[i+1][0]-Q[i][0])))}
 function stepAt(S,w){let a=0,b=S.length-2;while(a<b){const m=(a+b+1)>>1;S[m][0]<=w?a=m:b=m-1}return[S[a],S[a+1],cl((w-S[a][0])/(S[a+1][0]-S[a][0]))]}
 function actCard(t,Y,hold=2.9){const c=D.cards.filter(c=>t>=c[0]).pop();if(!c||t>c[0]+hold)return;const u=t-c[0],o=1-cl((u-hold+.3)/.3);x.save();x.globalAlpha*=o;pop(u,540,Y+110,()=>{RR(84,Y,912,220,34,'#07130F');x.strokeStyle=K.hot;x.lineWidth=6;x.beginPath();x.roundRect(84,Y,912,220,34);x.stroke();T(c[1],540,Y+(/Ç/.test(c[1])?104:118),/Ç/.test(c[1])?100:118,K.hot,'center',0,850);T(c[2],540,Y+(/Ç/.test(c[1])?190:182),46,'#fff','center',600,850)},.25);x.restore()}
@@ -59,8 +61,8 @@ function duelFilm(t,o){const[A,B]=o.sides,w=weekAt(t),run=t>=D.key[0][0],[p,q,e]
  x.fillStyle=K.line;x.fillRect(84,1350,912,30);for(const[l,a,b]of G){x.fillStyle=[A,B][l].l;x.fillRect(PX(a),1350,Math.max(3,PX(Math.min(b+1,w))-PX(a)),30)}
  if(!run){T(o.h1,540,290,130,'#fff','center',0,912);T(o.h2,540,430,130,K.hot,'center',0,912)}
  else if(fin){T(o.e1,540,290,120,'#fff','center',0,912);T(o.e2,540,430,130,K.hot,'center',0,912)}
- else{T(t>=(D.now??1e9)?'ON TOP TODAY':'ON TOP',84,260,56,'#fff');T([A,B][L].n,84,410,130,K.gold,'left',0,470);T(String(day(w).getUTCFullYear()),996,410,200,K.hot,'right')}
- actCard(t,775);T('1976',84,1440,38,K.mut);T('2026',996,1440,38,K.mut,'right');T('both ratings, and who was on top',540,1440,34,K.ink,'center',600);
+ else{T(t>=(D.now??1e9)?'ON TOP TODAY':'ON TOP',84,260,56,'#fff');T([A,B][L].n,84,410,130,K.gold,'left',0,470);T(String(yearOn(w)),996,410,200,K.hot,'right')}
+ actCard(t,775);T('1976',84,1440,38,K.mut);T(D.asof.slice(-4),996,1440,38,K.mut,'right');T('both ratings, and who was on top',540,1440,34,K.ink,'center',600);
  if(fin)pop(t-D.end-.3,540,1500,()=>{RR(190,1462,700,86,43,K.hot);T(o.pill,540,1528,66,'#0b1a14','center',0,640)})}
 // Top ten in half-year steps: the rows glide to their new places, then rest. A step = [week, [[club, rating] x12], coach of the first]
 function raceFilm(t,o){const run=t>=D.key[0][0],w=weekAt(t),S=D.steps,fin=t>=D.end;let i=0;while(i<S.length-1&&S[i+1][0]<=w+.01)i++;
@@ -70,7 +72,7 @@ function raceFilm(t,o){const run=t>=D.key[0][0],w=weekAt(t),S=D.steps,fin=t>=D.e
  x.save();x.beginPath();x.rect(0,y0-6,1080,rh*10+4);x.clip();for(const[c,z,r]of rows){if(r>10.2)continue;const n=D.names[c],[bg,k]=o.col[n]||['#3A4B57','#fff'],Y=y0+r*rh,W=Math.max(400,912*Math.min(1,(z-lo)/(mx-lo)));x.save();if(!run)x.globalAlpha=.3;RR(84,Y+5,run?W:912*(1-r*.05),rh-10,16,'#07130F');RR(84,Y+5,run?W:912*(1-r*.05),rh-10,16,bg);if(run){T(o.short[n]||nm(n).toUpperCase(),112,Y+68,60,k,'left',0,W-210);T(aNr(z),84+W-24,Y+66,52,k,'right')}else T('?',112,Y+68,60,k);x.restore()}x.restore();
  if(!run){T(o.h1,540,290,130,'#fff','center',0,912);T(o.h2,540,430,130,K.hot,'center',0,912)}
  else if(fin){T(o.e1,540,290,120,'#fff','center',0,912);T(o.e2,540,430,130,K.hot,'center',0,912)}
- else{const n=D.names[B[0][0]];let j=i;while(j>0&&S[j-1][1][0][0]===B[0][0])j--;const u=t-tw(S[j][0]);T(String(day(w).getUTCFullYear()),996,420,220,K.hot,'right');T('NUMBER ONE',84,250,52,'#fff');pop(j?u+.02:1,300,350,()=>T(o.short[n]||nm(n).toUpperCase(),84,355,108,K.gold,'left',0,440),.25);T(S[i][2],84,420,48,'#fff','left',600,440)}
+ else{const n=D.names[B[0][0]];let j=i;while(j>0&&S[j-1][1][0][0]===B[0][0])j--;const u=t-tw(S[j][0]);T(String(yearOn(w)),996,420,220,K.hot,'right');T('NUMBER ONE',84,250,52,'#fff');pop(j?u+.02:1,300,350,()=>T(o.short[n]||nm(n).toUpperCase(),84,355,108,K.gold,'left',0,440),.25);T(S[i][2],84,420,48,'#fff','left',600,440)}
  if(fin)pop(t-D.end-.3,540,1470,()=>{RR(150,1420,780,110,55,K.hot);T(o.pill,540,1500,78,'#0b1a14','center',0,720)})}
 // The slimmer card: 150 px high, for films whose picture needs the room
 function slimCard(t,Y,hold=3.2){const c=D.cards.filter(c=>t>=c[0]).pop();if(!c||t>c[0]+hold)return;const u=t-c[0],o=1-cl((u-hold+.3)/.3);x.save();x.globalAlpha*=o;pop(u,540,Y+80,()=>{RR(84,Y,912,150,28,'#07130F');x.strokeStyle=K.hot;x.lineWidth=5;x.beginPath();x.roundRect(84,Y,912,150,28);x.stroke();const q=/[ŞÇ]/.test(c[1]);T(c[1],540,Y+(q?78:88),q?68:80,K.hot,'center',0,850);T(c[2],540,Y+(/[ŞÇ]/.test(c[1])?136:132),35,'#fff','center',600,850)},.25);x.restore()}

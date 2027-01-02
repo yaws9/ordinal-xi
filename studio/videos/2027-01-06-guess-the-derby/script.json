@@ -56,7 +56,7 @@
     "95%",
     "5%"
    ],
-   "what": "share of weeks since Dec 1976 with Liverpool above Everton and the other way round (2611 weeks in which both have a rating)",
+   "what": "share of weeks since Dec 1976 with Liverpool above Everton and the other way round (2610 weeks in which both have a rating and are not level)",
    "source": "hist.weekly"
   },
   {
@@ -64,7 +64,7 @@
     "70%",
     "30%"
    ],
-   "what": "share of weeks since Dec 1976 with Roma above Lazio and the other way round (2423 weeks in which both have a rating)",
+   "what": "share of weeks since Dec 1976 with Roma above Lazio and the other way round (2418 weeks in which both have a rating and are not level)",
    "source": "hist.weekly"
   },
   {
@@ -72,7 +72,7 @@
     "59%",
     "41%"
    ],
-   "what": "share of weeks since Dec 1976 with Sevilla above Real Betis and the other way round (2458 weeks in which both have a rating)",
+   "what": "share of weeks since Dec 1976 with Sevilla above Real Betis and the other way round (2456 weeks in which both have a rating and are not level)",
    "source": "hist.weekly"
   },
   {
@@ -80,7 +80,7 @@
     "75%",
     "25%"
    ],
-   "what": "share of weeks since Dec 1976 with Newcastle United above Sunderland AFC and the other way round (2611 weeks in which both have a rating)",
+   "what": "share of weeks since Dec 1976 with Newcastle United above Sunderland AFC and the other way round (2610 weeks in which both have a rating and are not level)",
    "source": "hist.weekly"
   },
   {
