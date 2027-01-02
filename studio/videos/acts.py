@@ -161,7 +161,7 @@ if __name__=='__main__' and sys.argv[1]=='data':
             for q,i,j in r:
                 if m and ((j-i<25 and not f.get('exact')) or m[-1][0]==q): m[-1][2]=j
                 else: m.append([q,i,j])
-            D.update(steps=[[W0[i],round(sm[i],1),*(round(z[W0[i]],1) if W0[i] in z else None for z in(A,B))] for i in sorted({*range(0,len(W0),1 if f.get('exact') else 3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[round(A[NOW]),round(B[NOW])])
+            D.update(steps=[[W0[i],round(sm[i],1),*(round(z[W0[i]],1) if W0[i] in z else None for z in(A,B))] for i in sorted({*range(0,len(W0),1 if f.get('exact') else 3),len(W0)-1})],reigns=[[int(q),W0[i],W0[j]] for q,i,j in m],a=f['a'],b=f['b'],rate=[int(A[NOW]+.5),int(B[NOW]+.5)])
             # every "go past" act is moved to the exact week in which the lead changes; none within 8 weeks = a wrong story
             ch=[W0[i] for _,i,_ in m];n=0
             for a,x in zip(f['acts'],T):
@@ -178,7 +178,7 @@ if __name__=='__main__' and sys.argv[1]=='data':
                 else: m.append([q,w,w])
             for a in f['acts']:
                 if a[3]: assert any(q==a[3][2] and u==wk(a[0]) for q,u,_ in m),(k,a[0],a[3][0])
-            C=[c[:3] for c in C];D.update(cards=C,steps=Z,reigns=m,rate=[round(r[NOW]) for r in R])
+            C=[c[:3] for c in C];D.update(cards=C,steps=Z,reigns=m,rate=[int(r[NOW]+.5) for r in R])
             for q in range(3): z=[v-u+1 for c,u,v in m if c==q];print('  ',f['clubs'][q],'on top',len(z),'times,',sum(z),'weeks, longest',max(z))
         else:
             # half-year steps: at each step the rows glide to their places and then rest, so that names can be read
