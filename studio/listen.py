@@ -14,7 +14,7 @@ def say(n):
     if n<1000: return U[n//100]+'hundred'+(say(n%100) if n%100 else '')
     return say(n//1000)+'thousand'+(say(n%1000) if n%1000 else '')
 # the narrator's spelling -> the real name, which is what the recogniser should write
-NAMES={'Posta-cog-loo':'Postecoglou','Lee-on':'Lyon','Leeon':'Lyon','Boss':'Bosz','Gay-rets':'Gerets','Yoll':'Jol','Zee-dahn':'Zidane','Gwar-dee-ola':'Guardiola','Al Hee-lahl':'Al Hilal','Eye-ax':'Ajax','Fay-en-ord':'Feyenoord','Seltic':'Celtic','Beshiktash':'Besiktas','Galatasah-rye':'Galatasaray','Fenerbahcheh':'Fenerbahce','Fenerbahche':'Fenerbahce'}
+NAMES={'Shenol':'Senol','Goonesh':'Gunes','Ott-mar':'Ottmar','Hits-feld':'Hitzfeld','Posta-cog-loo':'Postecoglou','Lee-on':'Lyon','Leeon':'Lyon','Boss':'Bosz','Gay-rets':'Gerets','Yoll':'Jol','Zee-dahn':'Zidane','Gwar-dee-ola':'Guardiola','Al Hee-lahl':'Al Hilal','Eye-ax':'Ajax','Fay-en-ord':'Feyenoord','Seltic':'Celtic','Beshiktash':'Besiktas','Galatasah-rye':'Galatasaray','Fenerbahcheh':'Fenerbahce','Fenerbahche':'Fenerbahce'}
 def model():
     import sherpa_onnx as S
     if not (M/N).exists():
